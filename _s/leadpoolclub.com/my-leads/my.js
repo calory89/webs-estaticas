@@ -291,9 +291,22 @@ async function myWeek() {
     $('#mwt').innerHTML = `<h3 style="margin:16px 0 6px;font-size:15px">${t('Leads with most activity this week', 'Leads con más actividad esta semana')}</h3><ol class="lpg">${top.map(([tok, n]) => `<li><a href="#lead=${encodeURIComponent(tok)}" data-ol="${esc(tok)}">${esc(N[tok] || t('Lead', 'Lead'))}</a> <span class="mut">${n} ${n === 1 ? t('activity', 'actividad') : t('activities', 'actividades')}</span></li>`).join('')}</ol>`;
     $('#mwt').onclick = (e) => { const a = e.target.closest('[data-ol]'); if (!a) return; e.preventDefault(); if (window.lpOpenLead) window.lpOpenLead(a.dataset.ol); }; }
 }
+// tanda 116: how fast leads get a first touch after they arrive, with a 48 h goal (plan 499, 500)
+function ftCard(ft) {
+  if (!ft || !ft.delivered || $('#ftc')) return;
+  const pct = Math.round((ft.within_48h / ft.delivered) * 100), med = ft.median_hours;
+  const medTxt = med == null ? '-' : med < 1 ? t('under 1 h', 'menos de 1 h') : med < 48 ? `${String(med).replace('.', ES ? ',' : '.')} h` : `${Math.round(med / 24)} ${t('days', 'días')}`;
+  const c = document.createElement('div'); c.className = 'card'; c.id = 'ftc';
+  c.innerHTML = `<h2>${t('How fast you reach new leads', 'Lo rápido que contactas los leads nuevos')}</h2><p class="mut">${t('Last 60 days. A touch is any call, visit, message or status change you log. A new lead is freshest in its first 48 hours.', 'Últimos 60 días. Contactar es cualquier llamada, visita, mensaje o cambio de estado que registres. Un lead nuevo está más fresco en sus primeras 48 horas.')}</p>
+    <div class="kpis">${kpi(t('Touched within 48 h', 'Contactados en 48 h'), pct + ' %')}${kpi(t('Typical time to first touch', 'Tiempo típico hasta el primer contacto'), medTxt)}${kpi(t('Waiting more than 48 h', 'Esperando más de 48 h'), nf(ft.waiting_over_48h))}</div>
+    <div class="lpx-tide" role="img" aria-label="${t('Goal: 80 % within 48 h', 'Objetivo: 80 % en 48 h')}" style="margin-top:10px"><i style="--w:${Math.min(100, Math.round(pct / 0.8))}%"></i></div><p class="mut" style="margin:6px 0 0">${t('Goal: 80 % of new leads touched within 48 hours.', 'Objetivo: el 80 % de los leads nuevos contactados en 48 horas.')} ${pct >= 80 ? t('You are there.', 'Lo estás cumpliendo.') : t('Use the "Untouched" filters in your batch to find who is waiting.', 'Usa los filtros de leads sin tocar en tu tanda para ver quién espera.')}</p>`;
+  const anchor = body.querySelector('.card'); if (anchor) anchor.parentNode.insertBefore(c, anchor);
+}
+
 async function data() {
   const pEx = rpc('lp_my_exports').catch(() => []); // tanda 97: in parallel with the list
-  const sup = await rpc('lp_my_suppressions'); setTimeout(myWeek, 0);
+  const pFt = rpc('lp_my_first_touch', { p_days: 60 }).catch(() => null);
+  const sup = await rpc('lp_my_suppressions'); setTimeout(myWeek, 0); pFt.then((ft) => ftCard(ft));
   body.innerHTML = `<p class="lpx-sum">${t('People you must never email, and how to keep your own leads out of the network commission.', 'Personas a las que nunca debes escribir y cómo dejar tus propios leads fuera de la comisión de la red.')}</p><div class="card"><h2>${t('People you must not email', 'Personas a las que no debes escribir')} (${nf(sup.length)})</h2>
     <p class="mut">${t('Unsubscribed or bounced leads of your batches, from any company in the network. Import this list into your Brevo / Mailchimp as blocked contacts.', 'Leads de tus tandas que se dieron de baja o rebotaron, en cualquier empresa de la red. Importa esta lista en tu Brevo / Mailchimp como contactos bloqueados.')}</p>
     <button class="btn" id="dl">${t('Download list (CSV)', 'Descargar lista (CSV)')}</button></div>
