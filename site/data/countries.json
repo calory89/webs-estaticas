@@ -1,0 +1,859 @@
+{
+ "reviewed": "2026-11-01",
+ "license": "CC BY 4.0",
+ "source": "https://withouttaxes.com",
+ "countries": [
+  {
+   "id": "ae",
+   "slug": "united-arab-emirates",
+   "n": "Emiratos Árabes",
+   "en": "United Arab Emirates",
+   "sub": "Dubái · Abu Dabi",
+   "z": "as",
+   "pr": "0%",
+   "cr": "0–9%",
+   "p": 10,
+   "c": 8,
+   "cost": 4,
+   "ease": 8,
+   "life": 9,
+   "md": 90,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "0% renta",
+    "Zona franca 0%"
+   ],
+   "how": "Visado de residencia de 2 o 10 años ligado a tu empresa, a un empleo o a una inversión inmobiliaria.",
+   "days": "Sin mínimo para el visado. Para el certificado de residencia fiscal, 183 días, o 90 con vivienda y negocio allí.",
+   "fine": "Sociedad al 0% hasta AED 375.000 de beneficio y 9% sobre el resto. En zona franca, 0% en ingresos cualificados. La exención de pequeña empresa (facturación hasta AED 3 M) se amplió hasta 2029. Coste de vida alto.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "UAE Corporate Tax 2026 (Mazeed)",
+     "u": "https://mazeed.com/blog/uae-corporate-tax/"
+    }
+   ],
+   "name": "United Arab Emirates"
+  },
+  {
+   "id": "py",
+   "slug": "paraguay",
+   "n": "Paraguay",
+   "en": "Paraguay",
+   "sub": "Asunción",
+   "z": "am",
+   "pr": "0% fuera",
+   "cr": "10%",
+   "p": 9,
+   "c": 7,
+   "cost": 10,
+   "ease": 8,
+   "life": 5,
+   "md": 183,
+   "list": false,
+   "cheap": true,
+   "eu": false,
+   "tags": [
+    "Territorial",
+    "Residencia barata"
+   ],
+   "how": "Residencia temporal y luego permanente, o vía SUACE creando una empresa con capital reducido.",
+   "days": "Sin mínimo estricto para mantener la residencia; para el certificado fiscal conviene vivir allí la mayor parte del año.",
+   "fine": "Solo tributa lo generado en Paraguay, al 10%. Pocos convenios de doble imposición y lejos de Europa.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Paraguay"
+  },
+  {
+   "id": "ge",
+   "slug": "georgia",
+   "n": "Georgia",
+   "en": "Georgia",
+   "sub": "Tiflis · Batumi",
+   "z": "eu",
+   "pr": "0% fuera",
+   "cr": "1% / 15%",
+   "p": 9,
+   "c": 9,
+   "cost": 9,
+   "ease": 8,
+   "life": 6,
+   "md": 183,
+   "list": false,
+   "cheap": true,
+   "eu": false,
+   "tags": [
+    "Pequeña empresa 1%",
+    "Territorial"
+   ],
+   "how": "Permiso de residencia por empresa, inversión o trabajo. Banca y alta de sociedad en pocos días.",
+   "days": "183 días al año, o estatus de alto patrimonio que no exige días.",
+   "fine": "Pequeña empresa: 1% sobre la facturación hasta 500.000 GEL. Si no, la sociedad paga 15% solo al repartir beneficios. El sueldo local tributa al 20%.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Georgia"
+  },
+  {
+   "id": "pa",
+   "slug": "panama",
+   "n": "Panamá",
+   "en": "Panama",
+   "sub": "Ciudad de Panamá",
+   "z": "am",
+   "pr": "0% fuera",
+   "cr": "0% fuera",
+   "p": 9,
+   "c": 8,
+   "cost": 6,
+   "ease": 7,
+   "life": 7,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Territorial",
+    "Países Amigos"
+   ],
+   "how": "Visa de Países Amigos (España incluida) o visa de inversor calificado con residencia permanente inmediata.",
+   "days": "Sin mínimo para mantener la residencia; para el certificado fiscal, 183 días o vivienda permanente.",
+   "fine": "Lo generado fuera no tributa, ni para personas ni para empresas. Abrir cuenta bancaria siendo extranjero es lento.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Panama"
+  },
+  {
+   "id": "bg",
+   "slug": "bulgaria",
+   "n": "Bulgaria",
+   "en": "Bulgaria",
+   "sub": "Sofía · Varna",
+   "z": "eu",
+   "pr": "10%",
+   "cr": "10%",
+   "p": 8,
+   "c": 8,
+   "cost": 9,
+   "ease": 8,
+   "life": 6,
+   "md": 183,
+   "list": false,
+   "cheap": true,
+   "eu": true,
+   "tags": [
+    "UE",
+    "10% plano"
+   ],
+   "how": "Ciudadano UE: registro de residencia en la policía de extranjería. Fuera de la UE, permiso por empresa, empleo o inversión.",
+   "days": "183 días al año o centro de intereses en Bulgaria.",
+   "fine": "IRPF plano del 10% y sociedad al 10%. Dividendos al 5%. El tipo más bajo de la UE, con convenios y libre circulación.",
+   "calc": {
+    "k": "rate",
+    "r": 0.05
+   },
+   "sources": [
+    {
+     "t": "Deloitte Tax Highlights Bulgaria 2026",
+     "u": "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-bulgariahighlights-2026.pdf"
+    }
+   ],
+   "name": "Bulgaria"
+  },
+  {
+   "id": "ad",
+   "slug": "andorra",
+   "n": "Andorra",
+   "en": "Andorra",
+   "sub": "Pirineos",
+   "z": "eu",
+   "pr": "10%",
+   "cr": "10%",
+   "p": 7,
+   "c": 7,
+   "cost": 3,
+   "ease": 6,
+   "life": 9,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Junto a España",
+    "10% máximo"
+   ],
+   "how": "Residencia activa (crear empresa o trabajar) o pasiva (inversión de unos €600.000).",
+   "days": "Activa: más de 183 días. Pasiva: al menos 90 días.",
+   "fine": "IRPF 0% hasta €24.000 y 10% como máximo. Rentas del ahorro al 10% tras €3.000 exentos. Vivienda cara y depósito obligatorio.",
+   "calc": {
+    "k": "rate",
+    "r": 0.1,
+    "exempt": 3000
+   },
+   "sources": [],
+   "name": "Andorra"
+  },
+  {
+   "id": "my",
+   "slug": "malaysia",
+   "n": "Malasia",
+   "en": "Malaysia",
+   "sub": "Kuala Lumpur · Penang",
+   "z": "as",
+   "pr": "0% fuera",
+   "cr": "24%",
+   "p": 8,
+   "c": 4,
+   "cost": 8,
+   "ease": 6,
+   "life": 8,
+   "md": 182,
+   "list": false,
+   "cheap": true,
+   "eu": false,
+   "tags": [
+    "Rentas de fuera exentas hasta 2036"
+   ],
+   "how": "Visado MM2H (Malaysia My Second Home) o permiso de empleo o empresa.",
+   "days": "182 días al año para ser residente fiscal.",
+   "fine": "Las rentas del extranjero recibidas por personas residentes están exentas hasta el 31 de diciembre de 2036. Renta local hasta 30%. Buen coste de vida y conexiones en Asia.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "Malaysia extends foreign income exemption (Bloomberg Tax)",
+     "u": "https://news.bloombergtax.com/daily-tax-report-international/malaysia-gazettes-order-extending-income-tax-exemption-on-foreign-income"
+    }
+   ],
+   "name": "Malaysia"
+  },
+  {
+   "id": "cy",
+   "slug": "cyprus",
+   "n": "Chipre",
+   "en": "Cyprus",
+   "sub": "Limasol · Nicosia",
+   "z": "eu",
+   "pr": "0% div.",
+   "cr": "15%",
+   "p": 7,
+   "c": 6,
+   "cost": 6,
+   "ease": 8,
+   "life": 8,
+   "md": 60,
+   "list": false,
+   "cheap": false,
+   "eu": true,
+   "tags": [
+    "UE",
+    "Non-dom 17 años"
+   ],
+   "how": "Ciudadano UE: registro de residencia sencillo. Regla de los 60 días con vivienda y actividad en Chipre.",
+   "days": "60 días al año con vivienda y actividad en Chipre, o 183.",
+   "fine": "Non-dom: dividendos e intereses al 0% durante 17 años, ampliable dos veces 5 años pagando €250.000 por ampliación. Sí se paga la aportación sanitaria del 2,65% con tope. Sociedad al 15% desde 2026.",
+   "calc": {
+    "k": "cap",
+    "r": 0.0265,
+    "cap": 180000
+   },
+   "sources": [
+    {
+     "t": "Cyprus taxes for expats, 2026 reform (TaxesForExpats)",
+     "u": "https://www.taxesforexpats.com/country-guides/cy/taxes-in-cyprus.html"
+    }
+   ],
+   "name": "Cyprus"
+  },
+  {
+   "id": "uy",
+   "slug": "uruguay",
+   "n": "Uruguay",
+   "en": "Uruguay",
+   "sub": "Montevideo · Punta del Este",
+   "z": "am",
+   "pr": "0% fuera*",
+   "cr": "25%",
+   "p": 7,
+   "c": 4,
+   "cost": 6,
+   "ease": 7,
+   "life": 7,
+   "md": 60,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Vacaciones fiscales 11 años"
+   ],
+   "how": "Residencia legal y fiscal por días o por inversión en inmuebles o empresa.",
+   "days": "183 días, o 60 días con inversión cualificada.",
+   "fine": "Rentas del extranjero al 0% unos 11 años; después dividendos e intereses de fuera al 12%. Sociedad local al 25%.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Uruguay"
+  },
+  {
+   "id": "cr",
+   "slug": "costa-rica",
+   "n": "Costa Rica",
+   "en": "Costa Rica",
+   "sub": "San José · Guanacaste",
+   "z": "am",
+   "pr": "0% fuera",
+   "cr": "30%",
+   "p": 8,
+   "c": 4,
+   "cost": 6,
+   "ease": 7,
+   "life": 8,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Territorial"
+   ],
+   "how": "Residencia como rentista, pensionado o inversor.",
+   "days": "183 días al año.",
+   "fine": "Las rentas de fuera quedan fuera de la base imponible. La sociedad local tributa al 30%. Naturaleza y estabilidad, pero más lejos y más caro de lo que parece.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Costa Rica"
+  },
+  {
+   "id": "bh",
+   "slug": "bahrain",
+   "n": "Baréin",
+   "en": "Bahrain",
+   "sub": "Manama",
+   "z": "as",
+   "pr": "0%",
+   "cr": "0%",
+   "p": 10,
+   "c": 9,
+   "cost": 5,
+   "ease": 7,
+   "life": 6,
+   "md": 183,
+   "list": true,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "0% renta",
+    "Golfo"
+   ],
+   "how": "Permiso de residencia por empresa, empleo, inversión inmobiliaria o Golden Visa.",
+   "days": "Vivir allí de forma efectiva; para el certificado fiscal, 183 días.",
+   "fine": "Sin impuesto sobre la renta personal ni de sociedades, salvo petróleo y grupos multinacionales grandes (impuesto mínimo del 15%). Más pequeño y barato que Dubái.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [],
+   "name": "Bahrain"
+  },
+  {
+   "id": "om",
+   "slug": "oman",
+   "n": "Omán",
+   "en": "Oman",
+   "sub": "Mascate",
+   "z": "as",
+   "pr": "0% (5% desde 2028)",
+   "cr": "15%",
+   "p": 8,
+   "c": 5,
+   "cost": 6,
+   "ease": 6,
+   "life": 6,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Cambia en 2028"
+   ],
+   "how": "Visado de residencia por empresa, empleo o inversión.",
+   "days": "183 días al año.",
+   "fine": "Hoy sin impuesto sobre la renta personal. Desde enero de 2028, 5% sobre ingresos anuales de más de 42.000 riales (unos €100.000). Sociedad al 15%.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "Oman to impose 5% income tax on high earners from 2028 (Khaleej Times)",
+     "u": "https://www.khaleejtimes.com/world/gulf/oman-income-tax-high-earners-2028"
+    }
+   ],
+   "name": "Oman"
+  },
+  {
+   "id": "qa",
+   "slug": "qatar",
+   "n": "Catar",
+   "en": "Qatar",
+   "sub": "Doha",
+   "z": "as",
+   "pr": "0%",
+   "cr": "10%",
+   "p": 10,
+   "c": 6,
+   "cost": 3,
+   "ease": 5,
+   "life": 7,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "0% renta"
+   ],
+   "how": "Permiso de residencia por empleo, empresa o inversión inmobiliaria.",
+   "days": "183 días al año.",
+   "fine": "Sin impuesto sobre la renta personal. Sociedades al 10% sobre la parte extranjera. Muy caro y orientado a quien trabaja allí.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [],
+   "name": "Qatar"
+  },
+  {
+   "id": "pt",
+   "slug": "portugal",
+   "n": "Portugal",
+   "en": "Portugal",
+   "sub": "Lisboa · Oporto",
+   "z": "eu",
+   "pr": "20% / 0%",
+   "cr": "20%",
+   "p": 6,
+   "c": 4,
+   "cost": 6,
+   "ease": 7,
+   "life": 9,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": true,
+   "tags": [
+    "UE",
+    "IFICI 10 años"
+   ],
+   "how": "Ciudadano UE: certificado de registro. Régimen IFICI para profesiones cualificadas.",
+   "days": "183 días o vivienda habitual en Portugal.",
+   "fine": "IFICI: 20% sobre rentas de trabajo cualificado y la mayoría de rentas de fuera exentas durante 10 años. Requisitos estrictos de actividad.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [],
+   "name": "Portugal"
+  },
+  {
+   "id": "hu",
+   "slug": "hungary",
+   "n": "Hungría",
+   "en": "Hungary",
+   "sub": "Budapest",
+   "z": "eu",
+   "pr": "15%",
+   "cr": "9%",
+   "p": 7,
+   "c": 9,
+   "cost": 8,
+   "ease": 7,
+   "life": 7,
+   "md": 183,
+   "list": false,
+   "cheap": true,
+   "eu": true,
+   "tags": [
+    "UE",
+    "Sociedad 9%"
+   ],
+   "how": "Ciudadano UE: registro de residencia. Fuera de la UE, permiso por empresa, empleo o el programa de residencia por inversión.",
+   "days": "183 días o vivienda permanente en Hungría.",
+   "fine": "IRPF plano del 15% y sociedad al 9%, la más baja de la UE. Los dividendos pagan 15% más una cotización social con tope.",
+   "calc": {
+    "k": "rate",
+    "r": 0.15
+   },
+   "sources": [],
+   "name": "Hungary"
+  },
+  {
+   "id": "mt",
+   "slug": "malta",
+   "n": "Malta",
+   "en": "Malta",
+   "sub": "La Valeta",
+   "z": "eu",
+   "pr": "15% remesa",
+   "cr": "5–35%",
+   "p": 6,
+   "c": 6,
+   "cost": 5,
+   "ease": 5,
+   "life": 7,
+   "md": 0,
+   "list": false,
+   "cheap": false,
+   "eu": true,
+   "tags": [
+    "UE",
+    "Por remesa"
+   ],
+   "how": "Global Residence Programme con vivienda en propiedad o alquiler mínimo.",
+   "days": "No pasar más de 183 días en otro país.",
+   "fine": "Solo tributa lo que traes a Malta, al 15%, con un mínimo de €15.000 al año. Sociedad al 35% con devoluciones que lo dejan cerca del 5%.",
+   "calc": {
+    "k": "fixed",
+    "v": 15000
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Malta"
+  },
+  {
+   "id": "th",
+   "slug": "thailand",
+   "n": "Tailandia",
+   "en": "Thailand",
+   "sub": "Bangkok · Phuket",
+   "z": "as",
+   "pr": "Por remesa",
+   "cr": "20%",
+   "p": 6,
+   "c": 4,
+   "cost": 9,
+   "ease": 6,
+   "life": 8,
+   "md": 180,
+   "list": false,
+   "cheap": true,
+   "eu": false,
+   "tags": [
+    "Por remesa"
+   ],
+   "how": "Visado de larga estancia (LTR, Privilege) o permiso de trabajo.",
+   "days": "180 días al año para ser residente fiscal.",
+   "fine": "Las rentas de fuera tributan si las traes a Tailandia, al tipo progresivo (hasta 35%). Lo ganado antes de 2024 queda fuera. Se habla de una exención para lo traído el mismo año o el siguiente, pero no está en vigor.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "Thailand foreign income remittance tax in 2026 (Thai Law Online)",
+     "u": "https://www.thailawonline.com/?p=3127"
+    }
+   ],
+   "name": "Thailand"
+  },
+  {
+   "id": "me",
+   "slug": "montenegro",
+   "n": "Montenegro",
+   "en": "Montenegro",
+   "sub": "Podgorica · Budva",
+   "z": "eu",
+   "pr": "9–15%",
+   "cr": "9–15%",
+   "p": 7,
+   "c": 8,
+   "cost": 8,
+   "ease": 7,
+   "life": 7,
+   "md": 183,
+   "list": false,
+   "cheap": true,
+   "eu": false,
+   "tags": [
+    "Candidato UE",
+    "Costa adriática"
+   ],
+   "how": "Permiso de residencia temporal por empresa propia o compra de vivienda.",
+   "days": "183 días al año.",
+   "fine": "IRPF del 9% y 15% en tramo alto; sociedades del 9% al 15% según beneficio. Dividendos al 15%. Usa el euro.",
+   "calc": {
+    "k": "rate",
+    "r": 0.15
+   },
+   "sources": [],
+   "name": "Montenegro"
+  },
+  {
+   "id": "mu",
+   "slug": "mauritius",
+   "n": "Mauricio",
+   "en": "Mauritius",
+   "sub": "Port Louis",
+   "z": "as",
+   "pr": "Por remesa",
+   "cr": "15%",
+   "p": 7,
+   "c": 6,
+   "cost": 5,
+   "ease": 6,
+   "life": 8,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Por remesa",
+    "Isla"
+   ],
+   "how": "Permiso de residencia por compra de vivienda (desde unos USD 375.000) o permiso de ocupación.",
+   "days": "183 días en el año, o 270 en tres años.",
+   "fine": "Las rentas de fuera tributan solo si las traes a Mauricio. IRPF hasta 20%. Sociedad al 15%, con regímenes reducidos para algunas actividades.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Mauritius"
+  },
+  {
+   "id": "gr",
+   "slug": "greece",
+   "n": "Grecia",
+   "en": "Greece",
+   "sub": "Atenas · islas",
+   "z": "eu",
+   "pr": "€100k fijos",
+   "cr": "22%",
+   "p": 5,
+   "c": 3,
+   "cost": 2,
+   "ease": 6,
+   "life": 9,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": true,
+   "tags": [
+    "UE",
+    "Cuota fija"
+   ],
+   "how": "Régimen de cuota fija con inversión de €500.000 en Grecia.",
+   "days": "Residencia fiscal en Grecia; no haberlo sido 7 de los últimos 8 años.",
+   "fine": "Pagas €100.000 al año por todas tus rentas de fuera, durante 15 años. Compensa con rentas muy altas.",
+   "calc": {
+    "k": "fixed",
+    "v": 100000
+   },
+   "sources": [],
+   "name": "Greece"
+  },
+  {
+   "id": "it",
+   "slug": "italy",
+   "n": "Italia",
+   "en": "Italy",
+   "sub": "Milán · Roma",
+   "z": "eu",
+   "pr": "€300k fijos",
+   "cr": "24%",
+   "p": 5,
+   "c": 3,
+   "cost": 1,
+   "ease": 6,
+   "life": 10,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": true,
+   "tags": [
+    "UE",
+    "Cuota fija"
+   ],
+   "how": "Opción por el régimen de nuevos residentes al trasladarte.",
+   "days": "Residencia fiscal en Italia; no haberlo sido 9 de los últimos 10 años.",
+   "fine": "Desde 2026, €300.000 al año por las rentas de fuera (€50.000 por familiar). Solo compensa con rentas millonarias.",
+   "calc": {
+    "k": "fixed",
+    "v": 300000
+   },
+   "sources": [
+    {
+     "t": "Italy: increase to flat tax for new residents (Baker McKenzie)",
+     "u": "https://www.bakermckenzie.com/en/insight/publications/alerts/2025/10/italy-increase-to-flat-tax-for-new-residents"
+    }
+   ],
+   "name": "Italy"
+  },
+  {
+   "id": "sg",
+   "slug": "singapore",
+   "n": "Singapur",
+   "en": "Singapore",
+   "sub": "Ciudad-Estado",
+   "z": "as",
+   "pr": "0% fuera",
+   "cr": "17%",
+   "p": 6,
+   "c": 6,
+   "cost": 1,
+   "ease": 3,
+   "life": 9,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "Territorial",
+    "Banca top"
+   ],
+   "how": "EntrePass, empleo o Global Investor Programme (inversión de S$10 M o más).",
+   "days": "183 días.",
+   "fine": "Las rentas de fuera recibidas por personas no tributan. Renta local hasta 24%. Uno de los sitios más caros del mundo.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [
+    {
+     "t": "29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily)",
+     "u": "https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/"
+    }
+   ],
+   "name": "Singapore"
+  },
+  {
+   "id": "mc",
+   "slug": "monaco",
+   "n": "Mónaco",
+   "en": "Monaco",
+   "sub": "Montecarlo",
+   "z": "eu",
+   "pr": "0%",
+   "cr": "0–25%",
+   "p": 10,
+   "c": 3,
+   "cost": 1,
+   "ease": 4,
+   "life": 10,
+   "md": 183,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "0% renta",
+    "Junto a Francia"
+   ],
+   "how": "Carta de residencia con vivienda en Mónaco y depósito bancario elevado.",
+   "days": "Vivir allí de forma efectiva, en la práctica 183 días.",
+   "fine": "Sin impuesto sobre la renta, salvo para franceses. Sociedad al 25% si más del 25% de la facturación sale de Mónaco. Vivienda carísima.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [],
+   "name": "Monaco"
+  },
+  {
+   "id": "bs",
+   "slug": "bahamas",
+   "n": "Bahamas",
+   "en": "Bahamas",
+   "sub": "Nasáu",
+   "z": "am",
+   "pr": "0%",
+   "cr": "0%",
+   "p": 10,
+   "c": 10,
+   "cost": 2,
+   "ease": 5,
+   "life": 7,
+   "md": 0,
+   "list": false,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "0% todo"
+   ],
+   "how": "Residencia permanente por inversión inmobiliaria de unos USD 750.000 o más.",
+   "days": "Sin mínimo estricto.",
+   "fine": "Sin impuestos directos. Figura en la lista española de paraísos: si eres español, Hacienda te sigue 5 años.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [],
+   "name": "Bahamas"
+  },
+  {
+   "id": "ky",
+   "slug": "cayman-islands",
+   "n": "Islas Caimán",
+   "en": "Cayman Islands",
+   "sub": "Gran Caimán",
+   "z": "am",
+   "pr": "0%",
+   "cr": "0%",
+   "p": 10,
+   "c": 10,
+   "cost": 1,
+   "ease": 4,
+   "life": 7,
+   "md": 0,
+   "list": true,
+   "cheap": false,
+   "eu": false,
+   "tags": [
+    "0% todo"
+   ],
+   "how": "Residencia por independencia económica o inversión de varios millones.",
+   "days": "Sin mínimo estricto.",
+   "fine": "Sin impuestos directos. Figura en la lista española de paraísos: la regla de los 5 años aplica a los españoles.",
+   "calc": {
+    "k": "zero"
+   },
+   "sources": [],
+   "name": "Cayman Islands"
+  }
+ ]
+}
