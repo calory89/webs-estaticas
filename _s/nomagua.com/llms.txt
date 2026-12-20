@@ -1,0 +1,15 @@
+# NOMAGUA
+
+## On the home page
+
+- NOMAGUA
+- Nothing Found
+
+## Pages
+
+- [Home](https://www.nomagua.com/)
+
+## More
+
+- Sitemap: https://www.nomagua.com/sitemap.xml
+- Website: https://www.nomagua.com/
