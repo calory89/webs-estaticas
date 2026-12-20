@@ -1,0 +1,322 @@
+# Without Taxes: full data
+
+Reviewed 2026-11-01. Source: https://withouttaxes.com. License CC BY 4.0. Indicative information, not tax or legal advice; check your case with a tax adviser.
+
+## How the overall score works
+Each country gets 0 to 10 on five criteria: personal income tax (30%), company tax (30%), cost of residency (13%), ease (14%), life and connections (13%). Countries on the Spanish tax-haven blacklist lose 15 points for Spanish nationals.
+
+## 1. Georgia
+URL: https://withouttaxes.com/country/georgia/
+Main cities: Tbilisi · Batumi
+Personal income tax: 0% abroad
+Company tax: 1% / 15%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Residence permit through a company, investment or work. Banking and company setup in a few days.
+Days you must stay: 183 days a year, or high-net-worth status that requires no days.
+Small print: Small business status: 1% on turnover up to GEL 500,000. Otherwise companies pay 15% only when distributing profit. Local salaries are taxed at 20%.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 2. United Arab Emirates
+URL: https://withouttaxes.com/country/united-arab-emirates/
+Main cities: Dubai · Abu Dhabi
+Personal income tax: 0%
+Company tax: 0–9%
+Minimum days of stay: 90
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Two- or ten-year residence visa linked to your company, a job or a property investment.
+Days you must stay: No minimum for the visa. For the tax residency certificate, 183 days, or 90 with a home and business there.
+Small print: Company tax 0% up to AED 375,000 profit and 9% above. In free zones, 0% on qualifying income. The small business relief (turnover up to AED 3M) has been extended to 2029. High cost of living.
+Sources: UAE Corporate Tax 2026 (Mazeed) (https://mazeed.com/blog/uae-corporate-tax/)
+
+## 3. Paraguay
+URL: https://withouttaxes.com/country/paraguay/
+Main cities: Asunción
+Personal income tax: 0% abroad
+Company tax: 10%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Temporary then permanent residency, or via SUACE by setting up a company with low capital.
+Days you must stay: No strict minimum to keep residency; for the tax certificate you should live there most of the year.
+Small print: Only income earned in Paraguay is taxed, at 10%. Few tax treaties and far from Europe.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 4. Bulgaria
+URL: https://withouttaxes.com/country/bulgaria/
+Main cities: Sofia · Varna
+Personal income tax: 10%
+Company tax: 10%
+Minimum days of stay: 183
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: EU citizens: residence registration with the migration police. Non-EU: permit through a company, job or investment.
+Days you must stay: 183 days a year or centre of interests in Bulgaria.
+Small print: Flat 10% income tax and 10% company tax. Dividends at 5%. The lowest rates in the EU, with tax treaties and free movement.
+Sources: Deloitte Tax Highlights Bulgaria 2026 (https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-bulgariahighlights-2026.pdf)
+
+## 5. Bahamas
+URL: https://withouttaxes.com/country/bahamas/
+Main cities: Nassau
+Personal income tax: 0%
+Company tax: 0%
+Minimum days of stay: no minimum
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Permanent residency through a property investment of about USD 750,000 or more.
+Days you must stay: No strict minimum.
+Small print: No direct taxes. It is not on the Spanish blacklist (list updated in June 2026).
+
+## 6. Panama
+URL: https://withouttaxes.com/country/panama/
+Main cities: Panama City
+Personal income tax: 0% abroad
+Company tax: 0% abroad
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Friendly Nations visa (Spain, UK, US and many others included) or qualified investor visa with immediate permanent residency.
+Days you must stay: No minimum to keep residency; for the tax certificate, 183 days or a permanent home.
+Small print: Income earned abroad is not taxed, for people or companies. Opening a bank account as a foreigner is slow.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 7. Hungary
+URL: https://withouttaxes.com/country/hungary/
+Main cities: Budapest
+Personal income tax: 15%
+Company tax: 9%
+Minimum days of stay: 183
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: EU citizens: residence registration. Non-EU: permit through a company, job or the investment residency programme.
+Days you must stay: 183 days or a permanent home in Hungary.
+Small print: Flat 15% income tax and 9% company tax, the lowest in the EU. Dividends pay 15% plus a capped social contribution.
+
+## 8. Montenegro
+URL: https://withouttaxes.com/country/montenegro/
+Main cities: Podgorica · Budva
+Personal income tax: 9–15%
+Company tax: 9–15%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Temporary residence permit through your own company or a property purchase.
+Days you must stay: 183 days a year.
+Small print: Income tax 9%, 15% on the top band; companies 9% to 15% depending on profit. Dividends at 15%. Uses the euro.
+
+## 9. Cyprus
+URL: https://withouttaxes.com/country/cyprus/
+Main cities: Limassol · Nicosia
+Personal income tax: 0% div.
+Company tax: 15%
+Minimum days of stay: 60
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: EU citizens: simple residence registration. 60-day rule with a home and activity in Cyprus.
+Days you must stay: 60 days a year with a home and activity in Cyprus, or 183.
+Small print: Non-dom: 0% on dividends and interest for 17 years, extendable twice by 5 years for €250,000 per extension. The 2.65% health contribution, capped, still applies. Company tax 15% from 2026.
+Sources: Cyprus taxes for expats, 2026 reform (TaxesForExpats) (https://www.taxesforexpats.com/country-guides/cy/taxes-in-cyprus.html)
+
+## 10. Qatar
+URL: https://withouttaxes.com/country/qatar/
+Main cities: Doha
+Personal income tax: 0%
+Company tax: 10%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Residence permit through a job, company or property investment.
+Days you must stay: 183 days a year.
+Small print: No personal income tax. Companies pay 10% on the foreign-owned share. Very expensive and geared to people who work there.
+
+## 11. Andorra
+URL: https://withouttaxes.com/country/andorra/
+Main cities: Pyrenees
+Personal income tax: 10%
+Company tax: 10%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Active residency (start a company or work) or passive residency (investment of about €600,000).
+Days you must stay: Active: more than 183 days. Passive: at least 90 days.
+Small print: Income tax 0% up to €24,000 and 10% at most. Savings income at 10% after €3,000 exempt. Expensive housing and a mandatory deposit.
+
+## 12. Bahrain
+URL: https://withouttaxes.com/country/bahrain/
+Main cities: Manama
+Personal income tax: 0%
+Company tax: 0%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: yes
+How to get residency: Residence permit through a company, job, property investment or Golden Visa.
+Days you must stay: Live there genuinely; for the tax certificate, 183 days.
+Small print: No personal or corporate income tax, except oil and large multinational groups (15% minimum tax). Smaller and cheaper than Dubai. It is on the Spanish blacklist: the five-year rule applies to Spaniards.
+
+## 13. Malaysia
+URL: https://withouttaxes.com/country/malaysia/
+Main cities: Kuala Lumpur · Penang
+Personal income tax: 0% abroad
+Company tax: 24%
+Minimum days of stay: 182
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: MM2H visa (Malaysia My Second Home) or an employment or business permit.
+Days you must stay: 182 days a year to be tax resident.
+Small print: Foreign income received by resident individuals is exempt until 31 December 2036. Local income up to 30%. Good cost of living and connections across Asia.
+Sources: Malaysia extends foreign income exemption (Bloomberg Tax) (https://news.bloombergtax.com/daily-tax-report-international/malaysia-gazettes-order-extending-income-tax-exemption-on-foreign-income)
+
+## 14. Costa Rica
+URL: https://withouttaxes.com/country/costa-rica/
+Main cities: San José · Guanacaste
+Personal income tax: 0% abroad
+Company tax: 30%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Residency as a rentista, pensioner or investor.
+Days you must stay: 183 days a year.
+Small print: Foreign income stays outside the tax base. Local companies pay 30%. Nature and stability, but further and pricier than it looks.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 15. Mauritius
+URL: https://withouttaxes.com/country/mauritius/
+Main cities: Port Louis
+Personal income tax: On remittance
+Company tax: 15%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Residence permit through a property purchase (from about USD 375,000) or an occupation permit.
+Days you must stay: 183 days in the year, or 270 over three years.
+Small print: Foreign income is taxed only if brought into Mauritius. Income tax up to 20%. Company tax 15%, with reduced regimes for some activities.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 16. Oman
+URL: https://withouttaxes.com/country/oman/
+Main cities: Muscat
+Personal income tax: 0% (5% from 2028)
+Company tax: 15%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Residence visa through a company, job or investment.
+Days you must stay: 183 days a year.
+Small print: No personal income tax today. From January 2028, 5% on annual income above OMR 42,000 (about €100,000). Company tax 15%.
+Sources: Oman to impose 5% income tax on high earners from 2028 (Khaleej Times) (https://www.khaleejtimes.com/world/gulf/oman-income-tax-high-earners-2028)
+
+## 17. Cayman Islands
+URL: https://withouttaxes.com/country/cayman-islands/
+Main cities: Grand Cayman
+Personal income tax: 0%
+Company tax: 0%
+Minimum days of stay: no minimum
+In the EU: no
+On the Spanish blacklist: yes
+How to get residency: Residency by financial independence or an investment of several million.
+Days you must stay: No strict minimum.
+Small print: No direct taxes. It is on the Spanish blacklist: the five-year rule applies to Spaniards.
+
+## 18. Uruguay
+URL: https://withouttaxes.com/country/uruguay/
+Main cities: Montevideo · Punta del Este
+Personal income tax: 0% abroad*
+Company tax: 25%
+Minimum days of stay: 60
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Legal and tax residency through days or an investment in property or a business.
+Days you must stay: 183 days, or 60 days with a qualifying investment.
+Small print: Foreign income at 0% for about 11 years; after that, foreign dividends and interest at 12%. Local companies at 25%.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 19. Thailand
+URL: https://withouttaxes.com/country/thailand/
+Main cities: Bangkok · Phuket
+Personal income tax: On remittance
+Company tax: 20%
+Minimum days of stay: 180
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Long-term visa (LTR, Privilege) or work permit.
+Days you must stay: 180 days a year to be tax resident.
+Small print: Foreign income is taxed if you bring it into Thailand, at progressive rates up to 35%. Income earned before 2024 is excluded. An exemption for money brought in the same or next year has been discussed but is not in force.
+Sources: Thailand foreign income remittance tax in 2026 (Thai Law Online) (https://www.thailawonline.com/?p=3127)
+
+## 20. Portugal
+URL: https://withouttaxes.com/country/portugal/
+Main cities: Lisbon · Porto
+Personal income tax: 20% / 0%
+Company tax: 20%
+Minimum days of stay: 183
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: EU citizens: registration certificate. IFICI regime for qualified professions.
+Days you must stay: 183 days or a habitual home in Portugal.
+Small print: IFICI: 20% on qualified employment income and most foreign income exempt for 10 years. Strict activity requirements.
+
+## 21. Malta
+URL: https://withouttaxes.com/country/malta/
+Main cities: Valletta
+Personal income tax: 15% remitted
+Company tax: 5–35%
+Minimum days of stay: no minimum
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: Global Residence Programme with a home bought or rented above a minimum.
+Days you must stay: Do not spend more than 183 days in any other country.
+Small print: Only income brought into Malta is taxed, at 15%, with a €15,000 yearly minimum. Company tax 35% with refunds that bring it close to 5%.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 22. Monaco
+URL: https://withouttaxes.com/country/monaco/
+Main cities: Monte Carlo
+Personal income tax: 0%
+Company tax: 0–25%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: Residence card with a home in Monaco and a large bank deposit.
+Days you must stay: Live there genuinely, in practice 183 days.
+Small print: No income tax, except for French nationals. Company tax 25% if more than 25% of turnover comes from outside Monaco. Extremely expensive housing.
+
+## 23. Singapore
+URL: https://withouttaxes.com/country/singapore/
+Main cities: City-state
+Personal income tax: 0% abroad
+Company tax: 17%
+Minimum days of stay: 183
+In the EU: no
+On the Spanish blacklist: no
+How to get residency: EntrePass, employment or Global Investor Programme (investment of SGD 10M or more).
+Days you must stay: 183 days.
+Small print: Foreign income received by individuals is not taxed. Local income up to 24%. One of the most expensive places in the world.
+Sources: 29 Countries That Don't Tax Foreign Income in 2026 (IMI Daily) (https://www.imidaily.com/analysis/29-countries-that-dont-tax-foreign-income-in-2026/)
+
+## 24. Greece
+URL: https://withouttaxes.com/country/greece/
+Main cities: Athens · islands
+Personal income tax: €100k flat
+Company tax: 22%
+Minimum days of stay: 183
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: Lump-sum regime with a €500,000 investment in Greece.
+Days you must stay: Tax residency in Greece; not resident there in 7 of the last 8 years.
+Small print: You pay €100,000 a year on all your foreign income, for 15 years. Pays off with very high incomes.
+
+## 25. Italy
+URL: https://withouttaxes.com/country/italy/
+Main cities: Milan · Rome
+Personal income tax: €300k flat
+Company tax: 24%
+Minimum days of stay: 183
+In the EU: yes
+On the Spanish blacklist: no
+How to get residency: Opt into the new residents regime when you move.
+Days you must stay: Tax residency in Italy; not resident there in 9 of the last 10 years.
+Small print: From 2026, €300,000 a year on foreign income (€50,000 per family member). Only pays off with income in the millions.
+Sources: Italy: increase to flat tax for new residents (Baker McKenzie) (https://www.bakermckenzie.com/en/insight/publications/alerts/2025/10/italy-increase-to-flat-tax-for-new-residents)
+
