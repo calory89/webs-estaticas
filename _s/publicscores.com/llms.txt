@@ -1,0 +1,24 @@
+# fanly-truth-feed
+
+> Lovable Generated Project
+
+## Pages
+
+- [Home](https://publicscores.com/)
+- [Companies](https://publicscores.com/companies)
+- [For business](https://publicscores.com/for-business)
+- [Me](https://publicscores.com/me)
+- [Search](https://publicscores.com/search)
+- [Notifications](https://publicscores.com/notifications)
+- [Contact](https://publicscores.com/contact)
+- [Add review](https://publicscores.com/add-review)
+- [Email verified](https://publicscores.com/email-verified)
+- [Companies / add](https://publicscores.com/companies/add)
+- [Company importer](https://publicscores.com/company-importer)
+- [Database optimizer](https://publicscores.com/database-optimizer)
+- [Pricing](https://publicscores.com/pricing)
+
+## More
+
+- Sitemap: https://publicscores.com/sitemap.xml
+- Website: https://publicscores.com/

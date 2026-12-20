@@ -1,0 +1,14 @@
+# Landbanky
+
+> Find land for sale in Bali, Lombok, Sumba and other emerging destinations, with the title deed checked. Coming soon.
+
+Landbanky · Land search with title check
+
+## Pages
+
+- [Home](https://landbanky.com/)
+
+## More
+
+- Sitemap: https://landbanky.com/sitemap.xml
+- Website: https://landbanky.com/

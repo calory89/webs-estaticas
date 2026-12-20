@@ -1,0 +1,15 @@
+# Voyanoble
+
+> The World
+
+## Pages
+
+- [Home](https://voyanoble.com/)
+- [Cookie policy](https://voyanoble.com/cookie-policy)
+- [Privacy policy](https://voyanoble.com/privacy-policy)
+- [Terms conditions](https://voyanoble.com/terms-conditions)
+
+## More
+
+- Sitemap: https://voyanoble.com/sitemap.xml
+- Website: https://voyanoble.com/

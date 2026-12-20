@@ -1,0 +1,13 @@
+# kamping-club-founding-founders
+
+> Lovable Generated Project
+
+## Pages
+
+- [Home](https://founderspassport.com/)
+- [Fitness](https://founderspassport.com/fitness)
+
+## More
+
+- Sitemap: https://founderspassport.com/sitemap.xml
+- Website: https://founderspassport.com/

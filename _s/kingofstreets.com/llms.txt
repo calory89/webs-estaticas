@@ -1,0 +1,15 @@
+# King of Streets
+
+> Corre por las calles reales de tu ciudad. Bate el tiempo y la calle lleva tu nombre… hasta que alguien te la quite. Gratis, en el navegador.
+
+King of Streets — Cada calle tiene un rey 👑
+
+## Pages
+
+- [Home](https://kingofstreets.com/)
+- [Game](https://kingofstreets.com/game/)
+
+## More
+
+- Sitemap: https://kingofstreets.com/sitemap.xml
+- Website: https://kingofstreets.com/

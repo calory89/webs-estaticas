@@ -1,0 +1,12 @@
+# gayrail-adventure-collective
+
+> Lovable Generated Project
+
+## Pages
+
+- [Home](https://gayrail.com/)
+
+## More
+
+- Sitemap: https://gayrail.com/sitemap.xml
+- Website: https://gayrail.com/

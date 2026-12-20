@@ -1,0 +1,12 @@
+# ericeira-real-estate-launch
+
+> Lovable Generated Project
+
+## Pages
+
+- [Home](https://sevenfounders.com/)
+
+## More
+
+- Sitemap: https://sevenfounders.com/sitemap.xml
+- Website: https://sevenfounders.com/

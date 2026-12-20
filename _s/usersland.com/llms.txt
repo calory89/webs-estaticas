@@ -1,0 +1,17 @@
+# UsersLand
+
+> UsersLand is the first platform where users discover new startups and become founding fans with exclusive access, rewards, and early investment opportunities.
+
+UsersLand - Don't just follow the future. Help build it.
+
+## Pages
+
+- [Home](https://usersland.com/)
+- [Startup / 2](https://usersland.com/startup/2/)
+- [Startup / 4](https://usersland.com/startup/4/)
+- [Startup / 1](https://usersland.com/startup/1/)
+
+## More
+
+- Sitemap: https://usersland.com/sitemap.xml
+- Website: https://usersland.com/

@@ -1,0 +1,12 @@
+# ericeira-real-estate-launch
+
+> Lovable Generated Project
+
+## Pages
+
+- [Home](https://yogaecocity.com/)
+
+## More
+
+- Sitemap: https://yogaecocity.com/sitemap.xml
+- Website: https://yogaecocity.com/

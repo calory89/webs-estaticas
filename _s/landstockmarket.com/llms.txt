@@ -1,0 +1,22 @@
+# Land Stock Market™
+
+> The global marketplace for land price discovery and investment. Discover undervalued land worldwide, compare prices per m², and invest from $5/m² with full legal protection.
+
+Land Stock Market™ - Global Land Investment Platform
+
+## Pages
+
+- [Home](https://landstockmarket.com/)
+- [Opportunities](https://landstockmarket.com/opportunities)
+- [Investment guide](https://landstockmarket.com/investment-guide)
+- [Risk disclosure](https://landstockmarket.com/risk-disclosure)
+- [Contact](https://landstockmarket.com/contact)
+- [Stock market](https://landstockmarket.com/stock-market)
+- [How it works](https://landstockmarket.com/how-it-works)
+- [Faq](https://landstockmarket.com/faq)
+- [Market ranking](https://landstockmarket.com/market-ranking)
+
+## More
+
+- Sitemap: https://landstockmarket.com/sitemap.xml
+- Website: https://landstockmarket.com/

@@ -1,0 +1,21 @@
+# AI Beach City
+
+> The world
+
+AI Beach City — Where AI builders ship and chill
+
+## On the home page
+
+- The world's largest AI community — where builders ship and chill.
+- Latest threads
+- Sign in — coming May 2026
+- ${tools.join(" vs ")} — which one wins in 2026?
+
+## Pages
+
+- [Home](https://aibeachcity.com/)
+
+## More
+
+- Sitemap: https://aibeachcity.com/sitemap.xml
+- Website: https://aibeachcity.com/

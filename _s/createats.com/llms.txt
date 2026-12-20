@@ -1,0 +1,20 @@
+# Createats
+
+Createats - Dine with Minds
+
+## Pages
+
+- [Home](https://createats.com/)
+- [How it works](https://createats.com/how-it-works)
+- [Membership](https://createats.com/membership)
+- [Premium](https://createats.com/premium)
+- [Ambassadors](https://createats.com/ambassadors)
+- [Gift cards](https://createats.com/gift-cards)
+- [Contact](https://createats.com/contact)
+- [Terms](https://createats.com/terms)
+- [Privacy](https://createats.com/privacy)
+
+## More
+
+- Sitemap: https://createats.com/sitemap.xml
+- Website: https://createats.com/

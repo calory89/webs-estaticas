@@ -1,0 +1,16 @@
+# The Startup Island
+
+## Pages
+
+- [Home](https://thestartupisland.com/)
+- [Privacy.html](https://thestartupisland.com/privacy.html)
+- [Terms.html](https://thestartupisland.com/terms.html)
+- [Cookies.html](https://thestartupisland.com/cookies.html)
+- [Category / sin categoria](https://thestartupisland.com/category/sin-categoria/)
+- [Construction updates](https://thestartupisland.com/construction-updates/)
+- [How it works](https://thestartupisland.com/how-it-works/)
+
+## More
+
+- Sitemap: https://thestartupisland.com/sitemap.xml
+- Website: https://thestartupisland.com/
