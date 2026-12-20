@@ -3,6 +3,221 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'bmkg-heavy-rain-alert-four-sumba-regencies-20-21-december-2026',
+ 'slugs': {'es': 'bmkg-alerta-lluvias-fuertes-cuatro-regencias-sumba-20-21-diciembre-2026',
+           'id': 'bmkg-siaga-hujan-lebat-empat-kabupaten-sumba-20-21-desember-2026'},
+ 'date': '2026-12-21',
+ 'time': '06:00',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Sumba weather alert',
+                     'Sumba heavy rain December 2026',
+                     'BMKG Sumba warning',
+                     'Waikabubak flood',
+                     'Sumba Christmas weather'],
+              'es': ['alerta de lluvias Sumba',
+                     'tiempo en Sumba Navidad 2026',
+                     'BMKG aviso Sumba',
+                     'inundación Waikabubak',
+                     'lluvias fuertes Sumba diciembre'],
+              'id': ['siaga hujan lebat Sumba',
+                     'cuaca Sumba Natal 2026',
+                     'peringatan BMKG Sumba',
+                     'banjir Waikabubak',
+                     'hujan lebat Sumba Desember 2026']},
+ 'en': {'title': 'All four Sumba regencies on heavy-rain alert until 21 December',
+        'dek': 'BMKG put East, Central, West and Southwest Sumba on alert for 20 and 21 December, a day after rain '
+               'flooded a main street in Waikabubak.',
+        'answer': "BMKG's El Tari station in Kupang put all four Sumba regencies on alert (siaga) for heavy rain on "
+                  'Sunday 20 and Monday 21 December 2026, according to ANTARA Kupang. It warned of lightning, brief '
+                  'strong winds, hydrometeorological hazards and power disruptions. On Saturday 19 December heavy rain '
+                  'had already flooded Jalan Jenderal Sudirman in Waikabubak, West Sumba, RRI reported.',
+        'keys': ['ANTARA Kupang, 20 December: East, Central, West and Southwest Sumba are on alert for heavy rain on '
+                 'both 20 and 21 December.',
+                 'Forecaster Vitro Nurvandyanto of BMKG El Tari Kupang warned of lightning, brief strong winds, '
+                 'hydrometeorological hazards and power disruptions.',
+                 'RRI, 19 December: rain from about 12:05 flooded Jalan Jenderal Sudirman in Moduwaimaringu, '
+                 'Waikabubak, and spread to rice fields and some houses.',
+                 'Neither report mentions injuries, flight cancellations, ferry changes or other road closures.'],
+        'visitors': 'Plan Christmas-week trips with slack: roads to waterfalls and the south coast can turn muddy, '
+                    'rivers rise fast, and you should check flights and ferries on the day.',
+        'body': "<p>BMKG, Indonesia's meteorology agency, has put all four Sumba regencies on alert (siaga) for heavy "
+                'rain on Sunday 20 and Monday 21 December 2026. The warning came from its El Tari station in Kupang '
+                'and was reported by ANTARA Kupang on Sunday afternoon. All times are WITA (UTC+8).</p><h2>What BMKG '
+                'said</h2><p>Forecaster Vitro Nurvandyanto said East Sumba, Central Sumba, West Sumba and Southwest '
+                'Sumba are on alert on both days. Moderate to heavy rain may bring lightning and brief strong winds, '
+                'he said, and could cause hydrometeorological disasters, meaning floods and other weather-driven '
+                'hazards, as well as power disruptions. Other regencies on alert on both days include Kupang Regency, '
+                'South Central Timor, Manggarai, Ngada and Sikka. BMKG lists a 24-hour contact line, (0380) 881613, '
+                'and the Info BMKG app for updates.</p><h2>Waikabubak flooded on Saturday</h2><p>The alert follows a '
+                'soaking day in West Sumba. RRI Kupang reported that heavy rain hit Waikabubak on Saturday 19 '
+                'December, starting around 12:05, and that by 14:43 the water was still rising. Jalan Jenderal '
+                'Sudirman in Moduwaimaringu village was covered by water and could not be crossed, so riders and '
+                'drivers turned back and took other routes. Water also spread over nearby rice fields and into some '
+                'houses. A resident told RRI that the road floods almost every year in heavy rain. The report mentions '
+                "no injuries, quotes no official and gives no damage figure.</p><p>It comes about a week after BMKG's "
+                '11 to 13 December warning, when it said NTT was moving from the dry to the rainy season; see <a '
+                'href="/en/living/bmkg-heavy-rain-warning-sumba-11-13-december-2026-rainy-season-starts/">our earlier '
+                'report</a>. Each item here rests on one outlet, and neither report mentions flight cancellations, '
+                'ferry changes or closed roads beyond that one street.</p><h2>What it means for visitors, residents '
+                'and investors</h2><p><strong>Visitors:</strong> over the Christmas week, plan with slack. Roads to '
+                'waterfalls, rivers and the south coast can turn muddy quickly, and rivers rise fast. Avoid river '
+                'crossings and swimming during storms, and check your flight or ferry on the day. Our guide to <a '
+                'href="/en/things-to-do/sumba-rainy-season/">Sumba in the rainy season</a> explains what changes, and '
+                '<a href="/en/living/bmkg-weather-wave-warnings-sumba/">how to read BMKG warnings</a> shows where to '
+                'find the next update.</p><p><strong>Residents:</strong> keep a torch or power bank ready for outages, '
+                'avoid flooded stretches such as Jalan Sudirman in Waikabubak, and do not drive through moving '
+                'water.</p><p><strong>Investors and builders:</strong> the peak of the rains is expected in January or '
+                "February, according to BMKG's September outlook, so schedule earthworks, deliveries and farm work "
+                'with weather buffers, and check drainage on any site near low ground.</p>',
+        'faq': [['Which parts of Sumba are on heavy-rain alert?',
+                 'According to ANTARA Kupang, BMKG put East, Central, West and Southwest Sumba on alert for heavy rain '
+                 'on 20 and 21 December 2026.'],
+                ['Did the rain cause flooding in Sumba?',
+                 'RRI reported that heavy rain on 19 December flooded Jalan Jenderal Sudirman in Moduwaimaringu, '
+                 'Waikabubak, and spread into nearby rice fields and some houses.'],
+                ['Are flights and ferries to Sumba affected?',
+                 'The reports on the alert and the flood mention no flight, ferry or other road disruption. Check with '
+                 'the airline or ferry operator on the day of travel.']]},
+ 'es': {'title': 'Las cuatro regencias de Sumba, en alerta por lluvias hasta el 21 de diciembre',
+        'dek': 'BMKG puso en alerta a Sumba Oriental, Central, Occidental y Suroccidental el 20 y 21 de diciembre, un '
+               'día después de que la lluvia inundara una calle principal de Waikabubak.',
+        'answer': 'La estación El Tari de BMKG, en Kupang, puso en alerta (siaga) por lluvias fuertes a las cuatro '
+                  'regencias de Sumba el domingo 20 y el lunes 21 de diciembre de 2026, según ANTARA Kupang. Advirtió '
+                  'de rayos, rachas breves de viento, riesgos hidrometeorológicos y cortes de electricidad. El sábado '
+                  '19 de diciembre la lluvia ya había inundado la Jalan Jenderal Sudirman de Waikabubak, en Sumba '
+                  'Occidental, según RRI.',
+        'keys': ['ANTARA Kupang, 20 de diciembre: Sumba Oriental, Central, Occidental y Suroccidental están en alerta '
+                 'por lluvias fuertes el 20 y el 21 de diciembre.',
+                 'El meteorólogo Vitro Nurvandyanto, de BMKG El Tari Kupang, advirtió de rayos, rachas breves de '
+                 'viento, riesgos hidrometeorológicos y cortes de electricidad.',
+                 'RRI, 19 de diciembre: la lluvia desde las 12:05 aproximadamente inundó la Jalan Jenderal Sudirman, '
+                 'en Moduwaimaringu (Waikabubak), y llegó a arrozales y algunas casas.',
+                 'Ninguna de las dos notas menciona heridos, vuelos cancelados, cambios en los ferris ni otras '
+                 'carreteras cortadas.'],
+        'visitors': 'Planifique los viajes de la semana de Navidad con margen: los caminos a cascadas y a la costa sur '
+                    'pueden embarrarse, los ríos crecen rápido y conviene confirmar vuelos y ferris el mismo día.',
+        'body': '<p>BMKG, la agencia meteorológica de Indonesia, ha puesto en alerta (siaga) por lluvias fuertes a las '
+                'cuatro regencias de Sumba el domingo 20 y el lunes 21 de diciembre de 2026. El aviso procede de su '
+                'estación El Tari, en Kupang, y lo difundió ANTARA Kupang el domingo por la tarde. Todas las horas son '
+                'WITA (UTC+8).</p><h2>Qué dijo BMKG</h2><p>El meteorólogo Vitro Nurvandyanto indicó que Sumba '
+                'Oriental, Sumba Central, Sumba Occidental y Sumba Suroccidental están en alerta los dos días. Las '
+                'lluvias de moderadas a fuertes pueden traer rayos y rachas breves de viento, dijo, y podrían causar '
+                'desastres hidrometeorológicos, es decir, inundaciones y otros riesgos ligados al tiempo, además de '
+                'cortes de electricidad. Otras regencias en alerta ambos días son Kupang, Timor Central del Sur, '
+                'Manggarai, Ngada y Sikka. BMKG da una línea de contacto 24 horas, (0380) 881613, y la app Info BMKG '
+                'para seguir las actualizaciones.</p><h2>Waikabubak se inundó el sábado</h2><p>El aviso llega tras un '
+                'día de aguacero en Sumba Occidental. RRI Kupang informó de que la lluvia fuerte cayó sobre Waikabubak '
+                'el sábado 19 de diciembre, desde las 12:05 aproximadamente, y de que a las 14:43 el agua seguía '
+                'subiendo. La calle Jalan Jenderal Sudirman, en la aldea de Moduwaimaringu, quedó cubierta por el agua '
+                'y no se podía cruzar, así que motoristas y conductores dieron la vuelta y tomaron otras rutas. El '
+                'agua también se extendió por arrozales cercanos y entró en algunas casas. Un vecino dijo a RRI que '
+                'esa calle se inunda casi cada año con lluvias fuertes. La nota no menciona heridos, no cita a ninguna '
+                'autoridad y no da cifras de daños.</p><p>Llega aproximadamente una semana después del aviso de BMKG '
+                'del 11 al 13 de diciembre, cuando dijo que NTT pasaba de la estación seca a la de lluvias; véase <a '
+                'href="/es/living/bmkg-aviso-lluvias-fuertes-sumba-11-13-diciembre-2026-llega-temporada-lluvias/">nuestra '
+                'información anterior</a>. Cada dato depende de un solo medio, y ninguna de las dos notas menciona '
+                'vuelos cancelados, cambios en los ferris ni carreteras cortadas más allá de esa calle.</p><h2>Qué '
+                'significa para visitantes, residentes e inversores</h2><p><strong>Visitantes:</strong> en la semana '
+                'de Navidad, planifique con margen. Los caminos a cascadas, ríos y a la costa sur pueden embarrarse '
+                'enseguida y los ríos crecen rápido. Evite cruzar ríos o bañarse durante las tormentas y confirme su '
+                'vuelo o ferri el mismo día. Nuestra guía sobre <a href="/es/things-to-do/sumba-rainy-season/">Sumba '
+                'en temporada de lluvias</a> explica qué cambia, y <a '
+                'href="/es/living/bmkg-weather-wave-warnings-sumba/">cómo leer los avisos de BMKG</a> indica dónde ver '
+                'la próxima actualización.</p><p><strong>Residentes:</strong> tengan a mano una linterna o una batería '
+                'externa por si hay cortes de luz, eviten tramos inundados como la Jalan Sudirman de Waikabubak y no '
+                'crucen con el coche aguas en movimiento.</p><p><strong>Inversores y constructores:</strong> según el '
+                'pronóstico de BMKG de septiembre, el máximo de las lluvias se espera en enero o febrero; programen '
+                'movimientos de tierra, entregas y labores agrícolas con margen por el tiempo y revisen el drenaje de '
+                'cualquier terreno cercano a zonas bajas.</p>',
+        'faq': [['¿Qué zonas de Sumba están en alerta por lluvias fuertes?',
+                 'Según ANTARA Kupang, BMKG puso en alerta por lluvias fuertes a Sumba Oriental, Central, Occidental y '
+                 'Suroccidental el 20 y 21 de diciembre de 2026.'],
+                ['¿Provocó la lluvia inundaciones en Sumba?',
+                 'RRI informó de que la lluvia fuerte del 19 de diciembre inundó la Jalan Jenderal Sudirman, en '
+                 'Moduwaimaringu (Waikabubak), y se extendió a arrozales cercanos y a algunas casas.'],
+                ['¿Afecta esto a los vuelos y ferris a Sumba?',
+                 'Las notas sobre la alerta y la inundación no mencionan vuelos, ferris ni otras carreteras afectadas. '
+                 'Consulte a la aerolínea o al operador del ferri el día del viaje.']]},
+ 'id': {'title': 'Empat kabupaten di Sumba siaga hujan lebat hingga 21 Desember',
+        'dek': 'BMKG menetapkan Sumba Timur, Tengah, Barat, dan Barat Daya siaga pada 20 dan 21 Desember, sehari '
+               'setelah hujan menggenangi jalan utama di Waikabubak.',
+        'answer': 'Stasiun Meteorologi El Tari Kupang milik BMKG menetapkan status siaga hujan lebat untuk keempat '
+                  'kabupaten di Sumba pada Minggu 20 dan Senin 21 Desember 2026, menurut ANTARA Kupang. BMKG '
+                  'mengingatkan potensi petir, angin kencang sesaat, bencana hidrometeorologi, dan gangguan listrik. '
+                  'Pada Sabtu 19 Desember, hujan deras sudah menggenangi Jalan Jenderal Sudirman di Waikabubak, Sumba '
+                  'Barat, menurut RRI.',
+        'keys': ['ANTARA Kupang, 20 Desember: Sumba Timur, Tengah, Barat, dan Barat Daya siaga hujan lebat pada 20 dan '
+                 '21 Desember.',
+                 'Prakirawan Vitro Nurvandyanto dari BMKG El Tari Kupang mengingatkan potensi petir, angin kencang '
+                 'sesaat, bencana hidrometeorologi, dan gangguan listrik.',
+                 'RRI, 19 Desember: hujan sejak sekitar pukul 12.05 menggenangi Jalan Jenderal Sudirman di '
+                 'Moduwaimaringu, Waikabubak, lalu meluas ke sawah dan beberapa rumah.',
+                 'Kedua laporan tidak menyebut korban luka, pembatalan penerbangan, perubahan jadwal kapal, atau '
+                 'penutupan jalan lain.'],
+        'visitors': 'Beri waktu cadangan untuk perjalanan pekan Natal: jalan menuju air terjun dan pantai selatan bisa '
+                    'berlumpur, sungai cepat naik, dan cek penerbangan serta kapal pada hari keberangkatan.',
+        'body': '<p>BMKG, badan meteorologi Indonesia, menetapkan status siaga hujan lebat untuk keempat kabupaten di '
+                'Sumba pada Minggu 20 dan Senin 21 Desember 2026. Peringatan itu dikeluarkan Stasiun Meteorologi El '
+                'Tari Kupang dan diberitakan ANTARA Kupang pada Minggu sore. Semua jam dalam WITA (UTC+8).</p><h2>Apa '
+                'kata BMKG</h2><p>Prakirawan cuaca Vitro Nurvandyanto menyebut Sumba Timur, Sumba Tengah, Sumba Barat, '
+                'dan Sumba Barat Daya berstatus siaga pada kedua hari. Hujan sedang hingga lebat dapat disertai petir '
+                'dan angin kencang sesaat, katanya, dan berpotensi memicu bencana hidrometeorologi, yaitu banjir dan '
+                'bahaya lain yang dipicu cuaca, serta gangguan listrik. Kabupaten lain yang siaga pada kedua hari '
+                'antara lain Kabupaten Kupang, Timor Tengah Selatan, Manggarai, Ngada, dan Sikka. BMKG memberi nomor '
+                'kontak 24 jam, (0380) 881613, dan aplikasi Info BMKG untuk pembaruan.</p><h2>Waikabubak tergenang '
+                'pada Sabtu</h2><p>Peringatan ini menyusul hari hujan deras di Sumba Barat. RRI Kupang melaporkan '
+                'hujan lebat mengguyur Waikabubak pada Sabtu 19 Desember, mulai sekitar pukul 12.05 WITA, dan pada '
+                'pukul 14.43 genangan masih naik. Jalan Jenderal Sudirman di Desa Moduwaimaringu tertutup air dan '
+                'tidak bisa dilalui, sehingga pengendara motor dan mobil berbalik arah lewat jalur lain. Air juga '
+                'meluas ke sawah di sekitarnya dan menggenangi beberapa rumah. Seorang warga mengatakan kepada RRI '
+                'bahwa jalan itu hampir setiap tahun banjir saat hujan deras. Laporan itu tidak menyebut korban luka, '
+                'tidak mengutip pejabat, dan tidak memuat angka kerugian.</p><p>Kabar ini muncul sekitar seminggu '
+                'setelah peringatan BMKG 11 sampai 13 Desember, ketika BMKG menyebut NTT beralih dari musim kemarau ke '
+                'musim hujan; lihat <a '
+                'href="/id/living/bmkg-peringatan-hujan-lebat-sumba-11-13-desember-2026-awal-musim-hujan/">laporan '
+                'kami sebelumnya</a>. Masing-masing informasi bersumber dari satu media, dan kedua laporan tidak '
+                'menyebut pembatalan penerbangan, perubahan jadwal kapal, atau jalan lain yang ditutup selain ruas '
+                'itu.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p><strong>Pengunjung:</strong> '
+                'selama pekan Natal, beri waktu cadangan dalam rencana perjalanan. Jalan menuju air terjun, sungai, '
+                'dan pantai selatan bisa cepat berlumpur, dan sungai naik dengan cepat. Hindari menyeberang sungai '
+                'atau berenang saat badai, dan cek penerbangan atau kapal pada hari keberangkatan. Panduan kami '
+                'tentang <a href="/id/things-to-do/sumba-rainy-season/">Sumba di musim hujan</a> menjelaskan apa yang '
+                'berubah, dan <a href="/id/living/bmkg-weather-wave-warnings-sumba/">cara membaca peringatan BMKG</a> '
+                'menunjukkan tempat memeriksa pembaruan berikutnya.</p><p><strong>Warga:</strong> siapkan senter atau '
+                'power bank untuk antisipasi listrik padam, hindari ruas yang tergenang seperti Jalan Sudirman di '
+                'Waikabubak, dan jangan menerobos air yang mengalir.</p><p><strong>Investor dan pelaksana '
+                'proyek:</strong> menurut prakiraan BMKG pada September, puncak musim hujan diperkirakan terjadi pada '
+                'Januari atau Februari; jadwalkan pekerjaan tanah, pengiriman, dan kegiatan pertanian dengan cadangan '
+                'waktu cuaca, dan periksa drainase lahan yang dekat dengan dataran rendah.</p>',
+        'faq': [['Wilayah mana di Sumba yang siaga hujan lebat?',
+                 'Menurut ANTARA Kupang, BMKG menetapkan Sumba Timur, Tengah, Barat, dan Barat Daya siaga hujan lebat '
+                 'pada 20 dan 21 Desember 2026.'],
+                ['Apakah hujan menyebabkan banjir di Sumba?',
+                 'RRI melaporkan hujan lebat pada 19 Desember menggenangi Jalan Jenderal Sudirman di Moduwaimaringu, '
+                 'Waikabubak, dan meluas ke sawah serta beberapa rumah.'],
+                ['Apakah penerbangan dan kapal ke Sumba terganggu?',
+                 'Laporan tentang peringatan dan banjir tidak menyebut gangguan penerbangan, kapal, atau jalan lain. '
+                 'Tanyakan ke maskapai atau operator kapal pada hari perjalanan.']]},
+ 'sources': [['ANTARA Kupang: BMKG mengingatkan warga NTT waspadai potensi hujan lebat (20 Dec 2026)',
+              'https://kupang.antaranews.com/berita/210143/bmkg-mengingatkan-warga-ntt-waspadai-potensi-hujan-lebat'],
+             ['RRI Kupang: Hujan Deras Picu Banjir di Jl. Jend. Sudirman Desa Moduwaimaringu (19 Dec 2026)',
+              'https://rri.co.id/kupang/daerah-3t/2993458/hujan-deras-picu-banjir-di-jl-jend-sudirman-desa-moduwaimaringu']],
+ 'image': {'ai': False,
+           'credit': 'Zahrasrtn',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Air_Terjun_Lapopu,_Sumba_Barat.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: Lapopu waterfall in West Sumba, 2017. It does not show the current weather '
+                             'or the Waikabubak flood. Photo: Zahrasrtn, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: la cascada de Lapopu, en Sumba Occidental, 2017. No muestra el tiempo '
+                             'actual ni la inundación de Waikabubak. Foto: Zahrasrtn, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: Air Terjun Lapopu di Sumba Barat, 2017. Foto ini tidak menunjukkan cuaca '
+                             'saat ini atau banjir di Waikabubak. Foto: Zahrasrtn, CC BY-SA 4.0.'}}},
 {'section': 'business',
  'slug': 'adhi-karya-hutama-karya-300-food-packages-shrimp-farm-east-sumba-2026',
  'slugs': {'es': 'adhi-karya-hutama-karya-300-paquetes-alimentos-granja-camarones-sumba-oriental-2026',
@@ -11,7 +226,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
+ 
  'keywords': {'en': ['East Sumba shrimp farm',
                      'Pandawai shrimp farm community aid',
                      'Adhi Karya Hutama Karya Minarta Sumba',
