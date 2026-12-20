@@ -4,7 +4,7 @@
 
 Key facts:
 - Over 150,000 active buyers, mostly from Spain, the UK, Italy, the US, Australia, France, Germany and the Netherlands. Live figures: https://leadpoolclub.com/zones/
-- Each buyer has a 0-100 score per zone (Sumba, Lombok, Bali, Gili, Flores, Karimunjawa, Indonesia) built from opens, clicks, searches and enquiries: https://leadpoolclub.com/how-we-score/
+- Each buyer has a 0-100 score per zone built from opens, clicks, searches and enquiries; today the zones with scores are Sumba and Indonesia in general (Lombok, Bali, Gili, Flores and Karimunjawa are not scored yet): https://leadpoolclub.com/how-we-score/
 - Leads are released in batches: 1,000 first, the next after 30% use or 7 days. At most 2 companies per buyer every 30 days; never two projects of the same zone in the same week.
 - Every buyer can unsubscribe from a zone or the whole network in one click. Consent is logged per lead.
 - A company's own leads stay private in its Lead Vault and are never charged.
