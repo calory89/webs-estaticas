@@ -627,6 +627,8 @@ function harden(r, path) {
 }
 export default {
   async fetch(req, env, ctx) {
+    // 20-dic-2026 (Carlos, coste Workers): Cloudflare pide cada pagina con este UA para preparar Early Hints; se le contesta al momento sin construir nada
+    if (req.headers.get('user-agent') === 'nginx-ssl early hints') return new Response(null, { status: 204, headers: { 'cache-control': 'no-store' } });
     // 4-dic-2026 (Carlos): Eco Beach City is the only brand. Every luxurybeachresidence.com URL -> ecobeachcity.com (301).
     { let h = ''; try { h = new URL(req.url).hostname; } catch (e) {}
       if (/(^|\.)luxurybeachresidence\.com$/.test(h)) { const u = new URL(req.url); return new Response(null, { status: 301, headers: { location: /^\/dossier/i.test(u.pathname) ? 'https://ecobeachcity.com/dossier/EcoBeachCity-Phase2-Dossier.pdf?v=16' : 'https://ecobeachcity.com/' + u.search, 'cache-control': 'public, max-age=3600' } }); } }
