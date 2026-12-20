@@ -1,0 +1,61 @@
+# ThePlotFinder
+
+> Find land for sale to build your dream home in Bali and beyond. Browse more than 54,000 plots by location, price and size on ThePlotFinder.
+
+ThePlotFinder – Find the perfect land to build your dream home
+
+## On the home page
+
+- Find the perfect land to build your dream home
+- We’ve more than 54,000 plots of land to dream with.
+- Latest Properties
+- We are experts in local and international lands
+- Become a country manager.
+
+## Pages
+
+- [Sample page](https://theplotfinder.com/sample-page/)
+- [Privacy policy](https://theplotfinder.com/privacy-policy/)
+- [All properties](https://theplotfinder.com/all-properties/)
+- [Listing form](https://theplotfinder.com/listing-form/)
+- [Stores](https://theplotfinder.com/stores/)
+- [Contact](https://theplotfinder.com/contact/)
+- [Sample page 2](https://theplotfinder.com/sample-page-2/)
+- [All ads 2](https://theplotfinder.com/all-ads-2/)
+- [Post an ad](https://theplotfinder.com/post-an-ad/)
+- [Blog](https://theplotfinder.com/blog/)
+- [Shop](https://theplotfinder.com/shop/)
+- [Compare](https://theplotfinder.com/compare/)
+- [Agencies](https://theplotfinder.com/agencies/)
+- [Home 2](https://theplotfinder.com/home-2/)
+- [Home](https://theplotfinder.com/)
+- [Home 3](https://theplotfinder.com/home-3/)
+- [About](https://theplotfinder.com/about/)
+- [Listing map](https://theplotfinder.com/listing-map/)
+- [Typography](https://theplotfinder.com/typography/)
+- [New page](https://theplotfinder.com/new-page/)
+- [Home 4](https://theplotfinder.com/home-4/)
+- [Pricing table](https://theplotfinder.com/pricing-table/)
+- [Blog grid](https://theplotfinder.com/blog-grid/)
+- [Terms and conditions](https://theplotfinder.com/terms-and-conditions/)
+- [Wishlist](https://theplotfinder.com/wishlist/)
+- [Home 5](https://theplotfinder.com/home-5/)
+- [Test](https://theplotfinder.com/test/)
+- [Agents](https://theplotfinder.com/agents/)
+- [Home 6](https://theplotfinder.com/home-6/)
+- [Land for sale leasehold in canggu padonan bali](https://theplotfinder.com/property/land-for-sale-leasehold-in-canggu-padonan-bali/)
+- [Ubud silungan exclusive land](https://theplotfinder.com/property/ubud-silungan-exclusive-land/)
+- [Land for sale at bali](https://theplotfinder.com/property/land-for-sale-at-bali/)
+- [Free hold land pecatu bali](https://theplotfinder.com/property/free-hold-land-pecatu-bali/)
+- [Land with super view](https://theplotfinder.com/property/land-with-super-view/)
+- [Umalas premium land for sale](https://theplotfinder.com/property/umalas-premium-land-for-sale/)
+- [Dijual tanah payangan beach](https://theplotfinder.com/property/dijual-tanah-payangan-beach/)
+- [Tanah pantai 5 beach pererenan](https://theplotfinder.com/property/tanah-pantai-5-beach-pererenan/)
+- [Tanah 12 are di buduk near pererenan](https://theplotfinder.com/property/tanah-12-are-di-buduk-near-pererenan/)
+- [Land with super view 2](https://theplotfinder.com/property/land-with-super-view-2/)
+- [Land for sale on the main highway of capella resort](https://theplotfinder.com/property/land-for-sale-on-the-main-highway-of-capella-resort/)
+
+## More
+
+- Sitemap: https://theplotfinder.com/wp-sitemap.xml
+- Website: https://theplotfinder.com/
