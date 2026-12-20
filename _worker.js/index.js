@@ -526,7 +526,7 @@ async function kbDayGet(req, u, env, ctx, self) {
 // cuando se acaba el presupuesto, lo que no esta guardado recibe un aviso corto 503 (Retry-After) en vez de construirse.
 // Contador global en KV (binding KB_BUDGET, clave b:AAAA-MM-DD = "total,bots"); cada isolate lo relee cada 30 s. Sin binding: sin limite.
 // Los bots verificados (Google, OpenAI...) pueden usar como mucho 800 de las 1.000; las otras 200 quedan para personas.
-const KBB_MAX = 1000, KBB_BOT = 800; let KBB = { day: '', n: 0, nb: 0, at: 0 };
+const KBB_MAX = 100, KBB_BOT = 80;   // 20-dic-2026: kolaboro congelado (sin clientes): 100 paginas nuevas al dia let KBB = { day: '', n: 0, nb: 0, at: 0 };
 const kbbSkip = p => /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
 async function kbbState(env) {
   const d = new Date().toISOString().slice(0, 10); if (KBB.day !== d) KBB = { day: d, n: 0, nb: 0, at: 0 };
