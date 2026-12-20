@@ -285,6 +285,17 @@ function hist(p) {
 
 // tanda 104: interest per zone this week against the 4 weeks before (plan 1229, 1239). Counts only.
 // tanda 117: data health of the network (plan 543, 573, 574, 575, 599). Counts only; nothing is deleted or changed.
+// tanda 127: when buyers open and click, by weekday and hour (plan 597). Counts only, UTC.
+function bestCard(L) {
+  if (!L || !L.length) return '';
+  const D = [t('Mon', 'Lun'), t('Tue', 'Mar'), t('Wed', 'Mié'), t('Thu', 'Jue'), t('Fri', 'Vie'), t('Sat', 'Sáb'), t('Sun', 'Dom')], tot = L.reduce((a, x) => a + x.n, 0);
+  const byD = D.map((_, i) => L.filter((x) => x.dow === i + 1).reduce((a, x) => a + x.n, 0)), byH = Array.from({ length: 24 }, (_, h) => L.filter((x) => x.hour === h).reduce((a, x) => a + x.n, 0));
+  const top = L.slice().sort((a, b) => b.n - a.n).slice(0, 5), pc = (n) => (tot ? Math.round((n / tot) * 1000) / 10 : 0) + ' %';
+  const bh = byH.indexOf(Math.max(...byH)), bd = byD.indexOf(Math.max(...byD));
+  return `<div class="card"><h2>${t('Best day and hour of the network', 'Mejor día y hora de la red')}</h2><p class="mut">${t('Buyer signals (opens, clicks and others) of the last 90 days by weekday and hour, in UTC (Bali is UTC+8). Counts only.', 'Señales de compradores (aperturas, clics y otras) de los últimos 90 días por día de la semana y hora, en UTC (Bali es UTC+8). Solo recuentos.')} ${nf(tot)} ${t('signals', 'señales')}.</p>
+    <p>${t('Busiest day', 'Día con más actividad')}: <b>${D[bd]}</b> (${pc(byD[bd])}) · ${t('busiest hour', 'hora con más actividad')}: <b>${String(bh).padStart(2, '0')}:00 UTC</b> (${pc(byH[bh])})</p>
+    <details><summary>${t('See the busiest slots and each day', 'Ver las franjas con más actividad y cada día')}</summary>${table(top.map((x) => ({ [t('Day', 'Día')]: D[x.dow - 1], [t('Hour (UTC)', 'Hora (UTC)')]: String(x.hour).padStart(2, '0') + ':00', [t('Signals', 'Señales')]: nf(x.n), [t('Share', 'Parte')]: pc(x.n) })))}${table(D.map((d, i) => ({ [t('Day', 'Día')]: d, [t('Signals', 'Señales')]: nf(byD[i]), [t('Share', 'Parte')]: pc(byD[i]) })))}</details></div>`;
+}
 function healthCard(h) {
   if (!h) return '';
   const days = (d) => Math.floor((Date.now() - Date.parse(d)) / 864e5);
@@ -339,8 +350,8 @@ function heatCard(zc) {
 }
 
 async function signals() {
-  const [r, rec, hot, trend, dm, zc, dh] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => []), rpc('lp_admin_hot_leads', { p_limit: 50 }).catch(() => []), rpc('lp_admin_zone_trend').catch(() => null), rpc('lp_admin_demand_months', { p_months: 3 }).catch(() => null), rpc('lp_admin_zone_country', { p_days: 30 }).catch(() => null), rpc('lp_admin_data_health').catch(() => null)]);
-  body.innerHTML = `${healthCard(dh)}${trendCard(trend)}${heatCard(zc)}${demandCard(dm)}<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
+  const [r, rec, hot, trend, dm, zc, dh, bt] = await Promise.all([rpc('lp_admin_signal_report'), rpc('lp_admin_recent_signals', { p_limit: 150 }).catch(() => []), rpc('lp_admin_hot_leads', { p_limit: 50 }).catch(() => []), rpc('lp_admin_zone_trend').catch(() => null), rpc('lp_admin_demand_months', { p_months: 3 }).catch(() => null), rpc('lp_admin_zone_country', { p_days: 30 }).catch(() => null), rpc('lp_admin_data_health').catch(() => null), rpc('lp_admin_best_time', { p_days: 90 }).catch(() => null)]);
+  body.innerHTML = `${healthCard(dh)}${trendCard(trend)}${bestCard(bt)}${heatCard(zc)}${demandCard(dm)}<div class="card"><h2>${t('How the score learns', 'Cómo aprende la nota')}</h2>
     <p class="mut">${t('Each lead has a 0-100 score per zone. Every signal adds or subtracts points (weight below); old signals weigh less but never below 25 %. "Ready to buy" uses only activity of the last 30-60 days. Scores are recalculated every night and right after each signal.', 'Cada lead tiene una nota de 0 a 100 por zona. Cada señal suma o resta puntos (peso abajo); las señales viejas pesan menos, pero nunca por debajo del 25 %. "A punto de comprar" usa solo la actividad de los últimos 30 a 60 días. Las notas se recalculan cada noche y justo después de cada señal.')}</p>
     ${table(r, ['kind', 'weight', 'n', 'leads', 'pct_replied_after', 'pct_bought_after'])}
     ${bars((r || []).map((x) => [x.kind, x.n]), t('Signals by kind', 'Señales por tipo'))}
