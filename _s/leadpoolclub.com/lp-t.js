@@ -48,7 +48,7 @@
     var zone = Z || (info && info.zones && info.zones[0]) || 'indonesia';
     var zs = (info && info.zones) || [zone];
     $('#priv').textContent = t.priv;
-    if (!info || !info.ok) { box.innerHTML = '<p class="errmsg">' + t.bad + '</p>'; return; }
+    if (!info || !info.ok) { box.innerHTML = '<h1>LeadPool Club</h1><p class="errmsg">' + t.bad + '</p>'; return; } // tanda 131: the page keeps a main heading
     if (MODE === 'u') {
       box.innerHTML = '<h1>' + t.u1 + '</h1><p>' + t.u2.replace('{z}', zl(zone)) + '</p><div class="row"><button class="btn acc" id="b1">' + t.u3.replace('{z}', zl(zone)) + '</button><button class="btn" id="b2">' + t.u4 + '</button></div><p id="m" class="mut" style="margin-top:14px"></p>';
       $('#b1').onclick = function () { go('unsub', zone, t.u5.replace('{z}', zl(zone))); };
