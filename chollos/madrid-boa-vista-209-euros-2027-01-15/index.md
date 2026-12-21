@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 380 €
 - **Ahorro:** 45 %
-- **Comprobado:** 2026-12-20
+- **Comprobado:** 2026-12-21
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Boa Vista?
 
-209 € ida y vuelta con easyJet, saliendo el 15 ene 2027 y volviendo el 23 ene 2027. Precio comprobado por última vez el 20 dic 2026.
+209 € ida y vuelta con easyJet, saliendo el 15 ene 2027 y volviendo el 23 ene 2027. Precio comprobado por última vez el 21 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

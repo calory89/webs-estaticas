@@ -1,25 +1,25 @@
-# Alicante → Salzburg from €56 return, nonstop on Ryanair
+# Alicante → Salzburg from €46 return, nonstop with Ryanair
 
-> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/alicante-salzburg-56-eur-2027-02-17/
+> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/alicante-salzburg-46-eur-2027-02-17/
 
-- **Price:** €56 return
+- **Price:** €46 return
 - **Outbound:** 2027-02-17
 - **Return:** 2027-02-24
 - **Airline:** Ryanair
 - **Stops:** 0
-- **Usual price on this route:** €110
-- **Saving:** 49 %
-- **Checked:** 2026-12-20
+- **Usual price on this route:** €120
+- **Saving:** 62 %
+- **Checked:** 2026-12-21
 
 ## FAQ
 
 ### How much is the flight from Alicante to Salzburg?
 
-€56 return with Ryanair, leaving 17 Feb 2027 and coming back 24 Feb 2027. Price last checked on 20 Dec 2026.
+€46 return with Ryanair, leaving 17 Feb 2027 and coming back 24 Feb 2027. Price last checked on 21 Dec 2026.
 
 ### How much do I save?
 
-The usual price for this route and trip length is about €110, so this fare is 49% cheaper.
+The usual price for this route and trip length is about €120, so this fare is 62% cheaper.
 
 ### Is it a nonstop flight?
 

@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €180
 - **Saving:** 41 %
-- **Checked:** 2026-12-19
+- **Checked:** 2026-12-21
 
 ## FAQ
 
 ### How much is the flight from Zaragoza to Hamburg?
 
-€107 return with Wizz Air Malta, leaving 11 Feb 2027 and coming back 20 Feb 2027. Price last checked on 19 Dec 2026.
+€107 return with Wizz Air Malta, leaving 11 Feb 2027 and coming back 20 Feb 2027. Price last checked on 21 Dec 2026.
 
 ### How much do I save?
 

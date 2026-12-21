@@ -111,7 +111,7 @@ Muy raramente. Para eso hay que subir al norte del país, a Tromsø o más arrib
 
 ### ¿Cuánto cuesta un vuelo barato a Oslo?
 
-Hoy el chollo más barato que tenemos a Oslo cuesta 72 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Oslo cuesta 47 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Oslo?
 

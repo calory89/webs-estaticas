@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 200 €
 - **Ahorro:** 77 %
-- **Comprobado:** 2026-12-19
+- **Comprobado:** 2026-12-20
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Agadir?
 
-46 € ida y vuelta con Vueling, saliendo el 11 mar 2027 y volviendo el 18 mar 2027. Precio comprobado por última vez el 19 dic 2026.
+46 € ida y vuelta con Vueling, saliendo el 11 mar 2027 y volviendo el 18 mar 2027. Precio comprobado por última vez el 20 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

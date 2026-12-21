@@ -9,13 +9,13 @@
 - **Stops:** 2
 - **Usual price on this route:** €710
 - **Saving:** 46 %
-- **Checked:** 2026-12-20
+- **Checked:** 2026-12-21
 
 ## FAQ
 
 ### How much is the flight from Bilbao to San Francisco?
 
-€381 return with Iberia Airlines, leaving 10 Feb 2027 and coming back 22 Feb 2027. Price last checked on 20 Dec 2026.
+€381 return with Iberia Airlines, leaving 10 Feb 2027 and coming back 22 Feb 2027. Price last checked on 21 Dec 2026.
 
 ### How much do I save?
 

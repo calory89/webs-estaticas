@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €200
 - **Saving:** 77 %
-- **Checked:** 2026-12-19
+- **Checked:** 2026-12-20
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Agadir?
 
-€46 return with Vueling, leaving 11 Mar 2027 and coming back 18 Mar 2027. Price last checked on 19 Dec 2026.
+€46 return with Vueling, leaving 11 Mar 2027 and coming back 18 Mar 2027. Price last checked on 20 Dec 2026.
 
 ### How much do I save?
 

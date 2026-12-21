@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 80 €
 - **Ahorro:** 53 %
-- **Comprobado:** 2026-12-20
+- **Comprobado:** 2026-12-21
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Dublín?
 
-38 € ida y vuelta con Ryanair, saliendo el 25 ene 2027 y volviendo el 3 feb 2027. Precio comprobado por última vez el 20 dic 2026.
+38 € ida y vuelta con Ryanair, saliendo el 25 ene 2027 y volviendo el 3 feb 2027. Precio comprobado por última vez el 21 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

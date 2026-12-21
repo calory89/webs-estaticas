@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €80
 - **Saving:** 53 %
-- **Checked:** 2026-12-20
+- **Checked:** 2026-12-21
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Dublin?
 
-€38 return with Ryanair, leaving 25 Jan 2027 and coming back 3 Feb 2027. Price last checked on 20 Dec 2026.
+€38 return with Ryanair, leaving 25 Jan 2027 and coming back 3 Feb 2027. Price last checked on 21 Dec 2026.
 
 ### How much do I save?
 

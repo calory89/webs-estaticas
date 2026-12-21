@@ -1,25 +1,25 @@
-# Alicante → Oslo from €72 return, direct Ryanair flight in January
+# Alicante → Oslo from €47 return, direct with Ryanair, Feb 2027
 
-> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/alicante-oslo-72-eur-2027-01-23/
+> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/alicante-oslo-47-eur-2027-02-19/
 
-- **Price:** €72 return
-- **Outbound:** 2027-01-23
-- **Return:** 2027-01-30
+- **Price:** €47 return
+- **Outbound:** 2027-02-19
+- **Return:** 2027-02-25
 - **Airline:** Ryanair
 - **Stops:** 0
-- **Usual price on this route:** €130
-- **Saving:** 45 %
-- **Checked:** 2026-12-19
+- **Usual price on this route:** €140
+- **Saving:** 66 %
+- **Checked:** 2026-12-21
 
 ## FAQ
 
 ### How much is the flight from Alicante to Oslo?
 
-€72 return with Ryanair, leaving 23 Jan 2027 and coming back 30 Jan 2027. Price last checked on 19 Dec 2026.
+€47 return with Ryanair, leaving 19 Feb 2027 and coming back 25 Feb 2027. Price last checked on 21 Dec 2026.
 
 ### How much do I save?
 
-The usual price for this route and trip length is about €130, so this fare is 45% cheaper.
+The usual price for this route and trip length is about €140, so this fare is 66% cheaper.
 
 ### Is it a nonstop flight?
 

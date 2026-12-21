@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €100
 - **Saving:** 53 %
-- **Checked:** 2026-12-19
+- **Checked:** 2026-12-20
 
 ## FAQ
 
 ### How much is the flight from Zaragoza to London?
 
-€47 return with Ryanair, leaving 15 Feb 2027 and coming back 24 Feb 2027. Price last checked on 19 Dec 2026.
+€47 return with Ryanair, leaving 15 Feb 2027 and coming back 24 Feb 2027. Price last checked on 20 Dec 2026.
 
 ### How much do I save?
 

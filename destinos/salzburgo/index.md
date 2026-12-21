@@ -137,7 +137,7 @@ Sí, si te centras en fortaleza, casco viejo y Mirabell. Sales con una buena ide
 
 ### ¿Cuánto cuesta un vuelo barato a Salzburgo?
 
-Hoy el chollo más barato que tenemos a Salzburgo cuesta 56 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Salzburgo cuesta 46 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Qué ver en Salzburgo en 2 días?
 

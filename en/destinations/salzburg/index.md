@@ -111,7 +111,7 @@ Late spring and early autumn offer mild weather and fewer crowds. December is th
 
 ### How much is a cheap flight to Salzburg?
 
-Today the cheapest deal we have to Salzburg is €56 return from Alicante. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Salzburg is €46 return from Alicante. Fares change by the hour: check the live price on the deal page.
 
 ### Where to stay in Salzburg?
 

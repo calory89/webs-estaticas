@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 90 €
 - **Ahorro:** 58 %
-- **Comprobado:** 2026-12-19
+- **Comprobado:** 2026-12-21
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Valencia a Lisboa?
 
-38 € ida y vuelta con Ryanair, saliendo el 23 ene 2027 y volviendo el 29 ene 2027. Precio comprobado por última vez el 19 dic 2026.
+38 € ida y vuelta con Ryanair, saliendo el 23 ene 2027 y volviendo el 29 ene 2027. Precio comprobado por última vez el 21 dic 2026.
 
 ### ¿Cuánto se ahorra?
 
