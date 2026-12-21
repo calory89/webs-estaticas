@@ -1,7 +1,7 @@
 {
  "built": "2026-12-21",
- "indexable": 13228,
- "pages_given_a_date": 12285,
+ "indexable": 13244,
+ "pages_given_a_date": 12301,
  "video_pages": 0,
  "listing_markdown": 86,
  "answers": {
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799283,
-  "gz": 367404,
+  "bytes": 1799976,
+  "gz": 367725,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,10 +101,10 @@
   "es": 0,
   "sample": []
  },
- "releases": 180,
+ "releases": 181,
  "data_files": {
-  "data/homes.jsonl": 2171930,
-  "data/homes.csv": 747380,
+  "data/homes.jsonl": 2171956,
+  "data/homes.csv": 747406,
   "data/countries.json": 46749,
   "data/countries/index.json": 17184,
   "data/costs.json": 55856,
@@ -122,7 +122,7 @@
   "feeds/removed.json": 45826,
   "press/realhunt-in-figures.pdf": 3980,
   "llms.txt": 38359,
-  "llms-full.txt": 1799283
+  "llms-full.txt": 1799976
  },
  "files": [
   "openapi.json",

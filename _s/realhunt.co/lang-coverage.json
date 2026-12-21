@@ -6,10 +6,10 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "ccyBand": 22,
+    "ccyBand": 23,
     "gfeature": 25,
     "gband": 3,
-    "feature": 241,
+    "feature": 240,
     "ptype": 14,
     "band": 76,
     "setting": 26,
@@ -23,7 +23,7 @@
    },
    "by_country": {
     "united-states": 59,
-    "france": 57,
+    "france": 56,
     "sweden": 48,
     "spain": 65,
     "greece": 47,
@@ -34,7 +34,7 @@
     "thailand": 18,
     "japan": 24,
     "portugal": 20,
-    "panama": 14,
+    "panama": 15,
     "brazil": 15,
     "bulgaria": 15,
     "germany": 5,
@@ -44,10 +44,10 @@
     "uruguay": 4,
     "romania": 4,
     "slovenia": 7,
+    "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
     "finland": 1,
-    "mexico": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
@@ -55,9 +55,9 @@
     "all countries": 42,
     "denmark": 26
    },
-   "homes": 2593,
-   "homes_with_title": 2590,
-   "not_published": 845,
+   "homes": 2591,
+   "homes_with_title": 2588,
+   "not_published": 852,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -256,6 +256,10 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -294,10 +298,6 @@
     {
      "path": "/homes/tunisia/houses",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -306,7 +306,7 @@
    "pages": 341,
    "by_kind": {
     "country": 30,
-    "ccyBand": 22,
+    "ccyBand": 23,
     "gband": 3,
     "ptype": 14,
     "band": 82,
@@ -315,12 +315,12 @@
     "region": 49,
     "regionBand": 60,
     "area": 14,
-    "town": 2
+    "town": 1
    },
    "by_country": {
     "united-states": 34,
     "france": 34,
-    "sweden": 30,
+    "sweden": 29,
     "spain": 41,
     "greece": 22,
     "italy": 26,
@@ -330,7 +330,7 @@
     "thailand": 10,
     "japan": 15,
     "portugal": 8,
-    "panama": 6,
+    "panama": 7,
     "brazil": 8,
     "bulgaria": 8,
     "germany": 5,
@@ -340,10 +340,10 @@
     "uruguay": 2,
     "romania": 3,
     "slovenia": 4,
-    "switzerland": 2,
+    "mexico": 2,
+    "switzerland": 1,
     "colombia": 1,
     "finland": 1,
-    "mexico": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
@@ -351,9 +351,9 @@
     "all countries": 5,
     "denmark": 17
    },
-   "homes": 2593,
-   "homes_with_title": 2590,
-   "not_published": 568,
+   "homes": 2591,
+   "homes_with_title": 2588,
+   "not_published": 573,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -469,6 +469,10 @@
     },
     {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -590,10 +594,6 @@
     {
      "path": "/homes/ecuador/in-town",
      "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/guayaquil",
-     "why": "buying rules of ecuador not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -602,10 +602,10 @@
    "pages": 641,
    "by_kind": {
     "country": 30,
-    "ccyBand": 22,
+    "ccyBand": 23,
     "gfeature": 25,
     "gband": 3,
-    "feature": 241,
+    "feature": 240,
     "ptype": 14,
     "band": 76,
     "setting": 26,
@@ -619,7 +619,7 @@
    },
    "by_country": {
     "united-states": 59,
-    "france": 57,
+    "france": 56,
     "sweden": 48,
     "spain": 65,
     "greece": 47,
@@ -630,7 +630,7 @@
     "thailand": 18,
     "japan": 24,
     "portugal": 20,
-    "panama": 14,
+    "panama": 15,
     "brazil": 15,
     "bulgaria": 15,
     "germany": 5,
@@ -640,10 +640,10 @@
     "uruguay": 4,
     "romania": 4,
     "slovenia": 7,
+    "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
     "finland": 1,
-    "mexico": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
@@ -651,9 +651,9 @@
     "all countries": 42,
     "denmark": 26
    },
-   "homes": 2593,
-   "homes_with_title": 2590,
-   "not_published": 845,
+   "homes": 2591,
+   "homes_with_title": 2588,
+   "not_published": 852,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -852,6 +852,10 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -889,10 +893,6 @@
     },
     {
      "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -902,7 +902,7 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "ccyBand": 21,
+    "ccyBand": 22,
     "gfeature": 24,
     "gband": 3,
     "feature": 227,
@@ -910,7 +910,7 @@
     "band": 76,
     "setting": 26,
     "beds": 37,
-    "region": 44,
+    "region": 43,
     "combo": 40,
     "near": 9,
     "regionBand": 56,
@@ -918,7 +918,7 @@
     "town": 1
    },
    "by_country": {
-    "united-states": 57,
+    "united-states": 56,
     "france": 55,
     "sweden": 48,
     "spain": 65,
@@ -930,7 +930,7 @@
     "thailand": 18,
     "japan": 23,
     "portugal": 20,
-    "panama": 14,
+    "panama": 15,
     "brazil": 13,
     "bulgaria": 13,
     "germany": 5,
@@ -940,10 +940,10 @@
     "uruguay": 3,
     "romania": 3,
     "slovenia": 5,
+    "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
     "finland": 1,
-    "mexico": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
@@ -951,9 +951,9 @@
     "all countries": 41,
     "denmark": 26
    },
-   "homes": 2593,
-   "homes_with_title": 2590,
-   "not_published": 865,
+   "homes": 2591,
+   "homes_with_title": 2588,
+   "not_published": 872,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1152,6 +1152,10 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -1189,10 +1193,6 @@
     },
     {
      "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -1202,7 +1202,7 @@
    "pages": 621,
    "by_kind": {
     "country": 30,
-    "ccyBand": 21,
+    "ccyBand": 22,
     "gfeature": 24,
     "gband": 3,
     "feature": 227,
@@ -1210,7 +1210,7 @@
     "band": 76,
     "setting": 26,
     "beds": 37,
-    "region": 44,
+    "region": 43,
     "combo": 40,
     "near": 9,
     "regionBand": 56,
@@ -1218,7 +1218,7 @@
     "town": 1
    },
    "by_country": {
-    "united-states": 57,
+    "united-states": 56,
     "france": 55,
     "sweden": 48,
     "spain": 65,
@@ -1230,7 +1230,7 @@
     "thailand": 18,
     "japan": 23,
     "portugal": 20,
-    "panama": 14,
+    "panama": 15,
     "brazil": 13,
     "bulgaria": 13,
     "germany": 5,
@@ -1240,10 +1240,10 @@
     "uruguay": 3,
     "romania": 3,
     "slovenia": 5,
+    "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
     "finland": 1,
-    "mexico": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
@@ -1251,9 +1251,9 @@
     "all countries": 41,
     "denmark": 26
    },
-   "homes": 2593,
-   "homes_with_title": 2590,
-   "not_published": 865,
+   "homes": 2591,
+   "homes_with_title": 2588,
+   "not_published": 872,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1452,6 +1452,10 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
+     "why": "buying rules of bolivia not translated"
+    },
+    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -1490,19 +1494,15 @@
     {
      "path": "/homes/tunisia/houses",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/3-bedroom",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 658,
-  "spanish_pages_linked": 658
+  "english_pages_linked": 657,
+  "spanish_pages_linked": 657
  },
- "home_pages_linked": 3962,
+ "home_pages_linked": 3958,
  "failures": []
 }

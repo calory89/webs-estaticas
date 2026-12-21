@@ -67,14 +67,6 @@ A property in Jardim Tókio, Londrina, near the State University (UEL), with a m
 
 https://realhunt.co/deal/br-jardim-tokio-house-34k-g748
 
-### Two-storey 4-bedroom house with a balcony and yard in Rio Claro
-
-€38,179 · Recanto Paraíso, Rio Claro · 220 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living rooms, 2 kitchens, a laundry room, a covered parking space, a balcony, a yard with a tree and 2 rooms under construction. Photos show a green and red house front and a covered terrace. Asking €38,179, about €174/m².
-
-https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao
-
 ### Rural 2-bedroom house with pool and garden in Atibaia, São Paulo
 
 €120,858 · Atibaia, São Paulo · 280 m² · 2 bedrooms · RealHunt score 92 · added 2026-11-28
@@ -90,6 +82,14 @@ https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k
 A 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road. 2 bedrooms (one en-suite with a glass shower screen), a living room connected to the dining room, a kitchen with cupboards, an outside family bathroom, a rear veranda with utility area, a storeroom and covered parking for 2 cars. Porcelain tile floors. Asking €27,628, about €221/m².
 
 https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
+
+### Two-storey 4-bedroom house with a balcony and yard in Rio Claro
+
+€40,360 · Recanto Paraíso, Rio Claro · 220 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living rooms, 2 kitchens, a laundry room, a covered parking space, a balcony, a yard with a tree and 2 rooms under construction. Photos show a green and red house front and a covered terrace. Asking €38,179, about €174/m².
+
+https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao
 
 ### 4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro
 

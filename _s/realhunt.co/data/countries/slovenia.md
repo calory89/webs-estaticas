@@ -122,14 +122,6 @@ A 144 m² house on a 422 m² plot in Jagršče near Cerkno, with a kitchen, livi
 
 https://realhunt.co/deal/si-jagrsce-house-81k-p0zc
 
-### Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko
-
-€105,000 · Ivanjševci, Moravske Toplice (Goričko) · 78 m² · 1 bedrooms · RealHunt score 82 · added 2026-11-21
-
-A traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully adapted in 2010 to 2012. The roof, floors and plaster are new, with new double windows made in the old style, made-to-measure doors and a fresh facade. About 78 m²: an entrance porch, a shower room with WC, a living room, a fitted kitchen with dining area and a bedroom, heated by wood stoves. A 75 m² old farm building and a field come with it, 1,814 m² in all. Both buildings have permits and the title is clear. Energy class F.
-
-https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
-
 ### 101 m² home with a covered courtyard in Koritnica, near Tolmin
 
 €105,000 · Koritnica, Tolmin · 101 m² · RealHunt score 82 · added 2026-12-14
@@ -137,6 +129,14 @@ https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
 A 101 m² home set up as a separate property in a duplex house in a quiet spot in Koritnica near Tolmin, with a covered courtyard and garden shed on a well-kept 187 m² plot. Photos show a yellow house under green mountains. Asking €105,000, about €1,040/m².
 
 https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo
+
+### Restored Prekmurje farmhouse with antique furniture in Ivanjševci, Goričko
+
+€105,000 · Ivanjševci, Moravske Toplice (Goričko) · 78 m² · 1 bedrooms · RealHunt score 82 · added 2026-11-21
+
+A traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully adapted in 2010 to 2012. The roof, floors and plaster are new, with new double windows made in the old style, made-to-measure doors and a fresh facade. About 78 m²: an entrance porch, a shower room with WC, a living room, a fitted kitchen with dining area and a bedroom, heated by wood stoves. A 75 m² old farm building and a field come with it, 1,814 m² in all. Both buildings have permits and the title is clear. Energy class F.
+
+https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
 
 ### Modern semi-detached house with terrace in Ranče, Rače–Fram
 

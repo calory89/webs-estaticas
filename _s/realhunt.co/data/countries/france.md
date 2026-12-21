@@ -577,14 +577,6 @@ This village house of about 125 m2 is arranged over two levels. It has three bed
 
 https://realhunt.co/deal/fr-jaulnay-village-house-fireplace-barn-garden-93k
 
-### Move-in ready 3-bedroom townhouse with attic and parking in Lisle, Dordogne
-
-€97,000 · Lisle, Dordogne · 122 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-28
-
-This move-in ready townhouse in the village of Lisle needs no work and can be lived in straight away. The ground floor has a bright living room, a fitted open-plan kitchen, a utility room of over 15 m², and a WC. Upstairs, three bedrooms include one over 19 m², alongside a dressing room and a shower room. The attic offers roof space with potential for conversion, and there are two parking spaces in front of the house. The home has oil-fired heating, double glazing and mains drainage. Asking €97,000, about €795/m².
-
-https://realhunt.co/deal/fr-lisle-move-in-ready-townhouse-attic-97k
-
 ### Two village houses with a 900 m² garden and a 45 m² garage in a valley near Saint-Girons
 
 €97,000 · Saint-Girons, Ariège · 225 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -592,6 +584,14 @@ https://realhunt.co/deal/fr-lisle-move-in-ready-townhouse-attic-97k
 Two adjoining homes of about 220 m² in all in the heart of a village in a valley of Saint-Girons (Ariège, Pyrenees), with a 900 m² garden. The main house has a living room, a dining room, a kitchen, a shower room, a veranda and two bedrooms upstairs; the second a dining room, a kitchen, a pantry and three bedrooms and a shower room upstairs. A 45 m² garage with a workshop above, oil heating and double glazing. Asking €97,000, about €431/m².
 
 https://realhunt.co/deal/fr-saint-girons-house-97k-u6kx
+
+### Move-in ready 3-bedroom townhouse with attic and parking in Lisle, Dordogne
+
+€97,000 · Lisle, Dordogne · 122 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-28
+
+This move-in ready townhouse in the village of Lisle needs no work and can be lived in straight away. The ground floor has a bright living room, a fitted open-plan kitchen, a utility room of over 15 m², and a WC. Upstairs, three bedrooms include one over 19 m², alongside a dressing room and a shower room. The attic offers roof space with potential for conversion, and there are two parking spaces in front of the house. The home has oil-fired heating, double glazing and mains drainage. Asking €97,000, about €795/m².
+
+https://realhunt.co/deal/fr-lisle-move-in-ready-townhouse-attic-97k
 
 ### Stone town house with a veranda, a balcony and a garden in Villeneuve-sur-Lot
 
@@ -1753,14 +1753,6 @@ A single-storey house of 95 m² on a 633 m² plot in Bruère-Allichamps (Cher), 
 
 https://realhunt.co/deal/fr-bruere-allichamps-house-46k-dgnf
 
-### 5-bedroom stone village house 12 km from Montbard
-
-€49,000 · Montbard, Côte-d'Or · 140 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-14
-
-A charming stone house to renovate 12 km from Montbard (TGV station, 1h06 from Paris Gare de Lyon), with an open living space, dining room and kitchen downstairs and three large bedrooms upstairs, on a 535 m² plot. Photos show exposed beams and wood floors. Asking €49,000, about €350/m².
-
-https://realhunt.co/deal/fr-montbard-house-49k-cmao
-
 ### Three-bedroom terraced house with a courtyard and a separate garden in Le Châtelet
 
 €49,000 · Le Châtelet, Cher · 98 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -1768,6 +1760,14 @@ https://realhunt.co/deal/fr-montbard-house-49k-cmao
 A terraced house of 98 m² in Le Châtelet (Cher, Berry). A spacious entrance, a kitchen open to the living room and a shower room downstairs; three bedrooms and a room with a WC upstairs. A small courtyard, an outbuilding, two parking spaces and a 290 m² garden a few steps away; double glazing, mains drainage, electrics redone in 2021 and electric heating. Agency fees of 11.36% are paid by the buyer. Asking €49,000, about €500/m².
 
 https://realhunt.co/deal/fr-le-chatelet-house-49k-0dnn
+
+### 5-bedroom stone village house 12 km from Montbard
+
+€49,000 · Montbard, Côte-d'Or · 140 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A charming stone house to renovate 12 km from Montbard (TGV station, 1h06 from Paris Gare de Lyon), with an open living space, dining room and kitchen downstairs and three large bedrooms upstairs, on a 535 m² plot. Photos show exposed beams and wood floors. Asking €49,000, about €350/m².
+
+https://realhunt.co/deal/fr-montbard-house-49k-cmao
 
 ### 50 m² flat with city views on the tram line in Le Mans
 

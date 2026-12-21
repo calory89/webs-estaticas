@@ -577,14 +577,6 @@ Esta casa de pueblo de unos 125 m2 se distribuye en dos plantas. Tiene tres dorm
 
 https://realhunt.co/es/deal/fr-jaulnay-village-house-fireplace-barn-garden-93k
 
-### Casa adosada lista para entrar a vivir de 3 dormitorios con ático y parking en Lisle, Dordogne
-
-97.000 € · Lisle, Dordogne · 122 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
-
-Esta casa adosada lista para entrar a vivir en Lisle no necesita obras. La planta baja tiene un salón luminoso, una cocina abierta equipada, un cuarto de servicio de más de 15 m² y un aseo. En la planta alta hay tres dormitorios, uno de más de 19 m², un vestidor y un baño con ducha. El ático tiene espacio bajo cubierta con potencial para convertirlo, y hay dos plazas de aparcamiento frente a la casa. La casa tiene calefacción de gasoil, doble acristalamiento y saneamiento conectado a la red. Precio 97.000 €, unos 795 €/m².
-
-https://realhunt.co/es/deal/fr-lisle-move-in-ready-townhouse-attic-97k
-
 ### Dos casas de pueblo con un jardín de 900 m² y un garaje de 45 m² en un valle cerca de Saint-Girons
 
 97.000 € · Saint-Girons, Ariège · 225 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -592,6 +584,14 @@ https://realhunt.co/es/deal/fr-lisle-move-in-ready-townhouse-attic-97k
 Dos casas adyacentes de aproximadamente 220 m² en total en el corazón de un pueblo en un valle de Saint-Girons (Ariège, Pirineos), con un jardín de 900 m². La casa principal tiene un salón, un comedor, una cocina, un cuarto de ducha, una galería y dos dormitorios arriba; la segunda un comedor, una cocina, una despensa y tres dormitorios y un cuarto de ducha arriba. Un garaje de 45 m² con un taller encima, calefacción de gasoil y doble acristalamiento. Pidiendo 97.000 €, aproximadamente 431 €/m².
 
 https://realhunt.co/es/deal/fr-saint-girons-house-97k-u6kx
+
+### Casa adosada lista para entrar a vivir de 3 dormitorios con ático y parking en Lisle, Dordogne
+
+97.000 € · Lisle, Dordogne · 122 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
+
+Esta casa adosada lista para entrar a vivir en Lisle no necesita obras. La planta baja tiene un salón luminoso, una cocina abierta equipada, un cuarto de servicio de más de 15 m² y un aseo. En la planta alta hay tres dormitorios, uno de más de 19 m², un vestidor y un baño con ducha. El ático tiene espacio bajo cubierta con potencial para convertirlo, y hay dos plazas de aparcamiento frente a la casa. La casa tiene calefacción de gasoil, doble acristalamiento y saneamiento conectado a la red. Precio 97.000 €, unos 795 €/m².
+
+https://realhunt.co/es/deal/fr-lisle-move-in-ready-townhouse-attic-97k
 
 ### Casa de pueblo de piedra con galería, balcón y jardín en Villeneuve-sur-Lot
 
@@ -1753,14 +1753,6 @@ Una casa de una planta de 95 m² en una parcela de 633 m² en Bruère-Allichamps
 
 https://realhunt.co/es/deal/fr-bruere-allichamps-house-46k-dgnf
 
-### Casa de pueblo de piedra de 5 dormitorios a 12 km de Montbard
-
-49.000 € · Montbard, Côte-d'Or · 140 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
-
-Una encantadora casa de piedra para reformar a 12 km de Montbard (estación TGV, 1h06 desde París Gare de Lyon), con una sala de estar abierta, comedor y cocina en la planta baja y tres dormitorios grandes en la planta superior, en una parcela de 535 m². Las fotos muestran vigas vistas y suelos de madera. Precio solicitado 49.000 €, aproximadamente 350 €/m².
-
-https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
-
 ### Casa adosada de tres dormitorios con patio y jardín separado en Le Châtelet
 
 49.000 € · Le Châtelet, Cher · 98 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -1768,6 +1760,14 @@ https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
 Una casa adosada de 98 m² en Le Châtelet (Cher, Berry). Una entrada espaciosa, una cocina abierta al salón y un cuarto de ducha en la planta baja; tres dormitorios y una habitación con WC en la planta alta. Un pequeño patio, un edificio anexo, dos plazas de aparcamiento y un jardín de 290 m² a pocos pasos; acristalamiento doble, desagüe a red, instalación eléctrica reecha en 2021 y calefacción eléctrica. Los gastos de agencia del 11,36% son pagados por el comprador. Pidiendo 49.000 €, aproximadamente 500 €/m².
 
 https://realhunt.co/es/deal/fr-le-chatelet-house-49k-0dnn
+
+### Casa de pueblo de piedra de 5 dormitorios a 12 km de Montbard
+
+49.000 € · Montbard, Côte-d'Or · 140 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una encantadora casa de piedra para reformar a 12 km de Montbard (estación TGV, 1h06 desde París Gare de Lyon), con una sala de estar abierta, comedor y cocina en la planta baja y tres dormitorios grandes en la planta superior, en una parcela de 535 m². Las fotos muestran vigas vistas y suelos de madera. Precio solicitado 49.000 €, aproximadamente 350 €/m².
+
+https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
 
 ### Piso de 50 m² con vistas a la ciudad junto al tranvía en Le Mans
 

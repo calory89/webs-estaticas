@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 11242,
-  "indexable": 10363,
+  "pages": 11258,
+  "indexable": 10379,
   "noindex": 879,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 10344,
+  "pages_with_hreflang": 10360,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 9703,
-  "redirects": 3826,
-  "moved_stubs": 619
+  "with_lastmod": 9719,
+  "redirects": 3810,
+  "moved_stubs": 607
  },
  "failures": [],
  "groups": {
@@ -130,16 +130,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4215,
+   "median_words": 4240,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 638,
-   "indexable": 638,
+   "pages": 642,
+   "indexable": 642,
    "noindex": 0,
-   "median_words": 2118,
+   "median_words": 2117,
    "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,16 +355,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 5142,
+   "median_words": 5175,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 638,
-   "indexable": 638,
+   "pages": 642,
+   "indexable": 642,
    "noindex": 0,
-   "median_words": 2426,
+   "median_words": 2424,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -514,10 +514,10 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 936,
-   "indexable": 936,
+   "pages": 940,
+   "indexable": 940,
    "noindex": 0,
-   "median_words": 1854,
+   "median_words": 1853,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,10 +820,10 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 936,
-   "indexable": 936,
+   "pages": 940,
+   "indexable": 940,
    "noindex": 0,
-   "median_words": 1649,
+   "median_words": 1650,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,8 +1160,8 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 10361,
-   "RealEstateListing: availability left out (advert not confirmed)": 888,
+   "pages with JSON-LD changed": 10377,
+   "RealEstateListing: availability left out (advert not confirmed)": 892,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1216,7 +1216,7 @@
   ]
  },
  "spanish": {
-  "twins": 2267,
+  "twins": 2275,
   "groups": {
    "homes": {
     "pages": 2740,
@@ -1227,9 +1227,9 @@
     "spanish_pct": 0
    },
    "places": {
-    "pages": 1620,
-    "twins": 1620,
-    "words": 1577045,
+    "pages": 1628,
+    "twins": 1628,
+    "words": 1581711,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1244,7 +1244,7 @@
    "content": {
     "pages": 689,
     "twins": 687,
-    "words": 576641,
+    "words": 576642,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1260,17 +1260,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 11242,
-   "indexable": 10363,
+   "checked": 11258,
+   "indexable": 10379,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 340,
-   "click_handler_instead_of_link": 3134,
+   "click_handler_instead_of_link": 3150,
    "year_in_title": 3,
    "no_text_without_javascript": 1,
    "keyword_stuffing": 21,
    "html_over_300kb": 2,
-   "near_identical_pages": 646,
+   "near_identical_pages": 647,
    "fixed_here": 12,
    "links_pointed_past_a_redirect": 12
   },
@@ -1317,10 +1317,10 @@
     "/cheap-houses/cabins-and-cottages-in-sweden: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 3 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
     "/cheap-houses/cabins-and-cottages-in-switzerland: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-switzerland.csv\" onclick=\"var t=this.closest('[data-ls]').querySele",
     "/cheap-houses/cabins-and-cottages-in-united-kingdom: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-united-kingdom.csv\" onclick=\"var t=this.closest('[data-ls]').queryS",
-    "... 3094 more"
+    "... 3110 more"
    ],
    "year_in_title": [
-    "/cheap-houses/new-this-month: Cheap houses added in the last 30 days (2034, from €15,065)",
+    "/cheap-houses/new-this-month: Cheap houses added in the last 30 days (2030, from €15,065)",
     "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
     "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
    ],
@@ -1395,14 +1395,14 @@
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/french-in-estonia (98%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/german-in-estonia (97%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/irish-in-estonia (95%)",
-    "... 606 more"
+    "... 607 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 198,
-   "2": 7025,
-   "3": 3138
+   "2": 7045,
+   "3": 3134
   },
   "noindex": {
    "set by its template": 429,
@@ -1524,16 +1524,16 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 3883,
-     "over": 1002,
+     "pages": 3887,
+     "over": 1004,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 177.3
+       "kb": 178.1
       },
       {
        "path": "/cheap-houses",
-       "kb": 170.6
+       "kb": 171.4
       },
       {
        "path": "/es/homes/denmark",
@@ -1552,7 +1552,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 752,
+     "over": 749,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1609,9 +1609,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 826,
-  "sitemap-prices.xml": 154,
-  "sitemap-cheap-houses.xml": 639,
+  "sitemap-countries.xml": 829,
+  "sitemap-prices.xml": 155,
+  "sitemap-cheap-houses.xml": 643,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 54,
@@ -1677,9 +1677,9 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 115,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 826,
-  "sitemap-es-prices.xml": 154,
-  "sitemap-es-cheap-houses.xml": 639,
+  "sitemap-es-countries.xml": 829,
+  "sitemap-es-prices.xml": 155,
+  "sitemap-es-cheap-houses.xml": 643,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 52,

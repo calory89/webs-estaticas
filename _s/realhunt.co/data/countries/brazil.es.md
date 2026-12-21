@@ -67,14 +67,6 @@ Una propiedad en Jardim Tókio, Londrina, cerca de la Universidad Estatal (UEL),
 
 https://realhunt.co/es/deal/br-jardim-tokio-house-34k-g748
 
-### Casa de dos plantas con 4 dormitorios, balcón y patio en Rio Claro
-
-38.179 € · Recanto Paraíso, Rio Claro · 220 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
-
-Una casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2 salas de estar, 2 cocinas, una sala de lavandería, una plaza de aparcamiento cubierta, un balcón, un patio con un árbol y 2 habitaciones en construcción. Las fotos muestran la fachada de una casa de color verde y rojo y una terraza cubierta. Se piden €38.179, aproximadamente €174/m².
-
-https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao
-
 ### Casa rural de 2 dormitorios con piscina y jardín en Atibaia, São Paulo
 
 120.858 € · Atibaia, São Paulo · 280 m² · 2 dormitorios · nota RealHunt 92 · añadida el 2026-11-28
@@ -90,6 +82,14 @@ https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k
 Una casa de 125 m² en una parcela de 250 m² en Madre Germana 2, a pocos metros de tiendas y la carretera GO-040. 2 dormitorios (uno en suite con mampara de ducha de vidrio), una sala de estar conectada al comedor, una cocina con armarios, un baño familiar exterior, una veranda trasera con zona de utilidad, un trastero y aparcamiento cubierto para 2 coches. Suelos de porcelana. Se pide €27.628, aproximadamente €221/m².
 
 https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo
+
+### Casa de dos plantas con 4 dormitorios, balcón y patio en Rio Claro
+
+40.360 € · Recanto Paraíso, Rio Claro · 220 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2 salas de estar, 2 cocinas, una sala de lavandería, una plaza de aparcamiento cubierta, un balcón, un patio con un árbol y 2 habitaciones en construcción. Las fotos muestran la fachada de una casa de color verde y rojo y una terraza cubierta. Se piden €38.179, aproximadamente €174/m².
+
+https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao
 
 ### Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro
 

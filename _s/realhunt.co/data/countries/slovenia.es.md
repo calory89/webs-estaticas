@@ -122,14 +122,6 @@ Una casa de 144 m² en una parcela de 422 m² en Jagršče cerca de Cerkno, con 
 
 https://realhunt.co/es/deal/si-jagrsce-house-81k-p0zc
 
-### Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, Goričko
-
-105.000 € · Ivanjševci, Moravske Toplice (Goričko) · 78 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-11-21
-
-Una casa tradicional de Prekmurje de alrededor de 1900 en el pueblo tranquilo de Ivanjševci en las colinas de Goričko, cerca de la frontera con Hungría, cuidadosamente adaptada entre 2010 y 2012. El tejado, los suelos y el yeso son nuevos, con nuevas ventanas dobles hechas al estilo antiguo, puertas hechas a medida y una fachada fresca. Aproximadamente 78 m²: un porche de entrada, un cuarto de ducha con WC, una sala de estar, una cocina equipada con comedor y un dormitorio, calefaccionado por estufas de leña. Un edificio de granja antiguo de 75 m² y un campo lo acompañan, 1.814 m² en total. Ambos edificios tienen permisos y el título es claro. Clase energética F.
-
-https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
-
 ### Vivienda de 101 m² con patio cubierto en Koritnica, cerca de Tolmin
 
 105.000 € · Koritnica, Tolmin · 101 m² · nota RealHunt 82 · añadida el 2026-12-14
@@ -137,6 +129,14 @@ https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
 Una vivienda de 101 m² establecida como propiedad independiente en una casa adosada en un lugar tranquilo en Koritnica cerca de Tolmin, con patio cubierto y cobertizo de jardín en una parcela bien mantenida de 187 m². Las fotos muestran una casa amarilla bajo montañas verdes. Precio solicitado €105.000, aproximadamente €1.040/m².
 
 https://realhunt.co/es/deal/si-koritnica-apartment-105k-ymvo
+
+### Casa de labranza de Prekmurje restaurada con muebles antiguos en Ivanjševci, Goričko
+
+105.000 € · Ivanjševci, Moravske Toplice (Goričko) · 78 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-11-21
+
+Una casa tradicional de Prekmurje de alrededor de 1900 en el pueblo tranquilo de Ivanjševci en las colinas de Goričko, cerca de la frontera con Hungría, cuidadosamente adaptada entre 2010 y 2012. El tejado, los suelos y el yeso son nuevos, con nuevas ventanas dobles hechas al estilo antiguo, puertas hechas a medida y una fachada fresca. Aproximadamente 78 m²: un porche de entrada, un cuarto de ducha con WC, una sala de estar, una cocina equipada con comedor y un dormitorio, calefaccionado por estufas de leña. Un edificio de granja antiguo de 75 m² y un campo lo acompañan, 1.814 m² en total. Ambos edificios tienen permisos y el título es claro. Clase energética F.
+
+https://realhunt.co/es/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k
 
 ### Casa pareada moderna con terraza en Ranče, Rače–Fram
 

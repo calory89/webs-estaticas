@@ -16,8 +16,8 @@ Last reading: advert removed | 194
 Last reading: the portal blocked the program | 458
 Last reading: no answer | 6
 Not read by the program yet, or not readable (social posts) | 38
-Marked as no longer for sale | 147
-With the notice "we could not confirm this home is still for sale" | 444
+Marked as no longer for sale | 149
+With the notice "we could not confirm this home is still for sale" | 446
 With a dated check by a person on their page | 3
 
 Computed from the homes on the site on 21 December 2026. "Last reading" is the result of the last time the program opened the advert.

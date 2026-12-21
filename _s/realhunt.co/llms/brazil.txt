@@ -52,10 +52,10 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 94€16,1393-bedroom house with a long veranda near Pipa BeachPipa, Tibau do Sul324 m² · 3 bed · €50/m² · 15 days on RealHuntA 3-bedroom house (two en-suite) with a living and dining room, kitchen and a long tiled veranda, on an 18 × 30 m plot (540 m²) in Tibau do Sul…](https://realhunt.co/deal/br-pipa-house-15k-wtbw)
 - [Score 94€100,733Country house with panoramic views and poolItatiba, São Paulo State290 m² · 2 bed · €347/m² · 23 days on RealHuntSingle-storey country house in Itatiba, São Paulo State.](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k)
 - [Score 93€26,0483-bedroom sobrado townhouseGuarulhos, São Paulo220 m² · 3 bed · €118/m² · 15 days on RealHuntA two-storey sobrado of about 220 m² in Guarulhos, São Paulo, with 3 bedrooms, a living room, a dining room, an open American-style kitchen and a…](https://realhunt.co/deal/br-guarulhos-townhouse-26k-likz)
-- [Score 92€38,179Two-storey 4-bedroom house with a balcony and yard in Rio ClaroRecanto Paraíso, Rio Claro220 m² · 4 bed · €174/m² · 15 days on RealHuntA two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living…](https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao)
 - [Score 92€33,709Main house plus a 2-bedroom second house near UEL in LondrinaJardim Tókio, Londrina169 m² · 5 bed · €199/m² · 15 days on RealHuntA property in Jardim Tókio, Londrina, near the State University (UEL), with a main house of 3 bedrooms, a shared bathroom and 2 parking spaces…](https://realhunt.co/deal/br-jardim-tokio-house-34k-g748)
 - [Score 92€120,858Rural 2-bedroom house with pool and gardenAtibaia, São Paulo280 m² · 2 bed · €432/m² · 23 days on RealHuntThis single-storey rural house offers 280 m² of built area on a 981 m² plot.](https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k)
 - [Score 91€27,6282-bedroom house with en-suite and covered parking in Madre Germana 2, GoiâniaMadre Germana 2, Goiás125 m² · 2 bed · €221/m² · 18 days on RealHuntA 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road.](https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo)
+- [Score 91€40,360Two-storey 4-bedroom house with a balcony and yard in Rio ClaroRecanto Paraíso, Rio Claro220 m² · 4 bed · €183/m² · 15 days on RealHuntA two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living…](https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao)
 - [Score 88€62,6834-bedroom house with garage and front balconyCabo Frio, Rio de Janeiro160 m² · 4 bed · €392/m² · 23 days on RealHuntThis house in Cabo Frio, Rio de Janeiro offers 160 m2 of living space on 1,722 sq ft of land.](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k)
 - [Score 87New€48,760Two-storey house with a barbecue area and a garage for two cars in Cidade Tiradentes, São PauloSão Paulo225 m² · 2 bed · €217/m² · 1 day on RealHuntA house of 225 m² with a registered deed in Cidade Tiradentes, on the east side of São Paulo, about 15 minutes on foot from the Tiradentes bus…](https://realhunt.co/deal/br-sao-paulo-house-49k-zoh6)
 - [Score 87New€56,600Four-bedroom house with a rear annex, a barbecue area and a 300 m² plotSão Leopoldo, Rio Grande do Sul170 m² · 4 bed · €333/m² · 1 day on RealHuntA house of 170 m² on a 300 m² plot in the Feitoria district of São Leopoldo (Rio Grande do Sul, near Porto Alegre).](https://realhunt.co/deal/br-sao-leopoldo-house-57k-7fye)
@@ -90,7 +90,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia](https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo) | Madre Germana 2, Goiás | €27,628 | 125 m² | €221/m² | 2 | 91 | 3 Dec 2026
 [Country estate with two houses and fruit trees near Nova Serrana](https://realhunt.co/deal/br-nova-serrana-house-31k-qqub) | Nova Serrana, Minas Gerais | €30,917 | 350 m² | €88/m² | · | 86 | 14 Dec 2026
 [Main house plus a 2-bedroom second house near UEL in Londrina](https://realhunt.co/deal/br-jardim-tokio-house-34k-g748) | Jardim Tókio, Londrina | €33,709 | 169 m² | €199/m² | 5 | 92 | 6 Dec 2026
-[Two-storey 4-bedroom house with a balcony and yard in Rio Claro](https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao) | Recanto Paraíso, Rio Claro | €38,179 | 220 m² | €174/m² | 4 | 92 | 6 Dec 2026
+[Two-storey 4-bedroom house with a balcony and yard in Rio Claro](https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao) | Recanto Paraíso, Rio Claro | €40,360 | 220 m² | €183/m² | 4 | 91 | 6 Dec 2026
 [Two-storey three-bedroom house with a barbecue area and a two-car garage in Pindamonhangaba](https://realhunt.co/deal/br-pindamonhangaba-house-41k-a9sc) | Pindamonhangaba, São Paulo | €40,674 | 167 m² | €244/m² | 3 | 87 | 20 Dec 2026
 [Two furnished houses on one plot with a party room and parking for six in Pirapora do Bom Jesus](https://realhunt.co/deal/br-pirapora-do-bom-jesus-house-49k-0t6t) | Pirapora do Bom Jesus, São Paulo | €48,601 | 140 m² | €347/m² | 3 | 85 | 20 Dec 2026
 [Two-storey house with a barbecue area and a garage for two cars in Cidade Tiradentes, São Paulo](https://realhunt.co/deal/br-sao-paulo-house-49k-zoh6) | São Paulo | €48,760 | 225 m² | €217/m² | 2 | 87 | 20 Dec 2026
@@ -134,7 +134,7 @@ Region | Homes | Median price
 Tibau do Sul | 2 | €24,216
 Goiás | 1 | €27,628
 Londrina | 1 | €33,709
-Rio Claro | 1 | €38,179
+Rio Claro | 1 | €40,360
 [São Paulo](https://realhunt.co/homes/brazil/sao-paulo) | 8 | €51,841
 Rio Grande do Sul | 1 | €56,600
 Minas Gerais | 2 | €73,140
@@ -190,7 +190,7 @@ Among regions with at least 3 homes on RealHunt, São Paulo has the lowest media
 
 ### More searches in Brazil
 
-By budget [Under €30,000 5](https://realhunt.co/homes/brazil/under-30000) [Under €40,000 8](https://realhunt.co/homes/brazil/under-40000) [Under €50,000 11](https://realhunt.co/homes/brazil/under-50000) [Under €60,000 13](https://realhunt.co/homes/brazil/under-60000) [Under €80,000 17](https://realhunt.co/homes/brazil/under-80000) [Under €150,000 21](https://realhunt.co/homes/brazil/under-150000) [Under €200,000 25](https://realhunt.co/homes/brazil/under-200000)
+By budget [Under €30,000 5](https://realhunt.co/homes/brazil/under-30000) [Under €40,000 7](https://realhunt.co/homes/brazil/under-40000) [Under €50,000 11](https://realhunt.co/homes/brazil/under-50000) [Under €60,000 13](https://realhunt.co/homes/brazil/under-60000) [Under €80,000 17](https://realhunt.co/homes/brazil/under-80000) [Under €150,000 21](https://realhunt.co/homes/brazil/under-150000) [Under €200,000 25](https://realhunt.co/homes/brazil/under-200000)
 
 By setting [By the sea 6](https://realhunt.co/homes/brazil/by-the-sea) [Village houses 3](https://realhunt.co/homes/brazil/village-houses) [In town 16](https://realhunt.co/homes/brazil/in-town)
 
@@ -204,7 +204,7 @@ Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-bra
 
 In pounds and dollars [Under $50,000 9](https://realhunt.co/cheap-houses/under-50000-dollars-in-brazil)
 
-By country [Denmark 488](https://realhunt.co/homes/denmark) [United States 379](https://realhunt.co/homes/united-states) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 16](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 488](https://realhunt.co/homes/denmark) [United States 376](https://realhunt.co/homes/united-states) [France 361](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 16](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 11](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 28 of these 28 homes were checked against the original listing in the last 30 days.
 
@@ -287,14 +287,6 @@ A property in Jardim Tókio, Londrina, near the State University (UEL), with a m
 
 https://realhunt.co/deal/br-jardim-tokio-house-34k-g748
 
-### Two-storey 4-bedroom house with a balcony and yard in Rio Claro
-
-€38,179 · Recanto Paraíso, Rio Claro · 220 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living rooms, 2 kitchens, a laundry room, a covered parking space, a balcony, a yard with a tree and 2 rooms under construction. Photos show a green and red house front and a covered terrace. Asking €38,179, about €174/m².
-
-https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao
-
 ### Rural 2-bedroom house with pool and garden in Atibaia, São Paulo
 
 €120,858 · Atibaia, São Paulo · 280 m² · 2 bedrooms · RealHunt score 92 · added 2026-11-28
@@ -310,6 +302,14 @@ https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k
 A 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road. 2 bedrooms (one en-suite with a glass shower screen), a living room connected to the dining room, a kitchen with cupboards, an outside family bathroom, a rear veranda with utility area, a storeroom and covered parking for 2 cars. Porcelain tile floors. Asking €27,628, about €221/m².
 
 https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
+
+### Two-storey 4-bedroom house with a balcony and yard in Rio Claro
+
+€40,360 · Recanto Paraíso, Rio Claro · 220 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living rooms, 2 kitchens, a laundry room, a covered parking space, a balcony, a yard with a tree and 2 rooms under construction. Photos show a green and red house front and a covered terrace. Asking €38,179, about €174/m².
+
+https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao
 
 ### 4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro
 
