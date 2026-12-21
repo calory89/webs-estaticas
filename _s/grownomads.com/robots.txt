@@ -1,7 +1,31 @@
+# grownomads.com robots.txt (updated 2026-12-21): open to search engines and AI assistants so the site can be found and cited.
+
 User-agent: *
-Allow: /wp-admin/admin-ajax.php
+Allow: /
 Disallow: /wp-admin/
 Disallow: /wp-includes/
 Disallow: /xmlrpc.php
 
-Sitemap: https://grownomads.com/index.php/sitemap.xml
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: YandexBot
+Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /xmlrpc.php
+
+Sitemap: https://grownomads.com/sitemap.xml
