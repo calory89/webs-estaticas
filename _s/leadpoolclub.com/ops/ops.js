@@ -742,6 +742,9 @@ function show() { body.onclick = null; guard(VIEWS[S.tab]); }
 
 (async () => {
   document.documentElement.lang = ES ? 'es' : 'en';
+  const lg0 = $('#lang');
+  // tanda 140: print the open tab or save it as PDF (plan 624: weekly report from Today)
+  if (lg0 && !$('#oprint')) { const pb = document.createElement('button'); pb.type = 'button'; pb.className = 'btn sm'; pb.id = 'oprint'; pb.textContent = t('Print / PDF', 'Imprimir / PDF'); pb.title = t('Print the open tab or save it as PDF', 'Imprime la pestaña abierta o guárdala en PDF'); pb.onclick = () => window.print(); lg0.parentNode.insertBefore(pb, lg0); }
   const lg = $('#lang'); if (lg) { lg.textContent = ES ? 'English' : 'Español'; lg.onclick = () => { localStorage.setItem('lp-lang', ES ? 'en' : 'es'); location.reload(); }; }
   const ttl = $('#ttl'); if (ttl) ttl.textContent = t('Admin console', 'Consola de admin');
   const oa = $('#oldadm'); if (oa) oa.textContent = t('Old admin', 'Admin antiguo');
