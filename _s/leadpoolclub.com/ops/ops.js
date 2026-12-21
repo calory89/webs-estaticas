@@ -86,12 +86,26 @@ async function companies() {
     <div class="row"><select id="org" style="max-width:320px" aria-label="${t('Company', 'Empresa')}">${b.orgs.map((o) => `<option value="${o.id}">${esc(o.name)} (${esc(o.status)})</option>`).join('')}</select>
     <input id="n" type="number" min="1" max="5000" placeholder="${t('Auto size', 'Tamaño automático')}" style="max-width:170px" aria-label="${t('Batch size', 'Tamaño de la tanda')}">
     <label class="row mut" style="gap:6px"><input type="checkbox" id="force" style="width:auto"> ${t('Force (skip the "last batch used" rule)', 'Forzar (saltar la regla de "última tanda trabajada")')}</label>
-    <button class="btn acc" id="rel">${t('Release', 'Soltar tanda')}</button></div><p id="relmsg" style="margin-top:10px"></p></div>
+    <button class="btn" id="relpv" type="button">${t('Preview', 'Vista previa')}</button> <button class="btn acc" id="rel">${t('Release', 'Soltar tanda')}</button></div><p id="relmsg" style="margin-top:10px"></p><div id="relpvo" aria-live="polite"></div></div>
     <div class="card"><h2 style="display:flex;justify-content:space-between;gap:10px;align-items:center">${t('Companies', 'Empresas')}${b.orgs.length > 1 ? `<button class="btn sm" type="button" id="cmpo">${t('Compare two', 'Comparar dos')}</button>` : ''}</h2>${table(b.orgs.map((o, i) => ({ name: o.name, status: o.status, zones: (o.zones || []).join(', '), delivered: o.perf.delivered, used: o.perf.used, positive: o.perf.positive, sales: o.perf.sales, reply_rate: o.perf.reply_rate, health: i, [t('Team', 'Equipo')]: tmn[o.name] || '≤1', [t('Stuck 14 d', 'Parados 14 d')]: stk[o.name] || 0, [t('Hot, no reaction', 'Calientes sin reacción')]: wait[o.name] || 0, tags: ((S.notes[o.id] || {}).tags || []).join(', '), webhook: o.hook, card: i })), null,
       { health: (i) => { const h = health(b.orgs[i]); return `<span class="pill ${h.k}" title="${esc(h.why.join('. '))}">${esc(h.l)}</span>`; }, tags: (v) => v ? esc(v) : '<span class="mut">-</span>', card: (i) => `<button class="btn sm blue" data-card="${i}">${t('Open', 'Abrir')}</button>`, webhook: (h) => h ? `<button class="btn sm" data-copy="${esc(hookBase + h)}">${t('Copy webhook URL', 'Copiar URL del webhook')}</button>` : '-' })}
       <p class="mut">${t('Webhook: the company pastes it in Brevo (Transactional + Marketing webhooks: opened, click, unsubscribed, hard bounce, spam). Opens, clicks and unsubscribes then feed the score.', 'Webhook: la empresa lo pega en Brevo (webhooks de transaccional y marketing: abierto, clic, baja, rebote duro, spam). Así las aperturas, clics y bajas alimentan la nota.')}</p></div>
     <div class="card"><h2>${t('Suggested next batch for every company', 'Próxima tanda sugerida para cada empresa')}</h2>${table(b.orgs.map((o2) => { const [n2, w2] = suggest(o2, st); return { name: o2.name, status: o2.status, health: health(o2).l, suggested: n2 ? n2 : t('wait', 'esperar'), why: w2 }; }), ['name', 'status', 'health', 'suggested', 'why'])}<p class="mut">${t('Only suggestions. You release each batch above.', 'Solo sugerencias. Cada tanda se suelta arriba.')}</p></div>
     <div class="card"><h2>${t('Batches', 'Tandas')}</h2>${table(b.batches, ['org', 'at', 'n', 'used', 'batch_id'], { batch_id: (id) => `<button class="btn sm" data-exp="${id}">${t('Download CSV', 'Descargar CSV')}</button>` })}</div>`;
+  // tanda 141: what the batch would contain right now, without releasing anything (plan 466). Read only.
+  $('#relpv').onclick = async () => {
+    const o = $('#relpvo'); $('#relpv').disabled = true; o.innerHTML = `<p class="mut">${t('Calculating…', 'Calculando…')}</p>`;
+    try {
+      const r = await rpc('lp_admin_batch_preview', { p_org: $('#org').value, p_n: Number($('#n').value) || null, p_force: $('#force').checked });
+      if (!r) throw new Error(t('No answer', 'Sin respuesta'));
+      const li = (a, k) => (a || []).map((x) => `${esc(x[k])} ${nf(x.n)}`).join(' · ') || '-';
+      o.innerHTML = `<div class="card" style="margin-top:10px"><h3 style="margin:0 0 6px">${t('Preview (nothing is released)', 'Vista previa (no se suelta nada)')}</h3>${r.gate ? `<p class="errmsg">${t('Would not release now', 'No se soltaría ahora')}: ${esc(r.gate)}. ${t('Tick Force to skip that rule.', 'Marca Forzar para saltar esa regla.')}</p>` : ''}
+        <p>${t('Leads that would go', 'Leads que irían')}: <b>${nf(r.would_release)}</b> ${t('of', 'de')} ${nf(r.asked)} ${t('asked', 'pedidos')} · ${t('zones', 'zonas')}: ${esc((r.zones || []).join(', ') || '-')}</p>
+        <p class="mut">${t('With a zone score of 30 or more', 'Con nota de zona 30 o más')}: ${nf(r.zone_score_30)} · ${t('70 or more', '70 o más')}: ${nf(r.zone_score_70)} · ${t('ready to buy 50 or more', 'a punto de comprar 50 o más')}: ${nf(r.ready_50)}</p>
+        <p class="mut">${t('Countries', 'Países')}: ${li(r.countries, 'c')}</p><p class="mut">${t('Languages', 'Idiomas')}: ${li(r.languages, 'l')}</p></div>`;
+    } catch (e) { o.innerHTML = `<p class="errmsg">${esc(e.message)}</p>`; }
+    $('#relpv').disabled = false;
+  };
   $('#rel').onclick = async () => {
     $('#rel').disabled = true; $('#relmsg').textContent = t('Releasing…', 'Soltando…');
     try {
