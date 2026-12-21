@@ -11,3 +11,9 @@ var art=document.querySelector('.wrap.art');
 if(art&&document.querySelector('script[type="application/ld+json"]')&&/"Article"/.test(document.head.innerHTML)){var b=document.createElement('div');b.className='lp-prog';document.body.appendChild(b);
  var f=function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;b.style.width=(m>0?Math.min(100,h.scrollTop/m*100):0)+'%'};addEventListener('scroll',f,{passive:true});f()}
 })();
+
+/* tanda 134: prefetch an internal page when the pointer rests on its link (plan 1032). Skips panels, sign-in and data saver. */
+(function(){var c=navigator.connection;if(c&&(c.saveData||/2g/.test(c.effectiveType||'')))return;var done={},t=null;
+function go(a){if(!a||!a.href)return;var u;try{u=new URL(a.href)}catch(e){return}if(u.origin!==location.origin||u.pathname===location.pathname||done[u.pathname]||/^\/(auth|ops|my-leads|dashboard|vault|theresidence)/.test(u.pathname)||/\.(pdf|csv|xml|mp4|jpg|png)$/i.test(u.pathname))return;done[u.pathname]=1;var l=document.createElement('link');l.rel='prefetch';l.href=u.pathname;document.head.appendChild(l)}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;clearTimeout(t);t=setTimeout(function(){go(a)},80)},{passive:true});
+document.addEventListener('touchstart',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)go(a)},{passive:true})})();
