@@ -15,3 +15,6 @@ Promise.all([call('lp_zone_stats'),call('lp_pool_stats')]).then(function(r){var 
 
 /* tanda 122: a zone with no buyer scored 30+ yet says so in words, not as 0; explain under the figure */
 (function(){var st=document.createElement('style');st.textContent='.kpi b.lp-zns{font-size:20px}';document.head.appendChild(st)})();
+
+/* tanda 133: save the zone figures as PDF with the browser's print dialog (plan 290) */
+(function(){var b=document.getElementById('lp-zprint');if(b)b.onclick=function(){window.print()};var st=document.createElement('style');st.textContent='@media print{#lp-zshare,#lp-zprint,#lp-zsh,#lp-znear{display:none!important}}';document.head.appendChild(st)})();
