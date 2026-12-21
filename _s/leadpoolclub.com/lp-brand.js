@@ -8,15 +8,15 @@ fix();new MutationObserver(fix).observe(document.documentElement,{childList:true
 function fix(){var l=(document.documentElement.lang||'en').slice(0,2);document.querySelectorAll('span.text-emerald-300').forEach(function(s){if(s.getAttribute('data-lpreal'))return;var t=s.lastChild;if(t&&t.nodeType===3&&/^\s*Live\s*$/.test(t.nodeValue)){t.nodeValue=W[l]||W.en;s.setAttribute('data-lpx','1')}else if(s.getAttribute('data-lpx')&&t&&t.nodeType===3&&t.nodeValue!==(W[l]||W.en)){t.nodeValue=W[l]||W.en}})}
 fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true,characterData:true});})();
 /* 5-dec-2026: inside the dashboard, quick links to the new panels (My leads for companies, Admin console for admins) */
-(function(){var ADM=['carlos@ecobeachcity.com','carlos@equinoxinvestmentgroup.com','rrppspain@gmail.com'];
+(function(){/* tanda 138: admin emails are no longer written in public code; only their SHA-256 hashes (the real check is lp_is_admin in the database) */ var ADMH=['cc2bec81bb77c6dae2ea7a981102ab4663cc434cdd99a639a312a70a707e88b2','3420ae92f4ea162a7a5dc50d52076b7862d569a007dbe4d70bc4296d1482a029','0bd04fb5a99e48422bf8728a89e91836f62709c2b515a828d2364fd0300842d6'],ISADM=false,LASTE=null; function chk(e){if(e===LASTE)return;LASTE=e;ISADM=false;if(!e||!window.crypto||!crypto.subtle)return;crypto.subtle.digest('SHA-256',new TextEncoder().encode(e)).then(function(b){var h=Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('');ISADM=ADMH.indexOf(h)>=0;var q=document.getElementById('lp-qbar');if(q&&ISADM&&!q.querySelector('a[href="/ops/"]'))q.remove()}).catch(function(){})}
 function email(){try{var v=JSON.parse(localStorage.getItem('sb-gmdalfsvtfhzepyrdmjj-auth-token')||'null');return ((v&&v.user&&v.user.email)||'').toLowerCase()}catch(e){return ''}}
-function bar(){var on=/^\/dashboard/.test(location.pathname),b=document.getElementById('lp-qbar');
+function bar(){chk(email());var on=/^\/dashboard/.test(location.pathname),b=document.getElementById('lp-qbar');
  if(!on){if(b)b.remove();return}
  if(b)return;var es=(document.documentElement.lang||'en').slice(0,2)==='es';
  b=document.createElement('div');b.id='lp-qbar';
  b.setAttribute('style','position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px;font:600 13px Inter,system-ui,sans-serif');
  var s='background:#fff;color:#0f1f3a;border:1px solid #e3e9f2;border-radius:999px;padding:9px 14px;text-decoration:none;box-shadow:0 4px 14px rgba(15,31,58,.12)';
- b.innerHTML='<a href="/my-leads/" style="'+s+'">'+(es?'Mis tandas de leads':'My lead batches')+'</a>'+(ADM.indexOf(email())>=0?'<a href="/ops/" style="'+s+';background:#0f1f3a;color:#fff;border-color:#0f1f3a">Admin console</a>':'');
+ b.innerHTML='<a href="/my-leads/" style="'+s+'">'+(es?'Mis tandas de leads':'My lead batches')+'</a>'+(ISADM?'<a href="/ops/" style="'+s+';background:#0f1f3a;color:#fff;border-color:#0f1f3a">Admin console</a>':'');
  document.body.appendChild(b)}
 bar();setInterval(bar,1500);})();
 
