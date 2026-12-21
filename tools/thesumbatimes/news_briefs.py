@@ -3,6 +3,225 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'culture',
+ 'slug': 'israel-crew-kambaniru-christmas-decoration-sumba-house-pulu-pamba-bata-bokulu-2026',
+ 'slugs': {'es': 'decoracion-navidena-kambaniru-casa-tradicional-sumba-israel-crew-pulu-pamba-bata-bokulu-2026',
+           'id': 'dekorasi-natal-israel-crew-kambaniru-rumah-adat-sumba-pulu-pamba-bata-bokulu-2026'},
+ 'date': '2026-12-22',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Sumba Christmas 2026',
+                     'Christmas in Waingapu',
+                     'Sumba traditional house',
+                     'Pulu Pamba Bata Bokulu',
+                     'East Sumba culture'],
+              'es': ['Navidad en Sumba 2026',
+                     'Navidad en Waingapu',
+                     'casa tradicional de Sumba',
+                     'Pulu Pamba Bata Bokulu',
+                     'cultura de Sumba Oriental'],
+              'id': ['Natal Sumba Timur 2026',
+                     'dekorasi Natal Waingapu',
+                     'rumah adat Sumba',
+                     'Pulu Pamba Bata Bokulu',
+                     'budaya Sumba Timur']},
+ 'en': {'title': 'Kambaniru Christmas display is shaped like a Sumba house',
+        'dek': 'A community group in East Sumba built its Christmas decoration as a traditional house and ties it to '
+               'a local saying about deciding together.',
+        'answer': 'The ISRAEL CREW community in Kambaniru, East Sumba, built its 2026 Christmas decoration in the '
+                  'shape of a traditional Sumba house, Waingapu.Com reported on 21 December. Representative Aprianto '
+                  'said the design reflects the local philosophy Pulu Pamba Bata Bokulu, deliberation to reach '
+                  'agreement in a family spirit. Work began on 8 December and is finished.',
+        'keys': ['Waingapu.Com, 21 December: the ISRAEL CREW community built a Christmas display shaped like a Sumba '
+                 'traditional house beside the main road in Kambaniru.',
+                 'The theme is "Terang di Tengah Kegelapan" (Light in the Darkness), linked in the report to Luke '
+                 '1:5.',
+                 'Representative Aprianto says the design reflects Pulu Pamba Bata Bokulu: deliberation to reach '
+                 'agreement in a family spirit.',
+                 'Construction began on 8 December 2026 and is finished; the report gives no cost, lighting or '
+                 'removal date.'],
+        'visitors': 'A free roadside stop near Waingapu over the holiday week; check the weather first, since BMKG '
+                    'has flagged heavy rain.',
+        'body': '<p>A community group in East Sumba has built its Christmas decoration in the shape of a traditional '
+                'Sumba house, and says the design carries a local saying about reaching decisions together. '
+                'Waingapu.Com reported on Monday 21 December that the ISRAEL CREW community put up the display '
+                'beside the main road in Kambaniru, East Sumba. All dates and times here are WITA (UTC+8).</p><h2>A '
+                'house instead of a fir tree</h2><p>Instead of a conventional Christmas tree, the group used the '
+                'outline of a Sumba traditional house as its centrepiece. Group representative Aprianto told '
+                'Waingapu.Com that the shape was chosen on purpose: the traditional house is seen as a symbol of '
+                'shared life and family values in Sumba society. The theme is "Terang di Tengah Kegelapan" (Light in '
+                'the Darkness), which the report links to Luke 1:5.</p><h2>The saying behind it</h2><p>The design '
+                'draws on the local philosophy Pulu Pamba Bata Bokulu. Aprianto described it, in broad terms, as '
+                'deliberation to reach agreement in a family spirit. He said it should not stay a phrase handed down '
+                'the generations but be practised in daily life, including in how families, congregations, '
+                'government and the wider community talk to each other and settle problems. He also said the display '
+                "carries a message of tolerance, because East Sumba's mixed population needs mutual respect and a "
+                'willingness to live side by side.</p><h2>How it was built</h2><p>All members worked on it through '
+                'gotong royong, the Indonesian tradition of communal work, after first discussing the plan in the '
+                'same deliberative way, the report says. Construction began on 8 December 2026 and the display is '
+                'now finished. Waingapu.Com says it is drawing growing attention from residents as Christmas '
+                'approaches. The report does not say whether it is lit at night, what it cost or how long it will '
+                'stay up. This story rests on one outlet.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p><strong>Visitors:</strong> Christmas is a major holiday in Sumba, and a roadside '
+                'display like this is an easy, free stop in the Waingapu area over the holiday week. If you visit a '
+                'church service, dress modestly and ask before photographing people. Check the weather first: BMKG '
+                'has flagged heavy rain, see <a '
+                'href="/en/living/bmkg-heavy-rain-alert-four-sumba-regencies-20-21-december-2026/">our weather alert '
+                'report</a> and our guide to <a href="/en/things-to-do/sumba-rainy-season/">Sumba in the rainy '
+                'season</a>.</p><p><strong>Residents:</strong> the display is a reminder that community projects '
+                'here are often organised by consultation and shared labour. Joining in, or at least asking, is '
+                'usually the quickest way to be accepted.</p><p><strong>Investors and builders:</strong> the saying '
+                'is a practical clue to how decisions get made. Land, access and community matters in Sumba are '
+                'typically settled by consultation, not by a single signature, so budget time for it. See our report '
+                'on <a href="/en/business/east-sumba-first-customary-land-certificate/">East Sumba\'s customary land '
+                'certificate plan</a>.</p>',
+        'faq': [['What is the Kambaniru Christmas display?',
+                 'According to Waingapu.Com, the ISRAEL CREW community built a Christmas decoration shaped like a '
+                 'Sumba traditional house beside the main road in Kambaniru, East Sumba.'],
+                ['What does Pulu Pamba Bata Bokulu mean?',
+                 'Community representative Aprianto described it, in broad terms, as deliberation to reach agreement '
+                 'in a family spirit.'],
+                ['When was it built?', 'Construction began on 8 December 2026 and is finished, the report says.']]},
+ 'es': {'title': 'El adorno navideño de Kambaniru imita una casa de Sumba',
+        'dek': 'Una comunidad de Sumba Oriental levantó su adorno de Navidad como una casa tradicional y lo vincula '
+               'a un dicho local sobre decidir en común.',
+        'answer': 'La comunidad ISRAEL CREW de Kambaniru, en Sumba Oriental, construyó su adorno de Navidad de 2026 '
+                  'con la forma de una casa tradicional de Sumba, informó Waingapu.Com el 21 de diciembre. Su '
+                  'representante, Aprianto, dijo que el diseño refleja la filosofía local Pulu Pamba Bata Bokulu, '
+                  'deliberar para llegar a un acuerdo con espíritu de familia. Las obras empezaron el 8 de diciembre '
+                  'y ya terminaron.',
+        'keys': ['Waingapu.Com, 21 de diciembre: la comunidad ISRAEL CREW levantó un adorno navideño con forma de '
+                 'casa tradicional de Sumba junto a la carretera principal de Kambaniru.',
+                 'El tema es "Terang di Tengah Kegelapan" (Luz en medio de la oscuridad), vinculado en la noticia '
+                 'con Lucas 1:5.',
+                 'Su representante, Aprianto, dice que el diseño refleja Pulu Pamba Bata Bokulu: deliberar para '
+                 'llegar a un acuerdo con espíritu de familia.',
+                 'Las obras empezaron el 8 de diciembre de 2026 y ya terminaron; la noticia no da coste, iluminación '
+                 'ni fecha de retirada.'],
+        'visitors': 'Una parada gratuita junto a la carretera cerca de Waingapu durante la semana festiva; mire '
+                    'antes el tiempo, porque BMKG ha avisado de lluvias fuertes.',
+        'body': '<p>Una comunidad de Sumba Oriental ha levantado su adorno de Navidad con la forma de una casa '
+                'tradicional de Sumba y asegura que el diseño recoge un dicho local sobre llegar juntos a las '
+                'decisiones. Waingapu.Com informó el lunes 21 de diciembre de que la comunidad ISRAEL CREW instaló '
+                'la obra junto a la carretera principal de Kambaniru, en Sumba Oriental. Todas las fechas y horas '
+                'son WITA (UTC+8).</p><h2>Una casa en lugar de un abeto</h2><p>En vez de un árbol de Navidad '
+                'convencional, el grupo usó la silueta de una casa tradicional de Sumba como pieza central. '
+                'Aprianto, representante del grupo, explicó a Waingapu.Com que la forma se eligió a propósito: la '
+                'casa tradicional se ve como símbolo de la vida compartida y de los valores familiares de la '
+                'sociedad sumbanesa. El tema es "Terang di Tengah Kegelapan" (Luz en medio de la oscuridad), que la '
+                'noticia vincula con Lucas 1:5.</p><h2>El dicho que lo inspira</h2><p>El diseño parte de la '
+                'filosofía local Pulu Pamba Bata Bokulu. Aprianto la describió, a grandes rasgos, como deliberar '
+                'para llegar a un acuerdo con espíritu de familia. Dijo que no debe quedarse en una frase heredada, '
+                'sino practicarse en el día a día, también en cómo se hablan y resuelven los problemas las familias, '
+                'las congregaciones, el gobierno y la comunidad. Añadió que la obra lleva un mensaje de tolerancia, '
+                'porque la población diversa de Sumba Oriental necesita respeto mutuo y voluntad de '
+                'convivir.</p><h2>Cómo se construyó</h2><p>Todos los miembros trabajaron por gotong royong, la '
+                'tradición indonesia del trabajo comunitario, tras hablar antes del plan con ese mismo método '
+                'deliberativo, según la noticia. Las obras empezaron el 8 de diciembre de 2026 y el adorno ya está '
+                'terminado. Waingapu.Com dice que atrae cada vez más atención de los vecinos a medida que se acerca '
+                'la Navidad. La noticia no indica si se ilumina de noche, cuánto costó ni cuánto tiempo seguirá '
+                'instalado. La historia se apoya en un solo medio.</p><h2>Qué significa para visitantes, residentes '
+                'e inversores</h2><p><strong>Visitantes:</strong> la Navidad es una gran fiesta en Sumba y un adorno '
+                'junto a la carretera como este es una parada fácil y gratuita en la zona de Waingapu durante la '
+                'semana festiva. Si asiste a una misa o culto, vista con discreción y pida permiso antes de '
+                'fotografiar a las personas. Mire antes el tiempo: BMKG ha avisado de lluvias fuertes, vea <a '
+                'href="/es/living/bmkg-alerta-lluvias-fuertes-cuatro-regencias-sumba-20-21-diciembre-2026/">nuestra '
+                'alerta meteorológica</a> y la guía de <a '
+                'href="/es/things-to-do/sumba-en-temporada-de-lluvias/">Sumba en la temporada de '
+                'lluvias</a>.</p><p><strong>Residentes:</strong> la obra recuerda que los proyectos comunitarios '
+                'aquí suelen organizarse con consulta y trabajo compartido. Participar, o al menos preguntar, suele '
+                'ser la forma más rápida de ser aceptado.</p><p><strong>Inversores y constructores:</strong> el '
+                'dicho es una pista práctica sobre cómo se toman las decisiones. Los asuntos de tierra, accesos y '
+                'comunidad en Sumba se suelen resolver mediante consulta, no con una sola firma, así que conviene '
+                'reservar tiempo. Vea nuestra noticia sobre el <a '
+                'href="/es/business/sumba-oriental-primer-certificado-tierra-consuetudinaria-ntt/">plan de '
+                'certificado de tierra consuetudinaria en Sumba Oriental</a>.</p>',
+        'faq': [['¿Qué es el adorno navideño de Kambaniru?',
+                 'Según Waingapu.Com, la comunidad ISRAEL CREW levantó un adorno de Navidad con forma de casa '
+                 'tradicional de Sumba junto a la carretera principal de Kambaniru, en Sumba Oriental.'],
+                ['¿Qué significa Pulu Pamba Bata Bokulu?',
+                 'Su representante, Aprianto, lo describió a grandes rasgos como deliberar para llegar a un acuerdo '
+                 'con espíritu de familia.'],
+                ['¿Cuándo se construyó?',
+                 'Las obras empezaron el 8 de diciembre de 2026 y ya terminaron, según la noticia.']]},
+ 'id': {'title': 'Dekorasi Natal Kambaniru berbentuk rumah adat Sumba',
+        'dek': 'Komunitas di Sumba Timur membangun dekorasi Natal berbentuk rumah adat dan mengaitkannya dengan '
+               'filosofi lokal tentang bermusyawarah.',
+        'answer': 'Komunitas ISRAEL CREW di Kambaniru, Sumba Timur, membangun dekorasi Natal 2026 berbentuk rumah '
+                  'adat Sumba, lapor Waingapu.Com pada 21 Desember. Perwakilan komunitas, Aprianto, mengatakan '
+                  'rancangannya mencerminkan filosofi lokal Pulu Pamba Bata Bokulu, yaitu musyawarah untuk mufakat '
+                  'dengan semangat kekeluargaan. Pengerjaan dimulai 8 Desember dan kini selesai.',
+        'keys': ['Waingapu.Com, 21 Desember: komunitas ISRAEL CREW membangun dekorasi Natal berbentuk rumah adat '
+                 'Sumba di pinggir jalan protokol Kambaniru.',
+                 'Temanya "Terang di Tengah Kegelapan", dikaitkan dalam laporan dengan Lukas 1:5.',
+                 'Perwakilan komunitas, Aprianto, mengatakan rancangan itu mencerminkan Pulu Pamba Bata Bokulu: '
+                 'musyawarah untuk mufakat dengan semangat kekeluargaan.',
+                 'Pembangunan dimulai 8 Desember 2026 dan sudah selesai; laporan tidak menyebut biaya, lampu, atau '
+                 'tanggal pembongkaran.'],
+        'visitors': 'Persinggahan gratis di pinggir jalan dekat Waingapu selama pekan libur; cek cuaca dulu karena '
+                    'BMKG telah mengingatkan hujan lebat.',
+        'body': '<p>Sebuah komunitas di Sumba Timur membangun dekorasi Natal berbentuk rumah adat Sumba dan '
+                'mengatakan rancangannya membawa filosofi lokal tentang mengambil keputusan bersama. Waingapu.Com '
+                'melaporkan pada Senin 21 Desember bahwa komunitas ISRAEL CREW memasang dekorasi itu di pinggir '
+                'jalan protokol Kambaniru, Sumba Timur. Semua tanggal dan jam di sini memakai WITA '
+                '(UTC+8).</p><h2>Rumah adat, bukan pohon cemara</h2><p>Alih-alih pohon Natal biasa, kelompok ini '
+                'memakai bentuk rumah adat Sumba sebagai pusat dekorasi. Perwakilan komunitas, Aprianto, mengatakan '
+                'kepada Waingapu.Com bahwa bentuk itu dipilih dengan sengaja: rumah adat dipandang sebagai simbol '
+                'kehidupan bersama dan nilai kekeluargaan masyarakat Sumba. Temanya "Terang di Tengah Kegelapan", '
+                'yang dalam laporan dikaitkan dengan Lukas 1:5.</p><h2>Filosofi di baliknya</h2><p>Rancangan ini '
+                'bertumpu pada filosofi lokal Pulu Pamba Bata Bokulu. Aprianto menggambarkannya secara garis besar '
+                'sebagai musyawarah untuk mencapai mufakat dengan semangat kekeluargaan. Ia mengatakan nilai itu '
+                'tidak boleh berhenti sebagai ungkapan turun-temurun, melainkan dihidupi sehari-hari, termasuk dalam '
+                'cara keluarga, jemaat, pemerintah, dan masyarakat berkomunikasi dan menyelesaikan masalah. Ia juga '
+                'menyebut dekorasi ini membawa pesan toleransi, karena masyarakat Sumba Timur yang beragam perlu '
+                'saling menghargai dan hidup berdampingan.</p><h2>Cara pengerjaannya</h2><p>Seluruh anggota '
+                'mengerjakannya secara gotong royong, setelah lebih dulu bermusyawarah dengan semangat yang sama, '
+                'menurut laporan itu. Pembangunan dimulai pada 8 Desember 2026 dan dekorasi kini telah selesai. '
+                'Waingapu.Com menyebut dekorasi ini kian menarik perhatian warga menjelang Natal. Laporan tidak '
+                'menyebut apakah dekorasi menyala pada malam hari, berapa biayanya, atau sampai kapan dipasang. '
+                'Berita ini bersumber dari satu media.</p><h2>Apa artinya bagi pengunjung, warga, dan '
+                'investor</h2><p><strong>Pengunjung:</strong> Natal adalah hari raya besar di Sumba, dan dekorasi di '
+                'pinggir jalan seperti ini menjadi persinggahan mudah dan gratis di sekitar Waingapu selama pekan '
+                'libur. Jika Anda mengikuti ibadah, berpakaianlah sopan dan minta izin sebelum memotret orang. Cek '
+                'cuaca dulu: BMKG telah mengingatkan hujan lebat, lihat <a '
+                'href="/id/living/bmkg-siaga-hujan-lebat-empat-kabupaten-sumba-20-21-desember-2026/">laporan '
+                'peringatan cuaca kami</a> dan panduan <a href="/id/things-to-do/sumba-saat-musim-hujan/">Sumba di '
+                'musim hujan</a>.</p><p><strong>Warga:</strong> dekorasi ini mengingatkan bahwa proyek komunitas di '
+                'sini sering diatur lewat musyawarah dan kerja bersama. Ikut terlibat, atau setidaknya bertanya, '
+                'biasanya cara tercepat untuk diterima.</p><p><strong>Investor dan pembangun:</strong> filosofi ini '
+                'menjadi petunjuk praktis tentang cara keputusan diambil. Urusan tanah, akses, dan masyarakat di '
+                'Sumba umumnya diselesaikan lewat musyawarah, bukan satu tanda tangan, jadi sediakan waktu untuk '
+                'itu. Baca juga laporan kami tentang <a '
+                'href="/id/business/sumba-timur-sertifikat-tanah-adat-pertama-ntt/">rencana sertifikat tanah ulayat '
+                'di Sumba Timur</a>.</p>',
+        'faq': [['Apa dekorasi Natal di Kambaniru itu?',
+                 'Menurut Waingapu.Com, komunitas ISRAEL CREW membangun dekorasi Natal berbentuk rumah adat Sumba di '
+                 'pinggir jalan protokol Kambaniru, Sumba Timur.'],
+                ['Apa arti Pulu Pamba Bata Bokulu?',
+                 'Perwakilan komunitas, Aprianto, menggambarkannya secara garis besar sebagai musyawarah untuk '
+                 'mufakat dengan semangat kekeluargaan.'],
+                ['Kapan dekorasi ini dibangun?',
+                 'Pembangunan dimulai 8 Desember 2026 dan sudah selesai, menurut laporan itu.']]},
+ 'sources': [['Waingapu.Com: Bukan Sekadar Dekorasi Natal, Israel Crew Kambaniru Angkat Filosofi Pulu Pamba Bata '
+              'Bokulu (21 Dec 2026)',
+              'https://www.waingapu.com/bukan-sekadar-dekorasi-natal-israel-crew-kambaniru-angkat-filosofi-pulu-pamba-bata-bokulu/']],
+ 'image': {'ai': False,
+           'credit': 'Irfantraveller',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Traditional_Sumba_House_in_Rende_Village.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: traditional houses and stone tombs in Rende village, East Sumba, 2014. It '
+                             'does not show the Christmas decoration in Kambaniru. Photo: Irfantraveller, CC BY-SA '
+                             '4.0.',
+                       'es': 'Foto de archivo: casas tradicionales y tumbas de piedra en la aldea de Rende, Sumba '
+                             'Oriental, 2014. No muestra el adorno navideño de Kambaniru. Foto: Irfantraveller, CC '
+                             'BY-SA 4.0.',
+                       'id': 'Foto arsip: rumah adat dan kubur batu di Desa Rende, Sumba Timur, 2014. Foto ini tidak '
+                             'menunjukkan dekorasi Natal di Kambaniru. Foto: Irfantraveller, CC BY-SA 4.0.'}}},
 {'section': 'living',
  'slug': 'bmkg-heavy-rain-alert-four-sumba-regencies-20-21-december-2026',
  'slugs': {'es': 'bmkg-alerta-lluvias-fuertes-cuatro-regencias-sumba-20-21-diciembre-2026',
@@ -11,7 +230,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
+ 
  'keywords': {'en': ['Sumba weather alert',
                      'Sumba heavy rain December 2026',
                      'BMKG Sumba warning',
