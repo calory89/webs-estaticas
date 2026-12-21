@@ -2,9 +2,9 @@
 
 Entre las 128 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 20 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 21 de diciembre de 2026.
 
-Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -23,7 +23,7 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Roslev | Dinamarca | 8 | 90 | 94 | 60.322 € | 314 € |
 | Djerba | Túnez | 6 | 90 | 93 | 135.438 € | 542 € |
 | Puy-de-Dôme | Francia | 6 | 90 | 91 | 67.840 € | 429 € |
-| North Jutland | Dinamarca | 82 | 89 | 98 | 99.900 € | 681 € |
+| North Jutland | Dinamarca | 84 | 89 | 98 | 99.900 € | 666 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Gauteng | Sudáfrica | 26 | 89 | 92 | 59.049 € | 293 € |
 | Funen | Dinamarca | 19 | 89 | 94 | 93.100 € | 717 € |
@@ -144,7 +144,7 @@ Actualizado el 20 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.737 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.740 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

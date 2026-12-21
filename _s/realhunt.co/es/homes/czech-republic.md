@@ -1,6 +1,6 @@
 Título: Casas en venta en la República Checa (3, desde 130.900 €)
 URL: https://realhunt.co/es/homes/czech-republic
-Actualizado: 2026-12-20
+Actualizado: 2026-12-21
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en la República Checa
@@ -9,7 +9,7 @@ Lista cambiada por última vez el 21 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 130.900 € mediana 159.600 €
 
-RealHunt tiene hoy 3 casas en venta en la República Checa, con precios de 130.900 € a 179.700 €. La más barata cuesta 130.900 €: [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), en Lomnička (120 m², 1 dormitorio). El precio mediano es de 159.600 € (1.464 €/m²), frente a 93.425 € (723 €/m²) de las 2737 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 3 casas en venta en la República Checa, con precios de 130.900 € a 179.700 €. La más barata cuesta 130.900 €: [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k), en Lomnička (120 m², 1 dormitorio). El precio mediano es de 159.600 € (1.464 €/m²), frente a 93.423 € (721 €/m²) de las 2740 viviendas de RealHunt en 45 países.
 
 Viviendas
 3
@@ -29,15 +29,15 @@ Tamaño mediano
 Mejor nota
 85
 
-Datos del 20 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 21 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Czech+Republic)
 
-- [Nota 85130.900 €Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, ChebLomnička, región de Karlovy Vary120 m² · 1 dorm. · 1.091 €/m² · 30 días en RealHuntPidiendo 3.182.000 CZK (aproximadamente 130.900 euros).](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k)
-- [Nota 84159.600 €Casa unifamiliar renovada con terraza de 50 m² y gran jardín en ČástohosticeČastohostice, región de Vysočina109 m² · 3 dorm. · 1.464 €/m² · 29 días en RealHuntSe pide 3.900.000 CZK (aproximadamente 159.600 €), una venta privada sin agencia.](https://realhunt.co/es/deal/cz-castohostice-renovated-four-room-house-big-garden-160k)
-- [Nota 77179.700 €Piso luminoso con dos largos balcones y vistas sobre la ciudad antigua de LitoměřiceLitoměřice, región de Ústí nad Labem61 m² · 1 dorm. · 2.946 €/m² · 29 días en RealHuntCuota de comunidad no indicadaSe pide 4.390.000 CZK (aproximadamente 179.700 €).](https://realhunt.co/es/deal/cz-litomerice-two-balcony-flat-old-town-view-180k)
+- [Nota 85130.900 €Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, ChebLomnička, región de Karlovy Vary120 m² · 1 dorm. · 1.091 €/m² · 31 días en RealHuntPidiendo 3.182.000 CZK (aproximadamente 130.900 euros).](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k)
+- [Nota 84159.600 €Casa unifamiliar renovada con terraza de 50 m² y gran jardín en ČástohosticeČastohostice, región de Vysočina109 m² · 3 dorm. · 1.464 €/m² · 30 días en RealHuntSe pide 3.900.000 CZK (aproximadamente 159.600 €), una venta privada sin agencia.](https://realhunt.co/es/deal/cz-castohostice-renovated-four-room-house-big-garden-160k)
+- [Nota 77179.700 €Piso luminoso con dos largos balcones y vistas sobre la ciudad antigua de LitoměřiceLitoměřice, región de Ústí nad Labem61 m² · 1 dorm. · 2.946 €/m² · 30 días en RealHuntCuota de comunidad no indicadaSe pide 4.390.000 CZK (aproximadamente 179.700 €).](https://realhunt.co/es/deal/cz-litomerice-two-balcony-flat-old-town-view-180k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -57,7 +57,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dónde: región de Karlovy Vary (1), región de Ústí nad Labem (1), región de Vysočina (1).
 - Extras que mencionan los anuncios: 2 con jardín, 3 con terraza, 2 con garaje.
 - Notas: de 77 a 85 sobre 98. La de mejor nota: [Casa de ladrillo mantenida con bomba de calor y jardín en Lomnička cerca de Plesná, Cheb](https://realhunt.co/es/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k).
-- La más reciente, añadida el 21 de noviembre de 2026: [Casa unifamiliar renovada con terraza de 50 m² y gran jardín en Částohostice](https://realhunt.co/es/deal/cz-castohostice-renovated-four-room-house-big-garden-160k). 3 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 21 de noviembre de 2026: [Casa unifamiliar renovada con terraza de 50 m² y gran jardín en Částohostice](https://realhunt.co/es/deal/cz-castohostice-renovated-four-room-house-big-garden-160k). 2 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en la República Checa
 
@@ -99,7 +99,7 @@ Sí. Los extranjeros pueden comprar viviendas y terrenos en la República Checa 
 
 Por presupuesto [Menos de 200.000 € 3](https://realhunt.co/es/homes/czech-republic/under-200000)
 
-Por país [Dinamarca 485](https://realhunt.co/es/homes/denmark) [Estados Unidos 379](https://realhunt.co/es/homes/united-states) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 114](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Canadá 74](https://realhunt.co/es/homes/canada) [Sudáfrica 54](https://realhunt.co/es/homes/south-africa) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 16](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Finlandia 9](https://realhunt.co/es/homes/finland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Dinamarca 488](https://realhunt.co/es/homes/denmark) [Estados Unidos 379](https://realhunt.co/es/homes/united-states) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 114](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Canadá 74](https://realhunt.co/es/homes/canada) [Sudáfrica 54](https://realhunt.co/es/homes/south-africa) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 16](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Finlandia 9](https://realhunt.co/es/homes/finland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [Austria 3](https://realhunt.co/es/homes/austria)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 3 de estas 3 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -110,4 +110,4 @@ Estos anuncios proceden de bezrealitky.cz (3). RealHunt no es una inmobiliaria y
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en la República Checa](https://realhunt.co/es/sitemap/czech-republic)
 
 ---
-Fuente: https://realhunt.co/es/homes/czech-republic (RealHunt, 2026-12-20). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/czech-republic (RealHunt, 2026-12-21). Licencia CC BY 4.0: se puede citar con un enlace a la página.

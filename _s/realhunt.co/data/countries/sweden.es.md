@@ -1,8 +1,8 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 211 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 211 casas es de 71.610 € (611 € por m², calculado con las 193 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 21 de diciembre de 2026, RealHunt publica 211 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 211 casas es de 71.610 € (611 € por m², calculado con las 193 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 178.900 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https:/
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay normas de ciudadanía o residencia para comprar una vivienda en Suecia, pero necesitas un número de identidad personal sueco o número de coordinación (samordningsnummer) para registrar la propiedad. |
 | Impuesto anual sobre la vivienda | Las casas pagan una tasa municipal sobre la propiedad (kommunal fastighetsavgift) de 10.425 SEK en 2026, o el 0,75% del valor fiscal si es menor. |
-| Fecha de estas cifras | 20 de diciembre de 2026 |
+| Fecha de estas cifras | 21 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -337,14 +337,6 @@ Una casa de 1907 en Industrivägen 11 en Järnforsen (municipio de Hultsfred, Sm
 
 https://realhunt.co/es/deal/se-jarnforsen-house-51k-0195
 
-### Villa de 1957 con garaje y balcón en Torsby
-
-51.646 € · Torsby, Värmland, Sweden · 95 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
-
-Una villa unifamiliar construida en 1957 con 95 m² de espacio habitable más 58 m² de espacio secundario en una parcela de 1.070 m² en Torsby, Värmland. 5 habitaciones, 3 de ellas dormitorios. El anuncio menciona un garaje, un balcón, una galería, un sótano y conexión de fibra óptica. Calefacción: bomba de calor geotérmica y caldera de leña. Cercano: una tienda de alimentación, un lugar para nadar y una parada de autobús. Costes de funcionamiento aproximados de 46.700 kr al año según el vendedor. Precio solicitado 595.000 kr (aproximadamente 51.646 €), aproximadamente 544 €/m².
-
-https://realhunt.co/es/deal/se-torsby-villa-52k-8112
-
 ### Villa de 1940 con dos garajes y parcela de 3.511 m² cerca del río Råneälven
 
 51.646 € · Södra Orrbyn, Råneå, Norrbotten, Sweden · 117 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
@@ -352,6 +344,14 @@ https://realhunt.co/es/deal/se-torsby-villa-52k-8112
 Una villa de 1940 de 117 m² más 41 m² de sótano en Södra Orrbyn cerca del río Råneälven, en dos parcelas de 3.511 m² en conjunto. Cocina con espacio para mesa de comedor, dos habitaciones conectadas y un baño en la planta baja; dos dormitorios grandes, tres nichos para dormir y un balcón en la planta alta; un sótano con sala de calderas, almacenamiento, bodega y una sauna simple. Bomba de calor aire, estufa de leña y fibra. Un garaje climatizado, un garaje sin climatizar, un gran cobertizo y una casa de almacenamiento. Inspeccionado por Anticimex; el informe señala mantenimiento parcialmente diferido. Pidiendo 595.000 kr (aproximadamente €51.646), aproximadamente €441/m².
 
 https://realhunt.co/es/deal/se-ranea-villa-52k-0212
+
+### Villa de 1957 con garaje y balcón en Torsby
+
+51.646 € · Torsby, Värmland, Sweden · 95 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
+
+Una villa unifamiliar construida en 1957 con 95 m² de espacio habitable más 58 m² de espacio secundario en una parcela de 1.070 m² en Torsby, Värmland. 5 habitaciones, 3 de ellas dormitorios. El anuncio menciona un garaje, un balcón, una galería, un sótano y conexión de fibra óptica. Calefacción: bomba de calor geotérmica y caldera de leña. Cercano: una tienda de alimentación, un lugar para nadar y una parada de autobús. Costes de funcionamiento aproximados de 46.700 kr al año según el vendedor. Precio solicitado 595.000 kr (aproximadamente 51.646 €), aproximadamente 544 €/m².
+
+https://realhunt.co/es/deal/se-torsby-villa-52k-8112
 
 ### Casa de ladrillo de 1956 con tres dormitorios, sótano y garaje en el centro de Bräcke
 
@@ -537,14 +537,6 @@ Una villa unifamiliar construida en 1970 con 107 m² de espacio habitable más 1
 
 https://realhunt.co/es/deal/se-skinnskatteberg-villa-59k-3891
 
-### Villa de 1932 con garaje e invernadero en Rydaholm
-
-60.326 € · Rydaholm, Jönköping County, Sweden · 110 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
-
-Una villa unifamiliar construida en 1932 con 110 m² de espacio habitable más 84 m² de espacio secundario en una parcela de 1.230 m² en Rydaholm, provincia de Jönköping. 4 habitaciones, 3 de ellas dormitorios. El anuncio menciona un garaje, un invernadero y un sótano. Calefacción: calefacción por distrito. Costes de funcionamiento aproximados de 59.500 kr al año según el vendedor. Precio solicitado 695.000 kr (aproximadamente 60.326 €), aproximadamente 548 €/m².
-
-https://realhunt.co/es/deal/se-rydaholm-villa-60k-6158
-
 ### Villa bien conservada de 1958 con verandas, chimenea y bomba de calor en Mörlunda
 
 60.326 € · Mörlunda, Hultsfred, Kalmar, Sweden · 130 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
@@ -552,6 +544,14 @@ https://realhunt.co/es/deal/se-rydaholm-villa-60k-6158
 Una villa bien conservada de finales de los años 50 de 130 m² más 85 m² de sótano con muchos detalles originales, en una parcela de jardín de 980 m² que da al bosque en Mörlunda. Una veranda sur soleada, un vestíbulo con parquet y una escalera de roble, una cocina con armarios de roble, una sala de estar y comedor abiertos con chimenea abierta y una terraza este cubierta, tres dormitorios y un cuarto de baño de los años 50 preservado en la planta baja, una sala familiar, un aseo y un cuarto dormitorio arriba, un sótano con una habitación de invitados, sala de ocio, lavandería, bodega y bomba de calor de fuente terrestre. Jardín maduro con árboles frutales, una casita de juegos y un garaje. Vendido por una herencia. Se pide 695.000 kr (unos €60.326), unos €464/m².
 
 https://realhunt.co/es/deal/se-morlunda-villa-60k-7882
+
+### Villa de 1932 con garaje e invernadero en Rydaholm
+
+60.326 € · Rydaholm, Jönköping County, Sweden · 110 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
+
+Una villa unifamiliar construida en 1932 con 110 m² de espacio habitable más 84 m² de espacio secundario en una parcela de 1.230 m² en Rydaholm, provincia de Jönköping. 4 habitaciones, 3 de ellas dormitorios. El anuncio menciona un garaje, un invernadero y un sótano. Calefacción: calefacción por distrito. Costes de funcionamiento aproximados de 59.500 kr al año según el vendedor. Precio solicitado 695.000 kr (aproximadamente 60.326 €), aproximadamente 548 €/m².
+
+https://realhunt.co/es/deal/se-rydaholm-villa-60k-6158
 
 ### Villa de 1980 con garaje y balcón en Karlskoga
 

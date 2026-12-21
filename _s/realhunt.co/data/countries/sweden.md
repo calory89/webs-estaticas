@@ -1,8 +1,8 @@
 # Cheap homes in Sweden: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 211 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 211 homes is €71,610 (€611 per m², from the 193 homes with a known size); the cheapest costs €17,283 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 21 December 2026, RealHunt lists 211 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 211 homes is €71,610 (€611 per m², from the 193 homes with a known size); the cheapest costs €17,283 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/sweden · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/sweden · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://rea
 | Taxes and fees to buy | 1.5–3.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership. |
 | Yearly property tax | Houses pay a municipal property fee (kommunal fastighetsavgift) of SEK 10,425 in 2026, or 0.75% of the tax value if that is lower. |
-| Date of these figures | 20 December 2026 |
+| Date of these figures | 21 December 2026 |
 
 ## Costs and taxes
 
@@ -337,14 +337,6 @@ A house from 1907 at Industrivägen 11 in Järnforsen (Hultsfred municipality, S
 
 https://realhunt.co/deal/se-jarnforsen-house-51k-0195
 
-### 1957 villa with a garage and a balcony in Torsby
-
-€51,646 · Torsby, Värmland, Sweden · 95 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
-
-A detached villa built in 1957 with 95 m² of living space plus 58 m² of secondary space on a 1,070 m² plot in Torsby, Värmland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a balcony, a veranda, a basement and fibre broadband. Heating: a ground-source heat pump and a wood boiler. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 46,700 kr a year according to the seller. Asking 595,000 kr (about €51,646), about €544/m².
-
-https://realhunt.co/deal/se-torsby-villa-52k-8112
-
 ### 1940 villa with two garages and a 3,511 m² plot near the Råneälven river
 
 €51,646 · Södra Orrbyn, Råneå, Norrbotten, Sweden · 117 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-14
@@ -352,6 +344,14 @@ https://realhunt.co/deal/se-torsby-villa-52k-8112
 A 1940 villa of 117 m² plus 41 m² of basement in Södra Orrbyn near the Råneälven river, on two plots of 3,511 m² together. Kitchen with room for a dining table, two connecting rooms and a bathroom downstairs; two large bedrooms, three sleeping alcoves and a balcony upstairs; a basement with a boiler room, storage, root cellar and a simple sauna. Air heat pump, wood stove and fibre. A heated garage, an unheated garage, a large carport and a storehouse. Inspected by Anticimex; the report notes partly deferred maintenance. Asking 595,000 kr (about €51,646), about €441/m².
 
 https://realhunt.co/deal/se-ranea-villa-52k-0212
+
+### 1957 villa with a garage and a balcony in Torsby
+
+€51,646 · Torsby, Värmland, Sweden · 95 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-14
+
+A detached villa built in 1957 with 95 m² of living space plus 58 m² of secondary space on a 1,070 m² plot in Torsby, Värmland. 5 rooms, 3 of them bedrooms. The listing mentions a garage, a balcony, a veranda, a basement and fibre broadband. Heating: a ground-source heat pump and a wood boiler. Nearby: a food shop, a swimming spot and a bus stop. Running costs about 46,700 kr a year according to the seller. Asking 595,000 kr (about €51,646), about €544/m².
+
+https://realhunt.co/deal/se-torsby-villa-52k-8112
 
 ### Brick 1956 house with three bedrooms, a basement and a garage in central Bräcke
 
@@ -537,14 +537,6 @@ A detached villa built in 1970 with 107 m² of living space plus 132 m² of seco
 
 https://realhunt.co/deal/se-skinnskatteberg-villa-59k-3891
 
-### 1932 villa with a garage and a greenhouse in Rydaholm
-
-€60,326 · Rydaholm, Jönköping County, Sweden · 110 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
-
-A detached villa built in 1932 with 110 m² of living space plus 84 m² of secondary space on a 1,230 m² plot in Rydaholm, Jönköping County. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a greenhouse and a basement. Heating: district heating. Running costs about 59,500 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €548/m².
-
-https://realhunt.co/deal/se-rydaholm-villa-60k-6158
-
 ### Well-kept 1958 villa with verandas, fireplace and heat pump in Mörlunda
 
 €60,326 · Mörlunda, Hultsfred, Kalmar, Sweden · 130 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-14
@@ -552,6 +544,14 @@ https://realhunt.co/deal/se-rydaholm-villa-60k-6158
 A well-kept late-1950s villa of 130 m² plus 85 m² of basement with many original details, on a 980 m² garden plot backing onto woodland in Mörlunda. A sunny south veranda, a hall with parquet and an oak staircase, a kitchen with oak cabinets, an open living and dining room with an open fireplace and a covered east terrace; three bedrooms and a preserved 1950s bathroom on the ground floor, a family room, a toilet and a fourth bedroom upstairs; a basement with a guest room, hobby room, laundry, root cellar and ground-source heat pump. Mature garden with fruit trees, a playhouse and a garage. Sold by an estate. Asking 695,000 kr (about €60,326), about €464/m².
 
 https://realhunt.co/deal/se-morlunda-villa-60k-7882
+
+### 1932 villa with a garage and a greenhouse in Rydaholm
+
+€60,326 · Rydaholm, Jönköping County, Sweden · 110 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
+
+A detached villa built in 1932 with 110 m² of living space plus 84 m² of secondary space on a 1,230 m² plot in Rydaholm, Jönköping County. 4 rooms, 3 of them bedrooms. The listing mentions a garage, a greenhouse and a basement. Heating: district heating. Running costs about 59,500 kr a year according to the seller. Asking 695,000 kr (about €60,326), about €548/m².
+
+https://realhunt.co/deal/se-rydaholm-villa-60k-6158
 
 ### 1980 villa with a garage and a balcony in Karlskoga
 

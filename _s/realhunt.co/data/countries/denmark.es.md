@@ -1,24 +1,24 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 485 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 485 casas es de 86.400 € (512 € por m², calculado con las 483 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 21 de diciembre de 2026, RealHunt publica 488 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 488 casas es de 86.400 € (508 € por m², calculado con las 486 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 485 |
+| Casas en RealHunt | 488 |
 | Precio de salida mediano | 86.400 € |
-| Precio mediano por m² | 512 € (483 casas de superficie conocida) |
+| Precio mediano por m² | 508 € (486 casas de superficie conocida) |
 | Superficie mediana | 154 m² |
 | La más barata y la más cara | 17.158 € · 2.742.952 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan el impuesto sobre el valor de la vivienda (ejendomsværdiskat) del 0,51% sobre el 80% de la valoración oficial (1,4% por encima de 9,2 millones de DKK) más el impuesto municipal sobre el suelo (grundskyld) al tipo que fija cada municipio, con un máximo del 30 por mil del valor del suelo. |
-| Fecha de estas cifras | 20 de diciembre de 2026 |
+| Fecha de estas cifras | 21 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 485 casas, de mejor a peor nota
+## Las 488 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -1693,6 +1693,14 @@ Una villa familiar de 216 m² en dos plantas en Vester Hvidbjerg en Mors, con ci
 
 https://realhunt.co/es/deal/dk-v-hvidbjerg-house-64k-e517
 
+### Villa bien cuidada con gran jardín cerca de Sindal
+
+63.700 € · Sindal, North Jutland · 190 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-21
+
+En el tranquilo campo de Hørmested, cerca de Sindal, esta villa bien cuidada de 190 m² está en una parcela de 2.265 m² con un jardín frondoso y maduro. El salón luminoso se abre al comedor, la cocina es clara y moderna, y hay dos baños y dormitorios abuhardillados en la planta alta. Precio: 475.000 DKK, unos 63.700 € (unos 335 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-sindal-villa-64k-f6faf2
+
 ### Casa con carácter, puertas francesas y sala de jardín en Husby, Funen
 
 66.332 € · Husby, Ejby, Funen · 183 m² · nota RealHunt 90 · añadida el 2026-12-13
@@ -2084,6 +2092,14 @@ https://realhunt.co/es/deal/dk-flemlose-solar-villa-garden-93k
 Esta casa fue construida en 1904 y ha sido totalmente modernizada, con nuevas instalaciones eléctricas, de agua y de calefacción de la renovación de 2012 y 2013. Cuenta con un tejado parcialmente nuevo, buenas ventanas térmicas, aislamiento extra y una calificación energética C. La vivienda de 134 m2 incluye 44 m2 en la primera planta, con una acogedora sala de estar, una habitación grande, una cocina luminosa con suelo radiante y un baño con plato de ducha. La parcela mide 429 m2 e incluye un jardín cerrado y una terraza cubierta, y hay un edificio auxiliar con dos habitaciones adecuadas para taller o almacenaje. La casa está a poca distancia a pie de la calle comercial y cerca de escuelas, una guardería, un centro deportivo y cultural y transporte público. Precio 695.000 DKK (unos €93.100), unos €695/m².
 
 https://realhunt.co/es/deal/dk-brovst-renovated-house-garden-93k
+
+### Villa reformada de cinco dormitorios en Simmelkær
+
+93.100 € · Sunds, Central Jutland · 214 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-21
+
+En el centro de Simmelkær, cerca de Sunds, esta villa reformada de 214 m² de 1941 está lista para entrar a vivir, con una cocina elegante de 2018, salón y comedor acogedores, cinco dormitorios y un baño con suelo radiante. Tejado nuevo (2014), ventanas de caoba, un jardín privado cerrado, cochera, un sótano de 70 m² y la antigua tienda del pueblo, de unos 200 m², suman mucho espacio extra. Precio: 695.000 DKK, unos 93.100 € (unos 435 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-sunds-villa-93k-b30cb0
 
 ### Casa de entramado con tejado de paja de 1847 en el centro de Fionia
 
@@ -3076,6 +3092,14 @@ https://realhunt.co/es/deal/dk-gjerlev-renovated-house-workshop-133k
 Una casa de 110 m² en Skringstrup cerca de Skals en una parcela de 2.155 m², con la ruta Himmerland justo afuera. Tiene una sala de estar luminosa, un dormitorio, una cocina y un baño con aseo separado en la planta baja y una habitación más arriba. Se puede vivir en ella tal como está y actualizarse con el tiempo. Se pide 295.000 kr (aproximadamente €39.531), aproximadamente €359/m².
 
 https://realhunt.co/es/deal/dk-skringstrup-house-40k-0162
+
+### Encantadora villa amarilla con terraza cerca de Sæby
+
+60.300 € · Sæby, North Jutland · 150 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-21
+
+Una encantadora villa de 150 m² en un pueblo acogedor cerca de Sæby, con cuatro dormitorios, un salón acogedor con techo de madera, una cocina familiar luminosa y una bonita terraza cubierta. El tejado se cambió hacia 2022 y la fachada está recién pintada. Hay tienda de comestibles, colegio y campos de deporte cerca. Precio: 450.000 DKK, unos 60.300 € (unos 400 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-saeby-villa-60k-b99ffc
 
 ### Casa de una sola planta de 133 m² con sótano en Durup
 

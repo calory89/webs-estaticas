@@ -1,8 +1,8 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 20 de diciembre de 2026, RealHunt publica 32 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 32 casas es de 98.094 € (500 € por m², calculado con las 29 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
+A 21 de diciembre de 2026, RealHunt publica 32 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 32 casas es de 98.094 € (500 € por m², calculado con las 29 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 20 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
 | Impuesto anual sobre la vivienda | Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente. |
-| Fecha de estas cifras | 20 de diciembre de 2026 |
+| Fecha de estas cifras | 21 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

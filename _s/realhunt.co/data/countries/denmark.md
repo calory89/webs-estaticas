@@ -1,24 +1,24 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 20 December 2026, RealHunt lists 485 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 485 homes is €86,400 (€512 per m², from the 483 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 21 December 2026, RealHunt lists 488 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 488 homes is €86,400 (€508 per m², from the 486 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/denmark · Updated 20 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/denmark · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 485 |
+| Homes on RealHunt | 488 |
 | Median asking price | €86,400 |
-| Median price per m² | €512 (483 homes with a known size) |
+| Median price per m² | €508 (486 homes with a known size) |
 | Median size | 154 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
 | Median RealHunt score (70 to 98) | 90 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
 | Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value. |
-| Date of these figures | 20 December 2026 |
+| Date of these figures | 21 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 485 homes, best score first
+## The 488 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -1693,6 +1693,14 @@ A family villa of 216 m² on two floors in Vester Hvidbjerg on Mors, with five b
 
 https://realhunt.co/deal/dk-v-hvidbjerg-house-64k-e517
 
+### Well-Kept Villa with a Big Garden near Sindal
+
+€63,700 · Sindal, North Jutland · 190 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-21
+
+In the quiet countryside of Hørmested near Sindal, this well-kept 190 m² villa sits on a 2,265 m² plot with a lush, mature garden. The bright living room opens to the dining area, the kitchen is light and modern, and there are two bathrooms plus sloped-ceiling bedrooms upstairs. Asking 475,000 DKK, about €63,700 (about €335/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-sindal-villa-64k-f6faf2
+
 ### Characterful house with French doors and a garden room in Husby, Funen
 
 €66,332 · Husby, Ejby, Funen · 183 m² · RealHunt score 90 · added 2026-12-13
@@ -2084,6 +2092,14 @@ https://realhunt.co/deal/dk-flemlose-solar-villa-garden-93k
 This house was built in 1904 and has been fully modernised, with new electrical, water and heating installations from the 2012 and 2013 renovation. It has a partly new roof, good thermal windows, extra insulation and an energy label C. The 134 m2 home includes 44 m2 on the first floor, with a cosy living room, a large room, a bright kitchen with underfloor heating and a bathroom with a shower recess. The plot measures 429 m2 and includes an enclosed garden and a covered terrace, and there is an outbuilding with two rooms suited to a workshop or storage. The house is within walking distance of the shopping street and close to schools, a kindergarten, a sports and culture centre and public transport. Asking DKK 695,000 (about €93,100), about €695/m².
 
 https://realhunt.co/deal/dk-brovst-renovated-house-garden-93k
+
+### Renovated Five-Bedroom Villa in Simmelkær
+
+€93,100 · Sunds, Central Jutland · 214 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-21
+
+In the heart of Simmelkær near Sunds, this renovated 214 m² villa from 1941 is move-in ready, with a stylish 2018 kitchen, a cosy living and dining room, five bedrooms and a bathroom with underfloor heating. A new roof (2014), mahogany windows, a closed private garden, a carport, a 70 m² basement and the former village shop of about 200 m² add huge extra space. Asking 695,000 DKK, about €93,100 (about €435/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-sunds-villa-93k-b30cb0
 
 ### Thatched half-timbered house from 1847 in the middle of Funen
 
@@ -3076,6 +3092,14 @@ https://realhunt.co/deal/dk-gjerlev-renovated-house-workshop-133k
 A 110 m² house in Skringstrup near Skals on a plot of 2,155 m², with the Himmerland trail just outside. It has a bright living room, a bedroom, a kitchen and a bathroom with a separate toilet downstairs and one more room upstairs. It can be lived in as it is and updated over time. Asking 295,000 kr (about €39,531), about €359/m².
 
 https://realhunt.co/deal/dk-skringstrup-house-40k-0162
+
+### Charming Yellow Villa with Terrace near Sæby
+
+€60,300 · Sæby, North Jutland · 150 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-21
+
+A charming 150 m² villa in a friendly village near Sæby, with four bedrooms, a cosy living room with a wood ceiling, a bright family kitchen and a lovely covered terrace. The roof was replaced around 2022 and the facade freshly painted. Grocery store, school and sports fields are close by. Asking 450,000 DKK, about €60,300 (about €400/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-saeby-villa-60k-b99ffc
 
 ### Single-storey 133 m² house with a basement in Durup
 

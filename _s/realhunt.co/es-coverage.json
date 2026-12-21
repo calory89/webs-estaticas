@@ -1,8 +1,8 @@
 {
  "noindex_copies": 13,
  "written_by_hand": {
-  "pages": 2853,
-  "words": 5109479,
+  "pages": 2856,
+  "words": 5120462,
   "english": 36,
   "failed": [
    {
@@ -137,7 +137,7 @@
    {
     "url": "https://realhunt.co/es/deal/us-oil-city-house-92k-rpog",
     "english": 2,
-    "words": 2227,
+    "words": 2238,
     "hits": [
      "out",
      "out"
@@ -146,7 +146,7 @@
    {
     "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
     "english": 1,
-    "words": 1912,
+    "words": 1923,
     "hits": [
      "Price"
     ]
@@ -276,35 +276,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2268,
+ "twins": 2266,
  "groups": {
   "homes": {
-   "pages": 2737,
-   "twins": 2737,
+   "pages": 2740,
+   "twins": 2740,
    "words": 0,
    "english": 0,
-   "by_hand": 2737,
+   "by_hand": 2740,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1622,
-   "twins": 1622,
-   "words": 1577147,
+   "pages": 1620,
+   "twins": 1620,
+   "words": 1577045,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3816,
+   "words": 3791,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 86.01
+   "spanish_pct": 85.91
   },
   "content": {
    "pages": 688,
    "twins": 686,
-   "words": 573640,
+   "words": 573635,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98
