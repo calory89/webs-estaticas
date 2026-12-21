@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 2740 homes in 45 countries (a country counts from 3 homes). Updated 2026-12-21 06:16 UTC.
+Today: 2740 homes in 45 countries (a country counts from 3 homes). Updated 2026-12-21 17:04 UTC.
 
 ## Key pages
 
@@ -78,6 +78,7 @@ Today: 2740 homes in 45 countries (a country counts from 3 homes). Updated 2026-
 
 Each article uses only RealHunt homes and figures, dated.
 
+- [The 10 best home deals this week: 14 to 21 December 2026](https://realhunt.co/blog/best-home-deals-this-week-2026-w52) (2026-12-21): The 10 highest-scored homes that passed our check from 14 to 21 December 2026, in United States, Greece, United Kingdom, Bulgaria and Spain, priced from €32,000 to €110,000.
 - [The 10 best home deals this week: 8 to 15 December 2026](https://realhunt.co/blog/best-home-deals-this-week-2026-w51) (2026-12-15): The 10 highest-scored homes that passed our check from 8 to 15 December 2026, in Sweden, United States, South Africa and Denmark, priced from €34,286 to €124,677.
 - [The 100 best new homes on RealHunt: December 2026](https://realhunt.co/blog/the-100-best-new-homes-december-2026) (2026-12-10): 100 hand-checked, move-in-ready homes in 17 countries added on 10 December 2026: €68,838 to €230,000, median €191,000, 30 with a pool.
 - [30 move-in-ready houses with a pool under €230,000](https://realhunt.co/blog/houses-with-a-pool-under-230000-euros) (2026-12-10): Compare 30 move-in-ready homes with pools, from €79,011 to €227,255. The median asking price is €169,970; listings span 8 countries.

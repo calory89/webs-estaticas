@@ -1,11 +1,11 @@
 {
  "summary": {
-  "pages": 11240,
-  "indexable": 10361,
+  "pages": 11242,
+  "indexable": 10363,
   "noindex": 879,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 18,
+  "title_over_60": 19,
   "desc_over_155": 0,
   "desc_under_120": 2,
   "desc_out_of_range": 2,
@@ -17,11 +17,11 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 10342,
+  "pages_with_hreflang": 10344,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 9701,
+  "with_lastmod": 9703,
   "redirects": 3826,
   "moved_stubs": 619
  },
@@ -76,16 +76,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1133,
+   "median_words": 1173,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/blog/*": {
-   "pages": 31,
-   "indexable": 31,
+   "pages": 32,
+   "indexable": 32,
    "noindex": 0,
-   "median_words": 2046,
+   "median_words": 2109,
    "title_over_60": 1,
    "desc_out_of_range": 2,
    "inlinks_under_3": 0
@@ -301,17 +301,17 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1305,
+   "median_words": 1353,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/blog/*": {
-   "pages": 30,
-   "indexable": 30,
+   "pages": 31,
+   "indexable": 31,
    "noindex": 0,
-   "median_words": 2041,
-   "title_over_60": 6,
+   "median_words": 2089,
+   "title_over_60": 7,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 10359,
+   "pages with JSON-LD changed": 10361,
    "RealEstateListing: availability left out (advert not confirmed)": 888,
    "Article: image added from the share card": 52
   },
@@ -1203,6 +1203,7 @@
    "/es/blog/best-home-deals-this-week-2026-w45",
    "/es/blog/best-home-deals-this-week-2026-w49",
    "/es/blog/best-home-deals-this-week-2026-w50",
+   "/es/blog/best-home-deals-this-week-2026-w52",
    "/es/blog/houses-with-a-pool-under-230000-euros",
    "/es/blog/move-in-ready-houses-usa-canada-december-2026",
    "/es/blog/stone-and-village-houses-southern-europe-2026",
@@ -1215,7 +1216,7 @@
   ]
  },
  "spanish": {
-  "twins": 2266,
+  "twins": 2267,
   "groups": {
    "homes": {
     "pages": 2740,
@@ -1241,9 +1242,9 @@
     "spanish_pct": 85.91
    },
    "content": {
-    "pages": 688,
-    "twins": 686,
-    "words": 573635,
+    "pages": 689,
+    "twins": 687,
+    "words": 576641,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1259,8 +1260,8 @@
  },
  "tech": {
   "summary": {
-   "checked": 11240,
-   "indexable": 10361,
+   "checked": 11242,
+   "indexable": 10363,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 340,
@@ -1401,7 +1402,7 @@
    "0": 2,
    "1": 198,
    "2": 7025,
-   "3": 3136
+   "3": 3138
   },
   "noindex": {
    "set by its template": 429,
@@ -1496,7 +1497,7 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 2497,
+     "pages": 2499,
      "over": 16,
      "biggest": [
       {
@@ -1613,7 +1614,7 @@
   "sitemap-cheap-houses.xml": 639,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
-  "sitemap-blog.xml": 53,
+  "sitemap-blog.xml": 54,
   "sitemap-can-i-buy.xml": 297,
   "sitemap-compare.xml": 211,
   "sitemap-homes-argentina.xml": 7,
@@ -1681,7 +1682,7 @@
   "sitemap-es-cheap-houses.xml": 639,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
-  "sitemap-es-blog.xml": 51,
+  "sitemap-es-blog.xml": 52,
   "sitemap-es-can-i-buy.xml": 297,
   "sitemap-es-compare.xml": 211,
   "sitemap-es-homes-argentina.xml": 7,
