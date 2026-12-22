@@ -3,6 +3,472 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'ntt-extreme-weather-cyclone-outlook-sumba-early-2027',
+ 'slugs': {'es': 'perspectiva-clima-extremo-ciclones-ntt-sumba-principios-2027',
+           'id': 'prakiraan-cuaca-ekstrem-siklon-ntt-sumba-awal-2027'},
+ 'date': '2026-12-23',
+ 'time': '06:00',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Sumba weather outlook 2027',
+                     'NTT cyclone season',
+                     'Sumba rainy season',
+                     'BMKG NTT extreme weather',
+                     'Sumba tidal flooding',
+                     'Sumba travel January 2027'],
+              'es': ['clima Sumba 2027',
+                     'temporada de ciclones NTT',
+                     'temporada de lluvias Sumba',
+                     'BMKG NTT clima extremo',
+                     'inundaciones costeras Sumba',
+                     'viajar a Sumba enero 2027'],
+              'id': ['cuaca Sumba 2027',
+                     'musim siklon NTT',
+                     'musim hujan Sumba',
+                     'BMKG NTT cuaca ekstrem',
+                     'banjir rob Sumba',
+                     'liburan Sumba Januari 2027']},
+ 'en': {'title': 'NTT warns of extreme weather into early 2027, with cyclone seeds possible',
+        'dek': 'BMKG expects an active monsoon through January and tidal-flood risk on the coast, ANTARA '
+               'Kupang reports.',
+        'answer': 'The NTT governor asked residents on 22 December to stay alert for extreme weather until '
+                  'early 2027, ANTARA Kupang reported. BMKG expects the Asian monsoon to stay active to the '
+                  'end of January 2027 and says cyclone seeds or tropical cyclones may form south of NTT '
+                  'between December and January. The warning covers the whole province, Sumba included.',
+        'keys': ['ANTARA Kupang, 22 December: the NTT governor urged residents to watch for extreme weather '
+                 'until early 2027.',
+                 '22 NTT areas were on alert between 20 and 24 December; 11 of them at the higher "siaga" '
+                 'level for heavy rain.',
+                 'BMKG says the Asian monsoon stays active to the end of January 2027 and that cyclone seeds '
+                 'may form south of NTT in December and January.',
+                 'Coastal communities, including port workers, salt farmers and fish farmers, are asked to '
+                 'watch for tidal flooding (rob).',
+                 'The report is province-wide and gives no Sumba-specific forecast; it rests on one outlet.'],
+        'visitors': 'Expect wet, changeable weather through January: keep flexible dates for flights and '
+                    'ferries, avoid coastal roads at high tide and check BMKG before long drives.',
+        'body': '<p>The governor of East Nusa Tenggara (NTT) has asked residents to stay alert for extreme '
+                'weather until early 2027, and the weather agency BMKG expects an active rainy season to '
+                'last through January. ANTARA Kupang reported the appeal on Tuesday 22 December. The warning '
+                'covers the whole province, including Sumba. All dates and times here are WITA '
+                '(UTC+8).</p><h2>What the warning says</h2><p>According to the report, 22 areas in NTT were '
+                'on alert between 20 and 24 December, 11 of them at the higher "siaga" level for heavy rain. '
+                'BMKG told the governor that the Asian monsoon should stay active to the end of January 2027 '
+                'and that a strong to very strong El Niño is expected to persist into early 2027. It '
+                'projects annual rainfall of 1,500 to 4,000 millimetres for the 2026-27 season, and it warns '
+                'that cyclone seeds or tropical cyclones may form south of NTT between December and January. '
+                'The agency expects the main cyclone period south of the equator in February and March '
+                '2027.</p><h2>Tidal flooding and preparations</h2><p>People who work on the coast, such as '
+                'port workers, salt farmers and fish farmers, are asked to watch for rob, the tidal flooding '
+                'that can reach low-lying land during high tides and strong swells. The report quotes BMKG '
+                'monthly rainfall outlooks of 101 to 300 millimetres in January and March 2027 and 301 to '
+                '500 millimetres in February. On the response side, the provincial disaster agency BPBD says '
+                'it has posts ready, the national disaster agency BNPB is due to deliver tents and logistics '
+                'by the end of the year, and the public works ministry has four heavy machines on standby in '
+                'Timor, with coordination for Flores, Sumba, Adonara and other islands.</p><h2>What is not '
+                'in the report</h2><p>The article is province-wide and gives no separate figures for Sumba, '
+                'so the numbers above should be read as an NTT outlook, not a Sumba forecast. It rests on '
+                'one outlet. Earlier BMKG alerts for the four Sumba regencies are covered in <a '
+                'href="/en/living/bmkg-heavy-rain-alert-four-sumba-regencies-20-21-december-2026/">our '
+                'report on the 20 and 21 December alert</a>.</p><h2>What it means for visitors, residents '
+                'and investors</h2><p><strong>Visitors:</strong> plan for wet, changeable weather through '
+                'January and, in the worst case, into March. Keep flexible dates for flights and ferries, '
+                'avoid coastal roads and beaches at high tide, and see our guide to <a '
+                'href="/en/things-to-do/sumba-rainy-season/">Sumba in the rainy '
+                'season</a>.</p><p><strong>Residents:</strong> check drainage, keep a torch, power bank and '
+                'drinking water at home, and follow BMKG and BPBD alerts. Unpaved roads can turn impassable '
+                'quickly.</p><p><strong>Investors and builders:</strong> schedule earthworks, roofing and '
+                'coastal work around the wet months, allow for delivery delays on rough roads and ports, and '
+                'ask contractors how they manage flooding on site.</p>',
+        'faq': [['How long will the extreme weather last in NTT?',
+                 'BMKG, quoted by ANTARA Kupang, expects the Asian monsoon to stay active to the end of '
+                 'January 2027 and the main cyclone period south of the equator in February and March 2027.'],
+                ['Does the warning cover Sumba?',
+                 'Yes, it covers all of NTT, but the report gives no Sumba-specific forecast.'],
+                ['What is rob?',
+                 'Rob is tidal flooding that reaches low-lying coastal land during high tides and strong '
+                 'swells.']]},
+ 'es': {'title': 'NTT avisa de clima extremo hasta 2027 y posibles gérmenes de ciclón',
+        'dek': 'BMKG prevé un monzón activo hasta enero y riesgo de inundación costera por marea, informa '
+               'ANTARA Kupang.',
+        'answer': 'El gobernador de NTT pidió el 22 de diciembre a los vecinos que estén atentos al clima '
+                  'extremo hasta principios de 2027, informó ANTARA Kupang. BMKG prevé que el monzón '
+                  'asiático siga activo hasta finales de enero de 2027 y avisa de que pueden formarse '
+                  'gérmenes de ciclón o ciclones tropicales al sur de NTT entre diciembre y enero. El aviso '
+                  'abarca toda la provincia, Sumba incluida.',
+        'keys': ['ANTARA Kupang, 22 de diciembre: el gobernador de NTT pidió vigilar el clima extremo hasta '
+                 'principios de 2027.',
+                 'Entre el 20 y el 24 de diciembre había 22 zonas de NTT en alerta; 11 de ellas en el nivel '
+                 '"siaga" más alto por lluvia fuerte.',
+                 'BMKG dice que el monzón asiático seguirá activo hasta finales de enero de 2027 y que '
+                 'pueden formarse gérmenes de ciclón al sur de NTT en diciembre y enero.',
+                 'Se pide a las comunidades costeras, como trabajadores de puertos, salineros y '
+                 'piscicultores, vigilar las inundaciones por marea (rob).',
+                 'La noticia abarca toda la provincia y no da un pronóstico propio para Sumba; se apoya en '
+                 'un solo medio.'],
+        'visitors': 'Cuente con tiempo húmedo y cambiante hasta enero: deje fechas flexibles para vuelos y '
+                    'ferris, evite las carreteras costeras con marea alta y consulte BMKG antes de viajes '
+                    'largos.',
+        'body': '<p>El gobernador de Nusa Tenggara Oriental (NTT) ha pedido a los vecinos que estén atentos '
+                'al clima extremo hasta principios de 2027, y la agencia meteorológica BMKG prevé una '
+                'temporada de lluvias activa hasta enero. ANTARA Kupang informó del llamamiento el martes 22 '
+                'de diciembre. El aviso abarca toda la provincia, Sumba incluida. Todas las fechas y horas '
+                'son WITA (UTC+8).</p><h2>Qué dice el aviso</h2><p>Según la noticia, entre el 20 y el 24 de '
+                'diciembre había 22 zonas de NTT en alerta, 11 de ellas en el nivel "siaga" más alto por '
+                'lluvia fuerte. BMKG dijo al gobernador que el monzón asiático seguirá activo hasta finales '
+                'de enero de 2027 y que se espera que un El Niño de fuerte a muy fuerte persista a '
+                'principios de 2027. Proyecta entre 1.500 y 4.000 milímetros de lluvia anual para la '
+                'temporada 2026-27 y avisa de que pueden formarse gérmenes de ciclón o ciclones tropicales '
+                'al sur de NTT entre diciembre y enero. La agencia sitúa el periodo principal de ciclones al '
+                'sur del ecuador en febrero y marzo de 2027.</p><h2>Inundaciones por marea y '
+                'preparativos</h2><p>Se pide a quienes trabajan en la costa, como trabajadores portuarios, '
+                'salineros y piscicultores, que vigilen el rob, la inundación por marea que puede alcanzar '
+                'terrenos bajos con la marea alta y el oleaje fuerte. La noticia cita previsiones mensuales '
+                'de BMKG de 101 a 300 milímetros en enero y marzo de 2027 y de 301 a 500 milímetros en '
+                'febrero. En cuanto a la respuesta, la agencia provincial de desastres BPBD dice tener '
+                'puestos listos, la agencia nacional BNPB debe entregar carpas y logística antes de fin de '
+                'año y el ministerio de obras públicas tiene cuatro máquinas pesadas en reserva en Timor, '
+                'con coordinación para Flores, Sumba, Adonara y otras islas.</p><h2>Lo que la noticia no '
+                'dice</h2><p>El artículo abarca toda la provincia y no da cifras separadas para Sumba, así '
+                'que los datos de arriba son una perspectiva de NTT, no un pronóstico de Sumba. Se apoya en '
+                'un solo medio. Los avisos anteriores de BMKG para las cuatro regencias de Sumba están en <a '
+                'href="/es/living/bmkg-alerta-lluvias-fuertes-cuatro-regencias-sumba-20-21-diciembre-2026/">nuestra '
+                'noticia sobre la alerta del 20 y 21 de diciembre</a>.</p><h2>Qué significa para visitantes, '
+                'residentes e inversores</h2><p><strong>Visitantes:</strong> prevea tiempo húmedo y '
+                'cambiante hasta enero y, en el peor caso, hasta marzo. Deje fechas flexibles para vuelos y '
+                'ferris, evite carreteras costeras y playas con marea alta y consulte nuestra guía de <a '
+                'href="/es/things-to-do/sumba-en-temporada-de-lluvias/">Sumba en temporada de '
+                'lluvias</a>.</p><p><strong>Residentes:</strong> revise el drenaje, tenga en casa linterna, '
+                'batería externa y agua potable, y siga los avisos de BMKG y BPBD. Las pistas sin asfaltar '
+                'pueden quedar intransitables en poco tiempo.</p><p><strong>Inversores y '
+                'constructores:</strong> programe movimientos de tierra, cubiertas y obras costeras fuera de '
+                'los meses húmedos, cuente con retrasos de entrega por carreteras y puertos en mal estado y '
+                'pregunte a los contratistas cómo gestionan las inundaciones en obra.</p>',
+        'faq': [['¿Cuánto durará el clima extremo en NTT?',
+                 'BMKG, citada por ANTARA Kupang, prevé que el monzón asiático siga activo hasta finales de '
+                 'enero de 2027 y el periodo principal de ciclones al sur del ecuador en febrero y marzo de '
+                 '2027.'],
+                ['¿El aviso cubre Sumba?',
+                 'Sí, cubre todo NTT, pero la noticia no da un pronóstico específico para Sumba.'],
+                ['¿Qué es el rob?',
+                 'El rob es la inundación por marea que alcanza terrenos costeros bajos con la marea alta y '
+                 'el oleaje fuerte.']]},
+ 'id': {'title': 'NTT waspadai cuaca ekstrem hingga awal 2027, bibit siklon mungkin muncul',
+        'dek': 'BMKG memperkirakan monsun aktif hingga Januari dan risiko banjir rob di pesisir, lapor '
+               'ANTARA Kupang.',
+        'answer': 'Gubernur NTT meminta warga waspada terhadap cuaca ekstrem hingga awal 2027 pada 22 '
+                  'Desember, lapor ANTARA Kupang. BMKG memperkirakan monsun Asia tetap aktif hingga akhir '
+                  'Januari 2027 dan memperingatkan bibit siklon atau siklon tropis bisa terbentuk di selatan '
+                  'NTT pada Desember hingga Januari. Peringatan ini mencakup seluruh provinsi, termasuk '
+                  'Sumba.',
+        'keys': ['ANTARA Kupang, 22 Desember: Gubernur NTT meminta warga mewaspadai cuaca ekstrem hingga '
+                 'awal 2027.',
+                 'Pada 20 sampai 24 Desember ada 22 wilayah NTT berstatus waspada; 11 di antaranya berstatus '
+                 'siaga hujan lebat.',
+                 'BMKG menyebut monsun Asia tetap aktif hingga akhir Januari 2027 dan bibit siklon bisa '
+                 'terbentuk di selatan NTT pada Desember dan Januari.',
+                 'Warga pesisir, termasuk pekerja pelabuhan, petani garam, dan pembudidaya ikan, diminta '
+                 'mewaspadai banjir rob.',
+                 'Laporan ini mencakup seluruh provinsi tanpa prakiraan khusus Sumba dan bersumber dari satu '
+                 'media.'],
+        'visitors': 'Siapkan diri untuk cuaca basah dan berubah-ubah hingga Januari: beri kelonggaran '
+                    'tanggal untuk pesawat dan kapal, hindari jalan pesisir saat pasang, dan cek BMKG '
+                    'sebelum perjalanan jauh.',
+        'body': '<p>Gubernur Nusa Tenggara Timur (NTT) meminta warga waspada terhadap cuaca ekstrem hingga '
+                'awal 2027, dan BMKG memperkirakan musim hujan yang aktif berlangsung sampai Januari. ANTARA '
+                'Kupang melaporkan imbauan itu pada Selasa 22 Desember. Peringatan ini mencakup seluruh '
+                'provinsi, termasuk Sumba. Semua tanggal dan jam di sini memakai WITA (UTC+8).</p><h2>Isi '
+                'peringatan</h2><p>Menurut laporan itu, pada 20 sampai 24 Desember ada 22 wilayah NTT '
+                'berstatus waspada, 11 di antaranya berstatus siaga hujan lebat. BMKG menyampaikan kepada '
+                'gubernur bahwa monsun Asia tetap aktif hingga akhir Januari 2027 dan El Niño kuat hingga '
+                'sangat kuat diperkirakan bertahan sampai awal 2027. BMKG memproyeksikan curah hujan tahunan '
+                '1.500 sampai 4.000 milimeter untuk musim 2026-27, serta memperingatkan bibit siklon atau '
+                'siklon tropis dapat terbentuk di selatan NTT pada Desember hingga Januari. Puncak musim '
+                'siklon di selatan ekuator diperkirakan terjadi pada Februari dan Maret 2027.</p><h2>Banjir '
+                'rob dan kesiapan</h2><p>Warga yang bekerja di pesisir, seperti pekerja pelabuhan, petani '
+                'garam, dan pembudidaya ikan, diminta mewaspadai rob, yaitu banjir pasang yang dapat '
+                'menggenangi daratan rendah saat air pasang dan gelombang tinggi. Laporan itu mengutip '
+                'prakiraan bulanan BMKG sebesar 101 sampai 300 milimeter pada Januari dan Maret 2027 serta '
+                '301 sampai 500 milimeter pada Februari. Dari sisi penanganan, BPBD NTT menyatakan pos sudah '
+                'siap, BNPB dijadwalkan mengirim tenda dan logistik sebelum akhir tahun, dan Kementerian PU '
+                'menyiagakan empat alat berat di Timor dengan koordinasi untuk Flores, Sumba, Adonara, dan '
+                'pulau lain.</p><h2>Yang tidak ada dalam laporan</h2><p>Artikel ini mencakup seluruh '
+                'provinsi dan tidak memberi angka terpisah untuk Sumba, jadi data di atas adalah prakiraan '
+                'NTT, bukan prakiraan Sumba. Sumbernya satu media. Peringatan BMKG sebelumnya untuk empat '
+                'kabupaten di Sumba ada di <a '
+                'href="/id/living/bmkg-siaga-hujan-lebat-empat-kabupaten-sumba-20-21-desember-2026/">laporan '
+                'kami tentang peringatan 20 dan 21 Desember</a>.</p><h2>Apa artinya bagi pengunjung, warga, '
+                'dan investor</h2><p><strong>Pengunjung:</strong> siapkan diri untuk cuaca basah dan '
+                'berubah-ubah hingga Januari dan, pada skenario terburuk, sampai Maret. Beri kelonggaran '
+                'tanggal untuk pesawat dan kapal, hindari jalan pesisir dan pantai saat pasang, dan baca '
+                'panduan kami <a href="/id/things-to-do/sumba-saat-musim-hujan/">Sumba saat musim '
+                'hujan</a>.</p><p><strong>Warga:</strong> periksa saluran air, siapkan senter, power bank, '
+                'dan air minum di rumah, serta ikuti peringatan BMKG dan BPBD. Jalan tanah bisa cepat tidak '
+                'dapat dilalui.</p><p><strong>Investor dan pembangun:</strong> atur pekerjaan tanah, atap, '
+                'dan konstruksi pesisir di luar bulan basah, perhitungkan keterlambatan kiriman akibat jalan '
+                'dan pelabuhan yang rusak, dan tanyakan kepada kontraktor cara mereka menangani genangan di '
+                'lokasi.</p>',
+        'faq': [['Berapa lama cuaca ekstrem di NTT?',
+                 'BMKG, dikutip ANTARA Kupang, memperkirakan monsun Asia aktif hingga akhir Januari 2027 dan '
+                 'puncak musim siklon di selatan ekuator pada Februari dan Maret 2027.'],
+                ['Apakah peringatan ini mencakup Sumba?',
+                 'Ya, mencakup seluruh NTT, tetapi laporan tidak memberi prakiraan khusus Sumba.'],
+                ['Apa itu rob?',
+                 'Rob adalah banjir pasang yang menggenangi daratan rendah di pesisir saat air pasang dan '
+                 'gelombang tinggi.']]},
+ 'sources': [['ANTARA Kupang: Gubernur NTT meminta warga waspadai cuaca ekstrem hingga awal 2027 (22 Dec '
+              '2026)',
+              'https://kupang.antaranews.com/berita/210320/gubernur-ntt-meminta-warga-waspadai-cuaca-ekstrem-hingga-awal-2027']],
+ 'image': {'ai': False,
+           'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Padadita_Beach,_Waingapu_05.jpg',
+           'w': 1280,
+           'h': 960,
+           'caption': {'en': 'File photo: storm clouds over the Padadita coast near Waingapu, East Sumba, '
+                             'with mangroves standing in high water. It does not show current conditions. '
+                             'Photo: 06Ivonne, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: nubes de tormenta sobre la costa de Padadita, cerca de '
+                             'Waingapu, Sumba Oriental, con manglares en aguas altas. No muestra las '
+                             'condiciones actuales. Foto: 06Ivonne, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: awan badai di atas pesisir Padadita dekat Waingapu, Sumba Timur, '
+                             'dengan hutan bakau tergenang air pasang. Foto ini tidak menunjukkan kondisi '
+                             'saat ini. Foto: 06Ivonne, CC BY-SA 4.0.'}}},
+{'section': 'news',
+ 'slug': 'central-sumba-yonif-930-kabondok-incident-appeal-for-calm-2026',
+ 'slugs': {'es': 'sumba-central-yonif-930-kabondok-incidente-llamado-a-la-calma-2026',
+           'id': 'sumba-tengah-yonif-930-kabondok-insiden-imbauan-tenang-2026'},
+ 'date': '2026-12-23',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'keywords': {'en': ['Central Sumba incident',
+                     'Yonif 930 Toda Tebi',
+                     'Kabondok Katikutana',
+                     'Sumba safety',
+                     'Military Police Waingapu'],
+              'es': ['incidente Sumba Central',
+                     'Yonif 930 Toda Tebi',
+                     'Kabondok Katikutana',
+                     'seguridad en Sumba',
+                     'Policía Militar Waingapu'],
+              'id': ['insiden Sumba Tengah',
+                     'Yonif 930 Toda Tebi',
+                     'Kabondok Katikutana',
+                     'keamanan Sumba',
+                     'Polisi Militer Waingapu']},
+ 'en': {'title': 'Central Sumba: seven soldiers hurt, four villagers allegedly beaten',
+        'dek': 'An incident around the Yonif 930 battalion and Kabondok village is now with military police '
+               'and local officials; no cause has been confirmed.',
+        'answer': 'A confrontation around the Yonif TP 930/Toda Tebi battalion in Central Sumba on 19 and 20 '
+                  'December left seven soldiers injured, the army regional command said, while families say '
+                  'four villagers in Kabondok were beaten in a separate night-time raid on a house. '
+                  'Officials call the situation under control and ask residents to avoid rumours. No cause '
+                  'or responsibility has been established.',
+        'keys': ['Waingapu.Com and ANTARA Kupang, 22 December: the army regional command (Kodam Sobe Sonbai) '
+                 'says the situation in Central Sumba is conducive and under control.',
+                 'Seven soldiers were injured and treated by the battalion medical team; the command says '
+                 'alcohol was allegedly involved.',
+                 'Families say four villagers were beaten early on 20 December in Kabondok, Katikutana '
+                 'district, and deny they took part in any throwing at the battalion; this is their account, '
+                 'not a finding.',
+                 'Military police in Waingapu received the families on 22 December; the deputy regent says '
+                 'three affected residents are home and one is in hospital.',
+                 'No cause, charge or responsibility has been announced.'],
+        'visitors': 'Nothing in the reports restricts travel in Central Sumba. Follow official updates, '
+                    'avoid gatherings and keep to main roads at night.',
+        'body': '<p>An incident in Central Sumba (Sumba Tengah) involving a new army battalion and a '
+                'customary village is now being handled by military police and local officials, and the '
+                'authorities are urging residents to stay calm. The reports so far come from two outlets and '
+                'give two accounts that have not been reconciled. All dates and times here are WITA '
+                '(UTC+8).</p><h2>What the army says</h2><p>Waingapu.Com and ANTARA Kupang reported on 22 '
+                'December that the Kodam XXVII/Sobe Sonbai command regrets an attack on the Yonif TP '
+                '930/Toda Tebi base in Central Sumba. Spokesman Lieutenant Colonel Eddy Lallo said seven '
+                'soldiers were injured and are being treated by the battalion medical team. He said the '
+                'situation is now conducive and under control, and that alcohol consumption allegedly '
+                'triggered the incident. Central Sumba Deputy Regent Marthinus Umbu Djoka told a meeting of '
+                'the regional leadership forum (Forkopimda) on 20 December that three affected residents '
+                'were back home and one was still in hospital. He urged people not to spread hoaxes and to '
+                'trust the police process.</p><h2>What the families say</h2><p>Separately, Waingapu.Com '
+                'reported on 22 December that families of four villagers say the four were beaten when a '
+                'group of men entered a house in Kabondok customary village, Katikutana district, early on '
+                'Sunday 20 December. The families allege that soldiers from the battalion were involved and '
+                'say the four were not the people sought over objects thrown into the battalion compound. '
+                'They went to the military police (Subdenpom) in Waingapu on 22 December, asked for the '
+                'facts to be established and said the response was positive. These are allegations by '
+                'relatives, reported by one outlet, and the army has not commented on them in the reports '
+                'seen.</p><h2>What is still unknown</h2><p>None of the reports confirms the sequence of '
+                'events, the cause, who is responsible or whether anyone will be charged. We will update '
+                'this report if official statements follow.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p><strong>Visitors:</strong> the reports do not restrict travel, and Central '
+                'Sumba is a rural area away from the main tourist coast. Follow official updates, avoid '
+                'gatherings and keep to main roads at night.</p><p><strong>Residents:</strong> official '
+                'channels ask people to share only verified information. Customary villages and the '
+                'battalion are both part of daily life in the district, and calm helps '
+                'both.</p><p><strong>Investors:</strong> the first permanent army battalion in the regency '
+                'is a long-term presence. Land and community relations are decided by consultation, so keep '
+                'good local contacts and check official statements before acting on social media posts.</p>',
+        'faq': [['What happened in Central Sumba?',
+                 'According to Waingapu.Com and ANTARA Kupang, seven soldiers of the Yonif 930 battalion '
+                 'were injured, and families say four villagers were beaten in Kabondok. Neither account has '
+                 'been confirmed by an investigation.'],
+                ['Is it safe to travel in Central Sumba?',
+                 'The reports do not restrict travel. The army says the situation is under control; follow '
+                 'official updates and avoid gatherings.'],
+                ['Who is investigating?',
+                 'Military police and the regional police are named in the reports; no findings have been '
+                 'announced.']]},
+ 'es': {'title': 'Sumba Central: siete soldados heridos y cuatro vecinos presuntamente golpeados',
+        'dek': 'Un incidente en torno al batallón Yonif 930 y la aldea de Kabondok está en manos de la '
+               'policía militar y las autoridades locales; no hay causa confirmada.',
+        'answer': 'Un enfrentamiento en torno al batallón Yonif TP 930/Toda Tebi, en Sumba Central, dejó el '
+                  '19 y 20 de diciembre siete soldados heridos, según el mando regional del ejército, '
+                  'mientras que familias dicen que cuatro vecinos de Kabondok fueron golpeados en una '
+                  'irrupción nocturna en una casa. Las autoridades dicen que la situación está bajo control '
+                  'y piden evitar rumores. No se ha establecido causa ni responsabilidad.',
+        'keys': ['Waingapu.Com y ANTARA Kupang, 22 de diciembre: el mando regional del ejército (Kodam Sobe '
+                 'Sonbai) dice que la situación en Sumba Central es propicia y está bajo control.',
+                 'Siete soldados resultaron heridos y fueron atendidos por el equipo médico del batallón; el '
+                 'mando dice que el alcohol habría influido.',
+                 'Las familias dicen que cuatro vecinos fueron golpeados en la madrugada del 20 de diciembre '
+                 'en Kabondok, distrito de Katikutana, y niegan que participaran en lanzamientos contra el '
+                 'batallón; es su versión, no una conclusión.',
+                 'La policía militar de Waingapu recibió a las familias el 22 de diciembre; el vicerregente '
+                 'dice que tres vecinos afectados están en casa y uno sigue hospitalizado.',
+                 'No se ha anunciado causa, cargo ni responsabilidad.'],
+        'visitors': 'Nada en las noticias restringe los viajes en Sumba Central. Siga las informaciones '
+                    'oficiales, evite concentraciones y circule por carreteras principales de noche.',
+        'body': '<p>Un incidente en Sumba Central (Sumba Tengah) que implica a un nuevo batallón del '
+                'ejército y a una aldea tradicional está ahora en manos de la policía militar y las '
+                'autoridades locales, que piden calma a los vecinos. Las noticias disponibles proceden de '
+                'dos medios y recogen dos versiones que aún no se han conciliado. Todas las fechas y horas '
+                'son WITA (UTC+8).</p><h2>Qué dice el ejército</h2><p>Waingapu.Com y ANTARA Kupang '
+                'informaron el 22 de diciembre de que el mando Kodam XXVII/Sobe Sonbai lamenta un ataque a '
+                'la base del Yonif TP 930/Toda Tebi en Sumba Central. El portavoz, teniente coronel Eddy '
+                'Lallo, dijo que siete soldados resultaron heridos y reciben atención del equipo médico del '
+                'batallón. Afirmó que la situación es ahora propicia y está bajo control, y que el consumo '
+                'de alcohol habría desencadenado el incidente. El vicerregente de Sumba Central, Marthinus '
+                'Umbu Djoka, dijo en una reunión del foro de dirigentes regionales (Forkopimda) el 20 de '
+                'diciembre que tres vecinos afectados habían vuelto a casa y uno seguía en el hospital. '
+                'Pidió no difundir bulos y confiar en el proceso policial.</p><h2>Qué dicen las '
+                'familias</h2><p>Por separado, Waingapu.Com informó el 22 de diciembre de que familiares de '
+                'cuatro vecinos aseguran que los cuatro fueron golpeados cuando un grupo de hombres entró en '
+                'una casa de la aldea tradicional de Kabondok, distrito de Katikutana, en la madrugada del '
+                'domingo 20 de diciembre. Las familias sostienen que participaron soldados del batallón y '
+                'que los cuatro no eran las personas buscadas por objetos lanzados al recinto del batallón. '
+                'Acudieron a la policía militar (Subdenpom) de Waingapu el 22 de diciembre, pidieron que se '
+                'aclaren los hechos y dijeron que la respuesta fue positiva. Son acusaciones de familiares, '
+                'publicadas por un solo medio, y en las noticias consultadas el ejército no las ha '
+                'comentado.</p><h2>Lo que aún se desconoce</h2><p>Ninguna noticia confirma la secuencia de '
+                'los hechos, la causa, los responsables ni si habrá cargos. Actualizaremos esta noticia si '
+                'hay declaraciones oficiales.</p><h2>Qué significa para visitantes, residentes e '
+                'inversores</h2><p><strong>Visitantes:</strong> las noticias no restringen los viajes y '
+                'Sumba Central es una zona rural alejada de la costa turística principal. Siga las '
+                'informaciones oficiales, evite concentraciones y circule por carreteras principales de '
+                'noche.</p><p><strong>Residentes:</strong> los canales oficiales piden compartir solo '
+                'información verificada. Las aldeas tradicionales y el batallón forman parte de la vida '
+                'diaria del distrito, y la calma beneficia a ambos.</p><p><strong>Inversores:</strong> el '
+                'primer batallón permanente del ejército en la regencia es una presencia a largo plazo. La '
+                'tierra y la relación con las comunidades se resuelven por consulta, así que mantenga buenos '
+                'contactos locales y compruebe los comunicados oficiales antes de actuar por publicaciones '
+                'en redes.</p>',
+        'faq': [['¿Qué ocurrió en Sumba Central?',
+                 'Según Waingapu.Com y ANTARA Kupang, siete soldados del batallón Yonif 930 resultaron '
+                 'heridos y familias dicen que cuatro vecinos fueron golpeados en Kabondok. Ninguna versión '
+                 'ha sido confirmada por una investigación.'],
+                ['¿Es seguro viajar a Sumba Central?',
+                 'Las noticias no restringen los viajes. El ejército dice que la situación está bajo '
+                 'control; siga las informaciones oficiales y evite concentraciones.'],
+                ['¿Quién investiga?',
+                 'Las noticias citan a la policía militar y a la policía regional; no se han anunciado '
+                 'conclusiones.']]},
+ 'id': {'title': 'Sumba Tengah: tujuh prajurit terluka, empat warga diduga dianiaya',
+        'dek': 'Insiden di sekitar Yonif 930 dan Kampung Kabondok kini ditangani Polisi Militer dan '
+               'pemerintah daerah; penyebab belum dipastikan.',
+        'answer': 'Bentrokan di sekitar Yonif TP 930/Toda Tebi di Sumba Tengah pada 19 dan 20 Desember '
+                  'membuat tujuh prajurit terluka, kata Kodam, sementara keluarga menyebut empat warga '
+                  'Kabondok dianiaya dalam penyerbuan rumah pada dini hari. Pejabat menyatakan situasi '
+                  'terkendali dan meminta warga tidak menyebar kabar bohong. Penyebab dan pihak yang '
+                  'bertanggung jawab belum ditetapkan.',
+        'keys': ['Waingapu.Com dan ANTARA Kupang, 22 Desember: Kodam XXVII/Sobe Sonbai menyatakan situasi di '
+                 'Sumba Tengah kondusif dan terkendali.',
+                 'Tujuh prajurit terluka dan dirawat tim medis batalyon; Kodam menyebut konsumsi alkohol '
+                 'diduga menjadi pemicu.',
+                 'Keluarga menyebut empat warga dianiaya pada dini hari 20 Desember di Kabondok, Kecamatan '
+                 'Katikutana, dan membantah terlibat pelemparan ke batalyon; ini keterangan keluarga, bukan '
+                 'temuan.',
+                 'Polisi Militer di Waingapu menerima keluarga pada 22 Desember; wakil bupati menyebut tiga '
+                 'warga terdampak sudah pulang dan satu masih dirawat.',
+                 'Belum ada penyebab, tuduhan, atau pihak bertanggung jawab yang diumumkan.'],
+        'visitors': 'Laporan tidak membatasi perjalanan ke Sumba Tengah. Ikuti informasi resmi, hindari '
+                    'kerumunan, dan gunakan jalan utama pada malam hari.',
+        'body': '<p>Insiden di Sumba Tengah yang melibatkan batalyon baru TNI AD dan sebuah kampung adat '
+                'kini ditangani Polisi Militer dan pemerintah daerah, dan aparat meminta warga tetap tenang. '
+                'Laporan sejauh ini berasal dari dua media dan memuat dua keterangan yang belum disatukan. '
+                'Semua tanggal dan jam di sini memakai WITA (UTC+8).</p><h2>Keterangan '
+                'TNI</h2><p>Waingapu.Com dan ANTARA Kupang melaporkan pada 22 Desember bahwa Kodam '
+                'XXVII/Sobe Sonbai menyayangkan penyerangan terhadap markas Yonif TP 930/Toda Tebi di Sumba '
+                'Tengah. Kapendam Letkol Inf Eddy Lallo menyebut tujuh prajurit terluka dan dirawat tim '
+                'medis batalyon. Ia mengatakan situasi kini kondusif dan terkendali, serta konsumsi alkohol '
+                'diduga menjadi pemicu insiden. Wakil Bupati Sumba Tengah Marthinus Umbu Djoka dalam rapat '
+                'Forkopimda pada 20 Desember menyebut tiga warga terdampak sudah pulang dan satu masih '
+                'dirawat di rumah sakit. Ia meminta warga tidak menyebar hoaks dan memercayai proses hukum '
+                'di Polres Sumba Tengah.</p><h2>Keterangan keluarga</h2><p>Terpisah, Waingapu.Com melaporkan '
+                'pada 22 Desember bahwa keluarga empat warga menyatakan keempatnya dianiaya saat sekelompok '
+                'orang masuk ke rumah di Kampung Adat Kabondok, Kecamatan Katikutana, pada dini hari Minggu '
+                '20 Desember. Keluarga menduga ada oknum anggota batalyon yang terlibat dan menegaskan '
+                'keempatnya bukan orang yang dicari terkait pelemparan ke lingkungan batalyon. Mereka '
+                'mendatangi Subdenpom di Waingapu pada 22 Desember, meminta fakta diungkap, dan menyebut '
+                'tanggapan Polisi Militer positif. Ini dugaan dari pihak keluarga yang dimuat satu media, '
+                'dan dalam laporan yang kami baca pihak TNI belum menanggapinya.</p><h2>Yang masih belum '
+                'diketahui</h2><p>Belum ada laporan yang memastikan urutan kejadian, penyebab, pihak yang '
+                'bertanggung jawab, atau apakah akan ada tuntutan. Kami akan memperbarui laporan ini bila '
+                'ada pernyataan resmi.</p><h2>Apa artinya bagi pengunjung, warga, dan '
+                'investor</h2><p><strong>Pengunjung:</strong> laporan tidak membatasi perjalanan, dan Sumba '
+                'Tengah adalah daerah pedesaan yang jauh dari pesisir wisata utama. Ikuti informasi resmi, '
+                'hindari kerumunan, dan gunakan jalan utama pada malam hari.</p><p><strong>Warga:</strong> '
+                'kanal resmi meminta warga hanya membagikan informasi yang sudah terverifikasi. Kampung adat '
+                'dan batalyon sama-sama bagian dari kehidupan sehari-hari di kabupaten ini, dan ketenangan '
+                'menguntungkan keduanya.</p><p><strong>Investor:</strong> batalyon permanen pertama TNI AD '
+                'di kabupaten ini adalah kehadiran jangka panjang. Urusan tanah dan hubungan dengan '
+                'masyarakat diselesaikan lewat musyawarah, jadi jaga kontak lokal yang baik dan periksa '
+                'pernyataan resmi sebelum bertindak berdasarkan unggahan media sosial.</p>',
+        'faq': [['Apa yang terjadi di Sumba Tengah?',
+                 'Menurut Waingapu.Com dan ANTARA Kupang, tujuh prajurit Yonif 930 terluka, dan keluarga '
+                 'menyebut empat warga dianiaya di Kabondok. Kedua keterangan belum dikonfirmasi '
+                 'penyelidikan.'],
+                ['Apakah aman bepergian ke Sumba Tengah?',
+                 'Laporan tidak membatasi perjalanan. TNI menyatakan situasi terkendali; ikuti informasi '
+                 'resmi dan hindari kerumunan.'],
+                ['Siapa yang menyelidiki?',
+                 'Laporan menyebut Polisi Militer dan Polres; belum ada hasil yang diumumkan.']]},
+ 'sources': [['Waingapu.Com: Kapendam Sobe Sonbai Prihatin Penyerangan Markas Yonif 930 di Sumba Tengah, 7 '
+              'Prajurit Terluka (22 Dec 2026)',
+              'https://www.waingapu.com/kapendam-sobe-sonbai-prihatin-penyerangan-markas-yonif-930-di-sumba-tengah-7-prajurit-terluka/'],
+             ['ANTARA Kupang: Kodam Sobe Sonbai mengajak masyarakat jaga kondusivitas Sumba Tengah (22 Dec '
+              '2026)',
+              'https://kupang.antaranews.com/berita/210371/kodam-sobe-sonbai-mengajak-masyarakat-jaga-kondusivitas-sumba-tengah'],
+             ['Waingapu.Com: Keluarga Tegaskan 4 Korban Kabondok Bukan Pelaku Pelemparan, Apresiasi Langkah '
+              'POM TNI (22 Dec 2026)',
+              'https://www.waingapu.com/keluarga-tegaskan-4-korban-kabondok-bukan-pelaku-pelemparan-apresiasi-langkah-pom-tni/'],
+             ['Waingapu.Com: Keluarga Korban Penyerangan Sumba Tengah Minta Pelaku Diungkap (22 Dec 2026)',
+              'https://www.waingapu.com/keluarga-korban-penyerangan-sumba-tengah-minta-pelaku-diungkap-dimas-hukum-harus-ditegakkan/']],
+ 'image': {'ai': False,
+           'credit': 'Herry Wibowo81',
+           'license': 'CC BY-SA 3.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/3.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Sumba_Pony.jpg',
+           'w': 1280,
+           'h': 960,
+           'caption': {'en': 'File photo: Sumba ponies grazing near Waingapu, East Sumba. It does not show '
+                             'the incident or its location. Photo: Herry Wibowo81, CC BY-SA 3.0.',
+                       'es': 'Foto de archivo: ponis de Sumba pastando cerca de Waingapu, Sumba Oriental. No '
+                             'muestra el incidente ni su lugar. Foto: Herry Wibowo81, CC BY-SA 3.0.',
+                       'id': 'Foto arsip: kuda poni Sumba merumput dekat Waingapu, Sumba Timur. Foto ini '
+                             'tidak menunjukkan insiden atau lokasinya. Foto: Herry Wibowo81, CC BY-SA '
+                             '3.0.'}}},
 {'section': 'culture',
  'slug': 'israel-crew-kambaniru-christmas-decoration-sumba-house-pulu-pamba-bata-bokulu-2026',
  'slugs': {'es': 'decoracion-navidena-kambaniru-casa-tradicional-sumba-israel-crew-pulu-pamba-bata-bokulu-2026',
@@ -11,7 +477,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'keywords': {'en': ['Sumba Christmas 2026',
                      'Christmas in Waingapu',
                      'Sumba traditional house',
