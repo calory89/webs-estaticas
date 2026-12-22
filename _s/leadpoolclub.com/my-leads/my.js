@@ -94,6 +94,14 @@ async function batches() {
   // tanda 94: warm the previous batch in idle time so switching to it opens from the 60 s copy
   if (b.batches.length > 1 && window.lpIdle && navigator.onLine !== false && !(navigator.connection && navigator.connection.saveData)) { const nx = b.batches.find((x) => x.batch_id !== (S.batch || b.batches[0].batch_id)); if (nx) setTimeout(() => window.lpIdle(() => rpc('lp_my_batch_rows', { p_batch: nx.batch_id }).catch(() => null)), 3000); }
 }
+// tanda 165: which languages the leads of this batch speak, so the team writes to each one in theirs
+const LNM = { es: 'Espa\u00f1ol', en: 'English', de: 'Deutsch', fr: 'Fran\u00e7ais', pt: 'Portugu\u00eas', it: 'Italiano', nl: 'Nederlands', id: 'Bahasa Indonesia' };
+function langMix(rows) {
+  const live = (rows || []).filter((r) => !r.opted_out); if (live.length < 2) return '';
+  const c = {}; live.forEach((r) => { const l = String(r.language || '').slice(0, 2).toLowerCase() || '?'; c[l] = (c[l] || 0) + 1; });
+  const top = Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  return `<p class="mut" id="lpx-lmix">${t('Languages in this list', 'Idiomas de esta lista')}: ${top.map(([l, n]) => `<b>${esc(LNM[l] || (l === '?' ? t('unknown', 'sin dato') : l))}</b> ${Math.round(100 * n / live.length)} %`).join(', ')}. ${t('Write to each lead in their language: the templates in Send come in English, Spanish, German, French, Portuguese, Italian and Dutch.', 'Escribe a cada lead en su idioma: las plantillas de Enviar est\u00e1n en ingl\u00e9s, espa\u00f1ol, alem\u00e1n, franc\u00e9s, portugu\u00e9s, italiano y neerland\u00e9s.')}</p>`;
+}
 async function openBatch(id, q) {
   S.batch = id;
   const ALL = id === 'all';
@@ -106,7 +114,7 @@ async function openBatch(id, q) {
   $('#rows').innerHTML = `<div class="card"><div class="top"><h2 style="margin:0">${ALL ? t('All your leads, every batch', 'Todos tus leads, de todas las tandas') : t('Leads in this batch', 'Leads de esta tanda')} (${nf(S.rows.length)})</h2>
     <input id="flt" placeholder="${t('Filter by name, country, status…', 'Filtrar por nombre, país, estado…')}" style="max-width:300px"></div>
     <p class="mut">${t('Change the status as you work each lead: it improves the score of every buyer and gets you bigger batches.', 'Cambia el estado según trabajas cada lead: mejora la nota de cada comprador y te da tandas más grandes.')}</p>
-    <div id="tbl"></div></div>`;
+    ${langMix(S.rows)}<div id="tbl"></div></div>`;
   const draw = () => {
     const f = ($('#flt').value || '').toLowerCase();
     const rows = S.rows.filter((r) => !f || [r.full_name, r.email, r.country, r.status, r.language].join(' ').toLowerCase().includes(f));
