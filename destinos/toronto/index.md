@@ -218,6 +218,10 @@ Junio y septiembre: buen tiempo, terrazas abiertas y menos gente que en pleno ve
 
 Casi nada. Se paga con tarjeta en todas partes, incluido el metro con contactless. Lleva algo de efectivo solo para puestos pequeños de Kensington o mercadillos.
 
+### ¿Cuánto cuesta un vuelo barato a Toronto?
+
+Hoy el chollo más barato que tenemos a Toronto cuesta 373 € ida y vuelta desde Praga. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Toronto en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Centro y lago. Mañana: desayuno en St. Lawrence Market y paseo hasta Distillery District.

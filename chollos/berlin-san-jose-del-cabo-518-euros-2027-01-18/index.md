@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 990 €
 - **Ahorro:** 48 %
-- **Comprobado:** 2026-12-20
+- **Comprobado:** 2026-12-21
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Berlín a San José del Cabo?
 
-518 € ida y vuelta con Condor, saliendo el 18 ene 2027 y volviendo el 25 ene 2027. Precio comprobado por última vez el 20 dic 2026.
+518 € ida y vuelta con Condor, saliendo el 18 ene 2027 y volviendo el 25 ene 2027. Precio comprobado por última vez el 21 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

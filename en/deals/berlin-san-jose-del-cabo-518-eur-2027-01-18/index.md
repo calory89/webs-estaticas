@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €990
 - **Saving:** 48 %
-- **Checked:** 2026-12-20
+- **Checked:** 2026-12-21
 
 ## FAQ
 
 ### How much is the flight from Berlin to San José del Cabo?
 
-€518 return with Condor, leaving 18 Jan 2027 and coming back 25 Jan 2027. Price last checked on 20 Dec 2026.
+€518 return with Condor, leaving 18 Jan 2027 and coming back 25 Jan 2027. Price last checked on 21 Dec 2026.
 
 ### How much do I save?
 

@@ -15,7 +15,7 @@
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Nápoles?
 
-46 € ida y vuelta con Ryanair, saliendo el 13 ene 2027 y volviendo el 20 ene 2027. Precio comprobado por última vez el 21 dic 2026.
+46 € ida y vuelta con Ryanair, saliendo el 13 ene 2027 y volviendo el 20 ene 2027. Precio comprobado por última vez el 22 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

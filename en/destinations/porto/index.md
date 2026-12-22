@@ -143,7 +143,7 @@ May, June and September give you pleasant weather and fewer crowds than July and
 
 ### How much is a cheap flight to Porto?
 
-Today the cheapest deal we have to Porto is €41 return from Alicante. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Porto is €37 return from Málaga. Fares change by the hour: check the live price on the deal page.
 
 ### Is Porto worth visiting?
 

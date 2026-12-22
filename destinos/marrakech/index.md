@@ -129,6 +129,10 @@ Sí, pero con restricciones. Se sirve en algunos hoteles, bares y restaurantes d
 
 Con 3 días ves lo esencial de Marrakech sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Marrakech?
+
+Hoy el chollo más barato que tenemos a Marrakech cuesta 49 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Marrakech?
 
 Para quien escribió esta guía, sí: Marrakech está a tres horas de vuelo desde buena parte de España, con low cost casi todo el año, y aun así parece otro planeta. Con 3 días ves lo esencial. Presupuesto: Hay habitaciones sencillas desde unos 30 o 40 euros y riads con encanto por 60 a 100.

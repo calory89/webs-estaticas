@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €90
 - **Saving:** 40 %
-- **Checked:** 2026-12-21
+- **Checked:** 2026-12-22
 
 ## FAQ
 
 ### How much is the flight from Madrid to Paris?
 
-€54 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 21 Dec 2026.
+€54 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 22 Dec 2026.
 
 ### How much do I save?
 

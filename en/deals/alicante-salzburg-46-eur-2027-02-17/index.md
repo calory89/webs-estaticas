@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €120
 - **Saving:** 62 %
-- **Checked:** 2026-12-21
+- **Checked:** 2026-12-22
 
 ## FAQ
 
 ### How much is the flight from Alicante to Salzburg?
 
-€46 return with Ryanair, leaving 17 Feb 2027 and coming back 24 Feb 2027. Price last checked on 21 Dec 2026.
+€46 return with Ryanair, leaving 17 Feb 2027 and coming back 24 Feb 2027. Price last checked on 22 Dec 2026.
 
 ### How much do I save?
 

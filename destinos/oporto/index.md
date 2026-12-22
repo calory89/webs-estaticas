@@ -127,7 +127,7 @@ Con 3 días ves lo esencial de Oporto sin prisas. La ruta de esta guía está or
 
 ### ¿Cuánto cuesta un vuelo barato a Oporto?
 
-Hoy el chollo más barato que tenemos a Oporto cuesta 41 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Oporto cuesta 37 € ida y vuelta desde Málaga. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Oporto?
 

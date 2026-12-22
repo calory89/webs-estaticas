@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €130
 - **Saving:** 65 %
-- **Checked:** 2026-12-21
+- **Checked:** 2026-12-22
 
 ## FAQ
 
 ### How much is the flight from Alicante to Krakow?
 
-€45 return with Ryanair, leaving 15 Feb 2027 and coming back 27 Feb 2027. Price last checked on 21 Dec 2026.
+€45 return with Ryanair, leaving 15 Feb 2027 and coming back 27 Feb 2027. Price last checked on 22 Dec 2026.
 
 ### How much do I save?
 

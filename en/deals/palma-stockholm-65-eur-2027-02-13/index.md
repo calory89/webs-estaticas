@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €130
 - **Saving:** 50 %
-- **Checked:** 2026-12-20
+- **Checked:** 2026-12-22
 
 ## FAQ
 
 ### How much is the flight from Palma to Stockholm?
 
-€65 return with Ryanair, leaving 13 Feb 2027 and coming back 22 Feb 2027. Price last checked on 20 Dec 2026.
+€65 return with Ryanair, leaving 13 Feb 2027 and coming back 22 Feb 2027. Price last checked on 22 Dec 2026.
 
 ### How much do I save?
 

@@ -113,6 +113,10 @@ Yes, it's expected. Start at around half the first price, stay good-humoured, an
 
 3 days are enough to see the essentials of Marrakesh without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Marrakesh?
+
+Today the cheapest deal we have to Marrakesh is €49 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Marrakesh in one day?
 
 If you only have one day, follow day 1 of this itinerary: Koutoubia, then the Jemaa el-Fna area, the souks in the afternoon, and dinner on the square at dusk.

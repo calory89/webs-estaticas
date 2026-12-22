@@ -15,7 +15,7 @@
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Malta?
 
-37 € ida y vuelta con Ryanair, saliendo el 31 ene 2027 y volviendo el 3 feb 2027. Precio comprobado por última vez el 21 dic 2026.
+37 € ida y vuelta con Ryanair, saliendo el 31 ene 2027 y volviendo el 3 feb 2027. Precio comprobado por última vez el 22 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

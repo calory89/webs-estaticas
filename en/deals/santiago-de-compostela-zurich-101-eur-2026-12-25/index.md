@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €180
 - **Saving:** 44 %
-- **Checked:** 2026-12-21
+- **Checked:** 2026-12-22
 
 ## FAQ
 
 ### How much is the flight from Santiago de Compostela to Zurich?
 
-€101 return with Vueling, leaving 25 Dec 2026 and coming back 1 Jan 2027. Price last checked on 21 Dec 2026.
+€101 return with Vueling, leaving 25 Dec 2026 and coming back 1 Jan 2027. Price last checked on 22 Dec 2026.
 
 ### How much do I save?
 

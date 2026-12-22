@@ -119,7 +119,7 @@ Sí, sobre todo por la Long Room de la biblioteca. Reserva online y ve a primera
 
 ### ¿Cuánto cuesta un vuelo barato a Dublín?
 
-Hoy el chollo más barato que tenemos a Dublín cuesta 38 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Dublín cuesta 41 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Qué ver en Dublín en 1 día?
 

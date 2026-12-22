@@ -115,7 +115,7 @@ Howth is the easiest by DART, with cliff walks and fresh seafood. Glendalough or
 
 ### How much is a cheap flight to Dublin?
 
-Today the cheapest deal we have to Dublin is €38 return from Barcelona. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Dublin is €41 return from Alicante. Fares change by the hour: check the live price on the deal page.
 
 ### Is Dublin worth visiting?
 

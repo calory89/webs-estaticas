@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 190 €
 - **Ahorro:** 49 %
-- **Comprobado:** 2026-12-21
+- **Comprobado:** 2026-12-22
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Alicante a Helsinki?
 
-96 € ida y vuelta con Ryanair, saliendo el 19 feb 2027 y volviendo el 25 feb 2027. Precio comprobado por última vez el 21 dic 2026.
+96 € ida y vuelta con Ryanair, saliendo el 19 feb 2027 y volviendo el 25 feb 2027. Precio comprobado por última vez el 22 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

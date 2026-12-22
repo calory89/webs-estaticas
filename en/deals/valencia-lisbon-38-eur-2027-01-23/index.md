@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €90
 - **Saving:** 58 %
-- **Checked:** 2026-12-21
+- **Checked:** 2026-12-22
 
 ## FAQ
 
 ### How much is the flight from Valencia to Lisbon?
 
-€38 return with Ryanair, leaving 23 Jan 2027 and coming back 29 Jan 2027. Price last checked on 21 Dec 2026.
+€38 return with Ryanair, leaving 23 Jan 2027 and coming back 29 Jan 2027. Price last checked on 22 Dec 2026.
 
 ### How much do I save?
 

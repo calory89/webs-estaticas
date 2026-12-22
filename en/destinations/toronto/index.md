@@ -234,6 +234,10 @@ The peameal bacon sandwich is the local classic, but the city is really known fo
 
 No. The subway, streetcars and walking cover everything in the city. Only rent a car for day trips like Algonquin or Prince Edward County.
 
+### How much is a cheap flight to Toronto?
+
+Today the cheapest deal we have to Toronto is €373 return from Praga. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Toronto in one day?
 
 If you only have one day, follow day 1 of this itinerary: Downtown and the waterfront. Morning: Start at St Lawrence Market for a peameal bacon sandwich, then walk five minutes to the Distillery District.

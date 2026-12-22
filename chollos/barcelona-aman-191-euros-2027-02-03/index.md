@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 350 €
 - **Ahorro:** 45 %
-- **Comprobado:** 2026-12-21
+- **Comprobado:** 2026-12-22
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Amán?
 
-191 € ida y vuelta con Pegasus, saliendo el 3 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 21 dic 2026.
+191 € ida y vuelta con Pegasus, saliendo el 3 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 22 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 180 €
 - **Ahorro:** 44 %
-- **Comprobado:** 2026-12-21
+- **Comprobado:** 2026-12-22
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Santiago de Compostela a Zúrich?
 
-101 € ida y vuelta con Vueling, saliendo el 25 dic 2026 y volviendo el 1 ene 2027. Precio comprobado por última vez el 21 dic 2026.
+101 € ida y vuelta con Vueling, saliendo el 25 dic 2026 y volviendo el 1 ene 2027. Precio comprobado por última vez el 22 dic 2026.
 
 ### ¿Cuánto se ahorra?
 
