@@ -1,6 +1,6 @@
 Title: Houses for sale in Senegal (10, from €115,000) · RealHunt
 URL: https://realhunt.co/homes/senegal
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Senegal
@@ -127,4 +127,4 @@ These listings come from green-acres.fr (10). RealHunt is not an estate agent an
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Senegal](https://realhunt.co/sitemap/senegal)
 
 ---
-Source: https://realhunt.co/homes/senegal (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/senegal (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

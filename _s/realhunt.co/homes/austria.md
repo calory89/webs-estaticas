@@ -1,6 +1,6 @@
 Title: Houses for sale in Austria (3, from €139,000) · RealHunt
 URL: https://realhunt.co/homes/austria
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Austria
@@ -96,4 +96,4 @@ These listings come from willhaben.at (2), green-acres.fr (1). RealHunt is not a
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Austria](https://realhunt.co/sitemap/austria)
 
 ---
-Source: https://realhunt.co/homes/austria (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/austria (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

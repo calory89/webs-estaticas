@@ -1,6 +1,6 @@
 Title: Houses for sale in Latvia (8, from €30,000) · RealHunt
 URL: https://realhunt.co/homes/latvia
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Latvia
@@ -121,4 +121,4 @@ These listings come from green-acres.fr (5), green-acres.es (3). RealHunt is not
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Latvia](https://realhunt.co/sitemap/latvia)
 
 ---
-Source: https://realhunt.co/homes/latvia (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/latvia (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

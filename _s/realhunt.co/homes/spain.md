@@ -1,6 +1,6 @@
 Title: Houses for sale in Spain (185, from €39,000) · RealHunt
 URL: https://realhunt.co/homes/spain
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Spain
@@ -265,4 +265,4 @@ These listings come from fotocasa.es (86), green-acres.es (51), green-acres.fr (
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Spain](https://realhunt.co/sitemap/spain)
 
 ---
-Source: https://realhunt.co/homes/spain (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/spain (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

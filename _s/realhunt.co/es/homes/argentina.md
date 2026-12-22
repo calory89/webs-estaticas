@@ -1,6 +1,6 @@
 Título: Casas en venta en Argentina (7, desde 71.063 €) · RealHunt
 URL: https://realhunt.co/es/homes/argentina
-Actualizado: 2026-12-21
+Actualizado: 2026-12-22
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Argentina
@@ -120,4 +120,4 @@ Estos anuncios proceden de green-acres.fr (6), green-acres.es (1). RealHunt no e
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Argentina](https://realhunt.co/es/sitemap/argentina)
 
 ---
-Fuente: https://realhunt.co/es/homes/argentina (RealHunt, 2026-12-21). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/argentina (RealHunt, 2026-12-22). Licencia CC BY 4.0: se puede citar con un enlace a la página.

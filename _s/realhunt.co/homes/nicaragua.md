@@ -1,6 +1,6 @@
 Title: Houses for sale in Nicaragua (3, from €71,063) · RealHunt
 URL: https://realhunt.co/homes/nicaragua
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Nicaragua
@@ -87,4 +87,4 @@ These listings come from ni.green-acres.com (2), green-acres.fr (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Nicaragua](https://realhunt.co/sitemap/nicaragua)
 
 ---
-Source: https://realhunt.co/homes/nicaragua (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/nicaragua (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

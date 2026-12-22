@@ -1,6 +1,6 @@
 Title: Houses for sale in Belgium (4, from €99,000) · RealHunt
 URL: https://realhunt.co/homes/belgium
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Belgium
@@ -108,4 +108,4 @@ These listings come from green-acres.fr (3), green-acres.be (1). RealHunt is not
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Belgium](https://realhunt.co/sitemap/belgium)
 
 ---
-Source: https://realhunt.co/homes/belgium (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/belgium (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

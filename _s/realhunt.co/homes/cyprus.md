@@ -1,6 +1,6 @@
 Title: Houses for sale in Cyprus (3, from €130,000) · RealHunt
 URL: https://realhunt.co/homes/cyprus
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Cyprus
@@ -139,4 +139,4 @@ These listings come from cy.green-acres.com (1), green-acres.fr (1), rightmove.c
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
 
 ---
-Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

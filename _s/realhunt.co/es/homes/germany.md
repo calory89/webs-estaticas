@@ -1,6 +1,6 @@
 Título: Pisos en venta en Alemania (20, desde 40.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/germany
-Actualizado: 2026-12-21
+Actualizado: 2026-12-22
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Pisos en venta en Alemania
@@ -194,4 +194,4 @@ Estos anuncios proceden de kleinanzeigen.de (17), green-acres.fr (3). RealHunt n
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Alemania](https://realhunt.co/es/sitemap/germany)
 
 ---
-Fuente: https://realhunt.co/es/homes/germany (RealHunt, 2026-12-21). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/germany (RealHunt, 2026-12-22). Licencia CC BY 4.0: se puede citar con un enlace a la página.

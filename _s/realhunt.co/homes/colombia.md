@@ -1,6 +1,6 @@
 Title: Houses for sale in Colombia (9, from €37,421) · RealHunt
 URL: https://realhunt.co/homes/colombia
-Updated: 2026-12-21
+Updated: 2026-12-22
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Colombia
@@ -150,4 +150,4 @@ These listings come from fincaraiz.com.co (9). RealHunt is not an estate agent a
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Colombia](https://realhunt.co/sitemap/colombia)
 
 ---
-Source: https://realhunt.co/homes/colombia (RealHunt, 2026-12-21). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/colombia (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.

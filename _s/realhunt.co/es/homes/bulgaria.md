@@ -1,6 +1,6 @@
 Título: Casas en venta en Bulgaria (25, desde 20.450 €) · RealHunt
 URL: https://realhunt.co/es/homes/bulgaria
-Actualizado: 2026-12-21
+Actualizado: 2026-12-22
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Bulgaria
@@ -227,4 +227,4 @@ Estos anuncios proceden de green-acres.fr (20), bulgarianproperties.com (3), hom
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Bulgaria](https://realhunt.co/es/sitemap/bulgaria)
 
 ---
-Fuente: https://realhunt.co/es/homes/bulgaria (RealHunt, 2026-12-21). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/bulgaria (RealHunt, 2026-12-22). Licencia CC BY 4.0: se puede citar con un enlace a la página.
