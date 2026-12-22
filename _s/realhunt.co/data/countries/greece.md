@@ -1,6 +1,6 @@
 # Cheap homes in Greece: key facts and every home on RealHunt
 
-On 22 December 2026, RealHunt lists 137 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 137 homes is €120,000 (€1,222 per m², from the 136 homes with a known size); the cheapest costs €38,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 22 December 2026, RealHunt lists 138 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 138 homes is €120,000 (€1,216 per m², from the 137 homes with a known size); the cheapest costs €38,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/greece · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/greece.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 137 |
+| Homes on RealHunt | 138 |
 | Median asking price | €120,000 |
-| Median price per m² | €1,222 (136 homes with a known size) |
+| Median price per m² | €1,216 (137 homes with a known size) |
 | Median size | 104 m² |
 | Cheapest and most expensive | €38,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 86 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/greece
 
-## The 137 homes, best score first
+## The 138 homes, best score first
 
 ### House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia
 
@@ -919,6 +919,14 @@ https://realhunt.co/deal/gr-agios-lavrentios-maisonette-garden-open-views-215k
 A house of about 80 m² in Pervolakia (Makry Gialos, South East Crete), 7 km from the sea, on a plot of about 300 m². Two bedrooms, a bathroom, a kitchen with a traditional fireplace and a dining area; a courtyard with an orange and a lemon tree and a storeroom, mountain views and all services connected. It needs some renovation. Asking €100,000, about €1,250/m².
 
 https://realhunt.co/deal/gr-pervolakia-house-100k-5jpc
+
+### Two-level village house with a wood stove and a roof terrace with mountain views in Episkopi, Crete
+
+€105,000 · Episkopi, Heraklion, Crete · 93 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A village house of 93 m² on two levels near the main square of Episkopi, East Crete. On the ground floor an open-plan living room and fitted kitchen with a wood-burning stove, two double bedrooms and a bathroom; outside steps lead to the first floor, with a room with a corner fireplace and a sink and a third double bedroom (an inside staircase could join the two). A small front patio, a roof terrace with wide views over open country and the mountains, air conditioning, and water and power connected. Asking €105,000, about €1,129/m².
+
+https://realhunt.co/deal/gr-episkopi-house-105k-y909
 
 ### House on the village square with mountain and sea views in Schinokapsala, East Crete
 

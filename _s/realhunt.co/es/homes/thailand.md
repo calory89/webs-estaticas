@@ -1,28 +1,28 @@
-Título: Casas en venta en Tailandia (53, desde 15.065 €) · RealHunt
+Título: Casas en venta en Tailandia (55, desde 15.065 €) · RealHunt
 URL: https://realhunt.co/es/homes/thailand
 Actualizado: 2026-12-22
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Tailandia
 
-Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 22 de diciembre de 2026. Ir a las viviendas
 
-53 viviendas desde 15.065 € mediana 49.120 €
+55 viviendas desde 15.065 € mediana 49.120 €
 
 ### Tres de esta lista
 
-- [Mejor nota24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
+- [Mejor nota65.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamientoSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 24 días en RealHunt](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
 - [La más barataNueva15.065 €Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, UttaraditLaplae, Uttaradit100 m² · 3 dorm. · 151 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/th-laplae-house-15k-pnrp)
-- [Más metros por el dineroNueva21.696 €Casa unifamiliar de una planta en una parcela de 373 m² en la urbanización Thanida 2, LaplaeLaplae, Uttaradit150 m² · 2 dorm. · 145 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/th-laplae-house-22k-6dr3)
+- [Más metros por el dinero24.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 16 días en RealHunt](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
 
-RealHunt tiene hoy 53 casas en venta en Tailandia, con precios de 15.065 € a 139.500 €. La más barata cuesta 15.065 €: [Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit](https://realhunt.co/es/deal/th-laplae-house-15k-pnrp), en Laplae (100 m², 3 dormitorios). El precio mediano es de 49.120 € (329 €/m²), frente a 93.423 € (719 €/m²) de las 2748 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 55 casas en venta en Tailandia, con precios de 15.065 € a 139.500 €. La más barata cuesta 15.065 €: [Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit](https://realhunt.co/es/deal/th-laplae-house-15k-pnrp), en Laplae (100 m², 3 dormitorios). El precio mediano es de 49.120 € (334 €/m²), frente a 106.500 € (790 €/m²) de las 3248 viviendas de RealHunt en 45 países.
 ¿Puedes comprar aquí? Lee esto primero
 Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito.
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Tailandia
 
 Viviendas
-53
+55
 
 Desde
 [15.065 €](https://realhunt.co/es/deal/th-laplae-house-15k-pnrp)
@@ -31,7 +31,7 @@ Precio mediano
 49.120 €
 
 Mediana por m²
-329 €/m²
+334 €/m²
 
 Tamaño mediano
 140 m²
@@ -49,12 +49,12 @@ Datos del 22 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 53, por nota
+### Las 30 mejores de 55, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Thailand)
 
-- [Nota 9424.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 16 días en RealHuntUna casa independiente de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437…](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
 - [Nota 9465.664 €Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamientoSaraphi, Chiang Mai140 m² · 3 dorm. · 469 €/m² · 24 días en RealHuntEsta casa de una sola planta lista para entrar a vivir está amueblada, así que se puede habitar desde ya.](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Nota 9424.089 €Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 dorm. · 80 €/m² · 16 días en RealHuntUna casa independiente de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437…](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv)
 - [Nota 9260.392 €Casa adosada esquinera amueblada con piscina y aire acondicionadoMin Buri, Bangkok140 m² · 3 dorm. · 431 €/m² · 24 días en RealHuntEsta casa adosada de 2 plantas en esquina se encuentra en Min Buri, Bangkok, con una superficie útil de 140 metros cuadrados.](https://realhunt.co/es/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
 - [Nota 89Nueva70.678 €Casa vacía de tres dormitorios de 200 m² cerca de la Pink Line en la aldea de Baleeya, BangkokBangkok, Khlong Sam Wa200 m² · 3 dorm. · 353 €/m² · 2 días en RealHuntUna casa de dos plantas de 200 m² en una parcela de 28 square wah (aproximadamente 112 m²) en la finca Baleeya Surao Khlong 1 en Khlong Sam Wa…](https://realhunt.co/es/deal/th-bangkok-house-71k-thym)
 - [Nota 88Nueva21.696 €Casa unifamiliar de una planta en una parcela de 373 m² en la urbanización Thanida 2, LaplaeLaplae, Uttaradit150 m² · 2 dorm. · 145 €/m² · 2 días en RealHuntUna casa unifamiliar de una planta en la urbanización Thanida 2, Soi 19, Chai Chumphon, distrito de Laplae (Uttaradit, noreste de Tailandia), en…](https://realhunt.co/es/deal/th-laplae-house-22k-6dr3)
@@ -84,11 +84,11 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 84139.500 €Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 dorm. · 1.641 €/m² · 32 días en RealHuntCuota de comunidad no indicadaUn condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de…](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
 - [Nota 83Nueva50.950 €Casa de una sola planta recientemente renovada en Baan Kritsada Nakhon 10, Bang Bua ThongBang Bua Thong, Nonthaburi140 m² · 3 dorm. · 364 €/m² · 2 días en RealHuntUna casa de una sola planta recientemente renovada de 140 m² en una parcela de 20 square wah (80 m²) en Baan Kritsada Nakhon 10 cerca de…](https://realhunt.co/es/deal/th-bang-bua-thong-house-51k-0bip)
 
-Se muestran las 30 con mejor nota de 53 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 55 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 53 viviendas, de más barata a más cara
+### Compara las 55 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 329 €/m².
+Precio mediano por m² de esta lista: 334 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit](https://realhunt.co/es/deal/th-laplae-house-15k-pnrp) | Laplae, Uttaradit | 15.065 € | 100 m² | 151 €/m² | 3 | 85 | 20 dic 2026
@@ -104,6 +104,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa adosada de dos plantas con entrada vigilada en Baan Thanyaphuek Suwinthawong, Nong Chok](https://realhunt.co/es/deal/th-bangkok-townhouse-35k-l9dn) | Bangkok, Nong Chok | 34.518 € | 100 m² | 345 €/m² | 2 | 82 | 20 dic 2026
 [Casa adosada de tres dormitorios recientemente renovada en la carretera Bang Kruai-Sai Noi en Nanthicha 3, Bang Bua Thong](https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-35k-xgvr) | [Bang Bua Thong, Nonthaburi](https://realhunt.co/es/homes/thailand/nonthaburi/bang-bua-thong) | 34.604 € | 115 m² | 301 €/m² | 3 | 85 | 20 dic 2026
 [Casa unifamiliar de una planta con espacio alrededor en una parcela de 200 m² en Fah Sai 9, Ratchaburi](https://realhunt.co/es/deal/th-ratchaburi-house-37k-4q23) | Ratchaburi | 37.076 € | 150 m² | 247 €/m² | 2 | 83 | 20 dic 2026
+[Townhouse de dos plantas recién renovado listo para mudarse en Sai Noi, Nonthaburi](https://realhunt.co/es/deal/th-sai-noi-townhouse-38k-6apf) | Nakhon Thong Park View 2, Nonthaburi | 37.931 € | 90 m² | 421 €/m² | 2 | 82 | 22 dic 2026
 [Casa unifamiliar de una planta de nueva construcción con cableado y tuberías nuevas en Nong Chok, Bangkok](https://realhunt.co/es/deal/th-bangkok-house-41k-clvu) | Bangkok, Nong Chok | 40.648 € | 100 m² | 406 €/m² | 2 | 85 | 20 dic 2026
 [Casa urbana de dos plantas recientemente renovada en Manawadee Green Park, Bang Bua Thong](https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-43k-8g0w) | [Bang Bua Thong, Nonthaburi](https://realhunt.co/es/homes/thailand/nonthaburi/bang-bua-thong) | 42.651 € | 120 m² | 355 €/m² | 2 | 84 | 20 dic 2026
 [Adosado de dos plantas en Kittinakorn Town fuera de Theparak Road, Samut Prakan](https://realhunt.co/es/deal/th-samut-prakan-townhouse-43k-1lez) | Samut Prakan | 43.118 € | 150 m² | 287 €/m² | 2 | 85 | 20 dic 2026
@@ -122,6 +123,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Townhome recientemente renovada en una parcela de 100 m² en Baan Phuttachad, Bang Rak Yai](https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-51k-vekn) | Bang Rak Yai, Nonthaburi | 50.655 € | 135 m² | 375 €/m² | 2 | 82 | 20 dic 2026
 [Casa de una planta construida por el propietario con muebles en una parcela de 297 m² cerca de Phra That Bang Phuan, Nong Khai](https://realhunt.co/es/deal/th-nong-khai-house-51k-43pa) | Nong Khai | 50.947 € | 150 m² | 340 €/m² | 2 | 83 | 20 dic 2026
 [Casa de una sola planta recientemente renovada en Baan Kritsada Nakhon 10, Bang Bua Thong](https://realhunt.co/es/deal/th-bang-bua-thong-house-51k-0bip) | [Bang Bua Thong, Nonthaburi](https://realhunt.co/es/homes/thailand/nonthaburi/bang-bua-thong) | 50.950 € | 140 m² | 364 €/m² | 3 | 83 | 20 dic 2026
+[Casa adosada de dos pisos al final de hilera con aparcamiento para dos coches y aire acondicionado nuevo en Bang Bua Thong](https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-52k-hxcu) | Laphawan 1, Nonthaburi | 51.576 € | 130 m² | 397 €/m² | 2 | 79 | 22 dic 2026
 [Casa adosada de tres dormitorios con acceso con tarjeta y seguridad 24 horas en Pruksa Prime Srinakarin-Bangna](https://realhunt.co/es/deal/th-samut-prakan-townhouse-52k-7xgp) | Samut Prakan | 51.642 € | 140 m² | 369 €/m² | 3 | 80 | 20 dic 2026
 [Casa unifamiliar de una planta amueblada con céspedes en una parcela elevada de 287 m² junto a un parque en Plern Pailin, Plaeng Yao](https://realhunt.co/es/deal/th-plaeng-yao-house-52k-6yv3) | Plaeng Yao, Chachoengsao | 51.906 € | 150 m² | 346 €/m² | 2 | 81 | 20 dic 2026
 [Casa unifamiliar de una planta en una parcela de 200 m² en President House, Khon Kaen](https://realhunt.co/es/deal/th-khon-kaen-house-52k-izsv) | Khon Kaen | 52.042 € | 154 m² | 338 €/m² | 2 | 81 | 20 dic 2026
@@ -145,21 +147,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa adosada de tres plantas de 360 m² con aparcamiento para dos en Soi Tiwanon 43, Nonthaburi](https://realhunt.co/es/deal/th-nonthaburi-townhouse-100k-vz0u) | Tiwanon, Nonthaburi | 99.862 € | 360 m² | 277 €/m² | 4 | 84 | 20 dic 2026
 [Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua Hin](https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k) | Khao Takiab, Prachuap Khiri Khan | 139.500 € | 85 m² | 1.641 €/m² | 2 | 84 | 20 nov 2026
 
-### Las 53 viviendas en cifras
+### Las 55 viviendas en cifras
 
 - Tamaño: la mitad tiene 140 m² o más. La más grande tiene 360 m²: [Casa adosada de tres plantas de 360 m² con aparcamiento para dos en Soi Tiwanon 43, Nonthaburi](https://realhunt.co/es/deal/th-nonthaburi-townhouse-100k-vz0u).
-- Dormitorios: 1 con 1 dormitorio, 26 con 2, 19 con 3, 7 con 4 o más.
-- Tipo: 1 piso y 42 casas.
-- Entorno: 1 junto al mar, 9 en pueblos, 43 en ciudad.
-- Dónde: Nonthaburi (12), Samut Prakan (6), Pathum Thani (5), Bangkok (4), Chiang Mai (3), Chachoengsao (2).
+- Dormitorios: 1 con 1 dormitorio, 28 con 2, 19 con 3, 7 con 4 o más.
+- Tipo: 1 piso y 44 casas.
+- Entorno: 1 junto al mar, 9 en pueblos, 45 en ciudad.
+- Dónde: Nonthaburi (14), Samut Prakan (6), Pathum Thani (5), Bangkok (4), Chiang Mai (3), Chachoengsao (2).
 - Precio mediano más bajo: Pathum Thani, 44.287 € entre 5 viviendas. El más alto: Samut Prakan, 64.699 € entre 6.
-- Extras que mencionan los anuncios: 9 con jardín, 3 con terraza, 43 con garaje, 4 con piscina.
-- Notas: de 80 a 94 sobre 98. La de mejor nota: [Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv).
-- La más reciente, añadida el 20 de diciembre de 2026: [Casa vacía de tres dormitorios de 200 m² cerca de la Pink Line en la aldea de Baleeya, Bangkok](https://realhunt.co/es/deal/th-bangkok-house-71k-thym). 52 de estas viviendas se añadieron en los últimos 30 días.
+- Extras que mencionan los anuncios: 9 con jardín, 3 con terraza, 45 con garaje, 4 con piscina.
+- Notas: de 79 a 94 sobre 98. La de mejor nota: [Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamiento en Saraphi, Chiang Mai](https://realhunt.co/es/deal/th-saraphi-move-in-ready-furnished-house-66k).
+- La más reciente, añadida el 22 de diciembre de 2026: [Townhouse de dos plantas recién renovado listo para mudarse en Sai Noi, Nonthaburi](https://realhunt.co/es/deal/th-sai-noi-townhouse-38k-6apf). 54 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 15.065 € a 43.825 €, 18 viviendas con una mediana de 115 m², casi siempre con 2 dormitorios; de 44.287 € a 53.335 €, 17 viviendas con una mediana de 140 m², casi siempre con 2 dormitorios; de 54.078 € a 139.500 €, 18 viviendas con una mediana de 200 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 15.065 € a 43.216 €, 18 viviendas con una mediana de 108 m², casi siempre con 2 dormitorios; de 43.825 € a 53.335 €, 19 viviendas con una mediana de 135 m², casi siempre con 2 dormitorios; de 54.078 € a 139.500 €, 18 viviendas con una mediana de 200 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Tailandia
 
@@ -177,7 +179,7 @@ Nong Khaem | 1 | 47.741 €
 Bang Khun Thian | 1 | 48.062 €
 Bang Lamung (Pattaya) | 1 | 48.645 €
 Sai Mai | 1 | 50.484 €
-[Nonthaburi](https://realhunt.co/es/homes/thailand/nonthaburi) | 12 | 50.655 €
+[Nonthaburi](https://realhunt.co/es/homes/thailand/nonthaburi) | 14 | 50.655 €
 Nong Khai | 1 | 50.947 €
 Chachoengsao | 2 | 51.906 €
 Khon Kaen | 1 | 52.042 €
@@ -210,14 +212,14 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 ### En qué fijarse antes de comprar
 
 - 1 está en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 1 de 53 está donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- 1 de 55 está donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
 - En conjunto, estas viviendas puntúan más bajo en precio (53/100 de media) y más alto en cercanía a un aeropuerto (93/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Tailandia?
 
-Los precios de venta van de 15.065 € a 139.500 € entre 53 viviendas. La mediana es de 49.120 € (329 €/m²).
+Los precios de venta van de 15.065 € a 139.500 € entre 55 viviendas. La mediana es de 49.120 € (334 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Tailandia?
 
@@ -237,27 +239,29 @@ Entre las regiones con al menos 3 viviendas en RealHunt, Pathum Thani tiene el p
 
 ### Más búsquedas en Tailandia
 
-Por presupuesto [Menos de 30.000 € 6](https://realhunt.co/es/homes/thailand/under-30000) [Menos de 40.000 € 13](https://realhunt.co/es/homes/thailand/under-40000) [Menos de 50.000 € 27](https://realhunt.co/es/homes/thailand/under-50000) [Menos de 60.000 € 39](https://realhunt.co/es/homes/thailand/under-60000) [Menos de 80.000 € 50](https://realhunt.co/es/homes/thailand/under-80000)
+Por presupuesto [Menos de 30.000 € 6](https://realhunt.co/es/homes/thailand/under-30000) [Menos de 40.000 € 14](https://realhunt.co/es/homes/thailand/under-40000) [Menos de 50.000 € 28](https://realhunt.co/es/homes/thailand/under-50000) [Menos de 60.000 € 41](https://realhunt.co/es/homes/thailand/under-60000) [Menos de 80.000 € 52](https://realhunt.co/es/homes/thailand/under-80000)
 
-Por entorno [Casas de pueblo 9](https://realhunt.co/es/homes/thailand/village-houses) [En ciudad 43](https://realhunt.co/es/homes/thailand/in-town)
+Por entorno [Casas de pueblo 9](https://realhunt.co/es/homes/thailand/village-houses) [En ciudad 45](https://realhunt.co/es/homes/thailand/in-town)
 
-Por tipo [Casas 42](https://realhunt.co/es/homes/thailand/houses)
+Por tipo [Casas 44](https://realhunt.co/es/homes/thailand/houses)
 
-Por dormitorios [2 dormitorios 26](https://realhunt.co/es/homes/thailand/2-bedroom) [3 dormitorios 19](https://realhunt.co/es/homes/thailand/3-bedroom) [4 o más dormitorios 7](https://realhunt.co/es/homes/thailand/4-bedroom)
+Por dormitorios [2 dormitorios 28](https://realhunt.co/es/homes/thailand/2-bedroom) [3 dormitorios 19](https://realhunt.co/es/homes/thailand/3-bedroom) [4 o más dormitorios 7](https://realhunt.co/es/homes/thailand/4-bedroom)
 
-Por región [Nonthaburi 12](https://realhunt.co/es/homes/thailand/nonthaburi) [Samut Prakan 6](https://realhunt.co/es/homes/thailand/samut-prakan) [Pathum Thani 5](https://realhunt.co/es/homes/thailand/pathum-thani) [Bangkok 4](https://realhunt.co/es/homes/thailand/bangkok) [Chiang Mai 3](https://realhunt.co/es/homes/thailand/chiang-mai)
+Por región [Nonthaburi 14](https://realhunt.co/es/homes/thailand/nonthaburi) [Samut Prakan 6](https://realhunt.co/es/homes/thailand/samut-prakan) [Pathum Thani 5](https://realhunt.co/es/homes/thailand/pathum-thani) [Bangkok 4](https://realhunt.co/es/homes/thailand/bangkok) [Chiang Mai 3](https://realhunt.co/es/homes/thailand/chiang-mai)
 
-Por característica [Con jardín 9](https://realhunt.co/es/cheap-houses/with-garden-in-thailand) [Con terraza 3](https://realhunt.co/es/cheap-houses/with-a-terrace-in-thailand) [Para entrar a vivir 15](https://realhunt.co/es/cheap-houses/turnkey-in-thailand) [Con garaje 43](https://realhunt.co/es/cheap-houses/with-garage-in-thailand) [Cerca de un aeropuerto 36](https://realhunt.co/es/cheap-houses/near-an-airport-in-thailand) [Nota 90 o más 3](https://realhunt.co/es/cheap-houses/score-90-plus-in-thailand) [De una planta 11](https://realhunt.co/es/cheap-houses/single-storey-in-thailand) [Más de 120 m² 33](https://realhunt.co/es/cheap-houses/over-120-sqm-in-thailand)
+Por característica [Con jardín 9](https://realhunt.co/es/cheap-houses/with-garden-in-thailand) [Con terraza 3](https://realhunt.co/es/cheap-houses/with-a-terrace-in-thailand) [Para entrar a vivir 16](https://realhunt.co/es/cheap-houses/turnkey-in-thailand) [Con garaje 45](https://realhunt.co/es/cheap-houses/with-garage-in-thailand) [Cerca de un aeropuerto 38](https://realhunt.co/es/cheap-houses/near-an-airport-in-thailand) [Nota 90 o más 3](https://realhunt.co/es/cheap-houses/score-90-plus-in-thailand) [De una planta 11](https://realhunt.co/es/cheap-houses/single-storey-in-thailand) [Más de 120 m² 34](https://realhunt.co/es/cheap-houses/over-120-sqm-in-thailand)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-thailand) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-thailand) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-thailand)
 
-Por característica y presupuesto [Casas, menos de 50.000 € 23](https://realhunt.co/es/cheap-houses/houses-under-50000-in-thailand)
+Por característica y presupuesto [Casas, menos de 50.000 € 24](https://realhunt.co/es/cheap-houses/houses-under-50000-in-thailand)
 
-Por país [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Estados Unidos 376](https://realhunt.co/es/homes/united-states) [Francia 360](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 122](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Canadá 74](https://realhunt.co/es/homes/canada) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+En libras y en dólares [Menos de 50.000 dólares 23](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-thailand)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 52 de estas 53 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Por país [Estados Unidos 866](https://realhunt.co/es/homes/united-states) [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Canadá 76](https://realhunt.co/es/homes/canada) [Polonia 75](https://realhunt.co/es/homes/poland) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 47](https://realhunt.co/es/homes/portugal) [Panamá 34](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Estos anuncios proceden de green-acres.fr (52), th.green-acres.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 52 de estas 55 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+
+Estos anuncios proceden de green-acres.fr (54), th.green-acres.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Tailandia](https://realhunt.co/es/alerts?country=Thailand)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Thailand#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Thailand)
 

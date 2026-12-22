@@ -688,14 +688,6 @@ Una casa de pueblo grande de 353 m² en Macisvenda, en el municipio de Abanilla 
 
 https://realhunt.co/es/deal/es-macisvenda-house-131k-vv86
 
-### Casa de pueblo tradicional de siete dormitorios con baldosas hidráulicas y garaje en el centro de Pinoso
-
-135.000 € · Pinoso, Alicante · 322 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
-
-Una gran casa de pueblo tradicional de 322 m² en el centro de Pinoso (Alicante), a un corto paseo del ayuntamiento, tiendas y cafés. Planta baja: un vestíbulo de entrada, dos dormitorios, un salón con chimenea, una cocina, un cuarto de baño, un trastero y la escalera original; en el piso superior varios dormitorios más y una sala muy grande con cuatro balcones a la calle. Suelos originales con baldosas hidráulicas, puertas de madera antigua, una escalera de hierro forjado y techos altos; una terraza y un garaje. Necesita reforma. Precio solicitado 135.000 €, aproximadamente 419 €/m².
-
-https://realhunt.co/es/deal/es-pinoso-townhouse-135k-vp24
-
 ### Casa adosada con terraza cubierta y vistas al campo en El Colmenar, Málaga, Andalucía
 
 135.000 € · El Colmenar, Málaga, Andalusia · 158 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
@@ -703,6 +695,14 @@ https://realhunt.co/es/deal/es-pinoso-townhouse-135k-vp24
 Casa adosada de dos plantas en el pueblo blanco de El Colmenar, con 158 m2 de superficie habitable. Tiene dos dormitorios, dos baños, cocina abierta y salón abierto con ventanas francesas de terraza. En el exterior hay una terraza cubierta, un balcón, un patio interior y vistas al campo. La propiedad cuenta con 807 sq ft de terreno. Las ventanas de PVC de doble acristalamiento y el suelo de baldosas de cerámica se extienden por toda la vivienda. Precio 135.000 €, unos 854 €/m².
 
 https://realhunt.co/es/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
+
+### Casa de pueblo tradicional de siete dormitorios con baldosas hidráulicas y garaje en el centro de Pinoso
+
+135.000 € · Pinoso, Alicante · 322 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+
+Una gran casa de pueblo tradicional de 322 m² en el centro de Pinoso (Alicante), a un corto paseo del ayuntamiento, tiendas y cafés. Planta baja: un vestíbulo de entrada, dos dormitorios, un salón con chimenea, una cocina, un cuarto de baño, un trastero y la escalera original; en el piso superior varios dormitorios más y una sala muy grande con cuatro balcones a la calle. Suelos originales con baldosas hidráulicas, puertas de madera antigua, una escalera de hierro forjado y techos altos; una terraza y un garaje. Necesita reforma. Precio solicitado 135.000 €, aproximadamente 419 €/m².
+
+https://realhunt.co/es/deal/es-pinoso-townhouse-135k-vp24
 
 ### Amplia casa de pueblo de 6 dormitorios con garaje y chimenea en Zurgena, Almería
 

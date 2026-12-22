@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 50 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 50 casas es de 140.000 € (1.190 € por m², calculado con las 50 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 51 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 51 casas es de 139.000 € (1.162 € por m², calculado con las 51 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 50 |
-| Precio de salida mediano | 140.000 € |
-| Precio mediano por m² | 1.190 € (50 casas de superficie conocida) |
-| Superficie mediana | 123 m² |
+| Casas en RealHunt | 51 |
+| Precio de salida mediano | 139.000 € |
+| Precio mediano por m² | 1.162 € (51 casas de superficie conocida) |
+| Superficie mediana | 120 m² |
 | La más barata y la más cara | 41.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 50 casas, de mejor a peor nota
+## Las 51 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios en buen estado con jardín, garajes y vistas abiertas en Freineda, Guarda
 
@@ -245,6 +245,14 @@ https://realhunt.co/es/deal/pt-candal-renovated-storey-house-wood-stove-160k
 Una casa de dos plantas con un espacioso desván y 3 dormitorios en un pueblo tranquilo y pintoresco en Proença-a-Nova, con 1.194 m² de terreno. Las fotos muestran un pueblo en ladera con tejados de barro, una terraza soleada y vistas sobre el valle. Precio solicitado 41.000 €, aproximadamente 436 €/m².
 
 https://realhunt.co/es/deal/pt-montes-da-senhora-house-41k-xljc
+
+### Casa de pueblo con fachada de azulejos azules y ocres, techos de madera y balcón en Trás-os-Montes
+
+79.000 € · Lombo, Macedo de Cavaleiros, Bragança · 98 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 98 m² en buen estado en el pueblo de Lombo (Macedo de Cavaleiros, Trás-os-Montes), con fachada de azulejos azules y ocres, suelos de madera, azulejos con patrón y techos de madera. En la planta baja un vestíbulo, una cocina equipada, una segunda sala, almacenamiento y un baño completo con bañera; en el primer piso una segunda cocina equipada con chimenea tradicional, una sala de estar, un balcón a lo largo de la fachada principal y tres habitaciones. Ventanas de PVC con doble acristalamiento y calentador de agua eléctrico instalado recientemente; orientado al sur. Precio solicitado 79.000 €, aproximadamente 806 €/m².
+
+https://realhunt.co/es/deal/pt-macedo-de-cavaleiros-house-79k-5mpq
 
 ### Casa lista para entrar a vivir de 3 dormitorios con jardín y vistas en Sousel, Portalegre, Alentejo
 

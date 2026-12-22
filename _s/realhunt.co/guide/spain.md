@@ -42,14 +42,14 @@ Tax on rental income: Non-residents: EU/EEA 19% on net income; non-EU 24% on gro
 
 ### Compare Spain
 
+- [Spain vs United States](https://realhunt.co/countries/spain-vs-united-states)
 - [Spain vs Denmark](https://realhunt.co/countries/denmark-vs-spain)
 - [Spain vs France](https://realhunt.co/countries/france-vs-spain)
-- [Spain vs United States](https://realhunt.co/countries/spain-vs-united-states)
 - [Spain vs Sweden](https://realhunt.co/countries/spain-vs-sweden)
 - [Spain vs Greece](https://realhunt.co/countries/greece-vs-spain)
 - [Spain vs Italy](https://realhunt.co/countries/italy-vs-spain)
-- [Spain vs Poland](https://realhunt.co/countries/poland-vs-spain)
 - [Spain vs Canada](https://realhunt.co/countries/canada-vs-spain)
+- [Spain vs Poland](https://realhunt.co/countries/poland-vs-spain)
 
 ### Sources
 

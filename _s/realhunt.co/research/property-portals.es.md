@@ -26,7 +26,7 @@ RealHunt: 200 casas revisadas, https://realhunt.co/es/homes/spain
 5. [OLX](https://www.olx.pt/)
 6. [RE/MAX PT](https://www.remax.pt/)
 
-RealHunt: 50 casas revisadas, https://realhunt.co/es/homes/portugal
+RealHunt: 51 casas revisadas, https://realhunt.co/es/homes/portugal
 
 ## Italia
 
@@ -50,7 +50,7 @@ RealHunt: 125 casas revisadas, https://realhunt.co/es/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 410 casas revisadas, https://realhunt.co/es/homes/france
+RealHunt: 412 casas revisadas, https://realhunt.co/es/homes/france
 
 ## Alemania
 
@@ -182,7 +182,7 @@ RealHunt: 25 casas revisadas, https://realhunt.co/es/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 137 casas revisadas, https://realhunt.co/es/homes/greece
+RealHunt: 138 casas revisadas, https://realhunt.co/es/homes/greece
 
 ## Croacia
 
@@ -229,7 +229,7 @@ RealHunt: 4 casas revisadas, https://realhunt.co/es/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 394 casas revisadas, https://realhunt.co/es/homes/united-states
+RealHunt: 884 casas revisadas, https://realhunt.co/es/homes/united-states
 
 ## Canadá
 
@@ -238,7 +238,7 @@ RealHunt: 394 casas revisadas, https://realhunt.co/es/homes/united-states
 3. [RE/MAX CA](https://www.remax.ca/)
 4. [Point2](https://www.point2homes.com/)
 
-RealHunt: 74 casas revisadas, https://realhunt.co/es/homes/canada
+RealHunt: 76 casas revisadas, https://realhunt.co/es/homes/canada
 
 ## México
 
@@ -315,7 +315,7 @@ RealHunt: 28 casas revisadas, https://realhunt.co/es/homes/brazil
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
 
-RealHunt: 32 casas revisadas, https://realhunt.co/es/homes/panama
+RealHunt: 34 casas revisadas, https://realhunt.co/es/homes/panama
 
 ## República Dominicana
 
@@ -351,7 +351,7 @@ RealHunt: 61 casas revisadas, https://realhunt.co/es/homes/south-africa
 3. [FazWaz](https://www.fazwaz.com/)
 4. [Dot Property](https://www.dotproperty.co.th/)
 
-RealHunt: 55 casas revisadas, https://realhunt.co/es/homes/thailand
+RealHunt: 57 casas revisadas, https://realhunt.co/es/homes/thailand
 
 ## Indonesia
 

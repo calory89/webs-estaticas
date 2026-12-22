@@ -2,7 +2,7 @@
 
 La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen, en Uglen, Lovech: 20.450 € por 230 m², 89 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Estonia (401 €/m²) y Bulgaria (475 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 1.860 casas de 25 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 22 de diciembre de 2026.
+A partir de 1.864 casas de 25 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 22 de diciembre de 2026.
 
 Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
@@ -49,15 +49,15 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Polonia | 75 | 776 € | 130 € |
 | Eslovenia | 15 | 787 € | 148 € |
 | Croacia | 4 | 792 € | 263 € |
-| Francia | 407 | 970 € | 191 € |
+| Francia | 409 | 962 € | 191 € |
 | Alemania | 21 | 976 € | 458 € |
 | Austria | 3 | 993 € | 368 € |
 | Italia | 107 | 1.000 € | 204 € |
 | España | 197 | 1.097 € | 243 € |
 | Bélgica | 4 | 1.131 € | 497 € |
 | Reino Unido | 20 | 1.150 € | 476 € |
-| Portugal | 50 | 1.190 € | 146 € |
-| Grecia | 136 | 1.222 € | 294 € |
+| Portugal | 51 | 1.162 € | 146 € |
+| Grecia | 137 | 1.216 € | 294 € |
 | República Checa | 3 | 1.464 € | 1.091 € |
 | Irlanda | 4 | 2.255 € | 1.789 € |
 | Suiza | 10 | 2.337 € | 461 € |
@@ -66,7 +66,7 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.248 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - El precio por m² es el precio de salida dividido por la superficie que da el anuncio. Se dejan fuera las casas de menos de 20 m² y las que no indican superficie. Las superficies son las del anuncio y pueden medirse de forma distinta según el país.
 - Europa son aquí los países de Europa, Chipre incluido. Los países con menos de 3 casas con superficie no aparecen en la tabla por país.

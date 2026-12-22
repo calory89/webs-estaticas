@@ -1,9 +1,9 @@
 {
  "noindex_copies": 12,
  "written_by_hand": {
-  "pages": 2864,
-  "words": 5135816,
-  "english": 36,
+  "pages": 3364,
+  "words": 6281358,
+  "english": 38,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056",
@@ -135,20 +135,21 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/us-oil-city-house-92k-rpog",
+    "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
     "english": 2,
-    "words": 2238,
+    "words": 2269,
     "hits": [
-     "out",
-     "out"
+     "under",
+     "under"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
-    "english": 1,
-    "words": 1923,
+    "url": "https://realhunt.co/es/deal/us-oil-city-house-92k-rpog",
+    "english": 2,
+    "words": 2255,
     "hits": [
-     "Price"
+     "out",
+     "out"
     ]
    },
    {
@@ -158,6 +159,14 @@
     "hits": [
      "up",
      "up"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
+    "english": 1,
+    "words": 1923,
+    "hits": [
+     "Price"
     ]
    },
    {
@@ -276,35 +285,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2290,
+ "twins": 2410,
  "groups": {
   "homes": {
-   "pages": 2748,
-   "twins": 2748,
+   "pages": 3248,
+   "twins": 3248,
    "words": 0,
    "english": 0,
-   "by_hand": 2748,
+   "by_hand": 3248,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1642,
-   "twins": 1642,
-   "words": 1589188,
+   "pages": 1762,
+   "twins": 1762,
+   "words": 1809164,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3763,
+   "words": 3985,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.81
+   "spanish_pct": 86.6
   },
   "content": {
    "pages": 690,
    "twins": 688,
-   "words": 577718,
+   "words": 577799,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98

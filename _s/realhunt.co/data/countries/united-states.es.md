@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 394 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 394 casas es de 114.443 € (737 € por m², calculado con las 394 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 884 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 884 casas es de 172.833 € (881 € por m², calculado con las 884 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 1.007.610 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 394 |
-| Precio de salida mediano | 114.443 € |
-| Precio mediano por m² | 737 € (394 casas de superficie conocida) |
-| Superficie mediana | 151 m² |
+| Casas en RealHunt | 884 |
+| Precio de salida mediano | 172.833 € |
+| Precio mediano por m² | 881 € (884 casas de superficie conocida) |
+| Superficie mediana | 190 m² |
 | La más barata y la más cara | 30.090 € · 1.007.610 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
+| Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 2–5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay una prohibición federal sobre que extranjeros compren viviendas, pero unos 30 estados han añadido algunos límites, y Texas y Florida restringen a compradores de ciertos países como China. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad se fija localmente y en 2024 fue de media alrededor del 1,22% del valor en la mayor ciudad de cada estado, desde el 0,30% en Honolulu hasta el 3,02% en Detroit. |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 394 casas, de mejor a peor nota
+## Las 884 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -474,6 +474,14 @@ Esta casa lista para entrar a vivir se encuentra en una calle sin salida tranqui
 
 https://realhunt.co/es/deal/us-evansville-quiet-cul-de-sac-house-145k
 
+### Bungalow bien mantenido de 1912 con porche cerrado, patio vallado y garaje en Minot
+
+169.002 € · Minot, North Dakota · 227 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-22
+
+Un bungalow bien mantenido de 1912 en 427 1st Street NE en Minot, North Dakota. Tres dormitorios, un baño, un porche delantero cerrado para café matutino, una sala de estar y comedor con suelos tipo madera, un patio vallado para entretenimiento al aire libre, un garaje de un coche con espacio junto a él para una autocaravana y un sótano sin terminar listo para convertirse en espacio de vida o afición. Impuesto sobre la propiedad aproximadamente US$2.191 al año. Pidiendo US$180.900 (aproximadamente €169.002), aproximadamente €745/m².
+
+https://realhunt.co/es/deal/us-minot-house-169k-l7oq
+
 ### Casa de 1886 actualizada con jardín vallado y garaje de gran tamaño en La Crosse, Wisconsin
 
 195.800 € · La Crosse, Wisconsin · 142 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-20
@@ -530,6 +538,14 @@ Una casa actualizada de 1.709 pies cuadrados (aproximadamente 159 m²) en Freepo
 
 https://realhunt.co/es/deal/us-freeport-house-69k-weik
 
+### Casa bien mantenida de tres dormitorios con tejado de 2024 y cochera de tres coches en una esquina en Crowley
+
+70.067 € · Crowley, Louisiana · 164 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-22
+
+Una casa bien mantenida, lista para entrar a vivir de 1951 en 624 S Avenue F en Crowley, Luisiana, en una esquina espaciosa de aproximadamente 0,24 acres. Tres dormitorios, uno y medio baños, cochera de tres coches para estacionamiento cubierto o reuniones, tejado nuevo en 2024 y calentador de agua nuevo en 2025. Muy económica porque Crowley es un pequeño pueblo dedicado al cultivo del arroz en Acadiana donde las casas se venden por poco dinero. Precio solicitado US$75.000 (aproximadamente €70.067), aproximadamente €427/m².
+
+https://realhunt.co/es/deal/us-crowley-house-70k-pf94
+
 ### Casa victoriana de 1924 de 6 dormitorios con techos altos en Salina
 
 73.475 € · Salina, Kansas · 245 m² · 6 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
@@ -578,6 +594,22 @@ Una casa lista para entrar a vivir construida en 1920 en Hibbing, Minnesota, con
 
 https://realhunt.co/es/deal/us-hibbing-house-87k-plm6
 
+### Casa de plano abierto con un tejado de 2025, una bañera de patas, un refugio de tormenta y un garaje climatizado en Arkansas City
+
+88.752 € · Arkansas City, Kansas · 173 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-22
+
+Una casa de 1930 en 1112 N 4th Street en Arkansas City, Kansas, con un plano de planta muy abierto. Una sala de estar grande, un área de comedor con una banqueta empotrada, tres dormitorios con pisos originales de madera dura, un baño refrescado con una bañera de patas, una lavandería separada, una sala de lodo con acceso a un refugio de tormenta interior, un tejado nuevo en 2025, una terraza, un patio trasero cercado, un garaje simple climatizado y refrigerado y un cobertizo grande. Impuesto sobre la propiedad de aproximadamente US$2.214 por año. Pidiendo US$95.000 (aproximadamente €88.752), aproximadamente €513/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-89k-xvlh
+
+### Bungaló de 1928 con cinco dormitorios, porche delantero cubierto, sótano y garaje en Newton
+
+88.752 € · Newton, Kansas · 167 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-22
+
+Un bungaló de 1928 en 107 SW 3rd Street en Newton, Kansas, con espacio para un hogar grande. Porche delantero cubierto, sala de estar y comedor, cocina, tres dormitorios y un baño en la planta principal, dos dormitorios más en el piso superior, sótano sin terminar, patio lateral cercado y garaje independiente para un coche. Impuesto sobre la propiedad aproximadamente US$2.377 al año. Precio solicitado US$95.000 (aproximadamente €88.752), aproximadamente €531/m².
+
+https://realhunt.co/es/deal/us-newton-house-89k-1jif
+
 ### Casa de 1820 remodelada con nuevo techo de metal y nuevo revestimiento en un lote grande en Malone
 
 92.395 € · Malone, New York · 284 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-20
@@ -610,6 +642,14 @@ La vivienda ha sido actualizada y se encuentra en un vecindario tranquilo. Ofrec
 
 https://realhunt.co/es/deal/us-oelwein-updated-split-level-house-138k
 
+### Casa de cuatro dormitorios recién actualizada con techo de metal, caldera nueva y cocina blanca cerca del centro de Cheboygan
+
+163.490 € · Cheboygan, Michigan · 226 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-22
+
+Una casa recién actualizada en 135 S D Street en una esquina a poca distancia del centro de Cheboygan, Michigan, cerca de tiendas, restaurantes y parques. Cuatro dormitorios, dos baños, caldera nueva de marca, pintura fresca, suelos y moqueta nuevos, cocina blanca con electrodomésticos de acero inoxidable nuevos, techo de metal duradero, porche delantero cubierto, sótano de servicios parcial, patio trasero generoso y garaje independiente de 1.5 plazas. Pidiendo US$175,000 (aproximadamente €163,490), aproximadamente €723/m².
+
+https://realhunt.co/es/deal/us-cheboygan-house-163k-weba
+
 ### Cabaña completamente restaurada de los años 40 con porche frontal profundo en esquina en Hot Springs
 
 182.100 € · Hot Springs, Arkansas · 117 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-11-20
@@ -617,6 +657,22 @@ https://realhunt.co/es/deal/us-oelwein-updated-split-level-house-138k
 Pidiendo US$199.900 (aproximadamente 182.100 euros). Una casa de 1940 en una parcela en esquina bajo árboles de roble altos, completamente restaurada con toda la fontanería y cableado nuevos. Conserva los suelos de madera noble y el porche frontal cubierto profundo, y la sala de estar, comedor y cocina se comunican entre sí. La cocina es nueva, con armarios blancos, encimeras de granito, estanterías abiertas y electrodomésticos de acero inoxidable. El dormitorio principal tiene su propio baño con ducha a ras de suelo alicatada, hay un segundo dormitorio y un baño de invitados. El jardín trasero está completamente vallado y hay una cochera para un coche. Se incluyen lavadora, secadora y nevera. Impuesto sobre la propiedad US$820 al año, sin cuota de comunidad.
 
 https://realhunt.co/es/deal/us-hot-springs-ar-restored-1940s-cottage-porch-200k
+
+### Casa victoriana renovada hasta los cimientos con chimenea tallada, suelos de madera y parcela vallada en el centro de Cheboygan
+
+182.175 € · Cheboygan, Michigan · 277 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-22
+
+Una casa victoriana encantadora de 1900 en 509 N Ball Street en el corazón de Cheboygan, Michigan, renovada hasta los cimientos alrededor de 2009 manteniendo su carácter. Cuatro dormitorios, un baño y medio, suelos de madera, una envolvente de chimenea de madera tallada, una escalera de madera, una cocina con armarios de madera y electrodomésticos de acero inoxidable, amplio espacio de vida y una parcela de ciudad vallada cerca del centro, escuelas y el río Cheboygan. Pidiendo US$195.000 (aproximadamente €182.175), aproximadamente €658/m².
+
+https://realhunt.co/es/deal/us-cheboygan-house-182k-gbwd
+
+### Casa de 1917 actualizada de arriba a abajo con suelos de madera nobles restaurados, chimenea de ladrillo y patio vallado en St. Joseph
+
+191.517 € · St. Joseph, Missouri · 254 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-22
+
+Una casa de 1917 en 3101 Saint Joseph Avenue en St. Joseph, Missouri, actualizada de arriba a abajo, en una parcela de 0,38 acres. Cuatro dormitorios, dos baños, suelos de madera originales completamente restaurados, una sala de estar con una chimenea de ladrillo, ventanas grandes, una cocina hermosa y baños con iluminación moderna, pintura fresca, lavandería en la planta principal, patio trasero vallado con patio y un garaje independiente para un coche. Pidiendo US$205.000 (aproximadamente €191.517), aproximadamente €754/m².
+
+https://realhunt.co/es/deal/us-st-joseph-house-192k-cuox
 
 ### Casa de tres dormitorios con patio grande vallado cerca del Misisipí en Red Wing
 
@@ -681,6 +737,14 @@ https://realhunt.co/es/deal/us-north-fort-myers-remodeled-house-lake-views-69k
 Una casa de dos plantas de 1935 en 514 S 4th Street en Hoopeston, Illinois, enfrente de Maple Grade School. Cuatro dormitorios, dos baños, un sótano completo, un porche delantero, una terraza trasera y un garaje independiente para dos coches. Impuesto sobre la propiedad aproximadamente US$3,721 al año. Pidiendo US$71,500 (aproximadamente €66,797), aproximadamente €355/m².
 
 https://realhunt.co/es/deal/us-hoopeston-house-67k-x6jw
+
+### Casa de 1920 recientemente actualizada con habitación bonus en el piso superior, garaje y parcela esquinera en Centralia
+
+72.870 € · Centralia, Illinois · 141 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa de uno y medio piso de 1920 en 540 W 3rd Street en Centralia, Illinois, en una parcela esquinera espaciosa. Dos dormitorios, un baño completo y una habitación en el piso superior para un tercer dormitorio, una oficina o una habitación bonus; pintura nueva, moqueta nueva en los dormitorios, cocina con estufa, frigorífico y lavavajillas, lavadora y secadora, porche delantero cubierto, sótano y garaje para un coche. Impuesto sobre la propiedad aproximadamente US$1,194 anuales. Pidiendo US$78,000 (aproximadamente €72,870), aproximadamente €517/m².
+
+https://realhunt.co/es/deal/us-centralia-house-73k-oagh
 
 ### Casa de 3 dormitorios con cocina renovada en Altoona
 
@@ -770,6 +834,14 @@ Una casa de 1890 en 33 Franklin Street en Malone, Nueva York, con pisos de mader
 
 https://realhunt.co/es/deal/us-malone-house-92k-zfqh
 
+### Casa actualizada con dos áreas de estar, cocina grande, calefacción y aire acondicionado nuevos y cochera para tres coches en Leesville
+
+92.489 € · Leesville, Louisiana · 171 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa de 1972 en 3 Katherine Loop en Leesville, Luisiana, cerca de Fort Polk, con aproximadamente 1.850 pies cuadrados. Una cocina grande, dos áreas de estar separadas, una habitación extra espaciosa junto a la cocina para mascotas o taller, tres dormitorios y dos baños; suelos nuevos en la cocina y área de estar, un nuevo sistema de calefacción y refrigeración, una cochera para tres coches y un patio trasero vallado. Precio solicitado US$ 99.000 (aproximadamente 92.489 €), aproximadamente 541 €/m².
+
+https://realhunt.co/es/deal/us-leesville-house-92k-rykr
+
 ### Casa con una galería acristalada sobre el río Salmon y un dormitorio en la planta baja en Malone
 
 93.422 € · Malone, New York · 228 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-20
@@ -785,6 +857,22 @@ https://realhunt.co/es/deal/us-malone-house-93k-ddab
 Una casa de 1955 de aproximadamente 2,010 pies cuadrados (187 m²) en 2845 Blake Street en Corpus Christi, Texas, en un lote de 0,23 acres. Una gran sala de estar con ribetes de techo personalizado y suelos de madera en toda la casa, un dormitorio principal en la planta baja con un gran armario y su propio baño, y en la planta alta una sala de estar independiente, cocina y dormitorio. Un garaje de paso de una plaza hacia el patio trasero más un garaje de dos plazas adicional. Cinco dormitorios y tres baños en total; listo para acabados nuevos. Precio solicitado US$100,000 (aproximadamente €93,423), aproximadamente €500/m².
 
 https://realhunt.co/es/deal/us-corpus-christi-house-93k-yhvt
+
+### Casa espaciosa de cuatro dormitorios con estanterías empotradas, porche cubierto y garaje en una calle sin salida en Roxbury, Johnstown
+
+101.831 € · Johnstown, Pennsylvania · 181 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa espaciosa en 193 Worth Street en la sección de Roxbury de Johnstown, Pennsylvania, escondida en una calle sin salida a pocos minutos del hospital y de las tiendas. Cuatro dormitorios, dos baños completos, mucho carácter con elementos de madera noble, estanterías empotradas en la sala de estar y una escalera dividida, porche frontal cubierto, un buen patio trasero y un garaje. Impuesto sobre la propiedad aproximadamente US$2,084 al año. Precio de salida US$109,000 (aproximadamente €101,831), aproximadamente €563/m².
+
+https://realhunt.co/es/deal/us-johnstown-house-102k-ib40
+
+### Casa espaciosa de cuatro dormitorios con dos salas de estar, tejado nuevo y taller en Arkansas City
+
+112.108 € · Arkansas City, Kansas · 213 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa espaciosa de 1910 en 404 N 2nd Street en Arkansas City, Kansas. Cuatro dormitorios de tamaño generoso en la planta superior, dos baños, dos salas de estar, comedor formal y habitación adicional para despacho u pasatiempos en la planta principal; entabladura de tejado nueva, tejas clase 3, canalones, panel eléctrico actualizado y calefacción central y aire nuevos que se están instalando en la planta superior; patio vallado con árboles maduros y taller independiente con suelo de hormigón. Impuesto sobre la propiedad aproximadamente US$2.141 anuales. Se pide US$120.000 (aproximadamente €112.108), aproximadamente €526/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-112k-hczc
 
 ### Casa de ladrillo hermosamente reformada con porche cubierto profundo en Bath Avenue en Ashland, Kentucky
 
@@ -810,6 +898,30 @@ Una casa de aproximadamente 2,845 sq ft (264 m²) construida en 1913 a corta dis
 
 https://realhunt.co/es/deal/us-decatur-house-131k-dg4f
 
+### Casa de 1915 con escalera monumental, vidrio emplomado, suite principal enorme y parcela esquinera vallada en Thief River Falls
+
+168.068 € · Thief River Falls, Minnesota · 238 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa espaciosa de 1915 en 322 2nd Street W en una parcela esquinera en una zona muy conveniente de Thief River Falls, Minnesota. Cuatro dormitorios arriba incluyendo una suite principal enorme, dos baños completos y dos medios baños, una escalera de madera con araña, puertas con marco de madera, una ventana con vidrio emplomado, amplios espacios de vida para entretenimiento, un patio trasero vallado con vinilo, un garaje adjunto y un garaje de almacenamiento frontal convertido en sala de estar. Impuesto sobre la propiedad aproximadamente US$3.734 al año. Pidiendo US$179.900 (aproximadamente €168.068), aproximadamente €706/m².
+
+https://realhunt.co/es/deal/us-thief-river-falls-house-168k-6urn
+
+### Casa de cinco dormitorios actualizada con cocina completamente nueva, gran sala de estar brillante y garaje doble con taller en Marion
+
+168.068 € · Marion, Illinois · 206 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa espaciosa de 1920 en 1008 S Madison Street en Marion, Illinois, en 0,37 acres. Cinco dormitorios, dos baños actualizados, suelos nuevos en todo, una cocina blanca completamente nueva, una hermosa sala de lavandería, una sala de estar de tamaño extraordinario con grandes ventanas, un comedor, una escalera de madera, un pórtico delantero acogedor, un patio trasero sobre un patio tranquilo, una larga entrada y un garaje adjunto para dos automóviles con puertas nuevas y espacio de taller adicional. Impuesto sobre la propiedad de aproximadamente 1.866 USD al año. Precio de salida 179.900 USD (aproximadamente 168.068 euros), aproximadamente 816 euros/m².
+
+https://realhunt.co/es/deal/us-marion-house-168k-ijhq
+
+### Casa de 1912 con solarium luminoso, sala y comedor abiertos, terraza y patio vallado en una calle tranquila en Minot
+
+186.846 € · Minot, North Dakota · 220 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa única de 1912 en 209 8th Avenue SE encaramada encima de la acera en una calle tranquila en Minot, Dakota del Norte. Tres dormitorios en la planta superior, dos baños incluyendo un baño completo actualizado, solarium espacioso con grandes ventanales, sala luminosa abierta al comedor, cocina de paso con puerta corrediza a la terraza trasera, planta inferior con área de sala familiar, baño de tres cuartos, lavandería y taller, acceso directo al garaje y patio trasero completamente vallado con patio encima del garaje, plantas perennes y árboles maduros. Impuesto sobre la propiedad aproximadamente US$2.436 al año. Precio solicitado US$200.000 (aproximadamente €186.846), aproximadamente €849/m².
+
+https://realhunt.co/es/deal/us-minot-house-187k-5ccq
+
 ### Casa actualizada de cuatro dormitorios con cocina nueva en La Crosse, Wisconsin
 
 214.100 € · La Crosse, Wisconsin · 127 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-11-20
@@ -817,6 +929,14 @@ https://realhunt.co/es/deal/us-decatur-house-131k-dg4f
 Se pide US$235.000 (aproximadamente €214.100) por una casa de aproximadamente 127 m² en La Crosse, una ciudad universitaria en el río Mississippi en el oeste de Wisconsin. Construida en 1889, ha sido actualizada de arriba a abajo: una cocina nueva con armarios shaker blancos, azulejos tipo metro y una estufa de gas, baños nuevos y elegantes incluyendo una ducha de aspecto mármol, suelos de aspecto madera clara y una zona de salón y comedor abierta. El anuncio lista cuatro dormitorios. Hay un porche delantero, un jardín lateral cerrado y espacio atrás para una terraza o un futuro garaje. Impuesto sobre la propiedad anual US$2.903, sin cuota de comunidad.
 
 https://realhunt.co/es/deal/us-la-crosse-wi-updated-four-bed-house-235k
+
+### Casa espaciosa actualizada en cuatro niveles con suelos de madera, aire acondicionado central y bañera de hidromasaje en West Side de Bingha
+
+214.780 € · Binghamton, New York · 321 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Una casa espaciosa y actualizada de 1920 en 31 Lathrop Avenue en West Side de Binghamton, Nueva York, con cuatro niveles de espacio habitable. Cuatro dormitorios grandes, dos baños y medio, gran sala de estar con chimenea y comedor con suelos de madera, cocina con muchos armarios y lavavajillas y microondas nuevos, baño recientemente actualizado, desván acabado, sótano acabado con medio baño nuevo, aire acondicionado central nuevo, porche delantero nuevo, ventanas nuevas, caldera, calentador de agua sin tanque, techo y canalones nuevos, y patio trasero vallado con bañera de hidromasaje. Impuesto sobre la propiedad aproximadamente 4.334 dólares estadounidenses anuales. Precio solicitado 229.900 dólares estadounidenses (aproximadamente 214.780 euros), aproximadamente 669 euros/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-215k-qpcb
 
 ### Casa renovada de cuatro dormitorios con tejado, cocina y baños nuevos en Sandusky, Lake Erie
 
@@ -1018,6 +1138,14 @@ Una casa de planta única de 1975 de aproximadamente 2,262 pies cuadrados (210 m
 
 https://realhunt.co/es/deal/us-north-platte-house-112k-3qqt
 
+### Casa de dos plantas completamente reformada con cuatro dormitorios, techo metálico y porche cubierto en Blytheville
+
+113.042 € · Blytheville, Arkansas · 224 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de dos plantas completamente reformada y lista para entrar a vivir de 1940 en 406 N Franklin en Blytheville, Arkansas, con 2.412 pies cuadrados. Cuatro dormitorios en el piso superior, tres baños en total (uno en la planta principal), cocina actualizada con todos los electrodomésticos nuevos, gran lavandería con mucho almacenamiento (lavadora y secadora incluidas), ventanas nuevas de aluminio, revestimiento de vinilo y techo metálico, porche grande cubierto, valla de eslabones de cadena alrededor y estacionamiento cubierto independiente de dos plazas con cuarto de almacenamiento. Pidiendo US$121.000 (aproximadamente €113.042), aproximadamente €505/m².
+
+https://realhunt.co/es/deal/us-blytheville-house-113k-dsed
+
 ### Casa de ladrillo de 1920 con suelos de madera, dos chimeneas y patio vallado en Paris, Illinois
 
 116.676 € · Paris, Illinois · 201 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
@@ -1041,6 +1169,38 @@ https://realhunt.co/es/deal/us-wellsville-house-131k-733g
 Una casa reformada de 1940 en una acre en 527 W Park Street en Covington, Virginia, en las Allegheny Highlands, con vistas residenciales y a las montañas. Techo nuevo, cocina y baño actualizados, una chimenea, acceso fácil a nivel, mucho espacio de almacenamiento y un patio trasero cercado con un cobertizo. Impuesto sobre la propiedad aproximadamente US$634 al año. Pidiendo US$139,900 (aproximadamente €130,699), aproximadamente €703/m².
 
 https://realhunt.co/es/deal/us-covington-house-131k-mjqj
+
+### Casa de tres dormitorios lista para entrar a vivir con taller en sótano y patio vallado en 0.63 acres cerca de Malone
+
+132.661 € · Malone, New York · 208 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa lista para entrar a vivir de 1960 en 5273 State Route 37 cerca de Malone, Nueva York, en un lote espacioso de 0.63 acres con patio trasero vallado. Tres dormitorios, un baño, una sala de estar grande, una cocina renovada con todos los electrodomésticos principales y un taller en el sótano para pasatiempos o almacenamiento. Impuesto sobre la propiedad aproximadamente US$2,377 al año. Pidiendo US$142,000 (aproximadamente €132,661), aproximadamente €638/m².
+
+https://realhunt.co/es/deal/us-malone-house-133k-ubmo
+
+### Casa actualizada lista para entrar con dos áreas de vida y un ala de huéspedes para la familia en Lake Charles
+
+137.799 € · Lake Charles, Louisiana · 192 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa hermosamente actualizada y lista para entrar de 1965 en 719 Adams Street en Lake Charles, Luisiana, con 2.065 pies cuadrados y muchas renovaciones en los últimos años. Tres dormitorios, dos baños, dos áreas de vida generosas, pisos de aspecto madera, moldura de corona, una cocina expansiva con muchos armarios y un backsplash de azulejos, un comedor, una suite principal de tamaño extra grande con armario grande y su propio baño, una distribución que se adapta a una suite de huéspedes o familia, una sala de lavandería muy grande, un porche delantero cubierto y estacionamiento fuera de la calle; en zona de inundación X. Pidiendo US$147.500 (aproximadamente €137.799), aproximadamente €718/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-138k-c2yi
+
+### Casa de dos plantas bien cuidada con despacho, porche cubierto y patio plano en el sureste de Roanoke
+
+149.010 € · Roanoke, Virginia · 245 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de dos plantas bien mantenida de 1905 en 652 Highland Avenue en el sureste de Roanoke, Virginia. Una sala de estar de buen tamaño, un despacho, una cocina y un comedor en la planta baja; tres dormitorios de buen tamaño arriba con espacio para un cuarto y un baño completo; porche frontal cubierto y patio plano. Impuesto sobre la propiedad aproximadamente US$1,715 al año. Precio de salida US$159,500 (aproximadamente €149,010), aproximadamente €608/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-149k-rhea
+
+### Casa de rancho de campo renovada con una gran cocina nueva bajo un techo de madera en 1,38 acres boscosos cerca de Olean
+
+154.615 € · Olean, New York · 186 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una hermosa casa de rancho renovada de 1947 en 3110 Route 16 N cerca de Olean, Nueva York, en 1,38 acres panorámicos con vistas boscosas. Tres dormitorios, un baño completamente nuevo, suelos nuevos en toda la casa, una cocina completamente renovada con armarios grises, electrodomésticos de acero inoxidable y un techo de tablones de madera, una entrada reformada, una terraza trasera, un patio parcialmente cercado para mascotas y un garaje adosado. Impuesto de propiedad alrededor de US$4.520 al año. Precio de venta US$165.500 (aproximadamente €154.615), alrededor de €831/m².
+
+https://realhunt.co/es/deal/us-olean-house-155k-hpgv
 
 ### Casa junto al río en la isla francesa con vistas del Penobscot
 
@@ -1066,6 +1226,30 @@ Refugio en las estribaciones de los Adirondacks, en Forestport, con 4,4 hectáre
 
 https://realhunt.co/es/deal/us-adirondacks-farmhouse-10-acres-179k
 
+### Casa tipo rancho remodelada lista para mudarse con encimeras de cuarzo, chimenea y sótano terminado en el norte de Decatur
+
+168.068 € · Decatur, Illinois · 234 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa tipo rancho bellamente remodelada y lista para mudarse de 1980 en 601 E Stella Drive en una calle tranquila en el extremo norte de Decatur, Illinois. Tres dormitorios, tres baños completamente remodelados, pintura fresca, pisos y iluminación nuevos, una sala de estar con chimenea, una cocina con encimeras de cuarzo y electrodomésticos nuevos, un sótano terminado para entretenimiento o un bar con mucho almacenamiento, un exterior recién pintado y un garaje grande para dos coches. Impuesto sobre la propiedad aproximadamente US$4.168 al año. Se pide US$179.900 (aproximadamente €168.068), aproximadamente €718/m².
+
+https://realhunt.co/es/deal/us-decatur-house-168k-7mxk
+
+### Casa de ladrillo de mediados de siglo con suelos de madera, sala de sol, sótano, suite estilo spa y árboles de pacana en el centro de Lubboc
+
+172.833 € · Lubbock, Texas · 210 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de mediados de siglo de 1957 en 2806 58th Street en el centro de Lubbock, Texas. Tres dormitorios, dos baños, distribución flexible con suelos de madera y mucha luz natural, sala de sol, sótano para trabajo o recreo, suite principal destacada con bañera de hidromasaje, ducha separada, lavabo doble y dos armarios empotrados, patio espacioso, macetas elevadas, árboles de pacana productivos y maduros, patio trasero grande y garaje. Impuesto sobre la propiedad aproximadamente US$3,671 al año. Pidiendo US$185,000 (aproximadamente €172,833), aproximadamente €823/m².
+
+https://realhunt.co/es/deal/us-lubbock-house-173k-zu2z
+
+### Rancho de ladrillo con suelos de madera maciza original, elementos empotrados, gran sala de juegos y patio cubierto en una acre en Smoking O
+
+177.410 € · Shawnee, Oklahoma · 238 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una espaciosa casa rancho de ladrillo de 1970 en 4103 N Aydelotte Avenue en aproximadamente una acre en el área de Smoking Oaks de Shawnee, Oklahoma. Tres dormitorios, dos baños completos, más de 2.500 pies cuadrados, una sala de estar con estanterías y armarios empotrados, una gran sala de juegos para reuniones familiares, suelos de madera maciza original en la sala de estar, dormitorios y pasillo, un despacho con entrada propia, moqueta nueva en la sala de juegos y despacho, una entrada de patio de ladrillo, un patio trasero cubierto y un garaje para dos coches; el vendedor está reparando la fontanería de la ducha del pasillo antes del cierre. Precio solicitado 189.900 USD (aproximadamente 177.410 €), aproximadamente 745 €/m².
+
+https://realhunt.co/es/deal/us-shawnee-house-177k-cbag
+
 ### Casa de campo de 2 dormitorios con 6 acres en Marietta, Prentiss
 
 182.434 € · Marietta, Prentiss · 156 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
@@ -1073,6 +1257,78 @@ https://realhunt.co/es/deal/us-adirondacks-farmhouse-10-acres-179k
 La vivienda tiene 2 dormitorios y 2 amplias salas de estar. Se encuentra en una parcela de 6 acres en un entorno rural tranquilo. Entre las mejoras recientes se incluyen suelo vinílico nuevo, pintura reciente, muebles y encimeras de cocina nuevos, ventanas nuevas e instalación eléctrica nueva. También cuenta con un garaje adosado individual, 2 cubiertas para coches, 3 edificios de almacenamiento y un refugio contra tormentas. Precio 182.434 €, unos 1.169 €/m².
 
 https://realhunt.co/es/deal/us-marietta-country-house-six-acres-182k
+
+### Casa de 1905 con porche envolvente, carpintería de roble, biblioteca y tejado de 2026 en la histórica 9th Avenue en Winfield
+
+195.254 € · Winfield, Kansas · 360 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de 1905 en 1002 E 9th Avenue en la histórica 9th Avenue en Winfield, Kansas, sombreada por árboles maduros. Cuatro dormitorios, dos cuartos de baño, aproximadamente 3.870 pies cuadrados, un porche envolvente, una sala familiar en la planta principal que podría ser un dormitorio principal, carpintería de roble bien conservada, alacenas de comedor integradas, una biblioteca o estudio con estanterías del suelo al techo, una cocina con una gran despensa de acceso, un tejado nuevo en septiembre de 2026, protectores de canalones y un garaje independiente recién pintado. Impuesto sobre la propiedad aproximadamente 3.966 US$ al año. Precio solicitado 209.000 US$ (aproximadamente 195.254 €), aproximadamente 542 €/m².
+
+https://realhunt.co/es/deal/us-winfield-house-195k-p9nu
+
+### Amplio rancho con sótano terminado, patio techado con viga de madera y gran jardín en Hays
+
+196.188 € · Hays, Kansas · 262 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una espaciosa casa rancho de 1971 en 2215 Virginia Drive en Hays, Kansas, en 0,42 acres. Cuatro dormitorios, tres baños, aproximadamente 2.800 pies cuadrados incluyendo un sótano terminado, salas de estar luminosas, garaje para dos coches, un patio cubierto con toldo y techo de vigas de madera para asar y reunirse y un gran jardín trasero con espacio para un futuro taller. Impuesto sobre la propiedad aproximadamente 3.111 USD anuales. Precio solicitado 210.000 USD (aproximadamente 196.188 €), aproximadamente 749 €/m².
+
+https://realhunt.co/es/deal/us-hays-house-196k-emcp
+
+### Casa de dos plantas de 1900 actualizada con techo metálico, ventanas nuevas, cocina blanca y porches bajo robles antiguos cerca del centro d
+
+200.859 € · Madison, Florida · 250 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa histórica de dos plantas de 1900 en 485 SW Jordan Street en 0,41 acres con árboles de sombra maduros, seis manzanas del corazón del centro de Madison, Florida. Cuatro dormitorios, tres y medio baños, 2.688 pies cuadrados, instalación eléctrica actualizada, fontanería nueva, techo metálico, ventanas nuevas, puertas interiores y persianas, una cocina blanca con electrodomésticos de acero inoxidable, una suite de dormitorio en la planta baja, una sala adicional, un porche delantero cubierto, un porche lateral acristalado y calefacción y aire central. Impuesto inmobiliario aproximadamente 416 dólares estadounidenses al año. Precio solicitado 215.000 dólares estadounidenses (aproximadamente 200.859 euros), aproximadamente 803 euros/m².
+
+https://realhunt.co/es/deal/us-madison-house-201k-9zlj
+
+### Casa de 1968 de cinco dormitorios con despacho con vigas, dos chimeneas y porche cubierto entre árboles en Decatur
+
+204.129 € · Decatur, Illinois · 287 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa grande de 1968 en 2343 Hawthorne Drive en Decatur, Illinois, en casi media acre entre árboles maduros. Cinco dormitorios, tres baños, aproximadamente 3.100 pies cuadrados, porche delantero cubierto, sala de estar con chimenea y ventanas grandes, despacho con techo abovedado, panelado de madera y chimenea de piedra, pisos de parqué, cocina con armarios de madera y hornos dobles, puertas corredizas al patio y garaje adjunto. Impuesto sobre la propiedad aproximadamente US$5.058 anuales. Precio solicitado US$218.500 (aproximadamente €204.129), aproximadamente €711/m².
+
+https://realhunt.co/es/deal/us-decatur-house-204k-arpy
+
+### Casa con tejado completamente nuevo, biblioteca con chimenea de ladrillo y habitación adicional en una acre arbolada en Pineville
+
+204.596 € · Pineville, Louisiana · 241 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de 1989 en 956 Stones Way Drive en Pineville, Louisiana, en una acre completa bajo árboles maduros. Cuatro dormitorios, dos baños y medio, tejado completamente nuevo, pintura fresca, espacios de vida amplios, cocina espaciosa con armarios de madera, desayunador, habitación con chimenea de ladrillo y estanterías empotradas, habitación adicional, patio y garaje; el anuncio menciona una posible contribución del vendedor para la compra de una hipoteca o gastos de cierre. Precio solicitado US$219.000 (aproximadamente 204.596 euros), aproximadamente 849 euros/m².
+
+https://realhunt.co/es/deal/us-pineville-house-205k-tnxh
+
+### Casa completamente renovada con tejado nuevo, cableado e HVAC nuevo en el Garden District de Alexandria
+
+210.202 € · Alexandria, Louisiana · 279 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa completamente renovada de 1957 en 1840 Vance Avenue en el codiciado Garden District de Alexandria, Luisiana. Tres dormitorios, dos baños, habitaciones espaciosas, tejado completamente nuevo, cableado actualizado, HVAC nuevo, suelos LVP nuevos, cocina blanca con electrodomésticos de acero inoxidable y porche delantero cubierto; lista para vivir, y el anuncio menciona una aportación del vendedor de 3.000 dólares a los costos de cierre. Se pide US$225.000 (aproximadamente €210.202), aproximadamente €753/m².
+
+https://realhunt.co/es/deal/us-alexandria-house-210k-rfg2
+
+### Casa de carácter con cocina de isla actualizada, suelos de madera y patio vallado cerca de la pista de bicicletas en Alpena
+
+210.202 € · Alpena, Michigan · 261 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa en 815 W Washington Avenue en Alpena, Michigan, cerca de la pista de bicicletas de Alpena, las playas y el centro. Tres dormitorios, dos baños, carácter con toques modernos, cocina actualizada con isla de granito y electrodomésticos de acero inoxidable, hermosos suelos de madera, comedor formal, gran sala familiar, porche delantero cubierto, patio trasero vallado y gran caseta de almacenamiento independiente. Se pide US$225.000 (aproximadamente €210.202), aproximadamente €805/m².
+
+https://realhunt.co/es/deal/us-alpena-house-210k-itsx
+
+### Casa de campo con carácter con pisos de piedra, porche cerrado, terraza tipo loft y su propio estanque en 23 acres cerca de Norwich
+
+210.202 € · Norwich, New York · 350 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de 1956 en 6891 County Road 32 cerca de Norwich, Nueva York, en el distrito escolar de Sherburne, en 23 acres con su propio estanque y colinas boscosas. Cuatro dormitorios, un baño completo, vida principalmente en un solo nivel, hermosos pisos de piedra, una pared de acento de piedra y ladrillo visto, tres dormitorios con pisos de madera (dos con armarios empotrados), una sala de estar espaciosa, una cocina con vigas de madera, un porche cerrado, un loft en el segundo piso con puertas correderas a una terraza superior y un garaje para dos coches adjunto con espacio de taller. Impuesto sobre la propiedad aproximadamente US$6.268 al año. Se pide US$225.000 (aproximadamente €210.202), aproximadamente €601/m².
+
+https://realhunt.co/es/deal/us-norwich-house-210k-sgxe
+
+### Casa Cape Cod de cinco dormitorios lista para mudarse con techo de metal, pisos de madera dura y porche cerrado en DuBois
+
+214.780 € · DuBois, Pennsylvania · 220 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa Cape Cod lista para mudarse de 1949 en 710 Division Street en DuBois, Pensilvania, en 0,29 acres. Cinco dormitorios, dos baños, habitaciones grandes, hermosos pisos de madera dura, un dormitorio principal en la planta baja, aire central, un techo de metal negro, una chimenea de ladrillo, un porche cerrado con vistas a un patio grande parcialmente vallado y un garaje debajo de la casa. Impuesto sobre la propiedad aproximadamente US$2.044 al año. Se pide US$229.900 (aproximadamente €214.780), aproximadamente €976/m².
+
+https://realhunt.co/es/deal/us-dubois-house-215k-0xrh
 
 ### Colonial de tres dormitorios bien cuidada con tejado de metal en Geneva, Finger Lakes
 
@@ -1082,6 +1338,14 @@ Se pide US$239,900 (aproximadamente €218,100) por una colonial lista para entr
 
 https://realhunt.co/es/deal/us-geneva-ny-finger-lakes-colonial-240k
 
+### Casa de cuatro dormitorios hermosamente renovada con suelos de madera, cocina personalizada y todos los sistemas nuevos en Leavenworth
+
+219.544 € · Leavenworth, Kansas · 280 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa hermosamente renovada de 1920 en 421 Osage Street en Leavenworth, Kansas. Cuatro dormitorios, dos baños, aproximadamente 3.000 pies cuadrados, suelos de madera, una cocina personalizada con armarios grises, una isla y electrodomésticos de acero inoxidable, acabados modernos, tejado nuevo, HVAC, fontanería, cableado, ventanas y revestimiento nuevos, un porche delantero cubierto, un patio vallado y un garaje cubierto en la parte trasera; listo para entrar a vivir. Pidiendo 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 784 euros/m².
+
+https://realhunt.co/es/deal/us-leavenworth-house-220k-v4gb
+
 ### Condo de dos dormitorios en última planta en comunidad cerrada estilo resort en Doral
 
 223.100 € · Las Vistas at Doral, Doral, Miami-Dade County, Florida · 111 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-11-07
@@ -1089,6 +1353,30 @@ https://realhunt.co/es/deal/us-geneva-ny-finger-lakes-colonial-240k
 Piso actualizado de 2 dormitorios y 2 baños en última planta de 1.197 pies cuadrados en la comunidad cerrada Las Vistas, con balcón privado, lavadora y secadora en la unidad y abundante luz. Jardines bordeados de palmeras, piscina grande y gimnasio; cerca de CityPlace Doral, parques, escuelas y la Autopista Palmetto, aproximadamente 20 minutos del Aeropuerto de Miami y Brickell. Pidiendo US$249,000.
 
 https://realhunt.co/es/deal/us-doral-8215-502-249k
+
+### Casa de ladrillo personalizada junto al lago con sala galería de dos pisos, lámparas de araña y acceso al lago en Decatur
+
+223.281 € · Decatur, Illinois · 481 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de ladrillo construida a medida de 1967 en 3045 Lake Bluff Drive en Decatur, Illinois, propiedad de sus dueños originales durante más de 50 años, con vistas al lago, acceso al lago y espacio para construir un muelle. Una sala galería de dos pisos en la parte trasera con vistas al lago, lámparas de araña, una escalera dividida, pasarelas superiores y espejos personalizados, tres dormitorios, dos baños, una cocina, comedor y sala de estar en el piso superior, y en el piso inferior un baño completo, un dormitorio con oficina adyacente y mucho almacenamiento y espacio flexible. Está lista para nuevas ideas. Impuesto sobre la propiedad aproximadamente US$12,466 al año. Pidiendo US$239,000 (aproximadamente €223,281), aproximadamente €464/m².
+
+https://realhunt.co/es/deal/us-decatur-house-223k-qyvx
+
+### Casa de piedra de dos plantas con suelos de madera en espiga, porche de piedra cubierto, nivel inferior con salida y terraza cerca de la pla
+
+223.281 € · Harrison, Arkansas · 310 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa de piedra de dos plantas llena de carácter de otro mundo en 613 W South Avenue en un solar de 0,23 acres a minutos de la histórica plaza Harrison en Harrison, Arkansas. Cinco dormitorios, tres baños completos, 2.661 pies cuadrados más un nivel inferior acabado de 673 pies cuadrados con salida, una sala de estar con suelos de madera en espiga y moldura de corona, un comedor que fluye hacia una cocina luminosa blanca con cocina a gas, suelos de madera en los dormitorios de planta principal, un gran loft en la planta superior y espacio adicional con baño completo listo para acabados finales, un porche delantero de piedra cubierto, una terraza trasera y un edificio separado. Impuesto inmobiliario aproximadamente 1.240 dólares estadounidenses al año. Precio solicitado 239.000 dólares e
+
+https://realhunt.co/es/deal/us-harrison-house-223k-myl0
+
+### Gran rancho de ladrillo con amplio despacho cerrado, chimenea de piedra y patio vallado en dos tercios de acre en Sulphur
+
+224.122 € · Sulphur, Louisiana · 275 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una gran casa rancho de ladrillo bien mantenida de 1965 en 3030 Weil Drive en un barrio tranquilo y establecido de Sulphur, Luisiana, cerca de escuelas, tiendas, restaurantes e I-10, en 0,65 acres en zona de inundación X. Tres dormitorios, tres baños, áreas formales de sala y comedor, cocina blanca con horno de doble pared, despacho cerrado espacioso con pared de ladrillo, sala forrada de madera con chimenea de piedra, mucha luz natural y patio trasero completamente vallado. Precio solicitado US$239.900 (aproximadamente €224.122), aproximadamente €815/m².
+
+https://realhunt.co/es/deal/us-sulphur-house-224k-blht
 
 ### Casa de ladrillo de 1927 con sala de tres estaciones y jardín con pérgola en Manitowoc, Wisconsin
 
@@ -1114,6 +1402,30 @@ Una casa principal con mejoras recientes (tejado de 2021, climatización de 2020
 
 https://realhunt.co/es/deal/us-tampa-4811-265k
 
+### Casa completamente renovada en cuatro niveles acabados con tejado nuevo, porche nuevo y garaje con estudio cerca de BCC en Binghamton
+
+242.900 € · Binghamton, New York · 331 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa completamente renovada de 1923 en 41 Dennison Avenue en Binghamton, New York, a pocos minutos de Broome Community College, escuelas, parques y autopistas. Cuatro o cinco dormitorios, tres baños y medio, cuatro niveles acabados, tejado nuevo, porche cubierto nuevo, ventanas nuevas, cableado nuevo, comedor abierto luminoso, cocina nueva con armarios grises y electrodomésticos de acero inoxidable nuevos, cuatro dormitorios y baño nuevo en la segunda planta, suite principal en la tercera planta con su propio baño nuevo, sala familiar de nivel inferior con tercer baño completo nuevo y garaje para dos coches con espacio acabado arriba para oficina, estudio o huéspedes. Impuesto de propiedad aproximadamente US$3.821 al año. Precio de salida US$260.000 (aproximadamente €242.900), aproxima
+
+https://realhunt.co/es/deal/us-binghamton-house-243k-5a4u
+
+### Casa actualizada de cinco dormitorios con cocina nueva, terraza con vistas al lago y garaje independiente cerca de la rampa de botes en Deca
+
+256.913 € · Decatur, Illinois · 295 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa actualizada de 1970 en 2355 Hawthorne Drive en Decatur, Illinois, en 0,6 acres entre árboles maduros con vistas al lago. Cinco dormitorios, dos baños y medio, suelos y pintura fresca en toda la casa, cocina actualizada con armarios nuevos, encimeras y electrodomésticos, suite principal privada, gran terraza con vistas al lago, garaje adosado y independiente y rampa de botes cercana. Impuesto predial aproximadamente US$3.453 al año. Precio solicitado US$275.000 (aproximadamente €256.913), aproximadamente €871/m².
+
+https://realhunt.co/es/deal/us-decatur-house-257k-giih
+
+### Casa del West End de 1913 reformada con porche delantero enorme, dos porches traseros, madera rehabilitada y cocina nueva en Roanoke
+
+256.913 € · Roanoke, Virginia · 345 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa espaciosa y cuidadosamente reformada de 1913 en 1510 Chapman Avenue en el West End de Roanoke, Virginia, a corta distancia del centro y de Grandin Village, manteniendo su encanto histórico. Tres dormitorios, tres baños, un gran comedor formal abierto a una cocina completamente renovada, suelos de madera rehabilitados, chimenea, suite principal con vestidor, porche delantero enorme, porches traseros en ambos niveles, lavadora en planta baja y patio vallado. Impuesto de propiedad aproximadamente US$4.427 al año. Precio solicitado US$275.000 (aproximadamente €256.913), aproximadamente €745/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-257k-g4sg
+
 ### Condominio de tres dormitorios en esquina con tres balcones en Downtown Hollywood
 
 259.800 € · Hollywood Station, Downtown Hollywood, Broward County, Florida · 141 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-07
@@ -1122,6 +1434,14 @@ Un condominio de 3 dormitorios, 2 baños en esquina de 1.522 pies cuadrados en u
 
 https://realhunt.co/es/deal/us-hollywood-140-501-290k
 
+### Casa actualizada de seis dormitorios con escalera de mármol, dos suites principales y cocina con isla en una calle sin salida al sur de Lake
+
+268.124 € · Lake Charles, Louisiana · 326 m² · 6 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa hermosamente actualizada en 6356 Eldridge Road justo al sur de Lake Charles, Luisiana, en 0,6 acres al final de una tranquila calle sin salida con ambiente rural. Seis dormitorios, cuatro baños, aproximadamente 3.500 sq ft, suelos de bambú, una gran escalera de mármol, diseño de concepto abierto con techo de bandeja, cocina con encimeras de granito, iluminación bajo los armarios, placa de gas y gran isla con asientos de bar, dos suites principales en la planta principal, loft superior, porche delantero cubierto y patio trasero cubierto. Precio solicitado US$287.000 (aproximadamente €268.124), aproximadamente €822/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-268k-wrhw
+
 ### Rancho de mediados de siglo con planta abierta y robles maduros en Herchel Heights, Tampa
 
 279.600 € · Herchel Heights Rev, Tampa, Florida · 177 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-08
@@ -1129,6 +1449,14 @@ https://realhunt.co/es/deal/us-hollywood-140-501-290k
 Encantadora casa rancho de 1958 con interior recientemente renovado presentando techos altos, detalles de techos de madera expuesta y suelos tipo madera. Planta abierta con flujo interior-exterior sin costuras hacia patio completamente cercado con terraza. Cercano a parques, el río Hillsborough y carreteras principales para fácil desplazamiento por Tampa.
 
 https://realhunt.co/es/deal/us-tampa-8009-312k
+
+### Casa actualizada del West End con dos dormitorios principales, una escalera curva y una piscina de hormigón enterrada en Beaumont
+
+308.203 € · Beaumont, Texas · 326 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-22
+
+Una casa bellamente actualizada en 3440 Evalon en el West End de Beaumont, Texas, con fácil acceso a I-10, en una parcela de 0,32 acres. Cuatro dormitorios, tres baños y medio, dos dormitorios principales (uno en la planta baja, uno arriba), una entrada de ladrillo blanco, suelos de madera, una escalera con barandilla oscura, una sala de estar y un despacho ambos con vistas al patio trasero y piscina de hormigón enterrada, ventanas grandes, fontanería actualizada en años recientes, un sistema HVAC de 4 toneladas de aproximadamente tres años, un tejado arquitectónico de diciembre de 2020 y un cobertizo. Precio solicitado US$329.900 (aproximadamente €308.203), aproximadamente €945/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-308k-xsiy
 
 ### Casa de cinco dormitorios en tres niveles terminados con cocina isla de cuarzo, Portage Park, Chicago
 
@@ -1338,6 +1666,14 @@ Una casa de uno y medio pisos de 1890 en 1254 E Washington Street en Frankfort, 
 
 https://realhunt.co/es/deal/us-frankfort-house-108k-jtwn
 
+### Casa encantadora con tejado de 2024, gran terraza trasera y sótano para un tercer dormitorio en Beckley
+
+111.173 € · Beckley, West Virginia · 146 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa encantadora de 1955 en 214 Dorcas Avenue en Beckley, West Virginia. Dos dormitorios y un baño completo en la planta principal, una sala de estar y cocina espaciosas, un sótano que podría convertirse en espacio vital adicional o un tercer dormitorio, una gran terraza trasera, porche frontal cubierto, una generosa área de aparcamiento y un tejado nuevo en 2024. Precio de salida US$119,000 (aproximadamente €111,173), aproximadamente €761/m².
+
+https://realhunt.co/es/deal/us-beckley-house-111k-oygt
+
 ### Casa luminosa renovada en 2026 con tejado nuevo, buhardilla y cuatro dormitorios en Elmira
 
 111.641 € · Elmira, New York · 163 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -1442,6 +1778,182 @@ Renovado con acabados modernos, espacios luminosos y acceso exterior privado en 
 
 https://realhunt.co/es/deal/us-fort-lauderdale-2455-e102-150k
 
+### Cabaña de cuatro dormitorios completamente reconstruida con sala abierta y amplio patio trasero en Lake Charles
+
+140.135 € · Lake Charles, Louisiana · 177 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa completamente reconstruida y totalmente renovada en 1821 7th Street en Lake Charles, Luisiana. Cuatro dormitorios, dos baños modernos, sala abierta llena de luz, cocina actualizada con isla y buen almacenamiento, porche delantero y amplio patio trasero. Precio solicitado US$150.000 (aproximadamente €140.135), aproximadamente €792/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-140k-ykip
+
+### Casa remodelada recientemente de 1918 con elementos integrados, armarios de cedro y un gran porche delantero en Richmond, Indiana
+
+146.207 € · Richmond, Indiana · 223 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de un piso y medio de 1918 remodelada recientemente y lista para entrar en 412 S 15th Street en Richmond, Indiana. Dos dormitorios, un baño completo y lavandería en la planta principal, un gran comedor con elementos integrados finos, un rincón de desayuno, una cocina actualizada con pisos de tablón vinílico y electrodomésticos nuevos; arriba un tercer dormitorio, dos armarios de cedro con puerta corredera y dos asientos de ventana de cedro. Alfombra nueva, pintura fresca, algunas ventanas más nuevas, un gran porche delantero cubierto, un patio trasero mayormente cercado y un garaje separado de uno y medio autos. Pidiendo US$156.500 (aproximadamente €146.207), aproximadamente €656/m².
+
+https://realhunt.co/es/deal/us-richmond-house-146k-wzmj
+
+### Rancho de un piso con dos áreas de vida y una cocina grande al final de una calle sin salida en Lake Charles
+
+149.010 € · Lake Charles, Louisiana · 201 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa rancho de un piso de 1972 en 2917 Donatiel Street, al final de una calle sin salida en un lote grande de 0,41 acres en Lake Charles, Luisiana. Dos áreas de vida, una cocina espaciosa con armarios de madera, una isla y un área de comedor integrada, tres dormitorios, dos baños completos, pisos de parqué y azulejos, un cobertizo simple y un porche delantero cubierto. Pidiendo US$159.500 (aproximadamente €149.010), aproximadamente €741/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-149k-aqzs
+
+### Casa espaciosa de tres dormitorios con comedor soleado, sala flexible y patio vallado en Lake Charles
+
+159.753 € · Lake Charles, Louisiana · 238 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa espaciosa en 1813 18th Street en Lake Charles, Louisiana, cerca de escuelas, restaurantes y tiendas. Tres dormitorios, dos baños, cocina entre un comedor soleado y un comedor formal, sala flexible para oficina o estudio, salón, garaje para dos coches y patio trasero completamente vallado. Pidiendo US$171.000 (aproximadamente €159.753), aproximadamente €671/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-160k-qzuv
+
+### Casa de cuatro dormitorios renovada con solarium delantero y nueva cocina con isla blanca cerca de la base en Leavenworth
+
+163.490 € · Leavenworth, Kansas · 191 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una espaciosa casa renovada de 1900 en 512 Ottawa Street en Leavenworth, Kansas, cerca de la base y a pocos minutos del centro. Cuatro dormitorios, dos baños con accesorios actualizados, un luminoso solarium delantero, iluminación nueva, suelos actualizados, una cocina renovada con armarios blancos nuevos, una isla y electrodomésticos completamente nuevos, un calentador de agua nuevo, un dormitorio principal, baño y lavandería en la planta principal, una terraza y un jardín cercado. Precio solicitado 175.000 USD (aproximadamente 163.490 €), aproximadamente 856 €/m².
+
+https://realhunt.co/es/deal/us-leavenworth-house-163k-omvi
+
+### Casa rancho de ladrillo con nueve habitaciones incluyendo sala de sol y habitación adicional en un tercio de acre vallado en Dothan
+
+172.739 € · Dothan, Alabama · 223 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1964 en 708 Willow Court en Dothan, Alabama, con 2.405 pies cuadrados en un lote de 0,35 acres bajo árboles maduros. Nueve habitaciones: cuatro dormitorios, comedor, sala de estar, sala de sol y habitación adicional, además de dos baños y medio, un patio trasero vallado con un cobertizo de 16 por 12 pies y un pequeño patio, un camino de acceso extendido y un cobertizo individual. Se pide US$184.900 (aproximadamente €172.739), aproximadamente €775/m².
+
+https://realhunt.co/es/deal/us-dothan-house-173k-yeno
+
+### Casa de dos niveles con porche frontal, suelos de madera dura y lote adicional cerca de Fort Benning, Columbus
+
+172.832 € · Columbus, Georgia · 226 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de dos niveles de 1953 en 5642 Buena Vista Road en Columbus, Georgia, a pocos minutos de Fort Benning, escuelas, tiendas y el centro de la ciudad. Cuatro dormitorios, dos baños, suelos de madera dura, una puerta frontal de cristal decorativo, un sótano parcialmente terminado, un porche frontal, un patio trasero en casi media acre, e incluido en la venta el lote adyacente de 0,21 acres en 5640 Buena Vista Road. Impuesto de propiedad alrededor de US$2.232 al año. Precio de venta US$184.999 (aproximadamente €172.832), alrededor de €765/m².
+
+https://realhunt.co/es/deal/us-columbus-house-173k-m8tr
+
+### Bungaló bien cuidado con porche delantero profundo, árboles de sombra maduros, sótano y garaje doble en South Main, Stuttgart
+
+172.833 € · Stuttgart, Arkansas · 203 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Un bungaló bien mantenido en 1011 S Main Street en Stuttgart, Arkansas, cerca de tiendas locales, restaurantes y el centro de la ciudad. Tres dormitorios, dos baños, 2.187 pies cuadrados, un acogedor porche delantero cubierto con barandillas blancas y escalones anchos, un diseño espacioso con amplias áreas de estar, un sótano sin terminar para almacenamiento o expansión futura, árboles de sombra maduros y un garaje para dos coches separado. Impuesto inmobiliario aproximadamente 757 dólares estadounidenses al año. Precio solicitado 185.000 dólares estadounidenses (aproximadamente 172.833 euros), aproximadamente 851 euros/m².
+
+https://realhunt.co/es/deal/us-stuttgart-house-173k-ejba
+
+### Casa espaciosa con cuatro dormitorios, tejado completamente nuevo, cocina blanca grande y edificio estudio independiente en Harrison
+
+173.767 € · Harrison, Arkansas · 205 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa espaciosa en 702 E Argyle Street en Harrison, Arkansas. Cuatro dormitorios, dos baños, tejado completamente nuevo y varias otras reformas, cocina grande con armarios blancos, encimeras oscuras y electrodomésticos negros, suelos tipo madera, comedor luminoso y edificio independiente para taller, estudio, despacho o espacio de invitados. Impuesto sobre la propiedad aproximadamente US$174 al año. Precio solicitado US$186.000 (aproximadamente €173.767), aproximadamente €848/m².
+
+https://realhunt.co/es/deal/us-harrison-house-174k-9wwx
+
+### Casa triplanar de cuatro dormitorios actualizada junto a un parque y senderos para bicicletas con un enorme garaje taller en Decatur
+
+177.410 € · Decatur, Illinois · 209 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa triplanar actualizada de 1958 en 34 Green Oak Drive en el noroeste de Decatur, Illinois, con un parque al otro lado de la calle y un acceso a millas de senderos para caminar y andar en bicicleta. Cuatro dormitorios, dos baños y medio, suelos nuevos, accesorios de iluminación y pintura, armarios actualizados, una sala de estar en el nivel inferior con chimenea, un garaje adosado de 33 por 27 pies con su propio horno y almacenamiento en el ático para autos, un bote y un taller, un tejado de 2022 y un patio trasero grande y sombreado en 0,4 acres. Impuesto de propiedad aproximadamente US$4.801 al año. Pidiendo US$189.900 (aproximadamente €177.410), aproximadamente €849/m².
+
+https://realhunt.co/es/deal/us-decatur-house-177k-xjzf
+
+### Gran casa familiar de 1910 con tres suites de dos habitaciones y cableado, fontanería y tejado nuevos en Marshall
+
+177.504 € · Marshall, Texas · 262 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una gran casa familiar de 1910 en 1306 N Fulton en Marshall, Texas, en 0,41 acres. Tres suites de dormitorio, cada una con dos habitaciones y su propio baño, un medio baño en el recibidor, salas de estar, comedor y desayuno para grandes reuniones, aberturas con columnas, cableado nuevo, fontanería nueva, tejado de composición, pintura, suelos de vinilo y moqueta, un garaje y un porche en el patio; listo para vivir. Impuesto de propiedad alrededor de US$3.388 al año. Precio de venta US$190.000 (aproximadamente €177.504), alrededor de €677/m².
+
+https://realhunt.co/es/deal/us-marshall-house-178k-dcgf
+
+### Casa renovada con revestimiento y tejado nuevos, suelos tipo madera, cocina con despensa y amplio patio cercado cerca de Yanney Park, Kearne
+
+177.504 € · Kearney, Nebraska · 196 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de 1975 en 1331 11th Avenue en Kearney, Nebraska, cerca de Yanney Park y Centennial Park. Tres dormitorios, un baño, revestimiento completamente nuevo, tejado nuevo, hormigón nuevo en el acceso frontal, suelos tipo madera, una cocina con muchos armarios de madera y espacio de encimera y despensa, un sótano sin terminar para futuros dormitorios, espacio de vida u oficina y un amplio patio cercado. Precio de venta US$190.000 (aproximadamente €177.504), alrededor de €906/m².
+
+https://realhunt.co/es/deal/us-kearney-house-178k-34ct
+
+### Casa actualizada y luminosa con dos porches cerrados, terraza y garaje de tamaño grande en un lote doble en Binghamton
+
+182.175 € · Binghamton, New York · 209 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa actualizada de 1900 en 89 Bigelow Street en Binghamton, Nueva York, en un lote doble espacioso con un patio trasero grande. Tres dormitorios, un baño y medio, un tejado de 2021, ventanas de reemplazo, moqueta nueva, aire central, un porche delantero cerrado y un porche trasero cerrado, una sala de estar con puertas correderas a la terraza trasera, un sótano parcialmente terminado y un garaje independiente de tamaño grande. Impuesto de propiedad aproximadamente US$5.334 al año. Pidiendo US$195.000 (aproximadamente €182.175), aproximadamente €872/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-182k-ohl5
+
+### Casa junto al río elevada con una terraza sobre el río, techo nuevo y garaje para tres coches en Binghamton
+
+185.912 € · Binghamton, New York · 216 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa junto al río en 9 Baltimore Avenue en Binghamton, Nueva York, elevada bien por encima de los niveles de inundación a través del programa Restore NY y completamente renovada en el interior. Cuatro dormitorios, tres baños, una cocina con comedor de 14 por 20 pies con armarios nuevos, electrodomésticos de acero inoxidable y un techo de estaño, una suite principal grande con un armario vestidor de 12 por 9 pies, una ducha tipo lluvia y una bañera de inmersión, una terraza trasera de 28 por 15 pies sobre el río para navegación y pesca, un techo Galvalume nuevo y un garaje para tres coches adjunto. Impuesto sobre la propiedad aproximadamente US$3.944 al año. Se pide US$199.000 (aproximadamente €185.912), aproximadamente €861/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-186k-smsk
+
+### Casa lista para entrar de tres dormitorios con porche frontal y electrodomésticos modernos cerca del centro de Cheboygan
+
+186.753 € · Cheboygan, Michigan · 204 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa lista para entrar en 220 N Ball Street en Cheboygan, Michigan, cerca de comercios, restaurantes y los Grandes Lagos. Tres dormitorios, dos baños, aproximadamente 2.200 pies cuadrados, un porche frontal cubierto con una terraza de madera, pasillos revestidos de madera, electrodomésticos modernos y una sala de estar confortable, apta para una casa principal o una escapada a Northern Michigan. Pidiendo US$199.900 (aproximadamente €186.753), aproximadamente €915/m².
+
+https://realhunt.co/es/deal/us-cheboygan-house-187k-gw4s
+
+### Casa renovada de 1925 con pisos nuevos, cocina blanca, sótano con salida y patio cercado en el centro de Minot
+
+186.753 € · Minot, North Dakota · 211 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa sólida de 1925 en 110 8th Street NW en el centro de Minot, Dakota del Norte, renovada en los últimos dos años con pisos nuevos, electrodomésticos de cocina, pintura nueva y calentador de agua nuevo. Cuatro dormitorios, dos baños, sala de estar abierta a cocina blanca, dos dormitorios, baño completo y lavandería en la planta principal, dos dormitorios más y baño en el piso superior, sótano sin terminar con salida y calefacción a gas y aire acondicionado, patio espacioso cercado con acceso a callejón. Impuesto sobre la propiedad aproximadamente US$2.926 anuales. Precio solicitado US$199.900 (aproximadamente €186.753), aproximadamente €885/m².
+
+https://realhunt.co/es/deal/us-minot-house-187k-diax
+
+### Casa completamente reformada con sala de ladrillo con vigas, cocina tipo shaker de granito, sótano y sala de bonificación en Lubbock
+
+186.846 € · Lubbock, Texas · 207 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa completamente reformada lista para entrar de 1970 en 5236 17th Street en Lubbock, Texas. Tres dormitorios más una sala de bonificación para oficina o cuarto dormitorio, dos baños, sala de estar con vigas de madera oscura, paredes de ladrillo y aberturas arqueadas, baranda de escalera de hierro forjado bajando al sótano, cocina con encimeras de granito y armarios tipo shaker y patio trasero grande. Impuesto sobre la propiedad aproximadamente US$4,069 al año. Pidiendo US$200,000 (aproximadamente €186,846), aproximadamente €903/m².
+
+https://realhunt.co/es/deal/us-lubbock-house-187k-2zhv
+
+### Casa rancho completamente remodelada de más de 3.000 pies cuadrados con solario y suite principal en un lote grande en el norte de Decatur
+
+191.424 € · Decatur, Illinois · 282 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa rancho completamente remodelada de 1954 en 8 NE Carroll Drive en el norte de Decatur, Illinois, con más de 3.000 pies cuadrados en un lote de 0,73 acres. Tres dormitorios, tres baños incluyendo una suite principal con ducha doble de cristal, un vestíbulo de entrada formal, un gran salón con chimenea que se abre a una oficina solario, una cocina con electrodomésticos de acero inoxidable e isla, un comedor con ventana salediza, dos enormes habitaciones de sótano terminado y lavandería baño, la mayoría de ventanas reemplazadas y trabajo nuevo de calefacción y refrigeración, cableado y tuberías. Impuesto de propiedad aproximadamente US$6.300 al año. Pidiendo US$204.900 (aproximadamente €191.424), aproximadamente €679/m².
+
+https://realhunt.co/es/deal/us-decatur-house-191k-yecu
+
+### Rancho listo para entrar a vivir con porche delantero con paneles de madera, cocina con isla grande y taller climatizado en dos tercios de u
+
+204.503 € · Shreveport, Louisiana · 225 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa rancho lista para entrar a vivir de 1960 en 9468 Ranch Lane en Shreveport, Luisiana, en 0.68 acres sin vecinos detrás. Tres dormitorios, dos baños y medio, un porche delantero grande con paneles de madera, un plano de piso abierto, una cocina grande con isla, estufa a gas y placa de cocina y una despensa grande, un gabinete de loza y escritorio empotrados, un dormitorio principal con closet de pasada y ducha remodelada, una sala flexible, un garaje grande, un patio trasero sobre un patio completamente vallado y cuatro edificios secundarios, uno de ellos de 960 pies cuadrados con calefacción, aire acondicionado y energía de 220 voltios. Impuesto sobre la propiedad aproximadamente US$2,183 al año. Pidiendo US$218,900 (aproximadamente €204,503), aproximadamente €909/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-205k-v9vp
+
+### Casa de ladrillo lista para vivir de cuatro dormitorios de más de 3.000 pies cuadrados con habitación adicional en parcela grande en Dothan
+
+209.174 € · Dothan, Alabama · 286 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de ladrillo lista para vivir de 1971 en 506 Randwick Road en un barrio tranquilo y consolidado de Dothan, Alabama, en casi media hectárea con árboles maduros. Cuatro dormitorios, tres baños, más de 3.000 pies cuadrados, sala de estar confortable, habitación adicional para segunda área de estar, despacho o sala de juegos, puerta principal doble, cocina con armarios de madera, encimeras blancas y electrodomésticos de acero inoxidable y entrada larga, cerca de tiendas, escuelas e instalaciones médicas. Se pide US$223.900 (aproximadamente €209.174), aproximadamente €731/m².
+
+https://realhunt.co/es/deal/us-dothan-house-209k-tsu7
+
+### Casa de cinco dormitorios de casi 4.000 pies cuadrados con porche cerrado, barra húmeda y aire zonificado nuevo en Decatur
+
+210.202 € · Decatur, Illinois · 360 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa grande de 1980 en 2670 S Forrest Green Drive en Decatur, Illinois, con casi 4.000 pies cuadrados. Cinco dormitorios, tres baños y medio, una cocina con encimeras de granito que se abre a un área de desayuno y barra húmeda, una sala familiar con puertas correderas a un porche cerrado hermoso, cuatro dormitorios y dos baños en el piso superior, otra sala familiar, dormitorio y baño en el nivel inferior, calefacción y refrigeración zonificadas con unidades nuevas en 2019 y 2020, pintura exterior de 2022, una claraboya nueva en el baño principal y un garaje para dos coches. Impuesto sobre la propiedad aproximadamente US$6.970 al año. Pidiendo US$225.000 (aproximadamente €210.202), aproximadamente €584/m².
+
+https://realhunt.co/es/deal/us-decatur-house-210k-31bp
+
+### Casa actualizada de cuatro dormitorios con cocina con isla grande, sala multimedia y suite principal enorme en 1,4 acres cerca de Tupelo
+
+211.043 € · Tupelo, Mississippi · 218 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa espaciosa en 1588 N Feemster Lake Road cerca de Tupelo, Mississippi, en 1,4 acres. Cuatro dormitorios, dos baños, una cocina con una isla con encimera de madera y muchos armarios y espacio de encimera, suelos tipo madera, áreas de estar generosamente dimensionadas incluyendo una sala multimedia, un dormitorio principal enorme con vestidor, una ducha caminable alicatada y un garaje. Impuesto sobre la propiedad aproximadamente US$1.218 al año. Pidiendo US$225.900 (aproximadamente €211.043), aproximadamente €968/m².
+
+https://realhunt.co/es/deal/us-tupelo-house-211k-hq3u
+
 ### Casa adosada de ladrillo completamente renovada con patio cercado en Lancaster, Pennsylvania
 
 213.600 € · Lancaster, Pennsylvania · 127 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-18
@@ -1450,6 +1962,30 @@ Pidiendo US$235,000 (aproximadamente €213,600) por una casa adosada de ladrill
 
 https://realhunt.co/es/deal/us-lancaster-pa-renovated-brick-rowhouse-235k
 
+### Casa de cuatro dormitorios renovada en una parcela esquinera con suelos nuevos, suite en la planta principal y drenaje francés en el centro
+
+214.780 € · Champaign, Illinois · 234 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa bellamente renovada de 1947 en 1211 W Springfield Avenue en una parcela esquinera en el corazón de Champaign, Illinois, a pocos minutos de tiendas, restaurantes y entretenimiento. Cuatro dormitorios, dos baños, pintura fresca, suelos nuevos, luminarias actualizadas, ventiladores de techo, armarios, herrajes y encimeras, sala de estar luminosa, sala familiar independiente, dormitorio principal y lavandería en la planta principal, parterres de jardín renovados, perímetro recalibrulado con drenaje francés nuevo y estacionamiento fuera de la calle. Impuesto sobre la propiedad aproximadamente US$5,794 anuales. Pidiendo US$229,900 (aproximadamente €214,780), aproximadamente €918/m².
+
+https://realhunt.co/es/deal/us-champaign-house-215k-diiz
+
+### Casa Cape Cod de cinco dormitorios con techo de metal, caldera nueva, gran terraza trasera y garaje doble en Stevens Point
+
+214.780 € · Stevens Point, Wisconsin · 224 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa Cape Cod de 1950 en 313 Second Street en un lote de 0,22 acres en Stevens Point, Wisconsin. Cinco dormitorios, un baño con ducha recientemente remodelada, 1.447 pies cuadrados sobre rasante incluida una planta superior terminada más un sótano completo, un techo de metal, aire acondicionado central, una caldera nueva instalada en diciembre de 2026, una terraza trasera de 226 pies cuadrados para asar y cenar al aire libre y un garaje separado para dos coches de 22 por 24 pies. Precio solicitado US$229.900 (aproximadamente €214.780), aproximadamente €959/m².
+
+https://realhunt.co/es/deal/us-stevens-point-house-215k-cwfk
+
+### Casa victoriana de aproximadamente 3.000 pies cuadrados con madera noble refinida, cocina de granito, solario y garaje doble en Titusville
+
+219.544 € · Titusville, Pennsylvania · 278 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de estilo victoriano de 1900 en 327 E Main Street en Titusville, Pensilvania, con aproximadamente 3.000 pies cuadrados más un sótano completo para almacenamiento o taller. Hasta siete dormitorios, tres baños completos, techos altos, molduras de madera ancha, suelos de madera noble refinidos, pintura fresca, una suite principal con techos cóncavos, claraboyas y baño con azulejos de pizarra, una cocina actualizada con armarios grises y encimeras de granito, un salón con estantería empotrada, un solario, un patio trasero vallado, un garaje adosado de dos plazas y muchos armarios. Impuesto sobre la propiedad de aproximadamente 2.647 dólares estadounidenses al año. Precio solicitado 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 790 euros/m².
+
+https://realhunt.co/es/deal/us-titusville-house-220k-llto
+
 ### Casa de ladrillo de 3 dormitorios con terreno en Gaylord, Sibley
 
 220.575 € · Gaylord, Sibley · 176 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-10
@@ -1457,6 +1993,30 @@ https://realhunt.co/es/deal/us-lancaster-pa-renovated-brick-rowhouse-235k
 Esta casa totalmente de ladrillo tiene 3 dormitorios y 1.894 pies cuadrados de superficie habitable. Los suelos originales de madera recorren el salón y el comedor, suben por las escaleras y continúan por toda la planta superior. El salón cuenta con chimenea y estanterías empotradas, y el comedor tiene armarios empotrados. La casa se encuentra en un terreno de 13.110 pies cuadrados, a unas pocas manzanas de la piscina, el campo de béisbol y el lago Titlow. Precio 220.575 €, unos 1.253 €/m².
 
 https://realhunt.co/es/deal/us-gaylord-brick-house-large-lot-221k
+
+### Casa de dos pisos de 1929 reformada con un porche delantero amplio, terraza, patio y garaje con taller cerca de Fell Park en Bloomington
+
+223.748 € · Bloomington, Illinois · 261 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1929 reformada y lista para entrar a vivir en 1511 Fell Avenue en Bloomington, Illinois, a dos manzanas de Fell Park y frente al IWU Shirk Center. Cuatro dormitorios, dos baños y medio, puerta delantera azul marino, porche delantero amplio, terraza trasera, patio lateral de 30 por 21 pies, techo de 2021 y aire acondicionado, ventanas más nuevas, calefacción, baños y cocina, sótano ya preparado con estructura y cableado y baño completo listo para terminar y garaje para dos coches con taller. Impuesto sobre la propiedad aproximadamente US$4,839 anuales. Pidiendo US$239,500 (aproximadamente €223,748), aproximadamente €857/m².
+
+https://realhunt.co/es/deal/us-bloomington-house-224k-igfz
+
+### Casa con pared de chimenea de piedra, cocina actualizada, sótano con salida y garaje cubierto bajo árboles grandes en Neosho
+
+233.090 € · Neosho, Missouri · 271 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de 1972 en 616 Joy Street en Neosho, Missouri, con fácil acceso a Joplin y Northwest Arkansas, bajo grandes árboles de sombra. Cuatro dormitorios, tres baños, una sala de estar con una pared de chimenea de piedra completa, una cocina hermosamente actualizada, un sótano con salida con otra área de estar para sala de juegos, gimnasio casero u oficina, almacenamiento generoso, una terraza trasera y un garaje cubierto. Impuesto sobre la propiedad aproximadamente 1.101 dólares estadounidenses al año. Pidiendo 249.500 dólares estadounidenses (aproximadamente 233.090 euros), aproximadamente 860 euros/m².
+
+https://realhunt.co/es/deal/us-neosho-house-233k-4xr2
+
+### Casa de tejas en la colina de 1901 con tres pisos, terraza grande, sala de sol y garaje con motor en St. Joseph
+
+233.558 € · St. Joseph, Missouri · 325 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa clásica revestida de tejas de 1901 en 1912 N 22nd Street situada en la cima de una colina en casi media acre en St. Joseph, Missouri. Cuatro dormitorios, tres baños, aproximadamente 3.500 pies cuadrados en tres niveles, áreas de vida y dormitorios generosamente dimensionados, sala de sol brillante, puertas francesas, terraza grande de madera, macizos de flores cuidados, césped abierto, tercer piso listo para convertirse en suite, estudio u oficina y garaje independiente con motor. Precio solicitado US$250.000 (aproximadamente 233.558 euros), aproximadamente 719 euros/m².
+
+https://realhunt.co/es/deal/us-st-joseph-house-234k-5r5w
 
 ### Condo tranquilo de 2 dormitorios en un edificio de cuatro unidades con aparcamiento, Rogers Park, Chicago
 
@@ -1474,6 +2034,14 @@ Una casa adosada de esquina de 2 dormitorios, 1,5 baños de 1.040 pies cuadrados
 
 https://realhunt.co/es/deal/us-pembroke-pines-8982-265k
 
+### Casa colonial con atrio soleado, chimenea, encimeras de granito y garaje doble a corta distancia del centro de Alpena
+
+238.135 € · Alpena, Michigan · 246 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa colonial de 1925 en 334 W Washington Avenue en Alpena, Michigan, a corta distancia del centro, restaurantes, playas y tiendas. Tres dormitorios, tres baños actualizados, una sala de estar con chimenea, un atrio luminoso lleno de luz natural, un comedor, encimeras de granito nuevas, una oficina en casa, un calentador de agua nuevo, moqueta nueva, un sótano completo, un patio trasero vallado privado y un garaje separado para dos coches. Pidiendo 254.900 dólares estadounidenses (aproximadamente 238.135 euros), aproximadamente 968 euros/m².
+
+https://realhunt.co/es/deal/us-alpena-house-238k-fvuc
+
 ### Casa adosada con patio cerrado a tres manzanas de Young Circle, Hollywood
 
 241.900 € · Downtown Hollywood, Broward County, Florida · 121 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-07
@@ -1481,6 +2049,14 @@ https://realhunt.co/es/deal/us-pembroke-pines-8982-265k
 Casa adosada de 2 dormitorios y 2,5 baños de 1.300 pies cuadrados con patio cerrado, lavadora y secadora en la unidad y un espacio de aparcamiento asignado. La cuota de comunidad cubre agua y reparaciones de tejado. A tres manzanas de Young Circle y aproximadamente 3 millas de Hollywood Beach. No se permite arrendamiento, por lo que los vecinos son propietarios. Pidiendo US$270,000.
 
 https://realhunt.co/es/deal/us-hollywood-2200-6-270k
+
+### Casa privada con techos abovedados con vigas expuestas, enorme piscina y su propio estanque en casi 8 acres boscosos cerca de Pine Bluff
+
+304.092 € · Pine Bluff, Arkansas · 357 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de 1982 en 8408 Griggs Road cerca de Pine Bluff, Arkansas, en casi 8 acres de bosques y césped con su propio estanque. Tres dormitorios, dos baños, aproximadamente 3.840 pies cuadrados, techo nuevo y HVAC, techos abovedados con vigas de madera expuestas, puerta frontal roja, enorme piscina y patio, camino de acceso largo y boscoso, garaje y marquesina grandes. Impuesto sobre la propiedad aproximadamente US$1.996 al año. Pidiendo US$325.500 (aproximadamente €304.092), aproximadamente €852/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-304k-dua1
 
 ### Casa renovada con garaje para dos autos y tejado de 2024 en Greenbriar (comunidad 55+), Boca Raton
 
@@ -1522,6 +2098,14 @@ Una casa de 1920 en 418 N 12th Street en el histórico Founders District de Musk
 
 https://realhunt.co/es/deal/us-muskogee-house-61k-khmh
 
+### Casa de dos dormitorios remodelada con gusto, suelos nuevos, electrodomésticos nuevos y garaje en parcela grande en Minden
+
+69.974 € · Minden, Louisiana · 130 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa remodelada con gusto de 1960 en 328 S Talton Street en Minden, Louisiana, en una parcela grande de 0,43 acres. Dos dormitorios, dos baños completos, oficina o tercer dormitorio, sala de estar grande, cocina de buen tamaño con electrodomésticos nuevos, suelos nuevos en toda la casa, calentador de agua nuevo y garaje para un coche. Muy barata porque Minden es una pequeña ciudad en el noroeste de Louisiana con precios de casas bajos. Impuesto de propiedad aproximadamente US$333 al año. Precio de salida US$74.900 (aproximadamente €69.974), aproximadamente €538/m².
+
+https://realhunt.co/es/deal/us-minden-house-70k-klg2
+
 ### Casa de tres dormitorios con gran cocina de madera y electrodomésticos incluidos en Clearfield, PA
 
 69.974 € · Clearfield, Pennsylvania · 148 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -1562,6 +2146,14 @@ Una casa de 1926 en 2106 Washington Avenue en Danville, Illinois. Una cocina act
 
 https://realhunt.co/es/deal/us-danville-house-79k-a6qm
 
+### Casa de ladrillo con cuatro dormitorios, cochera cubierta, cobertizos y talleres en una parcela de 0,39 acres en Chickasha
+
+79.410 € · Chickasha, Oklahoma · 139 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1956 en 1923 W Louisiana Avenue en Chickasha, Oklahoma, en una parcela de 0,39 acres. Cuatro dormitorios flexibles (uno podría ser una oficina o sala de aficiones), un baño, una cochera grande cubierta y varios cobertizos de almacenamiento exterior y construcciones de servicios. Pidiendo US$85.000 (aproximadamente €79.410), aproximadamente €571/m².
+
+https://realhunt.co/es/deal/us-chickasha-house-79k-sbfy
+
 ### Casa de 1900 con techos altos, carpintería detallada y cocina actualizada en Centralia
 
 82.212 € · Centralia, Illinois · 153 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -1578,11 +2170,19 @@ Una casa de dos plantas de 1.594 pies cuadrados (aproximadamente 148 m²) en Fre
 
 https://realhunt.co/es/deal/us-freeport-house-83k-pvne
 
+### Casa de tres dormitorios con amplias zonas de estar y cochera en un lote generoso en Sapulpa
+
+84.081 € · Sapulpa, Oklahoma · 140 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de 1964 en 8 W Monterey Avenue en Sapulpa, Oklahoma, al suroeste de Tulsa. Tres dormitorios, dos baños, distribución cómoda con amplias zonas comunes, cocina con electrodomésticos, cochera y lote generoso con espacio para un huerto; está lista para actualizar al gusto. Impuesto de propiedad aproximadamente US$912 al año. Pidiendo US$90.000 (aproximadamente €84.081), aproximadamente €601/m².
+
+https://realhunt.co/es/deal/us-sapulpa-house-84k-nart
+
 ### Casa de tres dormitorios completamente reformada con dos baños completos en East Market Street, Corning
 
 86.883 € · Corning, New York · 141 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
 
-Una casa de dos plantas completamente reformada de 1877 en 335 East Market Street Extension en Corning, Nueva York, donde se encuentra el Corning Museum of Glass. Tres dormitorios y dos baños completos, con las actualizaciones realizadas para que esté lista para entrar a vivir. Impuesto sobre la propiedad aproximadamente US$1.694 al año. Precio solicitado US$93.000 (aproximadamente €86.883), aproximadamente €616/m².
+Una casa de dos plantas completamente reformada de 1877 en 335 East Market Street Extension en Corning, Nueva York, donde se encuentra el Museo del Vidrio de Corning. Tres dormitorios y dos baños completos, con las actualizaciones realizadas para que esté lista para entrar a vivir. Impuesto sobre la propiedad aproximadamente US$1.694 al año. Precio solicitado US$93.000 (aproximadamente €86.883), aproximadamente €616/m².
 
 https://realhunt.co/es/deal/us-corning-house-87k-ohoa
 
@@ -1617,6 +2217,14 @@ https://realhunt.co/es/deal/us-oil-city-house-92k-rpog
 Una casa bien conservada de 1907 en 819 N Elm Street en Kewanee, Illinois, a un corto paseo del parque y la piscina pública. Cuatro dormitorios, un baño, habitaciones espaciosas y un garaje de dos coches en un lote de 0,21 acres. Pidiendo US$99.900 (aproximadamente €93.330), aproximadamente €671/m².
 
 https://realhunt.co/es/deal/us-kewanee-house-93k-juvp
+
+### Casa de ladrillo espaciosa con tres dormitorios y garaje para dos coches en Charlemont Place, Orange
+
+93.376 € · Orange, Texas · 145 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa de 1970 en 2901 23rd Street en la zona establecida de Charlemont Place en Orange, Texas, céntrica para desplazarse por la ciudad. Tres dormitorios, dos baños, una distribución práctica, un garaje para dos coches y una parcela de 0,2 acres, con espacio para hacerla propia. Impuesto sobre la propiedad aproximadamente US$3.470 al año. Pidiendo US$99.950 (aproximadamente €93.376), aproximadamente €644/m².
+
+https://realhunt.co/es/deal/us-orange-house-93k-t15b
 
 ### Casa de cinco dormitorios renovada en 2021 en una parcela de casi media hectárea en Malone
 
@@ -1666,6 +2274,14 @@ Un bungalow de 1912 en 1161 E Lake Road en Erie, Pennsylvania, en una parcela de
 
 https://realhunt.co/es/deal/us-erie-house-103k-qfxz
 
+### Casa de tres dormitorios actualizada con tejado 2024, calefacción y aire acondicionado nuevos y patio vallado en Miami, Oklahoma
+
+104.634 € · Miami, Oklahoma · 141 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de 1950 en 706 Coyne Avenue en Miami, Oklahoma, con muchas actualizaciones recientes: tejado nuevo y calentador de agua en 2024, después suelos nuevos, sistema de calefacción y refrigeración nuevo y lavavajillas nuevo en 2025. Tres dormitorios, dos baños, una segunda sala de estar para sala familiar u oficina, patio trasero vallado y cobertizo de almacenamiento. Impuesto sobre la propiedad aproximadamente US$1.307 al año. Precio solicitado US$112.000 (aproximadamente €104.634), aproximadamente €742/m².
+
+https://realhunt.co/es/deal/us-miami-house-105k-ot32
+
 ### Cape Cod listo para mudarse con dos chimeneas de gas y suite de planta principal en Paris, Illinois
 
 110.239 € · Paris, Illinois · 164 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -1714,6 +2330,14 @@ Una casa de 1946 en 204 Huron Street en Alpena, Míchigan. Dos dormitorios, un c
 
 https://realhunt.co/es/deal/us-alpena-house-117k-kncl
 
+### Casa tradicional de ladrillo recientemente actualizada con techo nuevo de 2026 y chimenea en Newport, Arkansas
+
+117.246 € · Newport, Arkansas · 172 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa tradicional espaciosa y recientemente actualizada de 1952 en 606 Josephine Street en Newport, Arkansas, con muchas mejoras, incluyendo techo nuevo en agosto de 2026. Tres dormitorios, dos baños, chimenea de ladrillo, cochera, patio trasero espacioso y cobertizo de almacenamiento. Impuesto de propiedad aproximadamente US$905 al año. Pidiendo US$125.500 (aproximadamente €117.246), aproximadamente €682/m².
+
+https://realhunt.co/es/deal/us-newport-house-117k-vf4y
+
 ### Casa espaciosa de dos plantas con cuatro dormitorios, tres baños y terraza cerca del centro de Great Bend
 
 117.620 € · Great Bend, Kansas · 188 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -1729,6 +2353,14 @@ https://realhunt.co/es/deal/us-great-bend-house-118k-35ug
 Una casa de dos pisos lista para entrar a vivir de 1917 en 317 Harrison Avenue en Roanoke, Virginia, cerca del centro histórico y sus museos. Tres dormitorios, uno y medio baños, una cocina comedor con nevera y estufa, una chimenea, suelos de madera y laminado, calefacción de gas, un porche delantero, un patio trasero cercado y muchas actualizaciones. Impuesto sobre la propiedad aproximadamente US$500 al año. Pidiendo US$128,950 (aproximadamente €120,469), aproximadamente €831/m².
 
 https://realhunt.co/es/deal/us-roanoke-house-120k-g06n
+
+### Casa de ladrillo tipo rancho actualizada con dos áreas de estar, techo de 2022 y marquesina cerca de la Interestatal 40 en West Memphis
+
+121.357 € · West Memphis, Arkansas · 157 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho desde 1964 en 704 N McAuley Circle en West Memphis, Arkansas, en una parcela de 0.2 acres con árboles de sombra maduros, a pocos minutos de la Interestatal 40 y del centro de Memphis. Aproximadamente 1,700 pies cuadrados con dos áreas de estar separadas, azulejo nuevo en las áreas comunes, madera nueva en los dormitorios, baños hermosamente actualizados con detalles de tablilla, tres dormitorios, dos baños, techo de 2022, calefacción y aire acondicionado central de 2022, calentador de agua de un año de antigüedad, marquesina cubierta y aparcamiento en la entrada. Pidiendo US$129,900 (aproximadamente €121,357), aproximadamente €773/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-121k-qwfp
 
 ### Casa actualizada y bien mantenida con salón con estufa de leña, terraza cubierta y taller en Lawton
 
@@ -1802,6 +2434,62 @@ https://realhunt.co/es/deal/us-charlotte-house-131k-loc1
 
 https://realhunt.co/es/deal/us-pennsylvania-barn-cabin-155k
 
+### Casa de dos pisos con madera original, tejado de 2022 y lote doble cerca del Elmira College
+
+140.041 € · Elmira, New York · 174 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de dos pisos de alrededor de 1900 en 1116 College Avenue en Elmira, Nueva York, cerca del Elmira College, parques y tiendas. Un porche cerrado en un vestíbulo con suelos de madera original, tres dormitorios, dos baños completos, pintura fresca, moqueta nueva arriba, un tejado nuevo en 2022, ventanas mayormente nuevas, una caldera con bomba y depósito nuevos en 2024, un desván completo y sótano, y un lote doble cuyo patio trasero se extiende hasta Admiral Place. Impuesto sobre la propiedad aproximadamente US$4.444 al año. Se pide US$149.900 (aproximadamente €140.041), aproximadamente €805/m².
+
+https://realhunt.co/es/deal/us-elmira-house-140k-jvrk
+
+### Casa de dos pisos renovada con tres baños nuevos, una cocina nueva y una terraza de arriba en Richland, Johnstown
+
+140.041 € · Johnstown, Pennsylvania · 178 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de dos pisos renovada de 1949 en 4506 Elton Road en Richland Township, Johnstown, Pensilvania, en el distrito escolar de Richland con impuestos bajos, en 0,3 acres. Tres dormitorios, tres baños actualizados, armarios de cocina nuevos y encimeras, panel de 200 amperios actualizado y cableado, azulejos y moqueta nuevos en todas partes, y una lavandería de segundo piso y sala de juegos que se abre a una terraza trasera. Impuesto sobre la propiedad de aproximadamente US$835 al año. Pidiendo US$149.900 (aproximadamente €140.041), aproximadamente €787/m².
+
+https://realhunt.co/es/deal/us-johnstown-house-140k-0dae
+
+### Casa encantadora de cuatro dormitorios en West End con rincón para desayunar y garaje adosado cerca de la Universidad Millikin
+
+144.339 € · Decatur, Illinois · 166 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa encantadora de 1924 en 140 N Woodlawn Avenue en West End de Decatur, Illinois, a pasos de parques y senderos y a minutos de la Universidad Millikin. Una sala de estar espaciosa, un comedor formal, una sala familiar, un baño de media planta y una cocina con despensa y rincón para desayunar; cuatro dormitorios arriba (uno con armarios empotrados para una oficina) y un baño completo renovado. Varias ventanas actualizadas, calefacción y refrigeración de 2017, un sótano completo, un patio privado en un patio trasero espacioso y un garaje adosado; los electrodomésticos se quedan. Impuesto sobre la propiedad aproximadamente US$3,310 al año. Precio de salida US$154,500 (aproximadamente €144,339), aproximadamente €870/m².
+
+https://realhunt.co/es/deal/us-decatur-house-144k-v74s
+
+### Casa de tres niveles con pisos de madera, porche cerrado y árboles frutales en un lote grande del lado norte en Decatur
+
+149.383 € · Decatur, Illinois · 175 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de tres niveles de 1964 en 1564 W Allison Drive en un lote grande de 0,45 acres del lado norte en Decatur, Illinois, en el distrito escolar Warrensburg-Latham. Una sala de estar grande con pisos de madera y una ventana de bahía, un comedor que se abre a un porche cerrado sobre el patio con árboles frutales y una piscina elevada, una cocina muy remodelada con armarios de dos tonos y azulejos tipo metro; arriba el dormitorio principal con su propio baño y madera en cada dormitorio; una sala de juegos, un tercer baño y servicios en el nivel inferior, y un garaje adjunto. Impuesto sobre la propiedad de aproximadamente US$3.250 al año. Pidiendo US$159.900 (aproximadamente €149.383), aproximadamente €854/m².
+
+https://realhunt.co/es/deal/us-decatur-house-149k-lbjc
+
+### Casa de seis dormitorios con puertas arqueadas, pared de piedra de acento, caldera nueva y garaje adosado cerca del Pullar Stadium, Sault St
+
+149.477 € · Sault Ste. Marie, Michigan · 184 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa de 1900 en 309 Johnston Street en Sault Ste. Marie, Michigan, cerca del Pullar Stadium y del área turística del centro. Seis dormitorios, tres baños, escalera abierta, puertas arqueadas, comedor con suelos de aspecto madera e iluminación colgante, sala de estar con pared de piedra de acento, garaje adosado grande y sótano completo con caldera nueva, calentador de agua y panel eléctrico. Se pide US$160.000 (aproximadamente €149.477), aproximadamente €812/m².
+
+https://realhunt.co/es/deal/us-sault-ste-marie-house-149k-g3ve
+
+### Casa espaciosa de cuatro dormitorios con tres baños, porche trasero cubierto y patio cercado en Corning
+
+150.878 € · Corning, New York · 174 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa de 1930 en 361 Park Avenue en Corning, Nueva York, a pocos minutos de Market Street e Interestatal 86, al borde de Finger Lakes. Cuatro dormitorios, tres baños completos (dos actualizados recientemente), una cocina abierta y área de comedor con muchos armarios y una gran despensa con puerta corredera, una suite principal privada con armario grande y su propio baño, agua caliente bajo demanda, varias ventanas más nuevas, un gran porche trasero cubierto sobre un patio completamente cercado y estacionamiento fuera de la calle. Impuesto sobre la propiedad de aproximadamente US$4.033 al año. Pidiendo US$161.500 (aproximadamente €150.878), aproximadamente €867/m².
+
+https://realhunt.co/es/deal/us-corning-house-151k-euyd
+
+### Rancho de ladrillo con sótano acabado con salida, garaje para dos coches y piscina nueva en Covington, Virginia
+
+157.885 € · Covington, Virginia · 206 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1965 en 222 E Gordon Street en el área de Parrish Court de Covington, Virginia, en las Allegheny Highlands. Tres dormitorios, dos baños, aproximadamente 1.700 pies cuadrados en el nivel principal, sótano completamente acabado con entrada propia, garaje separado para dos coches y piscina elevada completamente nueva con plataforma. Impuesto de propiedad aproximadamente US$1.200 al año. Pidiendo US$169.000 (aproximadamente €157.885), aproximadamente €766/m².
+
+https://realhunt.co/es/deal/us-covington-house-158k-iwos
+
 ### Cabaña de troncos estilo escandinavo con chimenea de piedra en 4 hectáreas
 
 159.100 € · Saxon, Wisconsin (Lake Superior region) · 133 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-10-16
@@ -1809,6 +2497,78 @@ https://realhunt.co/es/deal/us-pennsylvania-barn-cabin-155k
 Gran cabaña de troncos de estilo escandinavo, hecha a medida en 1998, en una carretera rural tranquila de Saxon, Wisconsin, cerca del lago Superior: 133 m² con muros de troncos, hogar de piedra con estufa de leña, barra de desayuno, tres dormitorios, escalera de troncos al altillo y tejado metálico verde, en 4 hectáreas de bosque. Precio 179.000 $ (unos 159.100 €), unos 1.196 €/m².
 
 https://realhunt.co/es/deal/us-wisconsin-scandi-log-cabin-179k
+
+### Casa de dos pisos completamente reformada con ventanas y suelos nuevos, dormitorio en la planta principal y terrazas renovadas en Owosso
+
+163.397 € · Owosso, Michigan · 181 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1900 completamente reformada en 331 N Saginaw Street en un barrio consolidado de Owosso, Michigan, renovada con permisos e inspecciones completos. Cuatro dormitorios, dos baños y medio, aproximadamente 2.000 pies cuadrados, ventanas totalmente nuevas, suelos frescos, electrics actualizada, una cocina blanca actualizada con electrodomésticos de acero inoxidable incluidos, una sala de estar, un comedor formal, una sala de lavandería, un dormitorio en la primera planta, terrazas y revestimiento renovados y un tejado de hace pocos años. Impuesto sobre bienes inmuebles aproximadamente US$2.124 al año. Se pide US$174.900 (aproximadamente €163.397), aproximadamente €903/m².
+
+https://realhunt.co/es/deal/us-owosso-house-163k-5iea
+
+### Casa de 1880 de cinco dormitorios con escalera de lujo, gran porche cubierto y cobertizo cerca de los caminos en Lyons
+
+163.490 € · Lyons, New York · 250 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de 1880 en 18 Jackson Street en Lyons, New York, justo al lado de las amenidades del pueblo y los caminos locales. Cinco dormitorios, dos baños completos, gran porche delantero cubierto, escalera de madera en el recibidor, terraza trasera, jardín con arbustos maduros y cobertizo de almacenamiento rojo; hay espacio para añadir tu propio estilo con el tiempo. Impuesto sobre la propiedad aproximadamente US$3.616 anuales. Se pide US$175.000 (aproximadamente €163.490), aproximadamente €654/m².
+
+https://realhunt.co/es/deal/us-lyons-house-163k-wozr
+
+### Bonito bungalow con suelos de madera, cocina actualizada, dos porches y garaje grande en Hastings
+
+163.490 € · Hastings, Nebraska · 193 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Un bonito bungalow de 1910 en 410 S New York Avenue en Hastings, Nebraska. Tres dormitorios con suelos de madera y un baño en la planta principal, una amplia sala de estar y comedor con moqueta nueva, una cocina con armarios, encimeras y suelo actualizados, un porche cubierto en la fachada, un porche trasero cerrado que lleva a un garaje separado grande accesible desde el callejón o la entrada delantera, y un patio trasero vallado. Impuesto sobre la propiedad aproximadamente US$2.028 al año. Pidiendo US$175.000 (aproximadamente €163.490), aproximadamente €847/m².
+
+https://realhunt.co/es/deal/us-hastings-house-163k-fewo
+
+### Rancho de ladrillo con dos áreas de estar, chimenea, cocina blanca, gran taller y marquesina cerca de la universidad en Magnolia
+
+163.490 € · Magnolia, Arkansas · 190 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa tipo rancho de ladrillo de 1964 en 1717 Pineview en Magnolia, Arkansas, cerca de la preparatoria y la universidad, en 0,41 acres bajo pinos altos. Tres dormitorios, dos baños, dos áreas de estar incluyendo una con chimenea y estantes empotrados, un plano abierto con suelos de madera, una cocina con armarios blancos y electrodomésticos de acero inoxidable, un taller de 600 pies cuadrados y una marquesina para dos coches. Impuesto inmobiliario aproximadamente 1.531 dólares estadounidenses al año. Precio solicitado 175.000 dólares estadounidenses (aproximadamente 163.490 euros), aproximadamente 860 euros/m².
+
+https://realhunt.co/es/deal/us-magnolia-house-163k-ci9u
+
+### Casa de tres niveles con dos salas de estar, sala Florida, tejado de metal y refugio antitormenta en el corazón de Okmulgee
+
+167.694 € · Okmulgee, Oklahoma · 238 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una espaciosa casa dividida en tres niveles de 1930 con una ampliación trasera de 2017 en 1123 E 9th Street en el corazón de Okmulgee, Oklahoma. Cuatro dormitorios, dos baños, aproximadamente 2.560 pies cuadrados, dos salas de estar con la cocina en medio, un microondas empotrado y lavavajillas nuevo, una sala Florida, un tejado de metal, un extenso paisajismo con flores, un refugio antitormenta enterrado, un garaje con almacenamiento de dos niveles, una marquesina y un calentador de agua nuevo en 2024. Impuesto sobre la propiedad aproximadamente 744 USD anuales. Precio solicitado 179.500 USD (aproximadamente 167.694 €), aproximadamente 705 €/m².
+
+https://realhunt.co/es/deal/us-okmulgee-house-168k-twnd
+
+### Colonial de 1878 con techos altos, cocina con isla, baño con jacuzzi, dos porches nuevos y garaje doble en Albion
+
+168.068 € · Albion, New York · 212 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una espaciosa casa colonial de 1878 en 324 W Park Street en Albion, Nueva York. Tres dormitorios generosamente dimensionados con mucho espacio de almacenamiento, uno con techo de lengüeta y ranura de pino con bóveda, un baño completo y un medio baño remodelado, techos altos en la planta principal, un enorme baño principal con doble tocador, una ducha separada y una bañera de jacuzzi, una cocina espaciosa con armarios de madera, una isla y una barra de desayuno, un comedor formal, lavandería en la planta principal, ventanas nuevas, suelos de laminado, dos porches recién construidos y un garaje adjunto para dos coches. Impuesto sobre la propiedad aproximadamente 4.284 USD anuales. Precio solicitado 179.900 USD (aproximadamente 168.068 €), aproximadamente 793 €/m².
+
+https://realhunt.co/es/deal/us-albion-house-168k-lyx6
+
+### Casa de dos pisos amarilla encantadora con cinco dormitorios y gran patio de esquina en Orange, Texas
+
+168.068 € · Orange, Texas · 214 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de dos pisos encantadora en 811 10th Street en Orange, Texas, que se cree que data de alrededor de 1930 y ha sido cuidadosamente actualizada en su interior. Cinco dormitorios, dos baños, aproximadamente 2.300 pies cuadrados, un vestíbulo de entrada luminoso con escalera blanca, un porche lateral, un gran patio de esquina y un gran roble al frente. Precio solicitado de 179.900 USD (aproximadamente 168.068 euros), aproximadamente 785 euros/m².
+
+https://realhunt.co/es/deal/us-orange-house-168k-ncgd
+
+### Casa gambrel de 1902 con porche cubierto, columnas, carpintería de madera y garaje de 24x24 amada durante 60 años en St. Joseph
+
+168.161 € · St. Joseph, Missouri · 198 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de 1902 en 3305 Sacramento Street en el corazón de St. Joseph, Missouri, amada por el mismo propietario durante más de 60 años. Tres dormitorios grandes arriba, un baño completo, un porche frontal cubierto, una sala de estar, una sala familiar y un comedor con columnas y carpintería de madera, una cocina espaciosa con mucho almacenamiento, lavandería en la planta principal, un patio trasero vallado, un garaje independiente de 24 por 24 pies y un tejado más nuevo, HVAC y la mayoría de las ventanas. Pidiendo US$180.000 (aproximadamente €168.161), aproximadamente €849/m².
+
+https://realhunt.co/es/deal/us-st-joseph-house-168k-5hqw
+
+### Casa de un nivel lista para mudarse con suelos de madera y sótano terminado en el sur de Binghamton
+
+170.030 € · Binghamton, New York · 211 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa sólida lista para mudarse de 1920 en 36 Vine Street en el sur de Binghamton, Nueva York, en el distrito de MacArthur Elementary. Tres dormitorios, dos baños, vivienda de un nivel con suelos de madera, un salón soleado con chimenea, lavandería en la planta principal, aire central más un mini-split adicional, un tejado más nuevo de 2019 y un sótano terminado con un segundo baño completo y una barra. Impuesto de propiedad aproximadamente US$5.040 al año. Pidiendo US$182.000 (aproximadamente €170.030), aproximadamente €806/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-170k-xb9n
 
 ### Casa A-frame bien cuidada en 2,5 acres en la Península Superior de Michigan
 
@@ -1818,6 +2578,70 @@ Justo afuera de Kenton, en la zona del Bosque Nacional de Ottawa en la Penínsul
 
 https://realhunt.co/es/deal/us-michigan-a-frame-2-5-acres-160k
 
+### Casa majestuosa de 1897 con cinco dormitorios, sala de invierno, chimenea y pisos de madera dura en Freeport
+
+176.570 € · Freeport, Illinois · 281 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa grande de 1897 en 1227 W Stephenson Street en Freeport, Illinois, con aproximadamente 3.000 pies cuadrados en 0,21 acres. Cinco dormitorios, dos baños, un porche delantero cubierto, pisos de madera dura, una sala de estar con chimenea, una sala de invierno luminosa con puertas francesas y grandes ventanas, una sala de estar separada; impuestos bajos de aproximadamente 1.150 dólares al año. Impuesto sobre la propiedad aproximadamente US$1.147 al año. Se pide US$189.000 (aproximadamente €176.570), aproximadamente €628/m².
+
+https://realhunt.co/es/deal/us-freeport-house-177k-pgnj
+
+### Casa de un nivel con cocina de madera, sala de sol, patio cerrado y cochera en 0,3 acres en Harrison
+
+177.410 € · Harrison, Arkansas · 192 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de un nivel de 1955 en 1002 Robinson Street en un lote de 0,30 acres en Harrison, Arkansas, cerca de todo en el pueblo. Cuatro o cinco dormitorios, tres baños, más de 2.000 pies cuadrados, una cocina con armarios de madera y estufa de gas, una sala de sol cerrada, un patio trasero cerrado, un espacio de estacionamiento cubierto adjunto y un edificio separado con un cobertizo. Impuesto predial aproximadamente US$719 anuales. Precio solicitado US$189.900 (aproximadamente €177.410), aproximadamente €924/m².
+
+https://realhunt.co/es/deal/us-harrison-house-177k-bux0
+
+### Casa gambrel de principios de 1900 con buhardilla cubierta de tejas, sala de estar luminosa y porche cerca de la vía de bicicletas en Presqu
+
+177.410 € · Presque Isle, Maine · 201 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa bien mantenida de principios de 1900 en 55 Academy Street en Presque Isle, Maine, con un tejado gambrel cubierto de tejas rojas y detalles clásicos. Cuatro dormitorios arriba con un baño completo, un segundo baño completo en la planta principal, una sala de estar luminosa, una cocina con armarios de madera y electrodomésticos de acero inoxidable, un porche de entrada cerrado, a pasos de la vía de bicicletas del pueblo y a corta distancia del hospital y comercios. Impuesto sobre la propiedad aproximadamente US$2.886 al año. Pidiendo US$189.900 (aproximadamente €177.410), aproximadamente €883/m².
+
+https://realhunt.co/es/deal/us-presque-isle-house-177k-tpdi
+
+### Casa versátil de cuatro cuartos de baño con tres salas de estar, un balcón envolvente y una cocina nueva en Tifton
+
+184.978 € · Tifton, Georgia · 264 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa y versátil de 1950 en 1118 Hargrett Avenue en Tifton, Georgia. Cuatro dormitorios, cuatro cuartos de baño, tres salas de estar separadas, un techo de tablones de madera, suelos nuevos con aspecto de madera oscura, una oficina o sala tranquila, entradas privadas en ambos niveles, un amplio balcón envolvente en el piso superior, una zona de bonificación separada con su propia entrada para una sala de juegos, gimnasio o sala multimedia y una cocina actualizada con armarios nuevos, fregadero y lavavajillas. Impuesto sobre la propiedad aproximadamente 2.454 US$ al año. Precio solicitado 198.000 US$ (aproximadamente 184.978 €), aproximadamente 701 €/m².
+
+https://realhunt.co/es/deal/us-tifton-house-185k-ml9n
+
+### Rancho con tejado nuevo, sala de estar abierta y sala adicional en tres cuartos de acre justo fuera de Arkadelphia
+
+184.978 € · Arkadelphia, Arkansas · 216 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rancho de 1970 en 4040 Pine Street en 0,75 acres justo fuera de los límites de la ciudad de Arkadelphia, Arkansas, a minutos del pueblo. Cuatro dormitorios (o tres más una gran sala de artesanía o adicional), dos baños, 2.328 pies cuadrados, una zona de estar abierta con suelos tipo madera, tejado nuevo, calentador de agua reemplazado en 2022 y una ampliación de cuarta habitación. Impuesto de propiedad aproximadamente US$821 anuales. Precio solicitado US$198.000 (aproximadamente €184.978), aproximadamente €856/m².
+
+https://realhunt.co/es/deal/us-arkadelphia-house-185k-a5af
+
+### Casa de 2002 lista para mudarse con planta abierta, suite principal y espacio de garaje para seis o más coches en Arkansas City
+
+185.818 € · Arkansas City, Kansas · 229 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa lista para mudarse de 2002 en 915 W Cedar en Arkansas City, Kansas, en 0,28 acres con árboles maduros. Cuatro dormitorios en un plano dividido, dos cuartos de baño incluyendo una suite principal con armario de acceso, una zona de estar y comedor abierta, una cocina con mucho espacio de encimera y armarios y una estufa de gas, un tejado nuevo y moqueta, un garaje adosado para un coche más espacio para cinco o más coches en el garaje del sótano, una zona de oficina, un taller y una sala segura grande. Impuesto sobre la propiedad aproximadamente 1.675 US$ al año. Precio solicitado 198.900 US$ (aproximadamente 185.818 €), aproximadamente 811 €/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-186k-t0xb
+
+### Casa bellamente remodelada de más de 2.650 pies cuadrados con cocina completamente nueva y sistemas nuevos en noroeste Miami, Oklahoma
+
+186.379 € · Miami, Oklahoma · 247 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa bellamente remodelada de 1930 en 1601 E Street NW en Miami, Oklahoma, cerca de escuelas y tiendas cotidianas, con más de 2.650 pies cuadrados. Tres o cuatro dormitorios, dos baños completos y medio baño, cocina completamente nueva con armarios y electrodomésticos nuevos, suelos nuevos en toda la casa, baños nuevos, fontanería nueva, sistema de calefacción y aire acondicionado central nuevo, pintura fresca y porche delantero cubierto; el anuncio menciona una contribución del vendedor de 5.000 dólares hacia los costos del comprador. Impuesto sobre la propiedad aproximadamente 1.242 dólares estadounidenses anuales. Precio solicitado 199.500 dólares estadounidenses (aproximadamente 186.379 euros), aproximadamente 755 euros/m².
+
+https://realhunt.co/es/deal/us-miami-house-186k-edgo
+
+### Gran casa de ladrillo con sótano acabado y garaje adosado de gran tamaño en parcela esquinera en Hastings
+
+186.753 € · Hastings, Nebraska · 265 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una gran casa de ladrillo de 1920 en 303 Oswego Avenue en una parcela esquinera en Hastings, Nebraska. Dos dormitorios en la planta principal y un desván acabado en la planta superior para un tercero, tres baños, salones abiertos y comedor con chimenea, pintura fresca, cocina comedor con despensa de acceso libre, ventanas superiores más nuevas, sótano acabado con sala familiar, baño de tres cuartos y almacenamiento, y garaje adosado de dos coches de gran tamaño. Impuesto sobre la propiedad aproximadamente 3.638 dólares estadounidenses anuales. Precio solicitado 199.900 dólares estadounidenses (aproximadamente 186.753 euros), aproximadamente 705 euros/m².
+
+https://realhunt.co/es/deal/us-hastings-house-187k-ubmd
+
 ### Casa de 3 dormitorios con solárium y amplio jardín en Biloxi, Harrison
 
 192.911 € · Biloxi, Harrison · 111 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
@@ -1825,6 +2649,166 @@ https://realhunt.co/es/deal/us-michigan-a-frame-2-5-acres-160k
 Esta casa lista para entrar a vivir tiene 3 dormitorios, 1 baño y 1.192 pies cuadrados de espacio habitable. Cuenta con suelo de madera, una chimenea de leña, comedor y solárium. El jardín incluye una nueva valla de privacidad, césped nuevo y un taller con electricidad. Entre las mejoras recientes hay un tejado nuevo, aislamiento, sistema de climatización, calentador de agua y ventanas. Precio 192.911 €, unos 1.738 €/m².
 
 https://realhunt.co/es/deal/us-biloxi-house-sunroom-spacious-yard-193k
+
+### Casa de cuatro dormitorios actualizada lista para mudarse con dos áreas de estar, cobertizo y terraza privada en Lawton
+
+194.086 € · Lawton, Oklahoma · 223 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa hermosamente actualizada lista para mudarse de 1942 en 1726 NW Cherry Avenue en el centro de Lawton, Oklahoma, con aproximadamente 2.400 pies cuadrados. Cuatro dormitorios espaciosos, dos baños completos, dos generosas áreas de estar, un área de comedor, una cocina grande, pintura fresca interior y exterior, un cobertizo para dos autos y un patio trasero con una valla de privacidad de madera completa y una terraza de madera. Impuesto de propiedad aproximadamente US$1.970 al año. Pidiendo US$207.750 (aproximadamente €194.086), aproximadamente €870/m².
+
+https://realhunt.co/es/deal/us-lawton-house-194k-vtbx
+
+### Casa de ladrillo de dos pisos de 1910 reformada con una enorme sala de estar, un dormitorio en la planta principal y un garaje adjunto en La
+
+195.254 € · La Porte, Indiana · 216 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de dos pisos de ladrillo macizo de 1910 reformada y lista para entrar a vivir en 108 Laurel Street en La Porte, Indiana. Tres dormitorios, uno y medio baños, una enorme sala de estar con suelos tipo madera y iluminación empotrada, una cocina blanca, lavandería en la planta principal, dormitorio principal y baño completo en la planta principal, medio baño en el piso superior y un garaje adjunto con abridor automático. Impuesto sobre bienes inmuebles aproximadamente US$1.466 al año. Se pide US$209.000 (aproximadamente €195.254), aproximadamente €904/m².
+
+https://realhunt.co/es/deal/us-la-porte-house-195k-doqc
+
+### Casa espaciosa con cocina de chef, gran sala familiar y generador de energía para toda la casa en parcela esquinera doble en Marshall
+
+196.095 € · Marshall, Texas · 261 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa de 1950 en 2200 Grace Street en Marshall, Texas, en una parcela esquinera doble de 0,8 acres dos manzanas al sur de Pinecrest Drive. Tres dormitorios en planta dividida, dos baños, cocina de chef con encimeras de superficie sólida, isla, máquina de hielo y ventana sobre el patio, sala familiar expansiva con almacenamiento integrado y chimenea, largo porche delantero cubierto, generador cableado en toda la casa y gran patio para jugar o para un huerto; impuestos bajos. Impuesto sobre la propiedad aproximadamente 947 dólares estadounidenses anuales. Precio solicitado 209.900 dólares estadounidenses (aproximadamente 196.095 euros), aproximadamente 751 euros/m².
+
+https://realhunt.co/es/deal/us-marshall-house-196k-dfpu
+
+### Casa de cuatro dormitorios con elementos incorporados, una terraza grande, una cocina de nivel inferior adicional y garaje doble cerca de MS
+
+196.188 € · Moorhead, Minnesota · 213 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa de 1954 en 415 10th Street S en South Moorhead, Minnesota, a pasos de la Universidad Estatal de Minnesota Moorhead y cerca de Concordia College, parques y tiendas. Cuatro dormitorios, dos baños, más de 2.200 sq ft, elementos incorporados en todo, un nivel inferior con una cocina adicional y área de estar separada para invitados o varias generaciones, una gran terraza de madera, un gran patio trasero, un garaje doble separado, un cobertizo de almacenamiento y estacionamiento fuera de la calle. Impuesto de propiedad aproximadamente US$3.190 al año. Precio solicitado US$210.000 (aproximadamente €196.188), aproximadamente €921/m².
+
+https://realhunt.co/es/deal/us-moorhead-house-196k-krqs
+
+### Rancho grande de cuatro dormitorios con estufa de leña y garaje grande en aproximadamente dos acres dentro de Pittsburg, Kansas
+
+196.188 € · Pittsburg, Kansas · 274 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rancho grande en 2710 N Michigan Street en aproximadamente dos acres dentro de los límites de la ciudad de Pittsburg, Kansas. Cuatro dormitorios, tres baños, aproximadamente 2.950 pies cuadrados, zona de estar larga con estufa de leña sobre hearth de ladrillo, muchos armarios de cocina, garaje grande para coches, almacenamiento u hobbies y cobertizo de almacenamiento con área de hormigón vallada; listo para toques decorativos propios. Precio solicitado 210.000 dólares estadounidenses (aproximadamente 196.188 euros), aproximadamente 716 euros/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-196k-av76
+
+### Casa de ladrillo luminosa y aireada lista para mudarse con puerta delantera doble, sala flexible y jardín grande cerca de Cross Lake
+
+200.859 € · Shreveport, Louisiana · 208 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de ladrillo luminosa, aireada y lista para mudarse de 1993 en 2503 Parham Drive en Shreveport, Louisiana, a pocos minutos de Cross Lake, en 0,39 acres. Tres dormitorios, dos baños, puerta delantera de madera doble, disposición brillante y acogedora, gran sala para comedor formal, juego u oficina, sistema HVAC de cinco años y calentador de agua de dos años y jardín grande. Precio solicitado US$215.000 (aproximadamente €200.859), aproximadamente €966/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-201k-yoai
+
+### Rancho de ladrillo de mediados de siglo con pisos de corcho, un patio y un tejado nuevo frente al Country Club en Chickasha
+
+204.596 € · Chickasha, Oklahoma · 217 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de mediados de siglo bien mantenida de 1957 en 1628 W Carolina Avenue en Chickasha, Oklahoma, directamente enfrente del Country Club, con solo tres propietarios. Cuatro dormitorios, tres baños, puertas de madera originales, pisos de corcho, almacenamiento generoso, mucha luz natural, un comedor con grandes puertas correderas de cristal al patio de la terraza, un tejado completamente nuevo, un calentador de agua nuevo, estacionamiento cubierto, áreas exteriores cercadas y más de media hectárea con árboles de sombra maduros. Pidiendo US$219.000 (aproximadamente €204.596), aproximadamente €943/m².
+
+https://realhunt.co/es/deal/us-chickasha-house-205k-6r2p
+
+### Casa de piso y medio con suite en cada planta, chimenea de ladrillo, tejado y HVAC de 2025 y garaje doble en Madisonville
+
+205.437 € · Madisonville, Kentucky · 220 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa en 155 Woodlawn Court en la codiciada área de Woodlawn en Madisonville, Kentucky, en un tercio de acre nivelado en una carretera tranquila. Cuatro dormitorios, tres baños, 2.370 pies cuadrados, suite principal en cada planta, sala adicional, sala de estar abovedada con chimenea de ladrillo de altura completa, tejado nuevo, calentador de agua y sistema HVAC en 2025, porche de 150 pies cuadrados y garaje de dos plazas adosado de 625 pies cuadrados. Precio solicitado US$219.900 (aproximadamente €205.437), aproximadamente €934/m².
+
+https://realhunt.co/es/deal/us-madisonville-house-205k-dxzv
+
+### Victoriana de 1904 con carpintería original, sala familiar con vigas, porche cerrado y dormitorio con balcón en Massena
+
+210.202 € · Massena, New York · 245 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa única de 1904 en 11 Cherry Street en Massena, Nueva York. Carpintería y paneles originales, una escalera elegante con arcón de mantas empotrado en el rellano, puertas delanteras con vidrio biselado, una cocina grande tipo comedor con isla y lavandería, una sala trasera de tamaño grande con vigas abiertas, proyector y sistema de sonido, un comedor formal, un salón delantero, un baño en planta principal con tina de hidromasaje y ducha, cuatro dormitorios en el piso superior incluyendo uno con balcón privado y una escalera de caracol a un área de artesanías tipo loft, un baño superior recientemente remodelado, un ático transitable, un porche delantero cerrado, ventanas más recientes, un cobertizo de almacenamiento y un garaje adosado. Impuesto sobre la propiedad aproximadamente US$7,
+
+https://realhunt.co/es/deal/us-massena-house-210k-8uiu
+
+### Casa bien cuidada con cocina revestida de madera actualizada, una hectárea arbolada y acceso al río Rainy en International Falls
+
+210.202 € · International Falls, Minnesota · 214 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa bien mantenida de 1974 en 102 Shorewood Drive en uno de los barrios más deseables de International Falls, Minnesota, con acceso a la costa del río Rainy. Cuatro dormitorios, dos baños (uno en cada piso), cocina actualizada con isla y electrodomésticos de acero inoxidable que desemboca en una sala de estar revestida de madera, pisos de madera dura, grandes ventanas, lote arbolado de casi una hectárea y garaje independiente de 24 por 26 pies. Impuesto de propiedad aproximadamente US$3.489 al año. Pidiendo US$225.000 (aproximadamente €210.202), aproximadamente €982/m².
+
+https://realhunt.co/es/deal/us-international-falls-house-210k-7zcn
+
+### Casa rambler bien cuidada con pisos de madera dura, terraza y garaje doble cerca de Gooseberry Park en Moorhead
+
+211.977 € · Moorhead, Minnesota · 192 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rambler bien cuidada de 1953 en 1820 5th Street S en Moorhead, Minnesota, cerca de Gooseberry Park, tiendas, escuelas y los tres colegios locales, con senderos a Fargo y el río Red cercanos. Tres dormitorios, dos baños, hermosos pisos de madera dura, mucha luz natural, diseño funcional, terraza trasera, patio trasero espacioso y garaje independiente de dos plazas. Impuesto de propiedad aproximadamente US$2.617 al año. Pidiendo US$226.900 (aproximadamente €211.977), aproximadamente €1.104/m².
+
+https://realhunt.co/es/deal/us-moorhead-house-212k-fa2z
+
+### Casa grande de cuatro dormitorios con cocina moderna y pisos de madera en Corning
+
+213.939 € · Corning, New York · 313 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa grande de dos plantas de 1900 en 351 E 2nd Street en Corning, Nueva York, con aproximadamente 3.350 pies cuadrados. Cuatro dormitorios, dos baños, una cocina moderna con armarios de madera oscura y electrodomésticos de acero inoxidable, pisos tipo madera en las salas de estar y comedor, varias áreas de convivencia, entrada cubierta y patio lateral. Impuesto sobre la propiedad aproximadamente US$5.469 anuales. Precio solicitado US$229.000 (aproximadamente €213.939), aproximadamente €684/m².
+
+https://realhunt.co/es/deal/us-corning-house-214k-udsj
+
+### Casa de rancho con terraza frontal, salas de estar luminosas, sótano acabado grande y jardín grande cerca del lago Michigan, Michigan City
+
+219.451 € · Michigan City, Indiana · 211 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de rancho de 1960 en 424 S Dickson Street en Michigan City, Indiana, cerca del lago Michigan. Cuatro dormitorios (uno en el sótano), dos baños, terraza frontal, una sala de estar luminosa con ventanal, un sótano expansivo con una generosa sala de juegos, un patio trasero espacioso para jardinería y entretenimiento y cobertizos de jardín. Impuesto sobre bienes inmuebles aproximadamente US$1.057 al año. Se pide US$234.900 (aproximadamente €219.451), aproximadamente €1.040/m².
+
+https://realhunt.co/es/deal/us-michigan-city-house-219k-wiue
+
+### Casa de ladrillo de 2014 con tejado nuevo, suite principal con techo de bandeja, cocina de granito y garaje doble cerca del centro de Laurel
+
+219.451 € · Laurel, Mississippi · 242 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de ladrillo de 2014 en 2005 Wansley en Laurel, Mississippi, a minutos del centro histórico, Laurel Mercantile Co. y el museo de arte Lauren Rogers. Tres dormitorios, dos baños, tejado completamente nuevo de 2024 con garantía, suite principal sobredimensionada con techos de bandeja, cocina con encimeras de granito, espacios de estar amplios con suelos tipo madera, escalera a una sala de balcón en el piso superior y garaje para dos coches. Impuesto de propiedad aproximadamente US$3.938 al año. Pidiendo US$234.900 (aproximadamente €219.451), aproximadamente €907/m².
+
+https://realhunt.co/es/deal/us-laurel-house-219k-wazx
+
+### Gran casa cuadrada de cinco dormitorios con porche envolvente y suelos y puertas originales en Beaumont histórico
+
+219.544 € · Beaumont, Texas · 290 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa de dos pisos en 2199 Orange Avenue en el distrito histórico de Beaumont, Texas, en un jardín grande de esquina con una palmera y robles antiguos. Cinco dormitorios, dos baños, aproximadamente 3.100 pies cuadrados, suelos y puertas originales, un porche envolvente amplio, una escalera pintada de rojo y espacio de vida generoso con carácter histórico. Se pide US$235.000 (aproximadamente €219.544), aproximadamente €757/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-220k-to1s
+
+### Casa de piedra con guarida de madera nudosa, chimenea, cocina actualizada y piscina subterránea en una parcela de esquina en Claremore
+
+219.544 € · Claremore, Oklahoma · 221 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de piedra bien mantenida de 1954 en 1217 N Oklahoma Avenue en una parcela de esquina espaciosa en Claremore, Oklahoma. Cuatro dormitorios, dos baños y medio, una guarida de madera nudosa con techo de madera y chimenea, una cocina actualizada con armarios de madera y electrodomésticos de acero inoxidable incluidos, espacios de estar generosos con suelos tipo madera, numerosas mejoras recientes, un patio trasero espacioso y una piscina subterránea. Impuesto sobre la propiedad aproximadamente 1.174 dólares estadounidenses al año. Pidiendo 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 993 euros/m².
+
+https://realhunt.co/es/deal/us-claremore-house-220k-mhzf
+
+### Cape bien cuidado con tejado de metal, cocina de isla grande, terraza de composite nueva y garaje para dos coches en Caribou
+
+219.544 € · Caribou, Maine · 209 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa cape muy bien mantenida de 1956 en 19 Elizabeth Avenue en media acre en un barrio tranquilo de Caribou, Maine. Tres a cuatro dormitorios, dos baños y medio, vida en un piso si es necesario, cocina grande actualizada con isla, habitaciones amplias y luminosas, mucho almacenaje, sótano parcialmente acabado, tejado de metal más nuevo, terraza de composite nueva, bomba de calor, ventiladores de techo y garaje para dos coches; lista para mudarse. Impuesto de propiedad aproximadamente US$2.658 al año. Precio de salida US$235.000 (aproximadamente €219.544), aproximadamente €1.050/m².
+
+https://realhunt.co/es/deal/us-caribou-house-220k-kbby
+
+### Casa de ladrillo de cinco dormitorios recién pintada con techo nuevo, patio privado y taller en West Memphis
+
+224.122 € · West Memphis, Arkansas · 268 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1967 en 1020 Rich Road en el corazón de West Memphis, Arkansas, rodeada de árboles. Cinco dormitorios, tres baños y medio, 2.889 pies cuadrados, todas las habitaciones recién pintadas, techo nuevo, lavavajillas nuevo y horno doble, un largo porche techado, un patio trasero privado vallado y un taller en la parte trasera; lista para mudarse para una familia grande. Impuesto sobre la propiedad de aproximadamente 1.528 dólares estadounidenses al año. Precio solicitado 239.900 dólares estadounidenses (aproximadamente 224.122 euros), aproximadamente 836 euros/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-224k-5tzh
+
+### Rancho de ladrillo actualizado con solarium, taller, estacionamiento para autocaravana y arroyo a lo largo de la parte trasera en medio acre
+
+224.215 € · Arkadelphia, Arkansas · 215 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bellamente actualizada de 1973 en 1350 Lee Street en aproximadamente medio acre en Arkadelphia, Arkansas, minutos de Henderson State University, Ouachita Baptist University, tiendas e instalaciones médicas. Tres dormitorios, dos baños, aproximadamente 2.310 pies cuadrados, pintura interior fresca, suelos de azulejo elegante, plano de distribución espacioso, solarium con vistas al tranquilo patio trasero, taller independiente, estacionamiento dedicado para autocaravana y un pequeño arroyo a lo largo de la parte trasera de la propiedad. Impuesto sobre la propiedad aproximadamente US$1.852 al año. Precio solicitado US$240.000 (aproximadamente €224.215), aproximadamente €1.043/m².
+
+https://realhunt.co/es/deal/us-arkadelphia-house-224k-vzse
+
+### Casa Cape Cod en una parcela esquinera de 1,2 acres ajardinada con cocina tipo isla, terraza y garaje doble en Alpena
+
+224.215 € · Alpena, Michigan · 234 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de 1937 en 1460 Long Rapids Road en una parcela esquinera de 1,2 acres bellamente ajardinada en uno de los barrios más demandados de Alpena, Míchigan, a unos minutos del pueblo. Tres dormitorios en el piso superior con armario grande, dos baños completos, una planta principal abierta y luminosa, una espaciosa cocina con isla central y ventana saliente, un comedor con vistas al patio, un salón, lavandería en la planta principal, un sótano parcialmente acabado, un porche delantero cubierto, una terraza trasera, un garaje adosado de dos plazas y dos dependencias. Precio solicitado 240.000 dólares estadounidenses (aproximadamente 224.215 euros), aproximadamente 958 euros/m².
+
+https://realhunt.co/es/deal/us-alpena-house-224k-uvef
 
 ### Casa tipo rancho de 3 dormitorios con solárium y piscina enterrada en Medway, Maine
 
@@ -1834,6 +2818,14 @@ Esta casa tipo rancho cuenta con cocina con zona para comer, comedor luminoso y 
 
 https://realhunt.co/es/deal/us-medway-ranch-sunroom-inground-pool-225k
 
+### Casa de dos pisos con profundo porche cerrado, suite en el piso superior y bonitos jardines en una esquina del Garden District, Alejandría
+
+227.485 € · Alexandria, Louisiana · 249 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1920 en 2004 Albert Street en una parcela esquinera en el corazón del Garden District de Alejandría, Luisiana, rodeada de jardines bien cuidados. Cuatro dormitorios, tres baños y medio, tres dormitorios y dos baños y medio en la planta baja, una suite privada en el piso superior con baño completo y espacio flexible para huéspedes, oficina o sala multimedia, una puerta frontal turquesa, un profundo porche cerrado, un paseo de ladrillo, un porche techado y un cobertizo de jardín de 11 por 10 pies. Precio solicitado 243.500 dólares estadounidenses (aproximadamente 227.485 euros), aproximadamente 914 euros/m².
+
+https://realhunt.co/es/deal/us-alexandria-house-227k-eicg
+
 ### Casa de tres dormitorios lista para entrar a vivir a corta distancia del centro de Bedford, Virginia
 
 227.700 € · Bedford, Virginia · 109 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-20
@@ -1841,6 +2833,54 @@ https://realhunt.co/es/deal/us-medway-ranch-sunroom-inground-pool-225k
 Pidiendo US$249.996 (alrededor de €227.700) por una casa de 1960 de aproximadamente 109 m² recientemente renovada en Bedford, un pequeño pueblo en las estribaciones de Blue Ridge de Virginia, a corta distancia de las tiendas y restaurantes del centro. Tiene tres dormitorios, dos baños completos, suelos de madera y una cocina blanca radiante con electrodomésticos de acero inoxidable. Los principales elementos costosos son recientes: el tejado fue reemplazado en 2020, el sistema de calefacción y refrigeración tiene cuatro años y el frigorífico uno. Afuera hay un césped, un patio cubierto y una segunda zona de estar bajo un toldo de metal, más un cobertizo de almacenamiento. Impuesto sobre la propiedad anual US$1.025, sin cuota de comunidad.
 
 https://realhunt.co/es/deal/us-bedford-va-move-in-ready-house-walk-to-downtown-250k
+
+### Casa de estilo victoriano de alrededor de 1900 con una torre esquinera, una ventana de saliente y un porche cubierto en Houlton
+
+228.886 € · Houlton, Maine · 269 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una encantadora casa de Nueva Inglaterra de alrededor de 1900 con toques victorianos en 34 Pleasant Street en una parcela de 0,37 acres en Houlton, Maine. Cuatro dormitorios incluyendo uno en la planta baja, dos baños completos, un comedor formal, una sala de estar con una ventana de saliente, una cocina amplia con estufa, molduras decorativas, una torre esquinera distintiva, un porche delantero cubierto, instalaciones eléctricas y de fontanería actualizadas y un ático en el tercer piso con espacio para expandirse. Impuesto sobre la propiedad aproximadamente US$3,430 anuales. Pidiendo US$245,000 (aproximadamente €228,886), aproximadamente €851/m².
+
+https://realhunt.co/es/deal/us-houlton-house-229k-uhkk
+
+### Casa actualizada con cocina de granito 2024, terraza nueva y garaje en sótano en la subdivisión Canterberry, Gaffney
+
+233.464 € · Gaffney, South Carolina · 251 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de 1985 en 120 Chaucer Drive en un lote de 0,37 acres en la subdivisión Canterberry de Gaffney, Carolina del Sur, limpiada interior y exteriormente y lista para entrar a vivir. Tres dormitorios, tres baños completos, aproximadamente 1.712 pies cuadrados de espacio de vida principal más un sótano de 992 pies cuadrados con garaje e instalación de conductos lista, una cocina completamente remodelada en 2024 con armarios nuevos y encimeras de granito, HVAC reemplazado en 2023, calentador de agua nuevo en 2024, pintura fresca, moqueta de dormitorio nueva, suelos tipo madera, una terraza trasera nueva de 12 por 12 pies, puerta delantera nueva, persianas, iluminación, ventiladores, puertas interiores nuevas y canaletas. Impuesto sobre la propiedad de aproximadamente 928 USD al año. Preci
+
+https://realhunt.co/es/deal/us-gaffney-house-233k-9xcf
+
+### Casa de estilo antiguo actualizada con vistas a las montañas de Vermont, cocina de roble, pisos de madera dura y garaje doble en 1,45 acres
+
+233.464 € · Plattsburgh, New York · 226 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de estilo antiguo actualizada con gusto en 3845 New York 22 en 1,45 acres con hermosas vistas de las montañas de Vermont, cerca de Plattsburgh, Nueva York. Tres dormitorios, dos baños, una cocina actualizada con armarios de roble y electrodomésticos más nuevos, pisos de madera dura en la sala de estar, dormitorio principal y habitación adicional, puertas francesas a una terraza, un sistema de calefacción nuevo, una habitación extra grande en el piso superior, un porche delantero cubierto, un lote profundo, un garaje para dos coches separado con un porche cerrado y una inspección previa realizada. Impuesto sobre la propiedad aproximadamente US$4.048 al año. Se pide US$249.900 (aproximadamente €233.464), aproximadamente €1.033/m².
+
+https://realhunt.co/es/deal/us-plattsburgh-house-233k-6ip5
+
+### Granja de 1918 con graneros, estanques, un arroyo y un garaje doble en 20 acres cerca de Route 66 al este de Vinita
+
+233.558 € · Vinita, Oklahoma · 254 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una granja antigua con una casa de granja de 1918 en 0002 E 280 Road al este de Vinita, Oklahoma, a una milla de Route 66 y a minutos del Grand Lake e I-44, en aproximadamente 20 acres con estanques y un arroyo. Seis dormitorios (dos del despacho podrían convertirse en salas de pasatiempos o escolares), dos baños completos, un despacho con entrada separada, un patio, una rampa a la puerta trasera, patio trasero vallado, dos graneros grandes, un granero de almacenamiento o lechería, silos de grano y un garaje independiente para dos coches; se pueden comprar 40 acres más por separado. Impuesto sobre la propiedad aproximadamente US$750 anuales. Se pide US$250.000 (aproximadamente €233.558), aproximadamente €920/m².
+
+https://realhunt.co/es/deal/us-vinita-house-234k-csec
+
+### Casa de ladrillo tipo rancho renovada con encimeras de cuarzo, suelos nuevos y patio grande con valla de privacidad en una calle sin salida
+
+238.135 € · Lake Charles, Louisiana · 230 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho hermosamente renovada de 1966 en 4511 Young Lane, escondida en una calle tranquila sin salida en el sur de Lake Charles, Louisiana, en 0,4 acres. Tres dormitorios, dos baños y medio, suelos nuevos de vinilo en todo, encimeras de cuarzo, electrodomésticos de acero inoxidable, distribución espaciosa y luminosa, un cobertizo de dos plazas y un gran patio trasero con valla de privacidad; listo para mudarse. Precio solicitado US$254.900 (aproximadamente €238.135), aproximadamente €1.035/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-238k-enzu
+
+### Casa de 1922 reformada con suite en planta baja, estanterías empotradas, terraza nueva y patio vallado en el centro de Hastings
+
+238.229 € · Hastings, Nebraska · 256 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa bien mantenida de 1922 en 1230 N Kansas Avenue en el centro de Hastings, Nebraska, con muchas reformas nuevas. Tres dormitorios, dos baños, dormitorio principal en planta baja con baño propio, salón familiar con estanterías empotradas, salón con suelos de madera, cocina-comedor, conexiones de lavadora en planta baja y sótano, porche cubierto delantero, una hermosa terraza nueva, patio trasero completamente vallado, garaje independiente para un coche y sótano sin terminar. Precio solicitado US$255.000 (aproximadamente €238.229), aproximadamente €931/m².
+
+https://realhunt.co/es/deal/us-hastings-house-238k-f4gm
 
 ### Condo esquinero luminoso de 2 dormitorios con patio privado y aparcamiento, Old Irving Park, Chicago
 
@@ -1865,6 +2905,30 @@ https://realhunt.co/es/deal/us-plantation-791-214-280k
 Una casa adosada de 3 dormitorios, 2 baños con vistas panorámicas al lago, recién pintada y lista para mudarse, con aire acondicionado central, lavadora y secadora en la unidad, chimenea y patio trasero privado sobre el agua. Dos dormitorios están abajo y uno arriba. Dos plazas de aparcamiento asignadas y cuota de comunidad baja. Se pide US$285.000.
 
 https://realhunt.co/es/deal/us-miramar-3625-23x-285k
+
+### Casa de entrada dividida cuidadosamente mantenida con cocina comedor y garaje de tamaño grande en tres lotes de esquina en Clearfield
+
+289.611 € · Clearfield, Pennsylvania · 350 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa de entrada dividida excepcionalmente bien mantenida de 1973 en 602 Arnold Avenue en un barrio establecido de Clearfield, Pensilvania, en tres lotes de esquina que totalizan 0,43 acres. Tres dormitorios, dos baños completos y un baño y medio, aproximadamente 2.500 pies cuadrados de espacio terminado, una escalera de madera, una sala de estar espaciosa y luminosa, una cocina comedor con muchos armarios, madera noble en el área de comedor y un garaje adjunto para dos coches de tamaño grande. Impuesto sobre la propiedad aproximadamente US$2.465 al año. Precio solicitado US$310.000 (aproximadamente €289.611), aproximadamente €827/m².
+
+https://realhunt.co/es/deal/us-clearfield-house-290k-h35m
+
+### Casa de seis dormitorios recién renovada con sala de sol y múltiples espacios de estar en un callejón sin salida tranquilo en Dothan
+
+308.203 € · Dothan, Alabama · 420 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa espaciosa recién renovada de 1975 en 610 Collingswood Drive en un callejón sin salida tranquilo en Dothan, Alabama. Seis dormitorios, cuatro baños y medio, aproximadamente 4.500 pies cuadrados, un techo más nuevo, HVAC, cocina, suelos y electrodomésticos, dos dormitorios, varios espacios de estar, un comedor formal y una sala de sol iluminada por tragaluz con un baño completo en el nivel principal, y cuatro dormitorios y dos baños completos arriba. Precio solicitado de 329.900 USD (aproximadamente 308.203 euros), aproximadamente 734 euros/m².
+
+https://realhunt.co/es/deal/us-dothan-house-308k-p2yp
+
+### Rancho bien mantenido con sala de sol y frente al río Thunder Bay, granero de postes y 1,3 acres cerca de Alpena
+
+316.704 € · Alpena, Michigan · 247 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-22
+
+Una casa rancho bien mantenida de 1970 en 7038 Long Rapids Road cerca de Alpena, Michigan, con frente tranquilo al río Thunder Bay y 1,3 acres de césped y jardines. Tres dormitorios, un baño y medio, cocina actualizada con armarios de madera, salpicadero de piedra y estufa de gas, amplia sala de sol con vistas al patio trasero, granero de postes y cobertizo de almacenamiento; listo para entrar. Se pide US$339.000 (aproximadamente €316.704), aproximadamente €1.282/m².
+
+https://realhunt.co/es/deal/us-alpena-house-317k-ffp7
 
 ### Casa en esquina actualizada con ventanas de impacto en Greenbriar at Boca Chase (comunidad 55+)
 
@@ -1985,6 +3049,22 @@ https://realhunt.co/es/deal/us-paris-house-93k-2ciy
 Una casa de 1890 en 334 Denison Parkway E en el centro de Corning, Nueva York. Cuatro dormitorios y dos baños, una cocina de buen tamaño, lavandería en la primera planta y un baño completo en la planta baja, con otro baño arriba; la mayoría de las ventanas han sido reemplazadas. Aparcamiento fuera de la calle y dos garajes. Impuesto sobre la propiedad aproximadamente US$3.575 al año. Precio solicitado US$99.999 (aproximadamente €93.422), aproximadamente €584/m².
 
 https://realhunt.co/es/deal/us-corning-house-93k-avpk
+
+### Casa con carácter con porche cubierto, gran terraza y garaje para tres coches en Richmond, Indiana
+
+99.963 € · Richmond, Indiana · 138 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de alrededor de 1900 en 228 Randolph Street en Richmond, Indiana, con tres o cuatro dormitorios y dos baños completos. En la planta principal una cocina espaciosa con los electrodomésticos abiertos al comedor, una sala de estar, una sala flexible, un dormitorio, un baño completo y lavadero; arriba dos dormitorios grandes y un segundo baño completo. Revestimiento de vinilo, calentador de agua más nuevo, porche frontal cubierto, patio trasero vallado con privacidad con una gran terraza de madera, un cobertizo y un garaje independiente para tres coches (el vendedor paga una puerta de garaje nueva al cierre). Precio de salida US$107,000 (aproximadamente €99,963), aproximadamente €724/m².
+
+https://realhunt.co/es/deal/us-richmond-house-100k-yatp
+
+### Casa luminosa lista para mudarse con armarios de cocina actualizados y patio cubierto en patio cercado en Leesville
+
+100.430 € · Leesville, Louisiana · 136 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa luminosa y lista para mudarse en 1402 Aaron Avenue en Leesville, Louisiana. Tres dormitorios de buen tamaño, un baño, interior actualizado, cocina con armarios actualizados, distribución sensata y patio trasero espacioso y completamente cercado con patio cubierto. Precio de salida US$107.500 (aproximadamente €100.430), aproximadamente €738/m².
+
+https://realhunt.co/es/deal/us-leesville-house-100k-zqyo
 
 ### Casa de tres dormitorios reformada y lista para entrar a vivir con cocina nueva en DuBois, Pensilvania
 
@@ -2234,6 +3314,398 @@ Una casa espaciosa en 1029 W First Street en Oil City, Pensilvania. Cuatro dormi
 
 https://realhunt.co/es/deal/us-oil-city-house-131k-luyr
 
+### Casa acogedora con dos salas de estar, piso de cocina nuevo y garaje al final de una calle sin salida en Norwich
+
+135.463 € · Norwich, New York · 158 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa acogedora de 1910 en 36 Maydole Street, al final de una calle sin salida en Norwich, Nueva York, aproximadamente cuatro millas del hospital. Dos salas de estar, lavandería en la planta baja, dos baños completos, tres dormitorios grandes (uno con techo abovedado, uno con un desván al que se accede por escalera), una cocina con piso nuevo de septiembre de 2026, un garaje separado de 16 por 20 pies con una habitación trasera parcialmente terminada y un patio parcialmente vallado con un área de juegos. Impuesto sobre la propiedad aproximadamente US$3.607 al año. Se pide US$145.000 (aproximadamente €135.463), aproximadamente €857/m².
+
+https://realhunt.co/es/deal/us-norwich-house-135k-wokz
+
+### Gran rancho elevado con cuatro dormitorios, cocina nueva, tejado nuevo y cocina en la planta inferior en Binghamton
+
+135.463 € · Binghamton, New York · 171 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una gran casa rancho elevada de 1959 en 12 Bond Street en Binghamton, Nueva York. Cuatro dormitorios con espacio para un quinto, tres baños, tejado nuevo, algunas ventanas nuevas, canaletas nuevas, cocina nueva con armarios nuevos, encimeras, suelo, fregadero y electrodomésticos nuevos, puertas de dormitorio nuevas, y un nivel inferior con dos salas adicionales, baño completo y segunda cocina y zona de comedor; terraza en la parte trasera. Impuesto sobre la propiedad aproximadamente US$4.654 al año. Precio solicitado US$145.000 (aproximadamente €135.463), aproximadamente €792/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-135k-4ddy
+
+### Casa de ladrillo actualizada con dos dormitorios en suite, cochera y patio vallado cerca de un sendero en Pittsburg
+
+140.041 € · Pittsburg, Kansas · 170 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo actualizada de 1969 en 419 W 5th Street en Pittsburg, Kansas, cerca de la escuela primaria, un sendero y la circunvalación. Tres dormitorios (dos con su propio baño), dos baños y medio, una amplia sala de estar, un comedor separado, suelos LVP en todo, una cochera adjunta cubierta, un patio trasero vallado y estacionamiento adicional en la parte trasera. Precio de salida 149.900 USD (aproximadamente 140.041 euros), aproximadamente 824 euros/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-140k-4p1y
+
+### Colonial actualizado de cuatro dormitorios con cocina moderna cerca del Seneca Lake en Geneva
+
+140.041 € · Geneva, New York · 168 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa colonial actualizada de 1910 en 199 William Street en la parte de Hildreth Hill de Geneva, New York, a unos minutos de las universidades, el Seneca Lake y los restaurantes y cervecerías de Finger Lakes. Cuatro dormitorios espaciosos, un baño completo en cada planta, cocina moderna abierta con electrodomésticos de acero inoxidable más recientes y encimeras de bloque de carnicero, comedor con estantes empotrados, patio privado y camino de entrada compartido con aparcamiento para hasta cuatro coches. Impuesto sobre la propiedad aproximadamente US$5.247 anuales. Se pide US$149.900 (aproximadamente €140.041), aproximadamente €834/m².
+
+https://realhunt.co/es/deal/us-geneva-house-140k-yv9b
+
+### Casa de cuatro dormitorios con balcón de dormitorio, porches cubiertos y sótano completo seco en Ogdensburg
+
+144.806 € · Ogdensburg, New York · 173 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de alrededor de 1900 en 726 Jay Street en Ogdensburg, Nueva York, cerca de parques, escuelas y tiendas. Un dormitorio y un baño completo en la planta baja, una sala doble, un comedor con parqué decorativo y una cocina con electrodomésticos actualizados; tres dormitorios espaciosos y un baño grande nuevo arriba, el dormitorio principal con su propio balcón lateral. Un sótano completo, muy seco con ventanas, puertas aisladas nuevas, porches cubiertos en el frente y lateral, un patio y un garaje separado. Impuesto sobre la propiedad de aproximadamente US$4.186 al año. Pidiendo US$155.000 (aproximadamente €144.806), aproximadamente €837/m².
+
+https://realhunt.co/es/deal/us-ogdensburg-house-145k-1xvx
+
+### Casa Cape Cod de cuatro dormitorios bellamente renovada con patio vallado y garaje cerca de la Universidad de Binghamton
+
+148.543 € · Binghamton, New York · 166 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa Cape Cod bellamente renovada de 1950 en 9 Bradley Street en una parte residencial de Binghamton, Nueva York, cerca de la Universidad de Binghamton, los hospitales y el centro. Cuatro dormitorios, dos baños y medio, muchas renovaciones recientes, terraza trasera, patio trasero vallado y garaje independiente. Impuesto sobre la propiedad aproximadamente US$3.226 al año. Precio solicitado US$159.000 (aproximadamente 148.543 euros), aproximadamente 895 euros/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-149k-7qle
+
+### Bungalow listo para mudarse con suelos de madera, terraza trasera y patio vallado en Richmond, Indiana
+
+148.543 € · Richmond, Indiana · 185 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Un bungalow encantador y listo para mudarse desde 1936 en 112 SW 15th Street en Richmond, Indiana. Suelos de madera en toda la casa, sala de estar y comedor abiertos, dos dormitorios y un baño completo en la planta principal, cocina con buenos armarios y todos los electrodomésticos que se abre a una terraza trasera, uno o dos dormitorios más y un baño completo arriba, sótano recién pintado, porche delantero cubierto, patio trasero vallado y garaje independiente. Impuesto sobre la propiedad aproximadamente US$333 al año. Pidiendo US$159,000 (aproximadamente €148,543), aproximadamente €803/m².
+
+https://realhunt.co/es/deal/us-richmond-house-149k-lhjp
+
+### Casa de tres dormitorios bien mantenida con dos áreas de estar, tejado más nuevo y garaje para dos coches en Beaumont
+
+149.383 € · Beaumont, Texas · 173 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa bien mantenida de 1978 en 4404 Diamond Street en Beaumont, Texas. Tres dormitorios, dos baños, comedor formal, área de estar y segundo espacio de estar, zona de desayuno y sala de lavandería; tejado y sistema de aire acondicionado reemplazados hace dos o tres años, patio generoso, aparcamiento cubierto y garaje para dos coches con almacenaje adicional. Impuesto de propiedad aproximadamente US$3.743 al año. Pidiendo US$159.900 (aproximadamente €149.383), aproximadamente €863/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-149k-qxvw
+
+### Casa de ladrillo con suelos de madera original, techo de un año y porche de tela metálica nuevo en Dothan
+
+149.477 € · Dothan, Alabama · 179 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo desde 1960 en 511 Highland en un barrio tranquilo y bien cuidado de Dothan, Alabama. Cuatro dormitorios, dos baños completos, suelos de madera original en toda la casa, techo y sistema de calefacción y aire acondicionado de hace solo un año, porche de tela metálica nueva, rampa de madera nueva y marquesina. Pidiendo US$160,000 (aproximadamente €149,477), aproximadamente €835/m².
+
+https://realhunt.co/es/deal/us-dothan-house-149k-2odm
+
+### Casa de cuatro dormitorios renovada recientemente con calentador más nuevo y ventanas de reemplazo cerca de la Universidad Millikin
+
+149.944 € · Decatur, Illinois · 190 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1960 en 1320 W Forest Avenue en Decatur, Illinois, cerca de la Universidad Millikin, recientemente renovada interior y exteriormente. Cuatro dormitorios, dos baños, pisos nuevos, calentador y calentador de agua más nuevos, ventanas de reemplazo y electrodomésticos nuevos para instalar. Impuesto sobre la propiedad de aproximadamente US$1.308 al año. Pidiendo US$160.500 (aproximadamente €149.944), aproximadamente €789/m².
+
+https://realhunt.co/es/deal/us-decatur-house-150k-azxz
+
+### Casa llena de luz con porche cerrado, desván accesible y patio vallado en Binghamton
+
+153.214 € · Binghamton, New York · 182 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa espaciosa de 1940 en 120 Mason Avenue en Binghamton, Nueva York. Tres dormitorios, un baño, una sala de estar y comedor llenos de luz, un desván accesible para más espacio de vida, un sótano para gimnasio, taller o almacenamiento, un porche delantero cerrado, una terraza trasera y un patio completamente vallado; el tejado, la caldera y el calentador de agua tienen menos de nueve años. Impuesto sobre la propiedad aproximadamente US$2.533 al año. Se pide US$164.000 (aproximadamente €153.214), aproximadamente €842/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-153k-csyk
+
+### Casa de tres dormitorios con suelos de madera, estufa de leña, garaje para dos coches e invernadero en tres lotes en DuBois
+
+154.055 € · DuBois, Pennsylvania · 193 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de dos plantas de 1930 en 36 McLane Avenue en DuBois, Pennsylvania, en tres lotes que suman aproximadamente 0,74 acres. Tres dormitorios, un baño, suelos de madera, lavadero en la planta baja, vestíbulos en ambas entradas, estufa eficiente de leña más calefacción baseboard de gas, dos armarios empotrados en la planta superior, patio trasero, camino de entrada grande, garaje independiente para dos coches con panel de 220 voltios e invernadero. Impuesto sobre la propiedad aproximadamente US$428 anuales. Se pide US$164.900 (aproximadamente €154.055), aproximadamente €798/m².
+
+https://realhunt.co/es/deal/us-dubois-house-154k-rxt0
+
+### Casa de cuatro dormitorios espaciosa con sala de sol, suite principal con techo catedral y aire central nuevo en Decatur
+
+154.055 € · Decatur, Illinois · 218 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa espaciosa de 1962 en 4 Sandcreek Place en Decatur, Illinois. Cuatro dormitorios incluyendo una suite principal encima de la sala de sol con techo catedral, baño propio y armario de paso, tres baños, salas de estar y de familia separadas, cocina grande, comedor formal, gran sala de sol añadida, suelos de madera contrachapada original en el piso superior, ventanas de reemplazo y aire central nuevo en 2022; garaje adjunto. Impuesto de propiedad aproximadamente US$4.456 al año. Pidiendo US$164.900 (aproximadamente €154.055), aproximadamente €707/m².
+
+https://realhunt.co/es/deal/us-decatur-house-154k-u2wq
+
+### Casa bellamente actualizada con dos salones, encimeras de granito y suite principal con bañera de inmersión en Lawton
+
+154.148 € · Lawton, Oklahoma · 186 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa bellamente actualizada de 1941 en 1106 NW Maple Avenue en Lawton, Oklahoma, mucho más grande de lo que parece desde la calle. Tres dormitorios grandes, dos baños actualizados, dos salones separados, comedor, suelos nuevos elegantes, ventanas de doble panel, cocina luminosa con encimeras de granito y suite principal recluida con bañera de inmersión y ducha; patio trasero grande con árboles maduros y garaje separado. Impuesto de propiedad aproximadamente US$945 al año. Pidiendo US$165.000 (aproximadamente €154.148), aproximadamente €829/m².
+
+https://realhunt.co/es/deal/us-lawton-house-154k-frwo
+
+### Casa de cinco dormitorios con suelos de madera, tercer piso terminado y porche cubierto en una esquina en Clearfield
+
+154.148 € · Clearfield, Pennsylvania · 214 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1910 en 525 Martin Street en Clearfield, Pensilvania, en una esquina espaciosa. Cinco dormitorios luminosos, tres baños, suelos de madera en toda la casa, un tercer piso completamente terminado, una cocina grande y comedor con pared de ladrillo y un porche cubierto. Impuesto sobre la propiedad aproximadamente US$2.177 al año. Se pide US$165.000 (aproximadamente €154.148), aproximadamente €720/m².
+
+https://realhunt.co/es/deal/us-clearfield-house-154k-ubn1
+
+### Casa de 1935 de cuatro dormitorios con porche cubierto enorme, cochera y edificio auxiliar en lote vallado en Duncan
+
+158.726 € · Duncan, Oklahoma · 201 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1935 en 1106 W Spruce Avenue en Duncan, Oklahoma, a pocas manzanas del parque, las escuelas y las tiendas, en un lote de 0,39 acres. Cuatro dormitorios, dos baños, un porche delantero de hormigón cubierto enorme, una cochera, un patio trasero grande vallado y un edificio auxiliar con puerta de garaje elevable accesible desde el callejón. Está lista para los toques del próximo propietario. Se pide US$169.900 (aproximadamente €158.726), aproximadamente €790/m².
+
+https://realhunt.co/es/deal/us-duncan-house-159k-onsu
+
+### Casa histórica con porche cubierto, carpintería hermosa y grandes ventanas en una esquina en El Dorado
+
+163.490 € · El Dorado, Kansas · 207 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa histórica de 1917 en 327 N Atchison Street en una espaciosa parcela de esquina de casi un tercio de acre en El Dorado, Kansas. Cuatro dormitorios (dos en la planta principal, dos arriba), un baño completo más un segundo inodoro en el sótano, un porche delantero cubierto, espaciosas habitaciones con hermosa carpintería y grandes ventanas, puertas francesas, un comedor formal, una cocina blanca con todos los electrodomésticos incluidos, un sótano sin terminar con lavandería y un garaje para un coche de tamaño extra. Impuesto sobre la propiedad aproximadamente US$3.244 al año. Se pide US$175.000 (aproximadamente €163.490), aproximadamente €790/m².
+
+https://realhunt.co/es/deal/us-el-dorado-house-163k-4sed
+
+### Casa remodelada lista para mudarse de cuatro dormitorios con un tejado de metal nuevo y electrodomésticos nuevos en Mobile
+
+163.490 € · Mobile, Alabama · 204 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa remodelada lista para mudarse en 726 Wilshire Road en Mobile, Alabama, con aproximadamente 2.200 sq ft y actualizaciones modernas en todas partes. Cuatro dormitorios, dos baños, pisos nuevos, una cocina con isla y todos los electrodomésticos nuevos incluyendo lavadora y secadora, un tejado de metal nuevo, una valla de privacidad nueva y un cobertizo. Impuesto sobre la propiedad de aproximadamente US$1.013 por año. Pidiendo US$175.000 (aproximadamente €163.490), aproximadamente €801/m².
+
+https://realhunt.co/es/deal/us-mobile-house-163k-dfdr
+
+### Casa de dos pisos con chimenea, suite principal, dos sistemas HVAC y garaje nuevo de 2024 en Arkansas City
+
+163.490 € · Arkansas City, Kansas · 229 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1921 en 1125 N A Street en Arkansas City, Kansas, cerca de parques y de la escuela intermedia. Cuatro dormitorios, dos baños, un dormitorio y baño principal en la planta principal, lavandería, tres dormitorios más y un baño en el piso superior, una escalera en el vestíbulo de entrada, una sala de estar con chimenea, una cocina con armarios grises y electrodomésticos de acero inoxidable, una soleada sala de comedor, sistemas HVAC separados para cada piso y un garaje independiente construido en 2024. Impuesto sobre la propiedad aproximadamente 3.366 USD anuales. Precio solicitado 175.000 USD (aproximadamente 163.490 €), aproximadamente 714 €/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-163k-xl7a
+
+### Casa Craftsman bien cuidada de 1906 con asientos en las ventanas, estantes empotrados y terraza en un lote esquinero cercado en Sapulpa
+
+166.293 € · Sapulpa, Oklahoma · 179 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa Craftsman bien mantenida de 1906 en 303 N Adams Street en un lote esquinero cercado en Sapulpa, Oklahoma. Tres dormitorios, dos baños completos, un porche frontal cubierto, detalles de madera en toda la casa, un espacio en la planta superior con asientos en las ventanas empotrados y almacenamiento, una sala flexible con estantes empotrados para oficina o sala de lectura, una cocina de buen tamaño, lavandería interior, una zona de estar y comedor que se abre a una terraza de madera, un aparcamiento y un patio parcialmente cercado. Impuesto de propiedad alrededor de US$2.061 al año. Precio de venta US$178.000 (aproximadamente €166.293), alrededor de €929/m².
+
+https://realhunt.co/es/deal/us-sapulpa-house-166k-wge3
+
+### Casa encantadora con parquet restaurado, dormitorio tipo loft, garaje y patio cerrado en Alpena
+
+168.068 € · Alpena, Michigan · 188 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa encantadora de 1949 en 319 Helen Street en Alpena, Michigan. Dos dormitorios y un baño completo en el nivel principal, un dormitorio tipo loft en el piso superior con su propio baño completo, una cocina espaciosa para comer, un área de comedor separado, un armario de lavandería, suelos de parquet bellamente restaurados, un sótano grande para almacenamiento, un garaje independiente y un patio trasero cerrado con terraza. Precio solicitado de 179.900 USD (aproximadamente 168.068 euros), aproximadamente 894 euros/m².
+
+https://realhunt.co/es/deal/us-alpena-house-168k-9m4o
+
+### Casa de 1900 con carácter en aproximadamente una acre con árboles maduros, cobertizos y garaje para dos autos en Clinton
+
+168.161 € · Clinton, Iowa · 221 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1900 en 1355 23rd Avenue en Clinton, Iowa, en aproximadamente una acre de terreno con árboles maduros. Cuatro dormitorios, dos baños, habitaciones generosas con molduras y puertas de estilo original y techos con vigas, ventiladores de techo, sótano completo para almacenamiento y lavandería, edificios y cobertizos y garaje separado para dos autos; listo para que un nuevo propietario agregue sus propias ideas. Impuesto predial aproximadamente US$2.218 anuales. Precio solicitado US$180.000 (aproximadamente €168.161), aproximadamente €761/m².
+
+https://realhunt.co/es/deal/us-clinton-house-168k-byba
+
+### Casa de 1925 con cuatro dormitorios, patio cubierto, piscina elevada y garaje independiente en Elmira
+
+172.833 € · Elmira, New York · 181 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa tradicional de 1925 en 229 Scottwood Avenue en Elmira, Nueva York, en 0.13 acres. Cuatro dormitorios, dos baños, porche delantero, patio trasero cubierto, piscina elevada, patio trasero cercado, cobertizo y garaje independiente. Impuesto sobre la propiedad aproximadamente US$4.136 al año. Precio solicitado US$185.000 (aproximadamente €172.833), aproximadamente €955/m².
+
+https://realhunt.co/es/deal/us-elmira-house-173k-bkfz
+
+### Casa de ladrillo de planta dividida con cinco dormitorios, sala con vigas, suelos de aspecto madera y 0,44 acres en el corazón de Dillon
+
+176.570 € · Dillon, South Carolina · 218 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo de planta dividida de 1961 en 331 E Reaves Avenue en 0,44 acres en el corazón de Dillon, South Carolina, cerca de tiendas, restaurantes, escuelas y centro, con Little Pee Dee State Park cerca para pesca, kayak y senderismo. Cinco dormitorios, tres baños, múltiples áreas de estar, sala de estar con viga de madera, suelos de aspecto madera, cocina abierta con armarios blancos y distribución funcional. Pidiendo US$189,000 (aproximadamente €176,570), aproximadamente €810/m².
+
+https://realhunt.co/es/deal/us-dillon-house-177k-m3cn
+
+### Casa split-level actualizada con techo nuevo y aire acondicionado en 2026 y patio vallado grande en Forest Highlands, Mobile
+
+177.410 € · Mobile, Alabama · 182 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa split-level actualizada de 1959 en 5320 Colonial Oaks Drive N en Forest Highlands, Mobile, Alabama, cerca del parque del vecindario. Cuatro dormitorios, dos baños remodelados, pintura fresca, pisos nuevos y parqué original, encimeras de granito en la cocina, iluminación nueva, sala de estar grande, segunda sala familiar, suite principal de tamaño grande con espacio para área de descanso, sala de recreo terminada, techo nuevo, sistema de calefacción y refrigeración y calentador de agua en 2026 y patio vallado de tamaño grande. Impuesto sobre la propiedad aproximadamente US$1.323 al año. Pidiendo US$189.900 (aproximadamente €177.410), aproximadamente €975/m².
+
+https://realhunt.co/es/deal/us-mobile-house-177k-ptm6
+
+### Casa de 1904 con escalera de madera tallada, ventanas de bahía y chimenea en Erie
+
+177.504 € · Erie, Pennsylvania · 216 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1904 en 604 E 21st Street en Erie, Pensilvania, llena de carácter y detalles clásicos. Cuatro dormitorios, dos baños, una carpintería original hermosa, una gran escalera tallada con araña de cristal, ventanas de bahía, una chimenea con repisa de madera, radiadores, un porche delantero cubierto y un garaje; lista para que el próximo propietario la haga brillar. Impuesto de propiedad aproximadamente 2.403 USD al año. Precio solicitado de 190.000 USD (aproximadamente 177.504 euros), aproximadamente 822 euros/m².
+
+https://realhunt.co/es/deal/us-erie-house-178k-hmcm
+
+### Casa de 1929 completamente reformada con cocina blanca nueva, suelos nuevos, tejado y HVAC nuevos y sótano completo en Michigan City
+
+182.175 € · Michigan City, Indiana · 187 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1929 completamente reformada en 428 N Carroll Avenue en Michigan City, Indiana. Tres dormitorios más una oficina o dormitorio adicional, un baño y medio, suelos nuevos, pintura fresca, una cocina blanca y luminosa con refrigerador, estufa, lavavajillas y microondas nuevos, un comedor grande, lavandería en la planta principal, un sótano completo y un sistema HVAC nuevo, calentador de agua, tejado y fontanería nueva. Impuesto sobre la propiedad aproximadamente US$1.402 al año. Se pide US$195.000 (aproximadamente €182.175), aproximadamente €974/m².
+
+https://realhunt.co/es/deal/us-michigan-city-house-182k-hzzh
+
+### Casa de campo con largo porche delantero, suelos nuevos, dos áreas de estar y techos de lengüeta y ranura en 1,8 acres cerca de Laurel
+
+185.912 € · Laurel, Mississippi · 208 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1967 en 4218 Mississippi 15 en 1,8 acres de terreno cerca de Laurel, Mississippi, en los distritos escolares de North Jones Elementary y West Jones High. Tres dormitorios, dos baños y medio, largo porche delantero cubierto, suelos LVT nuevos en todas partes y moqueta, comedor formal, dos áreas de estar, dormitorio principal con techos de madera de lengüeta y ranura y mucho espacio exterior. Impuesto sobre la propiedad aproximadamente US$2.336 anuales. Se pide US$199.000 (aproximadamente €185.912), aproximadamente €894/m².
+
+https://realhunt.co/es/deal/us-laurel-house-186k-7bkw
+
+### Casa luminosa de 1900 con largo porche delantero, techos altos y suelos de madera sobre muro de piedra en Joplin
+
+185.912 € · Joplin, Missouri · 224 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1900 en 222 N Joplin Avenue en Joplin, Misuri, elevada sobre la calle detrás de un muro de contención de piedra. Cuatro dormitorios, dos baños, aproximadamente 2.400 pies cuadrados, un largo porche delantero cubierto, espaciosas habitaciones con techos altos, ventanas altas y suelos de madera y un patio trasero con árboles maduros; impuestos muy bajos. Impuesto sobre la propiedad aproximadamente US$968 al año. Se pide US$199.000 (aproximadamente €185.912), aproximadamente €830/m².
+
+https://realhunt.co/es/deal/us-joplin-house-186k-6wd5
+
+### Casa Victoriana con dos salas de estar, cocina de granito, terraza con bañera de hidromasaje y garaje de cuatro plazas en el centro de Norwi
+
+185.912 € · Norwich, New York · 246 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa Victoriana de 1900 en 47 Fair Street en el corazón del centro de Norwich, Nueva York, con más de 2.600 pies cuadrados. Cinco dormitorios (uno en la planta baja que podría ser una oficina), tres baños, dos salas de estar, una caldera nueva, un comedor formal con techo abovedado, una cocina con encimeras de granito, una barra de desayuno y espacio para otra mesa, escaleras delanteras y traseras, una lavandería en la segunda planta, un porche frontal cubierto, una terraza trasera mejorada con bañera de hidromasaje incluida, un patio completamente cercado con casita de juegos y un garaje separado de cuatro plazas. Impuesto de propiedad alrededor de US$6.172 al año. Precio de venta US$199.000 (aproximadamente €185.912), alrededor de €756/m².
+
+https://realhunt.co/es/deal/us-norwich-house-186k-e6x2
+
+### Cabaña personalizada privada con porche cubierto largo, interiores de pino y garaje sobredimensionado entre árboles cerca de Corinth
+
+185.912 € · Corinth, Mississippi · 214 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una cabaña de madera personalizada en 7 County Road 323 cerca de Corinth, Mississippi, retrasada desde la carretera entre árboles y un patio hermoso para mucha privacidad. Tres dormitorios, dos baños, dos dormitorios y un baño en la planta baja, un dormitorio, baño y área de estar abierta en el piso superior, paredes y techos de pino, una escalera abierta, un gran porche delantero cubierto con columpios, un edificio de almacenamiento, un garaje sobredimensionado y todos los electrodomésticos incluidos. Impuesto sobre la propiedad aproximadamente US$514 al año. Pidiendo US$199.000 (aproximadamente €185.912), aproximadamente €869/m².
+
+https://realhunt.co/es/deal/us-corinth-house-186k-6eyx
+
+### Casa de cinco dormitorios completamente remodelada con suelos de madera restaurados y cocina nueva en un lote grande en el este de Decatur
+
+186.753 € · Decatur, Illinois · 196 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de una planta y media completamente remodelada de 1952 en 3230 E Chestnut Avenue en un barrio muy buscado en el este de Decatur, Illinois, en 0,37 acres cerca del Museo de los Niños y del Zoológico de Scovill. Cinco dormitorios, dos baños, suelos de madera restaurados, LVP nuevo en la cocina y un dormitorio en el piso de arriba, una cocina personalizada con todos los electrodomésticos de acero inoxidable nuevos, dos despensas y un desayunador, un sótano impermeabilizado profesionalmente y un cobertizo. Impuesto de propiedad aproximadamente US$3.427 al año. Pidiendo US$199.900 (aproximadamente €186.753), aproximadamente €953/m².
+
+https://realhunt.co/es/deal/us-decatur-house-187k-jusp
+
+### Casa blanca de 1910 con pórtico delantero profundo, habitaciones actualizadas y brillantes y patio de esquina en Arkansas City
+
+186.753 € · Arkansas City, Kansas · 231 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa blanca de 1910 en 126 N 3rd Street en Arkansas City, Kansas. Cuatro dormitorios, dos baños, aproximadamente 2.480 pies cuadrados, un pórtico delantero cubierto profundo con una puerta delantera azul, salas de estar actualizadas y brillantes con suelos tipo madera oscura, un comedor con araña, una cocina blanca y un patio de esquina con árboles maduros. Impuesto sobre la propiedad de aproximadamente 3.361 USD al año. Precio de salida 199.900 USD (aproximadamente 186.753 euros), aproximadamente 808 euros/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-187k-stpa
+
+### Casa histórica de dos plantas con chimeneas, techos altos y porche profundo frente a Crawford Park en Mobile
+
+186.846 € · Mobile, Alabama · 198 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa histórica de dos plantas en 352 Ann Street S en Mobile, Alabama, directamente enfrente de Crawford Park con su parque para perros, senderos para correr, pistas de tenis y pádel, zona de chapoteo y parque infantil. Moldura original, techos altos, suelos de madera, chimeneas, habitaciones amplias, porche delantero cubierto profundo, dos dormitorios en la planta superior incluyendo un dormitorio principal de tamaño extra, pintura fresca, LVP en la cocina y sala de estar, cocina abierta modernizada, lavadería modernizada y patio trasero parcialmente vallado con terraza. El anuncio menciona una hipoteca asumible al 2,8% para un comprador que cumpla los requisitos. Impuesto sobre la propiedad aproximadamente 2.252 dólares estadounidenses al año. Precio solicitado 200.000 dólares estadou
+
+https://realhunt.co/es/deal/us-mobile-house-187k-5ub5
+
+### Casa de 1920 bellamente renovada con pisos de madera, puertas francesas y cocina abierta en el centro histórico de Laurel
+
+190.303 € · Laurel, Mississippi · 208 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1920 bellamente renovada en 836 N 8th Avenue en el corazón del centro histórico de Laurel, Mississippi, cerca de tiendas, restaurantes y atracciones. Tres dormitorios, dos baños, aproximadamente 2.200 pies cuadrados renovados de arriba a abajo manteniendo su carácter, pisos de madera, paredes paneladas, puertas francesas, ventanas grandes, cocina abierta con armarios oscuros y estantes abiertos y una disposición acogedora. Impuesto sobre la propiedad aproximadamente US$7.410 anuales. Precio solicitado US$203.700 (aproximadamente €190.303), aproximadamente €915/m².
+
+https://realhunt.co/es/deal/us-laurel-house-190k-imkr
+
+### Casa remodelada recientemente con siete dormitorios, plano abierto y gran patio trasero en Orange, Texas
+
+196.170 € · Orange, Texas · 214 m² · 7 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa grande remodelada recientemente de 1964 en 1025 Henderson Avenue en Orange, Texas, en casi media acre. Siete dormitorios, tres baños, un plano abierto con espacio para una familia grande o multigeneracional, una cocina con armarios de madera y una barra desayunadora, un porche frontal cubierto y un gran patio trasero para entretenimiento. Impuesto predial aproximadamente US$2.876 anuales. Precio solicitado US$209.980 (aproximadamente €196.170), aproximadamente €917/m².
+
+https://realhunt.co/es/deal/us-orange-house-196k-miln
+
+### Casa de 1910 con carpintería fina, puertas corredera, porche envolvente, salas adicionales en el tercer piso y jardín cerrado en Antigo
+
+199.925 € · Antigo, Wisconsin · 217 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1910 en 522 Lincoln Street en Antigo, Wisconsin, llena de carácter. Cuatro dormitorios, dos baños completos, carpintería hermosa y puertas correderas de embutir, un porche cubierto, una escalera de madera, una cocina, una zona de comedor, un despacho, una sala de estar, un dormitorio principal en la planta principal con acceso directo a un baño completo, lavandería en la planta principal, tres dormitorios y un baño en el piso superior, dos salas adicionales en el tercer piso, un jardín completamente cercado y un camino pavimentado a un garaje independiente para dos coches. Impuesto sobre la propiedad aproximadamente 2.857 USD anuales. Precio solicitado 214.000 USD (aproximadamente 199.925 €), aproximadamente 921 €/m².
+
+https://realhunt.co/es/deal/us-antigo-house-200k-x4lq
+
+### Casa de cuatro dormitorios de 1951 con suelos de ladrillo, sala con vigas vistas y isla de cocina en Broadmoor Terrace, Shreveport
+
+200.392 € · Shreveport, Louisiana · 242 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de 1951 en 196 Bruce Avenue en Broadmoor Terrace, Shreveport, Luisiana, entre árboles maduros que dan sombra. Cuatro dormitorios, dos baños con bañeras restauradas, pintura fresca, persianas nuevas y moqueta en los dormitorios, suelos de ladrillo en las áreas de estar y cocina, una cocina luminosa con armarios blancos, azulejos tipo metro, una isla y una estufa de gas, una sala grande con paneles de madera y vigas vistas, un cuarto de lavandería, un patio cerrado, aparcamiento cubierto y un garaje. Precio solicitado de 214.500 USD (aproximadamente 200.392 euros), aproximadamente 828 euros/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-200k-ytlb
+
+### Casa de tres dormitorios modernizada justo en el río Red Lake con terraza y sala de hobbies climatizada en Crookston
+
+200.859 € · Crookston, Minnesota · 192 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa modernizada de 1950 en 526 Washington Avenue en Crookston, Minnesota, justo en el río Red Lake en 0,58 acres. Tres dormitorios, dos baños, revestimiento de vinilo nuevo, ventanas y suelos nuevos, patio y terraza con vistas al río, espacio para relajarse y pescar junto al agua, garaje y habitación climatizada extra detrás para hobbies o entretenimiento; lista para mudanza. Impuesto sobre la propiedad aproximadamente 1.774 dólares estadounidenses al año. Precio solicitado 215.000 dólares estadounidenses (aproximadamente 200.859 euros), aproximadamente 1.046 euros/m².
+
+https://realhunt.co/es/deal/us-crookston-house-201k-zriv
+
+### Casa reconstruida de 1958 con sistemas nuevos, suelos de madera, cocina de granito y terraza nueva en Florence
+
+204.596 € · Florence, Alabama · 209 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa hermosamente reconstruida y lista para vivir de 1958 en 202 Bayless Avenue en Florence, Alabama, en 0,36 hectáreas. Cuatro dormitorios, dos baños, sistemas HVAC nuevos, tejado, revestimiento, ventanas, fontanería, cableado y electrodomésticos nuevos, suelos de madera en las áreas de sala de estar y comedor, cocina con armarios personalizados y granito nuevo, sala o despacho, nivel inferior con dormitorio de tamaño extra grande con dos armarios empotrados, segunda sala de estar y gran lavandería, calentador de agua de gas sin depósito, iluminación LED, terraza trasera nueva con conexión para parrilla de gas, cochera con toma de 220 voltios y ducha exterior. Impuesto de propiedad aproximadamente US$1.091 anuales. Se pide US$219.000 (aproximadamente €204.596), aproximadamente €979/m²
+
+https://realhunt.co/es/deal/us-florence-house-205k-uy6z
+
+### Casa de cinco dormitorios completamente remodelada con pared de chimenea, cocina de granito y suite de estilo spa en Fort Dodge
+
+204.596 € · Fort Dodge, Iowa · 200 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa completamente remodelada y lista para mudarse en 1117 S 18th Street en Fort Dodge, Iowa. Cinco dormitorios, cuatro cuartos de baño, dos espaciosas áreas de estar en la planta principal con una larga pared de chimenea, una cocina actualizada con encimeras de granito, lavandería en la planta principal, una suite principal privada con ducha de acceso, bañera de inmersión y un amplio armario de acceso, tres dormitorios más y un cuarto de baño en el piso superior, un sótano rematado con otro cuarto de baño, un porche frontal cubierto y un garaje adosado de 13 por 30 pies. Precio solicitado 219.000 US$ (aproximadamente 204.596 €), aproximadamente 1.023 €/m².
+
+https://realhunt.co/es/deal/us-fort-dodge-house-205k-k0k8
+
+### Casa de 1912 remodelada con cocina enorme, puertas francesas al patio y lote adicional en St. Joseph
+
+205.437 € · St. Joseph, Missouri · 223 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa hermosamente remodelada de 1912 en 1809 Pacific Street en St. Joseph, Missouri, vendida junto con el lote adyacente en 1807 Pacific Street. Cuatro dormitorios, tres baños, habitaciones espaciosas, una gran sala de estar, una cocina enorme con armarios grises, encimeras blancas y electrodomésticos de acero inoxidable, puertas francesas a un patio y un patio expansivo, acceso a callejón, un camino de entrada de hormigón y aparcamiento en la parte trasera. Pidiendo 219.900 dólares estadounidenses (aproximadamente 205.437 euros), aproximadamente 921 euros/m².
+
+https://realhunt.co/es/deal/us-st-joseph-house-205k-rl72
+
+### Casa de 1931 con porche de sol cerrado, puertas con marco de madera, sótano terminado y huerto de frutas en Wausau
+
+205.437 € · Wausau, Wisconsin · 196 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una encantadora casa de una planta y media de 1931 en 129 N 2nd Avenue en Wausau, Wisconsin. Cuatro dormitorios, tres baños (dos medio), un porche cerrado luminoso y terminado, puertas con marco de madera, una planta principal con una sala de estar, un dormitorio, una cocina con armarios de madera y electrodomésticos de acero inoxidable y un comedor, tres espaciosos dormitorios arriba, un gran sótano terminado, un extenso patio trasero con arbustos de frambuesa y manzanos, peral y ciruelos y un garaje separado para dos coches. Se pide US$219.900 (aproximadamente €205.437), aproximadamente €1.048/m².
+
+https://realhunt.co/es/deal/us-wausau-house-205k-4ka7
+
+### Casa completamente renovada de cuatro dormitorios con cocina de cuarzo, tejado nuevo, recableado y dos sistemas HVAC cerca del centro de Bec
+
+205.531 € · Beckley, West Virginia · 248 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa en 119 First Avenue justo fuera del centro de Beckley, West Virginia, renovada de arriba a abajo, cerca de WVU Tech, tiendas, restaurantes y el corredor I-64 e I-77. Cuatro dormitorios, dos baños completos, casi 2.700 pies cuadrados, tejado nuevo, fontanería nueva, recableado completo, sistemas separados de calefacción y refrigeración para cada piso, suelos de madera bellamente restaurados y una cocina completamente nueva con encimeras de cuarzo; lista para entrar a vivir. Precio solicitado US$220.000 (aproximadamente €205.531), aproximadamente €829/m².
+
+https://realhunt.co/es/deal/us-beckley-house-206k-hcrj
+
+### Casa de estilo costero elevado con techos de madera que se elevan, terrazas amplias y un taller grande en un lote de esquina cercado en Slid
+
+205.531 € · Slidell, Louisiana · 201 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de estilo costero de Luisiana elevada de 1974 en 108 Faciane Lane en un lote de esquina de 0,38 acres en Slidell, Luisiana. Tres dormitorios, dos baños completos, 2.159 pies cuadrados, un nivel principal con techos que se elevan, paneles de madera cálida y un loft de arriba, un área de vida y comedor abierta, mucha luz natural, una cocina con armarios generosos, terrazas superiores expansivas sobre un patio trasero grande cercado y un garaje cerrado y taller de tamaño extra grande debajo. Pidiendo US$220.000 (aproximadamente €205.531), aproximadamente €1.023/m².
+
+https://realhunt.co/es/deal/us-slidell-house-206k-7tph
+
+### Casa renovada lista para entrar a vivir con cocina blanca, sala de juegos en el sótano y despacho en Hays
+
+209.268 € · Hays, Kansas · 229 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa renovada lista para entrar a vivir de 1962 en 1300 Eisenhower Road en Hays, Kansas. Cuatro dormitorios, dos baños y medio, una espaciosa sala de estar, una cocina blanca, tres dormitorios en la planta principal, una sala de juegos en el sótano, dormitorio, baño y despacho o sala de juegos, un sistema HVAC renovado en los últimos dos años, un tejado nuevo a punto de ser instalado y un garaje. Impuesto sobre la propiedad aproximadamente 2.691 USD anuales. Precio solicitado 224.000 USD (aproximadamente 209.268 €), aproximadamente 914 €/m².
+
+https://realhunt.co/es/deal/us-hays-house-209k-szqe
+
+### Casa de ladrillo de 1949 remodelada de arriba a abajo con porche cerrado y gran garaje separado en Linden Heights, Pine Bluff
+
+210.202 € · Pine Bluff, Arkansas · 236 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa individual de ladrillo de 1949 en 1300 W 28th Avenue en el área de Linden Heights de Pine Bluff, Arkansas, totalmente remodelada de arriba a abajo con suelos y paredes nuevos y una cocina nueva impactante. Tres dormitorios, dos baños, aproximadamente 2.541 pies cuadrados, calefacción y aire central, porche abierto, porche cerrado, garaje separado de 720 pies cuadrados, entrada de hormigón, patio y vallado de madera en casi media hectárea; impuestos muy bajos. Impuesto de propiedad aproximadamente US$474 al año. Pidiendo US$225.000 (aproximadamente €210.202), aproximadamente €891/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-210k-f4sl
+
+### Casa de ladrillo blanco renovada con sala de estar hundida, cocina de isla con encimera de tajadera y garaje doble en Paragould
+
+210.202 € · Paragould, Arkansas · 207 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo blanco renovada de 1982 en 407 Meriwether en un barrio establecido de Paragould, Arkansas, con árboles maduros. Tres dormitorios grandes, sala adicional para oficina o cuarto de juegos, dos baños completos, pintura fresca, suelos actualizados, sala de estar hundida única con chimenea, cocina con isla de tajadera y electrodomésticos de acero inoxidable, garaje para dos coches y patio trasero con valla de privacidad. Impuesto de propiedad aproximadamente US$1.745 al año. Precio de salida US$225.000 (aproximadamente €210.202), aproximadamente €1.015/m².
+
+https://realhunt.co/es/deal/us-paragould-house-210k-29lf
+
+### Casa rambler con estufa de leña, solario, sala de recreo y garaje doble cerca del Misisipi en Saint Cloud
+
+210.202 € · Saint Cloud, Minnesota · 216 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una acogedora casa rambler de 1956 en 1119 15th Avenue S en un barrio deseable de Saint Cloud, Minnesota, a minutos del centro y del río Misisipi. Cuatro dormitorios, dos baños, paisajismo hermosamente mantenido, entrada de concreto, sala de estar, comedor y cocina con armarios blancos, sala familiar con estufa de leña, nivel inferior con dormitorio, baño y sala de recreo, solario, patio trasero espacioso y garaje independiente de dos plazas. Impuesto de propiedad aproximadamente US$2.538 al año. Pidiendo US$225.000 (aproximadamente €210.202), aproximadamente €973/m².
+
+https://realhunt.co/es/deal/us-saint-cloud-house-210k-au6d
+
 ### Condominio en última planta de 2 dormitorios con balcón, aparcamiento y almacenaje, Irving Park, Chicago
 
 210.782 € · Irving Park, Chicago, Illinois · 102 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-02
@@ -2241,6 +3713,22 @@ https://realhunt.co/es/deal/us-oil-city-house-131k-luyr
 Un condominio en última planta con 2 dormitorios, suelos de madera noble, un comedor cerrado que puede ser oficina o tercer dormitorio, un salón soleado que abre a un balcón privado, una plaza de aparcamiento asignada y almacenaje. HOA aproximadamente 365 dólares al mes.
 
 https://realhunt.co/es/deal/us-chicago-irving-park-4337-230k
+
+### Rancho de ladrillo bellamente renovado con cocina nueva, tercer baño nuevo, chimenea y sala de sol bajo pinos en Union
+
+219.077 € · Union, South Carolina · 242 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bellamente renovada, lista para entrar a vivir, de 1986 en 829 Duncan Bypass en Union, Carolina del Sur, bajo altos pinos. Cuatro dormitorios, tres baños incluyendo un tercer baño nuevo, una cocina moderna completamente nueva, un nuevo sistema HVAC, baños actualizados, suelos restaurados, una sala de estar brillante con una chimenea, una magnífica sala de sol y habitaciones amplias y luminosas. Impuesto sobre la propiedad de aproximadamente 3.865 USD al año. Precio de salida 234.500 USD (aproximadamente 219.077 euros), aproximadamente 905 euros/m².
+
+https://realhunt.co/es/deal/us-union-house-219k-wmlu
+
+### Casa de 1880 con techos de 10 pies, molduras de madera, suelos de parqué y sala de tres estaciones en Dowagiac
+
+219.451 € · Dowagiac, Michigan · 265 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa espaciosa de 1880 en 106 Hamilton Street en Dowagiac, Michigan, llena de carácter. Cuatro dormitorios, dos baños, techos de 10 pies en la mayor parte de la planta principal, hermosas molduras de madera y molduras de corona, suelos de parqué, puerta principal de madera con luces laterales, sala de tres estaciones, aire acondicionado central, tejas de tejado más nuevas y garaje. Impuesto de propiedad aproximadamente US$4.002 al año. Precio de salida US$234.900 (aproximadamente €219.451), aproximadamente €828/m².
+
+https://realhunt.co/es/deal/us-dowagiac-house-219k-yc2v
 
 ### Casa adosada frente al lago remodelada con ventanas de impacto en Pembroke Pines
 
@@ -2250,6 +3738,110 @@ Casa adosada de 2 dormitorios y 2 baños completamente remodelada de 1.040 pies 
 
 https://realhunt.co/es/deal/us-pembroke-pines-8956-245k
 
+### Rambler de un solo propietario con cocina de granito, patio cercado con piscina y sin vecinos traseros en Saint Cloud
+
+224.122 € · Saint Cloud, Minnesota · 207 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Un rambler muy limpio de un solo propietario de 1962 en 2305 10th Avenue S en una parcela de 0,39 acres sin vecinos de jardín trasero en Saint Cloud, Minnesota. Tres dormitorios, dos baños, cocina actualizada con encimeras de granito y electrodomésticos de acero inoxidable, sala de estar grande, sala familiar de nivel inferior y oficina, revestimiento de acero, ventanas y tejado nuevos, patio trasero grande cercado con piscina, cobertizo de almacenaje, jardines de flores y garaje adosado. Impuesto de propiedad aproximadamente US$2.932 al año. Precio de salida US$239.900 (aproximadamente €224.122), aproximadamente €1.083/m².
+
+https://realhunt.co/es/deal/us-saint-cloud-house-224k-llja
+
+### Casa de rancho bien cuidada con habitaciones revestidas de madera, chimenea de ladrillo, solario y garaje doble en Dothan
+
+224.122 € · Dothan, Alabama · 206 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de rancho bien mantenida de 1978 en 103 Dover Court en Dothan, Alabama, en 0,39 acres. Tres dormitorios, tres baños, acogedores salones y comedor revestidos de madera, una chimenea de ladrillo, un solario, un patio trasero vallado, un garaje de dos plazas, un taller exterior, aire acondicionado de aproximadamente dos años y techo de aproximadamente diez años. Precio solicitado 239.900 dólares estadounidenses (aproximadamente 224.122 euros), aproximadamente 1.088 euros/m².
+
+https://realhunt.co/es/deal/us-dothan-house-224k-wdtz
+
+### Casa tipo rancho elevado con terraza, sala de juegos con mesa de billar y garaje integrado a una manzana del campo de golf en Black River Fa
+
+224.122 € · Black River Falls, Wisconsin · 213 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa tipo rancho elevado de 1973 en 1005 Golf Road en una esquina a una manzana del campo de golf y el campo de las Pequeñas Ligas en Black River Falls, Wisconsin. Tres dormitorios, dos baños completos, una sala de estar luminosa, un comedor, una cocina con armarios de madera, una sala de juegos de nivel inferior con mesa de billar y mini nevera incluidas, una terraza trasera, un cobertizo de jardín, un garaje tipo rancho para dos coches, electrodomésticos, dos aires acondicionados de ventana incluidos y una garantía de hogar de un año. Impuesto inmobiliario aproximadamente 2.980 dólares estadounidenses al año. Precio solicitado 239.900 dólares estadounidenses (aproximadamente 224.122 euros), aproximadamente 1.052 euros/m².
+
+https://realhunt.co/es/deal/us-black-river-falls-house-224k-3zxa
+
+### Casa de varios niveles con terraza acristalada sobre amplio patio trasero en East View Acres, Madisonville
+
+224.122 € · Madisonville, Kentucky · 249 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una espaciosa casa de varios niveles de 1970 en 1700 South Drive en East View Acres, Madisonville, Kentucky, cerca de tiendas y restaurantes, en 0,56 acres. Cuatro dormitorios, tres baños, más de 2.600 pies cuadrados, cocina con armarios crema y fogón de gas, terraza acristalada soleada con vistas a un patio trasero generoso y garaje. Precio solicitado US$239.900 (aproximadamente €224.122), aproximadamente €900/m².
+
+https://realhunt.co/es/deal/us-madisonville-house-224k-muq7
+
+### Casa restaurada de 1906 con puerta turquesa, pórtico cubierto, suelos de madera y sistemas actualizados en Roanoke
+
+224.169 € · Roanoke, Virginia · 224 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa espaciosa de dos plantas de 1906 en 920 Dale Avenue en Roanoke, Virginia, llena de carácter original. Tres dormitorios, uno y medio baños, hermosos suelos de madera, escalera con barandilla negra y paredes paneladas, chimenea en la sala de estar, cableado, fontanería y HVAC actualizados, pórtico frontal cubierto, patio trasero parcialmente cercado con privacidad, aparcamiento fuera de la calle y un edificio de almacenamiento. Impuesto de propiedad aproximadamente US$2.424 anuales. Precio solicitado US$239.950 (aproximadamente €224.169), aproximadamente €1.001/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-224k-c1cs
+
+### Casa rancho elevada en zona rural con cocina reformada, baño jacuzzi, estufa de pellets y terraza grande cerca de Bath
+
+228.886 € · Bath, New York · 219 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho elevada lista para ocupar de 1995 en 6807 County Route 15 en un entorno rural tranquilo cerca de Bath, Nueva York, en media acre. Cuatro dormitorios, baño completo con bañera jacuzzi, cocina hermosamente reformada, comedor formal, salones superior e inferior, sótano completamente acabado, estufa de pellets, terraza espaciosa, garaje y varios cobertizos de almacenamiento. Impuesto de propiedad aproximadamente US$5.703 al año. Precio solicitado US$245.000 (aproximadamente €228.886), aproximadamente €1.045/m².
+
+https://realhunt.co/es/deal/us-bath-house-229k-ajme
+
+### Casa de rancho actualizada con piscina excavada y arroyo en un acre boscoso en la zona escolar G.W. Long cerca de Ozark
+
+228.886 € · Ozark, Alabama · 190 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de rancho actualizada de 1972 en 358 County Road 54 cerca de Ozark, Alabama, en aproximadamente un acre de terreno boscoso con vida silvestre y un arroyo que corre a través del patio trasero, en la demandada zona escolar G.W. Long. Cuatro dormitorios, dos baños, aproximadamente 2.050 pies cuadrados, un espacioso garaje de dos plazas y una piscina excavada de hormigón. Precio solicitado 245.000 dólares estadounidenses (aproximadamente 228.886 euros), aproximadamente 1.205 euros/m².
+
+https://realhunt.co/es/deal/us-ozark-house-229k-vezf
+
+### Casa de ladrillo de dos pisos actualizada con cinco dormitorios, dos despachos, sala de recreo y tejado nuevo bajo árboles de sombra en Aike
+
+232.623 € · Aiken, South Carolina · 246 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una espaciosa casa de ladrillo de dos pisos de 1966 en 462 Morgan Street NW en un terreno con árboles de sombra maduros en Aiken, Carolina del Sur. Cinco dormitorios de tamaño generoso, dos baños actualizados, pintura fresca, suelos actualizados, iluminación moderna, tejado nuevo, sala de estar formal, dos espacios de oficina, amplia sala de recreo para juegos o fitness, cocina actualizada con electrodomésticos de acero inoxidable, gran sala de lavandería y amplia área de garaje y taller. Precio solicitado US$249.000 (aproximadamente €232.623), aproximadamente €946/m².
+
+https://realhunt.co/es/deal/us-aiken-house-233k-q91u
+
+### Rancho luminoso con suelos de parqué, chimenea, suite con terraza y segunda área de estar con cocineta en Carbondale
+
+233.464 € · Carbondale, Illinois · 249 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa luminosa e invitadora de 1952 en 1004 S Taylor Drive en Carbondale, Illinois, en un tercio de acre con árboles grandes. Cuatro dormitorios, tres baños, ventanas grandes, suelos de parqué, sala de estar con chimenea y estantes empotrados, cocina limpia con despensa, segundo espacio de estar con su propia cocineta y acceso exterior, dormitorio principal con acceso a terraza, armario empotrado y baño con doble lavabo, despacho y marquesina cubierta. Impuesto sobre la propiedad aproximadamente US$5,616 anuales. Pidiendo US$249,900 (aproximadamente €233,464), aproximadamente €938/m².
+
+https://realhunt.co/es/deal/us-carbondale-house-233k-vcyw
+
+### Casa señorial de 1940 con pórtico de columnas, techos altos, cocina con isla de granito y bar mojador en el piso superior en Quincy históric
+
+233.464 € · Quincy, Florida · 283 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa señorial de 1940 en 220 N Jackson en Quincy histórico, Florida. Tres dormitorios, dos baños, aproximadamente 3.000 pies cuadrados, pórtico frontal con columnas, techos altos y ventanales de suelo a techo, suelos de madera, una escalera hacia un rellano en el piso superior y zona de entretenimiento con bar mojador, una cocina con armarios de madera oscura e isla de granito, una chimenea y un dormitorio principal con una amplia sala de estar. Se pide US$249.900 (aproximadamente €233.464), aproximadamente €825/m².
+
+https://realhunt.co/es/deal/us-quincy-house-233k-nzbi
+
+### Rancho de cinco dormitorios con sala de tres estaciones, terraza, pérgola y garaje doble en Freeport
+
+233.558 € · Freeport, Illinois · 294 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho en 720 S Greenfield Drive en Freeport, Illinois, con mucho espacio. Cinco dormitorios, tres baños incluyendo una suite principal, una sala de estar formal, una cocina con área para comer, un área de comedor y sala familiar que conducen a una sala de tres estaciones, una terraza, un patio vallado con una pérgola nueva y asientos de banco, una sala de recreación de nivel inferior con dos dormitorios, un baño completo, la lavandería y una oficina o sala de almacenamiento, pisos y pintura más recientes, un techo de 2011 y un garaje adosado para dos autos. Pidiendo US$250,000 (aproximadamente €233,558), aproximadamente €794/m².
+
+https://realhunt.co/es/deal/us-freeport-house-234k-aegb
+
+### Casa espaciosa con porche de segundo piso, sala de pino nudoso y garaje doble cerca del pueblo en Alpena
+
+233.558 € · Alpena, Michigan · 283 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa espaciosa de 1956 en 1136 Long Rapids Road en Alpena, Michigan, cerca del pueblo y todos sus servicios. Tres dormitorios, dos baños, aproximadamente 3,050 pies cuadrados, cocina con armarios de madera y electrodomésticos de acero inoxidable, gran sala familiar, sala de pino nudoso con puertas francesas, suelos de aspecto madera clara, encantador porche de segundo piso, patio cercado y garaje adjunto para dos coches. Pidiendo US$250,000 (aproximadamente €233,558), aproximadamente €825/m².
+
+https://realhunt.co/es/deal/us-alpena-house-234k-5sov
+
+### Casa rancho de ladrillo bien cuidada con suelos de madera, sótano parcialmente acabado y garaje en la zona de Hollins en Roanoke
+
+244.768 € · Roanoke, Virginia · 239 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bien mantenida de 1967 en 631 Santee Road en la zona buscada de Hollins en Roanoke, Virginia, cerca de tiendas, restaurantes, escuelas e I-81. Tres dormitorios, uno y medio baños, hermosos suelos de madera, cocina con armarios de madera y electrodomésticos de acero inoxidable, sótano parcialmente acabado más un área sin terminar para almacenamiento o taller, garaje independiente para un coche y patio nivelado. Impuesto de propiedad aproximadamente US$2.704 al año. Precio solicitado US$262.000 (aproximadamente €244.768), aproximadamente €1.024/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-245k-aiyc
+
 ### Piso de esquina actualizado de 1.605 sq ft en Lake Maule con balcón envolvente
 
 246.400 € · Aventura, Miami-Dade, Florida · 149 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-07
@@ -2257,6 +3849,46 @@ https://realhunt.co/es/deal/us-pembroke-pines-8956-245k
 Un piso de esquina actualizado grande con dos dormitorios, dos baños, suelos de madera, cocina blanca moderna con barra desayunadora, sala de estar y comedor luminosos y dos balcones, uno envolvente alrededor de la sala de estar. Se sitúa en Lake Maule en un edificio con marina, piscinas y tenis, cerca de Aventura Mall y la nueva estación Brightline. Se pide US$275.000 (aproximadamente €246.400), 1.605 pies cuadrados (149 m²).
 
 https://realhunt.co/es/deal/us-aventura-18011-705-275k
+
+### Cabaña de ladrillo blanco remodelada de aproximadamente 3.000 pies cuadrados con dos suites principales, chimenea y taller en Lawton
+
+247.571 € · Lawton, Oklahoma · 279 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo blanco de 1943 en 1306 NW Ash Avenue en Lawton, Oklahoma, completamente remodelada hace dos años, con aproximadamente 3.000 pies cuadrados. Tres dormitorios incluyendo dos suites principales, tres baños, dos áreas de estar, una sala de estar con chimenea, una puerta delantera arqueada de color verde, un porche cubierto, un nuevo calentador de agua sin depósito, un descalcificador y un taller con medio baño y una puerta de garaje nueva. Impuesto sobre la propiedad de aproximadamente US$ 2.680 al año. Precio solicitado US$ 265.000 (aproximadamente 247.571 €), aproximadamente 887 €/m².
+
+https://realhunt.co/es/deal/us-lawton-house-248k-bxdr
+
+### Casa de ladrillo tipo rancho espaciosa con cocina de isla, sala con paneles con chimenea y patio cubierto en 2.25 acres en Lake Charles
+
+252.242 € · Lake Charles, Louisiana · 258 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho espaciosa desde 1971 en 4130 Longpine Lane en Lake Charles, Louisiana, en aproximadamente 2.25 acres. Cuatro dormitorios, dos baños, aproximadamente 2,775 pies cuadrados, recibidor de azulejo, áreas de estar generosas, una sala con paneles de madera con chimenea de ladrillo y estanterías empotradas, cocina espaciosa con muchos armarios e isla, luz natural en toda la casa y un área exterior cubierta grande, lista para tus propios toques. Pidiendo US$270,000 (aproximadamente €252,242), aproximadamente €978/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-252k-qqbg
+
+### Casa rancho de ladrillo con vistas a la montaña, suelos de madera y garaje en North County, Roanoke
+
+256.726 € · Roanoke, Virginia · 242 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bien mantenida de 1971 en 6641 Bryant Lane en North County, Roanoke, Virginia, con vistas a la montaña. Tres dormitorios, dos baños completos, suelos de madera en toda la planta principal, cocina con armarios de madera y península, nivel inferior sin terminar con garaje para futuro espacio de vida o almacenamiento, patio, dos cobertizos de almacenamiento, líneas sépticas nuevas y caja de distribución en 2026 y techo de aproximadamente siete años. Impuesto de propiedad aproximadamente US$2.480 al año. Precio solicitado US$274.800 (aproximadamente €256.726), aproximadamente €1.061/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-257k-i3fe
+
+### Casa Victoriana de 1920 restaurada con porche envolvente, sistemas nuevos, madera rehabilitada y sauna en Marshall
+
+257.380 € · Marshall, Texas · 254 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa Victoriana de 1920 en 515 E Houston Street en Marshall, Texas, con mejoras permitidas e inspeccionadas completadas en 2021. Cuatro dormitorios, tres baños, porche envolvente, tejado nuevo de tejas arquitectónicas con garantía de 35 años, dos sistemas nuevos de calefacción y refrigeración, fontanería nueva PEX y ABS, calentador de agua de gas sin depósito, panel nuevo de 300 amperios y cableado, suelos de madera original rehabilitados, chimenea, cocina con encimeras de cuarzo, azulejos italianos y fregadero tipo delantal, lavadora y cuarto de barro reformados, baño medio con sauna infrarroja para cuatro personas, bañera de pie refurbida, taller con potencia propia, cochera y patio de ladrillo; la casa ganó el Premio de Embellecimiento de Marshall. Impuesto de propiedad aproximadame
+
+https://realhunt.co/es/deal/us-marshall-house-257k-eae3
+
+### Rancho de ladrillo con vistas al campo, pozo y fosa séptica nuevos, ventanas Andersen y gran terraza justo fuera de Hastings
+
+266.256 € · Hastings, Nebraska · 248 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bien mantenida de 1968 en 2760 S Baltimore Avenue justo fuera de Hastings, Nebraska, con ambiente rural y vistas amplias. Dos dormitorios de tamaño generoso con suelos de madera dura, dos baños, área de estar espaciosa, lavandería de planta principal, moqueta más nueva y LVP, ventanas Andersen, pozo y sistema séptico nuevos con menos de cinco años, tejado con aproximadamente seis años, terraza grande con menos de dos años, patio trasero vallado, sótano espacioso con ventana de salida y garaje adosado de dos coches. Impuesto predial aproximadamente US$1.755 al año. Precio solicitado US$285.000 (aproximadamente €266.256), aproximadamente €1.074/m².
+
+https://realhunt.co/es/deal/us-hastings-house-266k-mbhf
 
 ### Condominio junto a lago con portería y balcón extra grande en Atriums, Kendall
 
@@ -2274,6 +3906,14 @@ Una unidad jardín de 2 dormitorios en un edificio de ladrillo macizo en East La
 
 https://realhunt.co/es/deal/us-chicago-lakeview-746-295k
 
+### Casa rancho reformada en más de un acre con cocina de cerezo, suelos de madera, sala bar y garaje doble cerca de Binghamton
+
+270.833 € · Binghamton, New York · 233 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho bien mantenida y reformada de 1971 en 21 Edwards Road en Binghamton, Nueva York, en más de un acre de césped con colinas boscosas alrededor. Tres dormitorios, uno y medio baños, porche delantero Trex nuevo con toldo, pasillo a cocina de cerezo abierta con electrodomésticos de acero inoxidable y barra de desayuno, gran salón con suelos de madera original, mini-splits en cada habitación, depósito de petróleo nuevo y ablandador de agua, nivel inferior acabado con barra, terraza trasera y garaje adosado para dos coches. Impuesto de propiedad aproximadamente US$4.749 al año. Precio solicitado US$289.900 (aproximadamente €270.833), aproximadamente €1.162/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-271k-guyx
+
 ### Condo vintage de 1 dormitorio renovado con chimenea cerca del lago, Lakeview, Chicago
 
 274.961 € · Lakeview, Chicago, Illinois · 107 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-12-02
@@ -2281,6 +3921,86 @@ https://realhunt.co/es/deal/us-chicago-lakeview-746-295k
 Un condo de 1 dormitorio actualizado de aproximadamente 1.147 pies cuadrados en East Lakeview: suelos y pintura nuevos, una cocina renovada con armarios nuevos y cuarzo, una sala de estar con una chimenea clásica y un área de comedor separada, cerca del lago Michigan y parques. HOA aproximadamente 490 dólares al mes.
 
 https://realhunt.co/es/deal/us-chicago-lakeview-2912-300k
+
+### Rancho de ladrillo espacioso con tres áreas de estar, chimeneas y marquesina en 0.75 acres en Southern Pines, Pine Bluff
+
+279.335 € · Pine Bluff, Arkansas · 362 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 1958 en 8 Southern Pines Drive en la subdivisión establecida de Southern Pines de Pine Bluff, Arkansas, en 0.75 acres bajo árboles altos. Cuatro dormitorios, cuatro baños completos, dos dormitorios y baños con tres espacios de estar separados y chimeneas en la planta principal, dos dormitorios y baños más en el piso superior más una habitación para un quinto dormitorio u oficina, sala de juegos adicional, porche delantero cubierto, marquesina y sala extra junto a la marquesina para un gimnasio u oficina. Impuesto sobre la propiedad aproximadamente US$3.184 al año. Precio solicitado US$299.000 (aproximadamente €279.335), aproximadamente €772/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-279k-i6h2
+
+### Casa de dos pisos actualizada con adición de 2025, cocina con isla de cuarzo, dos suites principales y garaje taller cerca de Freeport
+
+280.176 € · Freeport, Illinois · 275 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de dos pisos bellamente actualizada en 2128 Lancaster Heights Road cerca de Freeport, Illinois, en la buscada zona escolar de Dakota, en una parcela tranquila con bosque y vistas al campo. Cinco dormitorios, tres baños, una amplia adición de 2025 con una cocina nueva con armarios de arce, encimeras de cuarzo blanco, barra de desayuno y electrodomésticos de acero inoxidable, suelos de bambú macizo en las salas de estar y comedor, suelos de roble macizo arriba, dos suites principales incluyendo una con baño tipo spa con azulejos y sala adosada en tándem, calderas nuevas en 2024, suavizador de agua nuevo, garaje adosado y garaje taller independiente. Precio solicitado de 299.900 USD (aproximadamente 280.176 euros), aproximadamente 1.019 euros/m².
+
+https://realhunt.co/es/deal/us-freeport-house-280k-uocy
+
+### Casa Tudor de ladrillo con escalera monumental, sala de invierno, cochera y apartamento sobre garaje en Old Town Beaumont
+
+280.176 € · Beaumont, Texas · 326 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa Tudor de ladrillo en 2370 Harrison Avenue en el distrito histórico Old Town de Beaumont, Texas, enmarcada por una gran encina madura, en un tercio de acre. Cuatro dormitorios, tres baños, espaciosos salón y comedor formal con pisos de madera, un gran despacho con baño completo, cocina y sala de desayuno, escalera monumental, porche cerrado o sala de invierno, cochera, garaje separado de dos plazas y apartamento sobre garaje con cocina y espacio de sala o dormitorio. Impuesto sobre la propiedad aproximadamente US$5.938 anuales. Precio solicitado US$299.900 (aproximadamente €280.176), aproximadamente €859/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-280k-hefa
+
+### Rancho de ladrillo espacioso de más de 3.200 pies cuadrados con varias salas de estar, tejado de 2025 y piscina en West End de Beaumont
+
+280.176 € · Beaumont, Texas · 298 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo espaciosa en 3455 Evalon Avenue en West End de Beaumont, Texas. Cuatro dormitorios, tres baños, más de 3.200 pies cuadrados, varias salas de estar, una amplia cocina con mucho espacio de armarios y encimera, dormitorios de tamaño apropiado, tejado de 2025, un patio trasero vallado por privacidad con piscina enterrada y un garaje para dos coches. Impuesto sobre la propiedad aproximadamente US$6.872 al año. Se pide US$299.900 (aproximadamente €280.176), aproximadamente €940/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-280k-szmg
+
+### Rancho de ladrillo completamente renovado con cocina isla blanca y sótano con salida cerca de Grandin Village en Roanoke
+
+288.677 € · Roanoke, Virginia · 247 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo completamente renovada de 1958 en 2758 Beverly Boulevard SW en una carretera tranquila a pocos momentos de Grandin Village y minutos del centro de Roanoke, Virginia. Tres dormitorios, uno y medio baños, vida en un único nivel con una cocina blanca actualizada con isla y electrodomésticos nuevos, iluminación empotrada, suelos LVP, pintura fresca, un sótano con salida completo para almacenamiento o un taller, un patio trasero vallado privado con terraza, tejado de 2018, calefacción de gas, aire acondicionado central y calentador de agua nuevo. Impuesto sobre la propiedad aproximadamente US$2.946 al año. Se pide US$309.000 (aproximadamente €288.677), aproximadamente €1.169/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-289k-amow
+
+### Cape Cod actualizado con estanque, sala familiar, despacho y garaje doble en 2 acres cerca de Binghamton
+
+294.283 € · Binghamton, New York · 268 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa Cape Cod excepcionalmente actualizada de 1970 en 2 Edison Avenue cerca de Binghamton, Nueva York, en el distrito escolar del valle de Susquehanna, en 2 acres en un entorno rural con estanque. Cuatro dormitorios, dos baños, electrodomésticos completamente nuevos, pisos y pintura nuevos, sala familiar, despacho, patio trasero grande y garaje para dos coches. Impuesto sobre la propiedad aproximadamente US$6.158 al año. Pidiendo US$315.000 (aproximadamente €294.283), aproximadamente €1.098/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-294k-kxk7
+
+### Split-level bien cuidado con piscina enterrada, patio acristalado y suite de último piso en el suroeste de Binghamton
+
+300.822 € · Binghamton, New York · 260 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa split-level cuidadosamente mantenida de 1958 en 88 Aldrich Avenue en el suroeste de Binghamton, Nueva York. Cuatro dormitorios, dos baños y medio, despacho en planta baja, medio baño y lavandería, cocina, sala de estar y zona de comedor, tres dormitorios y baño completo en el siguiente nivel, gran suite principal en último piso, almacenamiento empotrado, sala familiar a nivel inferior, piscina enterrada vallada, gran patio de hormigón acristalado, cobertizo de almacenamiento, aislamiento adicional, servicio eléctrico actualizado, ventanas de reemplazo y garaje. Impuesto sobre la propiedad aproximadamente US$7.159 al año. Pidiendo US$322.000 (aproximadamente €300.822), aproximadamente €1.157/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-301k-fi3s
+
+### Rancho de ladrillo bien cuidado con cocina blanca con isla, apartamento de aficiones y taller en las escuelas Spring Hill, Longview
+
+302.691 € · Longview, Texas · 292 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bien cuidada de 1978 en 209 Cheryl Street en Longview, Texas, en el codiciado distrito escolar Spring Hill, en una tercera parte de un acre. Tres dormitorios, dos baños, dos amplias zonas de estar, comedor formal, cocina blanca con isla y electrodomésticos de acero inoxidable, madera en la entrada, mucho almacenamiento, un apartamento separado o sala de artesanía para huéspedes, una oficina u hobbies, un taller y un patio trasero relajante. Impuesto de propiedad aproximadamente US$1.055 anuales. Precio solicitado US$324.000 (aproximadamente €302.691), aproximadamente €1.037/m².
+
+https://realhunt.co/es/deal/us-longview-house-303k-upao
+
+### Casa de granja en 11 acres con frente a río, porche de cuatro estaciones, garaje climatizado y gran cobertizo cerca de Freeport
+
+307.362 € · Freeport, Illinois · 341 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de granja de tres pisos en 1473 N Heine Road cerca de Freeport, Illinois, en aproximadamente 11 acres con frente al río Pecatonica al final de un callejón sin salida. Tres dormitorios, cuatro baños, una cocina con área para comer, una sala de estar, un gran porche de cuatro estaciones con ventanas en tres lados y vistas al campo, una suite principal en el piso superior, un nivel inferior acabado con un baño, una oficina y una sala de recreo, una sala con su propia entrada exterior para invitados, un garaje de dos coches climatizado y un cobertizo de 30 por 50 pies con suelo de hormigón y dos puertas elevables. Precio solicitado de 329.000 USD (aproximadamente 307.362 euros), aproximadamente 901 euros/m².
+
+https://realhunt.co/es/deal/us-freeport-house-307k-epe8
+
+### Casa de ladrillo con cocina tipo isla de cuarzo renovada, sala adicional y garaje oversized en Spring Hill, Mobile
+
+308.296 € · Mobile, Alabama · 268 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1964 en 559 Brawood Drive en un terreno espacioso en el codiciado barrio de Spring Hill en Mobile, Alabama, cerca de escuelas, tiendas, hospitales e I-65. Cuatro dormitorios, tres baños, sala de estar, comedor, cocina comedor renovada con isla, armarios personalizados, encimeras de cuarzo y electrodomésticos de acero inoxidable con vistas a la sala familiar, dormitorio principal con dos armarios y baño propio, sala adicional oversized en la planta baja, cuarto dormitorio y baño, garaje de dos plazas oversized y patio trasero cubierto sobre un gran jardín. Impuesto sobre la propiedad aproximadamente US$1.463 al año. Precio solicitado US$330.000 (aproximadamente €308.296), aproximadamente €1.150/m².
+
+https://realhunt.co/es/deal/us-mobile-house-308k-h0sa
 
 ### Casa adosada de tres dormitorios con suite principal de piso completo y dos terrazas, Norwood Park, Chicago
 
@@ -2329,6 +4049,14 @@ https://realhunt.co/es/deal/perryville-91599
 Una casa de 1920 en 9 Tracy Street en Massena, Nueva York, en el St. Lawrence. Porche completamente nuevo en toda la fachada, sala de estar espaciosa, comedor formal con alacena empotrada, cocina bien equipada, cuarto de baño en planta baja con ducha y bañera de hidromasaje y sala de estar; tres dormitorios y un segundo baño en la planta superior. Impuesto sobre la propiedad aproximadamente US$3.150 al año. Pidiendo US$99.000 (aproximadamente €92.489), aproximadamente €701/m².
 
 https://realhunt.co/es/deal/us-massena-house-92k-ji85
+
+### Casa con carácter, techos altos y dos zonas de estar en una parcela sobredimensionada cerca del centro de Alice
+
+92.956 € · Alice, Texas · 137 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa antigua en 712 E 2nd Street en Alice, Texas, llena de carácter, en una parcela sobredimensionada de 0,34 acres cerca del centro, las tiendas, restaurantes, el juzgado del condado y la biblioteca. Dos zonas de estar con techos altos, tres dormitorios y dos baños. Precio solicitado US$99.500 (aproximadamente €92.956), aproximadamente €679/m².
+
+https://realhunt.co/es/deal/us-alice-house-93k-66j0
 
 ### Casa de dos dormitorios de 1890 con vistas a Barn Bluff a un paseo del centro histórico de Red Wing
 
@@ -2385,6 +4113,14 @@ https://realhunt.co/es/deal/us-lake-charles-house-109k-daqt
 Un American Foursquare de 1886 en 1010 E Knox Street en Galesburg, Illinois, remodelado en 2024 y listo para mudarse: suelos nuevos, pintura fresca interior y exterior, cocina renovada con todos los electrodomésticos nuevos, baños actualizados y un nuevo baño privado para el dormitorio principal. Una entrada formal, dos habitaciones luminosas conectadas por puertas francesas, una cocina comedor, tres dormitorios grandes y tres baños completos; un porche envolvente y un garaje. Impuesto sobre la propiedad aproximadamente US$3,010 al año. Pidiendo US$119,000 (aproximadamente €111,173), aproximadamente €767/m².
 
 https://realhunt.co/es/deal/us-galesburg-house-111k-6rdl
+
+### Casa rancho con una chimenea, un sótano grande y un patio cercado en casi un tercio de hectárea en Arkansas City
+
+112.014 € · Arkansas City, Kansas · 134 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de 1950 en 1416 W Kansas Avenue en Arkansas City, Kansas, en casi un tercio de hectárea con escuelas a aproximadamente una milla de distancia. Tres dormitorios, dos baños completos, una sala de estar con chimenea y pisos de madera dura, un área de comedor luminosa, conexiones de lavandería en la planta principal, un sótano sin terminar de 876 sq ft para un gimnasio, taller o almacenamiento, calefacción y aire central nuevos, un patio trasero completamente cercado y un garaje separado con un cobertizo. Impuesto sobre la propiedad de aproximadamente US$1.069 por año. Pidiendo US$119.900 (aproximadamente €112.014), aproximadamente €836/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-112k-owre
 
 ### Casa de cuatro dormitorios con porche delantero cubierto y terraza trasera en una calle tranquila en Oil City
 
@@ -2465,6 +4201,14 @@ https://realhunt.co/es/deal/us-bloomington-house-121k-egvp
 Una casa rancho de planta única de 1946 en 2018 S Broadway Street en Pittsburg, Kansas, con 1,596 pies cuadrados (148 m²) de espacio habitable en un nivel: cuatro dormitorios, dos baños completos, una cocina con isla y una distribución práctica. Se encuentra en un lote grande de 0,41 acres. Precio solicitado US$129,000 (aproximadamente €120,516), aproximadamente €814/m².
 
 https://realhunt.co/es/deal/us-pittsburg-house-121k-qv4q
+
+### Casa con carácter bien cuidada con madera noble original, sala de estar doble y garaje para tres vehículos en Ogdensburg
+
+120.516 € · Ogdensburg, New York · 131 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa grande y bellamente mantenida de alrededor de 1900 en 414 Mansion Avenue en Ogdensburg, New York, en el St. Lawrence. Un vestíbulo espacioso, una sala de estar doble, una cocina generosa, tres dormitorios y un baño espacioso arriba y un ático con escaleras para almacenamiento o más espacio vital; suelos de madera noble original (también bajo la alfombra de la planta baja) y carpintería bien cuidada en toda la casa, una parcela grande con mucho aparcamiento y un garaje para tres vehículos. Impuesto sobre la propiedad aproximadamente US$3,231 al año. Precio de salida US$129,000 (aproximadamente €120,516), aproximadamente €920/m².
+
+https://realhunt.co/es/deal/us-ogdensburg-house-121k-lkc6
 
 ### Casa de una sola planta de 1939 con porche de ladrillo y garaje independiente en Richmond, Indiana
 
@@ -2578,6 +4322,14 @@ Una casa de 1968 en 302 Adams Street en una amplia esquina en South Danville, Il
 
 https://realhunt.co/es/deal/us-danville-house-131k-egkm
 
+### Casa espaciosa de cinco dormitorios con porche cerrado y garaje para dos coches cerca de Miller Pond en Elmira
+
+130.792 € · Elmira, New York · 163 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos pisos de alrededor de 1900 en 952 Erie Street en Elmira, Nueva York, a corta distancia a pie de Miller Pond, con más de 1.700 pies cuadrados. Cocina amplia con desayunador, comedor formal, dormitorio o despacho en la primera planta, lavandería en la primera planta y medio baño; cuatro dormitorios y baño completo en el piso superior; porche delantero cerrado, estacionamiento con muchas plazas y garaje independiente para dos coches. Impuesto sobre la propiedad aproximadamente US$2,786 anuales. Pidiendo US$140,000 (aproximadamente €130,792), aproximadamente €802/m².
+
+https://realhunt.co/es/deal/us-elmira-house-131k-lsxd
+
 ### Casa de tres dormitorios con caldera y techo más nuevos y patio vallado en la localidad de Massena
 
 130.792 € · Massena, New York · 141 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
@@ -2594,6 +4346,38 @@ Una casa de alrededor de 1900 en una esquina grande en 501 N Perry Street en Tit
 
 https://realhunt.co/es/deal/us-titusville-house-131k-vuzj
 
+### Casa clásica de ladrillo de dos plantas con vestíbulo espléndido, suelos de madera noble y despensa de mayordomo en Uniontown
+
+139.200 € · Uniontown, Pennsylvania · 172 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa clásica de ladrillo de dos plantas de alrededor de 1900 en 141 Union Street justo fuera de Uniontown, Pennsylvania. Un vestíbulo espléndido, suelos de madera noble en toda la casa, una sala de estar espaciosa, un comedor formal, un baño de media planta, una cocina con despensa de mayordomo; tres dormitorios generosos arriba y un baño completo con armario de paso; un sótano parcialmente terminado, un ático de varias habitaciones, porche frontal cubierto y patio trasero privado para restaurar. Impuesto sobre la propiedad aproximadamente US$2,381 al año. Precio de salida US$149,000 (aproximadamente €139,200), aproximadamente €809/m².
+
+https://realhunt.co/es/deal/us-uniontown-house-139k-byfj
+
+### Casa luminosa bien cuidada con dos porches cubiertos y bañera de hidromasaje en una esquina en Elmira
+
+140.135 € · Elmira, New York · 160 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa bien mantenida, lista para entrar a vivir de 1902 en 264 Lyon Street en Elmira, New York, en una parcela esquinera de fácil mantenimiento, con más de 1.700 pies cuadrados y mucha luz. Tres dormitorios espaciosos, uno y medio baños (el baño completo arriba tiene una bañera de hidromasaje y una ducha separada), una sala de bonificación en la primera planta para lavadero, una oficina u otro dormitorio, pintura fresca, alfombra nueva y vinilo arriba, un calefactor de alto rendimiento, porche frontal cubierto, un segundo porche cubierto saliendo de la cocina y aparcamiento fuera de la calle. Impuesto sobre la propiedad aproximadamente US$2,786 al año. Precio de salida US$150,000 (aproximadamente €140,135), aproximadamente €876/m².
+
+https://realhunt.co/es/deal/us-elmira-house-140k-xiiq
+
+### Casa de campo restaurada de arriba a abajo con cocina nueva, baños nuevos, techo nuevo y sistema séptico nuevo cerca de Leesville
+
+147.608 € · Leesville, Louisiana · 208 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de campo de 2004 en 1102 W Hawthorne Road cerca de Leesville, Luisiana, hermosamente restaurada de arriba a abajo y lista para entrar. Tres dormitorios, dos baños completos, pisos y pintura nuevos en todas partes, una cocina nueva con armarios nuevos, encimeras, estufa, nevera, microondas y lavavajillas nuevos, baños nuevos, iluminación nueva, techo nuevo y sistema séptico nuevo. Pidiendo US$158.000 (aproximadamente €147.608), aproximadamente €710/m².
+
+https://realhunt.co/es/deal/us-leesville-house-148k-1teh
+
+### Casa de entrada dividida lista para ocupar con nivel inferior terminado y patio vallado en Erie
+
+154.148 € · Erie, Pennsylvania · 161 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de entrada dividida espaciosa y lista para ocupar de 2002 en 1839 Linwood Avenue en Erie, Pennsylvania. Sala de estar abierta, cocina comedor, dos dormitorios y baño completo en la planta principal; tercer dormitorio, segundo baño completo, lavandería, sala de familia y habitación adicional en el nivel inferior terminado; patio trasero privado completamente vallado con terraza, cobertizo y camino de entrada. Una garantía de hogar de un año se incluye con la venta. Impuesto sobre la propiedad aproximadamente US$2.373 al año. Precio solicitado US$165.000 (aproximadamente 154.148 euros), aproximadamente 957 euros/m².
+
+https://realhunt.co/es/deal/us-erie-house-154k-b2ct
+
 ### Cabaña de troncos nueva de 2024 rodeada de campos en Kentucky
 
 155.500 € · Elk Horn, Kentucky · 114 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-10-16
@@ -2601,6 +4385,334 @@ https://realhunt.co/es/deal/us-titusville-house-131k-vuzj
 Cabaña de troncos preciosa de 2024 en una parcela de 4.000 m² rodeada de campos en Elk Horn, Kentucky: 114 m² con techo de madera a dos aguas, cocina verde salvia con fregadero de granja y electrodomésticos de acero, suelos de madera, dos dormitorios, baño moderno alicatado y porche cubierto. La parcela forma parte de una finca de 29 acres. Precio 175.000 $ (unos 155.500 €), unos 1.364 €/m².
 
 https://realhunt.co/es/deal/us-kentucky-new-log-cabin-175k
+
+### Casa de 1904 recientemente reformada con cocina de isla, suelos tipo madera, molduras de madera y garaje independiente cerca del hospital en
+
+158.726 € · Cadillac, Michigan · 158 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1904 recientemente reformada en 801 Lester Street en una parcela sustancial en Cadillac, Michigan, muy cerca del hospital y una escuela primaria. Cuatro dormitorios, uno y medio baños, 1.700 pies cuadrados de espacio acabado, una cocina con armarios de madera e isla, suelos tipo madera, molduras de puertas de madera oscura, entrada lateral cubierta, macizos paisajísticos y un garaje independiente. Se pide US$169.900 (aproximadamente €158.726), aproximadamente €1.005/m².
+
+https://realhunt.co/es/deal/us-cadillac-house-159k-hspp
+
+### Casa de ladrillo con habitación adicional gigante, suite principal con bañera de hidromasaje y dos porches cerrados en West Memphis
+
+158.726 € · West Memphis, Arkansas · 179 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1980 en 1300 Goodwin Avenue en West Memphis, Arkansas. Tres dormitorios, dos baños, área de vida acogedora, cocina espaciosa con barra de desayuno, suite principal sobredimensionada con bañera de hidromasaje para sumergirse, ducha separada y armario personalizado, habitación adicional gigante que se abre a patio trasero cerrado, porche frontal cerrado, garaje para un coche, patio trasero vallado y camino de entrada con puerta. Impuesto sobre la propiedad aproximadamente US$959 al año. Precio solicitado US$169.900 (aproximadamente 158.726 euros), aproximadamente 887 euros/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-159k-ax1h
+
+### Casa de 1933 con suelos de madera noble en toda la casa, cocina blanca tipo comedor, tejado y caldera más nuevos y porche frontal en Niles
+
+158.819 € · Niles, Michigan · 174 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa encantadora de 1933 en 1417 Oak Street en la ciudad de Niles, Michigan. Tres dormitorios, uno y medio baños, suelos de madera noble en toda la casa, una cocina comedor espaciosa con muchos armarios blancos, un área de comedor formal, un porche frontal cubierto, árboles maduros y un tejado y caldera más nuevos. Impuesto sobre bienes inmuebles aproximadamente US$2.756 al año. Se pide US$170.000 (aproximadamente €158.819), aproximadamente €913/m².
+
+https://realhunt.co/es/deal/us-niles-house-159k-y93m
+
+### Casa de cuatro dormitorios remodelada con tejado de 2024 y garaje para dos coches cerca del parque en Pittsburg, Kansas
+
+158.819 € · Pittsburg, Kansas · 192 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1920 en 626 W Kansas Street en un buen barrio de Pittsburg, Kansas, cerca de la escuela primaria y el parque. Cuatro dormitorios, dos baños, pisos de madera dura, muchas remodelaciones recientes, tejado nuevo en 2024, ventanas de vinilo más nuevas y garaje independiente para dos coches. Precio solicitado US$170.000 (aproximadamente 158.819 euros), aproximadamente 827 euros/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-159k-wu2u
+
+### Colonial espacioso con dos porches cubiertos, calefacción y aire nuevos y aparcamiento para cuatro coches en Greensburg
+
+158.819 € · Greensburg, Pennsylvania · 201 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa colonial espaciosa de 1940 en 702 Alexander Avenue en Greensburg, Pennsylvania. Tres dormitorios, dos baños, porches cubiertos delantero y trasero, recibidor de azulejos, cocina y comedor con azulejos cerámicos, lavadero en la planta baja y medio baño, habitaciones adicionales en ambas plantas para despacho, sala de juegos o vestidor, calefacción de alta eficiencia de 2023, aire acondicionado nuevo en 2025, calentador de agua nuevo en 2026 y zona de aparcamiento de hormigón para hasta cuatro coches. Impuesto sobre la propiedad aproximadamente US$1.579 anuales. Se pide US$170.000 (aproximadamente €158.819), aproximadamente €790/m².
+
+https://realhunt.co/es/deal/us-greensburg-house-159k-pf6p
+
+### Casa espaciosa de cinco dormitorios con porche cubierto, dos áreas de estar y desván accesible cerca del centro de Hornell
+
+163.397 € · Hornell, New York · 217 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa y lista para entrar a vivir de alrededor de 1900 en 108 Chaddock Avenue en Hornell, Nueva York, a corta distancia a pie del centro. Un porche delantero cubierto, una habitación flexible grande, una segunda área de estar, un dormitorio y un baño completo con lavandería (lavadora y secadora incluidas) en la planta principal, una cocina abierta con armarios de madera y dos despensas junto al comedor; cuatro dormitorios más y un segundo baño completo arriba, un desván accesible, revestimiento de vinilo, ventanas de reemplazo, sistemas actualizados y suelos más nuevos. Impuesto sobre la propiedad aproximadamente US$4.412 al año. Se pide US$174.900 (aproximadamente €163.397), aproximadamente €753/m².
+
+https://realhunt.co/es/deal/us-hornell-house-163k-dkop
+
+### Casa de 1918 con dos porches cubiertos, pisos de madera y las reparaciones grandes ya realizadas en Roanoke
+
+163.444 € · Roanoke, Virginia · 190 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1918 en 1032 15th Street en Roanoke, Virginia, con los elementos grandes ya resueltos: un tejado de seis años, un sistema de calefacción y refrigeración reemplazado en 2026, líneas de agua PEX de la calle a través de toda la casa, ventanas aisladas tintadas, un drenaje francés y una puerta de tormenta nueva. Tres dormitorios, un baño, pisos de madera y baldosas abajo y madera debajo de la moqueta arriba, dos porches cubiertos, un sótano completo con conexiones de lavandería y un patio plano completamente cercado. Impuesto sobre la propiedad de aproximadamente US$1.526 por año. Pidiendo US$174.950 (aproximadamente €163.444), aproximadamente €860/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-163k-kndq
+
+### Rancho de campo con chimenea, dos terrazas traseras y garaje de dos coches en más de una acre cerca de Charlotte
+
+168.068 € · Charlotte, Michigan · 178 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de 1995 en 90 Flanders en un entorno campestre tranquilo en un camino asfaltado cerca de Charlotte, Michigan, en 1,13 acres. Tres dormitorios más una oficina o cuarto dormitorio, un baño grande, una sala de estar y una sala familiar con chimenea en extremos opuestos de la casa, una ventana de bahía, un porche delantero cubierto con barandillas de hierro forjado, dos terrazas traseras, un garaje para dos o más coches y un sótano completo con un nuevo sistema de impermeabilización desde mayo de 2026. Impuesto de propiedad aproximadamente 2.540 USD al año. Precio solicitado de 179.900 USD (aproximadamente 168.068 euros), aproximadamente 944 euros/m².
+
+https://realhunt.co/es/deal/us-charlotte-house-168k-latc
+
+### Casa de 1931 cuidada con porche delantero largo, cocina de cerezo y garaje para dos coches cerca de la Universidad de Elmira
+
+168.068 € · Elmira, New York · 188 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa meticulosamente cuidada de 1931 en 660 W Washington Avenue en Elmira, Nueva York, propiedad de una familia durante muchos años y a un par de manzanas del Centro Médico Arnot Ogden, LECOM y la Universidad de Elmira. Tres dormitorios de buen tamaño, uno y medio baños, porche delantero grande y largo, sala de estar y comedor espaciosos, cocina con armarios de cerezo y rincón para comer, sala de invierno junto a un dormitorio, terraza trasera, patio trasero cercado y garaje para dos coches. Impuesto sobre la propiedad aproximadamente US$4.997 al año. Precio solicitado US$179.900 (aproximadamente €168.068), aproximadamente €894/m².
+
+https://realhunt.co/es/deal/us-elmira-house-168k-o0nc
+
+### Casa actualizada y bien cuidada con garaje doble y huerto en una parte tranquila de Austin
+
+172.739 € · Austin, Minnesota · 188 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa bien cuidada de 1946 en 804 13th Avenue SW en un barrio tranquilo de Austin, Minnesota, actualizada en su totalidad. Tres dormitorios, dos baños, suelos de madera, una cocina con electrodomésticos de acero inoxidable, un sótano seco y habitable con buen almacenamiento, un hermoso patio trasero con vegetales y flores y un garaje doble; lista para mudarse. Impuesto sobre la propiedad aproximadamente US$1.504 al año. Se pide US$184.900 (aproximadamente €172.739), aproximadamente €919/m².
+
+https://realhunt.co/es/deal/us-austin-house-173k-k8lu
+
+### Casa azul renovada de dos plantas con cocina de cuarzo, tejado nuevo y garaje doble cerca del centro de Pontiac
+
+172.739 € · Pontiac, Illinois · 190 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos plantas de 1900 en 615 N Chicago Street en Pontiac, Illinois, en un lote extra grande de 90 por 120 pies a distancia a pie del centro, escuelas y parques, completamente renovada en los últimos dos años. Cuatro dormitorios, dos cuartos de baño completos, una sala familiar, una sala de estar de entrada, un dormitorio principal en la planta principal con su propio cuarto de baño, una cocina actualizada con armarios nuevos, una encimera de cuarzo y despensa y alacena integradas, un ático de acceso a pie, un sótano completo, un tejado nuevo en la casa y garaje, 17 ventanas nuevas, suelos nuevos, pintura y mini-splits y un garaje independiente para dos coches con puertas nuevas. El vendedor proporciona una garantía de vivienda de un año. Impuesto sobre la propiedad aproximadament
+
+https://realhunt.co/es/deal/us-pontiac-house-173k-ouqa
+
+### Casa espaciosa de cuatro dormitorios con cocina actualizada, una vidriera de colores y oficina garaje en Binghamton
+
+172.833 € · Binghamton, New York · 187 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1900 en 210 Clinton Street en Binghamton, Nueva York, cerca de tiendas, servicios y líneas de autobús. Cuatro dormitorios, un baño completo y medio en la planta baja más otros arriba, varias áreas de estar, suelos y pintura completamente nuevos, una cocina actualizada con armarios grises y electrodomésticos de acero inoxidable, una vidriera de colores, un porche delantero cubierto y un garaje para dos autos independiente con un medio baño, un área de oficina y almacenamiento. Impuesto de propiedad aproximadamente US$5.926 al año. Pidiendo US$185.000 (aproximadamente €172.833), aproximadamente €924/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-173k-f4zm
+
+### Rancho privado grande en más de tres acres al final de una calle sin salida cerca de Leesville
+
+176.102 € · Leesville, Louisiana · 277 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho espaciosa de 1955 en 190 Roberts Acres Road cerca de Leesville, Luisiana, en 3.18 acres al final de una calle sin salida con solo dos vecinos. Tres dormitorios, dos baños, aproximadamente 3.000 pies cuadrados, porche delantero cubierto, salas de estar revestidas de madera con grandes ventanas hacia el bosque, comedor, cocina grande y mucha privacidad. Precio solicitado US$188.500 (aproximadamente €176.102), aproximadamente €636/m².
+
+https://realhunt.co/es/deal/us-leesville-house-176k-y0gr
+
+### Rancho de ladrillo con ventanas nuevas, encimeras de granito, una sala familiar y patio vallado en El Dorado
+
+177.037 € · El Dorado, Arkansas · 201 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1968 en 511 Casa Linda Drive en El Dorado, Arkansas. Tres dormitorios, dos baños, una sala de estar formal y comedor, una gran sala familiar, ventanas nuevas, encimeras de granito, una espaciosa sala de lavandería, lavadora, secadora y nevera incluidas, un largo cobertizo, una terraza cubierta y un patio trasero vallado; impuestos muy bajos. Impuesto sobre la propiedad aproximadamente US$310 al año. Se pide US$189.500 (aproximadamente €177.037), aproximadamente €881/m².
+
+https://realhunt.co/es/deal/us-el-dorado-house-177k-n8fj
+
+### Casa señorial de 1905 con patio de ladrillo cubierto y garaje para dos coches y medio en un solar esquinero en Hoopeston
+
+177.410 € · Hoopeston, Illinois · 204 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa señorial de 1905 en 804 E Washington Street en Hoopeston, Illinois, en un generoso solar esquinero. Nuevos escalones de entrada en un hall aireado, gran sala de estar con chimenea y comedor a ambos lados, cocina con encimeras y suelos actualizados, medio baño en planta baja, tres dormitorios espaciosos, armario empotrado y baño renovado en piso superior, sótano con caldera actualizada, calentador de agua y sistema de ósmosis inversa, patio de ladrillo cubierto y garaje para 2.5 coches. Impuesto sobre la propiedad aproximadamente US$4.296 al año. Pidiendo US$189.900 (aproximadamente €177.410), aproximadamente €870/m².
+
+https://realhunt.co/es/deal/us-hoopeston-house-177k-7coz
+
+### Casa de ladrillo bien cuidada con chimenea, tres garajes y un edificio nuevo en un solar esquinero vallado en West Memphis
+
+177.410 € · West Memphis, Arkansas · 185 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo bien mantenida de 1956 en 1500 E Barton Avenue en West Memphis, Arkansas, en un solar esquinero cerca del centro de Memphis, Tennessee. Tres dormitorios, dos baños, más de 1.900 pies cuadrados, sala de estar con chimenea, vigas y puertas francesas, cocina con armarios de madera y electrodomésticos de acero inoxidable, sistema de alarma, todos los electrodomésticos incluidos, valla de hierro forjado en la parte frontal, valla de madera en la parte trasera, tres garajes y edificio nuevo. Impuesto sobre la propiedad aproximadamente US$1.325 al año. Pidiendo US$189.900 (aproximadamente €177.410), aproximadamente €959/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-177k-7pbo
+
+### Casa de ladrillo de cinco dormitorios actualizada con plano abierto, chimenea y patio cubierto en Sherwood, Lawton
+
+177.503 € · Lawton, Oklahoma · 177 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 1975 en 5320 NW Rotherwood Drive en el barrio de Sherwood de Lawton, Oklahoma, cerca de tiendas, restaurantes y entretenimiento. Cinco dormitorios, dos baños, un salón comedor de concepto abierto con chimenea y estantes incorporados, suelos de baldosas tipo tablones de madera, iluminación empotrada, una cocina actualizada con una isla grande y muchos armarios, una despensa grande, un garaje para dos autos y un patio trasero cubierto. Pidiendo US$189.999 (aproximadamente €177.503), aproximadamente €1.003/m².
+
+https://realhunt.co/es/deal/us-lawton-house-178k-rpjd
+
+### Casa de cuatro dormitorios con sala grandiosa de techo abovedado, chimenea, calefacción nueva y garaje doble cerca de parques en Tomah
+
+177.504 € · Tomah, Wisconsin · 192 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1900 en 514 W Benton Street en Tomah, Wisconsin, cerca de parques, escuelas y tiendas. Cuatro dormitorios, dos baños, sala grandiosa con techo abovedado, vigas de madera y chimenea, cocina con armarios de madera, suelos de aspecto madera, patio grande, garaje desapegado para dos coches, calefacción nueva en enero de 2025 y tejado de metal nuevo sobre la sala grandiosa en octubre de 2025. Impuesto sobre la propiedad aproximadamente US$2,813 al año. Pidiendo US$190,000 (aproximadamente €177,504), aproximadamente €924/m².
+
+https://realhunt.co/es/deal/us-tomah-house-178k-tgpy
+
+### Casa de 1945 completamente renovada donde cada dormitorio tiene su propio baño, en un solar grande en Napier Field cerca de Dothan
+
+181.241 € · Dothan, Alabama · 184 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1945 en 282 Central Street en la tranquila comunidad de Napier Field cerca de Dothan, Alabama, completamente renovada este año. Tres dormitorios espaciosos cada uno con su propio baño contiguo más medio baño para huéspedes, pintura fresca, nuevas luces, nuevos electrodomésticos de cocina, calentador de agua nuevo, revestimiento de vinilo, porche cubierto, solar de 0.45 acres con sección parcialmente vallada para mascotas, cochera adosada y cochera para dos coches separada, a pocos minutos del aeropuerto. Pidiendo US$194.000 (aproximadamente €181.241), aproximadamente €985/m².
+
+https://realhunt.co/es/deal/us-dothan-house-181k-pnsh
+
+### Rancho de mediados de siglo con dos áreas de estar, cocina con encimera de piedra y larga cochera en Longview
+
+181.241 € · Longview, Texas · 209 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de mediados de siglo de 1967 en 1505 Berry Lane en Longview, Texas, en un tercio de acre. Tres dormitorios, dos baños, dos áreas de estar espaciosas con pared de ladrillo destacada, pisos mejorados, una cocina con encimeras de piedra, un backsplash a juego, muchos armarios y una barra desayunadora, una suite principal con ducha independiente y un armario grande, armarios empotrados con estantes en los otros dormitorios y una larga cochera. El anuncio menciona un préstamo asumible al 3,85%. Impuesto predial aproximadamente US$4.429 anuales. Precio solicitado US$194.000 (aproximadamente €181.241), aproximadamente €867/m².
+
+https://realhunt.co/es/deal/us-longview-house-181k-0w6m
+
+### Casa de 1900 reformada con porche envolvente, cocina nueva y calefacción y aire nuevo en Mexico, Missouri
+
+182.175 € · Mexico, Missouri · 202 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa encantadora de una planta y media de 1900 en 726 W Monroe Street en Mexico, Missouri, bellamente reformada y lista para entrar. Tres dormitorios (dos en la planta principal), un baño completamente reformado, una cocina nueva con armarios de cierre suave, electrodomésticos nuevos y salpicadero de azulejos, una zona de desayuno, un comedor formal con asiento de ventana, suelos nuevos en toda la casa, un sistema HVAC nuevo, un mini split en el piso superior, un calentador de agua nuevo, canaletas y línea de agua nueva, un sótano sin terminar, un porche envolvente y una terraza trasera de 8 por 10 pies; impuestos muy bajos. Impuesto sobre la propiedad aproximadamente US$682 al año. Pidiendo US$195.000 (aproximadamente €182.175), aproximadamente €902/m².
+
+https://realhunt.co/es/deal/us-mexico-house-182k-hvyj
+
+### Gran casa rambler con dos cocinas, sala familiar y amplia terraza en un lote esquinero en Albert Lea
+
+182.175 € · Albert Lea, Minnesota · 235 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una gran casa rambler de 1951 en 430 Columbus Avenue en un lote esquinero en Albert Lea, Minnesota, en buen estado. Dos dormitorios de buen tamaño y una sala flexible para un tercero en la planta principal, dos baños, un comedor casi formal, una amplia sala de estar frontal, una acogedora sala familiar trasera que se abre a una amplia terraza, y en la planta inferior una segunda cocina grande con comedor y sala de estar junto al garaje. Impuesto de propiedad alrededor de US$2.098 al año. Precio de venta US$195.000 (aproximadamente €182.175), alrededor de €775/m².
+
+https://realhunt.co/es/deal/us-albert-lea-house-182k-cgxy
+
+### Casa rancho con cocina de granito, baño con bañera de hidromasaje, paneles solares y un patio grande cercado en las escuelas de Mount Zion
+
+182.175 € · Decatur, Illinois · 206 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de 1955 en 3045 Turpin Road en Decatur, Illinois, en el distrito escolar de Mount Zion, en casi media acre. Tres dormitorios, dos baños, un salón comedor abierto recién pintado y cocina con armarios blancos, encimeras de granito y todos los electrodomésticos, un nivel inferior con una gran sala de estar, una barra, un despacho y un baño con dos lavabos, una bañera de hidromasaje y una ducha independiente, un ventilador para toda la casa, un patio trasero grande cercado con patio con pérgola y un corral para perros cercado, y paneles solares que el vendedor pagará con la oferta correcta. Impuesto de propiedad aproximadamente US$3.404 al año. Pidiendo US$195.000 (aproximadamente €182.175), aproximadamente €884/m².
+
+https://realhunt.co/es/deal/us-decatur-house-182k-x9h4
+
+### Amplio rancho de ladrillo listo para mudarse con mucho almacenamiento y taller en la parte trasera en Sulphur
+
+184.978 € · Sulphur, Louisiana · 183 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo lista para mudarse de 1962 en 248 Madison Street en Sulphur, Luisiana, en un tercio de acre. Tres dormitorios grandes, dos baños, amplias salas de estar y comedores con suelos de azulejo, una cocina con armarios de madera y claraboya, mucho almacenamiento dentro y fuera, y un edificio anexo para una sala, taller o sala de aficiones. Se pide US$198.000 (aproximadamente €184.978), aproximadamente €1.011/m².
+
+https://realhunt.co/es/deal/us-sulphur-house-185k-24n3
+
+### Casa de rancho de ladrillo luminosa con madera dura restaurada, sala familiar con estufa de gas y patio cercado en Newton
+
+185.445 € · Newton, Kansas · 212 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de rancho de ladrillo de 1958 en 317 Alice Avenue en Newton, Kansas, recién pintada interior y en los remates exteriores. Dos dormitorios, dos baños, suelos de madera dura restaurados en la sala de estar y dormitorios, una pared de ventanas, una cocina con encimeras de Corian, un microondas y frigorífico nuevos, una amplia sala familiar añadida con una estufa de gas, árboles de sombra maduros, un patio trasero cercado, un garaje adosado y un cobertizo de almacenamiento. Impuesto de propiedad alrededor de US$3.507 al año. Precio de venta US$198.500 (aproximadamente €185.445), alrededor de €875/m².
+
+https://realhunt.co/es/deal/us-newton-house-185k-jwl3
+
+### Casa de carruajes de 1827 renovada con habitación de cuatro estaciones, patio con pérgola y una valla de hierro antiguo en Elmira
+
+185.818 € · Elmira, New York · 186 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+La casa de carruajes Coleman de 1827 en 16 Coleman Avenue en Elmira, Nueva York, renovada con un tejado nuevo, caldera, calentador de agua bajo demanda, servicio de 200 amperios, suelos LVP, electrodomésticos de cocina y pintura interior y exterior. Tres dormitorios, dos baños, una habitación de cuatro estaciones, un patio vertido con una pérgola, sin casa inmediatamente al lado en ninguno de los lados, una valla de hierro forjado antiguo que una vez perteneció a la familia Langdon, la familia política de Mark Twain, y un garaje independiente para dos autos junto a un patio lateral espacioso. Impuesto de propiedad aproximadamente US$4.683 al año. Pidiendo US$198.900 (aproximadamente €185.818), aproximadamente €999/m².
+
+https://realhunt.co/es/deal/us-elmira-house-186k-yw8e
+
+### Casa de ladrillo limpia con gran sala de estar, patio cubierto y árboles frutales en el jardín en Marshall
+
+185.912 € · Marshall, Texas · 181 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo limpia y acogedora de 1960 en 810 Caddo Street en Marshall, Texas. Tres dormitorios, dos baños, una amplia zona de estar, un gran comedor, suelos de azulejo tipo madera duradero, pintura reciente en la mayor parte de la casa, un salpicadero de cocina nuevo, un espacio exterior cubierto que podría convertirse en aparcamiento y un jardín con árboles de manzana silvestre, caqui y ciruela y hierbas aromáticas. Impuesto de propiedad alrededor de US$3.576 al año. Precio de venta US$199.000 (aproximadamente €185.912), alrededor de €1.027/m².
+
+https://realhunt.co/es/deal/us-marshall-house-186k-5g4d
+
+### Casa de dos niveles espaciosa con cuatro dormitorios, sótano con salida y terraza sobre un patio cercado en Richmond
+
+185.912 € · Richmond, Kentucky · 196 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos niveles espaciosa en 136 Hager Drive en Richmond, Kentucky, con más de 2.100 pies cuadrados. Cuatro dormitorios, dos baños, habitaciones luminosas, varias áreas de estar, un sótano terminado con salida y una terraza grande con vistas al patio trasero cercado. Pidiendo US$199.000 (aproximadamente €185.912), aproximadamente €949/m².
+
+https://realhunt.co/es/deal/us-richmond-house-186k-wyac
+
+### Casa espaciosa con tres baños, cocina-comedor abierta grande y terraza cubierta en Hastings
+
+185.912 € · Hastings, Nebraska · 225 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1910 en 1322 W 4th Street en Hastings, Nebraska. Tres dormitorios, tres baños, una amplia cocina abierta y espacio de comedor para fiestas y reuniones, suelos de madera en los dormitorios, aire acondicionado, calefacción y calentador de agua más nuevos, una amplia terraza y patio cubiertos, un porche delantero y un camino de entrada con espacio para añadir un garaje. Impuesto sobre la propiedad aproximadamente US$2.898 al año. Pidiendo US$199.000 (aproximadamente €185.912), aproximadamente €826/m².
+
+https://realhunt.co/es/deal/us-hastings-house-186k-idps
+
+### Rancho recientemente modernizado con chimenea de piedra, cocina gris y sala de familia de nivel inferior en Hibbing
+
+195.254 € · Hibbing, Minnesota · 213 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho recientemente modernizada de 1960 en 416 Highland Drive en Hibbing, Minnesota. Tres dormitorios, dos baños, pintura fresca, fixtures de luz nuevos y herrajes, distribución de planta abierta con chimenea de piedra y suelos de madera, cocina con armarios grises y electrodomésticos de acero inoxidable, sala de familia de nivel inferior lista para sala de cine o juegos y garaje adjunto. Impuesto sobre la propiedad aproximadamente 2.082 dólares estadounidenses al año. Precio solicitado 209.000 dólares estadounidenses (aproximadamente 195.254 euros), aproximadamente 917 euros/m².
+
+https://realhunt.co/es/deal/us-hibbing-house-195k-pmt7
+
+### Casa de 1910 con carpintería hermosa, techo nuevo, porche cubierto y patio vallado en Connellsville
+
+196.095 € · Connellsville, Pennsylvania · 178 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa atractiva de 1910 en 1212 Vine Street en Connellsville, Pennsylvania, llena de carácter. Tres dormitorios, dos baños, carpintería hermosa, techo nuevo, porche delantero cubierto, patio trasero, sala de estar espaciosa, comedor, habitación extra para oficina o juegos, cocina con encimeras más nuevas, ático terminado, garaje independiente y patio vallado. Impuesto sobre la propiedad aproximadamente 1.580 dólares estadounidenses al año. Precio solicitado 209.900 dólares estadounidenses (aproximadamente 196.095 euros), aproximadamente 1.102 euros/m².
+
+https://realhunt.co/es/deal/us-connellsville-house-196k-abb2
+
+### Casa de cuatro dormitorios recién pintada con moqueta nueva, terraza trasera y garaje doble en el norte de Moorhead
+
+200.766 € · Moorhead, Minnesota · 193 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1979 en 1239 19th Street N en Moorhead, Minnesota. Cuatro dormitorios, dos baños, más de 2.000 sq ft, pintura fresca en todo, moqueta totalmente nueva en el piso superior, puertas correderas a una terraza trasera, patio verde con árboles maduros y un garaje separado de dos plazas generosamente dimensionado. Impuesto de propiedad aproximadamente US$3.096 al año. Precio solicitado US$214.900 (aproximadamente €200.766), aproximadamente €1.040/m².
+
+https://realhunt.co/es/deal/us-moorhead-house-201k-k8r0
+
+### Casa de cuatro dormitorios modernizada lista para mudanza vendida amueblada, con techo de metal y cochera en Roanoke
+
+200.766 € · Roanoke, Virginia · 179 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa impecablemente mantenida, lista para mudanza de 1946 en 1602 Gladstone en Roanoke, Virginia, vendida completamente amueblada con sus electrodomésticos. Cuatro dormitorios, un baño, suelos LVP nuevos, pintura fresca interior y exterior, azulejos nuevos en baño y cocina, techo de metal más nuevo, aire acondicionado central y caldera de gas, porche delantero cubierto, patio grande con canteros elevados, cochera y cobertizo de almacenamiento. Impuesto sobre la propiedad aproximadamente 1.892 dólares estadounidenses al año. Precio solicitado 214.900 dólares estadounidenses (aproximadamente 200.766 euros), aproximadamente 1.122 euros/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-201k-v1ot
+
+### Casa rancho espaciosa de ladrillo con aparcamiento cubierto para autocaravana y gran patio al final de la calle en Goodwin Heights, El Dorad
+
+200.859 € · El Dorado, Arkansas · 227 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho espaciosa de ladrillo en 500 Carol Avenue en una parcela grande de 0,38 acres al final de la calle en el barrio bien querido de Goodwin Heights en El Dorado, Arkansas. Cuatro dormitorios, tres baños, garaje adosado, aparcamiento cubierto para autocaravana, gran edificio de almacenamiento y amplio patio trasero abierto. Impuesto sobre la propiedad aproximadamente 1.759 dólares estadounidenses anuales. Precio solicitado 215.000 dólares estadounidenses (aproximadamente 200.859 euros), aproximadamente 885 euros/m².
+
+https://realhunt.co/es/deal/us-el-dorado-house-201k-nfak
+
+### Casa de rancho cerca del bosque con habitación de cuatro estaciones, cocina de granito y suite de invitados sobre el garaje en Decatur
+
+204.596 € · Decatur, Illinois · 222 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1958 en 3425 N University Avenue, hacia el extremo boscoso de la calle en Decatur, Illinois, en casi media hectárea. Cuatro dormitorios, tres baños, 2.386 pies cuadrados terminados más una habitación de cuatro estaciones de 378 pies cuadrados con ventanas alrededor, suelos de baldosa y calefacción propia, sala de estar y sala familiar, cocina con encimeras de granito y barra desayunadora, dormitorio principal con baño propio, cuarto dormitorio con baño completo y HVAC propio sobre el garaje y dos entradas. Impuesto de propiedad aproximadamente US$5.213 anuales. Se pide US$219.000 (aproximadamente €204.596), aproximadamente €922/m².
+
+https://realhunt.co/es/deal/us-decatur-house-205k-jdz2
+
+### Casa de cuatro dormitorios con una galería acristalada, una pérgola, un invernadero y un garaje doble en 0,8 hectáreas en la Meseta en Meadv
+
+205.437 € · Meadville, Pennsylvania · 216 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1958 en 1171 Ridgemont Drive en la sección trasera solicitada de la Meseta en Meadville, Pensilvania, en 0,8 hectáreas con árboles maduros. Cuatro dormitorios arriba, dos baños y medio, hermosos pisos de madera dura, una galería acristalada que se abre a una pérgola y terraza del patio trasero, un porche cubierto, un invernadero conectado, un garaje para dos coches, un camino pavimentado y conexiones de lavandería listas en tres niveles. Impuesto sobre la propiedad de aproximadamente US$5.770 por año. Pidiendo US$219.900 (aproximadamente €205.437), aproximadamente €951/m².
+
+https://realhunt.co/es/deal/us-meadville-house-205k-mogh
+
+### Casa de dos pisos de 1930 reformada con cinco dormitorios, cocina de granito, tejado nuevo y gran taller en dos lotes en Okmulgee
+
+205.437 € · Okmulgee, Oklahoma · 203 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una hermosa casa de dos pisos de 1930 reformada en 918 S Florida Street en el corazón de Okmulgee, Oklahoma, en dos lotes generosos. Cinco dormitorios, dos baños completos, salas formales de estar y comedor, suelos de madera, una cocina actualizada con encimeras de granito, un revestimiento de azulejos, carpintería fina y electrodomésticos de acero inoxidable, una despensa, una gran sala de lavandería, iluminación LED nueva y ventiladores, pintura fresca, tejado y revestimiento completamente nuevos, dos sistemas HVAC, un calentador de agua nuevo, un gran porche delantero con barandillas de hierro, una terraza de madera, un garaje taller y un cobertizo de almacenamiento. Impuesto sobre la propiedad aproximadamente 418 USD anuales. Precio solicitado 219.900 USD (aproximadamente 205.437 €), a
+
+https://realhunt.co/es/deal/us-okmulgee-house-205k-qakt
+
+### Casa impecable lista para mudarse con cocina espaciosa de madera, moqueta nueva y sala familiar de nivel inferior en Saint Cloud
+
+205.437 € · Saint Cloud, Minnesota · 190 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa impecable lista para mudarse de 1960 en 344 25th Avenue N en Saint Cloud, Minnesota. Cuatro dormitorios, dos baños, moqueta nueva, pintura fresca, accesorios de iluminación renovados, conductos limpios, cocina abierta espaciosa con armarios de madera, sala de estar luminosa, tres dormitorios y baño completo en la planta principal, nivel inferior con gran sala familiar, cuarto dormitorio con ventana de salida y baño de tres cuartos, y patio trasero acogedor. Impuesto de propiedad aproximadamente US$2.746 al año. Precio solicitado US$219.900 (aproximadamente €205.437), aproximadamente €1.081/m².
+
+https://realhunt.co/es/deal/us-saint-cloud-house-205k-zc1o
+
+### Rancho con sala de estar con paneles, oficina, terraza nueva y gran huerto en media hectárea en Winona
+
+205.531 € · Winona, Minnesota · 200 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de 1972 en 4618 W 5th Street en una generosa media hectárea en Winona, Minnesota. Tres dormitorios, dos baños, oficina privada en el hogar, piso nuevo en la mayoría de la casa, sala de estar con paneles de madera, zona de comedor, cocina con armarios de madera y claraboya, sala de familia de nivel inferior, gran cuarto de lavandería, terraza trasera nueva, gran huerto y garaje independiente. Impuesto de propiedad aproximadamente US$1.992 al año. Pidiendo US$220.000 (aproximadamente €205.531), aproximadamente €1.028/m².
+
+https://realhunt.co/es/deal/us-winona-house-206k-i9c7
+
+### Casa de campo de dos plantas de 1930 con cocina de granito, sótano y garaje en 1,78 acres con vistas a tierras de cultivo cerca de El Campo
+
+205.531 € · El Campo, Texas · 210 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos plantas con encanto de 1930 en 676 County Road 426 en aproximadamente 1,7 acres cerca de una tranquila comunidad rural fuera de El Campo, Texas, sin restricciones y con tierras de cultivo colindantes para vistas abiertas y privacidad. Cuatro dormitorios, dos baños y medio, 2.265 pies cuadrados más un sótano, amplias áreas de estar y comedor, encimeras de granito, suelos tipo madera, una terraza trasera, árboles de sombra maduros y un garaje independiente. Impuesto sobre la propiedad de aproximadamente 5.176 USD al año. Precio de salida 220.000 USD (aproximadamente 205.531 euros), aproximadamente 979 euros/m².
+
+https://realhunt.co/es/deal/us-el-campo-house-206k-ql4b
+
+### Casa acogedora con buhardilla, dos zonas de estar, suelos de madera y porche acristalado en el centro de Mayfield
+
+210.108 € · Mayfield, Kentucky · 237 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa acogedora de 1960 en 710 Pryor Street en el centro de Mayfield, Kentucky, a corta distancia a pie de Mayfield High School. Cuatro dormitorios, dos baños completos, dos zonas de estar con suelos de madera, comedor formal, cocina con armarios de madera y suelos nuevos, unidad de aire acondicionado nueva en la planta superior, porche trasero acristalado, paisajismo fresco y porche delantero cubierto. Precio solicitado US$224.900 (aproximadamente €210.108), aproximadamente €887/m².
+
+https://realhunt.co/es/deal/us-mayfield-house-210k-xcvi
 
 ### Condominio listo para entrar de 2 dormitorios con cocina nueva, Old Norwood Park, Chicago
 
@@ -2610,6 +4722,190 @@ Un condominio de planta baja de aproximadamente 900 pies cuadrados en Old Norwoo
 
 https://realhunt.co/es/deal/us-chicago-old-norwood-park-6022-230k
 
+### Colonial completamente refrescado de cinco dormitorios con pisos nuevos, un calefactor nuevo y una cocina de campo en el pueblo de Bath
+
+213.939 € · Bath, New York · 247 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una gran casa colonial de 1900 en 8 Campbell Street en el pueblo de Bath, Nueva York, en un lote de 0,3 acres, completamente refrescada de arriba a abajo. Cinco dormitorios, dos baños, más de 2.600 sq ft, pisos completamente nuevos en todas partes, pintura nueva dentro y fuera, un calefactor y calentador de agua nuevos, una cocina de campo espaciosa con un juego completo de electrodomésticos nuevos y lavandería en la planta baja. Impuesto sobre la propiedad de aproximadamente US$6.895 por año. Pidiendo US$229.000 (aproximadamente €213.939), aproximadamente €866/m².
+
+https://realhunt.co/es/deal/us-bath-house-214k-i6sb
+
+### Casa de cinco dormitorios con escalera abierta, suelos efecto madera, cocina blanca y garaje doble adosado en Michigan City
+
+213.939 € · Michigan City, Indiana · 221 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1955 en 304 Hoyt Street en Michigan City, Indiana, cerca de tiendas, escuelas y parques. Cinco dormitorios, dos baños completos, aproximadamente 2.600 pies cuadrados de espacio habitable, una escalera abierta, suelos efecto madera, puertas correderas al patio, una cocina blanca con electrodomésticos de acero inoxidable y un garaje adosado de dos plazas. Impuesto sobre la propiedad aproximadamente US$2.026 al año. Se pide US$229.000 (aproximadamente €213.939), aproximadamente €968/m².
+
+https://realhunt.co/es/deal/us-michigan-city-house-214k-w2yp
+
+### Casa de cuatro dormitorios con pintura fresca, cocina de madera con electrodomésticos de acero inoxidable, patio privado y conexión para aut
+
+213.939 € · Minot, North Dakota · 186 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1957 en 410 SW 17th Avenue en Minot, Dakota del Norte. Cuatro dormitorios, dos baños, pintura fresca en la planta principal, sala de estar con ventana grande y suelos tipo madera, cocina con armarios de madera y electrodomésticos de acero inoxidable actualizados, patio trasero privado con espacio para disfrutar del aire libre, conexión para autocaravana de 50 amperios y garaje separado. Impuesto sobre la propiedad aproximadamente 2.796 dólares estadounidenses anuales. Precio solicitado 229.000 dólares estadounidenses (aproximadamente 213.939 euros), aproximadamente 1.150 euros/m².
+
+https://realhunt.co/es/deal/us-minot-house-214k-bzer
+
+### Casa majestuosa blanca de 1878 con chimenea, vestíbulo con escalera, pérgola y garaje doble en el centro de Jamestown
+
+214.780 € · Jamestown, North Dakota · 239 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa distintiva de dos pisos y medio de 1878 en 514 2nd Avenue SE en el corazón de Jamestown, Dakota del Norte, en un lote espacioso de 100 por 138 pies. Cuatro dormitorios, dos baños, más de 2.500 pies cuadrados, generosas salas de estar y comedor con chimenea, una escalera de madera, ventanas luminosas, una pérgola trasera y un garaje para dos coches. Impuesto sobre la propiedad aproximadamente US$3.233 al año. Se pide US$229.900 (aproximadamente €214.780), aproximadamente €899/m².
+
+https://realhunt.co/es/deal/us-jamestown-house-215k-3vwf
+
+### Casa de 1920 meticulosamente conservada con porche cubierto, chimenea, terraza de segundo piso y casa de carruajes de dos pisos en Piqua
+
+214.780 € · Piqua, Ohio · 197 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1920 meticulosamente mantenida en 1001 Washington Avenue en una parcela de esquina ajardinada en Piqua, Ohio. Cuatro dormitorios, dos baños completos, porche frontal cubierto, suelos de madera en el vestíbulo, escalera abierta, zona de estar centrada en una chimenea decorativa, comedor formal con paredes estilo shadowbox, rincón de desayuno con despensa y barra de desayuno, estudio con baño completo en la planta baja, terraza cubierta de segundo piso, patio privado trasero con terraza y patio, casa de carruajes de dos pisos para dos coches con almacenamiento arriba y sótano con sótano con sala de recreo y taller. Pidiendo US$229,900 (aproximadamente €214,780), aproximadamente €1,090/m².
+
+https://realhunt.co/es/deal/us-piqua-house-215k-vbri
+
+### Casa de 1926 con cinco dormitorios, lavandería en planta principal, garaje doble y gran solar de esquina cercado en Hammond
+
+214.780 € · Hammond, Indiana · 218 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1926 en 6846 Illinois Avenue en Hammond, Indiana, en un gran solar de esquina completamente cercado. Cinco dormitorios de tamaño generoso, uno y medio baños, suelos tipo madera, una cocina con armarios blancos, lavandería a nivel principal, un gran garaje para dos coches con estacionamiento adicional en la entrada y un cobertizo de almacenamiento. Impuesto inmobiliario aproximadamente 4.304 dólares estadounidenses al año. Precio solicitado 229.900 dólares estadounidenses (aproximadamente 214.780 euros), aproximadamente 985 euros/m².
+
+https://realhunt.co/es/deal/us-hammond-house-215k-5izl
+
+### Casa de tres dormitorios con loft superior y terraza, suite en planta principal y garaje doble en Bradford
+
+214.780 € · Bradford, Pennsylvania · 220 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1984 en 36 Valleybrook Drive en una parte muy buscada de Bradford, Pensilvania. Tres dormitorios y dos baños completos en la planta principal, incluyendo un dormitorio principal con su propio baño y lavandería, una cocina grande tipo comedor con puertas correderas a la terraza trasera, una sala de estar, un loft superior espacioso con su propia terraza, almacenamiento en el ático, un patio grande y un garaje adosado para dos autos. Impuesto sobre la propiedad aproximadamente US$4,694 al año. Pidiendo US$229,900 (aproximadamente €214,780), aproximadamente €976/m².
+
+https://realhunt.co/es/deal/us-bradford-house-215k-0p16
+
+### Casa vintage espaciosa de 1880 con cocina de isla actualizada, ventanas salientes y habitaciones generosas a un paseo del centro de La Porte
+
+214.873 € · La Porte, Indiana · 223 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa vintage espaciosa de 1880 en 611 Niles Street en La Porte, Indiana, a corta distancia a pie de cafeterías del centro, el mercado de granjeros y tiendas de antigüedades. Tres dormitorios, dos baños, un vestíbulo y escalera con azulejos de pizarra, espacios de vida generosos y flexibles con ventanas salientes y suelos de madera pintada, y una cocina actualizada y ubicada centralmente con una isla con encimera de madera, una despensa, mucho almacenamiento y un área de desayuno. Impuesto sobre la propiedad aproximadamente US$1.062 al año. Se pide US$230.000 (aproximadamente €214.873), aproximadamente €964/m².
+
+https://realhunt.co/es/deal/us-la-porte-house-215k-5xdp
+
+### Colonial en el Oaks Historic District con madera original, despacho y jardín con pérgola en medio acre en Beaumont
+
+216.741 € · Beaumont, Texas · 221 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa colonial de 1962 en 2625 Gladys Avenue en el Oaks Historic District de Beaumont, Texas, en casi medio acre. Tres dormitorios y dos baños completos arriba, medio baño abajo, despacho, suelos de madera originales en toda la casa, salas de estar y comedor formal, cocina actualizada con encimeras de granito y armarios modernos, mucho almacenamiento y elementos incorporados y un patio trasero con pérgola cubierta y árboles maduros. Impuesto de propiedad aproximadamente US$4.328 anuales. Precio solicitado US$232.000 (aproximadamente €216.741), aproximadamente €981/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-217k-yale
+
+### Rancho de ladrillo bien cuidado con dos áreas de vida, un estudio brillante, una despensa de ensueño y un cobertizo en una calle tranquila e
+
+219.077 € · Minden, Louisiana · 208 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bien mantenida de 1952 en 405 Tatum Street en una calle tranquila en Minden, Luisiana, en casi media acre. Tres dormitorios, dos baños, dos áreas de vida separadas, un comedor, una sala adicional para oficina o juegos, un estudio con muchas ventanas, un dormitorio principal con paneles de pino nudoso, una despensa enorme con estantes, una gran sala de lavandería, un cobertizo con patio de hormigón, un edificio de almacenamiento con energía, un patio trasero privado con cuatro drenajes franceses e impuestos muy bajos. Impuesto sobre la propiedad de aproximadamente US$671 al año. Pidiendo US$234.500 (aproximadamente €219.077), aproximadamente €1.053/m².
+
+https://realhunt.co/es/deal/us-minden-house-219k-u40e
+
+### Casa de campo con porche acristalado, taller y almacén en 2 acres dentro de los límites de la ciudad de Booneville
+
+219.451 € · Booneville, Mississippi · 202 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de campo bien mantenida en 100 Cindy Lane en 2 acres dentro de los límites de la ciudad de Booneville, Mississippi, a cinco minutos de escuelas, Northeast Mississippi Community College, restaurantes y tiendas. Cuatro dormitorios, tres baños, aproximadamente 2.200 pies cuadrados, cocina con armarios crema y electrodomésticos de acero inoxidable, suelos de madera, porche trasero acristalado, patio amplio, taller para aficiones o equipos y almacén independiente. Impuesto de propiedad aproximadamente US$1.351 al año. Precio de salida US$234.900 (aproximadamente €219.451), aproximadamente €1.086/m².
+
+https://realhunt.co/es/deal/us-booneville-house-219k-2m7c
+
+### Casa rancho de ladrillo bien construida con sótano completo, patio regado y garaje de tamaño extra en un vecindario top de Great Bend
+
+219.451 € · Great Bend, Kansas · 274 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo macizo bien construida de 1961 en 1720 Lincoln Street en uno de los vecindarios más buscados de Great Bend, Kansas, en un lote espacioso con árboles maduros. Aproximadamente 1.685 pies cuadrados en la planta principal con tres dormitorios, dos baños, sala de estar, despacho y lavandería en planta principal, más sótano completo con gran sala familiar, sala de recreo que podría ser un cuarto dormitorio y mucho almacenamiento, patio regado, paisajismo establecido y garaje para dos autos de tamaño extra para taller. Impuesto sobre la propiedad aproximadamente US$4.664 anuales. Precio solicitado US$234.900 (aproximadamente €219.451), aproximadamente €801/m².
+
+https://realhunt.co/es/deal/us-great-bend-house-219k-av4e
+
+### Casa de ladrillo tipo rancho bien cuidada con tejado nuevo, HVAC nuevo y dos garajes en Hays
+
+219.544 € · Hays, Kansas · 194 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho bien mantenida de 1947 en 1507 Holmes Road en Hays, Kansas. Tres dormitorios, dos baños, tejado nuevo en 2023, HVAC nuevo en 2021, calentador de agua nuevo en 2025, una cocina con armarios negros, estanterías con aspecto de madera y electrodomésticos de acero inoxidable, espacio vital cómodo, un garaje adjunto para un coche más un garaje separado para un coche, una caseta de almacenamiento y un porche trasero sombreado. Impuesto sobre la propiedad aproximadamente 2.853 dólares estadounidenses al año. Pidiendo 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 1.132 euros/m².
+
+https://realhunt.co/es/deal/us-hays-house-220k-q0si
+
+### Casa de 1900 con porche delantero, solarium, suelos de madera, cocina con isla y garaje doble en Beaver Dam
+
+219.544 € · Beaver Dam, Wisconsin · 195 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa sólida y llena de carácter de 1900 en 110 S Vita Avenue en Beaver Dam, Wisconsin. Tres dormitorios, uno y medio baños, 2.104 pies cuadrados, un acogedor porche delantero, un atractivo solarium, suelos de madera, una espaciosa cocina con isla, un comedor formal, un despacho o cuarto adicional, un ático transitable, ventanas de planta principal actualizadas, un patio manejable y un garaje para dos coches. Impuesto inmobiliario aproximadamente 2.939 dólares estadounidenses al año. Precio solicitado 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 1.126 euros/m².
+
+https://realhunt.co/es/deal/us-beaver-dam-house-220k-6gk0
+
+### Casa de ladrillo lista para entrar a vivir con suelos de madera, cocina blanca con barra desayunadora y taller en sótano en Tupelo
+
+219.544 € · Tupelo, Mississippi · 186 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo bien mantenida y lista para entrar a vivir en 901 Lincoln Drive en una esquina grande en Lee Acres, Tupelo, Misisipi, a pocos minutos del centro y del North Mississippi Medical Center. Tres dormitorios, dos baños y medio, aproximadamente 2.000 pies cuadrados incluyendo un sótano parcialmente terminado, una sala de estar espaciosa, suelos de madera en la planta principal, una cocina abierta y comedor con armarios blancos y barra desayunadora, un taller en sótano sin terminar, un garaje adosado individual, un tejado y estufa de aproximadamente 5 años y HVAC de aproximadamente 3 años. Impuesto sobre la propiedad aproximadamente US$1.644 al año. Se pide US$235.000 (aproximadamente €219.544), aproximadamente €1.180/m².
+
+https://realhunt.co/es/deal/us-tupelo-house-220k-ilfw
+
+### Casa espaciosa con cocina de isla, sótano acabado con salida, garaje y cobertizos cerca de los senderos en Caribou
+
+219.544 € · Caribou, Maine · 224 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1972 en 19 Country Road en un barrio deseable de Caribou, Maine, con fácil acceso a senderos para motos de nieve y cuatrimotos. Tres o más dormitorios, uno y medio baños, cocina grande con isla, despensa y área de escritorio, comedor independiente, sala de estar espaciosa y sala familiar, sótano acabado con salida, área de cocina y tres habitaciones adicionales, calefacción por zócalo de agua caliente, garaje independiente, dos cobertizos y entrada pavimentada. Impuesto de propiedad aproximadamente US$3.509 al año. Precio de salida US$235.000 (aproximadamente €219.544), aproximadamente €980/m².
+
+https://realhunt.co/es/deal/us-caribou-house-220k-oifw
+
+### Casa de estilo rústico de troncos con techos abovedados, suite loft con jacuzzi y lote de esquina cercado en Great Bend
+
+222.347 € · Great Bend, Kansas · 304 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una única casa de estilo rústico de troncos de 1975 en 2608 Harrison Street en un lote de esquina espacioso en un barrio buscado de Great Bend, Kansas. Cuatro dormitorios más un quinto no conforme, tres baños, impresionantes techos de tronco abovedados, una cocina que se abre al área de comedor, un dormitorio de estilo loft con su propio baño, una bañera de jacuzzi y un gran vestidor, un gran patio cercado con aspersores y un garaje adjunto para dos coches. Impuesto sobre la propiedad aproximadamente US$4.573 al año. Precio solicitado US$238.000 (aproximadamente €222.347), aproximadamente €731/m².
+
+https://realhunt.co/es/deal/us-great-bend-house-222k-eiwn
+
+### Casa de 1927 reimaginada con cocina con isla para chef, chimenea, solarium y suite principal en la planta baja cerca de Southwestern College
+
+223.281 € · Winfield, Kansas · 205 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa hermosamente actualizada de 1927 en 223 N College Street, en una calle arbolada a pocos pasos de Southwestern College en Winfield, Kansas. Cuatro dormitorios, dos baños, pintura fresca, suelos nuevos mezclados con madera original, una sala de estar con chimenea y estanterías empotradas, una cocina de chef con una isla de gran tamaño y una placa de cocción a gas, una suite principal en la planta baja, tres dormitorios en la planta superior, un solarium trasero soleado con una corredera nueva que da a un porche cubierto, terrenos paisajísticos y una caseta de jardín. El anuncio menciona hasta 5.000 dólares en concesiones del vendedor. Impuesto sobre la propiedad aproximadamente 3.873 dólares estadounidenses al año. Pidiendo 239.000 dólares estadounidenses (aproximadamente 223.281 eu
+
+https://realhunt.co/es/deal/us-winfield-house-223k-xr6w
+
+### Casa familiar con piscina enterrada, suelos de madera, chimenea de ladrillo y dos zonas de estar en Estate Drive, Beaumont
+
+224.122 € · Beaumont, Texas · 207 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa familiar en 4745 Estate Drive en Beaumont, Texas, en una tercera parte de un acre. Tres dormitorios, tres baños, garaje para dos coches más cobertizo adicional, suelos de madera, sala de estar con chimenea de ladrillo, dos zonas de estar o un cuarto dormitorio con su propio baño, cocina luminosa y patio trasero espacioso con piscina enterrada. Impuesto de propiedad aproximadamente US$5.367 anuales. Precio solicitado US$239.900 (aproximadamente €224.122), aproximadamente €1.083/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-224k-gjrh
+
+### Casa reimaginada de 1946 con cocina de cuarzo negro y oro, suelos de madera, dormitorio en planta principal y sótano terminado en Martinsvil
+
+224.122 € · Martinsville, Virginia · 226 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa bellamente reimaginada de 1946 en 904 Spruce Street en Martinsville, Virginia, rediseñada con acabados de alta gama. Cuatro dormitorios, tres baños estilo spa, una sorprendente cocina de concepto abierto en negro y oro con encimeras de cuarzo e isla, suelos de madera restaurados, iluminación de impacto, una zona de estar abovedada, un dormitorio principal en planta baja con baño privado, todos los sistemas principales actualizados en 2026, un sótano totalmente terminado con zona de recreo, dormitorio adicional y baño completo, patio lateral, terraza trasera expansiva y aparcamiento fuera de la calle. Impuesto de propiedad aproximadamente US$595 anuales. Precio solicitado US$239.900 (aproximadamente €224.122), aproximadamente €992/m².
+
+https://realhunt.co/es/deal/us-martinsville-house-224k-e6rg
+
+### Casa renovada de 1911 con techos de 9 pies, planta principal abierta y porche cubierto en 0,39 acres en Dodge City
+
+224.215 € · Dodge City, Kansas · 213 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1911 en 1403 E Vine Street en Dodge City, Kansas, trasladada y renovada a través del programa CHAD. Cuatro dormitorios, dos baños y medio, aproximadamente 2.200 pies cuadrados, techos de 9 pies, un nivel principal abierto y luminoso con techo con vigas, suelos nuevos, un porche delantero cubierto con techo de madera y aproximadamente 0,39 acres en un barrio establecido; listo para entrar a vivir. Impuesto sobre la propiedad aproximadamente 3.881 dólares estadounidenses al año. Pidiendo 240.000 dólares estadounidenses (aproximadamente 224.215 euros), aproximadamente 1.053 euros/m².
+
+https://realhunt.co/es/deal/us-dodge-city-house-224k-0sxw
+
+### Casa espaciosa de un nivel con sótano completo, área de estar abierta y patio vallado en South Moorhead
+
+228.793 € · Moorhead, Minnesota · 225 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de un nivel de 1955 en 1812 4th Street S en un barrio deseable de South Moorhead de Moorhead, Minnesota, cerca de escuelas, parques, tiendas y restaurantes. Cuatro dormitorios, dos baños, más de 2.400 pies cuadrados con sótano completo, un área de estar abierta con suelos de madera que fluye hacia la cocina, varias áreas de estar, un garaje sencillo adosado y un patio trasero totalmente vallado. Impuesto sobre la propiedad de aproximadamente US$ 3.647 al año. Precio solicitado US$ 244.900 (aproximadamente 228.793 €), aproximadamente 1.017 €/m².
+
+https://realhunt.co/es/deal/us-moorhead-house-229k-yi4a
+
+### Casa de ladrillo de 1922 con suelos de madera noble, chimenea y cocina actualizada en una esquina en Shreveport
+
+228.886 € · Shreveport, Louisiana · 238 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1922 en 361 Boulevard Street en una esquina en Shreveport, Luisiana, que combina carácter con actualizaciones modernas. Tres dormitorios, cuatro baños, suelos de madera noble en gran parte de la casa, una sala de estar con chimenea, una escalera blanca, un comedor, una cocina actualizada con isla, áreas de estar espaciosas y un gran patio trasero para jardinería y reuniones. Precio solicitado US$245.000 (aproximadamente €228.886), aproximadamente €962/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-229k-nutz
+
 ### Apartamento de dos dormitorios en piso alto con vistas a la ciudad en Commodore Plaza, Aventura
 
 232.100 € · Aventura, Miami-Dade, Florida · 100 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-07
@@ -2617,6 +4913,150 @@ https://realhunt.co/es/deal/us-chicago-old-norwood-park-6022-230k
 Un apartamento de dos dormitorios y dos baños listo para entrar a vivir en la parte alta de Commodore Plaza, con salón y comedor separados, un balcón con vistas panorámicas a la ciudad y una suite principal con un gran vestidor. El edificio cerrado tiene dos piscinas, un gimnasio, sauna, pistas de tenis y un muelle de marina, con cable y agua incluidos; el centro comercial Aventura Mall y la estación de Brightline están cerca. Precio de salida US$259.000 (aproximadamente €232.100), 1.073 pies cuadrados (100 m²).
 
 https://realhunt.co/es/deal/us-aventura-2750-2404-259k
+
+### Casa victoriana reformada con escalera tallada, suelos de madera, porche cubierto y patio cercado cerca de la universidad en DuBois
+
+232.623 € · DuBois, Pennsylvania · 216 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa victoriana de 1900 en 112 E 2nd Avenue en el lado este de DuBois, Pensilvania, a tres manzanas del campus de la universidad y cerca de tiendas y el hospital, reformada con buen gusto manteniendo su carácter. Cuatro dormitorios, dos baños, habitaciones espaciosas, escalera de madera tallada, suelos de madera, molduras de madera, puertas francesas, cocina blanca, ático con escaleras, porche delantero cubierto y patio trasero grande cercado. Impuesto sobre la propiedad aproximadamente US$1.648 al año. Precio solicitado US$249.000 (aproximadamente €232.623), aproximadamente €1.077/m².
+
+https://realhunt.co/es/deal/us-dubois-house-233k-1uyn
+
+### Casa de ladrillo tipo rancho con sala de estar con vigas, chimenea de ladrillo, encimeras de granito, refugio anti-tormentas y zonas para au
+
+233.090 € · Guthrie, Oklahoma · 216 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho de bajo consumo energético de 1980 en 5501 N Post Road en 1,27 acres cerca de Guthrie, Oklahoma. Cuatro dormitorios, tres baños, una sala de estar con vigas de madera vista, una chimenea de ladrillo con repisa de madera, encimeras de granito en todas partes, una despensa grande, cuatro armarios forrados de cedro, pisos mayormente de azulejos con moqueta nueva en 2026, un techo nuevo este año, algunas ventanas nuevas, un purificador de agua y suavizador, una sala de lodo, un refugio anti-tormentas de 12 por 12 pies, dos plataformas de hormigón grandes para autocaravanas o construcciones auxiliares y un cobertizo. Se pide US$249.500 (aproximadamente €233.090), aproximadamente €1.079/m².
+
+https://realhunt.co/es/deal/us-guthrie-house-233k-8jda
+
+### Casa de rancho de cuatro dormitorios bellamente renovada con cocina de granito blanco y amplio porche cubierto cerca de Fort Rucker
+
+233.464 € · Enterprise, Alabama · 233 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de rancho bellamente renovada de 1971 en 209 Washington Avenue en Enterprise, Alabama, cerca de Fort Rucker, en un tercio de hectárea. Cuatro dormitorios con espacio para un quinto, tres baños, tejado nuevo, electrodomésticos completamente nuevos, pintura fresca interior y exterior, iluminación y suelos nuevos, cocina blanca con encimeras de granito, amplias áreas de estar, gran porche trasero cubierto y edificio de almacenamiento en el patio. Pidiendo US$249,900 (aproximadamente €233,464), aproximadamente €1,002/m².
+
+https://realhunt.co/es/deal/us-enterprise-house-233k-uuao
+
+### Casa de campo de golf con porche acristalado sobre el fairway 8 del Country Club de Alabama en Eufaula
+
+233.464 € · Eufaula, Alabama · 273 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 2005 en 156 Canterbury Drive en el Country Club de Alabama en Eufaula, Alabama, en casi media hectárea. Tres dormitorios, dos baños incluyendo una suite principal con armario empotrado, entrada frontal con columnas, sala de estar, cocina completa con zona de desayuno, garaje adjunto y porche trasero acristalado y terraza con vistas al fairway 8. Pidiendo US$249,900 (aproximadamente €233,464), aproximadamente €855/m².
+
+https://realhunt.co/es/deal/us-eufaula-house-233k-ugyc
+
+### Casa de 1896 actualizada con porche cerrado, dos cocinas para suite de suegra, sala de cuatro estaciones y patio cerca de Beloit College
+
+233.464 € · Beloit, Wisconsin · 209 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una versátil casa de dos plantas de 1896 actualizada en 1119 Dewey Avenue cerca de Beloit College en Beloit, Wisconsin. Cuatro dormitorios, dos baños actualizados, una cerca de estacas y un porche delantero cerrado, dos cocinas completas en la planta principal que permiten que funcione como casa unifamiliar con suite de suegra, un comedor y sala de cuatro estaciones con puertas francesas a un patio de adoquines, una sala familiar, un nivel inferior terminado con sala de recreación, un garaje de 1,5 coches de tamaño grande y horno, aire acondicionado, ventanas, instalación eléctrica, fontanería y aislamiento más nuevos. Impuesto inmobiliario aproximadamente 1.772 dólares estadounidenses al año. Precio solicitado 249.900 dólares estadounidenses (aproximadamente 233.464 euros), aproximadament
+
+https://realhunt.co/es/deal/us-beloit-house-233k-oaih
+
+### Rancho de ladrillo con pórtico cubierto, comedor separado, sala de sol y garaje doble cerca de Texas Tech, Lubbock
+
+233.558 € · Lubbock, Texas · 211 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo con encanto de 1959 en 3308 53rd Street en Lubbock, Texas, a corta distancia en automóvil de la Universidad de Texas Tech y el Distrito Médico. Tres dormitorios amplios, dos baños, un pórtico delantero cubierto con canteros de flores, un comedor separado de la entrada, una sala de sol, un patio trasero con un cobertizo de almacenamiento y un garaje adjunto para dos automóviles. Impuesto sobre la propiedad de aproximadamente 1.611 USD al año. Precio de salida 250.000 USD (aproximadamente 233.558 euros), aproximadamente 1.107 euros/m².
+
+https://realhunt.co/es/deal/us-lubbock-house-234k-mevi
+
+### Rancho con sala familiar abovedada, sótano de recreo y patio vallado en Fairplain cerca de las playas del Lago Míchigan
+
+233.558 € · Benton Harbor, Michigan · 193 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una encantadora casa rancho de 1953 en 2046 Gerald Street en la codiciada área de Fairplain en Benton Harbor, Míchigan, cerca de tiendas, centro de St. Joseph y playas del Lago Míchigan. Cuatro dormitorios, un baño, área de sala y comedor brillante, ampliación de sala familiar abovedada que se abre al patio trasero vallado, cocina con armarios de roble y electrodomésticos incluidos, sala de recreo en el sótano, patio, terraza, cobertizo de almacenamiento y garaje. Impuesto sobre la propiedad aproximadamente US$3.698 al año. Precio solicitado US$250.000 (aproximadamente €233.558), aproximadamente €1.210/m².
+
+https://realhunt.co/es/deal/us-benton-harbor-house-234k-olqc
+
+### Casa de 1890 con siete dormitorios, dos grandes terrazas, huerta de frutales y patio cerrado con vistas a Jefferson Park, Fargo
+
+233.558 € · Fargo, North Dakota · 205 m² · 7 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1890 en 1809 5th Avenue S en un barrio maduro de Fargo, Dakota del Norte, con vistas a Jefferson Park y a media manzana de Jefferson Elementary. Siete dormitorios, dos baños más una sala adicional, parquet de ingeniería en el piso principal, puertas arqueadas, electrodomésticos de acero inoxidable, un techo nuevo, soffits y canalones a instalar en la compra, aire acondicionado nuevo en 2024, impermeabilización del sótano con tubería de drenaje y bomba de sumidero desde 2014, patio trasero completamente cerrado, dos terrazas grandes y un jardín maduro con árboles frutales, bayas y uvas. Impuesto de propiedad aproximadamente 3.080 USD al año. Precio solicitado de 250.000 USD (aproximadamente 233.558 euros), aproximadamente 1.139 euros/m².
+
+https://realhunt.co/es/deal/us-fargo-house-234k-vw1a
+
+### Casa de ladrillo con estudio, oficina, cocina con isla y hornos dobles, taller y generador en Beaumont
+
+233.558 € · Beaumont, Texas · 229 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo en 3255 Minglewood en Beaumont, Texas, en un tercio de acre con árboles grandes. Tres dormitorios, dos baños, una sala de estar espaciosa, un estudio separado, una oficina en casa, una cocina con encimeras de granito, una isla central, hornos dobles y muchos armarios, una sala de desayunos, un comedor formal, un patio techado, un taller de patio trasero y edificio de almacenamiento, un garaje adjunto para dos coches, una cochera para dos coches y un generador adjunto. Precio solicitado US$250.000 (aproximadamente €233.558), aproximadamente €1.020/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-234k-6bni
+
+### Casa de 1949 cuidadosamente mantenida con carpintería original, sala de estar con vigas y solarium con vistas al río Wisconsin, Wisconsin Ra
+
+233.558 € · Wisconsin Rapids, Wisconsin · 223 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1949 meticulosamente mantenida en 1810 Riverview Drive en Wisconsin Rapids, Wisconsin, cuidada por la misma familia durante muchos años, con vistas del río Wisconsin. Tres dormitorios, dos baños, puertas y carpintería originales en perfecto estado, una gran sala de estar con techo de vigas y chimenea, un comedor, un solarium con vistas al río, un espacio central flexible para despacho o hobbies, jardinería perenne establecida y un garaje para dos coches separado. Impuesto inmobiliario aproximadamente 2.511 dólares estadounidenses al año. Precio solicitado 250.000 dólares estadounidenses (aproximadamente 233.558 euros), aproximadamente 1.047 euros/m².
+
+https://realhunt.co/es/deal/us-wisconsin-rapids-house-234k-hu1l
+
+### Casa victoriana de cuento de hadas de 1899 con torreta, trasventanas funcionales, suelos de madera y árboles frutales en el Distrito Charpen
+
+238.229 € · Lake Charles, Louisiana · 229 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa victoriana de cuento de hadas de 1899 en 503 Moss Street en el Distrito Charpentier de Lake Charles, Louisiana, con una de las únicas torretas de la ciudad. Tres dormitorios, dos baños, trasventanas funcionales, hermosos suelos de madera, chimenea con repisa tallada, porche cubierto, pintura Rhino-Shield con garantía de 25 años, ventanas de doble panel, vigas y suelos reemplazados en 2022, mini-split en el piso superior y en la lavandería, cocina de gas, riego, contrato de termitas y un manzano y un peral. Precio solicitado US$255.000 (aproximadamente €238.229), aproximadamente €1.040/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-238k-ekf3
+
+### Casa tipo rancho bien mantenida con chimenea de piedra, sótano con barra mojada, garaje cubierto y sistema de riego en El Dorado
+
+241.966 € · El Dorado, Kansas · 240 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa tipo rancho bien mantenida de 1975 en 924 E Delmar Drive en una parte muy buscada de El Dorado, Kansas, en un tercio de acre con árboles grandes. Tres dormitorios y dos baños en la planta principal, una sala de estar con chimenea de piedra, una cocina y comedor con todos los electrodomésticos, un sótano completo con baño completo, una sala adicional, un área de estar y una barra mojada, un garaje de dos plazas anexo conectado por un vestíbulo, un sistema de riego completo y un cobertizo de almacenamiento. Impuesto de propiedad aproximadamente US$4.328 al año. Precio solicitado US$259.000 (aproximadamente €241.966), aproximadamente €1.008/m².
+
+https://realhunt.co/es/deal/us-el-dorado-house-242k-pquv
+
+### Gran casa familiar con revestimiento de madera y terraza cubierta con vistas al rebaño de búfalos en las afueras de Pittsburg, Kansas
+
+241.966 € · Pittsburg, Kansas · 273 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una gran casa familiar de 1983 en 304 S Highway 69 en las afueras de Pittsburg, Kansas, en media hectárea. Tres dormitorios, tres baños, aproximadamente 2.900 pies cuadrados, sala de estar, cocina y comedor con paneles de madera, sótano con una gran sala de recreo, oficina en el nivel inferior y una amplia terraza cubierta con vistas al rebaño de búfalos Bob Grant. Pidiendo US$259.000 (aproximadamente €241.966), aproximadamente €886/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-242k-j1uw
+
+### Casa de ladrillo grande que nunca se ha inundado, con chimenea, sala de juegos con barra húmeda y taller en 0,7 acres en Orange
+
+242.806 € · Orange, Texas · 247 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo grande en 2698 Briggs en Orange, Texas, construida sobre losa y nunca inundada, en 0,7 acres. Cuatro dormitorios en planta dividida, tres baños, puerta delantera doble de madera, salón con techo de bandeja alto, chimenea de ladrillo y estanterías empotradas personalizadas, cocina grande con muchos armarios, zona de desayuno y despensa, sala de juegos de tamaño extra con barra húmeda, oficina o dormitorio adicional, sala de sol cerrada, garaje adosado para dos coches y taller grande; listo para algunas actualizaciones cosméticas. Impuesto de propiedad aproximadamente US$5.398 al año. Precio solicitado US$259.900 (aproximadamente €242.806), aproximadamente €983/m².
+
+https://realhunt.co/es/deal/us-orange-house-243k-nyvr
+
+### Colonial en parcela esquinera con sala de invierno, oficina, cocina con isla grande y garaje doble en Freeport
+
+247.571 € · Freeport, Illinois · 262 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de estilo colonial en 1891 Indian Springs Court en una parcela esquinera grande de 0,4 acres en Freeport, Illinois. Cuatro dormitorios y dos baños completos arriba incluyendo una suite principal con un armario grande y un baño con doble lavabo y ducha de acceso bajo, un medio baño, una oficina o sala de música, un comedor formal, una sala de estar, una cocina con todos los electrodomésticos, un área de comedor y barra de desayuno, una sala de invierno luminosa, patio, patio vallado de privacidad, sala de lodo, sala de lavandería, cobertizo de 12 por 12 pies y garaje adjunto de 22 por 22 pies. Pidiendo US$265.000 (aproximadamente €247.571), aproximadamente €945/m².
+
+https://realhunt.co/es/deal/us-freeport-house-248k-rvkx
+
+### Casa Cape Cod recientemente reformada con porche delantero, terraza y una acre al final de un callejón sin salida tranquilo en White Hall
+
+251.775 € · White Hall, Arkansas · 234 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1995 recientemente reformada en 1900 Andy Cove, al final de un callejón sin salida tranquilo en White Hall, Arkansas, en una acre. Tres dormitorios, dos baños y medio, 2.516 sq ft, largo porche delantero cubierto, escalera de madera, cocina actualizada con encimeras efecto mármol, comedor, baños actualizados, terraza trasera, garaje independiente y gran jardín. Impuesto sobre la propiedad aproximadamente US$2.190 al año. Precio solicitado US$269.500 (aproximadamente €251.775), aproximadamente €1.076/m².
+
+https://realhunt.co/es/deal/us-white-hall-house-252k-eqmw
+
+### Casa de ladrillo bien cuidada de 2006 con suite de bañera de jardín y taller en 1,6 acres cerca de Pine Bluff
+
+261.117 € · Pine Bluff, Arkansas · 247 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo bien mantenida de 2006 en 7711 Highway 54 cerca de Pine Bluff, Arkansas, en 1,63 acres de césped y bosque. Cuatro dormitorios, dos baños, una sala de estar espaciosa, un comedor independiente, una cocina con comedor con horno de pared, una suite principal con bañera de jardín, ducha independiente y doble lavabo, porche frontal cubierto, patio con vistas a la tierra, entrada de coche largo pavimentada y cobertizo de almacenamiento y taller. Impuesto sobre la propiedad aproximadamente US$2.654 al año. Pidiendo US$279.500 (aproximadamente €261.117), aproximadamente €1.057/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-261k-bqck
+
+### Casa tipo rancho en medio acre con estufa de leña, cocina personalizada, piscina, recinto para perros y garaje taller en el borde de El Dora
+
+261.584 € · El Dorado, Kansas · 244 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa tipo rancho espaciosa de 1953 en 702 W 10th Avenue en medio acre en el borde de El Dorado, Kansas, con fauna salvaje como pavos y venados frecuentemente vistos. Tres dormitorios, dos baños, más de 2.600 sq ft, sala de estar con estufa de leña, comedor formal con suelos de madera, cocina con armarios personalizados, encimeras de superficie sólida, barra isla, rincón para desayunar y zona de oficina, dormitorio principal con pequeña oficina propia, sala de recreo de sótano parcial, porche delantero cubierto, terraza con área de asado cubierta, piscina elevada, patio completamente vallado, recinto para perros separado y garaje de dos plazas separado con taller. Impuesto de propiedad aproximadamente US$5.173 al año. Precio solicitado US$280.000 (aproximadamente €261.584), aproximadame
+
+https://realhunt.co/es/deal/us-el-dorado-house-262k-sgkq
 
 ### Condo de esquina renovado con vistas abiertas del lago Michigan, Lakeview, Chicago
 
@@ -2634,6 +5074,134 @@ Un piso de 1.268 pies cuadrados con dos dormitorios, dos baños con sala de esta
 
 https://realhunt.co/es/deal/us-aventura-2750-2208-295k
 
+### Rancho de ladrillo de mediados de siglo con estantes empotrados, tejado de 2020 y taller en más de media acre en Beaumont
+
+266.256 € · Beaumont, Texas · 261 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de mediados de siglo hermosamente mantenida de 1962 en 255 E Caldwood Drive en Beaumont, Texas, en 0,58 acres. Tres dormitorios, dos baños, 2.813 sq ft, suelos nuevos en toda la casa y tejado de 2020 (según el vendedor), entrada cubierta con largo voladizo, áreas de estar espaciosas, estantes empotrados, comedor formal, cocina amplia, patio, patio expansivo con calzada circular y taller. Impuesto predial aproximadamente US$6.105 al año. Precio solicitado US$285.000 (aproximadamente €266.256), aproximadamente €1.020/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-266k-rygf
+
+### Cabaña de troncos remodelada desde los postes con techos altos, cocina blanca y loft en 0,71 acres en Lake Charles
+
+266.256 € · Lake Charles, Louisiana · 225 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una cabaña de troncos de 1982 en 1683 Goos Road en Lake Charles, Louisiana, completamente remodelada desde los postes después del Huracán Laura, en 0,71 acres en zona de inundación X. Cuatro dormitorios, dos baños, sala de estar espaciosa con techos altos de vigas, paredes de tablones blancos, cocina remodelada con campana y isla, muchas ventanas, dos dormitorios y baño en la planta baja, dos dormitorios, baño y loft en la planta alta y patio grande. Precio solicitado US$285.000 (aproximadamente €266.256), aproximadamente €1.183/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-266k-llem
+
+### Casa de ladrillo tipo rancho de un único propietario con dos áreas de estar, suelos nuevos y tejado nuevo en cinco acres privados en Dothan
+
+266.256 € · Dothan, Alabama · 252 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho de 1963 en 1620 Campbellton Highway en Dothan, Alabama, construida y mantenida por una familia, en un entorno privado en 5 acres de césped y pinos. Cuatro dormitorios, tres baños, dos amplias áreas de estar, suelos nuevos de vinilo impermeable en octubre de 2026, tejado nuevo en otoño de 2025, bomba de calor de 2020, pintura exterior e interior fresca, puerta trasera de acero nueva y caseta de pozo, cerca del Parque James O. Oates. Precio solicitado US$285.000 (aproximadamente €266.256), aproximadamente €1.057/m².
+
+https://realhunt.co/es/deal/us-dothan-house-266k-e9h9
+
+### Casa de dos pisos de 1939 con chimenea, comedor formal, caldera nueva y garaje doble en el noroeste de Austin
+
+269.993 € · Austin, Minnesota · 223 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos pisos bien mantenida de 1939 en 1102 10th Street NW en un barrio buscado del noroeste de Austin, Minnesota, con fácil acceso a I-90. Cuatro dormitorios, tres baños, gran salón con chimenea, comedor formal con ventanas arqueadas, cocina actualizada, dormitorio de planta principal y medio baño, tres dormitorios y baño completo arriba, nivel inferior parcialmente terminado con sala familiar y baño de tres cuartas partes, caldera nueva en noviembre de 2025, patio, patio parcialmente vallado y garaje doble. Impuesto predial aproximadamente US$3.030 al año. Precio solicitado US$289.000 (aproximadamente €269.993), aproximadamente €1.211/m².
+
+https://realhunt.co/es/deal/us-austin-house-270k-rrjw
+
+### Casa de cuatro dormitorios con columnas, tres áreas de estar, chimenea de piedra y gran terraza cerca de Minges Brook en Battle Creek
+
+270.927 € · Battle Creek, Michigan · 236 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa solidamente construida y cuidadosamente mantenida de 1968 en 840 Edgehill Place en una calle tranquila en Battle Creek, Michigan, cerca de la escuela primaria Minges Brook, tiendas y restaurantes. Cuatro dormitorios, tres baños, porche frontal con columnas, cocina actualizada con electrodomésticos de acero inoxidable, encimeras de superficie sólida y salpicadero de azulejo, tres áreas de estar separadas incluyendo sala familiar con chimenea de piedra, suite principal espaciosa, terraza expansiva sobre el patio trasero y garaje adosado. Impuesto predial aproximadamente US$4.900 al año. Precio solicitado US$290.000 (aproximadamente €270.927), aproximadamente €1.148/m².
+
+https://realhunt.co/es/deal/us-battle-creek-house-271k-jl2h
+
+### Casa de ladrillo macizo con chimenea, dos salas de estar, entrada envolvente y garaje trasero en Pharaoh Valley, Corpus Christi
+
+275.598 € · Corpus Christi, Texas · 247 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo macizo de 1977 en 918 Delta Drive en la subdivisión Pharaoh Valley de Corpus Christi, Texas, en una parcela de 0,22 acres. Cuatro dormitorios, dos baños, dos salas de estar incluyendo una con chimenea de ladrillo blanco, dos comedores, suelos de madera, una cocina blanca con claraboya, una entrada envolvente extendida hacia un garaje trasero para dos coches con espacio para una autocaravana o remolques, una terraza cubierta, un patio trasero privado, tejado de 2019, compresor de aire acondicionado de 2020 y electrodomésticos nuevos, calentador de agua y accesorios en 2026. Se pide US$295.000 (aproximadamente €275.598), aproximadamente €1.116/m².
+
+https://realhunt.co/es/deal/us-corpus-christi-house-276k-bela
+
+### Casa de campo con piscina subterránea, granero y garaje sobredimensionado en 1,3 acres en las escuelas de Crestwood cerca de Paris
+
+280.176 € · Paris, Illinois · 232 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1890 con renovaciones posteriores en 10489 925th Street cerca de Paris, Illinois, en el distrito escolar de Crestwood, en aproximadamente 1,3 acres. Tres dormitorios, tres baños completos, dos áreas de vida separadas con chimenea y ventana arqueada, cocina con armarios blancos, comedor, lavandería y cuarto de barro, piso superior renovado hace aproximadamente cuatro años, piscina subterránea de 2012, granero con piso de hormigón, garaje independiente sobredimensionado para dos coches y tejados de aproximadamente 2016 y 2020. Impuesto sobre la propiedad aproximadamente US$3.296 al año. Precio solicitado US$299.900 (aproximadamente 280.176 euros), aproximadamente 1.208 euros/m².
+
+https://realhunt.co/es/deal/us-paris-house-280k-dxbo
+
+### Rancho actualizado con tejado de metal, cocina con isla de cuarzo y dormitorio estilo spa en un acre completo cerca de Orange
+
+280.176 € · Orange, Texas · 286 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa rancho bellamente actualizada en 232 County Road 4182 cerca de Orange, Texas, en un acre completo. Cuatro dormitorios, tres baños, 3.074 pies cuadrados, una zona de estar espaciosa, un comedor formal, una cocina con isla de gran tamaño, encimeras de cuarzo, electrodomésticos de acero inoxidable, barra de servicio y una gran despensa, un dormitorio principal con bañera independiente, ducha de azulejos de gran tamaño, lavabos dobles y dos armarios empotrados, un segundo dormitorio con su propio baño, una sala de servicios de gran tamaño, un garaje para dos coches y un tejado de metal duradero. Impuesto de propiedad aproximadamente US$2.505 anuales. Precio solicitado US$299.900 (aproximadamente €280.176), aproximadamente €980/m².
+
+https://realhunt.co/es/deal/us-orange-house-280k-amaq
+
+### Casa con planta abierta, chimenea de ladrillo, cocina isla remodelada, despacho y piscina en Calder Highlands, Beaumont
+
+280.176 € · Beaumont, Texas · 260 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa en 4615 Coolidge en Calder Highlands Extension, Beaumont, Texas, en una parcela de esquina con arrayanes y robles maduros. Tres dormitorios en un plan dividido, dos baños, un despacho con almacenamiento, una planta única y abierta con una sala de estar abovedada y una chimenea de ladrillo, una cocina blanca remodelada con un gran centro de trabajo con isla y electrodomésticos de acero inoxidable, un área de comedor o sala de estar flexible, puertas francesas hacia un patio trasero con piscina y un gran dormitorio principal con dos lavabos y dos armarios. Se pide US$299.900 (aproximadamente €280.176), aproximadamente €1.078/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-280k-qyqi
+
+### Casa espaciosa de una sola familia con sala de estar abovedada con vigas, chimenea y piscina en un lote esquinero en Beaumont
+
+280.176 € · Beaumont, Texas · 292 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa espaciosa de 1978 en 5710 Pickwick Lane en un lote esquinero de 0,32 acres de tamaño extra, a dos manzanas de Regina Howell Elementary en Beaumont, Texas, propiedad de la misma familia desde 1979. Cuatro dormitorios, tres baños, sala de estar abovedada con vigas teñidas de rojo, chimenea de ladrillo blanco y librerías empotradas, habitaciones muy espaciosas, cocina renovada hace algunos años con electrodomésticos de alta gama y piscina subterránea; lista para personalizar a su propio estilo. Impuesto sobre la propiedad aproximadamente US$6.860 anuales. Precio solicitado US$299.900 (aproximadamente €280.176), aproximadamente €960/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-280k-gbc5
+
+### Casa única actualizada con vestíbulo alto, piscina y porche cerrado en la McKinney Addition de Great Bend
+
+280.176 € · Great Bend, Kansas · 290 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa única y bellamente actualizada de 1963 en 3633 Robin Road en la McKinney Addition de Great Bend, Kansas. Cuatro dormitorios, dos baños, más de 2.300 pies cuadrados en el nivel principal, un vestíbulo luminoso y abierto con techos altos y un balcón, salas de estar y comedor combinadas, una sala de estar separada, una suite principal espaciosa con un baño grande, un sótano parcial con área de juegos y televisión, una piscina, un porche cerrado y un garaje adosado de tamaño grande. Impuesto de propiedad aproximadamente 5.058 USD al año. Precio solicitado de 299.900 USD (aproximadamente 280.176 euros), aproximadamente 966 euros/m².
+
+https://realhunt.co/es/deal/us-great-bend-house-280k-jhkw
+
+### Casa de ladrillo en el campo con gran sala, cuatro baños y garaje-taller en 1,28 acres boscosos en Spring Hill, Longview
+
+294.283 € · Longview, Texas · 316 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo en el campo de 1981 en 403 Sylvia Street en el área tranquila de Spring Hill en Longview, Texas, en 1,28 acres de pinos altos con fácil acceso a la ciudad. Cuatro dormitorios, cuatro baños completos, aproximadamente 3.400 pies cuadrados, una gran sala luminosa, un diseño abierto y un garaje para dos coches con taller dedicado. Impuesto sobre la propiedad aproximadamente US$6.450 al año. Precio solicitado US$315.000 (aproximadamente €294.283), aproximadamente €931/m².
+
+https://realhunt.co/es/deal/us-longview-house-294k-typo
+
+### Casa de ladrillo y piedra con sala familiar panelada, oficina, cocina con isla y piscina bajo grandes robles en Longview
+
+294.283 € · Longview, Texas · 272 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo y piedra de 1982 en 2508 Northview Drive en Longview, Texas, con paisajismo maduro, valla de hierro forjado y grandes robles. Tres dormitorios, tres baños, una oficina con dos espacios de trabajo, un comedor formal, una sala familiar revestida de madera con techo de casetones y chimenea de ladrillo, un estudio, una suite principal con tres armarios y bañera de inmersión, una cocina con isla y barra de desayuno y rincón, una piscina con áreas de descanso, un amplio porche trasero y un garaje. Impuesto sobre la propiedad aproximadamente US$2.741 al año. Precio solicitado US$315.000 (aproximadamente €294.283), aproximadamente €1.082/m².
+
+https://realhunt.co/es/deal/us-longview-house-294k-9r1g
+
+### Casa de dos plantas con suelos de madera, chimenea de ladrillo, vestíbulo de mármol y sótano acabado en New Castle
+
+294.283 € · New Castle, Pennsylvania · 286 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de dos plantas de 1971 en 233 E Englewood Avenue en New Castle, Pensilvania, en una tercera parte de un acre. Tres dormitorios, tres baños y medio, vestíbulo de entrada con suelos de mármol y lámpara de araña, sala de estar con suelos de madera, comedor, cocina con armarios oscuros y electrodomésticos de acero inoxidable, sala familiar con chimenea de ladrillo, sótano acabado, patio y hermoso jardín. Impuesto sobre la propiedad aproximadamente 6.178 dólares estadounidenses anuales. Precio solicitado 315.000 dólares estadounidenses (aproximadamente 294.283 euros), aproximadamente 1.029 euros/m².
+
+https://realhunt.co/es/deal/us-new-castle-house-294k-b6zm
+
+### Casa de cinco dormitorios actualizada con cocina blanca, sala de estar con vigas, ventanas nuevas y patio que llega al canal en Shreveport
+
+298.019 € · Shreveport, Louisiana · 266 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa bellamente actualizada de 1976 en 7514 Camelback Drive en Shreveport, Louisiana, en un lote grande que se extiende hasta el canal. Cinco dormitorios en plano dividido, tres baños completos, 2.864 pies cuadrados, pisos nuevos en lugares, ventanas completamente nuevas, una cocina blanca completamente actualizada con comedor, una gran sala de estar con techo abovedado con vigas y una barra de café, una sala de lavandería de tamaño extra, un patio trasero cubierto y garaje para dos autos. Impuesto predial aproximadamente US$3.700 anuales. Precio solicitado US$319.000 (aproximadamente €298.019), aproximadamente €1.120/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-298k-pyqa
+
+### Casa Cape Cod bien cuidada con elementos personalizados, calefacción y aire acondicionado nuevos y una gran terraza en aproximadamente una a
+
+303.625 € · Freeport, Illinois · 321 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa Cape Cod bellamente mantenida, lista para ocupar, de 1978 en 2094 Running Deer Lane en Freeport, Illinois, en aproximadamente una acre. Tres o más dormitorios, dos baños y medio, trabajo de calidad, elementos personalizados, calefacción de gas nueva y aire acondicionado central en agosto de 2026, actualización de línea séptica e instalación eléctrica en 2023, la mayoría de electrodomésticos en 2022, mejoras de cocina en 2024, lavadería de planta principal rediseñada con ablandador de agua, bomba de pozo nueva, una gran terraza y garaje adjunto. Impuesto predial aproximadamente US$6.723 anuales. Precio solicitado US$325.000 (aproximadamente €303.625), aproximadamente €946/m².
+
+https://realhunt.co/es/deal/us-freeport-house-304k-cdlv
+
 ### Condo luminoso de 3 dormitorios con calefacción y agua incluidas, North Park, Chicago
 
 311.635 € · North Park, Chicago, Illinois · 135 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-02
@@ -2642,6 +5210,22 @@ Un condo de 3 dormitorios y 2 baños de aproximadamente 1.450 pies cuadrados: re
 
 https://realhunt.co/es/deal/us-chicago-north-park-3203-340k
 
+### Casa de ladrillo hermosamente remodelada con cocina tipo isla gris, pisos nuevos y baños remodelados en Beaumont
+
+312.874 € · Beaumont, Texas · 286 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de ladrillo hermosamente remodelada en 4680 Reagan en Beaumont, Texas, en un lote de 0.3 acres. Cuatro dormitorios, tres baños completos, un plano de piso flexible para invitados, una oficina en casa o varias generaciones, pisos completamente nuevos, una cocina remodelada con gabinetes grises, una isla grande y electrodomésticos de acero inoxidable, baños remodelados, salas de estar brillantes con puertas francesas y un garaje para dos autos; lista para entrar a vivir. Pidiendo US$334,900 (aproximadamente €312,874), aproximadamente €1,094/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-313k-za7c
+
+### Casa de 1942 con piscina de agua salada, bañera de hidromasaje, chimenea y suelos de madera bajo robles en el distrito histórico de Orange
+
+312.967 € · Orange, Texas · 247 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de 1942 en 2009 W Rein Avenue en una parcela esquinera sombreada bajo grandes robles en el distrito histórico de Orange, Texas, que nunca se ha inundado. Cuatro dormitorios, dos baños y medio más oficina, suelos de madera, sala de estar con chimenea, comedor con pared de paneles verdes, baños actualizados, sala adicional arriba, piscina de agua salada, bañera de hidromasaje, patio cubierto expansivo, zona comedor con pérgola, paisajismo exuberante, garaje para dos coches y cobertizo para dos coches, cerca de I-10 y el nuevo hospital. Impuesto de propiedad aproximadamente US$5.193 anuales. Precio solicitado US$335.000 (aproximadamente €312.967), aproximadamente €1.267/m².
+
+https://realhunt.co/es/deal/us-orange-house-313k-anzi
+
 ### Apartamento renovado de dos dormitorios en planta alta con vistas al horizonte y al atardecer en Aventura
 
 313.600 € · Aventura, Miami-Dade, Florida · 149 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-07
@@ -2649,6 +5233,22 @@ https://realhunt.co/es/deal/us-chicago-north-park-3203-340k
 Un piso renovado de 149 m² (1.605 pies cuadrados) con dos dormitorios y dos baños en planta alta, vistas al horizonte y al atardecer, salón-comedor y acabados modernos, en un edificio con marina privada, dos piscinas, tenis, gimnasio, sauna y autobús de cortesía por Aventura. Está alquilado hasta septiembre, así que conviene a un comprador que no necesite entrar a vivir antes. Se pide 350.000 US$ (unos 313.600 €).
 
 https://realhunt.co/es/deal/us-aventura-18011-1904-350k
+
+### Granja completamente remodelada con nueva cocina con isla, estufa de pellets, gran taller y dos graneros en 5 acres cerca de Corning
+
+316.704 € · Corning, New York · 258 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa de granja de 1875 completamente remodelada, lista para entrar a vivir en 4432 Miller Road en un tranquilo y privado de 5.18 acres a diez minutos del centro de Corning, Nueva York. Tres dormitorios con armarios grandes, uno y medio baños actualizados, 2.776 pies cuadrados, cocina recién renovada con isla azul, encimeras de madera de carnicero, hornos dobles y cocina de gas, caldera nueva, estufa de pellets, cableado actualizado, pérgola, entrada pavimentada, taller grande y garaje para cuatro o más vehículos con techos altos y dos graneros, uno adaptado para ganado. Impuesto sobre la propiedad aproximadamente US$6.939 al año. Pidiendo US$339.000 (aproximadamente €316.704), aproximadamente €1.228/m².
+
+https://realhunt.co/es/deal/us-corning-house-317k-ceav
+
+### Casa contemporánea de dos plantas con suelos de madera, cocina de granito, suite con balcón y patio vallado en una esquina en Great Bend
+
+317.638 € · Great Bend, Kansas · 359 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-22
+
+Una casa contemporánea de dos plantas de 1957 en 1816 Lincoln Street en una esquina en un barrio muy buscado de Great Bend, Kansas. Tres dormitorios, tres baños y medio, hermosos suelos de madera, puerta de entrada doble de madera, cocina con encimeras de granito, sala de estar con chimenea de piedra, suite principal con puertas correderas a un balcón, tejado de 2024, calefacción de alta eficiencia y aire de 2015, sótano reformado en 2025, porche cubierto, patio trasero con privacidad y valla con cobertizo, riego en pozo de agua y garaje adosado para dos coches. Impuesto sobre la propiedad aproximadamente US$5.316 anuales. Se pide US$340.000 (aproximadamente €317.638), aproximadamente €885/m².
+
+https://realhunt.co/es/deal/us-great-bend-house-318k-7gwf
 
 ### Casa de tres dormitorios frente al lago con patio cerrado en Country Park, Boca Raton
 
@@ -2770,6 +5370,14 @@ Una casa de 1935 en 2912 Bath Avenue en Ashland, Kentucky, cerca del centro y de
 
 https://realhunt.co/es/deal/us-ashland-house-121k-swno
 
+### Rancho bien mantenido de tres dormitorios con garaje adosado y gran almacén en El Dorado
+
+120.516 € · El Dorado, Kansas · 130 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho bien mantenida de 1948 en 1624 W Webb Avenue en El Dorado, Kansas. Tres dormitorios, dos baños, suelos de tablón de vinilo de lujo en las áreas de estar, cocina bien equipada con todos los electrodomésticos incluidos, garaje adosado para un coche y patio trasero completamente vallado con un almacén de 40 por 14 pies. Impuesto sobre la propiedad aproximadamente US$2.249 anuales. Se pide US$129.000 (aproximadamente €120.516), aproximadamente €927/m².
+
+https://realhunt.co/es/deal/us-el-dorado-house-121k-orgf
+
 ### Casa antigua sólida con habitaciones amplias, asiento junto a la ventana y garaje doble en Mexico, Missouri
 
 120.983 € · Mexico, Missouri · 160 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -2818,6 +5426,14 @@ Una casa de 1934 en 2,06 hectáreas en 2506 N Lorraine Street en Hutchinson, Kan
 
 https://realhunt.co/es/deal/us-hutchinson-house-121k-aekb
 
+### Casa de tres dormitorios con sala de invierno, techo de metal y taller grande en 0.73 acres en Paragould
+
+121.917 € · Paragould, Arkansas · 138 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa en 1547 S Highway 135 en Paragould, Arkansas, en una parcela tranquila de 0.73 acres. Tres dormitorios, dos baños, 1,482 pies cuadrados con suelos de laminado y azulejo en toda la casa (sin moqueta), sala de invierno delantera, terraza trasera sobre el patio, techo de metal y un edificio de taller independiente grande. Impuesto sobre la propiedad aproximadamente US$1,034 al año. Pidiendo US$130,500 (aproximadamente €121,917), aproximadamente €883/m².
+
+https://realhunt.co/es/deal/us-paragould-house-122k-nqvh
+
 ### Casa completamente renovada lista para usar con tejado y ventanas nuevos en una acre en Watson Chapel, Pine Bluff
 
 125.187 € · Pine Bluff, Arkansas · 147 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -2833,6 +5449,14 @@ https://realhunt.co/es/deal/us-pine-bluff-house-125k-kijd
 Una casa clásica de dos pisos de 1920 en 129 Verona Street en Elmira, New York, llena de detalles vintage. Una fachada de estuco impecable, un porche con columnas de piedra con un columpio, un raro pórtico de entrenador cubierto, una enorme sala de estar acristalada luminosa en todo el frente superior, dos dormitorios, dos baños, un camino de entrada pavimentado profundo, árboles maduros y un patio trasero parcialmente cercado. Impuesto sobre la propiedad aproximadamente US$2,980 al año. Pidiendo US$135,000 (aproximadamente €126,121), aproximadamente €852/m².
 
 https://realhunt.co/es/deal/us-elmira-house-126k-1flo
+
+### Casa de cuatro dormitorios recientemente actualizada con cocina nueva, baños nuevos y suelos nuevos en Mobile
+
+126.121 € · Mobile, Alabama · 133 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa recientemente actualizada y lista para entrar a vivir de 1983 en 1257 Pecan Street en Mobile, Alabama, con 1.431 pies cuadrados. Cuatro dormitorios espaciosos, dos baños completos, una habitación extra junto a la cocina para un cuarto de estudio o comedor formal, una cocina con armarios personalizados completamente nuevos y electrodomésticos nuevos incluyendo frigorífico y estufa de gas, baños completamente actualizados con tocadores y accesorios nuevos, suelos de vinilo de aspecto madera completamente nuevos y un porche delantero. Impuesto sobre la propiedad de aproximadamente US$ 403 al año. Precio solicitado US$ 135.000 (aproximadamente 126.121 €), aproximadamente 948 €/m².
+
+https://realhunt.co/es/deal/us-mobile-house-126k-yogg
 
 ### Casa amarilla encantadora con porche cubierto en un solar de esquina a pasos del centro de Duncan
 
@@ -2858,6 +5482,14 @@ Una casa espaciosa de aproximadamente 1900 en 518 W Spruce Street en Titusville,
 
 https://realhunt.co/es/deal/us-titusville-house-130k-vhme
 
+### Casa bien cuidada de cuatro dormitorios actualizada en 2023 con techo nuevo y armarios de madera maciza en Leesville
+
+130.512 € · Leesville, Louisiana · 158 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa bien mantenida en 1036 Anderson Drive dentro de los límites de la ciudad de Leesville, Louisiana, a un corto viaje de tiendas, restaurantes y Fort Polk, con aproximadamente 1,670 pies cuadrados y una planta abierta. Actualizada en 2023 con techo nuevo, suelos nuevos, armarios de madera maciza, encimeras personalizadas, nuevas lámparas y nuevas tuberías de cocina y baño de invitados (el baño de invitados tiene detalles de tablilla); cuatro dormitorios, dos baños, árboles de sombra maduros y patio trasero vallado. Pidiendo US$139,700 (aproximadamente €130,512), aproximadamente €826/m².
+
+https://realhunt.co/es/deal/us-leesville-house-131k-tj4j
+
 ### Casa de cuatro dormitorios modernizada con suelos de madera dura y sótano grande en Beckley
 
 130.699 € · Beckley, West Virginia · 140 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -2865,6 +5497,190 @@ https://realhunt.co/es/deal/us-titusville-house-130k-vhme
 Una casa modernizada de 1947 en 227 E Prince Street en Beckley, West Virginia. Dos dormitorios y un baño completo en la planta principal, dos dormitorios más y un baño completo arriba, suelos de madera dura, un rincón de cocina que podría convertirse en lavadero, estufa, microondas y nevera completamente nuevos, aire acondicionado y un sótano enorme con su propia puerta exterior. La entrada se comparte con los vecinos. Precio solicitado US$139.900 (aproximadamente €130.699), aproximadamente €934/m².
 
 https://realhunt.co/es/deal/us-beckley-house-131k-a9ib
+
+### Casa de cuatro dormitorios con suelos de madera noble y gran patio sombrío en media hectárea en Leesville
+
+136.188 € · Leesville, Louisiana · 180 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1980 en 2119 Jean Street en Leesville, Louisiana, a 15 minutos de Fort Polk, en casi media hectárea. Cuatro dormitorios, dos baños completos, una sala de estar grande con suelos de madera noble en toda la casa, dos cobertizos de almacenamiento y un patio espléndido con muchos árboles de sombra. Precio de salida US$145,776 (aproximadamente €136,188), aproximadamente €757/m².
+
+https://realhunt.co/es/deal/us-leesville-house-136k-zxto
+
+### Casa perfectamente reformada con ventanas nuevas, calefacción y aire acondicionado nuevos y un enorme patio vallado en media hectárea en Lee
+
+139.667 € · Leesville, Louisiana · 158 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa perfectamente reformada, lista para entrar a vivir en 1708 Nolan Trace en Leesville, Louisiana, en media hectárea. Tres dormitorios, uno y medio baños, suelos nuevos, ventanas nuevas, un sistema de calefacción y refrigeración nuevo, canalones nuevos, un sistema de drenaje francés, pintura fresca y un enorme patio trasero vallado. Precio de salida US$149,500 (aproximadamente €139,667), aproximadamente €884/m².
+
+https://realhunt.co/es/deal/us-leesville-house-140k-6os3
+
+### Casa de dos pisos bien cuidada con cocina mejorada y suelos de madera restaurados en Titusville
+
+140.041 € · Titusville, Pennsylvania · 166 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa bellamente mantenida en 608 S Franklin Street en Titusville, Pensilvania, cuidada por un único propietario durante veinte años, en la Route 8 cerca del centro del pueblo. Tres dormitorios, uno y medio baños ambos modernizados, suelos de vinilo de lujo de aspecto madera y suelos de madera original restaurados, pintura fresca, cocina mejorada con armarios modernos y barra personalizada, baño medio de planta principal con lavandería, garaje independiente y caseta. Impuesto de propiedad aproximadamente US$1.328 anuales. Se pide US$149.900 (aproximadamente €140.041), aproximadamente €844/m².
+
+https://realhunt.co/es/deal/us-titusville-house-140k-jcbu
+
+### Casa de cuatro dormitorios con suelos de madera noble, chimenea y aire acondicionado central nuevo en una parcela grande en Beaumont
+
+140.041 € · Beaumont, Texas · 160 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1962 en 2151 Orange Street en Beaumont, Texas, con 1.724 pies cuadrados en una parcela generosa de 7.155 pies cuadrados. Cuatro dormitorios espaciosos, dos baños, carácter clásico con suelos de madera noble, una chimenea, un plano abierto versátil, un porche delantero cubierto, un porche techado y un nuevo sistema de calefacción y refrigeración central incluido en el precio. Impuesto sobre la propiedad de aproximadamente 2.494 dólares estadounidenses al año. Precio solicitado 149.900 dólares estadounidenses (aproximadamente 140.041 euros), aproximadamente 875 euros/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-140k-qwrt
+
+### Casa de cuatro dormitorios recientemente reformada con electrodomésticos nuevos, instalación eléctrica actualizada y patio vallado en Leesvi
+
+140.135 € · Leesville, Louisiana · 158 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa recientemente reformada, lista para entrar a vivir en 115 Nelda Drive en Leesville, Louisiana, cerca de Fort Polk. Cuatro dormitorios, uno y medio baños ambos reformados, pintura fresca, moqueta nueva, instalación eléctrica actualizada y accesorios modernos, una sala de estar con revestimiento de panel de pared, una cocina con electrodomésticos de acero inoxidable nuevos de marca, una gran sala de lavandería, una marquesina, un patio trasero cubierto y un patio trasero vallado. Precio de salida US$150,000 (aproximadamente €140,135), aproximadamente €887/m².
+
+https://realhunt.co/es/deal/us-leesville-house-140k-purt
+
+### Casa de cuatro dormitorios en aproximadamente tres hectáreas a pocos minutos del centro de Indiana, Pensilvania
+
+148.543 € · Indiana, Pennsylvania · 169 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1967 en 6744 US 422 en White Township, a pocos minutos del centro de Indiana, Pensilvania, e la Universidad de Indiana en Pensilvania, en aproximadamente tres hectáreas en dos lotes. Cuatro dormitorios de tamaño generoso, áreas de estar espaciosas llenas de luz, una cocina con encimeras de granito, una isla y muchos armarios, y un patio grande con árboles y espacio para relajarse o entretenerse. Impuesto sobre la propiedad de aproximadamente US$2.975 por año. Pidiendo US$159.000 (aproximadamente €148.543), aproximadamente €879/m².
+
+https://realhunt.co/es/deal/us-indiana-house-149k-zfhm
+
+### Casa de cuatro dormitorios nicamente renovada con cocina y baños de calidad en Binghamton
+
+149.383 € · Binghamton, New York · 158 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1950 en 58 Burr Avenue en Binghamton, Nueva York, con interior nicamente renovado. Cuatro dormitorios, dos baños, una cocina de alta calidad con electrodomésticos de acero inoxidable, baños renovados, pisos de madera y un sótano grande con la lavadora y secadora incluidas. Impuesto sobre la propiedad aproximadamente US$3,904 al año. Pidiendo US$159,900 (aproximadamente €149,383), aproximadamente €945/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-149k-3jlk
+
+### Casa de cuatro dormitorios hermosamente renovada con puertas corredera, cocina nueva y garaje para dos autos en Paris, Illinois
+
+151.345 € · Paris, Illinois · 182 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos pisos hermosamente renovada lista para entrar a vivir de alrededor de 1900 en 230 E Madison Street en Paris, Illinois. Cuatro dormitorios y una habitación en planta principal que podría ser un quinto, dos baños completamente remodelados, una cocina completamente nueva con gabinetes, superficies y electrodomésticos nuevos, pisos nuevos, pintura fresca, trabajo de carpintería fino y puertas corredera, un sótano completo y un garaje adosado para dos autos. Impuesto sobre la propiedad aproximadamente US$1,840 al año. Pidiendo US$162,000 (aproximadamente €151,345), aproximadamente €832/m².
+
+https://realhunt.co/es/deal/us-paris-house-151k-ter8
+
+### Casa de cuatro dormitorios con piscina excavada, techo de 2024 y ventanas Pella en una calle tranquila de Battle Creek
+
+151.906 € · Battle Creek, Michigan · 162 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa lista para mudarse de 1950 en 342 Cornell Drive en un barrio tranquilo de Battle Creek, Míchigan, con 1,747 pies cuadrados. Cuatro dormitorios, dos baños completos, muchos pisos de madera dura, techo nuevo y ventanas Pella en 2024, un garaje cubierto y una piscina excavada hermosamente actualizada de 14 por 28 pies con cubierta de seguridad. Impuesto sobre la propiedad aproximadamente US$1,682 al año. Pidiendo US$162,600 (aproximadamente €151,906), aproximadamente €938/m².
+
+https://realhunt.co/es/deal/us-battle-creek-house-152k-ydqk
+
+### Casa de cuatro dormitorios renovada con dos áreas de estar, aparcamiento techado para dos coches y tres cobertizos en Lawton
+
+153.718 € · Lawton, Oklahoma · 163 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa renovada de 1959 en 2313 NW 30th Street en Lawton, Oklahoma, con aproximadamente 1.755 pies cuadrados. Cuatro dormitorios, uno y tres cuartos baños, pintura fresca, moqueta completamente nueva, dos áreas de estar separadas, cocina con estufa de gas, sala de servicios, aparcamiento techado para dos coches, porche delantero cubierto, patio trasero cubierto y tres cobertizos. Impuesto de propiedad aproximadamente US$1.200 al año. Pidiendo US$164.540 (aproximadamente €153.718), aproximadamente €943/m².
+
+https://realhunt.co/es/deal/us-lawton-house-154k-rzyt
+
+### Casa con dos cocinas, sótano acabado con salida y garaje para dos coches cerca de Eastern Illinois University
+
+158.726 € · Charleston, Illinois · 192 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1947 en 1418 10th Street en Charleston, Illinois, a pocos minutos de Eastern Illinois University. Dos dormitorios en la planta principal y un tercero en la buhardilla de arriba, dos cocinas completas (una en el nivel principal y otra en el sótano acabado con salida), una sala de recreo, suelos, ventanas, canalones y puertas de tormenta nuevos, pintura exterior fresca, tejado y calentador de agua de 2020, patio trasero parcialmente vallado y un garaje independiente para dos coches. Impuesto sobre la propiedad aproximadamente US$1.678 al año. Pidiendo US$169.900 (aproximadamente €158.726), aproximadamente €827/m².
+
+https://realhunt.co/es/deal/us-charleston-house-159k-twxx
+
+### Casa de cuatro dormitorios con techo de 2024, bañera de hidromasaje y garaje para dos coches en el norte de Decatur
+
+158.819 € · Decatur, Illinois · 184 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1964 en 415 Southampton Drive en el norte de Decatur, Illinois, cerca de escuelas y tiendas. Tres dormitorios y un baño completo en el piso superior, un cuarto dormitorio y un baño completo con bañera de hidromasaje en la planta baja, todos los electrodomésticos, un techo reemplazado en 2024, calefacción y aire de aproximadamente seis años de antigüedad, patio trasero vallado, entrada de hormigón completa y garaje independiente para dos coches. Impuesto sobre la propiedad aproximadamente US$3,200 anuales. Pidiendo US$170,000 (aproximadamente €158,819), aproximadamente €863/m².
+
+https://realhunt.co/es/deal/us-decatur-house-159k-7iuu
+
+### Rancho de ladrillo mejorado con techo nuevo, sala familiar enorme y patio vallado cerca del parque en Leesville
+
+160.688 € · Leesville, Louisiana · 196 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1975 en 149 Powell en la esquina de Whispering Pines Loop en Leesville, Luisiana, a distancia de paseo del parque y de la escuela secundaria, recientemente mejorada y lista para entrar a vivir. Tres dormitorios, dos baños, techo nuevo, pintura nueva, iluminación, pisos y electrodomésticos nuevos, una enorme sala familiar y de entretenimiento y un patio vallado. Impuesto sobre la propiedad aproximadamente US$950 al año. Pidiendo US$172,000 (aproximadamente €160,688), aproximadamente €820/m².
+
+https://realhunt.co/es/deal/us-leesville-house-161k-wrzv
+
+### Casa ordenada con una sala de invierno brillante de tres lados, un tejado de metal nuevo y un patio grande en una esquina en Beckley
+
+163.397 € · Beckley, West Virginia · 165 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa ordenada y limpia de 1950 en 100 Marion Street en una esquina en una parte tranquila de Beckley, Virginia Occidental. Dos dormitorios, dos baños (uno en el nivel inferior, donde un dormitorio anterior podría restaurarse para un tercero), una sala de estar, una cocina y comedor, una sala de invierno trasera con ventanas en tres lados, un tejado de metal nuevo, un patio trasero espacioso y un cobertizo de almacenamiento. Pidiendo US$174.900 (aproximadamente €163.397), aproximadamente €990/m².
+
+https://realhunt.co/es/deal/us-beckley-house-163k-mup2
+
+### Cabaña en el bosque en más de cinco acres al final de una calle sin salida con porche cerrado en Streator
+
+163.490 € · Streator, Illinois · 200 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una cabaña encantadora en 710 Short Street en Streator, Illinois, justo pasada la escuela secundaria, en más de 5,5 acres de bosque en la ciudad al final de una calle sin salida, accesible por un largo camino privado. Tres dormitorios, un baño, carpintería y armarios originales, porche largo cerrado, sótano con salida y ventanas de tamaño completo para espacio de trabajo y naturaleza alrededor para paseos. Precio solicitado 175.000 dólares estadounidenses (aproximadamente 163.490 euros), aproximadamente 817 euros/m².
+
+https://realhunt.co/es/deal/us-streator-house-163k-pvgg
+
+### Casa de cinco dormitorios y tres baños con varias áreas de estar y gran patio en Orange, Texas
+
+167.218 € · Orange, Texas · 182 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa espaciosa de 1949 en 3122 Western Avenue en Orange, Texas, con aproximadamente 1.960 pies cuadrados en un lote de 9.016 pies cuadrados. Cinco dormitorios, tres baños completos, un plano flexible con varias áreas de estar para oficina, sala de juegos o familia e invitados, una cocina blanca, un porche frontal y un generoso patio trasero para jardinería y reuniones. Impuesto predial aproximadamente US$2.075 anuales. Precio solicitado US$178.990 (aproximadamente €167.218), aproximadamente €919/m².
+
+https://realhunt.co/es/deal/us-orange-house-167k-zdof
+
+### Casa de 1926 con carpintería original, suelos de madera y patio vallado con dos terrazas en Austin
+
+168.068 € · Austin, Minnesota · 177 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una encantadora casa de 1926 en 709 10th Street NE en Austin, Minnesota. Tres dormitorios y un baño completo arriba, un baño de tres cuartos en el sótano completo, hermosa carpintería original y suelos de madera en las espaciosas salas de estar y comedores, una sala de pino nudoso, una cocina con electrodomésticos de acero inoxidable, muchos armarios y un desayunador, un gran patio trasero vallado con árboles maduros, una terraza delantera, dos terrazas y un garaje adosado. Impuesto sobre la propiedad aproximadamente US$2.470 al año. Se pide US$179.900 (aproximadamente €168.068), aproximadamente €950/m².
+
+https://realhunt.co/es/deal/us-austin-house-168k-fna6
+
+### Casa de los años 50 restaurada con cariño, pisos de madera, ventanas nuevas y garaje en un lote de esquina en Muskogee
+
+168.161 € · Muskogee, Oklahoma · 193 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de los años 50 en 575 N 7th Street en Muskogee, Oklahoma, cuidadosamente devuelta a la vida en un lote de esquina espacioso de 0,39 acres. Tres dormitorios, dos baños, habitaciones grandes y luminosas, pisos de madera, ventanas nuevas, una cocina blanca con isla y electrodomésticos actualizados y un garaje separado con una sala de almacenamiento adicional; listo para ocupar con impuestos bajos. Impuesto predial aproximadamente US$807 anuales. Precio solicitado US$179.999 (aproximadamente €168.161), aproximadamente €871/m².
+
+https://realhunt.co/es/deal/us-muskogee-house-168k-4xqa
+
+### Casa de dos pisos de 1940 completamente remodelada con chimenea, suite en planta baja y porche en Muskogee
+
+170.964 € · Muskogee, Oklahoma · 211 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1940 completamente remodelada en 623 Lawrence Street en Muskogee, Oklahoma. Cuatro dormitorios, dos baños, dormitorio principal y baño en planta baja, sala de estar con chimenea y escalera blanca, porche cubierto de entrada, vallado de eslabones de cadena y vallado de privacidad completamente nuevo y cuarto de almacenamiento u taller exterior; impuestos muy bajos. Impuesto sobre la propiedad aproximadamente US$492 al año. Pidiendo US$183.000 (aproximadamente €170.964), aproximadamente €810/m².
+
+https://realhunt.co/es/deal/us-muskogee-house-171k-zfjn
+
+### Casa lista para entrar y actualizada de cinco dormitorios con porche trasero nuevo a pocos minutos del centro de Bellefontaine
+
+172.739 € · Bellefontaine, Ohio · 181 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa lista para entrar en 528 S Main Street en Bellefontaine, Ohio, a pocos minutos del centro con restaurantes, tiendas y entretenimiento. Cinco dormitorios, dos baños completos, una cocina actualizada, ambos baños actualizados, suelos y pintura nuevos, un porche y terraza traseros nuevos, un porche delantero cubierto, un calefactor de aire forzado de gas instalado en los últimos años y un patio grande. Impuesto sobre la propiedad aproximadamente US$1.708 al año. Pidiendo US$184.900 (aproximadamente €172.739), aproximadamente €954/m².
+
+https://realhunt.co/es/deal/us-bellefontaine-house-173k-ybft
+
+### Casa de ladrillo espaciosa con dos suites principales, bañera de hidromasaje, terraza y tejado nuevo en Eufaula
+
+172.833 € · Eufaula, Alabama · 195 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 1962 en 516 Cherry Street en Eufaula, Alabama, cerca de los servicios del pueblo. Cuatro dormitorios en distribución escalonada con dos suites principales, dos baños y medio, una suite principal de aproximadamente 15 por 17 pies con armarios generosos, bañera de hidromasaje y ducha separada, sala de estar, habitación versátil, combinación cocina-salita, lavandería privada, dos unidades HVAC, tejado de aproximadamente dos años, suelos de madera, terraza y gran patio trasero. Se pide US$185.000 (aproximadamente €172.833), aproximadamente €886/m².
+
+https://realhunt.co/es/deal/us-eufaula-house-173k-kik5
+
+### Casa de un nivel con sótano con salida, una gran terraza y garaje para tres coches de tamaño extra en Albert Lea
+
+175.635 € · Albert Lea, Minnesota · 188 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1950 en 2004 S Broadway Avenue al borde de Albert Lea, Minnesota. Tres dormitorios en la planta principal, un baño, un sótano con salida con garaje tipo tuck-under y espacio para añadir más espacio habitable, una gran terraza sobre un patio trasero vallado privado con árboles maduros y un garaje separado para tres coches de tamaño extra construido en 2012, con mucho aparcamiento extra. Impuesto sobre la propiedad aproximadamente US$2.330 al año. Se pide US$188.000 (aproximadamente €175.635), aproximadamente €934/m².
+
+https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc
+
+### Casa de 1895 de dos plantas con suelos de madera noble y garaje independiente en una esquina en Atchison
+
+177.410 € · Atchison, Kansas · 202 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa blanca de dos plantas de 1895 en 900 S 5th Street en una parcela en esquina en Atchison, Kansas, elevada sobre la calle con una escalera ajardinada. Cuatro dormitorios, un cuarto de baño y medio, hermosos suelos de madera noble, espacios de vida generosos, detalles arquitectónicos clásicos, un sótano completo y un garaje independiente. Precio solicitado 189.900 US$ (aproximadamente 177.410 €), aproximadamente 878 €/m².
+
+https://realhunt.co/es/deal/us-atchison-house-177k-xzco
 
 ### Cabaña de troncos en el lago Canadohta con estanque de patos delante
 
@@ -2874,6 +5690,302 @@ Cabaña de troncos de dos dormitorios en el lago Canadohta, al noroeste de Pensi
 
 https://realhunt.co/es/deal/us-pennsylvania-lake-cabin-200k
 
+### Casa de mediados de siglo con pino nudoso, chimenea de piedra, sótano con salida y garaje para tres coches en Clinton
+
+181.241 € · Clinton, Iowa · 203 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de estilo mediados de siglo encantadora de 1952 en 223 Ruth Place en Clinton, Iowa, en poco más de un cuarto de acre. Tres o cuatro dormitorios, dos baños y medio, escalera de madera original, puertas francesas en una sala de estar soleada con ventana grande y chimenea de piedra, cocina de galera con rincón de desayuno, despacho de pino nudoso, sótano con salida con baño completo y sala de recreo de 26 por 14 pies, calentador de agua nuevo, calefacción y aire acondicionado de aproximadamente seis años de antigüedad y garaje para tres coches de 31 por 21 pies. Impuesto sobre la propiedad aproximadamente US$2.634 al año. Pidiendo US$194.000 (aproximadamente €181.241), aproximadamente €893/m².
+
+https://realhunt.co/es/deal/us-clinton-house-181k-skeb
+
+### Casa de tres dormitorios con habitación versátil, cocina con isla de granito, cochera y garaje independiente cerca del centro de Ozark
+
+184.978 € · Ozark, Alabama · 189 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa espaciosa de 1986 en 267 Barbara Drive en un barrio tranquilo y consolidado de Ozark, Alabama, cerca del centro y de Fort Rucker. Tres dormitorios, dos baños, habitación versátil para oficina, sala de juegos o cuarto dormitorio, suelos de madera, cocina con isla de granito y refrigerador y lavavajillas nuevos de acero inoxidable, patio totalmente vallado, cochera adosada para dos coches y garaje independiente; el anuncio menciona concesiones del vendedor de 8.000 dólares con una oferta a precio completo. Se pide US$198.000 (aproximadamente €184.978), aproximadamente €979/m².
+
+https://realhunt.co/es/deal/us-ozark-house-185k-rgah
+
+### Casa renovada con cocina isla verde, vigas de madera y pared de chimenea en Bath, Nueva York
+
+185.912 € · Bath, New York · 180 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos plantas renovada en 42 Rumsey Street en Bath, Nueva York, en 0,36 acres. Tres dormitorios, dos baños, cocina abierta con armarios verdes, isla con asientos, campana extractora y electrodomésticos de acero inoxidable, vigas de madera vista, pared de chimenea de madera recuperada con fuego eléctrico, suelos nuevos, lavadero y largo camino de entrada. Impuesto sobre la propiedad aproximadamente 3.603 dólares estadounidenses anuales. Precio solicitado 199.000 dólares estadounidenses (aproximadamente 185.912 euros), aproximadamente 1.033 euros/m².
+
+https://realhunt.co/es/deal/us-bath-house-186k-xghy
+
+### Casa de ladrillo de cuatro dormitorios con pared de chimenea de ladrillo, oficina y piscina subterránea en el centro de Houma
+
+186.753 € · Houma, Louisiana · 195 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1973 en 1107 Franklin Avenue en el centro de Houma, Luisiana, cerca de tiendas, restaurantes y entretenimiento. Cuatro dormitorios, dos baños y medio, más de 2.100 pies cuadrados, oficina, comedor formal, salón formal, sala familiar con pared de ladrillo, cocina blanca con claraboya y piscina subterránea en el patio trasero. Precio solicitado US$199.900 (aproximadamente €186.753), aproximadamente €958/m².
+
+https://realhunt.co/es/deal/us-houma-house-187k-xfl4
+
+### Casa de ladrillo espaciosa con chimenea de ladrillo, estudio y suite con oficina en Pine Bluff
+
+186.846 € · Pine Bluff, Arkansas · 251 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 1971 en 2600 Beau Monde en Pine Bluff, Arkansas, con 2.704 pies cuadrados. Cuatro dormitorios, dos baños y medio, una sala de estar formal, un comedor formal, un estudio con una gran chimenea de ladrillo, pisos de madera en gran parte de la casa, una suite principal con una oficina o cuarto de bebé adjunto, una gran despensa, una cocina con dos hornos y una puerta doble tallada. Impuesto predial aproximadamente US$1.659 anuales. Precio solicitado US$200.000 (aproximadamente €186.846), aproximadamente €744/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-187k-mabk
+
+### Rancho de ladrillo reformado de arriba abajo con cocina blanca con isla, iluminación inteligente y marquesina en Ville Platte
+
+186.846 € · Ville Platte, Louisiana · 215 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1965 en 452 Scenic Drive en Ville Platte, Louisiana, en una parcela generosa con grandes robles, reformada de arriba abajo. Tres dormitorios, dos baños completos, suelos nuevos, una cocina blanca con isla, encimeras de taco de carnicero y electrodomésticos de acero inoxidable nuevos, luces y ventiladores controlados remotamente, cerraduras eléctricas, una marquesina y aparcamiento para tres coches. Precio de salida US$200,000 (aproximadamente €186,846), aproximadamente €869/m².
+
+https://realhunt.co/es/deal/us-ville-platte-house-187k-2cgw
+
+### Casa de dos pisos estilo cabaña con porche de largo completo, sala familiar enorme y terraza privada en Washington, PA
+
+186.846 € · Washington, Pennsylvania · 189 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos pisos estilo cabaña de 1927 en 730 Duncan Avenue en Washington, Pennsylvania, con más de 2.000 pies cuadrados. Tres dormitorios, dos baños, techos altos, habitaciones generosas con madera bajo la moqueta, una enorme sala familiar en la parte trasera, un comedor formal, un porche delantero cubierto de largo completo con toldo, una terraza trasera de 20 por 14 pies con valla de privacidad, un patio completamente vallado, una sala de juegos de sótano acabada y un garaje separado de un coche con electricidad y puerta automática más aparcamiento en la parte trasera. Impuesto sobre la propiedad aproximadamente US$4.177 al año. Pidiendo US$200.000 (aproximadamente €186.846), aproximadamente €989/m².
+
+https://realhunt.co/es/deal/us-washington-house-187k-ggdo
+
+### Casa de cinco dormitorios completamente renovada con suite en planta principal y porche cubierto en Battle Creek
+
+195.254 € · Battle Creek, Michigan · 203 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa completamente renovada de 1904 en 417 Capital Avenue SW en Battle Creek, Michigan, con más de 2.000 pies cuadrados. Cinco dormitorios, dos baños completos, pintura nueva, suelos, armarios, encimeras, ventanas y puertas nuevas, varios espacios de estar luminosos, comedor grande alicatado, dormitorio principal en planta principal y lavadería, cuatro dormitorios más en la planta superior con conexiones para una segunda cocina para familia o invitados, y porche delantero cubierto. Impuesto sobre la propiedad aproximadamente 1.157 dólares estadounidenses al año. Precio solicitado 209.000 dólares estadounidenses (aproximadamente 195.254 euros), aproximadamente 962 euros/m².
+
+https://realhunt.co/es/deal/us-battle-creek-house-195k-svyn
+
+### Casa de 1942 renovada con cocina blanca nueva en casi una acre en Columbus, Georgia
+
+196.095 € · Columbus, Georgia · 200 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa renovada de 1942 en 3811 Woodland Drive en Columbus, Georgia, en casi una acre. Tres dormitorios, dos baños completos, suelos LVP nuevos, pintura fresca, cocina blanca nueva con electrodomésticos de acero inoxidable, puertas francesas entre las salas de estar y entrada brillante con luces laterales. Precio solicitado 209.900 dólares estadounidenses (aproximadamente 196.095 euros), aproximadamente 980 euros/m².
+
+https://realhunt.co/es/deal/us-columbus-house-196k-3fnk
+
+### Casa de campo con sala familiar, terraza solanera y gran patio junto al campo de golf a dos millas de Malone
+
+200.859 € · Malone, New York · 211 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1949 en 1342 County Route 25, a dos millas del pueblo de Malone, Nueva York, con el campo de golf al lado, el parque de recreación a un cuarto de milla de distancia y Titus Mountain a tres millas. Tres dormitorios, un baño y medio, una cocina con electrodomésticos de acero inoxidable y un comedor, una gran sala familiar con puertas hacia una terraza solanera, una oficina o sala de estar, un gran patio trasero y un garaje adosado. Impuesto de propiedad aproximadamente 3.364 USD al año. Precio solicitado de 215.000 USD (aproximadamente 200.859 euros), aproximadamente 952 euros/m².
+
+https://realhunt.co/es/deal/us-malone-house-201k-bhgf
+
+### Casa de ladrillo de 1915 con suelos de madera originales, una lámpara Tiffany, chimenea y porche cubierto cerca del centro de Vincennes
+
+205.437 € · Vincennes, Indiana · 208 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo encantadora de 1915 en 706 Buntin Street en Vincennes, Indiana, a minutos del centro, una vez funcionó como casa de huéspedes. Cuatro dormitorios espaciosos, uno y medio baños, hermosos suelos de madera originales, moldura de corona intrincada y carpintería, una escalera de madera, una sala de estar con chimenea de ladrillo blanco, un comedor con una lámpara Tiffany original, una hermosa cocina, un porche delantero cubierto, un patio trasero cercado y un medidor de gas nuevo. Impuesto inmobiliario aproximadamente 955 dólares estadounidenses al año. Precio solicitado 219.900 dólares estadounidenses (aproximadamente 205.437 euros), aproximadamente 988 euros/m².
+
+https://realhunt.co/es/deal/us-vincennes-house-205k-s91g
+
+### Casa de ladrillo con techo de metal, cocina blanca, habitación superior abovedada y taller de metal en Thibodaux
+
+205.531 € · Thibodaux, Louisiana · 236 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 1978 en 132 Bayou Vista Drive en Thibodaux, Luisiana. Cuatro dormitorios, dos baños, pisos con aspecto de madera, una cocina con armarios blancos, electrodomésticos de acero inoxidable y una barra de desayuno, un área de comedor, una habitación superior espaciosa y abovedada, un baño con bañera de inmersión, una lavandería con almacenamiento, un techo de metal, un garaje adjunto, estacionamiento cubierto adicional, un área vallada, un camino de entrada de hormigón largo y un garaje y taller de metal separados. Se pide US$220.000 (aproximadamente €205.531), aproximadamente €871/m².
+
+https://realhunt.co/es/deal/us-thibodaux-house-206k-ohuw
+
+### Casa de West End con techos recuadrados, techo de cocina de madera abovedado, sala de invierno y bañera de hidromasaje en Beaumont
+
+205.531 € · Beaumont, Texas · 212 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa espaciosa en 1220 Springmeadow en el establecido vecindario Evangeline Meadows de West End, Beaumont, Texas. Tres dormitorios, dos baños, más de 2.200 pies cuadrados, techos decorativos recuadrados, acentos de madera rica, techo de cocina de madera abovedado, suite principal con bañera de hidromasaje con jardín y ducha separada, sala de invierno luminosa, espacio adicional, garaje para dos autos y árboles de sombra maduros; listo para su propia decoración. Precio solicitado US$220.000 (aproximadamente €205.531), aproximadamente €969/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-206k-j30p
+
+### Casa de 1881 en el distrito histórico con dormitorio en planta principal, buhardilla terminada y garaje para tres coches con loft en 0,43 ac
+
+210.108 € · Marshfield, Wisconsin · 195 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una hermosa casa de 1881 en 803 W 5th Street en el distrito histórico de Marshfield, Wisconsin, en un generoso lote de 0,43 acres. Cuatro dormitorios, dos baños (uno en cada nivel), un dormitorio en planta principal, suelos con aspecto de madera, una pared de acento de piedra, una sala de lavandería que funciona también como despensa, una sala de bonificación en planta principal para oficina, una buhardilla terminada, un garaje separado para tres coches con loft de almacenamiento y tejas nuevas en la casa y garaje en 2023. Impuesto sobre la propiedad aproximadamente US$3.739 al año. Precio solicitado US$224.900 (aproximadamente €210.108), aproximadamente €1.077/m².
+
+https://realhunt.co/es/deal/us-marshfield-house-210k-jvls
+
+### Casa de ladrillo actualizada con techo de tablillas, cocina gris y habitación de invitados independiente con medio baño en un lote de esquin
+
+210.108 € · Waco, Texas · 190 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1961 en 900 N 59th Street en un lote de esquina en Waco, Texas, actualizada en su totalidad. Cuatro dormitorios, dos baños y medio, techos de madera pintada de color blanco, suelos tipo madera, una cocina con armarios grises, puertas francesas, un baño actualizado y una cuarta habitación independiente con su propio medio baño para invitados, despacho o sala de aficiones. Impuesto sobre la propiedad de aproximadamente 6.131 USD al año. Precio de salida 224.900 USD (aproximadamente 210.108 euros), aproximadamente 1.106 euros/m².
+
+https://realhunt.co/es/deal/us-waco-house-210k-1oze
+
+### Casa rancho de ladrillo con oficina, suite accesible y patio grande vallado con roble gigante en lote doble en Thibodaux
+
+210.202 € · Thibodaux, Louisiana · 186 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo bien mantenida de 1973 en 202 South Hidalgo Lane en Thibodaux, Louisiana, en dos lotes que suman 0,45 acres en zona de inundación X. Tres dormitorios, dos baños y medio, oficina, comedor separado, áreas de vida generosas con techo de vigas, dormitorio y baño accesibles con puertas anchas y rampa en el garaje, tejado reemplazado después del Huracán Ida, patio completamente vallado con roble gigante, maceteros de jardín y cobertizo. Precio solicitado US$225.000 (aproximadamente 210.202 euros), aproximadamente 1.130 euros/m².
+
+https://realhunt.co/es/deal/us-thibodaux-house-210k-fzr7
+
+### Bungaló Craftsman con porche frontal grandioso, pisos de madera dura y gran taller con vistas a Foster Park, Booneville
+
+213.939 € · Booneville, Mississippi · 196 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Un bungaló Craftsman estadounidense en 302 Foster Park Drive en un lote de 1,1 hectáreas con vistas al histórico Foster Park en Booneville, Mississippi, en un círculo tranquilo en el distrito escolar de la ciudad de Booneville. Tres dormitorios, dos baños completos, aproximadamente 1.930 pies cuadrados de espacio habitable más aproximadamente 3.300 pies cuadrados de espacio de taller independiente, pisos de madera dura restaurados, pintura fresca adentro y afuera, techo y HVAC más nuevos, cocina blanca, porche frontal grande y suite principal que se abre a la terraza lateral. Impuesto de propiedad aproximadamente US$2.453 al año. Pidiendo US$229.000 (aproximadamente €213.939), aproximadamente €1.092/m².
+
+https://realhunt.co/es/deal/us-booneville-house-214k-b6wv
+
+### Casa espaciosa de cinco dormitorios con una enorme zona abierta de cocina-sala de estar y una sala familiar en Webster City
+
+213.939 € · Webster City, Iowa · 238 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa en 1204 Wood Street en Webster City, Iowa, mucho más grande de lo que parece desde la carretera. Cinco dormitorios, tres cuartos de baño, una sala familiar en la planta principal, una enorme zona abierta de cocina, comedor y sala de estar con armarios grises, un backsplash de azulejos de metro y electrodomésticos negros, un dormitorio en la planta principal y cuarto de baño de tres cuartos con una lavadora y secadora todo en uno, dos dormitorios y un cuarto de baño completo en el piso superior, dos grandes dormitorios en el nivel inferior con ventanas de salida, otro cuarto de baño de tres cuartos con ducha alicatada, una segunda lavandería, mucho almacenamiento, un tejado de metal y un garaje adosado. Precio solicitado 229.000 US$ (aproximadamente 213.939 €), aproximadamente 899
+
+https://realhunt.co/es/deal/us-webster-city-house-214k-vff6
+
+### Casa actualizada de plano abierto con suelos de madera noble, cocina de madera y gran sala de recreo en una esquina en Marshfield
+
+214.780 € · Marshfield, Wisconsin · 191 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa actualizada de 1965 en 908 W 14th Street en una esquina en Marshfield, Wisconsin, a corta distancia caminando de escuelas y un parque. Tres dormitorios, uno y medio baños, hermosos suelos de madera noble, un diseño de concepto abierto, una cocina con armarios de madera y área de comedor, actualizaciones en toda la casa y una asombrosa sala de recreo para juegos o gimnasio en casa. Impuesto sobre la propiedad aproximadamente US$3.753 al año. Precio solicitado US$229.900 (aproximadamente €214.780), aproximadamente €1.125/m².
+
+https://realhunt.co/es/deal/us-marshfield-house-215k-f4lg
+
+### Rancho de cinco dormitorios completamente remodelado con cocina bicolor y electrodomésticos de acero inoxidable cerca del centro de Dowagiac
+
+214.780 € · Dowagiac, Michigan · 199 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho hermosamente remodelada de 1951 en 512 Green Street en Dowagiac, Michigan, cerca de escuelas y el centro, en 0,38 acres con árboles maduros. Cinco dormitorios, dos baños renovados, interior completamente renovado con suelos nuevos y pintura fresca, cocina elegante con armarios inferiores negros y superiores blancos, electrodomésticos de acero inoxidable y mucho espacio para familia, invitados u oficina en casa. Impuesto predial aproximadamente US$1.586 al año. Precio solicitado US$229.900 (aproximadamente €214.780), aproximadamente €1.079/m².
+
+https://realhunt.co/es/deal/us-dowagiac-house-215k-5cnu
+
+### Casa de ladrillo con dos áreas de estar, chimenea, cocina reformada y garaje-sala de juegos de tamaño extra grande en Amarillo
+
+214.780 € · Amarillo, Texas · 211 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1958 en 1909 S Pittsburg Street en Amarillo, Texas. Tres dormitorios, dos baños, dos áreas de estar, chimenea de leña, cocina reformada con rango isla, gran lavandería, calefacción y aire acondicionado central, suelos nuevos, pintura fresca, cochera cubierta, patio trasero acondicionado para entretenimiento con dos espacios para perros, garaje-sala de juegos independiente de entrada trasera de tamaño extra grande y posible estacionamiento para caravana o bote en la parte trasera. Se pide US$229.900 (aproximadamente €214.780), aproximadamente €1.018/m².
+
+https://realhunt.co/es/deal/us-amarillo-house-215k-a71p
+
+### Casa con sala de estar con vigas altas, loft, chimenea y garaje doble en un barrio tranquilo de Victoria
+
+214.872 € · Victoria, Texas · 193 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1982 en 1205 Westwood Street en un barrio tranquilo y apacible de Victoria, Texas. Tres dormitorios, dos baños, una sala de estar con altos techos abovedados, vigas oscuras y una chimenea, una escalera abierta a un loft para sala de juegos u oficina, suelos tipo madera, un patio trasero relajante y un garaje adjunto para dos automóviles. Impuesto sobre la propiedad de aproximadamente 4.176 USD al año. Precio de salida 229.999 USD (aproximadamente 214.872 euros), aproximadamente 1.113 euros/m².
+
+https://realhunt.co/es/deal/us-victoria-house-215k-utlv
+
+### Casa de ladrillo actualizada con techo clase 4, chimenea de piedra, cocina renovada y taller en una calle tranquila sin salida en Borger
+
+214.873 € · Borger, Texas · 190 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo bellamente actualizada de 1972 en 1511 Canyon Drive en una calle tranquila sin salida en Borger, Texas. Tres dormitorios, tres baños renovados, un techo clase 4, calefactor, aire acondicionado y calentador de agua todos con menos de cuatro años de antigüedad, una sala de estar con una chimenea de piedra, tragaluces, suelos actualizados, una cocina actualizada con armarios de madera y horno de pared, un patio trasero pintoresco con un taller y un garaje para dos automóviles. Precio de salida 230.000 USD (aproximadamente 214.873 euros), aproximadamente 1.131 euros/m².
+
+https://realhunt.co/es/deal/us-borger-house-215k-kte0
+
+### Casa de piso y medio de 1910 actualizada con dos porches cubiertos, suite en planta baja y dos marquesinas en Winchester
+
+219.451 € · Winchester, Kentucky · 210 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de piso y medio de 1910 recientemente actualizada en 209 Boone Avenue en el corazón de Winchester, Kentucky, con 2.260 sq ft. Tres dormitorios, dos baños y medio, sala de estar, gran sala familiar, zona de comedor, cocina, cuarto de lavandería, suite principal en planta baja con su propio baño, dos dormitorios y medio baño en la planta superior, suelos de madera oscura, pintura fresca, calefacción y aire acondicionado central, porches delantero y trasero cubiertos, dos marquesinas, edificio de almacenamiento y acceso por la parte trasera. Precio solicitado US$234.900 (aproximadamente €219.451), aproximadamente €1.045/m².
+
+https://realhunt.co/es/deal/us-winchester-house-219k-oel4
+
+### Casa de ladrillo luminosa con chimenea, solarium y sala flexible en aproximadamente tres acres en Leesville
+
+219.544 € · Leesville, Louisiana · 228 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1985 en 1991 Alexandria Highway en Leesville, Luisiana, en aproximadamente tres acres. Tres dormitorios, dos baños, áreas de estar luminosas con suelos de baldosa y chimenea de ladrillo, una sala soleada llena de ventanas, una cocina con armarios grises y salpicadero alicatado, una sala flexible para oficina, aficiones o media, una suite principal espaciosa y abundante terreno para jardinería y recreación. Precio solicitado US$235.000 (aproximadamente €219.544), aproximadamente €963/m².
+
+https://realhunt.co/es/deal/us-leesville-house-220k-tbi9
+
+### Casa de estilo sureño con porche frontal majestuoso, techos altos, pisos de madera dura y patio de jardín vallado en Eunice
+
+223.281 € · Eunice, Louisiana · 229 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa bellamente mantenida de 1976 en 351 N 4th Street en Eunice, Louisiana, con árboles maduros. Tres dormitorios, tres baños, 2.466 pies cuadrados, porche frontal majestuoso, techos altos que se elevan, pisos de madera dura abundantes, moldura de corona, habitaciones espaciosas, cocina con isla grande, patio trasero cubierto, patio trasero privado vallado con paisajismo maduro y edificio de almacenamiento. Precio solicitado US$239.000 (aproximadamente 223.281 euros), aproximadamente 975 euros/m².
+
+https://realhunt.co/es/deal/us-eunice-house-223k-9ndf
+
+### Casa de ladrillo macizo de un piso y medio con suelos de madera noble, sala de estar y dos garajes independientes en el corazón de Waynesbur
+
+223.281 € · Waynesburg, Pennsylvania · 239 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo macizo bien construida de un piso y medio de 1914 en 1065 E High Street en el corazón de Waynesburg, Pensilvania, cerca de tiendas y restaurantes. Tres dormitorios, dos baños y medio, una sala de estar en la primera planta que podría ser un cuarto dormitorio, hermosos suelos de madera noble, ventanas de múltiples cristales, construcción de calidad, una bonita parcela de un tercio de acre, un camino de entrada de hormigón y dos garajes independientes. Impuesto sobre la propiedad de aproximadamente 3.247 dólares estadounidenses al año. Precio solicitado 239.000 dólares estadounidenses (aproximadamente 223.281 euros), aproximadamente 934 euros/m².
+
+https://realhunt.co/es/deal/us-waynesburg-house-223k-lsbq
+
+### Gran casa de rancho de ladrillo de un único propietario con porche cerrado y cocina con marco de ladrillo junto a Richland Elementary en Wes
+
+224.122 € · West Memphis, Arkansas · 240 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una gran casa de rancho de ladrillo de un único propietario de 1979 en 913 W Barton Street, junto a la Escuela Primaria Richland en West Memphis, Arkansas. Tres dormitorios, dos baños, un salón formal, un comedor formal, una sala familiar con chimenea de ladrillo, una cocina comedor con dos hornos y obra de ladrillo alrededor de la estufa, un área de oficina, mucho espacio y un porche cerrado; impuestos muy bajos. Impuesto sobre la propiedad de aproximadamente 625 dólares estadounidenses al año. Precio solicitado 239.900 dólares estadounidenses (aproximadamente 224.122 euros), aproximadamente 934 euros/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-224k-bgww
+
+### Casa de cuatro dormitorios completamente reformada con cocina nueva, barra de madera de carnicero y sistema de calefacción nuevo en Rumford
+
+224.122 € · Rumford, Maine · 234 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa completamente reformada de 1926 en 74 Lincoln Avenue en una parcela esquinera en el centro de Rumford, Maine, cerca de tiendas, escuelas y servicios y cerca de Black Mountain de Maine y Rumford Falls. Cuatro dormitorios, dos baños actualizados, más de 2.500 pies cuadrados, una cocina blanca completamente nueva con barra de desayuno de madera de carnicero y electrodomésticos de acero inoxidable, suelos de aspecto madera, un nuevo sistema de calefacción, revestimiento de vinilo de bajo mantenimiento y habitaciones generosas y flexibles. Impuesto sobre la propiedad de aproximadamente US$ 1.744 al año. Precio solicitado US$ 239.900 (aproximadamente 224.122 €), aproximadamente 958 €/m².
+
+https://realhunt.co/es/deal/us-rumford-house-224k-ltbq
+
+### Colonial de ladrillo con sala de descanso, sala de juegos y escalera en más de un acre en Albany, Georgia
+
+224.122 € · Albany, Georgia · 220 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa colonial de ladrillo de 1978 en 207 Lockett Station Road en Albany, Georgia, en más de un acre entre pinos altos. Cuatro dormitorios, tres baños completos, entrada frontal con columnas, escalera de madera, pintura nueva y LVP en la sala de estar, despacho, dormitorios de arriba y baño, cocina abierta con muchos armarios y refrigerador y estufa de acero inoxidable, sala de estar, sala de descanso, sala de juegos y patio trasero enorme. Impuesto de propiedad aproximadamente US$2.388 al año. Precio de salida US$239.900 (aproximadamente €224.122), aproximadamente €1.019/m².
+
+https://realhunt.co/es/deal/us-albany-house-224k-3zyz
+
+### Casa de dos niveles con dos salas de estar, oficina, porche de tres estaciones y patio vallado en Saint Cloud
+
+224.215 € · Saint Cloud, Minnesota · 198 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos niveles de 1978 en 210 33rd Avenue N en un barrio establecido de Saint Cloud, Minnesota, cerca de tiendas y escuelas. Cuatro dormitorios, dos baños, más de 2.100 pies cuadrados acabados, dos salas de estar espaciosas, una oficina dedicada, un nivel superior luminoso con cocina blanca y todos los electrodomésticos, un porche de tres estaciones, un patio trasero privado vallado y un garaje adosado. Impuesto sobre la propiedad de aproximadamente US$ 2.646 al año. Precio solicitado US$ 240.000 (aproximadamente 224.215 €), aproximadamente 1.132 €/m².
+
+https://realhunt.co/es/deal/us-saint-cloud-house-224k-6fdk
+
+### Casa de ladrillo tipo rancho cuidada con sala con paneles, techo de casetones, chimenea y taller con aire acondicionado en Bartlesville
+
+224.215 € · Bartlesville, Oklahoma · 192 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho cuidada desde 1983 en 1013 King Drive en Bartlesville, Oklahoma, impecable y lista para mudarse. Tres dormitorios, dos baños, una sala con paneles de madera y techo de casetones de madera, una chimenea de ladrillo y estanterías empotradas, cocina y comedor con suelos de azulejo, garaje de dos plazas adosado y un taller con aire acondicionado en el patio trasero para aficiones, proyectos o almacenamiento. Impuesto sobre la propiedad aproximadamente US$833 al año. Pidiendo US$240,000 (aproximadamente €224,215), aproximadamente €1,168/m².
+
+https://realhunt.co/es/deal/us-bartlesville-house-224k-vv1p
+
+### Casa de 1900 con escalera torneada, vitral, molduras empotradas en el comedor y porche cerrado en Rutland
+
+227.952 € · Rutland, Vermont · 205 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1900 en 10 Evergreen Avenue en una calle lateral en Rutland, Vermont, cerca de tiendas. Tres dormitorios, dos baños completos, 2.202 pies cuadrados de espacio acabado, una escalera de madera torneada con un vitral en el rellano, molduras altas, puertas de madera, una sala de estar que se abre a un comedor formal con suelos de madera noble y molduras empotradas, una gran cocina comedor con una larga hilera de armarios, lavandería en la primera planta, un porche frontal cerrado utilizado como solario, un ático practicable, refrigeración mini split y un patio vallado. Impuesto sobre bienes inmuebles aproximadamente US$5.371 al año. Se pide US$244.000 (aproximadamente €227.952), aproximadamente €1.112/m².
+
+https://realhunt.co/es/deal/us-rutland-house-228k-ovhl
+
+### Casa de 1917 con carpintería ornamentada, suelos de madera noble restaurados, chimenea de azulejos, cocina de granito y porche cerrado en Gr
+
+231.222 € · Greenville, Ohio · 191 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos pisos de 1917 en 628 Wayne Avenue en Greenville, Ohio. Tres dormitorios, dos baños completos actualizados, hermosa carpintería ornamentada, suelos de madera noble restaurados, una sala de estar con chimenea de azulejos, ventanas más nuevas, un porche frontal cerrado, una cocina actualizada con armarios blancos, encimeras de granito, una isla y electrodomésticos de acero inoxidable, un calentador de agua nuevo en 2026, un camino de entrada de hormigón, un espacioso garaje para dos coches y un cobertizo de almacenamiento. Impuesto sobre bienes inmuebles aproximadamente US$2.549 al año. Se pide US$247.500 (aproximadamente €231.222), aproximadamente €1.211/m².
+
+https://realhunt.co/es/deal/us-greenville-house-231k-chdv
+
+### Casa de ladrillo de dos niveles con techo de 2026, cocina abierta, chimenea, piscina y jacuzzi tras una valla de privacidad en Bartlesville
+
+231.222 € · Bartlesville, Oklahoma · 201 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de dos niveles bien mantenida desde 1966 en 6120 King Drive en Bartlesville, Oklahoma. Cuatro dormitorios, tres baños, techo nuevo en 2026, calentador de agua nuevo en 2025, pintura fresca dentro y fuera, suelos de laminado más nuevos, moqueta y persianas, cocina abierta con barra desayunadora y electrodomésticos de acero inoxidable, chimenea revisada, piscina elevada con todos los equipos, cobertizo de piscina motorizado, jacuzzi que se queda, valla de privacidad más nueva y garaje adosado. Impuesto sobre la propiedad aproximadamente US$1,845 al año. Pidiendo US$247,500 (aproximadamente €231,222), aproximadamente €1,150/m².
+
+https://realhunt.co/es/deal/us-bartlesville-house-231k-d4ug
+
+### Casa limpia y bien mantenida de 1997 con cocina de roble, garaje doble y campo abierto detrás en McPherson
+
+231.689 € · McPherson, Kansas · 233 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa limpia y bien mantenida de 1997 en 615 W Avenue A en un vecindario tranquilo y establecido de McPherson, Kansas, cerca de escuelas, tiendas y parques. Cuatro dormitorios con espacio para un quinto, tres baños, aproximadamente 2,500 pies cuadrados, cocina con armarios de roble y electrodomésticos de acero inoxidable, comedor con puertas francesas, ventanas de salida, garaje para dos coches y gran campo con árboles al sur que no se puede construir. Impuesto sobre la propiedad aproximadamente US$3,400 al año. Pidiendo US$248,000 (aproximadamente €231,689), aproximadamente €994/m².
+
+https://realhunt.co/es/deal/us-mcpherson-house-232k-xwkk
+
+### Casa victoriana de seis dormitorios con porche envolvente, ventana tipo torreta y suelos de madera en Bangor
+
+232.623 € · Bangor, Maine · 208 m² · 6 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa victoriana de 1900 en 199 Cedar Street en Bangor, Maine, en 0,26 acres con árboles maduros. Seis dormitorios, tres baños, aproximadamente 2.240 pies cuadrados, porche envolvente, ventana tipo torreta, suelos de madera, cocina con fogón de estilo profesional y patio lateral vallado. Impuesto sobre la propiedad aproximadamente US$5.917 al año. Precio solicitado US$249.000 (aproximadamente €232.623), aproximadamente €1.118/m².
+
+https://realhunt.co/es/deal/us-bangor-house-233k-946i
+
 ### Apartamento de dos dormitorios más despacho junto al agua con dos balcones en El Prado, Aventura
 
 233.000 € · Aventura, Miami-Dade, Florida · 145 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-07
@@ -2881,6 +5993,78 @@ https://realhunt.co/es/deal/us-pennsylvania-lake-cabin-200k
 Un piso de 1.565 pies cuadrados con dos dormitorios, un despacho que funciona como oficina, cocina abierta, sala de estar y dos balcones, en un edificio de servicio completo junto al agua con dos piscinas, marina, tenis, gimnasio y seguridad amurallada 24 horas. La cuota de comunidad cubre agua, Wi-Fi, cable y contrato de reparación del aire acondicionado, fontanería y electricidad. Se pide US$260.000 (aproximadamente €233.000), 1.565 pies cuadrados (145 m²).
 
 https://realhunt.co/es/deal/us-aventura-18041-1201-260k
+
+### Casa de ladrillo con techos de catedral, sala con vigas y dos cobertizos en una parcela de esquina de media hectárea en Alice
+
+233.090 € · Alice, Texas · 247 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo bien mantenida de 1982 en 1101 Jefferson Street en una parcela de esquina de 0,51 acres en Alice, Texas, cerca de escuelas, parques y tiendas. Tres dormitorios en planta dividida, dos baños, una entrada grandiosa con puerta doble, techos de catedral que se alzan con vigas oscuras sobre la sala forrada de madera y chimenea, una gran sala de bonificación para juegos, una oficina o un cuarto dormitorio, garaje para dos coches, dos grandes cobertizos de almacenamiento y grandes robles. Pidiendo US$249,500 (aproximadamente €233,090), aproximadamente €944/m².
+
+https://realhunt.co/es/deal/us-alice-house-233k-xtjh
+
+### Casa de rancho de ladrillo de un nivel con chimenea, terraza cubierta y taller climatizado en Stonebridge, Dothan
+
+233.464 € · Dothan, Alabama · 205 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de rancho de ladrillo de un nivel de 1993 en 2404 Stonewood Drive en la popular zona Stonebridge de Dothan, Alabama. Tres dormitorios en planta dividida, dos baños incluyendo una ducha y bañera accesibles en la suite principal, sala de estar con chimenea, cocina grande con isla movible, gran terraza cubierta sobre el amplio patio trasero con rampa accesible y sala y taller climatizados. Pidiendo US$249,900 (aproximadamente €233,464), aproximadamente €1,139/m².
+
+https://realhunt.co/es/deal/us-dothan-house-233k-hfot
+
+### Casa de ladrillo de dos niveles con piscina subterránea, dos áreas de estar y un gran patio en Valdosta
+
+233.464 € · Valdosta, Georgia · 187 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de dos niveles de 1972 en 1208 Linda Drive en Valdosta, Georgia, en un tercio de acre. Cuatro dormitorios espaciosos, tres baños completos, dos áreas de estar separadas, un comedor que se abre a una cocina con mucho espacio de armarios, encimeras y electrodomésticos de acero inoxidable, un garaje cubierto, un patio grande y una piscina subterránea en el patio trasero. Impuesto sobre la propiedad aproximadamente 1.739 dólares estadounidenses al año. Pidiendo 249.900 dólares estadounidenses (aproximadamente 233.464 euros), aproximadamente 1.248 euros/m².
+
+https://realhunt.co/es/deal/us-valdosta-house-233k-plf2
+
+### Casa de ladrillo renovada con cocina de granito blanco, patio cubierto y techo y HVAC nuevos en una esquina en Broadmoor, Houma
+
+233.464 € · Houma, Louisiana · 203 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo bien mantenida de 1969 en 52 HMS Drive en una esquina en la subdivisión Broadmoor de Houma, Luisiana. Cuatro dormitorios, dos baños y medio, una cocina actualizada con armarios blancos, encimeras de granito, un revestimiento de azulejos, una placa de cocción a gas, una campana extractora y electrodomésticos de acero inoxidable, áreas de estar y comedor luminosas, un techo nuevo y sistema HVAC en diciembre de 2021, un calentador de agua de 2025, un patio trasero vallado, un patio cubierto, un cobertizo de almacenamiento y refrigerador, lavadora, secadora y microondas incluidos. Se pide US$249.900 (aproximadamente €233.464), aproximadamente €1.150/m².
+
+https://realhunt.co/es/deal/us-houma-house-233k-idaf
+
+### Casa de ladrillo de planta abierta con cocina de isla de granito, oficina y garaje doble que nunca se ha inundado, en Orange
+
+233.464 € · Orange, Texas · 211 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo en 2111 Live Oak en Orange, Texas, con 2,267 pies cuadrados y garaje para dos coches; según el vendedor nunca se ha inundado. Tres dormitorios, dos baños, zona de estar abierta que fluye hacia una cocina con encimeras de granito e isla grande con asientos en barra, oficina o estudio que podría ser un cuarto dormitorio, acabados actualizados, mucha luz natural y amplio jardín delantero y trasero. Pidiendo US$249,900 (aproximadamente €233,464), aproximadamente €1,106/m².
+
+https://realhunt.co/es/deal/us-orange-house-233k-qh5x
+
+### Casa de cinco dormitorios renovada con porche delantero, suite en planta baja y cocina abierta en el centro de Sault Ste. Marie
+
+233.557 € · Sault Ste. Marie, Michigan · 204 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa hermosamente renovada de 1942 en 607 Carrie Street en el corazón del centro de Sault Ste. Marie, Michigan, cerca de tiendas, restaurantes, escuelas y parques. Cinco dormitorios grandes, tres baños, suite principal en planta baja con baño propio, porche delantero cubierto, cocina abierta con armarios de madera, electrodomésticos de acero inoxidable y barra de desayuno, suelos tipo madera y salón luminoso; lista para ocupar. Impuesto de propiedad aproximadamente US$1.285 al año. Precio solicitado US$249.999 (aproximadamente €233.557), aproximadamente €1.145/m².
+
+https://realhunt.co/es/deal/us-sault-ste-marie-house-234k-hwji
+
+### Casa de estilo jardín del viejo mundo con ventanas de cristal emplomado, techo de metal y patio con pérgola en un callejón sin salida en Bea
+
+233.558 € · Beaumont, Texas · 222 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de estilo jardín única en 5855 Woodway Drive, situada en un tranquilo callejón sin salida bajo grandes robles en Beaumont, Texas. Tres dormitorios espaciosos, tres baños, ventanas de cristal emplomado italiano y baldosa italiana en toda la casa, moldura de corona dentada, un comedor formal, una soleada sala de desayunos, una cocina con encimeras de granito, una placa de gas, una isla y muchos armarios, un vestidor con complementos empotrados, un patio de jardín privado bajo una pérgola, un techo de metal de costura vertical, una cochera techada y una puerta para mascotas empotrada. Impuesto sobre la propiedad aproximadamente US$3.100 al año. Precio solicitado US$250.000 (aproximadamente €233.558), aproximadamente €1.052/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-234k-ib5r
+
+### Rancho en un callejón sin salida con salas de estar luminosas, piscina con forro nuevo y árboles grandes en las Tierras Altas, Aiken
+
+233.558 € · Aiken, South Carolina · 203 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de 1972 en 3 Melissa Court en un callejón sin salida en el barrio establecido de Tierras Altas en el lado sur de Aiken, Carolina del Sur, cerca de tiendas, restaurantes, instalaciones médicas y el centro histórico. Tres dormitorios, tres baños, aproximadamente 2.186 pies cuadrados, entrada delantera cubierta, áreas de estar luminosas con ventanas grandes, mucho espacio para entretenimiento, árboles maduros y piscina en el patio trasero con forro completamente nuevo instalado en diciembre de 2026. Precio solicitado US$250.000 (aproximadamente €233.558), aproximadamente €1.151/m².
+
+https://realhunt.co/es/deal/us-aiken-house-234k-qf69
+
+### Casa de ladrillo de cuatro dormitorios en 0,6 acres a pocos minutos de Ford Park y el embarcadero de Cross Lake en Shreveport
+
+233.558 € · Shreveport, Louisiana · 228 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1956 en 3057 Sandra Drive en Shreveport, Louisiana, en 0,6 acres con altos pinos, a pocos minutos de Ford Park y el embarcadero de Cross Lake. Cuatro dormitorios, dos baños y medio, una gran sala de estar, una cocina con armarios blancos y electrodomésticos de acero inoxidable, comedor y mucho espacio para extenderse dentro y fuera. Precio solicitado US$250.000 (aproximadamente €233.558), aproximadamente €1.024/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-234k-8n7s
 
 ### Apartamento de dos dormitorios en Coronado, Aventura, con vistas al campo de golf y horizonte
 
@@ -2890,6 +6074,22 @@ Un condominio bien mantenido de 1.138 pies cuadrados con dos dormitorios, dos ba
 
 https://realhunt.co/es/deal/us-aventura-20335-2302-265k
 
+### Casa de dos plantas espaciosa con tejado, HVAC y calentador de agua nuevos 2026 y patio vallado en Mt Vernon
+
+238.229 € · Mt Vernon, Illinois · 235 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de dos plantas espaciosa de 1994 en 1409 Plum Avenue en Mt Vernon, Illinois, cerca de tiendas, restaurantes y escuelas. Cuatro dormitorios generosamente dimensionados en la planta superior incluyendo una suite principal con armario empotrado y su propio baño, dos baños y medio, gran vestíbulo de entrada, comedor formal, sala de estar, sala familiar, cocina con zona de desayuno que se abre al patio, tejado, calentador de agua y sistema HVAC nuevos en 2026, garaje adjunto para dos coches, patio trasero vallado y edificio de almacenamiento. Impuesto sobre la propiedad aproximadamente US$3.970 al año. Precio solicitado US$255.000 (aproximadamente €238.229), aproximadamente €1.014/m².
+
+https://realhunt.co/es/deal/us-mt-vernon-house-238k-ksfl
+
+### Casa de ladrillo de más de 2.500 pies cuadrados con sala familiar, solarium y taller climatizado en el corazón de West Memphis
+
+242.806 € · West Memphis, Arkansas · 234 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1957 en 519 Gibson Avenue en el corazón de West Memphis, Arkansas, con más de 2.500 pies cuadrados en un tercio de acre. Tres dormitorios, dos baños y medio, una gran sala familiar, una cocina blanca, un solarium que da al patio trasero, un garaje cubierto y un taller de 20 por 30 pies climatizado; impuestos muy bajos. Impuesto sobre la propiedad aproximadamente 538 dólares estadounidenses al año. Pidiendo 259.900 dólares estadounidenses (aproximadamente 242.806 euros), aproximadamente 1.038 euros/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-243k-76vx
+
 ### Condo de dos dormitorios con planta dividida sobre los jardines de Las Vistas, Doral
 
 255.400 € · Las Vistas at Doral, Doral, Miami-Dade County, Florida · 96 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-07
@@ -2897,6 +6097,62 @@ https://realhunt.co/es/deal/us-aventura-20335-2302-265k
 Piso de 2 dormitorios y 2 baños de 1.036 pies cuadrados con planta flexible para privacidad, lavadora y secadora y balcón sobre los jardines y piscina. Un espacio de aparcamiento asignado más un espacio para invitados. Los residentes tienen piscina, gimnasio y pistas de tenis, en el corazón de Doral cerca de tiendas, restaurantes y carreteras principales. Pidiendo US$285,000.
 
 https://realhunt.co/es/deal/us-doral-8290-236-285k
+
+### Casa hermosamente reformada con tejado nuevo, HVAC y cableado nuevos, cocina abierta y garaje doble en Lawton
+
+261.584 € · Lawton, Oklahoma · 223 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa hermosamente reformada de 1933 en 503 NW Fort Sill Boulevard en Lawton, Oklahoma. Tres dormitorios, tres baños con duchas de azulejos modernas, una sala de estar grande que fluye hacia un área comedor y cocina abiertos con electrodomésticos de acero inoxidable, estufa de gas y despensa, un tejado nuevo, un nuevo sistema HVAC, un nuevo panel eléctrico, la mayor parte de la fontanería en PEX y un garaje para dos coches; lista para entrar a vivir. Precio solicitado US$ 280.000 (aproximadamente 261.584 €), aproximadamente 1.173 €/m².
+
+https://realhunt.co/es/deal/us-lawton-house-262k-0exo
+
+### Casa espaciosa de cuatro dormitorios con sótano acabado, garaje doble adosado y patio amplio en el noroeste de Austin
+
+269.993 € · Austin, Minnesota · 242 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa espaciosa desde 1940 en 2209 6th Street NW en Austin, Minnesota, trasladada a su parcela actual en 1997 y mejorada en 2017 con un pasillo al garaje y un sótano acabado, en una tercera parte de acre. Cuatro dormitorios, tres baños, cocina con armarios de madera, encimeras de granito y electrodomésticos de acero inoxidable, garaje doble adosado, entrada con dos accesos y un patio trasero espacioso con una terraza grande y chimenea exterior. Impuesto sobre la propiedad aproximadamente US$3,738 al año. Pidiendo US$289,000 (aproximadamente €269,993), aproximadamente €1,116/m².
+
+https://realhunt.co/es/deal/us-austin-house-270k-koza
+
+### Casa de ladrillo completamente renovada con cocina blanca con isla, techo con vigas y baños con azulejos personalizados en el centro de Lake
+
+269.993 € · Lake Charles, Louisiana · 228 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo completamente renovada de 1969 en 2508 18th Street en el corazón de Lake Charles, Luisiana, con fácil acceso a I-210, hospital y escuelas. Cuatro dormitorios, dos baños con duchas de azulejo personalizado, 2.455 sq ft, moldura de corona nueva, suelos tipo madera, pintura fresca, techo del salón con vigas, cocina actualizada con armarios blancos personalizados, isla gris y electrodomésticos de acero inoxidable, iluminación empotrada y ventiladores de techo modernos. Precio solicitado US$289.000 (aproximadamente €269.993), aproximadamente €1.184/m².
+
+https://realhunt.co/es/deal/us-lake-charles-house-270k-in3i
+
+### Casa de ladrillo con piscina, sala de sol, barra húmeda y suite principal grande en lote esquinero en oeste Beaumont
+
+270.833 € · Beaumont, Texas · 261 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa en 6890 Hialeah Drive en un lote esquinero grande en una subdivisión tranquila del oeste de Beaumont, Texas. Tres dormitorios, dos baños y medio, salón con chimenea de ladrillo, comedor, despacho con armarios empotrados, zona de desayuno, barra húmeda, sala de sol espaciosa, suite principal con zona de estar y almacenamiento empotrado, dobles lavabos, ducha de cristal y dos armarios, suelos de azulejo en toda la casa, tejado de 2022 y piscina en el patio trasero. Impuesto de propiedad aproximadamente US$6.946 al año. Precio solicitado US$289.900 (aproximadamente €270.833), aproximadamente €1.038/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-271k-2hqo
+
+### Cabaña de ladrillo del Casco Antiguo con escalera curva, suelos de madera, suite de invitados y garaje de tamaño grande en Beaumont
+
+270.833 € · Beaumont, Texas · 266 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo hermosamente mantenida de 1962 en 2440 Hazel en el Casco Antiguo de Beaumont, Texas, una de las partes más establecidas de la ciudad. Tres dormitorios, tres baños completos más un medio baño, una escalera de madera curva, suelos de madera, estantes empotrados, mucha luz natural, una ventana sobre el patio trasero ajardinado, una suite privada de invitados con su propio dormitorio, baño completo y área flexible, un edificio de almacenamiento desapegado o flexible y un garaje para dos coches de tamaño grande. Precio solicitado US$ 289.900 (aproximadamente 270.833 €), aproximadamente 1.018 €/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-271k-wbyl
+
+### Rancho de ladrillo con chimenea, electrodomésticos nuevos y valla de privacidad nueva alrededor de un patio nivelado en el noreste de Roanok
+
+270.880 € · Roanoke, Virginia · 225 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1963 en 139 Monterey Avenue NE en Roanoke, Virginia, en un cuarto de acre. Tres dormitorios, uno y medio baños, sala de estar con chimenea de ladrillo y paneles de madera, suelos de parqué, zona de comedor, cocina con electrodomésticos completamente nuevos, valla de privacidad nueva alrededor de un patio trasero nivelado y dos cobertizos de almacenamiento. Impuesto sobre la propiedad aproximadamente US$2,868 anuales. Pidiendo US$289,950 (aproximadamente €270,880), aproximadamente €1,204/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-271k-vnaw
+
+### Rancho de ladrillo con madera dura restaurada, cocina con isla grande y garaje doble en uno de los mejores barrios de Great Bend
+
+270.927 € · Great Bend, Kansas · 255 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo de 1960 en 1936 McKinney Drive en un barrio bien establecido y muy buscado de Great Bend, Kansas, en un tercio de hectárea. Tres dormitorios, dos baños, pisos de madera dura hermosamente restaurados en el nivel principal, cocina actualizada y ampliada con isla, dos hornos y armarios de madera, sótano parcial con sala de estar y almacenamiento y garaje doble adosado. Pidiendo US$290.000 (aproximadamente €270.927), aproximadamente €1.062/m².
+
+https://realhunt.co/es/deal/us-great-bend-house-271k-5ity
 
 ### Condo de 2 dormitorios con ladrillo visto y chimenea cerca del parque lineal 606, Logan Square, Chicago
 
@@ -2906,6 +6162,38 @@ Un condo de 2 dormitorios y 2 baños cerca del parque lineal 606 y Mozart Park: 
 
 https://realhunt.co/es/deal/us-chicago-logan-square-1951-300k
 
+### Casa de ladrillo de 2007 con suite de bañera de hidromasaje, garaje taller y patio privado frente a las Rutas Forever Wild en Dothan
+
+279.335 € · Dothan, Alabama · 237 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 2007 en 207 Petersburgh en Dothan, Alabama, justo al otro lado de Fortner Street desde una entrada a las Rutas Forever Wild para caminar, correr y andar en bicicleta de montaña. Cuatro dormitorios, dos baños y medio, más de 2.500 pies cuadrados en un plano dividido, suite principal en la planta baja con armario empotrado, bañera de hidromasaje y ducha separada, dormitorio en el piso superior, cocina con comedor y despensa, sala grande con suelos de madera, patio cubierto, patio trasero cercado con intimidad y garaje para dos coches con entrada lateral y taller. El anuncio menciona una hipoteca asumible al 5,25%. Precio solicitado US$299.000 (aproximadamente €279.335), aproximadamente €1.179/m².
+
+https://realhunt.co/es/deal/us-dothan-house-279k-ctko
+
+### Rancho de ladrillo con cinco dormitorios, cocina blanca y garaje independiente en un terreno grande bajo robles vivos en Mobile
+
+279.642 € · Mobile, Alabama · 248 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa rancho de ladrillo alargada de 1965 en 2020 Shelton Beach Road Extension en Mobile, Alabama, en un terreno grande bajo robles vivos grandes. Cinco dormitorios, cuatro baños, aproximadamente 2.670 pies cuadrados, cocina blanca con horno de doble pared, comedor, salas de estar luminosas con suelos tipo madera, porche delantero ancho cubierto, garaje independiente y amplia zona de aparcamiento pavimentada. Impuesto sobre la propiedad aproximadamente US$1.531 al año. Precio solicitado US$299.329 (aproximadamente €279.642), aproximadamente €1.128/m².
+
+https://realhunt.co/es/deal/us-mobile-house-280k-n1fm
+
+### Casa de 1,5 pisos actualizada con sistemas nuevos y garaje de 2020 en 6,5 acres dentro de los límites de la ciudad de Crookston
+
+280.176 € · Crookston, Minnesota · 239 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de uno y medio pisos de 1903 en 707 Washington Avenue en aproximadamente 6,5 acres dentro de los límites de la ciudad de Crookston, Minnesota. Cuatro dormitorios, dos baños, una cocina espaciosa y ampliación del comedor con armarios de roble, revestimiento de acero duradero, terraza más nueva, cableado y tuberías actualizados, calefacción nueva y aire acondicionado central en 2020, tanque de propano de 1.000 galones propiedad de los dueños y garaje separado de 32 por 36 pies construido en 2020. Impuesto predial aproximadamente US$3.826 anuales. Precio solicitado US$299.900 (aproximadamente €280.176), aproximadamente €1.172/m².
+
+https://realhunt.co/es/deal/us-crookston-house-280k-fwpy
+
+### Casa de campo con dos estanques, un arroyo, un paddock para caballos y jardín con cenador en 8.5 acres boscosos cerca de Decatur
+
+280.268 € · Decatur, Illinois · 240 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de 1948 en 6440 W Hill Road a pocos minutos de Decatur, Illinois, con fácil acceso a la ruta 72 y escuelas pequeñas, en aproximadamente 8.5 acres. Tres dormitorios, dos baños y medio más un baño de tres cuartos, sala de estar y sala familiar abiertas, una cocina de buen tamaño y zona de comedor, una gran lavandería en la planta principal, suite principal en planta baja con armario empotrado y puerta al patio trasero, dormitorio con buhardilla en el piso superior, sala familiar con salida a nivel inferior, garaje y granero, zona vallada para caballos, dos estanques, un arroyo y patio con cenador y flores perennes. Impuesto sobre la propiedad aproximadamente US$5.254 al año. Pidiendo US$299.999 (aproximadamente €280.268), aproximadamente €1.168/m².
+
+https://realhunt.co/es/deal/us-decatur-house-280k-faae
+
 ### Condo de 1 dormitorio con techos altos en 680 N Lake Shore Drive, Streeterville, Chicago
 
 288.805 € · Streeterville, Chicago, Illinois · 86 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-12-02
@@ -2913,6 +6201,30 @@ https://realhunt.co/es/deal/us-chicago-logan-square-1951-300k
 Aproximadamente 931 pies cuadrados en el emblemático 680 N Lake Shore Drive: techos extra altos, suelos de madera, cocina y baño actualizados, lavadora y secadora en la unidad. El edificio tiene personal de portería 24 horas, un gimnasio y una piscina cubierta. El anuncio no indica la HOA mensual.
 
 https://realhunt.co/es/deal/us-chicago-streeterville-680-315k
+
+### Colonial de ladrillo con suelos de madera, suite en planta principal, paneles solares pagados y garaje en Raleigh Court, Roanoke
+
+289.565 € · Roanoke, Virginia · 270 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una encantadora casa colonial de ladrillo de 1940 en 2235 Brandon Avenue en el codiciado barrio de Raleigh Court en Roanoke, Virginia, a pocos minutos de Grandin Village. Cuatro dormitorios, dos baños y medio, suelos de madera en toda la casa, una sala de estar con chimenea, una ampliación en el nivel principal con un dormitorio y baño completo para vida de un nivel o huéspedes, paneles solares completamente pagados, calefacción y refrigeración zonificadas, un gran taller de sótano, una buhardilla acabada, un garaje adjunto y aparcamiento en callejón. Impuesto sobre la propiedad aproximadamente US$3.224 al año. Pidiendo US$309.950 (aproximadamente €289.565), aproximadamente €1.072/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-290k-hole
+
+### Casa renovada de West End con sala de invierno, generador, cocina de granito y garaje doble en un cul-de-sac en Beaumont
+
+294.189 € · Beaumont, Texas · 255 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa bien mantenida en 720 Randolph Circle en un cul-de-sac en West End de Beaumont, Texas, cerca de tiendas, escuelas y restaurantes, bajo grandes encinas. Cuatro dormitorios, dos baños, dos áreas de convivencia, dos áreas de comedor, sala de invierno, cocina con encimeras de granito y salpicadero abierta a la sala de desayuno, pisos de madera, dos dormitorios en la planta baja y dos arriba, gran sala de servicios, techo nuevo, pisos nuevos, generador, entrada nueva y garaje para dos autos. Precio solicitado US$314.900 (aproximadamente €294.189), aproximadamente €1.154/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-294k-cdlb
+
+### Casa espaciosa con chimenea de piedra, cocina de madera grande con isla y amplia suite principal en media hectárea en Orange
+
+316.704 € · Orange, Texas · 325 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa espaciosa en 8114 Canterbury en Orange, Texas, en casi media hectárea bajo árboles maduros. Cuatro dormitorios, tres baños y medio, aproximadamente 3.500 pies cuadrados, salón con chimenea de piedra y estanterías empotradas, cocina grande con armarios de madera, isla y encimeras de granito, dormitorios generosamente dimensionados, baño principal sobredimensionado, aire acondicionado nuevo en el piso superior en 2026 y puerta de garaje nueva en 2024. Pidiendo US$339.000 (aproximadamente €316.704), aproximadamente €974/m².
+
+https://realhunt.co/es/deal/us-orange-house-317k-qki4
 
 ### Dúplex de 2 dormitorios con dos chimeneas y tres baños, South Loop, Chicago
 
@@ -3002,6 +6314,30 @@ Una casa reformada de alrededor de 1900 en 226 Morton Avenue en Butler, Pensilva
 
 https://realhunt.co/es/deal/us-butler-house-111k-h6e7
 
+### Casa de campo con buhardilla, porche acristalado y cocina de galera en 0,6 acres fuera de Blytheville
+
+116.312 € · Blytheville, Arkansas · 142 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa estilo buhardilla de 1983 en 4336 N County Road 531, fuera del pueblo para vida de campo cerca de Blytheville, Arkansas, en 0,6 acres. Tres dormitorios, uno y medio baños, cocina de galera con todos los electrodomésticos incluidos, calentador eléctrico y porche acristalado. Precio solicitado US$124.500 (aproximadamente €116.312), aproximadamente €819/m².
+
+https://realhunt.co/es/deal/us-blytheville-house-116k-5xni
+
+### Casa actualizada y lista para entrar a vivir con frente de piedra, calefacción y aire acondicionado nuevos y tejado nuevo al cierre en Leesv
+
+116.779 € · Leesville, Louisiana · 130 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa actualizada y lista para entrar a vivir en 1406 Kings Road en Leesville, Luisiana, cerca de Fort Polk, tiendas y restaurantes. Tres dormitorios, un baño, actualizaciones en todo, un nuevo sistema de calefacción y refrigeración con garantía transferible, un patio totalmente vallado y un tejado nuevo que se colocará al cierre. Precio solicitado US$ 125.000 (aproximadamente 116.779 €), aproximadamente 898 €/m².
+
+https://realhunt.co/es/deal/us-leesville-house-117k-exkb
+
+### Casa de tres dormitorios renovada con suelos nuevos y sistema de calefacción y aire nuevo al final de una calle sin salida en Sulphur
+
+121.357 € · Sulphur, Louisiana · 134 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1958 en 1016 Cass Street al final de una calle sin salida en Sulphur, Louisiana. Tres dormitorios, dos baños, pintura fresca interior, suelos nuevos, sistema de calefacción y refrigeración nuevo, patio trasero grande y privado y almacén. Precio de salida US$129.900 (aproximadamente €121.357), aproximadamente €906/m².
+
+https://realhunt.co/es/deal/us-sulphur-house-121k-htfc
+
 ### Casa de ladrillo tipo rancho luminosa con cochera y cocina comedor en Albany, Georgia
 
 121.357 € · Albany, Georgia · 131 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
@@ -3009,6 +6345,22 @@ https://realhunt.co/es/deal/us-butler-house-111k-h6e7
 Una casa de ladrillo tipo rancho de 1965 en 2208 Tompkins Avenue en Albany, Georgia, con 1.411 sq ft llena de luz natural. Tres dormitorios, un baño completo y un baño medio, una cocina con área de comedor integrado, una cochera y un lote de 0,25 acre. Impuesto sobre la propiedad aproximadamente US$1.604 al año. Precio de venta US$129.900 (aproximadamente €121.357), aproximadamente €926/m².
 
 https://realhunt.co/es/deal/us-albany-house-121k-73in
+
+### Casa completamente remodelada de cuatro dormitorios con una suite en la planta principal y un garaje en Arkansas City
+
+121.357 € · Arkansas City, Kansas · 130 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa totalmente remodelada lista para mudarse en 617 N 4th Street en Arkansas City, Kansas. Tres dormitorios y un baño completo arriba, un dormitorio principal con su propio baño en la planta principal, una cocina grande con espacio para una mesa de desayuno, lavandería al lado de la cocina, habitaciones luminosas, pisos de laminado nuevo y moqueta, un patio y un garaje separado. Impuesto sobre la propiedad de aproximadamente US$626 por año. Pidiendo US$129.900 (aproximadamente €121.357), aproximadamente €934/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-121k-f8sj
+
+### Casa de cuatro dormitorios con suelos de madera, aparcamiento cubierto y sala adicional en una calle tranquila en Alice
+
+126.121 € · Alice, Texas · 162 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 2005 en 1119 Dolores en una calle tranquila en el corazón de Alice, Texas, cerca de tiendas, supermercados y escuelas. Cuatro dormitorios, un baño, una versátil sala adicional para un quinto dormitorio, una oficina o más espacio de estar, y aparcamiento cubierto. Precio solicitado US$135.000 (aproximadamente €126.121), aproximadamente €779/m².
+
+https://realhunt.co/es/deal/us-alice-house-126k-z8f9
 
 ### Casa de ladrillo con tres dormitorios, habitación adicional y tuberías nuevas en Great Bend
 
@@ -3018,6 +6370,14 @@ Una casa de ladrillo de 1953 en 2215 Van Buren Street en Great Bend, Kansas. Un 
 
 https://realhunt.co/es/deal/us-great-bend-house-129k-m34c
 
+### Casa de tres dormitorios con suelos de baldosa y bañera de inmersión a corta distancia del parque en West Memphis
+
+129.858 € · West Memphis, Arkansas · 146 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1967 en 614 Bellehaven en West Memphis, Arkansas, a corta distancia del parque. Una amplia zona de estar con suelos de baldosa, una estufa de leña, una cocina de paso, tres dormitorios y dos baños incluyendo un baño grande con bañera de inmersión. Algunos arreglos y toques personales quedan para el próximo propietario. Impuesto sobre la propiedad aproximadamente US$892 al año. Pidiendo US$139.000 (aproximadamente €129.858), aproximadamente €889/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-130k-hq8v
+
 ### Casa de dos dormitorios bellamente remodelada con cocina de granito y dos baños nuevos en Parsons
 
 129.858 € · Parsons, Kansas · 138 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
@@ -3025,6 +6385,14 @@ https://realhunt.co/es/deal/us-great-bend-house-129k-m34c
 Una casa bellamente remodelada, lista para entrar a vivir de 1895 en 1313 Washington Avenue en Parsons, Kansas, con 1.482 pies cuadrados. Una cocina grande actualizada con encimeras de granito e isla, dos baños completos actualizados, dos dormitorios, ventanas nuevas, cableado de desván nuevo, un calentador de agua nuevo, calefacción central y aire acondicionado, revestimiento de vinilo y un porche cubierto delantero. Pidiendo 139.000 dólares estadounidenses (aproximadamente 129.858 euros), aproximadamente 941 euros/m².
 
 https://realhunt.co/es/deal/us-parsons-house-130k-htoc
+
+### Casa de 1885 con escalera antigua, suelos de madera y garaje para dos coches en una esquina en Arkansas City
+
+129.858 € · Arkansas City, Kansas · 136 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1885 en 1025 S 2nd Street en una gran esquina en Arkansas City, Kansas. Tres dormitorios, un baño y medio, suelos de madera restaurados, escalera antigua con barandilla tallada, sala de estar y comedor luminosos, cocina grande con despensa y lavadero, desván terminado, porche cubierto, patio trasero vallado y garaje independiente para dos coches. Impuesto sobre la propiedad aproximadamente US$2.546 anuales. Se pide US$139.000 (aproximadamente €129.858), aproximadamente €955/m².
+
+https://realhunt.co/es/deal/us-arkansas-city-house-130k-jsuf
 
 ### Bungaló actualizado con nuevo sistema HVAC, comedor formal y porche de pilares de piedra en Muskogee
 
@@ -3042,6 +6410,318 @@ Una casa de dos pisos de 1910 en 708 Riverside Avenue en Elmira, New York, con h
 
 https://realhunt.co/es/deal/us-elmira-house-131k-dzff
 
+### Casa acogedora de tres dormitorios con amplias zonas de estar y patio trasero grande en Orange, Texas
+
+130.792 € · Orange, Texas · 160 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1955 en 1807 24th Street en Orange, Texas, con aproximadamente 1.700 sq ft. Zonas de estar espaciosas, cocina bien equipada, comedor, dormitorios generosos con muchos armarios, baño completo, suelos duraderos en toda la casa, lavadero interior y patio trasero espacioso. Impuesto predial aproximadamente US$2.801 al año. Precio solicitado US$140.000 (aproximadamente €130.792), aproximadamente €817/m².
+
+https://realhunt.co/es/deal/us-orange-house-131k-jicc
+
+### Casa de ladrillo sólido con dos áreas de estar, porche cerrado y tres garajes en Paris, Illinois
+
+154.055 € · Paris, Illinois · 174 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo sólido de 1953 en 306 W Blackburn Street en Paris, Illinois, con 1.874 pies cuadrados. Tres dormitorios, dos baños completos, dos áreas de estar separadas, porche delantero, porche trasero cerrado, patio trasero vallado, garaje adjunto para un coche, garaje separado para dos coches detrás y cobertizo de almacenaje. Impuesto de propiedad aproximadamente US$3.202 al año. Pidiendo US$164.900 (aproximadamente €154.055), aproximadamente €885/m².
+
+https://realhunt.co/es/deal/us-paris-house-154k-vj7r
+
+### Casa rancho de un nivel con entrada circular y garaje para dos coches a una milla y media al norte de Great Bend
+
+154.055 € · Great Bend, Kansas · 200 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa rancho de un nivel de 1962 en 260 N Washington, a una milla y media al norte de Great Bend, Kansas, con aire rural. Tres dormitorios y un cuarto posible usado como espacio de vida adicional, gran salón, amplia combinación de cocina y comedor, dos baños, garaje adosado para dos coches y entrada circular. Impuesto de propiedad aproximadamente US$1.718 al año. Precio solicitado US$164.900 (aproximadamente €154.055), aproximadamente €770/m².
+
+https://realhunt.co/es/deal/us-great-bend-house-154k-gfwe
+
+### Casa con carácter con cocina de cuarzo reformada y garaje para dos coches en la histórica avenida Morgan, Parsons
+
+158.726 € · Parsons, Kansas · 175 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1910 en la histórica avenida Morgan en Parsons, Kansas, conocida por sus casas victorianas, en el número 1314, con 1.883 pies cuadrados. Una sala de estar, un comedor, una sala de familia y un medio baño en la planta principal, una cocina recientemente reformada con encimeras de cuarzo (todos los electrodomésticos, lavadora y secadora incluidos); tres dormitorios, un baño completo y una habitación para un cuarto dormitorio u oficina en el piso superior; calefacción y refrigeración separadas para cada piso, una terraza trasera y un garaje desapegado para dos coches. Precio solicitado US$ 169.900 (aproximadamente 158.726 €), aproximadamente 907 €/m².
+
+https://realhunt.co/es/deal/us-parsons-house-159k-buxb
+
+### Casa de cuatro dormitorios espaciosa con varias áreas de vida y terraza cubierta sobredimensionada en lote esquinero en Centralia
+
+158.726 € · Centralia, Illinois · 187 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa espaciosa de 1965 en 1 Holiday Terrace en Centralia, Illinois, en un lote esquinero grande con árboles maduros. Cuatro dormitorios, dos baños, varias áreas de vida, muchas ventanas, cocina con electrodomésticos, lavadora y secadora, garaje adjunto para un coche, porche frontal cubierto y terraza trasera cubierta sobredimensionada. Impuesto sobre la propiedad aproximadamente US$2.917 al año. Precio solicitado US$169.900 (aproximadamente 158.726 euros), aproximadamente 849 euros/m².
+
+https://realhunt.co/es/deal/us-centralia-house-159k-0pd7
+
+### Casa de cuatro dormitorios actualizada con dos terrazas, tejado de 2024 y bañera con patas en Richmond, Indiana
+
+163.397 € · Richmond, Indiana · 168 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa bonita actualizada de alrededor de 1900 en 307 S I Street en el lado sur de Richmond, Indiana. Cuatro dormitorios (utilizados como cinco con uno en la planta principal), un baño de planta principal actualizado y un baño de arriba con una bañera con patas original, pintura exterior nueva, puertas de cristal de largo completo a terrazas en ambos lados, un tejado nuevo en 2024, una caldera de 2022 con garantía más una segunda caldera en el desván, un calentador de agua nuevo, todos los electrodomésticos de cocina y un garaje. Impuesto sobre la propiedad aproximadamente US$522 al año. Se pide US$174.900 (aproximadamente €163.397), aproximadamente €973/m².
+
+https://realhunt.co/es/deal/us-richmond-house-163k-iizl
+
+### Casa de rancho lista para entrar a vivir con suelos de madera dura, sala familiar de nivel inferior y garaje doble cerca del parque en Alber
+
+177.504 € · Albert Lea, Minnesota · 177 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de rancho lista para entrar a vivir de 1967 en 205 Burr Oak Drive en Albert Lea, Minnesota, cerca de un parque, el campo de golf y la feria. Dos dormitorios con espacio para un tercero, dos baños, una planta abierta con suelos de madera dura, una amplia sala familiar de nivel inferior y un garaje adosado de dos coches. Impuesto de propiedad alrededor de US$2.084 al año. Precio de venta US$190.000 (aproximadamente €177.504), alrededor de €1.003/m².
+
+https://realhunt.co/es/deal/us-albert-lea-house-178k-frfo
+
+### Casa de pueblo de cinco dormitorios con carpintería natural, tejado metálico y un raro garaje para cuatro autos en Malone
+
+182.175 € · Malone, New York · 186 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1915 en 9 Jones Street en una calle lateral tranquila del pueblo de Malone, Nueva York, cerca de escuelas, parques y tiendas. Cinco dormitorios, dos baños, tres plantas completas de espacio habitable, hermosa carpintería natural y suelos de madera en la mayor parte de la casa, una estufa de leña, un gran porche delantero cubierto, un raro garaje para cuatro autos y tejados metálicos nuevos en la casa y el garaje. Impuesto de propiedad aproximadamente US$5.409 al año. Pidiendo US$195.000 (aproximadamente €182.175), aproximadamente €979/m².
+
+https://realhunt.co/es/deal/us-malone-house-182k-6ssz
+
+### Casa de tres dormitorios luminosa con porche cubierto, terreno llano y aparcamiento fuera de la calle cerca del centro de Roanoke
+
+186.636 € · Roanoke, Virginia · 180 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1930 en 1217 10th Street NW en Roanoke, Virginia, cerca del centro, tiendas, restaurantes, transporte público y carreteras principales. Tres dormitorios, tres baños, casi 2.000 pies cuadrados, espacios de estar confortables con puertas francesas, comedor, cocina con armarios grises y electrodomésticos de acero inoxidable, porche delantero cubierto, terreno llano de 0,34 acres y abundante aparcamiento fuera de la calle. Impuesto sobre la propiedad aproximadamente 2.387 dólares estadounidenses al año. Precio solicitado 199.775 dólares estadounidenses (aproximadamente 186.636 euros), aproximadamente 1.037 euros/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-187k-ofgo
+
+### Bonita casa con planta abierta, sala de sol, sótano con sala familiar y patio vallado en Hastings
+
+186.753 € · Hastings, Nebraska · 184 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una bonita casa de 1920 en 1919 Bateman Street en Hastings, Nebraska. Tres dormitorios, uno y tres cuartos baños, planta abierta, cocina comedor con electrodomésticos, bonitos suelos de madera, sala de sol delantera, sótano con una generosa sala familiar y almacenamiento, gran patio vallado con terraza y patio, garaje separado y aparcamiento adicional desde el callejón. Impuesto sobre la propiedad aproximadamente 2.235 dólares estadounidenses anuales. Precio solicitado 199.900 dólares estadounidenses (aproximadamente 186.753 euros), aproximadamente 1.015 euros/m².
+
+https://realhunt.co/es/deal/us-hastings-house-187k-qx2n
+
+### Colonial de cuatro dormitorios con porche cerrado, bar y sistemas actualizados cerca del centro de Ginebra
+
+186.753 € · Geneva, New York · 195 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa colonial de 1900 en 29 Pulteney Street en Ginebra, Nueva York, propiedad de la misma familia durante 70 años, cerca del centro y con acceso directo a las universidades. Cuatro dormitorios, dos baños incluyendo dormitorio y baño en la primera planta, más de 2.000 pies cuadrados, gran cocina comedor, sala de recreo con barra mojada, aire acondicionado central, techo de 10 años, sistema HVAC de 8 años, calentador de agua de 2 años, porche delantero cerrado y amplio camino de entrada pavimentado. Impuesto sobre la propiedad aproximadamente 3.677 dólares estadounidenses anuales. Precio solicitado 199.900 dólares estadounidenses (aproximadamente 186.753 euros), aproximadamente 958 euros/m².
+
+https://realhunt.co/es/deal/us-geneva-house-187k-k4w7
+
+### Casa clásica de dos plantas de 1920 con escalera de madera original y porches cubiertos en el suroeste de Pittsburg
+
+186.846 € · Pittsburg, Kansas · 191 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa clásica de dos plantas de 1920 en 407 W Adams Street en el suroeste de Pittsburg, Kansas, a distancia de paseo de una escuela y un parque. Una entrada hermosa con escalera de media vuelta en madera original, cuatro dormitorios, uno y medio baños, comedor grande y cocina con lavavajillas, frigorífico y estufa eléctrica, lavadero grande con armarios, porches cubiertos, terraza trasera, garaje independiente y sótano completo para almacenamiento y refugio en tormentas. Precio solicitado 200.000 dólares estadounidenses (aproximadamente 186.846 euros), aproximadamente 978 euros/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-187k-sawf
+
+### Casa clásica de ladrillo con cocina de pino nudoso, lavadero revestido de cedro y porche cubierto en Marshall
+
+194.320 € · Marshall, Texas · 190 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa clásica de ladrillo de 1955 en 110 Carson Street en una calle tranquila en Marshall, Texas. Tres dormitorios de tamaño generoso, dos baños, cocina con armarios de pino nudoso original que se abre a un comedor de tamaño extra, gran sala de estar, lavadero revestido de cedro, porche delantero cubierto, patio trasero abierto, amplio patio y edificio de almacenamiento; impuestos bajos. Impuesto sobre la propiedad aproximadamente 970 dólares estadounidenses anuales. Precio solicitado 208.000 dólares estadounidenses (aproximadamente 194.320 euros), aproximadamente 1.023 euros/m².
+
+https://realhunt.co/es/deal/us-marshall-house-194k-hi7x
+
+### Casa histórica de ladrillo con porche con columnas, carpintería original, bañera con patas y garaje para tres coches en Atchison
+
+196.188 € · Atchison, Kansas · 199 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa histórica de ladrillo de dos plantas de 1880 en 513 S 5th Street en Atchison, Kansas. Tres dormitorios, dos cuartos de baño, un gran porche cubierto frontal con columnas, carpintería clásica, ventanas con marco de madera y puertas de madera, suelos de madera noble y baldosas vintage, una cocina con elementos integrados, una estufa de gas y todos los electrodomésticos, una bañera con patas en el cuarto de baño del piso superior, un cuarto de baño en la planta principal con conexiones de lavandería, un garaje adosado para tres coches con abridor y un generador. Precio solicitado 210.000 US$ (aproximadamente 196.188 €), aproximadamente 986 €/m².
+
+https://realhunt.co/es/deal/us-atchison-house-196k-09ff
+
+### Encantadora casa Cape Cod con ventanas y HVAC nuevos, suelos de madera, cocina con acento de ladrillo y garantía de vivienda hasta 2028 en L
+
+200.859 € · Lynchburg, Virginia · 186 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una encantadora casa Cape Cod de 1948 en 1133 Lindsay Street en Lynchburg, Virginia, con muchas actualizaciones importantes incluyendo ventanas y HVAC. Cuatro dormitorios, dos baños, entrada delantera cubierta, sala de estar con suelos de madera, cocina con armarios inferiores de color azul verdoso y pared con acento de ladrillo, zona de comedor, lote sombreado profundo y garantía de vivienda transferible válida hasta 10 de septiembre de 2028. Impuesto sobre la propiedad aproximadamente US$1,545 anuales. Pidiendo US$215,000 (aproximadamente €200,859), aproximadamente €1,080/m².
+
+https://realhunt.co/es/deal/us-lynchburg-house-201k-mynj
+
+### Casa de cinco dormitorios completamente rehabilitada con cocina de cuarzo, cableado nuevo y lote doble vallado con patio en St. Joseph
+
+205.437 € · St. Joseph, Missouri · 211 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1907 en 3320 Saint Joseph Avenue en St. Joseph, Missouri, completamente rehabilitada por un contratista licenciado. Cinco dormitorios, dos baños completos, porche delantero cubierto, comedor formal, lavandería en planta principal, cocina con armarios hermosos, iluminación personalizada y encimeras de cuarzo, pintura, puertas y suelos nuevos, recableado completo con nuevo servicio de 200 amperios, porche trasero y lote doble completamente vallado con puertas personalizadas, pared de privacidad y patio grande. Precio solicitado US$219.900 (aproximadamente €205.437), aproximadamente €974/m².
+
+https://realhunt.co/es/deal/us-st-joseph-house-205k-3b7o
+
+### Casa colonial blanca con puerta roja, sala de invierno, escalera monumental y garaje independiente en el pueblo de Potsdam
+
+205.531 € · Potsdam, New York · 209 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa colonial blanca de 1900 en 18 Broad Street en el pueblo de Potsdam, Nueva York. Cuatro dormitorios, dos baños, puerta principal roja, ala de sala de invierno clara, escalera monumental con balaustrada blanca y pasamano oscuro, suelos de madera, amplio césped con árboles maduros, entrada pavimentada y garaje independiente. Impuesto de propiedad aproximadamente US$9.777 anuales. Se pide US$220.000 (aproximadamente €205.531), aproximadamente €983/m².
+
+https://realhunt.co/es/deal/us-potsdam-house-206k-usvm
+
+### Casa de rancho de ladrillo reformada en los últimos dos años con cuatro dormitorios y sala de invierno en West Memphis
+
+210.108 € · West Memphis, Arkansas · 205 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de rancho de ladrillo de 1967 en 202 N Bond Street en West Memphis, Arkansas, reformada en los últimos dos años. Cuatro dormitorios, dos baños, suelos de aspecto madera oscura, cocina blanca, habitaciones luminosas, sala de invierno y patio; el anuncio señala que no se requiere seguro de inundación. Impuesto de propiedad aproximadamente US$1.555 anuales. Se pide US$224.900 (aproximadamente €210.108), aproximadamente €1.025/m².
+
+https://realhunt.co/es/deal/us-west-memphis-house-210k-eiec
+
+### Casa de ladrillo de 2006 con techo bandeja, pisos de azulejo y garaje en lote esquinero en Houma
+
+215.807 € · Houma, Louisiana · 212 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo de 2006 en 335 Daralyn Drive en un lote esquinero en Houma, Louisiana. Tres dormitorios, dos baños, aproximadamente 2.280 pies cuadrados, sala de estar grande con techo bandeja y pisos de azulejo, entrada cubierta, garaje adjunto, camino de entrada de hormigón largo y césped con arbustos. Precio solicitado US$231.000 (aproximadamente 215.807 euros), aproximadamente 1.018 euros/m².
+
+https://realhunt.co/es/deal/us-houma-house-216k-5mxr
+
+### Casa de un propietario personalizada al final de una calle sin salida tranquila con garaje, cerca de la Universidad de Binghamton
+
+219.451 € · Binghamton, New York · 217 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de un propietario de construcción personalizada bien cuidada de 1987 en 51 2nd Street, al final de una calle sin salida tranquila en Binghamton, Nueva York, con acceso rápido a las carreteras, restaurantes del centro, Universidad de Binghamton y tiendas locales. Tres dormitorios, dos baños y medio, una acogedora entrada y escalera, una spacious sala de estar, una cocina con armarios de madera, isla y electrodomésticos de acero inoxidable, comedor y garaje adosado. Impuesto de propiedad aproximadamente US$5.460 anuales. Precio solicitado US$234.900 (aproximadamente €219.451), aproximadamente €1.011/m².
+
+https://realhunt.co/es/deal/us-binghamton-house-219k-y4ec
+
+### Casa cuadrada de cinco dormitorios de 1930 con porche cubierto profundo sobre muro de retención de piedra en Pittsburg, Kansas
+
+219.544 € · Pittsburg, Kansas · 224 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de dos plantas de 1930 en 124 W Monroe Street en Pittsburg, Kansas, ubicada sobre la calle detrás de un muro de retención de piedra entre árboles maduros. Cinco dormitorios, dos baños, aproximadamente 2.400 pies cuadrados, un porche delantero cubierto profundo con techo de madera y un lote grande sombreado. Precio solicitado US$235.000 (aproximadamente €219.544), aproximadamente €980/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-220k-ela4
+
+### Casa de ladrillo tipo rancho con generador de casa completa, estudio de invitados, taller y cubierta para autocaravana en un lote de esquina
+
+219.544 € · Slidell, Louisiana · 186 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo tipo rancho de 1977 en 134 W Forest Drive en un lote de esquina grande en Slidell, Luisiana. Cuatro dormitorios, dos baños, una sala de estar con chimenea de ladrillo, una cocina con armarios de madera, encimeras de granito y una estufa a gas, el techo de la casa principal reemplazado en 2024, un generador de casa completa, una cubierta para autocaravana y caravana, un estudio de invitados con una cocineta y baño, un taller, un área de entretenimiento cubierta, un garaje más estacionamiento cubierto y acceso al patio trasero. Se pide US$235.000 (aproximadamente €219.544), aproximadamente €1.180/m².
+
+https://realhunt.co/es/deal/us-slidell-house-220k-5v7h
+
+### Casa de 1925 con inmenso porche envolvente, techos altos, molduras oversized, cocina y suite principal actualizadas en Morrilton
+
+219.544 € · Morrilton, Arkansas · 191 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1925 en 809 N Oak Street en un barrio consolidado de Morrilton, Arkansas, cerca de restaurantes, tiendas y escuelas. Tres dormitorios, dos baños, inmenso porche envolvente con columpio, techos altos, molduras de corona y zócalo oversized, ventanas grandes, suelos de madera, cocina blanca actualizada con electrodomésticos de acero inoxidable y suite principal actualizada. Impuesto de propiedad aproximadamente US$1.236 al año. Pidiendo US$235.000 (aproximadamente €219.544), aproximadamente €1.149/m².
+
+https://realhunt.co/es/deal/us-morrilton-house-220k-j4cg
+
+### Amplia casa de rancho con armarios de roble macizo, tres dependencias y un acre vallado en Muscle Shoals
+
+219.544 € · Muscle Shoals, Alabama · 189 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una amplia casa de rancho de 1989 en 6527 2nd Street en Muscle Shoals, Alabama, en 1,04 acres vallados. Tres dormitorios, dos baños, una habitación adicional para oficina, sala de estar o dormitorio, una cocina con armarios de roble macizo personalizados y una despensa empotrada, todos los electrodomésticos incluyendo un lavavajillas nuevo, lavadora y secadora, suelos de madera, un gran salón y tres dependencias. Precio solicitado 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 1.162 euros/m².
+
+https://realhunt.co/es/deal/us-muscle-shoals-house-220k-ftng
+
+### Casa de 1940 completamente renovada con cocina de isla de granito blanco, áreas de estar abiertas y garaje doble en Guthrie
+
+219.544 € · Guthrie, Oklahoma · 190 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa completamente renovada y lista para entrar a vivir de 1940 en 517 E Perkins Avenue en Guthrie, Oklahoma. Tres dormitorios, dos baños actualizados, una cocina con armarios blancos, encimeras de granito, electrodomésticos de acero inoxidable, un salpicadero de azulejos tipo metro, una gran isla central e iluminación moderna, áreas de estar y comedor abiertas con suelos tipo madera, mucha luz natural, árboles de sombra maduros y un garaje separado para dos coches. Pidiendo 235.000 dólares estadounidenses (aproximadamente 219.544 euros), aproximadamente 1.155 euros/m².
+
+https://realhunt.co/es/deal/us-guthrie-house-220k-4qfi
+
+### Rambler de piedra y madera de 1941 con chimenea, calefacción por caldera y garaje en South Moorhead
+
+221.880 € · Moorhead, Minnesota · 195 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Un rambler de piedra y madera encantador de 1941 en 922 4th Street S en Moorhead, Minnesota. Tres dormitorios, dos baños completos, sala de estar luminosa con chimenea, cocina con armarios de madera, diseño práctico, calefacción por caldera de agua caliente y garaje independiente para un coche. Impuesto de propiedad aproximadamente US$2.798 al año. Precio de salida US$237.500 (aproximadamente €221.880), aproximadamente €1.138/m².
+
+https://realhunt.co/es/deal/us-moorhead-house-222k-5jwf
+
+### Casa de ladrillo con chimenea, cocina con isla, sala de invierno y pabellón cubierto en el patio trasero en Houma
+
+223.281 € · Houma, Louisiana · 236 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1985 en 205 Tina Street en Houma, Luisiana. Cuatro dormitorios, tres baños, aproximadamente 2.540 pies cuadrados, chimenea de ladrillo y hogar, cocina con armarios blancos e isla, comedor con puertas francesas, suelos de madera, sala de invierno luminosa, patio trasero cercado y pabellón de madera cubierto. Precio solicitado US$239.000 (aproximadamente €223.281), aproximadamente €946/m².
+
+https://realhunt.co/es/deal/us-houma-house-223k-s4hh
+
+### Casa de cinco dormitorios con baños rehechos, cocina blanca, jacuzzi y pozo en una gran parcela de esquina en Hays
+
+224.215 € · Hays, Kansas · 204 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1979 en 1214 E 32nd Street en una gran parcela de esquina en un buen barrio de Hays, Kansas, cerca de tiendas y restaurantes. Cinco dormitorios, dos baños completamente rehecho, varios espacios de estar, una cocina blanca espaciosa con electrodomésticos de acero inoxidable, suelos de madera oscura, una sala familiar en la planta baja, un gran patio trasero con patio, un pozo de agua y un jacuzzi. Impuesto sobre la propiedad aproximadamente 2.640 dólares estadounidenses al año. Pidiendo 240.000 dólares estadounidenses (aproximadamente 224.215 euros), aproximadamente 1.099 euros/m².
+
+https://realhunt.co/es/deal/us-hays-house-224k-jmpx
+
+### Casa de dos niveles con dos áreas de estar, chimenea de ladrillo blanco, cocina de madera de cerezo, terraza y patio vallado en Ponca City
+
+227.952 € · Ponca City, Oklahoma · 194 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de dos niveles espaciosa desde 1971 en 1612 Meadowbrook Drive en Ponca City, Oklahoma. Cuatro dormitorios de tamaño generoso, dos baños y medio, dos áreas de estar incluyendo una con chimenea de ladrillo blanco, una cocina bien equipada con armarios de tono cerezo y electrodomésticos de acero inoxidable, una terraza adyacente para comer al aire libre, un patio trasero vallado grande y un garaje de dos plazas adosado. Impuesto sobre la propiedad aproximadamente US$2,228 al año. Pidiendo US$244,000 (aproximadamente €227,952), aproximadamente €1,175/m².
+
+https://realhunt.co/es/deal/us-ponca-city-house-228k-a4r1
+
+### Casa de ladrillo actualizada con cocina tipo isla de granito, chimenea de piedra y terraza nueva cerca de JRMC en Pine Bluff
+
+228.886 € · Pine Bluff, Arkansas · 218 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo bien mantenida de 1981 en 5903 Hampton Parkway en Pine Bluff, Arkansas, cerca de JRMC, tiendas y restaurantes. Tres dormitorios espaciosos con buenos armarios, dos baños, una cocina con armarios crema, una isla de granito y electrodomésticos de acero inoxidable, una sala de estar revestida de madera con techo de vigas y una chimenea de piedra, suelos nuevos, terraza nueva, nuevos sofitos y aleros de tablilla de cemento, puerta de garaje nueva, pintura más reciente, HVAC y encimeras nuevas y un garaje adosado de dos plazas. Impuesto sobre la propiedad de aproximadamente 1.568 dólares estadounidenses al año. Precio solicitado 245.000 dólares estadounidenses (aproximadamente 228.886 euros), aproximadamente 1.050 euros/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-229k-6nk0
+
+### Casa de 1890 extensamente renovada con cocina nueva, techos altos, suite en planta principal y porche cubierto en Merrill
+
+231.689 € · Merrill, Wisconsin · 192 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1890 extensamente renovada y lista para entrar de 106 N State Street en Merrill, Wisconsin. Cuatro dormitorios, dos y medio baños, aproximadamente 2.070 pies cuadrados, una planta principal luminosa y abierta con techos altos, ventanas de gran tamaño y suelos de vinilo, una cocina completamente nueva con armarios nuevos, encimeras, salpicadero y despensa, un comedor con ventana salediza, una suite principal en planta principal con baño renovado y lavabo doble, lavandería en planta principal, un porche lateral cubierto y un garaje. Impuesto inmobiliario aproximadamente 2.405 dólares estadounidenses al año. Precio solicitado 248.000 dólares estadounidenses (aproximadamente 231.689 euros), aproximadamente 1.207 euros/m².
+
+https://realhunt.co/es/deal/us-merrill-house-232k-vjkp
+
+### Casa de ladrillo espaciosa con porche cubierto, dos áreas de estar, cocina de granito y valla de privacidad nueva en Ponca City
+
+232.530 € · Ponca City, Oklahoma · 225 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo espaciosa de 1965 en 2205 Cardinal en Ponca City, Oklahoma. Tres dormitorios, dos baños y medio, 2.423 sq ft, porche delantero cubierto, dos áreas de estar separadas, comedor formal, cocina espaciosa con encimeras de granito, gran lavandería con almacenamiento, patio espacioso con valla de privacidad nueva, patio y garaje de dos plazas. Impuesto de propiedad aproximadamente US$1.713 al año. Precio solicitado US$248.900 (aproximadamente €232.530), aproximadamente €1.033/m².
+
+https://realhunt.co/es/deal/us-ponca-city-house-233k-ccyo
+
+### Casa de 1890 con porche delantero, dormitorio en la planta principal, terraza grande y garaje cerca del centro de Winona
+
+232.623 € · Winona, Minnesota · 191 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1890 en 351 8th Street E en Winona, Minnesota, cerca de parques, escuelas, centro, tiendas y restaurantes. Tres dormitorios, dos baños, porche delantero espacioso cerrado, comedor espacioso con suelos de madera, cocina con desayunador con muchos armarios, dormitorio, baño y lavandería en la planta principal, porche trasero, patio parcialmente vallado, terraza grande, garaje para un coche, calefacción de aire forzado, aire acondicionado central y todos los electrodomésticos incluidos. Impuesto sobre la propiedad aproximadamente US$2,366 anuales. Pidiendo US$249,000 (aproximadamente €232,623), aproximadamente €1,218/m².
+
+https://realhunt.co/es/deal/us-winona-house-233k-ciiw
+
+### Casa de 1921 con pisos de madera, cocina con isla, porche delantero cerrado y garaje doble en South Fargo
+
+232.623 € · Fargo, North Dakota · 190 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de 1921 en 1415 8th Avenue S en South Fargo, Dakota del Norte, llena de carácter. Tres dormitorios, dos baños, más de 2.000 pies cuadrados, un acogedor nivel principal abierto con pisos de madera, una espaciosa cocina con armarios azules y blancos e isla central, mucha luz natural, una gran sala familiar en el nivel inferior, porche delantero cerrado, terraza trasera, patio parcialmente cercado, garaje para dos autos, aire central y todos los electrodomésticos incluyendo lavadora y secadora. Impuesto sobre la propiedad aproximadamente US$3.302 anuales. Precio solicitado US$249.000 (aproximadamente €232.623), aproximadamente €1.224/m².
+
+https://realhunt.co/es/deal/us-fargo-house-233k-8r9n
+
+### Casa actualizada de cuatro dormitorios con un loft, una cocina de madera y una sala adicional sobre el garaje cerca de Arbor Park, Lexington
+
+232.623 € · Lexington, Nebraska · 215 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa actualizada de 1938 en 1404 N Madison Street en un barrio tranquilo a pasos de Arbor Park en Lexington, Nebraska. Cuatro dormitorios espaciosos, dos baños, 2.318 sq ft, una sala de estar luminosa, una cocina con armarios de madera que fluye hacia un área de comedor agradable, pisos de aspecto de madera, un loft grande para una oficina o sala de juegos, una sala adicional sobre el garaje para una sala de juegos, gimnasio o suite de invitados e interior listo para mudarse. Impuesto sobre la propiedad de aproximadamente US$1.121 por año. Pidiendo US$249.000 (aproximadamente €232.623), aproximadamente €1.082/m².
+
+https://realhunt.co/es/deal/us-lexington-house-233k-4nc0
+
+### Casa de mediados de siglo bellamente actualizada con entrada de ladrillo blanco, habitaciones abiertas y brillantes y garaje doble en Lubboc
+
+233.090 € · Lubbock, Texas · 190 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa bellamente actualizada, lista para entrar a vivir, de 1956 en 3418 48th Street en Lubbock, Texas, bajo árboles maduros. Tres dormitorios, dos baños, una entrada de ladrillo blanco pintado con una puerta delantera moderna, áreas de estar brillantes con grandes ventanas y suelos tipo madera, actualizaciones modernas en todo el lugar y un garaje adjunto para dos automóviles. Impuesto sobre la propiedad de aproximadamente 4.012 USD al año. Precio de salida 249.500 USD (aproximadamente 233.090 euros), aproximadamente 1.227 euros/m².
+
+https://realhunt.co/es/deal/us-lubbock-house-233k-4ss5
+
+### Casa de dos plantas de 1930 recientemente reformada con ventanas de buhardilla, suite en planta baja y gran terraza sombreada en Pittsburg,
+
+247.571 € · Pittsburg, Kansas · 227 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de dos plantas de 1930 recientemente reformada en 616 E 22nd Street en un barrio tranquilo y solicitado de Pittsburg, Kansas. Tres dormitorios, dos baños y medio, aspecto moderno y fresco, cocina actualizada con electrodomésticos nuevos, instalación eléctrica y accesorios de fontanería actualizados, sala de estar espaciosa iluminada por ventanas de buhardilla, suite principal espaciosa en planta baja y dos dormitorios distintivos en la planta superior y gran terraza trasera sombreada. Precio solicitado US$265.000 (aproximadamente €247.571), aproximadamente €1.091/m².
+
+https://realhunt.co/es/deal/us-pittsburg-house-248k-eken
+
+### Casa de cinco dormitorios con cocina de granito blanco y suelos nuevos con vista a un bosque al final de una calle tranquila en Dothan
+
+252.149 € · Dothan, Alabama · 257 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa espaciosa en 1804 Verde Trail en Dothan, Alabama, escondida en el fondo de un barrio tranquilo con un bosque de fondo y sin vecinos directamente detrás. Cinco dormitorios, dos baños, aproximadamente 2.800 sq ft en 0,41 acres, suelos nuevos hermosos, una cocina con armarios blancos recién pintados, encimeras de granito y un juego completo de electrodomésticos, lavandería incorporada y exterior de madera y ladrillo recién pintado. Precio solicitado US$269.900 (aproximadamente €252.149), aproximadamente €981/m².
+
+https://realhunt.co/es/deal/us-dothan-house-252k-ixzm
+
+### Casa de ladrillo y cedro de campo con largo porche cubierto, solario, glorieta y gran taller en 1,8 acres cerca de Pine Bluff
+
+252.242 € · Pine Bluff, Arkansas · 252 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo y cedro de 1986 en 9410 Jimbert Drive en una carretera pavimentada a pocos minutos de Pine Bluff, Arkansas, y la carretera 530, en 1,8 acres. Dos dormitorios, tres baños, largo porche cubierto con techo de madera, sala de estar con pared de chimenea de ladrillo, cocina espaciosa con muchos armarios, zona de desayuno y despensa, comedor con empotrados, solario, terraza trasera, glorieta, tejado de dos años y taller de 28 por 36 ft. Impuesto sobre la propiedad aproximadamente US$3.340 al año. Precio solicitado US$270.000 (aproximadamente €252.242), aproximadamente €1.001/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-252k-dszx
+
 ### Loft de hormigón con estudio, balcón y aparcamiento en garaje, West Loop, Chicago
 
 255.799 € · West Loop, Chicago, Illinois · 85 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-12-02
@@ -3050,6 +6730,14 @@ Un loft de una habitación más estudio con orientación oeste en un edificio de
 
 https://realhunt.co/es/deal/us-chicago-west-loop-6-279k
 
+### Bungaló de ladrillo completamente reformado con chimenea, cocina blanca nueva y sistemas nuevos en Roanoke
+
+261.538 € · Roanoke, Virginia · 256 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo completamente reformada de 1937 en 3216 Greenland Avenue en Roanoke, Virginia. Cuatro dormitorios, dos baños completos, suelos de parqué en toda la casa, sala de estar con chimenea de piedra, cocina blanca nueva, ventanas nuevas, sistema HVAC nuevo, cableado nuevo de 200 amperios, pintura nueva, porche delantero de ladrillo cubierto, dos dormitorios y ambos baños en el nivel de entrada y dos dormitorios más en el piso superior. Impuesto sobre la propiedad aproximadamente US$2,288 anuales. Pidiendo US$279,950 (aproximadamente €261,538), aproximadamente €1,022/m².
+
+https://realhunt.co/es/deal/us-roanoke-house-262k-zepa
+
 ### Apartamento de dos dormitorios con balcón con mosquitero sobre el campo de golf en Coronado Tower II
 
 267.900 € · Aventura, Miami-Dade, Florida · 122 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-07
@@ -3057,6 +6745,62 @@ https://realhunt.co/es/deal/us-chicago-west-loop-6-279k
 Un piso de 1.313 pies cuadrados con dos dormitorios, dos baños en Coronado Tower II con balcón con mosquitero sobre el campo de golf y el horizonte, puertas correderas amplias hacia la sala de estar y comedor, suelos de baldosa, cocina blanca y armario empotrado. Edificio amurallado con piscina, gimnasio y seguridad 24 horas. Se pide US$299.000 (aproximadamente €267.900), 1.313 pies cuadrados (122 m²).
 
 https://realhunt.co/es/deal/us-aventura-20301-523-299k
+
+### Casa de ladrillo de 2010 con sala de estar abovedada, chimenea y garaje adjunto en Beaumont
+
+275.598 € · Beaumont, Texas · 246 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo de 2010 en 5665 Nicole Lane en Beaumont, Texas. Cuatro dormitorios, tres baños, 2.646 pies cuadrados, una entrada arqueada, una sala de estar abovedada con chimenea, una cocina abierta con armarios de madera y electrodomésticos de acero inoxidable, un área de comedor, suelos de azulejos y tipo madera y un garaje adjunto. Impuesto sobre la propiedad aproximadamente US$7.470 al año. Pidiendo US$295.000 (aproximadamente €275.598), aproximadamente €1.120/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-276k-ts3z
+
+### Casa de ladrillo de 2002 recién pintada con cocina blanca en lote esquinero grande vallado en Tower Estates, Leesville
+
+277.933 € · Leesville, Louisiana · 297 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo de 2002 en 708 Woodland Drive en Tower Estates, Leesville, Louisiana, en un lote esquinero completamente vallado de 0,75 acres. Cuatro dormitorios, dos baños, aproximadamente 2.600 pies cuadrados de espacio climatizado, pintura fresca dentro y fuera, pisos LVT nuevos en la sala de estar, comedor y dormitorios, accesorios nuevos, sala de estar grande, comedor formal, cocina blanca con electrodomésticos de acero inoxidable y porche frontal de piedra. Precio solicitado US$297.500 (aproximadamente 277.933 euros), aproximadamente 936 euros/m².
+
+https://realhunt.co/es/deal/us-leesville-house-278k-ko81
+
+### Casa de 2001 con buhardillas, porche delantero largo, suite en planta principal y garaje en el corazón de Covington
+
+288.677 € · Covington, Virginia · 246 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa espaciosa de 2001 en 312 E Madison Street en el corazón de Covington, Virginia, cerca de tiendas del centro, restaurantes y recreación. Cuatro dormitorios, tres baños, aproximadamente 2.646 pies cuadrados, un largo porche delantero cubierto, un acogedor vestíbulo, áreas de estar con suelos de madera, una cocina con comedor, un espacio de comedor, una sala familiar, una habitación flexible para oficina o dormitorio, una suite principal en planta principal y lavandería, dos dormitorios, un despacho y un baño completo en el piso superior, almacenamiento en buhardilla climatizado y un garaje separado. Impuesto sobre la propiedad aproximadamente US$2.423 al año. Pidiendo US$309.000 (aproximadamente €288.677), aproximadamente €1.173/m².
+
+https://realhunt.co/es/deal/us-covington-house-289k-kukt
+
+### Rancho de ladrillo con chimenea, pabellón de cocina exterior y galería acristalada en un solar grande en Shreveport
+
+294.283 € · Shreveport, Louisiana · 270 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una encantadora casa rancho de ladrillo de 1970 en 5910 Fern Avenue en Shreveport, Luisiana, en un solar espacioso cerca de restaurantes, tiendas, escuelas y hospitales. Tres dormitorios, dos baños y medio, plano flexible con sala de estar frontal que podría ser un cuarto dormitorio u oficina, sala familiar con chimenea y estanterías empotradas, cocina con armarios de madera y campana extractora, comedor, galería acristalada y patio trasero con cocina exterior bajo un pabellón. Impuesto sobre la propiedad aproximadamente US$4.749 al año. Pidiendo US$315.000 (aproximadamente €294.283), aproximadamente €1.090/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-294k-b7cb
+
+### Casa de ladrillo de dos plantas recién pintada con suite en la planta baja y garaje entre pinos en el centro de Beaumont
+
+298.019 € · Beaumont, Texas · 257 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa de ladrillo de dos plantas en 6820 Westgate Drive en Beaumont, Texas, recién pintada interior y exteriormente y cerca de tiendas y restaurantes, entre altos pinos. Cuatro dormitorios, dos baños y medio, un dormitorio principal en la planta baja con su propio baño, un medio baño junto a la sala de lavandería para invitados, tres dormitorios y un baño en la planta superior, suelos tipo madera, un comedor con lámpara de araña, un patio trasero cercado y un garaje separado. Impuesto de propiedad alrededor de US$5.382 al año. Precio de venta US$319.000 (aproximadamente €298.019), alrededor de €1.160/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-298k-w0fj
+
+### Rancho con cocina de nogal y granito, suite con jacuzzi, refugio contra tormentas y garaje para tres autos climatizado en Candlebrook Estate
+
+312.967 € · Decatur, Illinois · 261 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa rancho de 2003 en 6711 Raintree Lane en un lote de esquina bien ajardinado en Candlebrook Estates, Decatur, Illinois, en el distrito escolar de Mt Zion. Tres dormitorios, tres baños, pisos de vinil laminado, techos con iluminación indirecta, ventanas de vinil, plano abierto hacia una cocina con encimeras de granito, armarios de nogal personalizados y electrodomésticos de acero inoxidable, una suite principal de planta principal con un gran armario empotrado, dos lavabos, bañera de jacuzzi y ducha independiente, un sótano con otra sala de estar, dos dormitorios y un baño, un refugio de hormigón contra tormentas, un porche cerrado, un garaje para tres autos de 1.200 pies cuadrados climatizado, un cargador de vehículos eléctricos, conexión para generador, techo y HVAC más nuevos y si
+
+https://realhunt.co/es/deal/us-decatur-house-313k-7abp
+
+### Casa victoriana restaurada de 1920 con tejado rojo, porche envolvente, suelos nuevos y un largo camino entre árboles en Richmond, Indiana
+
+317.545 € · Richmond, Indiana · 245 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
+
+Una casa victoriana restaurada de 1920 en 301 Henley Road S en Richmond, Indiana, situada entre árboles maduros con un largo camino de entrada. Cuatro dormitorios, dos baños, aproximadamente 2.630 pies cuadrados, tejado rojo, porche cubierto envolvente, habitaciones luminosas con suelos nuevos tipo madera, una cocina con barra y un garaje independiente. Se pide US$339.900 (aproximadamente €317.545), aproximadamente €1.296/m².
+
+https://realhunt.co/es/deal/us-richmond-house-318k-cwat
 
 ### Condo de 2 dormitorios extra ancho con chimenea en una calle arbolada, Old Town, Chicago
 
@@ -3122,6 +6866,22 @@ https://realhunt.co/es/deal/us-chicago-wildwood-6755-1099k
 
 https://realhunt.co/es/deal/marion-95874
 
+### Casa de dos dormitorios con calefacción y aire acondicionado nuevos, tejado más reciente y cochera en Forrest City
+
+120.516 € · Forrest City, Arkansas · 142 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de 1977 en 1110 N Division Street en Forrest City, Arkansas. Dos dormitorios, dos baños, sistema de calefacción y refrigeración nuevos y calentador de agua en los últimos dos años, tejado con una antigüedad inferior a tres años y cochera. Impuesto sobre la propiedad aproximadamente US$770 al año. Precio solicitado US$129.000 (aproximadamente €120.516), aproximadamente €849/m².
+
+https://realhunt.co/es/deal/us-forrest-city-house-121k-g7c5
+
+### Casa encantadora de tres dormitorios en un barrio consolidado cerca de la Carretera 80 e Interestatal 20 en Marshall
+
+126.121 € · Marshall, Texas · 137 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa encantadora desde 1945 en 2407 Bryan Street en un barrio bien establecido y consolidado de Marshall, Texas, con fácil acceso a la Carretera 80, Carretera 59 e Interestatal 20. Tres dormitorios, dos baños, comedor y cocina con armarios de madera. Impuesto sobre la propiedad aproximadamente US$1,096 al año. Pidiendo US$135,000 (aproximadamente €126,121), aproximadamente €921/m².
+
+https://realhunt.co/es/deal/us-marshall-house-126k-yk6o
+
 ### Casa de dos plantas con dos cuartos de baño completos, ático con escalera y garaje en Oil City
 
 127.055 € · Oil City, Pennsylvania · 130 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
@@ -3137,6 +6897,166 @@ https://realhunt.co/es/deal/us-oil-city-house-127k-uwig
 Una casa de 1878 en 362 South Avenue en la localidad de Medina, Nueva York, cerca del canal Erie, próxima a las escuelas. Tres dormitorios, dos baños, lavadería en la planta baja, un comedor formal que podría convertirse en un dormitorio de planta baja y un cobertizo. Impuesto sobre la propiedad aproximadamente US$3.773 al año. Pidiendo US$136.000 (aproximadamente €127.055), aproximadamente €927/m².
 
 https://realhunt.co/es/deal/us-medina-house-127k-cbyn
+
+### Casa de ladrillo con terraza, sistema séptico nuevo y garaje grande justo fuera de Danville
+
+130.559 € · Danville, Illinois · 136 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1960 en 119 Brewer Road justo fuera de Danville, Illinois, para vivir en el campo cerca de la ciudad. Tres dormitorios, dos baños, cocina de madera, terraza, sistema séptico nuevo y amplio garaje independiente de 2,5 plazas. Impuesto de propiedad aproximadamente US$2.626 al año. Pidiendo US$139.750 (aproximadamente €130.559), aproximadamente €960/m².
+
+https://realhunt.co/es/deal/us-danville-house-131k-5uz5
+
+### Casa de 1930 con carácter, habitaciones con paneles de madera, vigas expuestas y porche delantero en Muskogee
+
+130.699 € · Muskogee, Oklahoma · 144 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de 1930 en 703 N J Street en Muskogee, Oklahoma, llena de carácter. Habitaciones con paneles de madera con vigas de techo expuestas y empotrables, una chimenea, tres dormitorios con espacio para un cuarto, dos baños incluyendo un baño tipo Jack-and-Jill, espacio adicional creado en el piso superior por el vendedor y un porche delantero cubierto. Pidiendo US$139,900 (aproximadamente €130,699), aproximadamente €908/m².
+
+https://realhunt.co/es/deal/us-muskogee-house-131k-5lz8
+
+### Casa de tres dormitorios con tejado nuevo en 2026, habitación adicional y almacén en Alice, Texas
+
+130.699 € · Alice, Texas · 133 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de 1982 en 912 N Almond Street en el corazón de Alice, Texas. Tres dormitorios, dos baños, una habitación adicional en la parte trasera, tejado nuevo en agosto de 2026, patio trasero espacioso y un buen almacén. Precio solicitado US$139.900 (aproximadamente €130.699), aproximadamente €983/m².
+
+https://realhunt.co/es/deal/us-alice-house-131k-t1t9
+
+### Casa de ladrillo de tres dormitorios con puertas francesas y patio trasero grande vallado en una calle tranquila sin salida en Mobile
+
+130.792 € · Mobile, Alabama · 138 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1967 en 6000 Sunnyside Drive en una calle tranquila sin salida en Mobile, Alabama, cerca de tiendas y restaurantes con fácil acceso a la Interestatal 10. Tres dormitorios, dos baños, áreas de estar alicatadas con puertas francesas y un patio trasero grande vallado. Impuesto sobre la propiedad de aproximadamente US$ 1.175 al año. Precio solicitado US$ 140.000 (aproximadamente 130.792 €), aproximadamente 948 €/m².
+
+https://realhunt.co/es/deal/us-mobile-house-131k-eel7
+
+### Casa de tres dormitorios de 2012 con techo de metal nuevo, pintura fresca y moqueta nueva en Leesville
+
+149.383 € · Leesville, Louisiana · 162 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa construida en 2012 en 515 Whittington Street en Leesville, Luisiana. Tres dormitorios, dos baños, una distribución confortable, un techo de metal nuevo, interiores recién pintados, moqueta nueva en todas partes, una cocina de pasillo y un cobertizo. Pidiendo US$159.900 (aproximadamente €149.383), aproximadamente €922/m².
+
+https://realhunt.co/es/deal/us-leesville-house-149k-pw0q
+
+### Casa renovada desde la estructura hacia afuera, con cocina nueva, sistemas nuevos y techo de metal en Marion, Ohio
+
+158.726 € · Marion, Ohio · 159 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa en 644 Park Street en Marion, Ohio, renovada desde la estructura interior hacia afuera en lugar de solo cosméticamene. Tres dormitorios, baño hermosamente renovado, cableado nuevo, fontanería, drywall, revestimiento, caldera, aire acondicionado central, suelos y fixtures de luz nuevos, cocina completamente nueva, porche delantero cubierto, techo de metal e impuestos muy bajos. Impuesto sobre la propiedad aproximadamente 703 dólares estadounidenses al año. Precio solicitado 169.900 dólares estadounidenses (aproximadamente 158.726 euros), aproximadamente 998 euros/m².
+
+https://realhunt.co/es/deal/us-marion-house-159k-yppp
+
+### Casa de tres dormitorios con un porche delantero, calefactor y aire nuevo y un garaje para dos coches de tamaño grande en media hectárea en
+
+163.490 € · Sidney, Ohio · 164 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de 1911 en 891 Fielding Road en Sidney, Ohio, en un lote espacioso en la ciudad de aproximadamente media hectárea, a corta distancia a pie de un parque público. Tres dormitorios, uno y medio baños, un porche delantero, un calefactor nuevo, aire central y calentador de agua en 2023, nuevas líneas de alcantarillado en octubre de 2026 y un garaje para dos coches detached de tamaño grande. Impuesto sobre la propiedad de aproximadamente US$3.034 por año. Pidiendo US$175.000 (aproximadamente €163.490), aproximadamente €997/m².
+
+https://realhunt.co/es/deal/us-sidney-house-163k-mtyg
+
+### Casa de ladrillo completamente reformada con sala multiusos y entrada privada con puerta al lado de un parque en Shreveport
+
+177.504 € · Shreveport, Louisiana · 182 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de ladrillo completamente reformada de 1960 en 626 Columbia Street en Shreveport, Luisiana, con un parque al otro lado de la calle y cerca de tiendas, Centro Médico Ochsner y la Universidad Centenary. Tres dormitorios, dos baños, casi todo completamente nuevo, sala multiusos, valla de privacidad nueva con puerta para aparcamiento privado y losa ya vertida, con electricidad y tuberías instaladas, para una futura suite para suegros. Impuesto sobre la propiedad aproximadamente US$1.500 al año. Precio solicitado US$190.000 (aproximadamente €177.504), aproximadamente €975/m².
+
+https://realhunt.co/es/deal/us-shreveport-house-178k-gkkn
+
+### Casa de ladrillo en el campo con chimenea y cocina de granito en tres acres justo afuera de Pine Bluff
+
+180.960 € · Pine Bluff, Arkansas · 179 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1993 en 5906 Gwen Lane en 3 acres justo afuera de Pine Bluff, Arkansas, con fácil acceso a I-530. Tres dormitorios, dos baños, una sala de estar con chimenea de ladrillo, pisos de baldosas, una cocina con armarios de madera, encimeras de granito y electrodomésticos de acero inoxidable, un porche frontal cubierto, un largo camino de acceso y una cochera; el techo y el aire acondicionado tienen menos de cinco años. Impuesto predial aproximadamente US$744 anuales. Precio solicitado US$193.700 (aproximadamente €180.960), aproximadamente €1.011/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-181k-r3kq
+
+### Casa de ladrillo con dos chimeneas, gran despacho y cochera en un lote grande en una zona establecida de Bainbridge
+
+191.517 € · Bainbridge, Georgia · 187 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de ladrillo de 1952 en 719 Spruce Street en un lote grande en un barrio establecido de Bainbridge, Georgia. Tres dormitorios grandes, dos baños completos y un baño de media, 2.010 pies cuadrados, cocina espaciosa, sala de desayunos, comedor formal, sala de estar con chimenea, gran despacho con paneles de madera con segunda chimenea, cochera y cobertizo de almacenamiento. Pidiendo US$205.000 (aproximadamente €191.517), aproximadamente €1.024/m².
+
+https://realhunt.co/es/deal/us-bainbridge-house-192k-zqdo
+
+### Casa de ladrillo con distribución de planta dividida, chimenea y grandes robles en West End de Beaumont
+
+191.517 € · Beaumont, Texas · 180 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de ladrillo en 1576 Bryant Way, apartada en West End de Beaumont, Texas, a pocos minutos de tiendas y restaurantes. Tres dormitorios, dos baños y medio, casi 1.940 pies cuadrados con distribución de planta dividida, sala de estar con chimenea, escalera a las habitaciones superiores y robles maduros que dan sombra a la casa. Precio solicitado 205.000 dólares estadounidenses (aproximadamente 191.517 euros), aproximadamente 1.064 euros/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-192k-oc6y
+
+### Rancho con chimenea de piedra en tres cuartos de acre cerca de Fort Polk, Leesville
+
+195.254 € · Leesville, Louisiana · 186 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa rancho de 1980 en 204 Old Oak en Leesville, Louisiana, en 0,75 acres, cerca de Fort Polk y a pocos minutos de Leesville y DeRidder. Tres dormitorios, dos baños, pintura fresca y algunos suelos nuevos, salón con chimenea de piedra y estanterías empotradas, cocina blanca, patio muy espacioso y cobertizo de almacenaje. Pidiendo US$209.000 (aproximadamente €195.254), aproximadamente €1.050/m².
+
+https://realhunt.co/es/deal/us-leesville-house-195k-etat
+
+### Casa de planta abierta con cinco dormitorios, cocineta en el sótano y garaje en una parcela grande en South Moorhead
+
+228.793 € · Moorhead, Minnesota · 193 m² · 5 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa espaciosa de 1961 en 1107 17th Street S en una parcela grande con árboles maduros en South Moorhead, Minnesota, cerca de escuelas, parques, tiendas y restaurantes. Cinco dormitorios, dos baños, distribución de concepto abierto, espacios generosos, una segunda cocineta en el sótano para invitados o varias generaciones y un garaje individual adosado. Impuesto sobre la propiedad aproximadamente US$3,717 anuales. Pidiendo US$244,900 (aproximadamente €228,793), aproximadamente €1,185/m².
+
+https://realhunt.co/es/deal/us-moorhead-house-229k-4qzg
+
+### Bonita casita en una parcela esquinera boscosa con suelos de madera noble y chimenea a pocas manzanas de UNA en Florencia
+
+228.793 € · Florence, Alabama · 217 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una bonita casita de 1955 en 1151 Wildwood Park Road en una parcela esquinera boscosa en el norte de Florencia, Alabama, a pocas manzanas de la Universidad de North Alabama y del centro. Cuatro dormitorios, dos baños, suelos de madera noble originales, un salón con chimenea, una habitación adicional, pintura fresca, nuevas luminarias y muchas ventanas. Impuesto sobre la propiedad de aproximadamente 1.660 dólares estadounidenses al año. Precio solicitado 244.900 dólares estadounidenses (aproximadamente 228.793 euros), aproximadamente 1.054 euros/m².
+
+https://realhunt.co/es/deal/us-florence-house-229k-yupg
+
+### Casa de 1935 bellamente conservada con porche delantero embaldosado, puertas francesas, solarium y garaje en el corazón del histórico Quincy
+
+233.464 € · Quincy, Florida · 199 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de 1935 bellamente mantenida en 237 E Washington Street en el corazón del histórico Quincy, Florida, utilizada durante muchos años como despacho de abogados. Tres dormitorios, dos baños, un porche delantero embaldosado con escalones de ladrillo, suelos de madera, puertas francesas, un delightful solarium, una sala adicional para despacho o estudio, un garaje para un coche, terrenos ajardinados e informes de inspección limpios de cuatro puntos de 2026 y mitigación de viento. Precio solicitado 249.900 dólares estadounidenses (aproximadamente 233.464 euros), aproximadamente 1.173 euros/m².
+
+https://realhunt.co/es/deal/us-quincy-house-233k-d4fm
+
+### Casa de ladrillo moderno de mediados de siglo con una enorme sala de estar y comedor abiertos en el corazón del West End, Beaumont
+
+233.558 € · Beaumont, Texas · 225 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una llamativa casa de ladrillo moderno de mediados de siglo en 1440 Edson Drive en el corazón del West End de Beaumont, Texas. Tres dormitorios espaciosos, dos baños, una enorme sala de estar y comedor abiertos con suelos de madera y pared de ladrillo blanco, un cuarto de baño principal muy grande, mucho espacio de armarios y un largo camino de entrada. Precio solicitado US$250.000 (aproximadamente €233.558), aproximadamente €1.038/m².
+
+https://realhunt.co/es/deal/us-beaumont-house-234k-sy14
+
+### Casa de varios niveles con calefacción y aire acondicionado nuevos, suelos nuevos y terraza en Cloverdale, Danville
+
+242.806 € · Danville, Kentucky · 239 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de varios niveles de 1975 en 618 Carrigan Drive en el área de Cloverdale de Danville, Kentucky, cerca de tiendas, restaurantes y entretenimiento. Tres dormitorios, tres baños, aproximadamente 2.570 sq ft, calefacción y aire acondicionado nuevos, suelos nuevos, techo nuevo, puerta de garaje nueva, escalera con barandilla negra, cocina blanca y terraza lateral. Precio solicitado US$259.900 (aproximadamente €242.806), aproximadamente €1.016/m².
+
+https://realhunt.co/es/deal/us-danville-house-243k-7rpe
+
+### Casa de dos pisos con sala de sol, suite principal enorme y patio cubierto en una gran parcela de esquina en Mt Vernon
+
+247.478 € · Mt Vernon, Illinois · 232 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa espaciosa de dos pisos de 1983 en 4401 Woodglen Lane en una parcela de esquina de casi media hectárea en Mt Vernon, Illinois. Cuatro dormitorios, cuatro baños, aproximadamente 2.500 pies cuadrados, un salón luminoso, una cocina completamente equipada, una sala adicional para comedor o segunda sala de estar, una sala de sol luminosa, un patio cubierto con techo de madera, un dormitorio principal de aproximadamente 625 pies cuadrados con bañera de inmersión y ducha separada, una sala extra para oficina y un garaje adosado. Impuesto de propiedad aproximadamente 6.882 USD al año. Precio solicitado de 264.900 USD (aproximadamente 247.478 euros), aproximadamente 1.067 euros/m².
+
+https://realhunt.co/es/deal/us-mt-vernon-house-247k-ukhe
+
+### Casa de cuento de hadas con suelos de madera noble, cocina con isla abovedada y suite en planta baja en una esquina en Wolflin, Amarillo
+
+289.611 € · Amarillo, Texas · 254 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa de estilo cuento de hadas de 1950 en 2201 Peach Tree Street en una esquina con árboles maduros en el barrio de Wolflin en Amarillo, Texas. Tres dormitorios, dos baños, magníficos suelos de madera noble, pintura fresca, moqueta nueva, una cocina con techo abovedado, una isla central y una ventana arqueada, una suite principal privada en planta baja con bañera de inmersión, una ducha separada y doble tocador, dos dormitorios en planta alta y un garaje para dos coches de tamaño grande. Precio solicitado US$310.000 (aproximadamente €289.611), aproximadamente €1.140/m².
+
+https://realhunt.co/es/deal/us-amarillo-house-290k-05bn
+
+### Casa diseñada por arquitecto por E. Fay Jones en el hoyo 18 del Pine Bluff Country Club
+
+298.954 € · Pine Bluff, Arkansas · 292 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-22
+
+Una casa diseñada por arquitecto de 1974 por el renombrado E. Fay Jones de Pine Bluff en 1206 W 46th Avenue en Pine Bluff, Arkansas, junto al hoyo 18 del Pine Bluff Country Club con vistas al campo de golf, a dos millas de Jefferson Regional Medical Center. Tres dormitorios, dos baños y medio, una amplia sala de estar, una zona adicional de estar, una cocina con placa de gas y zona de desayuno, dormitorios Jack and Jill, una suite principal generosa con mucho espacio de almacenamiento, un porche lateral de madera y un aparcamiento. Impuesto de propiedad alrededor de US$4.028 al año. Precio de venta US$320.000 (aproximadamente €298.954), alrededor de €1.024/m².
+
+https://realhunt.co/es/deal/us-pine-bluff-house-299k-daak
 
 ### Loft dúplex de esquina con techos de 16 pies y gran espacio al aire libre, Lincoln Park, Chicago
 

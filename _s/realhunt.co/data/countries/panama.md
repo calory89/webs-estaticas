@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 22 December 2026, RealHunt lists 32 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 32 homes is €98,094 (€500 per m², from the 29 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 22 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €98,094 (€504 per m², from the 31 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 32 |
+| Homes on RealHunt | 34 |
 | Median asking price | €98,094 |
-| Median price per m² | €500 (29 homes with a known size) |
-| Median size | 225 m² |
+| Median price per m² | €504 (31 homes with a known size) |
+| Median size | 210 m² |
 | Cheapest and most expensive | €59,464 · €155,322 |
 | Median RealHunt score (70 to 98) | 85 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
@@ -33,7 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 32 homes, best score first
+## The 34 homes, best score first
 
 ### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
 
@@ -219,6 +219,14 @@ A house with 225 m² built on a 250 m² lot in the gated PH Colina del Lago in C
 
 https://realhunt.co/deal/pa-las-cumbres-house-121k-zoeu
 
+### Two-bedroom house with a terrace in a gated community with a pool in La Chorrera, Panama
+
+€70,108 · Quintas del Pacífico, La Chorrera, Panamá Oeste · 107 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house of about 107 m² on a plot of about 190 m² in Quintas del Pacífico, a gated community with security, a swimming pool, trails and a playground in La Chorrera (Panamá Oeste), west of Panama City across the canal. Two bedrooms, a bathroom, a living room, a dining room, a kitchen, a covered laundry, a terrace and a parking space. Asking about €70,108 (Green-Acres conversion from US dollars), about €655/m².
+
+https://realhunt.co/deal/pa-la-chorrera-house-70k-m5pe
+
 ### 3-bedroom house among trees on a 563 m² lot in El Carate, Las Tablas
 
 €79,208 · Vía El Carate, Las Tablas, Los Santos · 3 bedrooms · RealHunt score 82 · added 2026-12-14
@@ -234,6 +242,14 @@ https://realhunt.co/deal/pa-via-el-carate-house-79k-q3x5
 A spacious house of about 352 m² in Marimar, a quiet family neighbourhood a few minutes from Paseo Central mall in Chitré and 20 minutes from the beaches. 2 bedrooms, 1 bathroom, living room, laundry, a backyard, a terrace, a gazebo, a BBQ area and parking for 3 cars, near schools and a tennis club. Asking €80,121.
 
 https://realhunt.co/deal/pa-marimar-house-80k-fudn
+
+### Three-bedroom house with an office, a granite kitchen and a covered terrace in Las Cumbres, Panama City
+
+€124,597 · Montserrat, Las Cumbres, Panama City · 164 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A single-family house of 163.5 m² built on a flat, fully walled 337 m² plot in the Montserrat neighbourhood of Las Cumbres, north of Panama City, next to the Super 99 at La Cabima with direct access to the Vía Transístmica. Three bedrooms with built-in closets, two tiled bathrooms, separate living and dining rooms, a home office, a recently renovated kitchen with granite worktops, a covered terrace, a front porch, a large yard, covered parking with room for more cars and a private water tank with its own pump. Asking about €124,597 (Green-Acres conversion from US dollars), about €760/m².
+
+https://realhunt.co/deal/pa-las-cumbres-house-125k-2ira
 
 ### 2-bedroom townhouse with plunge pool and garden in Pedasí, Azuero Peninsula
 

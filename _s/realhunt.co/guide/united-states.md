@@ -32,11 +32,11 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [€150,535 · Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k) · Cleveland, Ohio · score 95 · 255 m² · 3 bed
 - [€82,875 · Move-in ready 2-bed house in Chapmanville, West Virginia](https://realhunt.co/deal/chapmanville-82875) · Chapmanville, West Virginia · score 95 · 176 m² · 2 bed
 - [€78,426 · Updated 3-bed house in Huntington, West Virginia](https://realhunt.co/deal/huntington-78426) · Huntington, West Virginia · score 95 · 150 m² · 3 bed
-- [€46,292 · 3-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in Shreveport](https://realhunt.co/deal/us-shreveport-house-46k-f4n0) · Sunset Acres, Shreveport, Louisiana · score 94 · 198 m² · 3 bed
 - [€62,957 · Well-kept 4-bedroom house with a granite kitchen, mountain views and 3-car garage](https://realhunt.co/deal/us-johnstown-house-63k-pfez) · Ebensburg Road, Johnstown, Pennsylvania · score 94 · 188 m² · 4 bed
+- [€46,292 · 3-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in Shreveport](https://realhunt.co/deal/us-shreveport-house-46k-f4n0) · Sunset Acres, Shreveport, Louisiana · score 94 · 198 m² · 3 bed
 - [€55,549 · 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown](https://realhunt.co/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pennsylvania · score 93 · 242 m² · 5 bed
 
-[All 394 homes in the United States](https://realhunt.co/homes/united-states)
+[All 884 homes in the United States](https://realhunt.co/homes/united-states)
 
 [Costs, taxes and sources for United States](https://realhunt.co/costs/united-states) · [Buying-cost calculator for United States](https://realhunt.co/buying-costs/united-states) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -48,8 +48,8 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [United States vs Spain](https://realhunt.co/countries/spain-vs-united-states)
 - [United States vs Greece](https://realhunt.co/countries/greece-vs-united-states)
 - [United States vs Italy](https://realhunt.co/countries/italy-vs-united-states)
-- [United States vs Poland](https://realhunt.co/countries/poland-vs-united-states)
 - [United States vs Canada](https://realhunt.co/countries/canada-vs-united-states)
+- [United States vs Poland](https://realhunt.co/countries/poland-vs-united-states)
 
 ### Sources
 

@@ -1,6 +1,6 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 137 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 137 casas es de 120.000 € (1.222 € por m², calculado con las 136 casas de superficie conocida); la más barata cuesta 38.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 138 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 138 casas es de 120.000 € (1.216 € por m², calculado con las 137 casas de superficie conocida); la más barata cuesta 38.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 137 |
+| Casas en RealHunt | 138 |
 | Precio de salida mediano | 120.000 € |
-| Precio mediano por m² | 1.222 € (136 casas de superficie conocida) |
+| Precio mediano por m² | 1.216 € (137 casas de superficie conocida) |
 | Superficie mediana | 104 m² |
 | La más barata y la más cara | 38.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/greece
 
-## Las 137 casas, de mejor a peor nota
+## Las 138 casas, de mejor a peor nota
 
 ### Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia
 
@@ -919,6 +919,14 @@ https://realhunt.co/es/deal/gr-agios-lavrentios-maisonette-garden-open-views-215
 Una casa de unos 80 m² en Pervolakia (Makry Gialos, sureste de Creta), a 7 km del mar, en una parcela de unos 300 m². Dos dormitorios, cuarto de baño, cocina con chimenea tradicional y comedor; patio con naranjo y limonero y almacén, vistas a la montaña y todos los servicios conectados. Necesita algo de reforma. Precio solicitado 100.000 €, unos 1.250 €/m².
 
 https://realhunt.co/es/deal/gr-pervolakia-house-100k-5jpc
+
+### Casa de pueblo de dos niveles con estufa de leña y terraza en la azotea con vistas a las montañas en Episkopi, Creta
+
+105.000 € · Episkopi, Heraklion, Crete · 93 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de pueblo de 93 m² en dos niveles cerca de la plaza principal de Episkopi, Creta oriental. En la planta baja una sala de estar de planta abierta y cocina equipada con estufa de leña, dos dormitorios dobles y un cuarto de baño; escaleras exteriores conducen a la primera planta, con una habitación con chimenea en la esquina y un lavabo y un tercer dormitorio doble (una escalera interior podría unir las dos plantas). Un pequeño patio delantero, una terraza en la azotea con amplias vistas sobre el campo abierto y las montañas, aire acondicionado, y agua y electricidad conectadas. Precio solicitado 105.000 €, aproximadamente 1.129 €/m².
+
+https://realhunt.co/es/deal/gr-episkopi-house-105k-y909
 
 ### Casa en la plaza del pueblo con vistas a la montaña y el mar en Schinokapsala, Creta oriental
 

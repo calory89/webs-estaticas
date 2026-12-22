@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 32 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 32 casas es de 98.094 € (500 € por m², calculado con las 29 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 34 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 34 casas es de 98.094 € (504 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 32 |
+| Casas en RealHunt | 34 |
 | Precio de salida mediano | 98.094 € |
-| Precio mediano por m² | 500 € (29 casas de superficie conocida) |
-| Superficie mediana | 225 m² |
+| Precio mediano por m² | 504 € (31 casas de superficie conocida) |
+| Superficie mediana | 210 m² |
 | La más barata y la más cara | 59.464 € · 155.322 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
@@ -33,7 +33,7 @@ Fuentes:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## Las 32 casas, de mejor a peor nota
+## Las 34 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
 
@@ -219,6 +219,14 @@ Una casa con 225 m² construidos en un lote de 250 m² en el PH Colina del Lago 
 
 https://realhunt.co/es/deal/pa-las-cumbres-house-121k-zoeu
 
+### Casa de dos dormitorios con terraza en una comunidad cerrada con piscina en La Chorrera, Panamá
+
+70.108 € · Quintas del Pacífico, La Chorrera, Panamá Oeste · 107 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa de aproximadamente 107 m² en una parcela de aproximadamente 190 m² en Quintas del Pacífico, una comunidad cerrada con seguridad, una piscina, senderos y un parque infantil en La Chorrera (Panamá Oeste), al oeste de la Ciudad de Panamá al otro lado del canal. Dos dormitorios, un cuarto de baño, una sala de estar, un comedor, una cocina, una lavandería cubierta, una terraza y un espacio de estacionamiento. Precio solicitado aproximadamente 70.108 € (conversión Green-Acres de dólares estadounidenses), aproximadamente 655 €/m².
+
+https://realhunt.co/es/deal/pa-la-chorrera-house-70k-m5pe
+
 ### Casa de 3 dormitorios entre árboles en parcela de 563 m² en El Carate, Las Tablas
 
 79.208 € · Vía El Carate, Las Tablas, Los Santos · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
@@ -234,6 +242,14 @@ https://realhunt.co/es/deal/pa-via-el-carate-house-79k-q3x5
 Una casa espaciosa de aproximadamente 352 m² en Marimar, un barrio familiar tranquilo a pocos minutos del centro comercial Paseo Central en Chitré y a 20 minutos de las playas. 2 dormitorios, 1 baño, sala de estar, lavadería, patio trasero, terraza, cenador, zona de barbacoa y aparcamiento para 3 coches, cerca de escuelas y un club de tenis. Precio solicitado €80.121.
 
 https://realhunt.co/es/deal/pa-marimar-house-80k-fudn
+
+### Casa de tres dormitorios con oficina, cocina de granito y terraza cubierta en Las Cumbres, Ciudad de Panamá
+
+124.597 € · Montserrat, Las Cumbres, Panama City · 164 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Una casa unifamiliar de 163,5 m² construida en una parcela plana y totalmente vallada de 337 m² en el barrio de Montserrat de Las Cumbres, al norte de Ciudad de Panamá, junto al Super 99 en La Cabima con acceso directo a la Vía Transístmica. Tres dormitorios con armarios empotrados, dos baños alicatados, sala y comedor separados, una oficina, una cocina recientemente reformada con encimeras de granito, una terraza cubierta, un porche delantero, un patio grande, aparcamiento cubierto con espacio para más coches y un depósito de agua privado con su propia bomba. Precio solicitado alrededor de 124.597 € (conversión Green-Acres de dólares estadounidenses), alrededor de 760 €/m².
+
+https://realhunt.co/es/deal/pa-las-cumbres-house-125k-2ira
 
 ### Casa adosada de 2 dormitorios con piscina de inmersión y jardín en Pedasí, península de Azuero
 

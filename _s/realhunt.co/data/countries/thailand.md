@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 22 December 2026, RealHunt lists 55 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 55 homes is €49,120 (€329 per m², from the 55 homes with a known size); the cheapest costs €15,065 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
+On 22 December 2026, RealHunt lists 57 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 57 homes is €49,120 (€334 per m², from the 57 homes with a known size); the cheapest costs €15,065 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 55 |
+| Homes on RealHunt | 57 |
 | Median asking price | €49,120 |
-| Median price per m² | €329 (55 homes with a known size) |
+| Median price per m² | €334 (57 homes with a known size) |
 | Median size | 140 m² |
 | Cheapest and most expensive | €15,065 · €139,500 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -33,7 +33,7 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 55 homes, best score first
+## The 57 homes, best score first
 
 ### Single-storey house with 300 m² of living space in Saraphi, Chiang Mai
 
@@ -355,6 +355,14 @@ A two-storey townhome of 100 m² on a 16 square wah plot in Baan Thanyaphuek Suw
 
 https://realhunt.co/deal/th-bangkok-townhouse-35k-l9dn
 
+### Newly renovated two-storey townhouse ready to move into in Sai Noi, Nonthaburi
+
+€37,931 · Nakhon Thong Park View 2, Sai Noi, Nonthaburi · 90 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A newly renovated, move-in ready two-storey townhouse in the Nakhon Thong Park View 2 estate in Sai Noi, Nonthaburi, north-west of Bangkok, with 90 m² of usable space on 17.6 square wah (about 70 m²) of land. Two bedrooms, two bathrooms, a living room, a kitchen, parking for one car and two air conditioners; near Sai Noi hospital, the floating market and Big C. Townhouses on village estates like this are among the cheapest family homes in greater Bangkok, which is why the price is so low. Asking 1,390,000 baht (about €37,931), about €421/m².
+
+https://realhunt.co/deal/th-sai-noi-townhouse-38k-6apf
+
 ### Three-bedroom house with a small garden and air conditioning in Saraphi, Chiang Mai
 
 €44,837 · Saraphi, Chiang Mai · 120 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -474,3 +482,11 @@ https://realhunt.co/deal/th-bang-bua-thong-townhouse-49k-4htz
 A two-storey townhome of 140 m² on a 17.4 square wah plot in Baan Pruksa Prime Srinakarin-Bangna, Wat Nam Daeng, Theparak (Samut Prakan), partly furnished. Three bedrooms, two bathrooms and a parking space; 24-hour security, CCTV, card access and a public park. Lotus Go Fresh, Pruksa Avenue, schools and Sinphaet Hospital are nearby. Asking about €51,642 (Green-Acres conversion from baht), about €369/m².
 
 https://realhunt.co/deal/th-samut-prakan-townhouse-52k-7xgp
+
+### End-of-row two-storey townhouse with parking for two cars and new air conditioning in Bang Bua Thong
+
+€51,576 · Laphawan 1, Bang Bua Thong, Nonthaburi · 130 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-22
+
+An end-of-row two-storey townhouse in the Laphawan 1 estate in Bang Bua Thong, Nonthaburi, with 130 m² of usable space on 30 square wah (about 120 m²) of land, facing east. Two bedrooms, two bathrooms, a living room, a kitchen, a separate washing and drying area at the back, parking for two cars, three new air conditioners and a water heater; a park and a playground on the estate, a fresh market at the entrance and a van service to The Mall Ngamwongwan and Pinklao. Asking 1,890,000 baht (about €51,576), about €397/m².
+
+https://realhunt.co/deal/th-bang-bua-thong-townhouse-52k-hxcu

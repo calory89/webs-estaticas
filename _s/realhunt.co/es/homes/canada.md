@@ -1,13 +1,13 @@
-Título: Casas en venta en Canadá (74, desde 54.029 €) · RealHunt
+Título: Casas en venta en Canadá (76, desde 54.029 €) · RealHunt
 URL: https://realhunt.co/es/homes/canada
 Actualizado: 2026-12-22
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Canadá
 
-Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 22 de diciembre de 2026. Ir a las viviendas
 
-74 viviendas desde 54.029 € mediana 127.654 €
+76 viviendas desde 54.029 € mediana 127.100 €
 
 ### Tres de esta lista
 
@@ -15,20 +15,20 @@ Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva55.501 €Casa actualizada de 3 dormitorios con cuatro cobertizos en un rincón tranquilo de TémiscamingTémiscaming, Quebec148 m² · 3 dorm. · 375 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/ca-temiscaming-house-56k-f2ai)
 - [Más metros por el dineroNueva76.721 €Casa de 3 dormitorios con garaje adosado cerca del lago Schryer, MontpellierMontpellier, Quebec214 m² · 3 dorm. · 359 €/m² · 9 días en RealHunt](https://realhunt.co/es/deal/ca-montpellier-house-77k-e76s)
 
-RealHunt tiene hoy 74 casas en venta en Canadá, con precios de 54.029 € a 224.324 €. La más barata cuesta 54.029 €: [Casa de 4 dormitorios lista para entrar con garaje y terreno en Belleterre, Témiscamingue, Quebec](https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k), en Belleterre (174 m², 4 dormitorios). El precio mediano es de 127.654 € (903 €/m²), frente a 93.423 € (719 €/m²) de las 2748 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 76 casas en venta en Canadá, con precios de 54.029 € a 224.324 €. La más barata cuesta 54.029 €: [Casa de 4 dormitorios lista para entrar con garaje y terreno en Belleterre, Témiscamingue, Quebec](https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k), en Belleterre (174 m², 4 dormitorios). El precio mediano es de 127.100 € (903 €/m²), frente a 106.500 € (790 €/m²) de las 3248 viviendas de RealHunt en 45 países.
 ¿Puedes comprar aquí? Lee esto primero
 Mayormente no por ahora: una prohibición federal impide que no canadienses compren viviendas en ciudades y pueblos grandes hasta el 1 de enero de 2027, con excepciones como titulares de permiso de trabajo y cónyuges de ciudadanos o residentes permanentes. La prohibición no cubre áreas rurales y pueblos pequeños, y el gobierno ha dicho que no tiene previsto simplemente extenderla, pero se está estudiando un sustituto.
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Canadá
 
 Viviendas
-74
+76
 
 Desde
 [54.029 €](https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k)
 
 Precio mediano
-127.654 €
+127.100 €
 
 Mediana por m²
 903 €/m²
@@ -49,7 +49,7 @@ Datos del 22 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 74, por nota
+### Las 30 mejores de 76, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/canada/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Canada)
 
@@ -69,6 +69,7 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 86Rebajada un 3 %66.223 €Casa de tres dormitorios con techos de madera y garaje en 2.130 m²L'Ascension-de-Patapédia, Quebec140 m² · 3 dorm. · 473 €/m² · 4 días en RealHuntUna casa de aproximadamente 140 m² en L'Ascension-de-Patapédia, un pequeño pueblo en el valle de Matapédia de la región de Gaspé, en una parcela…](https://realhunt.co/es/deal/ca-l-ascension-de-patapedia-house-68k-j6li)
 - [Nota 86Nueva109.364 €Casa de pueblo con cuatro dormitorios, oficina, garaje adosado y terraza en azoteaLes Méchins, Quebec194 m² · 4 dorm. · 564 €/m² · 4 días en RealHuntUna casa de aproximadamente 194 m² en el corazón de Les Méchins, un pueblo en la costa sur del San Lorenzo en Quebec, apartada de sus vecinos en…](https://realhunt.co/es/deal/ca-les-mechins-house-109k-usi8)
 - [Nota 86Rebajada un 2 %63.537 €Casa de tres dormitorios de los años 30 en el centro de Rivière-au-Tonnerre en la Côte-NordRivière-au-Tonnerre, Quebec130 m² · 3 dorm. · 489 €/m² · 4 días en RealHuntUna casa de los años 30 de aproximadamente 130 m² en el centro de Rivière-au-Tonnerre, un pueblo en la costa norte del Golfo de San Lorenzo a…](https://realhunt.co/es/deal/ca-riviere-au-tonnerre-house-65k-cb9b)
+- [Nota 86Nueva116.767 €Casa flexible de cuatro dormitorios con un garaje de 20 por 30 pies en una parcela grandeLabrecque, Quebec166 m² · 4 dorm. · 703 €/m² · Añadida hoyUna casa de aproximadamente 166 m² en Labrecque (Lac-Saint-Jean, Quebec) en una parcela de aproximadamente 1.150 m², con cuatro dormitorios y dos…](https://realhunt.co/es/deal/ca-labrecque-house-117k-64oj)
 - [Nota 86127.100 €Casa de estilo cottage con cocina nueva cerca de la orillaPictou, Nueva Escocia132 m² · 3 dorm. · 963 €/m² · 34 días en RealHuntSe pide C$199,900 (aproximadamente €127,100) por una casa de estilo cottage blanca de aproximadamente 132 m² en el corazón de Pictou, una…](https://realhunt.co/es/deal/ca-pictou-ns-cottage-new-kitchen-200k)
 - [Nota 85Rebajada un 2 %113.708 €Casa de campo de cinco dormitorios con edificio auxiliar en 3.600 m²Causapscal, Quebec173 m² · 5 dorm. · 657 €/m² · 4 días en RealHuntUna casa de aproximadamente 173 m² con 11 habitaciones, cinco dormitorios y un baño en Rang Ferdinand-Heppell South cerca de Causapscal, en el…](https://realhunt.co/es/deal/ca-causapscal-house-116k-nnh7)
 - [Nota 85Nueva171.488 €Amplia casa multigeneracional con solarium y construcciones anexas en 2.100 m²Pontiac, Quebec254 m² · 3 dorm. · 675 €/m² · 2 días en RealHuntUna casa espaciosa de aproximadamente 254 m² en una parcela de 2.099 m² en Pontiac (Outaouais, Quebec), adecuada para varias generaciones: tres…](https://realhunt.co/es/deal/ca-pontiac-house-171k-4y7u)
@@ -82,11 +83,10 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 84Nueva141.720 €Casa de cinco dormitorios renovada con piscina y vistas a las montañas cerca de la escuelaClermont, Quebec140 m² · 5 dorm. · 1.012 €/m² · 2 días en RealHuntUna casa de dos pisos en 15 Rue du Parc en Clermont (Charlevoix, Quebec), extensamente renovada en años recientes, a distancia de la escuela…](https://realhunt.co/es/deal/ca-clermont-house-142k-369f)
 - [Nota 84Nueva161.587 €Casa bien mantenida de cuatro dormitorios con vistas al mar y garaje independienteRivière-au-Renard, Quebec123 m² · 4 dorm. · 1.314 €/m² · 2 días en RealHuntUna casa bien mantenida de dos plantas en Rivière-au-Renard (Gaspé, Quebec) con vistas al mar y el pueblo desde el patio delantero y un patio…](https://realhunt.co/es/deal/ca-riviere-au-renard-house-162k-mqa7)
 - [Nota 84Nueva135.249 €Casa de seis dormitorios con tejado nuevo y bomba de calor a una manzana de la escuelaAlma, Quebec168 m² · 6 dorm. · 805 €/m² · 2 días en RealHuntUna casa de varios pisos de aproximadamente 168 m² en 301 Rue Jeanne-d'Arc en el tranquilo barrio de Saint-Pierre de Alma (Lac-Saint-Jean…](https://realhunt.co/es/deal/ca-alma-house-135k-4dw6)
-- [Nota 84Rebajada un 2 %111.167 €Casa de pueblo de dos plantas a 800 m de las playas del río RougeL'Ascension, Quebec214 m² · 2 dorm. · 519 €/m² · 4 días en RealHuntUna casa de dos plantas en 44 Rue de l'Hôtel-de-Ville en el corazón de L'Ascension en los Laurentians, de aproximadamente 214 m² según el anuncio…](https://realhunt.co/es/deal/ca-l-ascension-house-113k-e1ix)
 
-Se muestran las 30 con mejor nota de 74 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 76 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 60 más baratas de 74
+### Compara las 60 más baratas de 76
 
 Precio mediano por m² de esta lista: 903 €/m².
 
@@ -119,10 +119,12 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de una sola planta con estufa de leña y gran sótano cerca de la playa en Chandler](https://realhunt.co/es/deal/ca-chandler-house-103k-kmgo) | Chandler, Quebec | 101.321 € | 104 m² | 974 €/m² | 2 | 82 | 18 dic 2026
 [Casa de tres dormitorios con vistas al agua, garajes y cobertizo en Paspébiac](https://realhunt.co/es/deal/ca-paspebiac-house-109k-d1vj) | Paspébiac, Quebec | 106.588 € | 124 m² | 860 €/m² | 3 | 84 | 18 dic 2026
 [Casa de pueblo con cuatro dormitorios, oficina, garaje adosado y terraza en azotea en Les Méchins](https://realhunt.co/es/deal/ca-les-mechins-house-109k-usi8) | [Les Méchins, Quebec](https://realhunt.co/es/homes/canada/quebec/les-mechins) | 109.364 € | 194 m² | 564 €/m² | 4 | 86 | 18 dic 2026
+[Granja de cinco dormitorios de más de un siglo con pórtico cubierto y techo nuevo en 2.400 m² en Saint-Alphonse](https://realhunt.co/es/deal/ca-saint-alphonse-house-110k-s5bt) | Saint-Alphonse-de-Granby, Quebec | 109.744 € | 112 m² | 980 €/m² | 5 | 84 | 22 dic 2026
 [Casa de pueblo de dos plantas a 800 m de las playas del río Rouge en L'Ascension](https://realhunt.co/es/deal/ca-l-ascension-house-113k-e1ix) | L'Ascension, Quebec | 111.167 € | 214 m² | 519 €/m² | 2 | 84 | 18 dic 2026
 [Bungaló de cuatro dormitorios con cocina familiar grande y cobertizo nuevo en Mont-Joli](https://realhunt.co/es/deal/ca-mont-joli-bungalow-113k-d5ii) | Mont-Joli, Quebec | 113.247 € | 106 m² | 1.068 €/m² | 4 | 82 | 18 dic 2026
 [Casa de campo de cinco dormitorios con edificio auxiliar en 3.600 m² cerca de Causapscal](https://realhunt.co/es/deal/ca-causapscal-house-116k-nnh7) | Causapscal, Quebec | 113.708 € | 173 m² | 657 €/m² | 5 | 85 | 18 dic 2026
 [Casa actualizada de tres dormitorios con porche cubierto y techos de 9 pies en el North End de Winnipeg](https://realhunt.co/es/deal/ca-winnipeg-house-116k-kj78) | Winnipeg, Manitoba | 114.280 € | 106 m² | 1.078 €/m² | 3 | 82 | 18 dic 2026
+[Casa flexible de cuatro dormitorios con un garaje de 20 por 30 pies en una parcela grande en Labrecque, Quebec](https://realhunt.co/es/deal/ca-labrecque-house-117k-64oj) | Labrecque, Quebec | 116.767 € | 166 m² | 703 €/m² | 4 | 86 | 22 dic 2026
 [Casa de pueblo reformada con cocina grande a tres minutos de la playa en Les Méchins](https://realhunt.co/es/deal/ca-les-mechins-house-122k-ldm9) | [Les Méchins, Quebec](https://realhunt.co/es/homes/canada/quebec/les-mechins) | 122.306 € | 146 m² | 838 €/m² | 2 | 85 | 20 dic 2026
 [Casa actualizada de cinco dormitorios con cuarto de baño para cada dormitorio en Twillingate, Terranova](https://realhunt.co/es/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k) | Twillingate, Terranova | 123.400 € | 203 m² | 608 €/m² | 5 | 90 | 20 nov 2026
 [Casa de tres dormitorios recién pintada con vistas al océano en Hillsburn, Nueva Escocia](https://realhunt.co/es/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k) | Hillsburn, Nueva Escocia | 124.000 € | 106 m² | 1.170 €/m² | 3 | 88 | 20 nov 2026
@@ -149,24 +151,22 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa bien mantenida de cuatro dormitorios con vistas al mar y garaje independiente en Rivière-au-Renard](https://realhunt.co/es/deal/ca-riviere-au-renard-house-162k-mqa7) | Rivière-au-Renard, Quebec | 161.587 € | 123 m² | 1.314 €/m² | 4 | 84 | 20 dic 2026
 [Casa de una planta con vistas al río y garaje doble cerca de la playa en Métis-sur-Mer](https://realhunt.co/es/deal/ca-metis-sur-mer-house-162k-j5n7) | Métis-sur-Mer, Quebec | 161.716 € | 318 m² | 509 €/m² | 3 | 90 | 20 dic 2026
 [Casa de época grande con 25 habitaciones y tres cocinas en una parcela de 2 acres en Nouvelle](https://realhunt.co/es/deal/ca-nouvelle-house-165k-ossc) | Nouvelle, Quebec | 165.017 € | 289 m² | 571 €/m² | 6 | 87 | 20 dic 2026
-[Casa de casi un siglo de edad de cuatro dormitorios con un gran patio privado en Price](https://realhunt.co/es/deal/ca-price-house-167k-sls5) | Price, Quebec | 167.281 € | 164 m² | 1.020 €/m² | 4 | 81 | 20 dic 2026
-[Amplia casa multigeneracional con solarium y construcciones anexas en 2.100 m² en Pontiac](https://realhunt.co/es/deal/ca-pontiac-house-171k-4y7u) | Pontiac, Quebec | 171.488 € | 254 m² | 675 €/m² | 3 | 85 | 20 dic 2026
 
-### Las 74 viviendas en cifras
+### Las 76 viviendas en cifras
 
 - Tamaño: la mitad tiene 140 m² o más. La más grande tiene 1258 m²: [Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k).
-- Dormitorios: 2 con 1 dormitorio, 17 con 2, 26 con 3, 29 con 4 o más.
-- Tipo: 74 casas.
-- Entorno: 22 junto al mar, 36 en pueblos, 13 en ciudad.
-- Dónde: Quebec (50), Nueva Escocia (8), Nuevo Brunswick (4), Terranova (3), Saskatchewan (2), Le Haut-Saint-Laurent (1).
-- Precio mediano más bajo: Terranova, 99.323 € entre 3 viviendas. El más alto: Quebec, 129.425 € entre 50.
-- Extras que mencionan los anuncios: 19 con jardín, 14 con terraza, 23 con garaje, 1 con piscina, 12 con chimenea.
+- Dormitorios: 2 con 1 dormitorio, 17 con 2, 26 con 3, 31 con 4 o más.
+- Tipo: 76 casas.
+- Entorno: 22 junto al mar, 38 en pueblos, 13 en ciudad.
+- Dónde: Quebec (52), Nueva Escocia (8), Nuevo Brunswick (4), Terranova (3), Saskatchewan (2), Le Haut-Saint-Laurent (1).
+- Precio mediano más bajo: Terranova, 99.323 € entre 3 viviendas. El más alto: Quebec, 129.425 € entre 52.
+- Extras que mencionan los anuncios: 19 con jardín, 15 con terraza, 25 con garaje, 1 con piscina, 12 con chimenea.
 - Notas: de 74 a 94 sobre 98. La de mejor nota: [Casa de 4 dormitorios lista para entrar con garaje y terreno en Belleterre, Témiscamingue, Quebec](https://realhunt.co/es/deal/ca-belleterre-move-in-ready-house-garage-54k).
-- La más reciente, añadida el 20 de diciembre de 2026: [Casa de una planta con vistas al río y garaje doble cerca de la playa en Métis-sur-Mer](https://realhunt.co/es/deal/ca-metis-sur-mer-house-162k-j5n7). 58 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 22 de diciembre de 2026: [Casa flexible de cuatro dormitorios con un garaje de 20 por 30 pies en una parcela grande en Labrecque, Quebec](https://realhunt.co/es/deal/ca-labrecque-house-117k-64oj). 60 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 54.029 € a 99.500 €, 25 viviendas con una mediana de 109 m², casi siempre con 2 dormitorios; de 101.321 € a 152.073 €, 24 viviendas con una mediana de 145 m², casi siempre con 3 dormitorios; de 152.074 € a 224.324 €, 25 viviendas con una mediana de 156 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 54.029 € a 99.500 €, 25 viviendas con una mediana de 109 m², casi siempre con 2 dormitorios; de 101.321 € a 152.073 €, 26 viviendas con una mediana de 145 m², casi siempre con 3 dormitorios; de 152.074 € a 224.324 €, 25 viviendas con una mediana de 156 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Canadá
 
@@ -177,7 +177,7 @@ Saskatchewan | 2 | 68.327 €
 [Nuevo Brunswick](https://realhunt.co/es/homes/canada/new-brunswick) | 4 | 99.500 €
 Manitoba | 1 | 114.280 €
 [Nueva Escocia](https://realhunt.co/es/homes/canada/nova-scotia) | 8 | 124.000 €
-[Quebec](https://realhunt.co/es/homes/canada/quebec) | 50 | 129.425 €
+[Quebec](https://realhunt.co/es/homes/canada/quebec) | 52 | 129.425 €
 Saguenay–Lac-Saint-Jean | 1 | 185.115 €
 Isla del Príncipe Eduardo | 1 | 190.700 €
 Le Haut-Saint-Laurent | 1 | 192.186 €
@@ -192,7 +192,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Los impuestos y gastos añaden alrededor de un 1,5 a 4 % al precio: El comprador suele pagar el impuesto provincial de transmisión (land transfer tax) según una escala progresiva (Ontario: 0,5% hasta 55.000 $ y 1% de 55.000 $ a 250.000 $), honorarios legales de unos 500 $ a 1.500 $, un seguro de título de unos 250 $ y una inspección de 300 $ a 1.000 $, mientras que el vendedor suele pagar a los agentes; los compradores extranjeros pagan además el impuesto de especulación para no residentes del 25% en cualquier parte de Ontario y el impuesto adicional del 20% de la Columbia Británica en el área metropolitana de Vancouver y otras cuatro regiones. En la vivienda mediana de esta página (127.654 €) son de 1.915 € a 5.106 €, es decir, de 129.569 € a 132.760 € en total.
+Los impuestos y gastos añaden alrededor de un 1,5 a 4 % al precio: El comprador suele pagar el impuesto provincial de transmisión (land transfer tax) según una escala progresiva (Ontario: 0,5% hasta 55.000 $ y 1% de 55.000 $ a 250.000 $), honorarios legales de unos 500 $ a 1.500 $, un seguro de título de unos 250 $ y una inspección de 300 $ a 1.000 $, mientras que el vendedor suele pagar a los agentes; los compradores extranjeros pagan además el impuesto de especulación para no residentes del 25% en cualquier parte de Ontario y el impuesto adicional del 20% de la Columbia Británica en el área metropolitana de Vancouver y otras cuatro regiones. En la vivienda mediana de esta página (127.100 €) son de 1.907 € a 5.084 €, es decir, de 129.007 € a 132.184 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 600 € a 1.600 €; sobre 80.000 €, de 1.200 € a 3.200 €; sobre 150.000 €, de 2.250 € a 6.000 €.
 
@@ -204,15 +204,15 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 3 de 74 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 9 de 74 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- 3 de 76 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 9 de 76 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
 - En conjunto, estas viviendas puntúan más bajo en precio (40/100 de media) y más alto en gastos de compra (88/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Canadá?
 
-Los precios de venta van de 54.029 € a 224.324 € entre 74 viviendas. La mediana es de 127.654 € (903 €/m²).
+Los precios de venta van de 54.029 € a 224.324 € entre 76 viviendas. La mediana es de 127.100 € (903 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Canadá?
 
@@ -224,7 +224,7 @@ Mayormente no por ahora: una prohibición federal impide que no canadienses comp
 
 #### ¿Cuáles son los gastos de compra en Canadá?
 
-Alrededor de un 1,5 a 4 % además del precio: El comprador suele pagar el impuesto provincial de transmisión (land transfer tax) según una escala progresiva (Ontario: 0,5% hasta 55.000 $ y 1% de 55.000 $ a 250.000 $), honorarios legales de unos 500 $ a 1.500 $, un seguro de título de unos 250 $ y una inspección de 300 $ a 1.000 $, mientras que el vendedor suele pagar a los agentes; los compradores extranjeros pagan además el impuesto de especulación para no residentes del 25% en cualquier parte de Ontario y el impuesto adicional del 20% de la Columbia Británica en el área metropolitana de Vancouver y otras cuatro regiones. En la vivienda mediana de esta página (127.654 €) son de 1.915 € a 5.106 €. Información general, no asesoramiento fiscal.
+Alrededor de un 1,5 a 4 % además del precio: El comprador suele pagar el impuesto provincial de transmisión (land transfer tax) según una escala progresiva (Ontario: 0,5% hasta 55.000 $ y 1% de 55.000 $ a 250.000 $), honorarios legales de unos 500 $ a 1.500 $, un seguro de título de unos 250 $ y una inspección de 300 $ a 1.000 $, mientras que el vendedor suele pagar a los agentes; los compradores extranjeros pagan además el impuesto de especulación para no residentes del 25% en cualquier parte de Ontario y el impuesto adicional del 20% de la Columbia Británica en el área metropolitana de Vancouver y otras cuatro regiones. En la vivienda mediana de esta página (127.100 €) son de 1.907 € a 5.084 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Canadá?
 
@@ -232,31 +232,31 @@ Entre las regiones con al menos 3 viviendas en RealHunt, Terranova tiene el prec
 
 ### Más búsquedas en Canadá
 
-Por presupuesto [Menos de 60.000 € 3](https://realhunt.co/es/homes/canada/under-60000) [Menos de 80.000 € 10](https://realhunt.co/es/homes/canada/under-80000) [Menos de 100.000 € 25](https://realhunt.co/es/homes/canada/under-100000) [Menos de 150.000 € 48](https://realhunt.co/es/homes/canada/under-150000) [Menos de 200.000 € 72](https://realhunt.co/es/homes/canada/under-200000)
+Por presupuesto [Menos de 60.000 € 3](https://realhunt.co/es/homes/canada/under-60000) [Menos de 80.000 € 10](https://realhunt.co/es/homes/canada/under-80000) [Menos de 100.000 € 25](https://realhunt.co/es/homes/canada/under-100000) [Menos de 150.000 € 50](https://realhunt.co/es/homes/canada/under-150000) [Menos de 200.000 € 74](https://realhunt.co/es/homes/canada/under-200000)
 
-Por entorno [Junto al mar 22](https://realhunt.co/es/homes/canada/by-the-sea) [Casas de pueblo 36](https://realhunt.co/es/homes/canada/village-houses) [En ciudad 13](https://realhunt.co/es/homes/canada/in-town)
+Por entorno [Junto al mar 22](https://realhunt.co/es/homes/canada/by-the-sea) [Casas de pueblo 38](https://realhunt.co/es/homes/canada/village-houses) [En ciudad 13](https://realhunt.co/es/homes/canada/in-town)
 
-Por dormitorios [2 dormitorios 17](https://realhunt.co/es/homes/canada/2-bedroom) [3 dormitorios 26](https://realhunt.co/es/homes/canada/3-bedroom) [4 o más dormitorios 29](https://realhunt.co/es/homes/canada/4-bedroom)
+Por dormitorios [2 dormitorios 17](https://realhunt.co/es/homes/canada/2-bedroom) [3 dormitorios 26](https://realhunt.co/es/homes/canada/3-bedroom) [4 o más dormitorios 31](https://realhunt.co/es/homes/canada/4-bedroom)
 
-Por región [Quebec 50](https://realhunt.co/es/homes/canada/quebec) [Nueva Escocia 8](https://realhunt.co/es/homes/canada/nova-scotia) [Nuevo Brunswick 4](https://realhunt.co/es/homes/canada/new-brunswick) [Terranova 3](https://realhunt.co/es/homes/canada/newfoundland)
+Por región [Quebec 52](https://realhunt.co/es/homes/canada/quebec) [Nueva Escocia 8](https://realhunt.co/es/homes/canada/nova-scotia) [Nuevo Brunswick 4](https://realhunt.co/es/homes/canada/new-brunswick) [Terranova 3](https://realhunt.co/es/homes/canada/newfoundland)
 
 Por zona [Canadá atlántico 16](https://realhunt.co/es/homes/canada/atlantic-canada)
 
-Por característica [Cerca de un lago 13](https://realhunt.co/es/cheap-houses/near-a-lake-in-canada) [Con jardín 19](https://realhunt.co/es/cheap-houses/with-garden-in-canada) [Con terraza 15](https://realhunt.co/es/cheap-houses/with-a-terrace-in-canada) [Para entrar a vivir 5](https://realhunt.co/es/cheap-houses/turnkey-in-canada) [Para reformar 5](https://realhunt.co/es/cheap-houses/to-renovate-in-canada) [Vistas al mar 3](https://realhunt.co/es/cheap-houses/with-sea-view-in-canada) [Con terreno 4](https://realhunt.co/es/cheap-houses/with-land-in-canada) [Con chimenea 12](https://realhunt.co/es/cheap-houses/with-fireplace-in-canada) [Con garaje 23](https://realhunt.co/es/cheap-houses/with-garage-in-canada) [En una isla 4](https://realhunt.co/es/cheap-houses/on-an-island-in-canada) [Olivos o viñas 3](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-canada) [Cerca de un aeropuerto 11](https://realhunt.co/es/cheap-houses/near-an-airport-in-canada) [Menos de 500 €/m² 7](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-canada) [Nota 90 o más 8](https://realhunt.co/es/cheap-houses/score-90-plus-in-canada) [Nuevas este mes 58](https://realhunt.co/es/cheap-houses/new-this-month-in-canada) [Nuevas esta semana 46](https://realhunt.co/es/cheap-houses/new-this-week-in-canada) [Rebajadas 13](https://realhunt.co/es/cheap-houses/price-drops-in-canada) [De una planta 13](https://realhunt.co/es/cheap-houses/single-storey-in-canada) [Elementos de época 6](https://realhunt.co/es/cheap-houses/with-period-features-in-canada) [Zona tranquila 7](https://realhunt.co/es/cheap-houses/quiet-location-in-canada) [Más de 120 m² 51](https://realhunt.co/es/cheap-houses/over-120-sqm-in-canada)
+Por característica [Cerca de un lago 13](https://realhunt.co/es/cheap-houses/near-a-lake-in-canada) [Con jardín 19](https://realhunt.co/es/cheap-houses/with-garden-in-canada) [Con terraza 16](https://realhunt.co/es/cheap-houses/with-a-terrace-in-canada) [Para entrar a vivir 5](https://realhunt.co/es/cheap-houses/turnkey-in-canada) [Para reformar 5](https://realhunt.co/es/cheap-houses/to-renovate-in-canada) [Vistas al mar 3](https://realhunt.co/es/cheap-houses/with-sea-view-in-canada) [Con terreno 4](https://realhunt.co/es/cheap-houses/with-land-in-canada) [Con chimenea 12](https://realhunt.co/es/cheap-houses/with-fireplace-in-canada) [Con garaje 25](https://realhunt.co/es/cheap-houses/with-garage-in-canada) [En una isla 4](https://realhunt.co/es/cheap-houses/on-an-island-in-canada) [Olivos o viñas 3](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-canada) [Cerca de un aeropuerto 11](https://realhunt.co/es/cheap-houses/near-an-airport-in-canada) [Menos de 500 €/m² 7](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-canada) [Nota 90 o más 8](https://realhunt.co/es/cheap-houses/score-90-plus-in-canada) [Nuevas este mes 60](https://realhunt.co/es/cheap-houses/new-this-month-in-canada) [Nuevas esta semana 48](https://realhunt.co/es/cheap-houses/new-this-week-in-canada) [Rebajadas 13](https://realhunt.co/es/cheap-houses/price-drops-in-canada) [De una planta 13](https://realhunt.co/es/cheap-houses/single-storey-in-canada) [Elementos de época 6](https://realhunt.co/es/cheap-houses/with-period-features-in-canada) [Zona tranquila 7](https://realhunt.co/es/cheap-houses/quiet-location-in-canada) [Más de 120 m² 52](https://realhunt.co/es/cheap-houses/over-120-sqm-in-canada)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-canada) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-canada) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-canada)
 
 Por característica y presupuesto [Junto al mar, menos de 100.000 € 8](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-canada)
 
-En libras y en dólares [Menos de 100.000 libras 32](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-canada)
+En libras y en dólares [Menos de 100.000 libras 34](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-canada)
 
-Países vecinos [Estados Unidos 376](https://realhunt.co/es/homes/united-states)
+Países vecinos [Estados Unidos 866](https://realhunt.co/es/homes/united-states)
 
-Por país [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Estados Unidos 376](https://realhunt.co/es/homes/united-states) [Francia 360](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 122](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Estados Unidos 866](https://realhunt.co/es/homes/united-states) [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Tailandia 55](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 47](https://realhunt.co/es/homes/portugal) [Panamá 34](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 65 de estas 74 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 65 de estas 76 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (51), redfin.ca (9), green-acres.es (7), remax.ca (7). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (53), redfin.ca (9), green-acres.es (7), remax.ca (7). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Canadá](https://realhunt.co/es/alerts?country=Canada)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Canada#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Canada)
 

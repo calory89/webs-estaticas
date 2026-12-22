@@ -1,13 +1,13 @@
-Título: Casas en venta en Panamá (32, desde 59.464 €) · RealHunt
+Título: Casas en venta en Panamá (34, desde 59.464 €) · RealHunt
 URL: https://realhunt.co/es/homes/panama
 Actualizado: 2026-12-22
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Panamá
 
-Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 22 de diciembre de 2026. Ir a las viviendas
 
-32 viviendas desde 59.464 € mediana 98.094 €
+34 viviendas desde 59.464 € mediana 98.094 €
 
 ### Tres de esta lista
 
@@ -15,10 +15,10 @@ Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva59.464 €Casa con tres dormitorios y dos cuartos de baño en una zona solicitada de Nuevo ArraijánNuevo Arraiján92 m² · 3 dorm. · 646 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/pa-arraijan-house-59k-bnqz)
 - [Más metros por el dineroNueva151.645 €Casa de playa de 2 dormitorios con vistas al PacíficoLas Tablas, Los Santos570 m² · 2 dorm. · 266 €/m² · 12 días en RealHunt](https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k)
 
-RealHunt tiene hoy 32 casas en venta en Panamá, con precios de 59.464 € a 155.322 €. La más barata cuesta 59.464 €: [Casa con tres dormitorios y dos cuartos de baño en una zona solicitada de Nuevo Arraiján](https://realhunt.co/es/deal/pa-arraijan-house-59k-bnqz), en Nuevo Arraiján (92 m², 3 dormitorios). El precio mediano es de 98.094 € (500 €/m²), frente a 93.423 € (719 €/m²) de las 2748 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 34 casas en venta en Panamá, con precios de 59.464 € a 155.322 €. La más barata cuesta 59.464 €: [Casa con tres dormitorios y dos cuartos de baño en una zona solicitada de Nuevo Arraiján](https://realhunt.co/es/deal/pa-arraijan-house-59k-bnqz), en Nuevo Arraiján (92 m², 3 dormitorios). El precio mediano es de 98.094 € (504 €/m²), frente a 106.500 € (790 €/m²) de las 3248 viviendas de RealHunt en 45 países.
 
 Viviendas
-32
+34
 
 Desde
 [59.464 €](https://realhunt.co/es/deal/pa-arraijan-house-59k-bnqz)
@@ -27,10 +27,10 @@ Precio mediano
 98.094 €
 
 Mediana por m²
-500 €/m²
+504 €/m²
 
 Tamaño mediano
-225 m²
+210 m²
 
 Mejor nota
 95
@@ -42,7 +42,7 @@ Datos del 22 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 32, por nota
+### Las 30 mejores de 34, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/panama/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Panama)
 
@@ -69,25 +69,26 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 83Nueva121.450 €Casa vallada con terraza cubierta cerca de la estación de metro Cerro VientoSan Miguelito230 m² · 3 dorm. · 528 €/m² · 2 días en RealHuntUna casa vallada en un lote de 230 m² en Altos de Cerro Viento (San Miguelito, Ciudad de Panamá), una zona tranquila con fácil acceso a las…](https://realhunt.co/es/deal/pa-san-miguelito-house-121k-6zn4)
 - [Nota 83Nueva121.450 €Casa de tres recámaras con vistas a la montaña en una comunidad cerrada en Ciudad del Lago, Las CumbresLas Cumbres225 m² · 3 dorm. · 540 €/m² · 2 días en RealHuntUna casa con 225 m² construidos en un lote de 250 m² en el PH Colina del Lago en Ciudad del Lago, Las Cumbres (norte de la Ciudad de Panamá), con…](https://realhunt.co/es/deal/pa-las-cumbres-house-121k-zoeu)
 - [Nota 83Nueva66.767 €Casa de 2 dormitorios a pasos de la piscinaRío Hato, Coclé118 m² · 2 dorm. · 566 €/m² · 8 días en RealHuntUna acogedora casa de 70 m² con 2 dormitorios y 2 baños en el complejo residencial Ibiza, en Río Hato, con una piscina a pocos pasos de distancia…](https://realhunt.co/es/deal/pa-rio-hato-house-67k-1p1h)
+- [Nota 82Nueva124.597 €Casa de tres dormitorios con oficina, cocina de granito y terraza cubierta en Las Cumbres, Ciudad de PanamáMontserrat, Panama City164 m² · 3 dorm. · 760 €/m² · Añadida hoyUna casa unifamiliar de 163,5 m² construida en una parcela plana y totalmente vallada de 337 m² en el barrio de Montserrat de Las Cumbres, al…](https://realhunt.co/es/deal/pa-las-cumbres-house-125k-2ira)
+- [Nota 82Nueva70.108 €Casa de dos dormitorios con terraza en una comunidad cerrada con piscina en La Chorrera, PanamáQuintas del Pacífico, Panamá Oeste107 m² · 2 dorm. · 655 €/m² · Añadida hoyUna casa de aproximadamente 107 m² en una parcela de aproximadamente 190 m² en Quintas del Pacífico, una comunidad cerrada con seguridad, una…](https://realhunt.co/es/deal/pa-la-chorrera-house-70k-m5pe)
 - [Nota 82Nueva80.121 €Casa de 2 dormitorios con cenador, zona de barbacoa y terraza en Marimar, ChitréMarimar, Herrera2 dorm. · 8 días en RealHuntUna casa espaciosa de aproximadamente 352 m² en Marimar, un barrio familiar tranquilo a pocos minutos del centro comercial Paseo Central en Chitré…](https://realhunt.co/es/deal/pa-marimar-house-80k-fudn)
 - [Nota 82Nueva79.208 €Casa de 3 dormitorios entre árboles en parcela de 563 m² en El Carate, Las TablasVía El Carate, Los Santos3 dorm. · 8 días en RealHuntUna casa acogedora en la carretera a El Carate, a 4 minutos del centro de Las Tablas, en una zona tranquila y segura rodeada de árboles.](https://realhunt.co/es/deal/pa-via-el-carate-house-79k-q3x5)
 - [Nota 82Nueva155.322 €Casa adosada de 2 dormitorios con piscina de inmersión y jardín en Pedasí, península de AzueroPedasí, Azuero Peninsula105 m² · 2 dorm. · 1.479 €/m² · 12 días en RealHuntEsta casa adosada lista para entrar a vivir tiene 2 dormitorios y 2 baños.](https://realhunt.co/es/deal/pa-pedasi-townhouse-plunge-pool-garden-155k)
 - [Nota 81Nueva84.081 €Casa de tres dormitorios con garaje de dos plazas y terraza trasera en Las Quintas de Pilón, ColónPuerto Pilón, Colón122 m² · 3 dorm. · 689 €/m² · 2 días en RealHuntUna casa de 122 m² en un lote de 300 m² (10 por 30 m) en Las Quintas de Pilón, Puerto Pilón (Colón, Panamá), en buen estado y sin gravámenes.](https://realhunt.co/es/deal/pa-puerto-pilon-house-84k-aexh)
 - [Nota 81Nueva116.779 €Casa de playa amueblada de dos dormitorios con aire acondicionado en la playa de Las Guías, CocléLas Guías, Coclé150 m² · 2 dorm. · 779 €/m² · 2 días en RealHuntUna casa de playa desapegada amueblada de 150 m² en un terreno de 250 m² en Las Guías (Antón, Coclé, Panamá), lista para mudarse.](https://realhunt.co/es/deal/pa-las-guias-house-117k-v7ai)
-- [Nota 81Nueva80.098 €Casa de 2 dormitorios con terraza en 1.361 m² de terreno verdeAltos de Cerro Azul, Panamá2 dorm. · 8 días en RealHuntUna casa en las colinas frescas de Altos de Cerro Azul, en 1.361 m² de terreno verde.](https://realhunt.co/es/deal/pa-altos-de-cerro-azul-house-80k-2rh7)
-- [Nota 80Nueva130.792 €Casa con tres dormitorios y tres cuartos de baño, bar y árboles frutales en Mirador del Bosque, GuararéGuararé, Los Santos190 m² · 3 dorm. · 688 €/m² · 2 días en RealHuntUna casa de 190 m² en una parcela de 375 m² en Residencial Mirador del Bosque, Guararé (Los Santos, Panamá).](https://realhunt.co/es/deal/pa-guarare-house-131k-svki)
 
-Se muestran las 30 con mejor nota de 32 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 34 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 32 viviendas, de más barata a más cara
+### Compara las 34 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 500 €/m².
+Precio mediano por m² de esta lista: 504 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa con tres dormitorios y dos cuartos de baño en una zona solicitada de Nuevo Arraiján](https://realhunt.co/es/deal/pa-arraijan-house-59k-bnqz) | Nuevo Arraiján | 59.464 € | 92 m² | 646 €/m² | 3 | 80 | 20 dic 2026
 [Casa de 2 dormitorios con bohío y jardín de frutales en El Carate, Las Tablas](https://realhunt.co/es/deal/pa-el-carate-house-65k-giy8) | El Carate, Los Santos | 64.968 € | 130 m² | 500 €/m² | 2 | 90 | 3 dic 2026
 [Casa de 2 dormitorios a pasos de la piscina en Río Hato](https://realhunt.co/es/deal/pa-rio-hato-house-67k-1p1h) | Río Hato, Coclé | 66.767 € | 118 m² | 566 €/m² | 2 | 83 | 14 dic 2026
 [Casa de 2 dormitorios en Quintas del Pacífico con piscina comunitaria](https://realhunt.co/es/deal/pa-puerto-caimito-house-69k-sxh3) | Puerto Caimito, La Chorrera | 68.528 € | 194 m² | 353 €/m² | 2 | 90 | 6 dic 2026
+[Casa de dos dormitorios con terraza en una comunidad cerrada con piscina en La Chorrera, Panamá](https://realhunt.co/es/deal/pa-la-chorrera-house-70k-m5pe) | Quintas del Pacífico, Panamá Oeste | 70.108 € | 107 m² | 655 €/m² | 2 | 82 | 22 dic 2026
 [Casa de 2 dormitorios con patio grande en una comunidad tranquila en Las Cumbres, Ciudad de Panamá](https://realhunt.co/es/deal/pa-pradera-de-san-lorenzo-house-70k-g422) | Pradera de San Lorenzo, Panama City | 70.328 € | 210 m² | 335 €/m² | 2 | 93 | 3 dic 2026
 [Casa de 2 dormitorios con piscina y jardín trasero en La Chorrera](https://realhunt.co/es/deal/pa-fuentes-del-chase-house-76k-bbsd) | Fuentes del Chase, La Chorrera | 75.648 € | 226 m² | 335 €/m² | 2 | 90 | 6 dic 2026
 [Dúplex de esquina de 3 dormitorios en una comunidad cerrada en Vista Alegre](https://realhunt.co/es/deal/pa-vista-alegre-house-76k-jsn2) | Vista Alegre, Arraiján | 75.648 € | 225 m² | 336 €/m² | 3 | 88 | 14 dic 2026
@@ -108,6 +109,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de tres recámaras con vistas a la montaña en una comunidad cerrada en Ciudad del Lago, Las Cumbres](https://realhunt.co/es/deal/pa-las-cumbres-house-121k-zoeu) | Las Cumbres | 121.450 € | 225 m² | 540 €/m² | 3 | 83 | 20 dic 2026
 [Casa vallada con terraza cubierta cerca de la estación de metro Cerro Viento en San Miguelito](https://realhunt.co/es/deal/pa-san-miguelito-house-121k-6zn4) | San Miguelito | 121.450 € | 230 m² | 528 €/m² | 3 | 83 | 20 dic 2026
 [Casa de cuatro dormitorios con un bohío en un lote vallado de 736 m² en la zona de playa de Gorgona](https://realhunt.co/es/deal/pa-gorgona-house-124k-shj0) | Gorgona, Chame | 124.367 € | 250 m² | 497 €/m² | 4 | 86 | 20 dic 2026
+[Casa de tres dormitorios con oficina, cocina de granito y terraza cubierta en Las Cumbres, Ciudad de Panamá](https://realhunt.co/es/deal/pa-las-cumbres-house-125k-2ira) | Montserrat, Panama City | 124.597 € | 164 m² | 760 €/m² | 3 | 82 | 22 dic 2026
 [Casa de tres recámaras con estudio y jardín en una comunidad segura con piscina en La Chorrera](https://realhunt.co/es/deal/pa-la-chorrera-house-130k-7gi5) | La Chorrera | 130.325 € | 183 m² | 712 €/m² | 3 | 80 | 20 dic 2026
 [Casa con tres dormitorios y tres cuartos de baño, bar y árboles frutales en Mirador del Bosque, Guararé](https://realhunt.co/es/deal/pa-guarare-house-131k-svki) | Guararé, Los Santos | 130.792 € | 190 m² | 688 €/m² | 3 | 80 | 20 dic 2026
 [Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k) | Sorá, Panamá Oeste | 143.859 € | 307 m² | 469 €/m² | 3 | 91 | 28 nov 2026
@@ -117,27 +119,26 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de playa de 2 dormitorios con vistas al Pacífico en Las Tablas, Los Santos](https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k) | Las Tablas, Los Santos | 151.645 € | 570 m² | 266 €/m² | 2 | 90 | 10 dic 2026
 [Casa adosada de 2 dormitorios con piscina de inmersión y jardín en Pedasí, península de Azuero](https://realhunt.co/es/deal/pa-pedasi-townhouse-plunge-pool-garden-155k) | Pedasí, Azuero Peninsula | 155.322 € | 105 m² | 1.479 €/m² | 2 | 82 | 10 dic 2026
 
-### Las 32 viviendas en cifras
+### Las 34 viviendas en cifras
 
-- Tamaño: la mitad tiene 225 m² o más. La más grande tiene 570 m²: [Casa de playa de 2 dormitorios con vistas al Pacífico en Las Tablas, Los Santos](https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k).
-- Dormitorios: 11 con 2 dormitorios, 19 con 3, 2 con 4 o más.
-- Tipo: 2 pisos y 30 casas.
-- Entorno: 8 junto al mar, 7 en pueblos, 14 en ciudad.
-- Dónde: Los Santos (6), La Chorrera (5), Arraiján (3), Chame (2), Coclé (2), Azuero Peninsula (1).
+- Tamaño: la mitad tiene 210 m² o más. La más grande tiene 570 m²: [Casa de playa de 2 dormitorios con vistas al Pacífico en Las Tablas, Los Santos](https://realhunt.co/es/deal/pa-las-tablas-beach-house-pacific-views-152k).
+- Dormitorios: 12 con 2 dormitorios, 20 con 3, 2 con 4 o más.
+- Tipo: 2 pisos y 32 casas.
+- Entorno: 8 junto al mar, 7 en pueblos, 16 en ciudad.
+- Dónde: Los Santos (6), La Chorrera (5), Arraiján (3), Chame (2), Coclé (2), Panama City (2).
 - Precio mediano más bajo: La Chorrera, 80.098 € entre 5 viviendas. El más alto: Los Santos, 130.792 € entre 6.
-- Extras que mencionan los anuncios: 18 con jardín, 25 con terraza, 17 con garaje, 8 con piscina.
+- Extras que mencionan los anuncios: 19 con jardín, 27 con terraza, 19 con garaje, 9 con piscina.
 - Notas: de 80 a 95 sobre 98. La de mejor nota: [Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí](https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k).
-- La más reciente, añadida el 20 de diciembre de 2026: [Casa de tres dormitorios de 280 m² con vista panorámica en un lote de 1.000 m² en Barrio Colón, La Chorrera](https://realhunt.co/es/deal/pa-la-chorrera-house-102k-rs05). 32 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 22 de diciembre de 2026: [Casa de tres dormitorios con oficina, cocina de granito y terraza cubierta en Las Cumbres, Ciudad de Panamá](https://realhunt.co/es/deal/pa-las-cumbres-house-125k-2ira). 34 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 59.464 € a 80.098 €, 11 viviendas con una mediana de 210 m², casi siempre con 2 dormitorios; de 80.098 € a 116.779 €, 10 viviendas con una mediana de 187 m², casi siempre con 3 dormitorios; de 121.450 € a 155.322 €, 11 viviendas con una mediana de 250 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 59.464 € a 80.098 €, 11 viviendas con una mediana de 194 m², casi siempre con 2 dormitorios; de 80.098 € a 121.450 €, 12 viviendas con una mediana de 200 m², casi siempre con 3 dormitorios; de 121.450 € a 155.322 €, 11 viviendas con una mediana de 250 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Panamá
 
 Región | Viviendas | Precio mediano
 Nuevo Arraiján | 1 | 59.464 €
-Panama City | 1 | 70.328 €
 [La Chorrera](https://realhunt.co/es/homes/panama/la-chorrera) | 5 | 80.098 €
 [Arraiján](https://realhunt.co/es/homes/panama/arraijan) | 3 | 80.098 €
 Panamá | 1 | 80.098 €
@@ -150,8 +151,9 @@ Coclé | 2 | 116.779 €
 Las Tablas | 1 | 116.779 €
 Las Cumbres | 1 | 121.450 €
 San Miguelito | 1 | 121.450 €
+Panama City | 2 | 124.597 €
 [Los Santos](https://realhunt.co/es/homes/panama/los-santos) | 6 | 130.792 €
-Panamá Oeste | 1 | 143.859 €
+[Panamá Oeste](https://realhunt.co/es/homes/panama/panama-oeste) | 2 | 143.859 €
 San Carlos | 1 | 145.680 €
 Chame | 2 | 147.608 €
 Azuero Peninsula | 1 | 155.322 €
@@ -175,14 +177,14 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 3 de los 32 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
+- 3 de los 34 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
 - En conjunto, estas viviendas puntúan más bajo en precio (49/100 de media) y más alto en cercanía a un aeropuerto (92/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Panamá?
 
-Los precios de venta van de 59.464 € a 155.322 € entre 32 viviendas. La mediana es de 98.094 € (500 €/m²).
+Los precios de venta van de 59.464 € a 155.322 € entre 34 viviendas. La mediana es de 98.094 € (504 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Panamá?
 
@@ -202,25 +204,25 @@ Entre las regiones con al menos 3 viviendas en RealHunt, La Chorrera tiene el pr
 
 ### Más búsquedas en Panamá
 
-Por presupuesto [Menos de 80.000 € 8](https://realhunt.co/es/homes/panama/under-80000) [Menos de 100.000 € 17](https://realhunt.co/es/homes/panama/under-100000) [Menos de 150.000 € 30](https://realhunt.co/es/homes/panama/under-150000)
+Por presupuesto [Menos de 80.000 € 9](https://realhunt.co/es/homes/panama/under-80000) [Menos de 100.000 € 18](https://realhunt.co/es/homes/panama/under-100000) [Menos de 150.000 € 32](https://realhunt.co/es/homes/panama/under-150000)
 
-Por entorno [Junto al mar 8](https://realhunt.co/es/homes/panama/by-the-sea) [Casas de pueblo 7](https://realhunt.co/es/homes/panama/village-houses) [En ciudad 14](https://realhunt.co/es/homes/panama/in-town)
+Por entorno [Junto al mar 8](https://realhunt.co/es/homes/panama/by-the-sea) [Casas de pueblo 7](https://realhunt.co/es/homes/panama/village-houses) [En ciudad 16](https://realhunt.co/es/homes/panama/in-town)
 
-Por dormitorios [2 dormitorios 11](https://realhunt.co/es/homes/panama/2-bedroom) [3 dormitorios 19](https://realhunt.co/es/homes/panama/3-bedroom)
+Por dormitorios [2 dormitorios 12](https://realhunt.co/es/homes/panama/2-bedroom) [3 dormitorios 20](https://realhunt.co/es/homes/panama/3-bedroom)
 
-Por región [Los Santos 6](https://realhunt.co/es/homes/panama/los-santos) [La Chorrera 5](https://realhunt.co/es/homes/panama/la-chorrera) [Arraiján 3](https://realhunt.co/es/homes/panama/arraijan)
+Por región [Los Santos 6](https://realhunt.co/es/homes/panama/los-santos) [La Chorrera 5](https://realhunt.co/es/homes/panama/la-chorrera) [Arraiján 3](https://realhunt.co/es/homes/panama/arraijan) [Panamá Oeste 3](https://realhunt.co/es/homes/panama/panama-oeste)
 
-Por característica [Con jardín 18](https://realhunt.co/es/cheap-houses/with-garden-in-panama) [Con piscina 8](https://realhunt.co/es/cheap-houses/with-pool-in-panama) [Con terraza 25](https://realhunt.co/es/cheap-houses/with-a-terrace-in-panama) [Para entrar a vivir 5](https://realhunt.co/es/cheap-houses/turnkey-in-panama) [Con garaje 17](https://realhunt.co/es/cheap-houses/with-garage-in-panama) [Olivos o viñas 3](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-panama) [Cerca de un aeropuerto 20](https://realhunt.co/es/cheap-houses/near-an-airport-in-panama) [Menos de 500 €/m² 14](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-panama) [Nota 90 o más 7](https://realhunt.co/es/cheap-houses/score-90-plus-in-panama) [De una planta 3](https://realhunt.co/es/cheap-houses/single-storey-in-panama) [Más de 120 m² 26](https://realhunt.co/es/cheap-houses/over-120-sqm-in-panama)
+Por característica [Con jardín 19](https://realhunt.co/es/cheap-houses/with-garden-in-panama) [Con piscina 9](https://realhunt.co/es/cheap-houses/with-pool-in-panama) [Con terraza 27](https://realhunt.co/es/cheap-houses/with-a-terrace-in-panama) [Para entrar a vivir 6](https://realhunt.co/es/cheap-houses/turnkey-in-panama) [Con garaje 19](https://realhunt.co/es/cheap-houses/with-garage-in-panama) [Olivos o viñas 3](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-panama) [Cerca de un aeropuerto 22](https://realhunt.co/es/cheap-houses/near-an-airport-in-panama) [Menos de 500 €/m² 14](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-panama) [Nota 90 o más 7](https://realhunt.co/es/cheap-houses/score-90-plus-in-panama) [De una planta 3](https://realhunt.co/es/cheap-houses/single-storey-in-panama) [Más de 120 m² 27](https://realhunt.co/es/cheap-houses/over-120-sqm-in-panama)
 
-Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-panama) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-panama) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-panama)
+Clasificaciones [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-panama) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-panama)
 
-En libras y en dólares [Menos de 100.000 dólares 15](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-panama)
+En libras y en dólares [Menos de 100.000 libras 22](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-panama)
 
-Por país [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Estados Unidos 376](https://realhunt.co/es/homes/united-states) [Francia 360](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 122](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Polonia 75](https://realhunt.co/es/homes/poland) [Canadá 74](https://realhunt.co/es/homes/canada) [Tailandia 53](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Estados Unidos 866](https://realhunt.co/es/homes/united-states) [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Canadá 76](https://realhunt.co/es/homes/canada) [Polonia 75](https://realhunt.co/es/homes/poland) [Tailandia 55](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 47](https://realhunt.co/es/homes/portugal) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 32 de estas 32 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 32 de estas 34 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (25), pa.green-acres.com (5), green-acres.es (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (27), pa.green-acres.com (5), green-acres.es (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Panamá](https://realhunt.co/es/alerts?country=Panama)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Panama#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Panama)
 

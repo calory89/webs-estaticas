@@ -1,7 +1,7 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,909,99800,758,886,86,,
-band,30 to 60 km,30,60,1048,93200,714,1024,85,,
-band,60 to 100 km,60,100,638,93310,714,626,84,,
+band,under 30 km,0,30,1157,124677,850,1134,85,,
+band,30 to 60 km,30,60,1206,99950,760,1182,85,,
+band,60 to 100 km,60,100,732,100000,765,720,84,,
 band,100 km or more,100,,134,85423,680,131,83,,
 country,Bolivia,,,20,,,,,7,95
 country,Ecuador,,,18,,,,,8,94
@@ -9,16 +9,16 @@ country,Argentina,,,7,,,,,14,86
 country,Netherlands,,,18,,,,,14,100
 country,Colombia,,,9,,,,,16,100
 country,Mexico,,,12,,,,,20,100
-country,Thailand,,,55,,,,,20,91
-country,United States,,,394,,,,,20,81
+country,Thailand,,,57,,,,,20,91
 country,Tunisia,,,14,,,,,21,64
 country,Dominican Republic,,,5,,,,,25,100
 country,United Kingdom,,,20,,,,,25,85
-country,Panama,,,31,,,,,26,81
+country,Panama,,,33,,,,,26,82
 country,Romania,,,15,,,,,26,87
 country,Senegal,,,10,,,,,26,100
+country,United States,,,884,,,,,28,81
 country,Slovenia,,,15,,,,,30,100
-country,Greece,,,137,,,,,33,90
+country,Greece,,,138,,,,,33,90
 country,Japan,,,51,,,,,34,90
 country,Denmark,,,488,,,,,35,85
 country,Cyprus,,,5,,,,,36,100
@@ -29,10 +29,10 @@ country,Italy,,,120,,,,,44,70
 country,Brazil,,,28,,,,,53,61
 country,Sweden,,,207,,,,,53,62
 country,Estonia,,,17,,,,,55,76
-country,France,,,410,,,,,59,52
-country,Canada,,,74,,,,,62,45
+country,France,,,412,,,,,59,52
+country,Canada,,,76,,,,,61,46
 country,Poland,,,75,,,,,62,47
-country,Portugal,,,50,,,,,64,46
+country,Portugal,,,51,,,,,63,47
 country,Germany,,,21,,,,,66,33
 country,Latvia,,,9,,,,,67,33
 country,Serbia,,,8,,,,,68,50

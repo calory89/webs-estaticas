@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 55 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 55 casas es de 49.120 € (329 € por m², calculado con las 55 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 57 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 57 casas es de 49.120 € (334 € por m², calculado con las 57 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 55 |
+| Casas en RealHunt | 57 |
 | Precio de salida mediano | 49.120 € |
-| Precio mediano por m² | 329 € (55 casas de superficie conocida) |
+| Precio mediano por m² | 334 € (57 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 15.065 € · 139.500 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -33,7 +33,7 @@ Fuentes:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## Las 55 casas, de mejor a peor nota
+## Las 57 casas, de mejor a peor nota
 
 ### Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai
 
@@ -355,6 +355,14 @@ Una casa adosada de dos plantas de 100 m² en una parcela de 16 metros cuadrados
 
 https://realhunt.co/es/deal/th-bangkok-townhouse-35k-l9dn
 
+### Townhouse de dos plantas recién renovado listo para mudarse en Sai Noi, Nonthaburi
+
+37.931 € · Nakhon Thong Park View 2, Sai Noi, Nonthaburi · 90 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
+
+Un townhouse de dos plantas recién renovado y listo para mudarse en la urbanización Nakhon Thong Park View 2 en Sai Noi, Nonthaburi, al noroeste de Bangkok, con 90 m² de espacio utilizable en 17,6 metros cuadrados de wah (aproximadamente 70 m²) de terreno. Dos dormitorios, dos cuartos de baño, una sala de estar, una cocina, aparcamiento para un coche y dos aire acondicionados; cerca del hospital de Sai Noi, del mercado flotante y de Big C. Los townhouses en urbanizaciones de pueblo como esta están entre las casas familiares más baratas de la zona metropolitana de Bangkok, por lo que el precio es tan bajo. Precio solicitado 1.390.000 baht (aproximadamente 37.931 €), aproximadamente 421 €/m².
+
+https://realhunt.co/es/deal/th-sai-noi-townhouse-38k-6apf
+
 ### Casa de tres dormitorios con pequeño jardín y aire acondicionado en Saraphi, Chiang Mai
 
 44.837 € · Saraphi, Chiang Mai · 120 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -474,3 +482,11 @@ https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-49k-4htz
 Una casa adosada de dos pisos de 140 m² en un terreno de 17,4 vatios cuadrados en Baan Pruksa Prime Srinakarin-Bangna, Wat Nam Daeng, Theparak (Samut Prakan), parcialmente amueblada. Tres dormitorios, dos baños y un espacio de estacionamiento; seguridad 24 horas, circuito cerrado de televisión, acceso con tarjeta y parque público. Lotus Go Fresh, Pruksa Avenue, escuelas y el Hospital Sinphaet están cerca. Pidiendo aproximadamente €51.642 (conversión Green-Acres de baht), aproximadamente €369/m².
 
 https://realhunt.co/es/deal/th-samut-prakan-townhouse-52k-7xgp
+
+### Casa adosada de dos pisos al final de hilera con aparcamiento para dos coches y aire acondicionado nuevo en Bang Bua Thong
+
+51.576 € · Laphawan 1, Bang Bua Thong, Nonthaburi · 130 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-22
+
+Una casa adosada de dos pisos al final de hilera en la urbanización Laphawan 1 en Bang Bua Thong, Nonthaburi, con 130 m² de espacio útil en 30 square wah (aproximadamente 120 m²) de terreno, orientada al este. Dos dormitorios, dos baños, una sala de estar, una cocina, una zona separada de lavado y secado en la parte trasera, aparcamiento para dos coches, tres aires acondicionados nuevos y un calentador de agua; un parque y una zona de juegos en la urbanización, un mercado fresco en la entrada y servicio de furgoneta a The Mall Ngamwongwan y Pinklao. Precio solicitado 1.890.000 baht (aproximadamente 51.576 €), aproximadamente 397 €/m².
+
+https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-52k-hxcu

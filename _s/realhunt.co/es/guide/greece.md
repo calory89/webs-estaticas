@@ -34,22 +34,22 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 - [69.000 € · Antigua almazara convertida en casa con vistas al mar en Spartilas, Corfú](https://realhunt.co/es/deal/gr-spartilas-house-69k-zfaa) · Spartilas, Corfu · nota 93 · 173 m²
 - [85.000 € · Casa reformada de 3 dormitorios con vistas a la montaña y azotea en Katsidoni, Creta](https://realhunt.co/es/deal/gr-katsidoni-renovated-mountain-house-roof-terrace-85k) · Katsidoni, Creta · nota 93 · 96 m² · 3 dorm.
 - [72.000 € · Casa de pueblo en dos plantas con terraza en azotea en Mesa Mouliana, Creta](https://realhunt.co/es/deal/gr-mesa-mouliana-house-72k-d8z3) · Mesa Mouliana, Sitia · nota 92 · 160 m² · 2 dorm.
-- [80.000 € · Casa independiente de 3 dormitorios totalmente reformada con jardín y chimenea en Mikropoli, Drama](https://realhunt.co/es/deal/gr-mikropoli-renovated-house-garden-fireplace-80k) · Mikropoli, Drama · nota 92 · 148 m² · 3 dorm.
+- [92.000 € · Casa de 2 dormitorios con vistas al mar y terraza en Agios Stefanos, Creta](https://realhunt.co/es/deal/gr-agios-stefanos-sea-view-terrace-fireplace-house-92k) · Agios Stefanos, Creta · nota 92 · 130 m² · 2 dorm.
 
-[Las 137 casas en Grecia](https://realhunt.co/es/homes/greece)
+[Las 138 casas en Grecia](https://realhunt.co/es/homes/greece)
 
 [Gastos, impuestos y fuentes de Grecia](https://realhunt.co/es/costs/greece) · [Calculadora de gastos de compra para Grecia](https://realhunt.co/es/buying-costs/greece) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
 ### Compara Grecia
 
+- [Grecia vs Estados Unidos](https://realhunt.co/es/countries/greece-vs-united-states)
 - [Grecia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-greece)
 - [Grecia vs Francia](https://realhunt.co/es/countries/france-vs-greece)
-- [Grecia vs Estados Unidos](https://realhunt.co/es/countries/greece-vs-united-states)
 - [Grecia vs Suecia](https://realhunt.co/es/countries/greece-vs-sweden)
 - [Grecia vs España](https://realhunt.co/es/countries/greece-vs-spain)
 - [Grecia vs Italia](https://realhunt.co/es/countries/greece-vs-italy)
-- [Grecia vs Polonia](https://realhunt.co/es/countries/greece-vs-poland)
 - [Grecia vs Canadá](https://realhunt.co/es/countries/canada-vs-greece)
+- [Grecia vs Polonia](https://realhunt.co/es/countries/greece-vs-poland)
 
 ### Fuentes
 

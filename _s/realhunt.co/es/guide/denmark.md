@@ -42,14 +42,14 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 
 ### Compara Dinamarca
 
-- [Dinamarca vs Francia](https://realhunt.co/es/countries/denmark-vs-france)
 - [Dinamarca vs Estados Unidos](https://realhunt.co/es/countries/denmark-vs-united-states)
+- [Dinamarca vs Francia](https://realhunt.co/es/countries/denmark-vs-france)
 - [Dinamarca vs Suecia](https://realhunt.co/es/countries/denmark-vs-sweden)
 - [Dinamarca vs España](https://realhunt.co/es/countries/denmark-vs-spain)
 - [Dinamarca vs Grecia](https://realhunt.co/es/countries/denmark-vs-greece)
 - [Dinamarca vs Italia](https://realhunt.co/es/countries/denmark-vs-italy)
-- [Dinamarca vs Polonia](https://realhunt.co/es/countries/denmark-vs-poland)
 - [Dinamarca vs Canadá](https://realhunt.co/es/countries/canada-vs-denmark)
+- [Dinamarca vs Polonia](https://realhunt.co/es/countries/denmark-vs-poland)
 
 ### Fuentes
 

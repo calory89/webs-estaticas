@@ -26,7 +26,7 @@ RealHunt: 200 checked homes, https://realhunt.co/homes/spain
 5. [OLX](https://www.olx.pt/)
 6. [RE/MAX PT](https://www.remax.pt/)
 
-RealHunt: 50 checked homes, https://realhunt.co/homes/portugal
+RealHunt: 51 checked homes, https://realhunt.co/homes/portugal
 
 ## Italy
 
@@ -50,7 +50,7 @@ RealHunt: 125 checked homes, https://realhunt.co/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 410 checked homes, https://realhunt.co/homes/france
+RealHunt: 412 checked homes, https://realhunt.co/homes/france
 
 ## Germany
 
@@ -182,7 +182,7 @@ RealHunt: 25 checked homes, https://realhunt.co/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 137 checked homes, https://realhunt.co/homes/greece
+RealHunt: 138 checked homes, https://realhunt.co/homes/greece
 
 ## Croatia
 
@@ -229,7 +229,7 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/turkey
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 394 checked homes, https://realhunt.co/homes/united-states
+RealHunt: 884 checked homes, https://realhunt.co/homes/united-states
 
 ## Canada
 
@@ -238,7 +238,7 @@ RealHunt: 394 checked homes, https://realhunt.co/homes/united-states
 3. [RE/MAX CA](https://www.remax.ca/)
 4. [Point2](https://www.point2homes.com/)
 
-RealHunt: 74 checked homes, https://realhunt.co/homes/canada
+RealHunt: 76 checked homes, https://realhunt.co/homes/canada
 
 ## Mexico
 
@@ -315,7 +315,7 @@ RealHunt: 28 checked homes, https://realhunt.co/homes/brazil
 1. [Encuentra24](https://www.encuentra24.com/)
 2. [Compreoalquile](https://www.compreoalquile.com/)
 
-RealHunt: 32 checked homes, https://realhunt.co/homes/panama
+RealHunt: 34 checked homes, https://realhunt.co/homes/panama
 
 ## Dominican Republic
 
@@ -351,7 +351,7 @@ RealHunt: 61 checked homes, https://realhunt.co/homes/south-africa
 3. [FazWaz](https://www.fazwaz.com/)
 4. [Dot Property](https://www.dotproperty.co.th/)
 
-RealHunt: 55 checked homes, https://realhunt.co/homes/thailand
+RealHunt: 57 checked homes, https://realhunt.co/homes/thailand
 
 ## Indonesia
 

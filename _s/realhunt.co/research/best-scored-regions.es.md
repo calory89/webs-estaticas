@@ -1,6 +1,6 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 128 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
+Entre las 136 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
 
 La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 22 de diciembre de 2026.
 
@@ -13,7 +13,6 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Hjørring | Dinamarca | 5 | 94 | 95 | 33.499 € | 256 € |
 | Løkken | Dinamarca | 5 | 93 | 94 | 46.917 € | 279 € |
 | Silesia | Polonia | 5 | 93 | 96 | 60.547 € | 450 € |
-| Louisiana | Estados Unidos | 13 | 92 | 94 | 46.292 € | 245 € |
 | Fjerritslev | Dinamarca | 7 | 92 | 95 | 36.863 € | 210 € |
 | Santa Cruz de la Sierra | Bolivia | 7 | 92 | 94 | 69.086 € | 418 € |
 | Tjele | Dinamarca | 5 | 92 | 93 | 50.268 € | 270 € |
@@ -29,9 +28,8 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Funen | Dinamarca | 19 | 89 | 94 | 93.100 € | 717 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
 | Vidin | Bulgaria | 9 | 88 | 91 | 45.000 € | 253 € |
-| Ohio | Estados Unidos | 7 | 88 | 95 | 129.391 € | 892 € |
 | La Chorrera | Panamá | 5 | 88 | 90 | 80.098 € | 353 € |
-| Crete | Grecia | 50 | 87 | 93 | 110.000 € | 994 € |
+| Crete | Grecia | 51 | 87 | 93 | 110.000 € | 994 € |
 | East Jutland | Dinamarca | 19 | 87 | 94 | 119.900 € | 729 € |
 | Västerbotten | Suecia | 12 | 87 | 92 | 59.000 € | 437 € |
 | West and South Zealand | Dinamarca | 10 | 87 | 91 | 113.200 € | 810 € |
@@ -44,63 +42,74 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Norrbotten | Suecia | 7 | 87 | 93 | 51.646 € | 441 € |
 | Valencia | España | 6 | 87 | 90 | 145.000 € | 1.225 € |
 | Guarda | Portugal | 5 | 87 | 93 | 135.000 € | 841 € |
-| Iowa | Estados Unidos | 5 | 87 | 89 | 129.858 € | 773 € |
 | Podlaskie | Polonia | 5 | 87 | 88 | 71.971 € | 1.087 € |
 | Wakayama | Japón | 5 | 87 | 89 | 34.960 € | s. d. |
-| Wisconsin | Estados Unidos | 5 | 87 | 90 | 195.800 € | 1.379 € |
-| Pennsylvania | Estados Unidos | 66 | 86 | 94 | 88.658 € | 558 € |
-| New York | Estados Unidos | 48 | 86 | 91 | 93.422 € | 581 € |
 | Granada | España | 20 | 86 | 94 | 99.000 € | 892 € |
 | Almería | España | 19 | 86 | 95 | 98.000 € | 756 € |
 | Vienne | Francia | 16 | 86 | 92 | 109.000 € | 970 € |
-| Indiana | Estados Unidos | 12 | 86 | 91 | 95.874 € | 609 € |
 | County Durham | Reino Unido | 10 | 86 | 91 | 83.684 € | 1.049 € |
 | Lapland | Finlandia | 10 | 86 | 92 | 49.000 € | 495 € |
+| West Virginia | Estados Unidos | 10 | 86 | 95 | 121.357 € | 798 € |
 | Ariège | Francia | 8 | 86 | 87 | 107.000 € | 574 € |
 | Aveyron | Francia | 8 | 86 | 91 | 75.000 € | 625 € |
 | Mbour | Senegal | 8 | 86 | 93 | 237.700 € | 993 € |
-| Virginia | Estados Unidos | 7 | 86 | 93 | 120.469 € | 773 € |
-| West Virginia | Estados Unidos | 7 | 86 | 95 | 116.685 € | 706 € |
+| North Dakota | Estados Unidos | 8 | 86 | 90 | 213.939 € | 899 € |
 | Achaea | Grecia | 6 | 86 | 87 | 180.000 € | 1.553 € |
 | Jämtland | Suecia | 6 | 86 | 87 | 65.100 € | 620 € |
 | Los Santos | Panamá | 6 | 86 | 90 | 130.792 € | 574 € |
 | Pathum Thani | Tailandia | 5 | 86 | 87 | 44.287 € | 287 € |
+| New York | Estados Unidos | 91 | 85 | 91 | 130.792 € | 792 € |
+| Pennsylvania | Estados Unidos | 86 | 85 | 94 | 104.634 € | 699 € |
+| Michigan | Estados Unidos | 38 | 85 | 93 | 163.397 € | 907 € |
 | Dalarna | Suecia | 25 | 85 | 89 | 73.780 € | 631 € |
 | Värmland | Suecia | 19 | 85 | 90 | 60.000 € | 544 € |
-| Michigan | Estados Unidos | 17 | 85 | 93 | 124.677 € | 751 € |
 | Lot-et-Garonne | Francia | 16 | 85 | 91 | 128.400 € | 901 € |
 | Kalmar County | Suecia | 15 | 85 | 88 | 69.006 € | 596 € |
-| Haute-Vienne | Francia | 13 | 85 | 92 | 98.975 € | 667 € |
+| Haute-Vienne | Francia | 14 | 85 | 92 | 98.975 € | 667 € |
 | Kronoberg | Suecia | 12 | 85 | 88 | 78.120 € | 576 € |
-| Minnesota | Estados Unidos | 12 | 85 | 92 | 112.014 € | 783 € |
+| Ohio | Estados Unidos | 12 | 85 | 95 | 163.490 € | 997 € |
+| Maine | Estados Unidos | 10 | 85 | 87 | 219.544 € | 980 € |
+| Nebraska | Estados Unidos | 10 | 85 | 87 | 186.753 € | 906 € |
 | Västernorrland | Suecia | 8 | 85 | 90 | 68.000 € | 580 € |
 | Lorraine | Francia | 7 | 85 | 89 | 110.000 € | 735 € |
 | Andalusia | España | 6 | 85 | 88 | 135.000 € | 854 € |
 | Guayaquil | Ecuador | 6 | 85 | 93 | 56.223 € | 402 € |
 | Abruzzo | Italia | 5 | 85 | 87 | 59.000 € | 556 € |
-| Illinois | Estados Unidos | 99 | 84 | 93 | 130.791 € | 954 € |
-| Quebec | Canadá | 50 | 84 | 93 | 129.425 € | 857 € |
-| Florida | Estados Unidos | 25 | 84 | 88 | 255.400 € | 2.196 € |
+| Illinois | Estados Unidos | 138 | 84 | 93 | 182.175 € | 871 € |
+| Quebec | Canadá | 52 | 84 | 93 | 129.425 € | 857 € |
+| Oklahoma | Estados Unidos | 40 | 84 | 91 | 166.293 € | 880 € |
+| Alabama | Estados Unidos | 28 | 84 | 91 | 209.174 € | 979 € |
+| Florida | Estados Unidos | 28 | 84 | 88 | 255.400 € | 2.160 € |
+| Indiana | Estados Unidos | 24 | 84 | 91 | 144.635 € | 803 € |
 | Niigata | Japón | 24 | 84 | 90 | 74.729 € | 349 € |
+| Virginia | Estados Unidos | 23 | 84 | 93 | 223.300 € | 1.001 € |
 | Murcia | España | 22 | 84 | 88 | 99.950 € | 1.283 € |
 | Dordogne | Francia | 18 | 84 | 87 | 139.000 € | 1.006 € |
+| Wisconsin | Estados Unidos | 16 | 84 | 90 | 214.780 € | 1.077 € |
 | Gävleborg | Suecia | 13 | 84 | 95 | 72.000 € | 628 € |
-| Kansas | Estados Unidos | 11 | 84 | 89 | 120.516 € | 714 € |
+| Mississippi | Estados Unidos | 11 | 84 | 93 | 190.303 € | 907 € |
+| Missouri | Estados Unidos | 11 | 84 | 89 | 185.912 € | 832 € |
 | Creuse | Francia | 10 | 84 | 89 | 99.000 € | 1.146 € |
 | Poitou-Charentes | Francia | 10 | 84 | 86 | 123.050 € | 979 € |
+| Iowa | Estados Unidos | 9 | 84 | 89 | 137.503 € | 893 € |
 | Gers | Francia | 8 | 84 | 86 | 144.000 € | 794 € |
 | Haute-Marne | Francia | 7 | 84 | 88 | 59.000 € | 750 € |
-| Texas | Estados Unidos | 7 | 84 | 88 | 104.634 € | 808 € |
 | Piedmont | Italia | 6 | 84 | 88 | 140.000 € | 1.167 € |
 | Samut Prakan | Tailandia | 6 | 84 | 85 | 64.699 € | 294 € |
+| South Carolina | Estados Unidos | 6 | 84 | 85 | 232.623 € | 946 € |
 | Sinaloa | México | 5 | 84 | 86 | 97.100 € | 1.391 € |
+| Louisiana | Estados Unidos | 64 | 83 | 94 | 184.978 € | 871 € |
+| Texas | Estados Unidos | 64 | 83 | 88 | 216.741 € | 981 € |
+| Kansas | Estados Unidos | 51 | 83 | 89 | 177.410 € | 836 € |
 | Alicante | España | 41 | 83 | 91 | 140.000 € | 1.490 € |
+| Arkansas | Estados Unidos | 39 | 83 | 89 | 182.100 € | 887 € |
 | Charente | Francia | 36 | 83 | 89 | 120.000 € | 1.020 € |
+| Minnesota | Estados Unidos | 36 | 83 | 92 | 200.766 € | 982 € |
 | Västra Götaland | Suecia | 35 | 83 | 87 | 77.686 € | 657 € |
-| Oklahoma | Estados Unidos | 13 | 83 | 91 | 116.312 € | 873 € |
+| Nonthaburi | Tailandia | 14 | 83 | 85 | 50.655 € | 375 € |
 | Allier | Francia | 12 | 83 | 88 | 119.000 € | 872 € |
-| Nonthaburi | Tailandia | 12 | 83 | 85 | 50.655 € | 364 € |
 | Deux-Sèvres | Francia | 11 | 83 | 88 | 124.800 € | 981 € |
+| Kentucky | Estados Unidos | 11 | 83 | 88 | 185.912 € | 934 € |
 | Aude | Francia | 10 | 83 | 84 | 99.000 € | 1.130 € |
 | Málaga | España | 10 | 83 | 92 | 125.000 € | 1.339 € |
 | Jönköping County | Suecia | 9 | 83 | 86 | 73.780 € | 661 € |
@@ -112,12 +121,11 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Fuerteventura | España | 6 | 83 | 85 | 185.000 € | 3.051 € |
 | Limousin | Francia | 6 | 83 | 91 | 99.000 € | 1.125 € |
 | Lower Silesia | Polonia | 6 | 83 | 87 | 79.618 € | 1.077 € |
-| Arkansas | Estados Unidos | 5 | 83 | 89 | 102.765 € | 1.094 € |
 | Côte-d'Or | Francia | 5 | 83 | 85 | 49.000 € | 400 € |
-| Kentucky | Estados Unidos | 5 | 83 | 88 | 120.516 € | 763 € |
 | Mayenne | Francia | 5 | 83 | 87 | 127.000 € | 1.040 € |
 | Languedoc | Francia | 20 | 82 | 87 | 117.000 € | 1.083 € |
 | Madrid | España | 9 | 82 | 87 | 169.000 € | 1.432 € |
+| Georgia | Estados Unidos | 8 | 82 | 87 | 191.517 € | 980 € |
 | Cher | Francia | 7 | 82 | 83 | 65.000 € | 542 € |
 | Indre-et-Loire | Francia | 6 | 82 | 86 | 148.400 € | 1.150 € |
 | Charente-Maritime | Francia | 5 | 82 | 86 | 137.000 € | 1.028 € |
@@ -144,7 +152,7 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.248 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

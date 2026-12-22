@@ -42,14 +42,14 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 
 ### Compara Suecia
 
+- [Suecia vs Estados Unidos](https://realhunt.co/es/countries/sweden-vs-united-states)
 - [Suecia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-sweden)
 - [Suecia vs Francia](https://realhunt.co/es/countries/france-vs-sweden)
-- [Suecia vs Estados Unidos](https://realhunt.co/es/countries/sweden-vs-united-states)
 - [Suecia vs España](https://realhunt.co/es/countries/spain-vs-sweden)
 - [Suecia vs Grecia](https://realhunt.co/es/countries/greece-vs-sweden)
 - [Suecia vs Italia](https://realhunt.co/es/countries/italy-vs-sweden)
-- [Suecia vs Polonia](https://realhunt.co/es/countries/poland-vs-sweden)
 - [Suecia vs Canadá](https://realhunt.co/es/countries/canada-vs-sweden)
+- [Suecia vs Polonia](https://realhunt.co/es/countries/poland-vs-sweden)
 
 ### Fuentes
 

@@ -2,7 +2,7 @@
 
 The home with the lowest asking price per square metre in Europe on RealHunt is Large three-level house with a second building on a 1,200 m² plot in Uglen in Uglen, Lovech: €20,450 for 230 m², €89/m². By country, the lowest median price per m² is in Latvia (€301/m²), Estonia (€401/m²), Bulgaria (€475/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,860 homes in 25 European countries whose listing gives a size of at least 20 m², each checked by a person, 22 December 2026.
+From 1,864 homes in 25 European countries whose listing gives a size of at least 20 m², each checked by a person, 22 December 2026.
 
 Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
 
@@ -49,15 +49,15 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 | Poland | 75 | €776 | €130 |
 | Slovenia | 15 | €787 | €148 |
 | Croatia | 4 | €792 | €263 |
-| France | 407 | €970 | €191 |
+| France | 409 | €962 | €191 |
 | Germany | 21 | €976 | €458 |
 | Austria | 3 | €993 | €368 |
 | Italy | 107 | €1,000 | €204 |
 | Spain | 197 | €1,097 | €243 |
 | Belgium | 4 | €1,131 | €497 |
 | United Kingdom | 20 | €1,150 | €476 |
-| Portugal | 50 | €1,190 | €146 |
-| Greece | 136 | €1,222 | €294 |
+| Portugal | 51 | €1,162 | €146 |
+| Greece | 137 | €1,216 | €294 |
 | Czech Republic | 3 | €1,464 | €1,091 |
 | Ireland | 4 | €2,255 | €1,789 |
 | Switzerland | 10 | €2,337 | €461 |
@@ -66,7 +66,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,748 chosen listings (55% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,248 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price per m² is the asking price divided by the size the listing gives. Homes under 20 m² and homes without a size are left out. Sizes are those of the listing and can be measured in different ways from one country to another.
 - Europe here means the countries of Europe, Cyprus included. Countries with fewer than 3 homes with a size are left out of the country table.

@@ -32,24 +32,24 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 - [€39,950 · 171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · score 92 · 171 m² · 3 bed
 - [€95,700 · Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · score 92 · 238 m² · 4 bed
 - [€45,000 · Stone town house with outbuildings and a garden in Miramont-de-Guyenne](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) · Miramont-de-Guyenne, Lot-et-Garonne · score 91 · 235 m² · 4 bed
-- [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 - [€67,840 · 4-bedroom stone house with a garden and trees in Courpière](https://realhunt.co/deal/fr-courpiere-house-68k-wc2g) · Courpière, Puy-de-Dôme · score 91 · 158 m² · 4 bed
 - [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
+- [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 
-[All 410 homes in France](https://realhunt.co/homes/france)
+[All 412 homes in France](https://realhunt.co/homes/france)
 
 [Costs, taxes and sources for France](https://realhunt.co/costs/france) · [Buying-cost calculator for France](https://realhunt.co/buying-costs/france) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
 ### Compare France
 
-- [France vs Denmark](https://realhunt.co/countries/denmark-vs-france)
 - [France vs United States](https://realhunt.co/countries/france-vs-united-states)
+- [France vs Denmark](https://realhunt.co/countries/denmark-vs-france)
 - [France vs Sweden](https://realhunt.co/countries/france-vs-sweden)
 - [France vs Spain](https://realhunt.co/countries/france-vs-spain)
 - [France vs Greece](https://realhunt.co/countries/france-vs-greece)
 - [France vs Italy](https://realhunt.co/countries/france-vs-italy)
-- [France vs Poland](https://realhunt.co/countries/france-vs-poland)
 - [France vs Canada](https://realhunt.co/countries/canada-vs-france)
+- [France vs Poland](https://realhunt.co/countries/france-vs-poland)
 
 ### Sources
 

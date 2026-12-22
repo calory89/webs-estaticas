@@ -1,6 +1,6 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 74 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 74 casas es de 127.654 € (903 € por m², calculado con las 74 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 76 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 76 casas es de 127.100 € (903 € por m², calculado con las 76 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 74 |
-| Precio de salida mediano | 127.654 € |
-| Precio mediano por m² | 903 € (74 casas de superficie conocida) |
+| Casas en RealHunt | 76 |
+| Precio de salida mediano | 127.100 € |
+| Precio mediano por m² | 903 € (76 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 54.029 € · 224.324 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 74 casas, de mejor a peor nota
+## Las 76 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -229,6 +229,14 @@ Una casa de aproximadamente 194 m² en el corazón de Les Méchins, un pueblo en
 
 https://realhunt.co/es/deal/ca-les-mechins-house-109k-usi8
 
+### Casa flexible de cuatro dormitorios con un garaje de 20 por 30 pies en una parcela grande en Labrecque, Quebec
+
+116.767 € · Labrecque, Saguenay-Lac-Saint-Jean, Quebec · 166 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Una casa de aproximadamente 166 m² en Labrecque (Lac-Saint-Jean, Quebec) en una parcela de aproximadamente 1.150 m², con cuatro dormitorios y dos cuartos de baño y una distribución que puede seguir siendo una vivienda unifamiliar, convertirse en dos viviendas o albergar varias generaciones. Un garaje de 20 por 30 pies; algunas renovaciones pequeñas la harán suya. Precio solicitado aproximadamente 116.767 € (conversión Green-Acres de dólares canadienses), aproximadamente 703 €/m².
+
+https://realhunt.co/es/deal/ca-labrecque-house-117k-64oj
+
 ### Casa de estilo cottage con cocina nueva cerca de la orilla en Pictou, Nueva Escocia
 
 127.100 € · Pictou, Nova Scotia · 132 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-18
@@ -308,6 +316,14 @@ https://realhunt.co/es/deal/ca-new-richmond-house-96k-bkns
 Una casa de aproximadamente 124 m² en Paspébiac en el lado de la Baie des Chaleurs de la Gaspesia, con vista al agua, en una parcela de aproximadamente 930 m². Un amplio y luminoso salón con ventanal y suelos de madera, tres dormitorios en la planta superior, un baño y un espacioso vestíbulo de entrada con lavandería y almacenamiento; en el exterior hay garajes y un cobertizo. El corredor dice que algunos arreglos te lo dejarán a tu gusto; la estufa, nevera, congelador y un viejo lavavajillas están incluidos. Se pide 169.000 C$ (aproximadamente 109.364 €), aproximadamente 882 €/m².
 
 https://realhunt.co/es/deal/ca-paspebiac-house-109k-d1vj
+
+### Granja de cinco dormitorios de más de un siglo con pórtico cubierto y techo nuevo en 2.400 m² en Saint-Alphonse
+
+109.744 € · Saint-Alphonse-de-Granby, Quebec · 112 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-22
+
+Una casa de dos plantas de 1910 apartada de la carretera en una parte rural tranquila de Saint-Alphonse, Quebec, en un lote de 25.836 pies cuadrados (aproximadamente 2.400 m²). Cinco dormitorios, un baño, una cocina con trascocina, amplio almacenamiento, un hermoso pórtico delantero cubierto, una entrada pavimentada, un garaje independiente y un gallinero; la cubierta del techo fue reemplazada en 2023. El garaje no cumple con las normas municipales actuales y solo puede estar protegido por derechos adquiridos, a confirmar con el municipio. Precio de salida aproximadamente 109.744 euros (conversión de Green-Acres de dólares canadienses), aproximadamente 980 euros/m².
+
+https://realhunt.co/es/deal/ca-saint-alphonse-house-110k-s5bt
 
 ### Casa de pueblo de dos plantas a 800 m de las playas del río Rouge en L'Ascension
 

@@ -1,6 +1,6 @@
 # Dónde están las casas de menos de 50.000 €: países y regiones (2026)
 
-366 de las 2.748 casas de RealHunt cuestan 50.000 € o menos, y 77 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (34). La región con más es Dalarna, Suecia, con 8.
+368 de las 3.248 casas de RealHunt cuestan 50.000 € o menos, y 77 cuestan 30.000 € o menos. La mayoría están en Dinamarca (71), Suecia (37) e Italia (34). La región con más es Dalarna, Suecia, con 8.
 
 Casas revisadas por una persona y listas para entrar a vivir, a su precio de salida a 22 de diciembre de 2026. No aparecen los países ni las regiones con menos de 3 casas así.
 
@@ -13,10 +13,10 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Dinamarca | 71 | 14% | 12 | 17.158 € | 150 m² |
 | Suecia | 37 | 18% | 7 | 17.283 € | 98 m² |
 | Italia | 34 | 27% | 13 | 12.000 € | 55 m² |
-| Tailandia | 28 | 51% | 7 | 15.065 € | 120 m² |
-| Estados Unidos | 26 | 7% | 0 | 30.090 € | 167 m² |
+| Tailandia | 29 | 51% | 7 | 15.065 € | 120 m² |
+| Estados Unidos | 26 | 3% | 0 | 30.090 € | 167 m² |
 | Sudáfrica | 25 | 41% | 2 | 21.997 € | 190 m² |
-| Francia | 21 | 5% | 1 | 28.000 € | 110 m² |
+| Francia | 22 | 5% | 1 | 28.000 € | 110 m² |
 | Polonia | 17 | 23% | 3 | 26.722 € | 170 m² |
 | Japón | 16 | 31% | 11 | 7.400 € | 70 m² |
 | Bulgaria | 13 | 52% | 7 | 20.450 € | 150 m² |
@@ -36,11 +36,11 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Gauteng | Sudáfrica | 8 | 47.732 € | 267 € |
 | Värmland | Suecia | 7 | 39.883 € | 425 € |
 | Louisiana | Estados Unidos | 7 | 41.663 € | 234 € |
+| Nonthaburi | Tailandia | 7 | 42.651 € | 355 € |
 | Crete | Grecia | 7 | 45.000 € | 553 € |
 | Lapland | Finlandia | 7 | 46.000 € | 400 € |
 | Calabria | Italia | 6 | 30.000 € | 700 € |
 | Vidin | Bulgaria | 6 | 42.000 € | 190 € |
-| Nonthaburi | Tailandia | 6 | 43.216 € | 355 € |
 | Chemnitz | Alemania | 6 | 50.000 € | 976 € |
 | Fjerritslev | Dinamarca | 5 | 26.676 € | 157 € |
 | North West | Sudáfrica | 5 | 33.947 € | 190 € |
@@ -56,6 +56,7 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Roslev | Dinamarca | 3 | 26.139 € | 217 € |
 | Sicily | Italia | 3 | 30.000 € | s. d. |
 | Aars | Dinamarca | 3 | 30.161 € | 216 € |
+| Haute-Vienne | Francia | 3 | 36.000 € | 310 € |
 | Løkken | Dinamarca | 3 | 36.863 € | 279 € |
 | Lolland | Dinamarca | 3 | 39.531 € | 302 € |
 | Gävleborg | Suecia | 3 | 41.230 € | 312 € |
@@ -67,7 +68,7 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.248 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

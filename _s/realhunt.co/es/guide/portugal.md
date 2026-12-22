@@ -35,20 +35,20 @@ Impuesto sobre los ingresos por alquiler: Larga estancia: 25% fijo para no resid
 - [70.000 € · Casa de pueblo con vistas a viñedos del Douro cerca de Peso da Régua](https://realhunt.co/es/deal/pt-sanhoane-house-70k-0c6g) · Sanhoane, Santa Marta de Penaguião · nota 91 · 280 m² · 2 dorm.
 - [125.000 € · Casa independiente de cinco dormitorios con jardín, garaje y calefacción central en Brunhoso, Mogadouro](https://realhunt.co/es/deal/pt-brunhoso-125k-258088) · Brunhoso, Mogadouro, Bragança · nota 90 · 170 m² · 5 dorm.
 
-[Las 50 casas en Portugal](https://realhunt.co/es/homes/portugal)
+[Las 51 casas en Portugal](https://realhunt.co/es/homes/portugal)
 
 [Gastos, impuestos y fuentes de Portugal](https://realhunt.co/es/costs/portugal) · [Calculadora de gastos de compra para Portugal](https://realhunt.co/es/buying-costs/portugal) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
 ### Compara Portugal
 
+- [Portugal vs Estados Unidos](https://realhunt.co/es/countries/portugal-vs-united-states)
 - [Portugal vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-portugal)
 - [Portugal vs Francia](https://realhunt.co/es/countries/france-vs-portugal)
-- [Portugal vs Estados Unidos](https://realhunt.co/es/countries/portugal-vs-united-states)
 - [Portugal vs Suecia](https://realhunt.co/es/countries/portugal-vs-sweden)
 - [Portugal vs España](https://realhunt.co/es/countries/portugal-vs-spain)
 - [Portugal vs Grecia](https://realhunt.co/es/countries/greece-vs-portugal)
 - [Portugal vs Italia](https://realhunt.co/es/countries/italy-vs-portugal)
-- [Portugal vs Polonia](https://realhunt.co/es/countries/poland-vs-portugal)
+- [Portugal vs Canadá](https://realhunt.co/es/countries/canada-vs-portugal)
 
 ### Fuentes
 

@@ -1,6 +1,6 @@
 # Where the homes under €50,000 are: countries and regions (2026)
 
-366 of the 2,748 homes on RealHunt cost €50,000 or less, and 77 cost €30,000 or less. Most are in Denmark (71), Sweden (37), Italy (34). The region with the most is Dalarna, Sweden, with 8.
+368 of the 3,248 homes on RealHunt cost €50,000 or less, and 77 cost €30,000 or less. Most are in Denmark (71), Sweden (37), Italy (34). The region with the most is Dalarna, Sweden, with 8.
 
 Homes checked by a person and ready to live in, at their asking price on 22 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
@@ -13,10 +13,10 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 | Denmark | 71 | 14% | 12 | €17,158 | 150 m² |
 | Sweden | 37 | 18% | 7 | €17,283 | 98 m² |
 | Italy | 34 | 27% | 13 | €12,000 | 55 m² |
-| Thailand | 28 | 51% | 7 | €15,065 | 120 m² |
-| United States | 26 | 7% | 0 | €30,090 | 167 m² |
+| Thailand | 29 | 51% | 7 | €15,065 | 120 m² |
+| United States | 26 | 3% | 0 | €30,090 | 167 m² |
 | South Africa | 25 | 41% | 2 | €21,997 | 190 m² |
-| France | 21 | 5% | 1 | €28,000 | 110 m² |
+| France | 22 | 5% | 1 | €28,000 | 110 m² |
 | Poland | 17 | 23% | 3 | €26,722 | 170 m² |
 | Japan | 16 | 31% | 11 | €7,400 | 70 m² |
 | Bulgaria | 13 | 52% | 7 | €20,450 | 150 m² |
@@ -36,11 +36,11 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 | Gauteng | South Africa | 8 | €47,732 | €267 |
 | Värmland | Sweden | 7 | €39,883 | €425 |
 | Louisiana | United States | 7 | €41,663 | €234 |
+| Nonthaburi | Thailand | 7 | €42,651 | €355 |
 | Crete | Greece | 7 | €45,000 | €553 |
 | Lapland | Finland | 7 | €46,000 | €400 |
 | Calabria | Italy | 6 | €30,000 | €700 |
 | Vidin | Bulgaria | 6 | €42,000 | €190 |
-| Nonthaburi | Thailand | 6 | €43,216 | €355 |
 | Chemnitz | Germany | 6 | €50,000 | €976 |
 | Fjerritslev | Denmark | 5 | €26,676 | €157 |
 | North West | South Africa | 5 | €33,947 | €190 |
@@ -56,6 +56,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 | Roslev | Denmark | 3 | €26,139 | €217 |
 | Sicily | Italy | 3 | €30,000 | n/a |
 | Aars | Denmark | 3 | €30,161 | €216 |
+| Haute-Vienne | France | 3 | €36,000 | €310 |
 | Løkken | Denmark | 3 | €36,863 | €279 |
 | Lolland | Denmark | 3 | €39,531 | €302 |
 | Gävleborg | Sweden | 3 | €41,230 | €312 |
@@ -67,7 +68,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,748 chosen listings (55% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,248 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

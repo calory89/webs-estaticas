@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 22 December 2026, RealHunt lists 394 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 394 homes is €114,443 (€737 per m², from the 394 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 22 December 2026, RealHunt lists 884 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 884 homes is €172,833 (€881 per m², from the 884 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 394 |
-| Median asking price | €114,443 |
-| Median price per m² | €737 (394 homes with a known size) |
-| Median size | 151 m² |
+| Homes on RealHunt | 884 |
+| Median asking price | €172,833 |
+| Median price per m² | €881 (884 homes with a known size) |
+| Median size | 190 m² |
 | Cheapest and most expensive | €30,090 · €1,007,610 |
-| Median RealHunt score (70 to 98) | 85 |
+| Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China. |
 | Yearly property tax | Property tax is set locally and in 2024 averaged about 1.22% of value across the largest city in each state, from 0.30% in Honolulu to 3.02% in Detroit. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 394 homes, best score first
+## The 884 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -474,6 +474,14 @@ This move-in-ready home sits on a quiet cul-de-sac with 2 bedrooms and 1 bathroo
 
 https://realhunt.co/deal/us-evansville-quiet-cul-de-sac-house-145k
 
+### Well-kept 1912 bungalow with an enclosed porch, a fenced yard and a garage in Minot
+
+€169,002 · Minot, North Dakota · 227 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-22
+
+A well-maintained bungalow from 1912 at 427 1st Street NE in Minot, North Dakota. Three bedrooms, one bath, an enclosed front porch for morning coffee, a living room and dining room with wood-look floors, a fenced yard for outdoor entertaining, a one-car garage with room beside it for a camper and an unfinished basement ready to become living or hobby space. Property tax about US$2,191 a year. Asking US$180,900 (about €169,002), about €745/m².
+
+https://realhunt.co/deal/us-minot-house-169k-l7oq
+
 ### Updated 1886 house with a fenced garden and an oversized garage in La Crosse, Wisconsin
 
 €195,800 · La Crosse, Wisconsin · 142 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-20
@@ -530,6 +538,14 @@ A 1,709 sq ft (about 159 m²) updated house in Freeport, Illinois, with 3 bedroo
 
 https://realhunt.co/deal/us-freeport-house-69k-weik
 
+### Well-kept three-bedroom house with a 2024 roof and a three-car carport on a corner lot in Crowley
+
+€70,067 · Crowley, Louisiana · 164 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-22
+
+A well-maintained, move-in ready house from 1951 at 624 S Avenue F in Crowley, Louisiana, on a spacious corner lot of about 0.24 acres. Three bedrooms, one and a half baths, a three-car carport for covered parking or gatherings, a new roof in 2024 and a new water heater in 2025. Very cheap because Crowley is a small rice-milling town in Acadiana where houses sell for little. Asking US$75,000 (about €70,067), about €427/m².
+
+https://realhunt.co/deal/us-crowley-house-70k-pf94
+
 ### 6-bedroom 1924 Victorian house with high ceilings in Salina
 
 €73,475 · Salina, Kansas · 245 m² · 6 bedrooms · RealHunt score 89 · added 2026-12-14
@@ -578,6 +594,22 @@ A move-in-ready house built in 1920 in Hibbing, Minnesota, with about 1,656 sq f
 
 https://realhunt.co/deal/us-hibbing-house-87k-plm6
 
+### Open-plan house with a 2025 roof, a claw-foot tub, a storm shelter and a heated garage in Arkansas City
+
+€88,752 · Arkansas City, Kansas · 173 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-22
+
+A house from 1930 at 1112 N 4th Street in Arkansas City, Kansas, with a very open floor plan. A large living room, a dining area with a built-in banquette, three bedrooms with original hardwood floors, a refreshed bathroom with a claw-foot tub, a separate laundry, a mud room with access to an indoor storm shelter, a new roof in 2025, a deck, a fenced back yard, a heated and cooled single garage and a large carport. Property tax about US$2,214 a year. Asking US$95,000 (about €88,752), about €513/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-89k-xvlh
+
+### Five-bedroom 1928 bungalow with a covered front porch, a basement and a garage in Newton
+
+€88,752 · Newton, Kansas · 167 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-22
+
+A bungalow from 1928 at 107 SW 3rd Street in Newton, Kansas, with room for a big household. A covered front porch, a living and dining room, a kitchen, three bedrooms and a bath on the main floor, two more bedrooms upstairs, an unfinished basement, a fenced side yard and a detached one-car garage. Property tax about US$2,377 a year. Asking US$95,000 (about €88,752), about €531/m².
+
+https://realhunt.co/deal/us-newton-house-89k-1jif
+
 ### Remodelled 1820 house with a new metal roof and new siding on a large lot in Malone
 
 €92,395 · Malone, New York · 284 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-20
@@ -610,6 +642,14 @@ The home has been updated and sits in a quiet neighborhood. It offers 3 bedrooms
 
 https://realhunt.co/deal/us-oelwein-updated-split-level-house-138k
 
+### Freshly updated four-bedroom house with a metal roof, a new furnace and a white kitchen near downtown Cheboygan
+
+€163,490 · Cheboygan, Michigan · 226 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-22
+
+A freshly updated house at 135 S D Street on a corner lot within walking distance of downtown Cheboygan, Michigan, close to shops, restaurants and parks. Four bedrooms, two baths, a brand-new furnace, fresh paint, new flooring and carpet, a white kitchen with new stainless appliances, a durable metal roof, a covered front porch, a partial utility basement, a generous back yard and a detached 1.5-car garage. Asking US$175,000 (about €163,490), about €723/m².
+
+https://realhunt.co/deal/us-cheboygan-house-163k-weba
+
 ### Fully restored 1940s cottage with a deep front porch on a corner lot in Hot Springs
 
 €182,100 · Hot Springs, Arkansas · 117 m² · 2 bedrooms · RealHunt score 89 · added 2026-11-20
@@ -617,6 +657,22 @@ https://realhunt.co/deal/us-oelwein-updated-split-level-house-138k
 Asking US$199,900 (about €182,100). A 1940 house on a corner lot under tall oak trees, fully restored with all new plumbing and wiring. It keeps its hardwood floors and deep covered front porch, and the living room, dining room and kitchen flow into one another. The kitchen is new, with white cabinets, granite worktops, open shelving and stainless steel appliances. The main bedroom has its own bathroom with a tiled walk-in shower, and there is a second bedroom and a guest bathroom. The back garden is fully fenced and there is a one-car carport. Washer, dryer and fridge are included. Property tax US$820 a year, no HOA.
 
 https://realhunt.co/deal/us-hot-springs-ar-restored-1940s-cottage-porch-200k
+
+### Victorian house renovated to the studs with a carved fireplace, wood floors and a fenced lot in central Cheboygan
+
+€182,175 · Cheboygan, Michigan · 277 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-22
+
+A charming Victorian house from 1900 at 509 N Ball Street in the heart of Cheboygan, Michigan, renovated down to the studs around 2009 while keeping its character. Four bedrooms, one and a half baths, wood floors, a carved wood fireplace surround, a wood staircase, a kitchen with wood cabinets and stainless appliances, generous living space and a fenced city lot close to downtown, schools and the Cheboygan River. Asking US$195,000 (about €182,175), about €658/m².
+
+https://realhunt.co/deal/us-cheboygan-house-182k-gbwd
+
+### 1917 house updated top to bottom with refinished hardwood floors, a brick fireplace and a fenced yard in St. Joseph
+
+€191,517 · St. Joseph, Missouri · 254 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-22
+
+A house from 1917 at 3101 Saint Joseph Avenue in St. Joseph, Missouri, updated from top to bottom, on a 0.38 acre lot. Four bedrooms, two baths, original hardwood floors completely refinished, a living room with a brick fireplace, large windows, a beautiful kitchen and baths with modern lighting, fresh paint, main-floor laundry, a fenced back yard with a patio and a detached one-car garage. Asking US$205,000 (about €191,517), about €754/m².
+
+https://realhunt.co/deal/us-st-joseph-house-192k-cuox
 
 ### Three-bedroom house with a big fenced yard near the Mississippi in Red Wing
 
@@ -681,6 +737,14 @@ https://realhunt.co/deal/us-north-fort-myers-remodeled-house-lake-views-69k
 A two-storey house from 1935 at 514 S 4th Street in Hoopeston, Illinois, across the street from Maple Grade School. Four bedrooms, two bathrooms, a full basement, a front porch, a back deck and a detached two-car garage. Property tax about US$3,721 a year. Asking US$71,500 (about €66,797), about €355/m².
 
 https://realhunt.co/deal/us-hoopeston-house-67k-x6jw
+
+### Freshly updated 1920 house with a bonus room upstairs, a garage and a corner lot in Centralia
+
+€72,870 · Centralia, Illinois · 141 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A one-and-a-half storey house from 1920 at 540 W 3rd Street in Centralia, Illinois, on a spacious corner lot. Two bedrooms, a full bath and an upstairs room for a third bedroom, an office or a bonus room; new paint, new carpet in the bedrooms, a kitchen with the stove, fridge and dishwasher, the washer and dryer, a covered front porch, a basement and a one-car garage. Property tax about US$1,194 a year. Asking US$78,000 (about €72,870), about €517/m².
+
+https://realhunt.co/deal/us-centralia-house-73k-oagh
 
 ### 3-bedroom house with a renovated kitchen in Altoona
 
@@ -770,6 +834,14 @@ A house from 1890 at 33 Franklin Street in Malone, New York, with hardwood floor
 
 https://realhunt.co/deal/us-malone-house-92k-zfqh
 
+### Updated house with two living areas, a big kitchen, new heating and air and a three-car carport in Leesville
+
+€92,489 · Leesville, Louisiana · 171 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A house from 1972 at 3 Katherine Loop in Leesville, Louisiana, near Fort Polk, with about 1,850 sq ft. A large kitchen, two separate living areas, a spacious extra room off the kitchen for pets or a workshop, three bedrooms and two baths; new floors in the kitchen and living area, a new heating and cooling system, a three-car carport and a fenced back yard. Asking US$99,000 (about €92,489), about €541/m².
+
+https://realhunt.co/deal/us-leesville-house-92k-rykr
+
 ### House with a sunporch over the Salmon River and a bedroom on the main floor in Malone
 
 €93,422 · Malone, New York · 228 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-20
@@ -785,6 +857,22 @@ https://realhunt.co/deal/us-malone-house-93k-ddab
 A 1955 house of about 2,010 sq ft (187 m²) at 2845 Blake Street in Corpus Christi, Texas, on a 0.23 acre lot. A large living room with custom ceiling trim and hardwood floors throughout, a main bedroom on the ground floor with a large closet and its own bathroom, and upstairs a separate living room, kitchen and bedroom. A drive-through one-car garage to the back yard plus a further two-car garage. Five bedrooms and three bathrooms in all; ready for new finishes. Asking US$100,000 (about €93,423), about €500/m².
 
 https://realhunt.co/deal/us-corpus-christi-house-93k-yhvt
+
+### Spacious four-bedroom house with built-in bookcases, a covered porch and a garage on a dead-end street in Roxbury, Johnstown
+
+€101,831 · Johnstown, Pennsylvania · 181 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A spacious house at 193 Worth Street in the Roxbury section of Johnstown, Pennsylvania, tucked away on a dead-end street a few minutes from the hospital and the shops. Four bedrooms, two full baths, plenty of character with hardwood features, built-in bookcases in the living room and a split staircase, a covered front porch, a good back yard and a garage. Property tax about US$2,084 a year. Asking US$109,000 (about €101,831), about €563/m².
+
+https://realhunt.co/deal/us-johnstown-house-102k-ib40
+
+### Roomy four-bedroom house with two living rooms, a new roof and a workshop in Arkansas City
+
+€112,108 · Arkansas City, Kansas · 213 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A spacious house from 1910 at 404 N 2nd Street in Arkansas City, Kansas. Four generously sized bedrooms upstairs, two baths, two living rooms, a formal dining room and a bonus room for an office or hobbies on the main level; new roof decking, Class 3 shingles, gutters, an updated electrical panel and new central heating and air being installed upstairs; a fenced yard with mature trees and a detached workshop with a concrete floor. Property tax about US$2,141 a year. Asking US$120,000 (about €112,108), about €526/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-112k-hczc
 
 ### Beautifully remodelled brick house with a deep covered porch on Bath Avenue in Ashland, Kentucky
 
@@ -810,6 +898,30 @@ A house of about 2,845 sq ft (264 m²) built in 1913 a short walk from Millikin 
 
 https://realhunt.co/deal/us-decatur-house-131k-dg4f
 
+### 1915 house with a grand staircase, leaded glass, a huge main suite and a fenced corner lot in Thief River Falls
+
+€168,068 · Thief River Falls, Minnesota · 238 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A spacious house from 1915 at 322 2nd Street W on a corner lot in a very convenient part of Thief River Falls, Minnesota. Four bedrooms upstairs including a huge main suite, two full and two half baths, a wood staircase with a chandelier, wood-framed doorways, a leaded glass window, generous living spaces for entertaining, a vinyl-fenced back yard, an attached garage and a front storage garage converted into a hangout room. Property tax about US$3,734 a year. Asking US$179,900 (about €168,068), about €706/m².
+
+https://realhunt.co/deal/us-thief-river-falls-house-168k-6urn
+
+### Updated five-bedroom house with a brand-new kitchen, a big bright living room and a double garage with workshop in Marion
+
+€168,068 · Marion, Illinois · 206 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A spacious house from 1920 at 1008 S Madison Street in Marion, Illinois, on 0.37 acres. Five bedrooms, two updated baths, new floors throughout, a brand-new white kitchen, a beautiful laundry room, an oversized living room with large windows, a dining room, a wooden staircase, a welcoming front porch, a back patio over a quiet yard, a long driveway and an attached two-car garage with new doors and extra workshop space. Property tax about US$1,866 a year. Asking US$179,900 (about €168,068), about €816/m².
+
+https://realhunt.co/deal/us-marion-house-168k-ijhq
+
+### 1912 house with a bright sunroom, an open living and dining room, a deck and a fenced yard on a quiet street in Minot
+
+€186,846 · Minot, North Dakota · 220 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A unique house from 1912 at 209 8th Avenue SE perched above the sidewalk on a quiet street in Minot, North Dakota. Three bedrooms upstairs, two baths including an updated full bath, a spacious sunroom with large windows, a bright living room open to the dining area, a galley kitchen with a sliding door to the back deck, a lower level with a family room area, a three-quarter bath, laundry and a workshop, direct garage access and a fully fenced back yard with a patio above the garage, perennials and mature trees. Property tax about US$2,436 a year. Asking US$200,000 (about €186,846), about €849/m².
+
+https://realhunt.co/deal/us-minot-house-187k-5ccq
+
 ### Updated four-bedroom house with a new kitchen in La Crosse, Wisconsin
 
 €214,100 · La Crosse, Wisconsin · 127 m² · 4 bedrooms · RealHunt score 88 · added 2026-11-20
@@ -817,6 +929,14 @@ https://realhunt.co/deal/us-decatur-house-131k-dg4f
 Asking US$235,000 (about €214,100) for a house of about 127 m² in La Crosse, a university city on the Mississippi River in western Wisconsin. Built in 1889, it has been updated from top to bottom: a new kitchen with white shaker units, subway tiles and a gas range, stylish new bathrooms including a marble-look shower, light wood-look floors and an open living and dining area. The advert lists four bedrooms. There is a front porch, a fenced side lawn and room behind for a patio or a future garage. Yearly property tax US$2,903, no HOA fee.
 
 https://realhunt.co/deal/us-la-crosse-wi-updated-four-bed-house-235k
+
+### Spacious updated house on four levels with hardwood floors, central air and a hot tub on the West Side of Binghamton
+
+€214,780 · Binghamton, New York · 321 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A spacious, updated house from 1920 at 31 Lathrop Avenue on the West Side of Binghamton, New York, with four levels of living space. Four large bedrooms, two and a half baths, a large living room with a fireplace and a dining room with hardwood floors, a kitchen with plenty of cabinets and a new dishwasher and microwave, a newly updated bathroom, a finished attic, a finished basement with a new half bath, new central air, a new front porch, new windows, furnace, tankless water heater, roof and gutters, and a fenced back yard with a hot tub. Property tax about US$4,334 a year. Asking US$229,900 (about €214,780), about €669/m².
+
+https://realhunt.co/deal/us-binghamton-house-215k-qpcb
 
 ### Renovated four-bedroom house with new roof, kitchen and baths in Sandusky, Lake Erie
 
@@ -1018,6 +1138,14 @@ A 1975 single-storey house of about 2,262 sq ft (210 m²) at 1805 W 17th Street 
 
 https://realhunt.co/deal/us-north-platte-house-112k-3qqt
 
+### Fully remodelled two-storey house with four bedrooms, a metal roof and a covered porch in Blytheville
+
+€113,042 · Blytheville, Arkansas · 224 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A fully remodelled, move-in ready two-storey house from 1940 at 406 N Franklin in Blytheville, Arkansas, with 2,412 sq ft. Four bedrooms upstairs, three baths in all (one on the main floor), an updated kitchen with all new appliances, a large laundry with lots of storage (washer and dryer stay), new tilt-in windows, vinyl siding and a metal roof, a large covered porch, a chain-link fence all round and a detached two-car covered parking with a storage room. Asking US$121,000 (about €113,042), about €505/m².
+
+https://realhunt.co/deal/us-blytheville-house-113k-dsed
+
 ### Brick 1920 house with hardwood floors, two fireplaces and a fenced yard in Paris, Illinois
 
 €116,676 · Paris, Illinois · 201 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
@@ -1041,6 +1169,38 @@ https://realhunt.co/deal/us-wellsville-house-131k-733g
 A nicely remodelled house from 1940 on one acre at 527 W Park Street in Covington, Virginia, in the Allegheny Highlands, with residential and mountain views. A new roof, an updated kitchen and bathroom, a fireplace, easy level access, lots of storage and a fenced back yard with a shed. Property tax about US$634 a year. Asking US$139,900 (about €130,699), about €703/m².
 
 https://realhunt.co/deal/us-covington-house-131k-mjqj
+
+### Move-in ready three-bedroom house with a basement workshop and a fenced yard on 0.63 acres near Malone
+
+€132,661 · Malone, New York · 208 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A move-in ready house from 1960 at 5273 State Route 37 near Malone, New York, on a spacious 0.63 acre lot with a fenced back yard. Three bedrooms, a bathroom, a large living room, a renovated kitchen with all the major appliances and a basement workshop for hobbies or storage. Property tax about US$2,377 a year. Asking US$142,000 (about €132,661), about €638/m².
+
+https://realhunt.co/deal/us-malone-house-133k-ubmo
+
+### Updated move-in ready house with two living areas and a guest wing for family in Lake Charles
+
+€137,799 · Lake Charles, Louisiana · 192 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A beautifully updated, move-in ready house from 1965 at 719 Adams Street in Lake Charles, Louisiana, with 2,065 sq ft and many renovations in the last few years. Three bedrooms, two baths, two generous living areas, wood-look floors, crown moulding, an expansive kitchen with lots of cabinets and a tiled backsplash, a dining room, an oversized main suite with a walk-in closet and its own bath, a layout that suits a guest or family suite, a very large laundry room, a covered front porch and off-street parking; in flood zone X. Asking US$147,500 (about €137,799), about €718/m².
+
+https://realhunt.co/deal/us-lake-charles-house-138k-c2yi
+
+### Well-kept two-storey house with a den, a covered porch and a flat yard in south-east Roanoke
+
+€149,010 · Roanoke, Virginia · 245 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A well-maintained two-storey house from 1905 at 652 Highland Avenue in south-east Roanoke, Virginia. A good-sized living room, a den, a kitchen and a dining room downstairs; three good-sized bedrooms upstairs with room for a fourth and a full bath; a covered front porch and a flat yard. Property tax about US$1,715 a year. Asking US$159,500 (about €149,010), about €608/m².
+
+https://realhunt.co/deal/us-roanoke-house-149k-rhea
+
+### Updated country ranch with a big new kitchen under a wood ceiling on 1.38 wooded acres near Olean
+
+€154,615 · Olean, New York · 186 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A beautifully updated ranch house from 1947 at 3110 Route 16 N near Olean, New York, on 1.38 scenic acres with wooded views. Three bedrooms, a brand-new bathroom, new floors throughout, a fully renovated kitchen with grey cabinets, stainless appliances and a wood-plank ceiling, a revamped entrance, a back deck, a partly fenced yard for pets and an attached garage. Property tax about US$4,520 a year. Asking US$165,500 (about €154,615), about €831/m².
+
+https://realhunt.co/deal/us-olean-house-155k-hpgv
 
 ### Riverfront house on French Island with views of the Penobscot
 
@@ -1066,6 +1226,30 @@ Forestport Adirondack foothills retreat on 10.8 acres: a 1918 farmhouse of 1,577
 
 https://realhunt.co/deal/us-adirondacks-farmhouse-10-acres-179k
 
+### Remodelled move-in ready ranch with quartz worktops, a fireplace and a finished basement in north Decatur
+
+€168,068 · Decatur, Illinois · 234 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A beautifully remodelled, move-in ready ranch house from 1980 at 601 E Stella Drive on a quiet north-end street in Decatur, Illinois. Three bedrooms, three completely remodelled baths, fresh paint, new floors and lighting, a living room with a fireplace, a kitchen with quartz worktops and brand-new appliances, a finished basement for entertaining or a bar with plenty of storage, a newly painted exterior and a large two-car garage. Property tax about US$4,168 a year. Asking US$179,900 (about €168,068), about €718/m².
+
+https://realhunt.co/deal/us-decatur-house-168k-7mxk
+
+### Midcentury brick house with hardwood floors, a sunroom, a basement, a spa-style suite and pecan trees in central Lubbock
+
+€172,833 · Lubbock, Texas · 210 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A spacious midcentury brick house from 1957 at 2806 58th Street in central Lubbock, Texas. Three bedrooms, two baths, a flexible layout with hardwood floors and plenty of natural light, a sunroom, a basement for work or recreation, a standout main suite with a jetted tub, a separate shower, a double vanity and two walk-in closets, a spacious patio, raised beds, productive mature pecan trees, a large back yard and a garage. Property tax about US$3,671 a year. Asking US$185,000 (about €172,833), about €823/m².
+
+https://realhunt.co/deal/us-lubbock-house-173k-zu2z
+
+### Brick ranch with original hardwood floors, built-ins, a big family room and a covered patio on an acre in Smoking Oaks, Shawnee
+
+€177,410 · Shawnee, Oklahoma · 238 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A spacious brick ranch house from 1970 at 4103 N Aydelotte Avenue on about an acre in the Smoking Oaks area of Shawnee, Oklahoma. Three bedrooms, two full baths, over 2,500 sq ft, a living room with built-in shelves and cabinets, a large family room for holiday gatherings, original hardwood floors in the living room, bedrooms and hall, an office with its own entrance, new carpet in the family room and office, a brick courtyard entry, a covered back patio and a two-car garage; the seller is repairing the hall shower plumbing before closing. Asking US$189,900 (about €177,410), about €745/m².
+
+https://realhunt.co/deal/us-shawnee-house-177k-cbag
+
 ### 2-bedroom country house with 6 acres in Marietta, Prentiss
 
 €182,434 · Marietta, Prentiss · 156 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-10
@@ -1073,6 +1257,78 @@ https://realhunt.co/deal/us-adirondacks-farmhouse-10-acres-179k
 The home has 2 bedrooms and 2 spacious living areas. It sits on 6 acres in a quiet country setting. Recent updates include new vinyl flooring, fresh paint, new kitchen cabinetry and countertops, new windows, and new electrical. It also has an attached single garage, 2 car covers, 3 storage buildings, and a storm shelter. Asking €182,434, about €1,169/m².
 
 https://realhunt.co/deal/us-marietta-country-house-six-acres-182k
+
+### 1905 house with a wraparound porch, oak woodwork, a library and a 2026 roof on historic 9th Avenue in Winfield
+
+€195,254 · Winfield, Kansas · 360 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A house from 1905 at 1002 E 9th Avenue on historic 9th Avenue in Winfield, Kansas, shaded by mature trees. Four bedrooms, two baths, about 3,870 sq ft, a wraparound porch, a main-floor family room that could be a main bedroom, well-kept oak woodwork, built-in dining room hutches, a library or den with floor-to-ceiling bookshelves, a kitchen with a large walk-in pantry, a new roof in September 2026, gutter covers and a freshly painted detached garage. Property tax about US$3,966 a year. Asking US$209,000 (about €195,254), about €542/m².
+
+https://realhunt.co/deal/us-winfield-house-195k-p9nu
+
+### Spacious ranch with a finished basement, a wood-beamed screened patio and a big yard in Hays
+
+€196,188 · Hays, Kansas · 262 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A spacious ranch house from 1971 at 2215 Virginia Drive in Hays, Kansas, on 0.42 acres. Four bedrooms, three baths, about 2,800 sq ft including a finished basement, bright living rooms, a two-car garage, a screened covered patio with a wood-beamed ceiling for grilling and gatherings and a large back yard with room for a future shop. Property tax about US$3,111 a year. Asking US$210,000 (about €196,188), about €749/m².
+
+https://realhunt.co/deal/us-hays-house-196k-emcp
+
+### Updated 1900 two-storey house with a metal roof, new windows, a white kitchen and porches under old oaks near downtown Madison
+
+€200,859 · Madison, Florida · 250 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A historic two-storey house from 1900 at 485 SW Jordan Street on 0.41 acres with mature shade trees, six blocks from the heart of downtown Madison, Florida. Four bedrooms, three and a half baths, 2,688 sq ft, updated electrics, new plumbing, a metal roof, new windows, interior doors and blinds, a white kitchen with stainless appliances, a downstairs bedroom suite, a bonus room, a covered front porch, a screened side porch and central heat and air. Property tax about US$416 a year. Asking US$215,000 (about €200,859), about €803/m².
+
+https://realhunt.co/deal/us-madison-house-201k-9zlj
+
+### Five-bedroom 1968 house with a beamed den, two fireplaces and a covered porch among the trees in Decatur
+
+€204,129 · Decatur, Illinois · 287 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A large house from 1968 at 2343 Hawthorne Drive in Decatur, Illinois, on almost half an acre among mature trees. Five bedrooms, three baths, about 3,100 sq ft, a covered front porch, a living room with a fireplace and big windows, a den with a beamed ceiling, wood panelling and a stone fireplace, parquet floors, a kitchen with wood cabinets and double ovens, sliding doors to the yard and an attached garage. Property tax about US$5,058 a year. Asking US$218,500 (about €204,129), about €711/m².
+
+https://realhunt.co/deal/us-decatur-house-204k-arpy
+
+### House with a brand-new roof, a brick fireplace library and a bonus room on a wooded acre in Pineville
+
+€204,596 · Pineville, Louisiana · 241 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A house from 1989 at 956 Stones Way Drive in Pineville, Louisiana, on a full acre under mature trees. Four bedrooms, two and a half baths, a brand-new roof, fresh paint, spacious living areas, a roomy kitchen with wood cabinets, a breakfast nook, a room with a brick fireplace and built-in bookshelves, a bonus room, a patio and a garage; the listing mentions a possible seller contribution to a rate buy-down or closing costs. Asking US$219,000 (about €204,596), about €849/m².
+
+https://realhunt.co/deal/us-pineville-house-205k-tnxh
+
+### Completely renovated house with a new roof, wiring and HVAC in the Garden District of Alexandria
+
+€210,202 · Alexandria, Louisiana · 279 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A completely renovated house from 1957 at 1840 Vance Avenue in the sought-after Garden District of Alexandria, Louisiana. Three bedrooms, two baths, spacious rooms, a brand-new roof, updated wiring, new HVAC, new LVP floors, a white kitchen with stainless appliances and a covered front porch; move-in ready, and the listing mentions a 3,000 dollar seller contribution to closing costs. Asking US$225,000 (about €210,202), about €753/m².
+
+https://realhunt.co/deal/us-alexandria-house-210k-rfg2
+
+### Character house with an updated island kitchen, hardwood floors and a fenced yard near the bike path in Alpena
+
+€210,202 · Alpena, Michigan · 261 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A house at 815 W Washington Avenue in Alpena, Michigan, close to the Alpena bike path, the beaches and downtown. Three bedrooms, two baths, character with modern touches, an updated kitchen with a granite island and stainless appliances, beautiful hardwood floors, a formal dining area, a large family room, a covered front porch, a fenced back yard and a large detached storage shed. Asking US$225,000 (about €210,202), about €805/m².
+
+https://realhunt.co/deal/us-alpena-house-210k-itsx
+
+### Characterful country house with stone floors, a screened porch, a loft deck and its own pond on 23 acres near Norwich
+
+€210,202 · Norwich, New York · 350 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A house from 1956 at 6891 County Road 32 near Norwich, New York, in the Sherburne school district, on 23 acres with its own pond and wooded hills. Four bedrooms, a full bath, mostly single-level living, beautiful stone floors, a stone accent wall and exposed brick, three bedrooms with wood floors (two with built-in cabinets), a spacious living room, a wood-beamed kitchen, a screened porch, a second-floor loft with sliding doors to an upper deck and an attached two-car garage with workshop space. Property tax about US$6,268 a year. Asking US$225,000 (about €210,202), about €601/m².
+
+https://realhunt.co/deal/us-norwich-house-210k-sgxe
+
+### Move-in ready five-bedroom Cape Cod with a metal roof, hardwood floors and an enclosed porch in DuBois
+
+€214,780 · DuBois, Pennsylvania · 220 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A move-in ready Cape Cod house from 1949 at 710 Division Street in DuBois, Pennsylvania, on 0.29 acres. Five bedrooms, two baths, large rooms, beautiful hardwood floors, a first-floor main bedroom, central air, a black metal roof, a brick chimney, an enclosed porch overlooking a large, partly fenced yard and a garage under the house. Property tax about US$2,044 a year. Asking US$229,900 (about €214,780), about €976/m².
+
+https://realhunt.co/deal/us-dubois-house-215k-0xrh
 
 ### Well-kept three-bedroom colonial with a metal roof in Geneva, Finger Lakes
 
@@ -1082,6 +1338,14 @@ Asking US$239,900 (about €218,100) for a move-in ready colonial of about 128 m
 
 https://realhunt.co/deal/us-geneva-ny-finger-lakes-colonial-240k
 
+### Beautifully renovated four-bedroom house with hardwood floors, a custom kitchen and all-new systems in Leavenworth
+
+€219,544 · Leavenworth, Kansas · 280 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A beautifully renovated house from 1920 at 421 Osage Street in Leavenworth, Kansas. Four bedrooms, two baths, about 3,000 sq ft, hardwood floors, a custom kitchen with grey cabinets, an island and stainless appliances, modern finishes, a new roof, HVAC, plumbing, wiring, windows and siding, a covered front porch, a fenced yard and a carport at the back; move-in ready. Asking US$235,000 (about €219,544), about €784/m².
+
+https://realhunt.co/deal/us-leavenworth-house-220k-v4gb
+
 ### Top-floor two-bed condo in a gated resort-style community in Doral
 
 €223,100 · Las Vistas at Doral, Doral, Miami-Dade County, Florida · 111 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-07
@@ -1089,6 +1353,30 @@ https://realhunt.co/deal/us-geneva-ny-finger-lakes-colonial-240k
 An updated 2-bed, 2-bath top-floor condo of 1,197 sq ft in the gated Las Vistas community, with a private balcony, an in-unit washer and dryer and plenty of light. Palm-lined gardens, a large pool and a gym; close to CityPlace Doral, parks, schools and the Palmetto Expressway, about 20 minutes from Miami Airport and Brickell. Asking US$249,000.
 
 https://realhunt.co/deal/us-doral-8215-502-249k
+
+### Custom brick lake house with a two-storey gallery room, chandeliers and lake access in Decatur
+
+€223,281 · Decatur, Illinois · 481 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A custom-built brick house from 1967 at 3045 Lake Bluff Drive in Decatur, Illinois, owned by its original owners for over 50 years, with lake views, lake access and room to build a dock. A two-storey gallery room at the back with lake views, chandeliers, a split staircase, upper catwalks and custom mirrors, three bedrooms, two baths, a kitchen, dining room and living room upstairs, and downstairs a full bath, a bedroom with an attached office and lots of storage and flex space. It is ready for new ideas. Property tax about US$12,466 a year. Asking US$239,000 (about €223,281), about €464/m².
+
+https://realhunt.co/deal/us-decatur-house-223k-qyvx
+
+### Two-storey stone house with herringbone hardwood floors, a covered stone porch, a walk-out lower level and a deck near the Harrison square
+
+€223,281 · Harrison, Arkansas · 310 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A two-storey stone house full of old-world character at 613 W South Avenue on a 0.23 acre lot minutes from the historic Harrison square in Harrison, Arkansas. Five bedrooms, three full baths, 2,661 sq ft plus a finished 673 sq ft walk-out lower level, a living room with herringbone hardwood floors and crown moulding, a dining area flowing into a bright white kitchen with gas cooking, hardwood floors in the main-level bedrooms, a large upstairs loft and bonus space with a full bath ready for finishing touches, a covered stone front porch, a rear deck and a detached outbuilding. Property tax about US$1,240 a year. Asking US$239,000 (about €223,281), about €720/m².
+
+https://realhunt.co/deal/us-harrison-house-223k-myl0
+
+### Large brick ranch with a big enclosed den, a stone fireplace and a fenced yard on two thirds of an acre in Sulphur
+
+€224,122 · Sulphur, Louisiana · 275 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A large, well-maintained brick ranch house from 1965 at 3030 Weil Drive in a quiet, established neighbourhood of Sulphur, Louisiana, near schools, shops, restaurants and I-10, on 0.65 acres in flood zone X. Three bedrooms, three baths, formal living and dining areas, a white kitchen with a double wall oven, a spacious enclosed den with a brick wall, a wood-panelled room with a stone fireplace, lots of natural light and a fully fenced back yard. Asking US$239,900 (about €224,122), about €815/m².
+
+https://realhunt.co/deal/us-sulphur-house-224k-blht
 
 ### 1927 brick house with a three-season room and pergola garden in Manitowoc, Wisconsin
 
@@ -1114,6 +1402,30 @@ A main house with recent upgrades (2021 roof, 2020 HVAC, granite countertops, st
 
 https://realhunt.co/deal/us-tampa-4811-265k
 
+### Fully renovated house on four finished levels with a new roof, a new porch and a garage with a studio near BCC in Binghamton
+
+€242,900 · Binghamton, New York · 331 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A fully renovated house from 1923 at 41 Dennison Avenue in Binghamton, New York, a few minutes from Broome Community College, schools, parks and the highways. Four or five bedrooms, three and a half baths, four finished levels, a new roof, a new covered porch, new windows, new wiring, a bright open dining area, a new kitchen with grey cabinets and new stainless appliances, four bedrooms and a new bath on the second floor, a third-floor main suite with its own new bath, a lower-level family room with a third new full bath and a two-car garage with finished space above for an office, studio or guests. Property tax about US$3,821 a year. Asking US$260,000 (about €242,900), about €734/m².
+
+https://realhunt.co/deal/us-binghamton-house-243k-5a4u
+
+### Updated five-bedroom house with a new kitchen, a lake-view deck and a detached garage near the boat ramp in Decatur
+
+€256,913 · Decatur, Illinois · 295 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-22
+
+An updated house from 1970 at 2355 Hawthorne Drive in Decatur, Illinois, on 0.6 acres among mature trees with lake views. Five bedrooms, two and a half baths, fresh floors and paint throughout, an updated kitchen with new cabinets, worktops and appliances, a private main suite, a large deck with lake views, an attached and a detached garage and a boat ramp nearby. Property tax about US$3,453 a year. Asking US$275,000 (about €256,913), about €871/m².
+
+https://realhunt.co/deal/us-decatur-house-257k-giih
+
+### Updated 1913 West End house with a huge front porch, two back porches, refinished hardwood and a new kitchen in Roanoke
+
+€256,913 · Roanoke, Virginia · 345 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A thoughtfully updated, spacious house from 1913 at 1510 Chapman Avenue in the West End of Roanoke, Virginia, a short distance from downtown and Grandin Village, keeping its historic charm. Three bedrooms, three baths, a large formal dining room open to a fully renovated kitchen, refinished hardwood floors, a fireplace, a main suite with a walk-in closet, a huge front porch, back porches on both levels, main-floor laundry and a fenced yard. Property tax about US$4,427 a year. Asking US$275,000 (about €256,913), about €745/m².
+
+https://realhunt.co/deal/us-roanoke-house-257k-g4sg
+
 ### Corner three-bed condo with three balconies in Downtown Hollywood
 
 €259,800 · Hollywood Station, Downtown Hollywood, Broward County, Florida · 141 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-07
@@ -1122,6 +1434,14 @@ A corner 3-bed, 2-bath condo of 1,522 sq ft in a 2007 building, with three balco
 
 https://realhunt.co/deal/us-hollywood-140-501-290k
 
+### Updated six-bedroom house with a marble staircase, two main suites and an island kitchen on a dead-end street south of Lake Charles
+
+€268,124 · Lake Charles, Louisiana · 326 m² · 6 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A beautifully updated house at 6356 Eldridge Road just south of Lake Charles, Louisiana, on 0.6 acres at the end of a quiet dead-end street with a country feel. Six bedrooms, four baths, about 3,500 sq ft, bamboo floors, a grand marble staircase, an open-concept layout with a tray ceiling, a kitchen with granite worktops, under-cabinet lighting, a gas cooktop and a large island with bar seating, two main suites on the main level, an upstairs loft, a covered front porch and a covered back patio. Asking US$287,000 (about €268,124), about €822/m².
+
+https://realhunt.co/deal/us-lake-charles-house-268k-wrhw
+
 ### Mid-century ranch with open floor plan and mature oaks in Herchel Heights, Tampa
 
 €279,600 · Herchel Heights Rev, Tampa, Florida · 177 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-08
@@ -1129,6 +1449,14 @@ https://realhunt.co/deal/us-hollywood-140-501-290k
 Charming 1958 ranch home with recently renovated interior featuring soaring ceilings, exposed wood ceiling details, and wood-look tile flooring. Open floor plan with seamless indoor-outdoor flow to a fully fenced backyard with patio. Close to parks, the Hillsborough River, and major highways for easy Tampa commuting.
 
 https://realhunt.co/deal/us-tampa-8009-312k
+
+### Updated West End house with two main suites, a curved staircase and an in-ground gunite pool in Beaumont
+
+€308,203 · Beaumont, Texas · 326 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A beautifully updated house at 3440 Evalon in the West End of Beaumont, Texas, with easy access to I-10, on a 0.32 acre lot. Four bedrooms, three and a half baths, two main suites (one downstairs, one upstairs), a white brick entrance, hardwood floors, a staircase with a dark rail, a living room and a den both overlooking the back yard and in-ground gunite pool, large windows, plumbing updated in recent years, a 4-ton HVAC system about three years old, an architectural roof from December 2020 and a carport. Asking US$329,900 (about €308,203), about €945/m².
+
+https://realhunt.co/deal/us-beaumont-house-308k-xsiy
 
 ### Five-bedroom house on three finished levels with a quartz island kitchen, Portage Park, Chicago
 
@@ -1338,6 +1666,14 @@ A one-and-a-half storey house from 1890 at 1254 E Washington Street in Frankfort
 
 https://realhunt.co/deal/us-frankfort-house-108k-jtwn
 
+### Charming house with a 2024 roof, a big back deck and a basement for a third bedroom in Beckley
+
+€111,173 · Beckley, West Virginia · 146 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A charming house from 1955 at 214 Dorcas Avenue in Beckley, West Virginia. Two bedrooms and a full bath on the main level, a spacious living room and kitchen, a basement that could become extra living space or a third bedroom, a large back deck, a covered front porch, a generous parking area and a new roof in 2024. Asking US$119,000 (about €111,173), about €761/m².
+
+https://realhunt.co/deal/us-beckley-house-111k-oygt
+
 ### Bright house renovated in 2026 with a new roof, a loft and four bedrooms in Elmira
 
 €111,641 · Elmira, New York · 163 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -1442,6 +1778,182 @@ Renovated with modern finishes, light-filled spaces, and private outdoor access 
 
 https://realhunt.co/deal/us-fort-lauderdale-2455-e102-150k
 
+### Fully rebuilt four-bedroom cottage with an open living room and a big back yard in Lake Charles
+
+€140,135 · Lake Charles, Louisiana · 177 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A beautifully rebuilt, fully renovated house at 1821 7th Street in Lake Charles, Louisiana. Four bedrooms, two modern bathrooms, an open living room full of light, an updated kitchen with an island and good storage, a front porch and a large back yard. Asking US$150,000 (about €140,135), about €792/m².
+
+https://realhunt.co/deal/us-lake-charles-house-140k-ykip
+
+### Recently remodelled 1918 house with built-ins, cedar closets and a big front porch in Richmond, Indiana
+
+€146,207 · Richmond, Indiana · 223 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A recently remodelled, move-in ready one-and-a-half storey house from 1918 at 412 S 15th Street in Richmond, Indiana. Two bedrooms, a full bath and laundry on the main floor, a large dining room with fine built-ins, a breakfast nook, an updated kitchen with vinyl plank floors and new appliances; upstairs a third bedroom, two walk-in cedar closets and two cedar window seats. New carpet, fresh paint, some newer windows, a large covered front porch, a mostly fenced back yard and a detached one-and-a-half car garage. Asking US$156,500 (about €146,207), about €656/m².
+
+https://realhunt.co/deal/us-richmond-house-146k-wzmj
+
+### One-storey ranch with two living areas and a big kitchen at the end of a dead-end street in Lake Charles
+
+€149,010 · Lake Charles, Louisiana · 201 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A one-storey ranch house from 1972 at 2917 Donatiel Street, at the end of a dead-end street on a large 0.41 acre lot in Lake Charles, Louisiana. Two living areas, a spacious kitchen with wood cabinets, an island and an eat-in dining area, three bedrooms, two full baths, parquet and tile floors, a single carport and a covered front porch. Asking US$159,500 (about €149,010), about €741/m².
+
+https://realhunt.co/deal/us-lake-charles-house-149k-aqzs
+
+### Spacious three-bedroom house with a sunny dinette, a flex room and a fenced yard in Lake Charles
+
+€159,753 · Lake Charles, Louisiana · 238 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A spacious house at 1813 18th Street in Lake Charles, Louisiana, close to schools, restaurants and shops. Three bedrooms, two baths, a kitchen between a sunny dinette and a formal dining room, a flex room for an office or studio, a living room, a two-car garage and a fully fenced back yard. Asking US$171,000 (about €159,753), about €671/m².
+
+https://realhunt.co/deal/us-lake-charles-house-160k-qzuv
+
+### Refreshed four-bedroom house with a front sunroom and a new white island kitchen near the base in Leavenworth
+
+€163,490 · Leavenworth, Kansas · 191 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A spacious, refreshed house from 1900 at 512 Ottawa Street in Leavenworth, Kansas, near the base and a few minutes from downtown. Four bedrooms, two baths with updated fixtures, a bright front sunroom, new lighting, updated floors, a refreshed kitchen with new white cabinets, an island and brand-new appliances, a new water heater, a main-floor main bedroom, bath and laundry, a deck and a fenced yard. Asking US$175,000 (about €163,490), about €856/m².
+
+https://realhunt.co/deal/us-leavenworth-house-163k-omvi
+
+### Brick ranch with nine rooms including a sunroom and a bonus room on a fenced third of an acre in Dothan
+
+€172,739 · Dothan, Alabama · 223 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A brick ranch house from 1964 at 708 Willow Court in Dothan, Alabama, with 2,405 sq ft on a 0.35 acre lot under mature trees. Nine rooms: four bedrooms, a dining room, a living room, a sunroom and a bonus room, plus two and a half baths, a fenced back yard with a 16 by 12 ft shed and a small patio, an extended driveway and a single carport. Asking US$184,900 (about €172,739), about €775/m².
+
+https://realhunt.co/deal/us-dothan-house-173k-yeno
+
+### Split-level house with a front porch, hardwood floors and an extra lot near Fort Benning, Columbus
+
+€172,832 · Columbus, Georgia · 226 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A split-level house from 1953 at 5642 Buena Vista Road in Columbus, Georgia, a few minutes from Fort Benning, schools, shops and downtown. Four bedrooms, two baths, hardwood floors, a decorative glass front door, a partly finished basement, a front porch, a back yard on almost half an acre, and the adjoining 0.21 acre lot at 5640 Buena Vista Road included in the sale. Property tax about US$2,232 a year. Asking US$184,999 (about €172,832), about €765/m².
+
+https://realhunt.co/deal/us-columbus-house-173k-m8tr
+
+### Well-kept bungalow with a deep front porch, mature shade trees, a basement and a double garage on South Main, Stuttgart
+
+€172,833 · Stuttgart, Arkansas · 203 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A well-maintained bungalow at 1011 S Main Street in Stuttgart, Arkansas, near local shops, restaurants and downtown. Three bedrooms, two baths, 2,187 sq ft, an inviting covered front porch with white rails and wide steps, a spacious layout with generous living areas, an unfinished basement for storage or future expansion, mature shade trees and a two-car detached garage. Property tax about US$757 a year. Asking US$185,000 (about €172,833), about €851/m².
+
+https://realhunt.co/deal/us-stuttgart-house-173k-ejba
+
+### Spacious four-bedroom house with a brand-new roof, a big white kitchen and a detached studio building in Harrison
+
+€173,767 · Harrison, Arkansas · 205 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A spacious house at 702 E Argyle Street in Harrison, Arkansas. Four bedrooms, two baths, a brand-new roof and several other updates, a large kitchen with white cabinets, dark worktops and black appliances, wood-look floors, a bright dining room and a detached building for a workshop, studio, home office or guest space. Property tax about US$174 a year. Asking US$186,000 (about €173,767), about €848/m².
+
+https://realhunt.co/deal/us-harrison-house-174k-9wwx
+
+### Updated four-bedroom tri-level by a park and bike trails with a huge garage-workshop in Decatur
+
+€177,410 · Decatur, Illinois · 209 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+An updated tri-level house from 1958 at 34 Green Oak Drive on the north-west side of Decatur, Illinois, with a park field across the street and a trailhead to miles of walking and biking trails. Four bedrooms, two and a half baths, new floors, light fixtures and paint, updated cabinets, a lower-level family room with a fireplace, a 33 by 27 ft attached garage with its own furnace and attic storage for cars, a boat and a workshop, a 2022 roof and a large shaded back yard on 0.4 acres. Property tax about US$4,801 a year. Asking US$189,900 (about €177,410), about €849/m².
+
+https://realhunt.co/deal/us-decatur-house-177k-xjzf
+
+### Large 1910 family house with three two-room suites and new wiring, plumbing and roof in Marshall
+
+€177,504 · Marshall, Texas · 262 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A large family house from 1910 at 1306 N Fulton in Marshall, Texas, on 0.41 acres. Three bedroom suites, each with two rooms and its own bathroom, a half bath in the entrance hall, living, dining and breakfast rooms for large gatherings, columned openings, new wiring, plumbing, composition roof, paint, vinyl floors and carpet, a garage and a pergola in the yard; ready to live in. Property tax about US$3,388 a year. Asking US$190,000 (about €177,504), about €677/m².
+
+https://realhunt.co/deal/us-marshall-house-178k-dcgf
+
+### Updated house with new siding and roof, wood-look floors, a pantry kitchen and a large fenced yard near Yanney Park, Kearney
+
+€177,504 · Kearney, Nebraska · 196 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A house from 1975 at 1331 11th Avenue in Kearney, Nebraska, near Yanney Park and Centennial Park. Three bedrooms, one bath, all-new siding, a new roof, new concrete at the front approach, wood-look floors, a kitchen with plenty of wood cabinets and counter space and a pantry, a full unfinished basement for future bedrooms, living space or an office and a large fenced yard. Asking US$190,000 (about €177,504), about €906/m².
+
+https://realhunt.co/deal/us-kearney-house-178k-34ct
+
+### Bright updated house with two enclosed porches, a deck and an oversized garage on a double lot in Binghamton
+
+€182,175 · Binghamton, New York · 209 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+An updated house from 1900 at 89 Bigelow Street in Binghamton, New York, on a spacious double lot with a big back yard. Three bedrooms, one and a half baths, a 2021 roof, replacement windows, new carpet, central air, an enclosed front porch and an enclosed back porch, a family room with sliding doors to the back deck, a partly finished basement and an oversized detached garage. Property tax about US$5,334 a year. Asking US$195,000 (about €182,175), about €872/m².
+
+https://realhunt.co/deal/us-binghamton-house-182k-ohl5
+
+### Raised riverfront house with a deck over the river, a new roof and a three-car garage in Binghamton
+
+€185,912 · Binghamton, New York · 216 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A riverfront house at 9 Baltimore Avenue in Binghamton, New York, raised well above flood levels through the Restore NY programme and completely renovated inside. Four bedrooms, three baths, a 14 by 20 ft eat-in kitchen with new cabinets, stainless appliances and a tin ceiling, a large main suite with a 12 by 9 ft walk-in closet, a walk-in shower and a garden tub, a 28 by 15 ft back deck over the river for boating and fishing, a new Galvalume roof and an attached three-car garage. Property tax about US$3,944 a year. Asking US$199,000 (about €185,912), about €861/m².
+
+https://realhunt.co/deal/us-binghamton-house-186k-smsk
+
+### Move-in ready three-bedroom house with a front porch and modern appliances close to downtown Cheboygan
+
+€186,753 · Cheboygan, Michigan · 204 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A move-in ready house at 220 N Ball Street in Cheboygan, Michigan, close to downtown shops, restaurants and the Great Lakes. Three bedrooms, two baths, about 2,200 sq ft, a covered front porch with a wood deck, wood-panelled hallways, modern appliances and a comfortable living room; suited to a main home or a Northern Michigan getaway. Asking US$199,900 (about €186,753), about €915/m².
+
+https://realhunt.co/deal/us-cheboygan-house-187k-gw4s
+
+### Updated 1925 house with new floors, a white kitchen, a walk-out basement and a fenced yard in central Minot
+
+€186,753 · Minot, North Dakota · 211 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A solid house from 1925 at 110 8th Street NW in central Minot, North Dakota, updated in the last two years with new flooring, kitchen appliances, fresh paint and a new water heater. Four bedrooms, two baths, a living room open to a white kitchen, two bedrooms, a full bath and laundry on the main floor, two more bedrooms and a bath upstairs, an unfinished walk-out basement with a gas furnace and air conditioning and a spacious fenced yard with alley access. Property tax about US$2,926 a year. Asking US$199,900 (about €186,753), about €885/m².
+
+https://realhunt.co/deal/us-minot-house-187k-diax
+
+### Completely remodelled house with a beamed brick living room, a granite shaker kitchen, a basement and a bonus room in Lubbock
+
+€186,846 · Lubbock, Texas · 207 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A completely remodelled, move-in ready house from 1970 at 5236 17th Street in Lubbock, Texas. Three bedrooms plus a bonus room for an office or fourth bedroom, two baths, a living room with dark wood beams, brick walls and arched openings, a wrought-iron stair rail down to the basement, a kitchen with granite worktops and shaker cabinets and a large back yard. Property tax about US$4,069 a year. Asking US$200,000 (about €186,846), about €903/m².
+
+https://realhunt.co/deal/us-lubbock-house-187k-2zhv
+
+### Fully remodelled ranch of over 3,000 sq ft with a sunroom and a main suite on a big lot in north Decatur
+
+€191,424 · Decatur, Illinois · 282 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A completely remodelled ranch house from 1954 at 8 NE Carroll Drive in north Decatur, Illinois, with over 3,000 sq ft on a 0.73 acre lot. Three bedrooms, three baths including a main suite with a glass double shower, a formal entrance hall, a large living room with a fireplace opening to a sunroom office, a kitchen with stainless appliances and an island, a dining room with a bay window, two huge finished basement rooms and a laundry-bath, most windows replaced and new heating and cooling, wiring and plumbing work. Property tax about US$6,300 a year. Asking US$204,900 (about €191,424), about €679/m².
+
+https://realhunt.co/deal/us-decatur-house-191k-yecu
+
+### Move-in ready ranch with a wood-panelled front porch, a big island kitchen and a heated workshop on two thirds of an acre in Shreveport
+
+€204,503 · Shreveport, Louisiana · 225 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A move-in ready ranch house from 1960 at 9468 Ranch Lane in Shreveport, Louisiana, on 0.68 acres with no neighbours behind. Three bedrooms, two and a half baths, a large wood-panelled front porch, an open floor plan, a large kitchen with an island, a gas stove and cooktop and a big pantry, a built-in china cabinet and desk, a main bedroom with a walk-in closet and a remodelled shower, a flex room, a large carport, a back patio over a fully fenced yard and four outbuildings, one of them 960 sq ft with heating, air-conditioning and 220 volt power. Property tax about US$2,183 a year. Asking US$218,900 (about €204,503), about €909/m².
+
+https://realhunt.co/deal/us-shreveport-house-205k-v9vp
+
+### Move-in ready four-bedroom brick house of over 3,000 sq ft with a bonus room on a big lot in Dothan
+
+€209,174 · Dothan, Alabama · 286 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A move-in ready brick house from 1971 at 506 Randwick Road in a quiet, established neighbourhood of Dothan, Alabama, on almost half an acre with mature trees. Four bedrooms, three baths, over 3,000 sq ft, a comfortable living room, a bonus room for a second living area, office or playroom, a double front door, a kitchen with wood cabinets, white worktops and stainless appliances and a long driveway, close to shops, schools and medical facilities. Asking US$223,900 (about €209,174), about €731/m².
+
+https://realhunt.co/deal/us-dothan-house-209k-tsu7
+
+### Almost 4,000 sq ft five-bedroom house with a screened porch, a wet bar and new zoned air in Decatur
+
+€210,202 · Decatur, Illinois · 360 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A large house from 1980 at 2670 S Forrest Green Drive in Decatur, Illinois, with almost 4,000 sq ft. Five bedrooms, three and a half baths, a kitchen with granite worktops opening to a breakfast area and wet bar, a family room with sliding doors to a beautiful screened porch, four bedrooms and two baths upstairs, another family room, bedroom and bath on the lower level, zoned heating and cooling with units new in 2019 and 2020, exterior paint from 2022, a new skylight in the main bath and a two-car garage. Property tax about US$6,970 a year. Asking US$225,000 (about €210,202), about €584/m².
+
+https://realhunt.co/deal/us-decatur-house-210k-31bp
+
+### Updated four-bedroom house with a big island kitchen, a media room and a huge main suite on 1.4 acres near Tupelo
+
+€211,043 · Tupelo, Mississippi · 218 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A spacious house at 1588 N Feemster Lake Road near Tupelo, Mississippi, on 1.4 acres. Four bedrooms, two baths, a kitchen with an island with a wood top and plenty of cabinets and counter space, wood-look floors, generously sized living areas including a media room, a huge main bedroom with a walk-in closet, a tiled walk-in shower and a carport. Property tax about US$1,218 a year. Asking US$225,900 (about €211,043), about €968/m².
+
+https://realhunt.co/deal/us-tupelo-house-211k-hq3u
+
 ### Fully renovated brick rowhouse with a fenced yard in Lancaster, Pennsylvania
 
 €213,600 · Lancaster, Pennsylvania · 127 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-18
@@ -1450,6 +1962,30 @@ Asking US$235,000 (about €213,600) for a brick rowhouse of about 127 m² that 
 
 https://realhunt.co/deal/us-lancaster-pa-renovated-brick-rowhouse-235k
 
+### Refreshed four-bedroom house on a corner lot with new floors, a main-floor suite and a French drain in central Champaign
+
+€214,780 · Champaign, Illinois · 234 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A beautifully refreshed house from 1947 at 1211 W Springfield Avenue on a corner lot in the heart of Champaign, Illinois, a few minutes from shops, restaurants and entertainment. Four bedrooms, two baths, fresh paint, new floors, updated light fixtures, ceiling fans, cabinets, hardware and worktops, a bright living room, a separate family room, a main-floor main bedroom and laundry, refreshed garden beds, a regraded perimeter with a new French drain and off-street parking. Property tax about US$5,794 a year. Asking US$229,900 (about €214,780), about €918/m².
+
+https://realhunt.co/deal/us-champaign-house-215k-diiz
+
+### Five-bedroom Cape Cod with a metal roof, a new furnace, a big back deck and a double garage in Stevens Point
+
+€214,780 · Stevens Point, Wisconsin · 224 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A Cape Cod house from 1950 at 313 Second Street on a 0.22 acre lot in Stevens Point, Wisconsin. Five bedrooms, one bath with a newly remodelled shower, 1,447 sq ft above grade including a finished upper level plus a full basement, a metal roof, central air, a new furnace installed in December 2026, a 226 sq ft back deck for grilling and outdoor dining and a 22 by 24 ft detached two-car garage. Asking US$229,900 (about €214,780), about €959/m².
+
+https://realhunt.co/deal/us-stevens-point-house-215k-cwfk
+
+### Victorian of about 3,000 sq ft with refinished hardwood, a granite kitchen, a sunporch and a double garage in Titusville
+
+€219,544 · Titusville, Pennsylvania · 278 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A Victorian-style house from 1900 at 327 E Main Street in Titusville, Pennsylvania, with about 3,000 sq ft plus a full basement for storage or a workshop. Up to seven bedrooms, three full baths, tall ceilings, wide wood trim, refinished hardwood floors, fresh paint, a main suite with cove ceilings, skylights and a slate-tiled bath, an updated kitchen with grey cabinets and granite worktops, a living room with a built-in bookshelf, a sunporch, a fenced back yard, an attached two-car garage and lots of closets. Property tax about US$2,647 a year. Asking US$235,000 (about €219,544), about €790/m².
+
+https://realhunt.co/deal/us-titusville-house-220k-llto
+
 ### 3-bedroom brick house with land in Gaylord, Sibley
 
 €220,575 · Gaylord, Sibley · 176 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-10
@@ -1457,6 +1993,30 @@ https://realhunt.co/deal/us-lancaster-pa-renovated-brick-rowhouse-235k
 This fully brick home has 3 bedrooms and 1,894 sq ft of living space. Original hardwood floors run through the living room and dining room, up the stairs and across the upper level. The living room features a fireplace and built-in bookcases, while the dining room has built-in cabinets. The home sits on 13,110 sq ft of land, just blocks from the pool, ballfield and Lake Titlow. Asking €220,575, about €1,253/m².
 
 https://realhunt.co/deal/us-gaylord-brick-house-large-lot-221k
+
+### Remodelled 1929 two-storey with a big front porch, a deck, a patio and a garage with shop by Fell Park in Bloomington
+
+€223,748 · Bloomington, Illinois · 261 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A remodelled, move-in ready two-storey house from 1929 at 1511 Fell Avenue in Bloomington, Illinois, two blocks from Fell Park and across from the IWU Shirk Center. Four bedrooms, two and a half baths, a navy front door, a large front porch, a back deck, a 30 by 21 ft side patio, a 2021 roof and air-conditioning, newer windows, furnace, baths and kitchen, a basement already studded and wired with a full bath ready to finish and a two-car garage with a shop. Property tax about US$4,839 a year. Asking US$239,500 (about €223,748), about €857/m².
+
+https://realhunt.co/deal/us-bloomington-house-224k-igfz
+
+### House with a stone fireplace wall, an updated kitchen, a walk-out basement and a carport under big trees in Neosho
+
+€233,090 · Neosho, Missouri · 271 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A house from 1972 at 616 Joy Street in Neosho, Missouri, with easy access to Joplin and Northwest Arkansas, under large shade trees. Four bedrooms, three baths, a living room with a full stone fireplace wall, a beautifully updated kitchen, a walk-out basement with another living area for a games room, home gym or office, generous storage, a back deck and a carport. Property tax about US$1,101 a year. Asking US$249,500 (about €233,090), about €860/m².
+
+https://realhunt.co/deal/us-neosho-house-233k-4xr2
+
+### Hilltop 1901 shingle house with three floors, a big deck, a sunroom and a powered garage in St. Joseph
+
+€233,558 · St. Joseph, Missouri · 325 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A classic shingle-clad house from 1901 at 1912 N 22nd Street perched at the top of a hill on almost half an acre in St. Joseph, Missouri. Four bedrooms, three baths, about 3,500 sq ft on three levels, generously sized living areas and bedrooms, a bright sunroom, French doors, a large wood deck, curated flower beds, an open lawn, a third floor ready to become a suite, studio or office and a powered detached garage. Asking US$250,000 (about €233,558), about €719/m².
+
+https://realhunt.co/deal/us-st-joseph-house-234k-5r5w
 
 ### Quiet 2-bed condo in a four-unit building with parking, Rogers Park, Chicago
 
@@ -1474,6 +2034,14 @@ A 2-bed, 1.5-bath corner townhouse of 1,040 sq ft with extra green space, a lush
 
 https://realhunt.co/deal/us-pembroke-pines-8982-265k
 
+### Colonial with a sunny atrium, a fireplace, granite worktops and a double garage a short walk from downtown Alpena
+
+€238,135 · Alpena, Michigan · 246 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A colonial house from 1925 at 334 W Washington Avenue in Alpena, Michigan, a short walk from downtown, restaurants, beaches and shops. Three bedrooms, three updated baths, a living room with a fireplace, a bright atrium full of natural light, a dining room, new granite worktops, a home office, a new water heater, new carpet, a full basement, a private fenced back yard and a detached two-car garage. Asking US$254,900 (about €238,135), about €968/m².
+
+https://realhunt.co/deal/us-alpena-house-238k-fvuc
+
 ### Townhouse with a screened patio three blocks from Young Circle, Hollywood
 
 €241,900 · Downtown Hollywood, Broward County, Florida · 121 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-07
@@ -1481,6 +2049,14 @@ https://realhunt.co/deal/us-pembroke-pines-8982-265k
 A 2-bed, 2.5-bath townhouse of 1,300 sq ft with a screened patio, an in-unit washer and dryer, a community pool and one assigned parking space. The HOA covers water and roof repairs. Three blocks from Young Circle and about 3 miles from Hollywood Beach. No leasing allowed, so the neighbours are owners. Asking US$270,000.
 
 https://realhunt.co/deal/us-hollywood-2200-6-270k
+
+### Private house with vaulted beamed ceilings, a huge pool and its own pond on nearly 8 wooded acres near Pine Bluff
+
+€304,092 · Pine Bluff, Arkansas · 357 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A house from 1982 at 8408 Griggs Road near Pine Bluff, Arkansas, on nearly 8 acres of woods and lawn with its own pond. Three bedrooms, two baths, about 3,840 sq ft, a new roof and HVAC, vaulted ceilings with exposed wood beams, a red front door, a huge swimming pool and patio, a long wooded driveway and a large garage and carport. Property tax about US$1,996 a year. Asking US$325,500 (about €304,092), about €852/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-304k-dua1
 
 ### Renovated house with a two-car garage and a 2024 roof in Greenbriar (55+ community), Boca Raton
 
@@ -1522,6 +2098,14 @@ A 1920 house at 418 N 12th Street in the historic Founders District of Muskogee,
 
 https://realhunt.co/deal/us-muskogee-house-61k-khmh
 
+### Nicely remodelled two-bedroom house with new floors, new appliances and a garage on a large lot in Minden
+
+€69,974 · Minden, Louisiana · 130 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A nicely remodelled house from 1960 at 328 S Talton Street in Minden, Louisiana, on a large 0.43 acre lot. Two bedrooms, two full baths, an office or third bedroom, a large living room, a good-sized kitchen with new appliances, new floors throughout, a new water heater and an attached one-car garage. Very cheap because Minden is a small town in north-west Louisiana with low house prices. Property tax about US$333 a year. Asking US$74,900 (about €69,974), about €538/m².
+
+https://realhunt.co/deal/us-minden-house-70k-klg2
+
 ### Three-bedroom house with a big wood kitchen and appliances included in Clearfield, PA
 
 €69,974 · Clearfield, Pennsylvania · 148 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
@@ -1562,6 +2146,14 @@ A house from 1926 at 2106 Washington Avenue in Danville, Illinois. An updated ki
 
 https://realhunt.co/deal/us-danville-house-79k-a6qm
 
+### Four-bedroom brick house with a covered carport, sheds and workshops on a 0.39 acre lot in Chickasha
+
+€79,410 · Chickasha, Oklahoma · 139 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A brick house from 1956 at 1923 W Louisiana Avenue in Chickasha, Oklahoma, on a 0.39 acre lot. Four flexible bedrooms (one could be an office or hobby room), a bathroom, a large covered carport and several outdoor storage sheds and utility buildings. Asking US$85,000 (about €79,410), about €571/m².
+
+https://realhunt.co/deal/us-chickasha-house-79k-sbfy
+
 ### 1900 house with tall ceilings, detailed woodwork and an updated kitchen in Centralia
 
 €82,212 · Centralia, Illinois · 153 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
@@ -1577,6 +2169,14 @@ https://realhunt.co/deal/us-centralia-house-82k-ymqm
 A 1,594 sq ft (about 148 m²) two-storey house in Freeport, Illinois, with 4 bedrooms and 2 bathrooms on a tree-lined street. Photos show a white house with a front lawn and a wood kitchen. Asking US$89,900 (about €83,087), about €561/m².
 
 https://realhunt.co/deal/us-freeport-house-83k-pvne
+
+### Three-bedroom house with large living areas and a carport on a generous lot in Sapulpa
+
+€84,081 · Sapulpa, Oklahoma · 140 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house from 1964 at 8 W Monterey Avenue in Sapulpa, Oklahoma, south-west of Tulsa. Three bedrooms, two baths, a comfortable layout with large common areas, a kitchen with the appliances, a carport and a generous lot with room for a garden; it is ready for updating to taste. Property tax about US$912 a year. Asking US$90,000 (about €84,081), about €601/m².
+
+https://realhunt.co/deal/us-sapulpa-house-84k-nart
 
 ### Fully renovated three-bedroom house with two full baths on East Market Street, Corning
 
@@ -1617,6 +2217,14 @@ https://realhunt.co/deal/us-oil-city-house-92k-rpog
 A well-maintained house from 1907 at 819 N Elm Street in Kewanee, Illinois, a short walk from the park and the public pool. Four bedrooms, a bathroom, spacious rooms and a two-car garage on a 0.21 acre lot. Asking US$99,900 (about €93,330), about €671/m².
 
 https://realhunt.co/deal/us-kewanee-house-93k-juvp
+
+### Spacious three-bedroom brick house with a two-car garage in Charlemont Place, Orange
+
+€93,376 · Orange, Texas · 145 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious house from 1970 at 2901 23rd Street in the established Charlemont Place area of Orange, Texas, central for getting around town. Three bedrooms, two baths, a practical layout, a two-car garage and a 0.2 acre lot, with room to make it your own. Property tax about US$3,470 a year. Asking US$99,950 (about €93,376), about €644/m².
+
+https://realhunt.co/deal/us-orange-house-93k-t15b
 
 ### Five-bedroom house renovated in 2021 on a lot of almost half an acre in Malone
 
@@ -1666,6 +2274,14 @@ A bungalow from 1912 at 1161 E Lake Road in Erie, Pennsylvania, on a corner lot.
 
 https://realhunt.co/deal/us-erie-house-103k-qfxz
 
+### Updated three-bedroom house with a 2024 roof, new heating and air and a fenced yard in Miami, Oklahoma
+
+€104,634 · Miami, Oklahoma · 141 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house from 1950 at 706 Coyne Avenue in Miami, Oklahoma, with many recent updates: a new roof and water heater in 2024, then new floors, a new heating and cooling system and a new dishwasher in 2025. Three bedrooms, two baths, a second living room for a family room or office, a fenced back yard and a storage shed. Property tax about US$1,307 a year. Asking US$112,000 (about €104,634), about €742/m².
+
+https://realhunt.co/deal/us-miami-house-105k-ot32
+
 ### Move-in ready Cape Cod with two gas fireplaces and a main-floor suite in Paris, Illinois
 
 €110,239 · Paris, Illinois · 164 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
@@ -1714,6 +2330,14 @@ A house from 1946 at 204 Huron Street in Alpena, Michigan. Two bedrooms, a bathr
 
 https://realhunt.co/deal/us-alpena-house-117k-kncl
 
+### Recently updated traditional brick house with a new 2026 roof and a fireplace in Newport, Arkansas
+
+€117,246 · Newport, Arkansas · 172 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious, recently updated traditional house from 1952 at 606 Josephine Street in Newport, Arkansas, with many upgrades including a new roof in August 2026. Three bedrooms, two baths, a brick fireplace, a carport, a spacious back yard and a storage building. Property tax about US$905 a year. Asking US$125,500 (about €117,246), about €682/m².
+
+https://realhunt.co/deal/us-newport-house-117k-vf4y
+
 ### Spacious two-storey house with four bedrooms, three baths and a deck near downtown Great Bend
 
 €117,620 · Great Bend, Kansas · 188 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-20
@@ -1729,6 +2353,14 @@ https://realhunt.co/deal/us-great-bend-house-118k-35ug
 A move-in ready two-storey house from 1917 at 317 Harrison Avenue in Roanoke, Virginia, close to the historic downtown and its museums. Three bedrooms, one and a half baths, an eat-in kitchen with fridge and range, a fireplace, wood and laminate floors, gas heat, a front porch, a fenced back yard and many updates. Property tax about US$500 a year. Asking US$128,950 (about €120,469), about €831/m².
 
 https://realhunt.co/deal/us-roanoke-house-120k-g06n
+
+### Updated brick ranch with two living areas, a 2022 roof and a carport near Interstate 40 in West Memphis
+
+€121,357 · West Memphis, Arkansas · 157 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A brick ranch house from 1964 at 704 N McAuley Circle in West Memphis, Arkansas, on a 0.2 acre lot with mature shade trees, a few minutes from Interstate 40 and downtown Memphis. About 1,700 sq ft with two separate living areas, new tile in the common areas, new hardwood in the bedrooms, beautifully updated bathrooms and beadboard details; three bedrooms, two baths, a 2022 roof, 2022 central heating and air, a one-year-old water heater, a covered carport and driveway parking. Asking US$129,900 (about €121,357), about €773/m².
+
+https://realhunt.co/deal/us-west-memphis-house-121k-qwfp
 
 ### Well-kept updated house with a wood stove den, a covered deck and a workshop in Lawton
 
@@ -1802,6 +2434,62 @@ https://realhunt.co/deal/us-charlotte-house-131k-loc1
 
 https://realhunt.co/deal/us-pennsylvania-barn-cabin-155k
 
+### Two-storey house with original hardwood, a 2022 roof and a double lot near Elmira College
+
+€140,041 · Elmira, New York · 174 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A two-storey house from about 1900 at 1116 College Avenue in Elmira, New York, near Elmira College, parks and shops. An enclosed porch into a foyer with original hardwood floors, three bedrooms, two full baths, fresh paint, new carpet upstairs, a new roof in 2022, mostly newer windows, a boiler with a new pump and tank in 2024, a full attic and basement, and a double lot whose back yard runs through to Admiral Place. Property tax about US$4,444 a year. Asking US$149,900 (about €140,041), about €805/m².
+
+https://realhunt.co/deal/us-elmira-house-140k-jvrk
+
+### Renovated two-storey house with three new baths, a new kitchen and an upstairs deck in Richland, Johnstown
+
+€140,041 · Johnstown, Pennsylvania · 178 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A renovated two-storey house from 1949 at 4506 Elton Road in Richland Township, Johnstown, Pennsylvania, in the Richland school district with low taxes, on 0.3 acres. Three bedrooms, three updated baths, new kitchen cabinets and worktops, an updated 200 amp panel and wiring, new tile and carpet throughout, and a second-floor laundry and family room opening to a rear deck. Property tax about US$835 a year. Asking US$149,900 (about €140,041), about €787/m².
+
+https://realhunt.co/deal/us-johnstown-house-140k-0dae
+
+### Charming four-bedroom West End house with a breakfast nook and an attached garage near Millikin University
+
+€144,339 · Decatur, Illinois · 166 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A charming house from 1924 at 140 N Woodlawn Avenue in the West End of Decatur, Illinois, steps from parks and trails and minutes from Millikin University. A spacious living room, a formal dining room, a family room, a half bath and a kitchen with a pantry and a breakfast nook; four bedrooms upstairs (one with built-in cabinets for an office) and a renovated full bath. Several updated windows, heating and cooling from 2017, a full basement, a private patio in a spacious back yard and an attached garage; the appliances stay. Property tax about US$3,310 a year. Asking US$154,500 (about €144,339), about €870/m².
+
+https://realhunt.co/deal/us-decatur-house-144k-v74s
+
+### Tri-level house with hardwood floors, a screened porch and fruit trees on a large north-side lot in Decatur
+
+€149,383 · Decatur, Illinois · 175 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A tri-level house from 1964 at 1564 W Allison Drive on a large 0.45 acre north-side lot in Decatur, Illinois, in the Warrensburg-Latham school district. A large living room with hardwood floors and a bay window, a dining room opening to a screened porch over the yard with fruit trees and an above-ground pool, a nicely remodelled kitchen with two-tone cabinets and subway tile; upstairs the main bedroom with its own bath and hardwood in every bedroom; a family room, a third bath and utility on the lower level, and an attached garage. Property tax about US$3,250 a year. Asking US$159,900 (about €149,383), about €854/m².
+
+https://realhunt.co/deal/us-decatur-house-149k-lbjc
+
+### Six-bedroom house with arched doorways, a stone accent wall, a new furnace and an attached garage near Pullar Stadium, Sault Ste. Marie
+
+€149,477 · Sault Ste. Marie, Michigan · 184 m² · 6 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious house from 1900 at 309 Johnston Street in Sault Ste. Marie, Michigan, close to Pullar Stadium and the downtown tourist area. Six bedrooms, three baths, an open staircase, arched doorways, a dining room with wood-look floors and pendant lights, a living room with a stone accent wall, a large attached garage and a full basement with a new furnace, water heater and electrical panel. Asking US$160,000 (about €149,477), about €812/m².
+
+https://realhunt.co/deal/us-sault-ste-marie-house-149k-g3ve
+
+### Spacious four-bedroom house with three baths, a covered back porch and a fenced yard in Corning
+
+€150,878 · Corning, New York · 174 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious house from 1930 at 361 Park Avenue in Corning, New York, a few minutes from Market Street and Interstate 86, at the edge of the Finger Lakes. Four bedrooms, three full baths (two recently updated), an open kitchen and dining area with plenty of cabinets and a large walk-in pantry, a private main suite with a walk-in closet and its own bath, hot water on demand, several newer windows, a large covered back porch over a fully fenced yard and off-street parking. Property tax about US$4,033 a year. Asking US$161,500 (about €150,878), about €867/m².
+
+https://realhunt.co/deal/us-corning-house-151k-euyd
+
+### Brick ranch with a finished walk-out basement, a two-car garage and a new pool in Covington, Virginia
+
+€157,885 · Covington, Virginia · 206 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A brick ranch house from 1965 at 222 E Gordon Street in the Parrish Court area of Covington, Virginia, in the Allegheny Highlands. Three bedrooms, two baths, about 1,700 sq ft on the main level, a fully finished basement with its own entrance, a detached two-car garage and a brand-new above-ground pool with a deck. Property tax about US$1,200 a year. Asking US$169,000 (about €157,885), about €766/m².
+
+https://realhunt.co/deal/us-covington-house-158k-iwos
+
 ### Scandinavian-style log cabin with a stone fireplace on 10 acres
 
 €159,100 · Saxon, Wisconsin (Lake Superior region) · 133 m² · 3 bedrooms · RealHunt score 85 · added 2026-10-16
@@ -1809,6 +2497,78 @@ https://realhunt.co/deal/us-pennsylvania-barn-cabin-155k
 A large custom-built Scandinavian-style log cabin from 1998 on a quiet country road in Saxon, Wisconsin, near Lake Superior: 1,430 sq ft (133 m²) with full log walls, a fieldstone hearth with a wood stove, a breakfast bar, three bedrooms, a log staircase to the loft and a green metal roof, on 10 acres of woods. Asking $179,000 (about €159,100), about €1,196/m².
 
 https://realhunt.co/deal/us-wisconsin-scandi-log-cabin-179k
+
+### Completely remodelled two-storey house with new windows and floors, a main-floor bedroom and refreshed decks in Owosso
+
+€163,397 · Owosso, Michigan · 181 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A completely remodelled two-storey house from 1900 at 331 N Saginaw Street in an established neighbourhood of Owosso, Michigan, renovated with full permits and inspections. Four bedrooms, two and a half baths, about 2,000 sq ft, brand-new windows, fresh flooring, updated electrics, an updated white kitchen with stainless appliances included, a living room, a formal dining room, a laundry room, a first-floor bedroom, refreshed decks and siding and a roof a few years old. Property tax about US$2,124 a year. Asking US$174,900 (about €163,397), about €903/m².
+
+https://realhunt.co/deal/us-owosso-house-163k-5iea
+
+### Five-bedroom 1880 house with a grand staircase, a big covered porch and a shed near the trails in Lyons
+
+€163,490 · Lyons, New York · 250 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house from 1880 at 18 Jackson Street in Lyons, New York, just down the road from the town amenities and local trails. Five bedrooms, two full baths, a large covered front porch, a wooden staircase in the entrance hall, a back deck, a garden with mature shrubs and a red storage shed; there is room to add your own style over time. Property tax about US$3,616 a year. Asking US$175,000 (about €163,490), about €654/m².
+
+https://realhunt.co/deal/us-lyons-house-163k-wozr
+
+### Cute bungalow with hardwood floors, an updated kitchen, two porches and a big garage in Hastings
+
+€163,490 · Hastings, Nebraska · 193 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A cute bungalow from 1910 at 410 S New York Avenue in Hastings, Nebraska. Three bedrooms with hardwood floors and a bath on the main floor, a large living and dining area with new carpet, a kitchen with updated cabinets, worktops and floor, a covered front porch, an enclosed back porch leading to a large detached garage reached from the alley or the front drive, and a fenced back yard. Property tax about US$2,028 a year. Asking US$175,000 (about €163,490), about €847/m².
+
+https://realhunt.co/deal/us-hastings-house-163k-fewo
+
+### Brick ranch with two living areas, a fireplace, a white kitchen, a big shop and a carport near the college in Magnolia
+
+€163,490 · Magnolia, Arkansas · 190 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A brick ranch house from 1964 at 1717 Pineview in Magnolia, Arkansas, near the high school and college, on 0.41 acres under tall pines. Three bedrooms, two baths, two living areas including one with a fireplace and built-in shelves, an open floor plan with wood floors, a kitchen with white cabinets and stainless appliances, a 600 sq ft shop and a two-car carport. Property tax about US$1,531 a year. Asking US$175,000 (about €163,490), about €860/m².
+
+https://realhunt.co/deal/us-magnolia-house-163k-ci9u
+
+### Tri-level house with two living areas, a Florida room, a metal roof and a storm shelter in the heart of Okmulgee
+
+€167,694 · Okmulgee, Oklahoma · 238 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious split tri-level house from 1930 with a 2017 rear addition at 1123 E 9th Street in the heart of Okmulgee, Oklahoma. Four bedrooms, two baths, about 2,560 sq ft, two living areas with the kitchen in between, a built-in microwave and new dishwasher, a Florida room, a metal roof, extensive landscaping with flowers, an in-ground storm shelter, a garage with two-level storage, a carport and a new water heater in 2024. Property tax about US$744 a year. Asking US$179,500 (about €167,694), about €705/m².
+
+https://realhunt.co/deal/us-okmulgee-house-168k-twnd
+
+### 1878 colonial with high ceilings, an island kitchen, a jacuzzi bath, two new porches and a double garage in Albion
+
+€168,068 · Albion, New York · 212 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious colonial house from 1878 at 324 W Park Street in Albion, New York. Three generously sized bedrooms with plenty of closet space, one with a vaulted tongue-and-groove pine ceiling, one full bath and a remodelled half bath, high ceilings on the main floor, an enormous main bathroom with a double vanity, a separate shower and a jacuzzi tub, a spacious kitchen with wood cabinets, an island and a breakfast bar, a formal dining room, first-floor laundry, newer windows, laminate floors, two freshly built porches and an attached two-car garage. Property tax about US$4,284 a year. Asking US$179,900 (about €168,068), about €793/m².
+
+https://realhunt.co/deal/us-albion-house-168k-lyx6
+
+### Charming yellow two-storey house with five bedrooms and a big corner yard in Orange, Texas
+
+€168,068 · Orange, Texas · 214 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A charming two-storey house at 811 10th Street in Orange, Texas, thought to date from about 1930 and thoughtfully updated inside. Five bedrooms, two baths, about 2,300 sq ft, a bright entrance hall with a white staircase, a side porch, a large corner yard and a big oak tree in front. Asking US$179,900 (about €168,068), about €785/m².
+
+https://realhunt.co/deal/us-orange-house-168k-ncgd
+
+### 1902 gambrel house with a covered porch, columns, wood trim and a 24x24 garage loved for 60 years in St. Joseph
+
+€168,161 · St. Joseph, Missouri · 198 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house from 1902 at 3305 Sacramento Street in the heart of St. Joseph, Missouri, loved by the same owner for over 60 years. Three large bedrooms upstairs, one full bath, a covered front porch, a living room, a family room and a dining room with columns and wood trim, a spacious kitchen with plenty of storage, main-floor laundry, a fenced back yard, a 24 by 24 ft detached garage and a newer roof, HVAC and most windows. Asking US$180,000 (about €168,161), about €849/m².
+
+https://realhunt.co/deal/us-st-joseph-house-168k-5hqw
+
+### Move-in ready single-level house with hardwood floors and a finished basement on the Southside of Binghamton
+
+€170,030 · Binghamton, New York · 211 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A solid, move-in ready house from 1920 at 36 Vine Street on the Southside of Binghamton, New York, in the MacArthur Elementary district. Three bedrooms, two baths, single-level living with hardwood floors, a sunny living room with a fireplace, a main-level laundry, central air plus an extra mini-split, a newer roof from 2019 and a finished basement with a second full bath and a bar. Property tax about US$5,040 a year. Asking US$182,000 (about €170,030), about €806/m².
+
+https://realhunt.co/deal/us-binghamton-house-170k-xb9n
 
 ### Well-kept A-frame on 2.5 acres in Michigan's Upper Peninsula
 
@@ -1818,6 +2578,70 @@ Just outside Kenton, in the Ottawa National Forest area of Michigan's Upper Peni
 
 https://realhunt.co/deal/us-michigan-a-frame-2-5-acres-160k
 
+### Grand 1897 house with five bedrooms, a sunroom, a fireplace and hardwood floors in Freeport
+
+€176,570 · Freeport, Illinois · 281 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A large house from 1897 at 1227 W Stephenson Street in Freeport, Illinois, with about 3,000 sq ft on 0.21 acres. Five bedrooms, two baths, a covered front porch, hardwood floors, a living room with a fireplace, a bright sunroom with French doors and big windows, a separate sitting room; low taxes of about 1,150 dollars a year. Property tax about US$1,147 a year. Asking US$189,000 (about €176,570), about €628/m².
+
+https://realhunt.co/deal/us-freeport-house-177k-pgnj
+
+### One-level house with a wood kitchen, a sunroom, a fenced yard and a carport on 0.3 acres in Harrison
+
+€177,410 · Harrison, Arkansas · 192 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A one-level house from 1955 at 1002 Robinson Street on a level 0.30 acre lot in Harrison, Arkansas, close to everything in town. Four or five bedrooms, three baths, over 2,000 sq ft, a kitchen with wood cabinets and a gas range, an enclosed sunroom, a fenced back yard, an attached covered parking space and a detached outbuilding with a lean-to. Property tax about US$719 a year. Asking US$189,900 (about €177,410), about €924/m².
+
+https://realhunt.co/deal/us-harrison-house-177k-bux0
+
+### Early 1900s gambrel house with a shingled gable, a bright living room and a porch near the bike path in Presque Isle
+
+€177,410 · Presque Isle, Maine · 201 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-maintained house from the early 1900s at 55 Academy Street in Presque Isle, Maine, with a red shingled gambrel roof and classic details. Four bedrooms upstairs with a full bath, a second full bath on the main floor, a bright living room, a kitchen with wood cabinets and stainless appliances, an enclosed entry porch, steps from the town bike path and a short walk to the hospital and shops. Property tax about US$2,886 a year. Asking US$189,900 (about €177,410), about €883/m².
+
+https://realhunt.co/deal/us-presque-isle-house-177k-tpdi
+
+### Versatile four-bath house with three living rooms, a wraparound balcony and a new kitchen in Tifton
+
+€184,978 · Tifton, Georgia · 264 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious, versatile house from 1950 at 1118 Hargrett Avenue in Tifton, Georgia. Four bedrooms, four baths, three separate living rooms, a wood-plank ceiling, new dark wood-look floors, an office or quiet room, private entrances on both levels, a wide wraparound upstairs balcony, a separate bonus area with its own entrance for a games room, gym or media room and an updated kitchen with new cabinets, sink and dishwasher. Property tax about US$2,454 a year. Asking US$198,000 (about €184,978), about €701/m².
+
+https://realhunt.co/deal/us-tifton-house-185k-ml9n
+
+### Ranch with a new roof, an open living room and a bonus room on three-quarters of an acre just outside Arkadelphia
+
+€184,978 · Arkadelphia, Arkansas · 216 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A ranch house from 1970 at 4040 Pine Street on 0.75 acres just outside the city limits of Arkadelphia, Arkansas, minutes from town. Four bedrooms (or three plus a large craft or bonus room), two baths, 2,328 sq ft, an open living area with wood-look floors, a new roof, a water heater replaced in 2022 and a fourth-room addition. Property tax about US$821 a year. Asking US$198,000 (about €184,978), about €856/m².
+
+https://realhunt.co/deal/us-arkadelphia-house-185k-a5af
+
+### Move-in ready 2002 house with an open plan, a main suite and garage space for six or more cars in Arkansas City
+
+€185,818 · Arkansas City, Kansas · 229 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A move-in ready house from 2002 at 915 W Cedar in Arkansas City, Kansas, on 0.28 acres with mature trees. Four bedrooms in a split plan, two baths including a main suite with a walk-in closet, an open living and dining area, a kitchen with lots of worktop and cabinet space and a gas stove, a new roof and carpet, a one-car attached garage plus room for five or more cars in the basement garage, an office area, a workshop and a large safe room. Property tax about US$1,675 a year. Asking US$198,900 (about €185,818), about €811/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-186k-t0xb
+
+### Beautifully remodelled house of over 2,650 sq ft with a brand-new kitchen and new systems in north-west Miami, Oklahoma
+
+€186,379 · Miami, Oklahoma · 247 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A beautifully remodelled house from 1930 at 1601 E Street NW in Miami, Oklahoma, close to schools and everyday shops, with over 2,650 sq ft. Three or four bedrooms, two full baths and a half bath, a brand-new kitchen with new cabinets and appliances, new floors throughout, new bathrooms, new plumbing, a new central heating and cooling system, fresh paint and a covered front porch; the listing mentions a 5,000 dollar seller contribution to buyer costs. Property tax about US$1,242 a year. Asking US$199,500 (about €186,379), about €755/m².
+
+https://realhunt.co/deal/us-miami-house-186k-edgo
+
+### Large brick bungalow with a finished basement and an oversized attached garage on a corner lot in Hastings
+
+€186,753 · Hastings, Nebraska · 265 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A large brick bungalow from 1920 at 303 Oswego Avenue on a corner lot in Hastings, Nebraska. Two bedrooms on the main floor and a finished upstairs dormer for a third, three baths, open living and dining rooms with a fireplace, fresh paint, an eat-in kitchen with a walk-in pantry, newer upstairs windows, a finished basement with a family room, a three-quarter bath and storage, and an oversized two-car attached garage. Property tax about US$3,638 a year. Asking US$199,900 (about €186,753), about €705/m².
+
+https://realhunt.co/deal/us-hastings-house-187k-ubmd
+
 ### 3-bedroom house with a sunroom and spacious yard in Biloxi, Harrison
 
 €192,911 · Biloxi, Harrison · 111 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-10
@@ -1825,6 +2649,166 @@ https://realhunt.co/deal/us-michigan-a-frame-2-5-acres-160k
 This move-in-ready home has 3 bedrooms, 1 bathroom and 1,192 sq. ft. of living space. It features wood flooring, a wood-burning fireplace, a dining room and a sunroom. The yard includes a new privacy fence, new sod and a powered workshop. Recent updates include a new roof, insulation, HVAC system, hot water heater and windows. Asking €192,911, about €1,738/m².
 
 https://realhunt.co/deal/us-biloxi-house-sunroom-spacious-yard-193k
+
+### Updated move-in ready four-bedroom house with two living areas, a carport and a private deck in Lawton
+
+€194,086 · Lawton, Oklahoma · 223 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A beautifully updated, move-in ready house from 1942 at 1726 NW Cherry Avenue in central Lawton, Oklahoma, with about 2,400 sq ft. Four spacious bedrooms, two full baths, two generous living areas, a dining area, a large kitchen, fresh paint inside and out, a two-car carport and a back yard with a full wood privacy fence and a wooden deck. Property tax about US$1,970 a year. Asking US$207,750 (about €194,086), about €870/m².
+
+https://realhunt.co/deal/us-lawton-house-194k-vtbx
+
+### Remodelled 1910 brick two-storey with a huge living room, a main-floor bedroom and an attached garage in La Porte
+
+€195,254 · La Porte, Indiana · 216 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A remodelled, move-in ready all-brick two-storey house from 1910 at 108 Laurel Street in La Porte, Indiana. Three bedrooms, one and a half baths, a huge living room with wood-look floors and recessed lighting, a white kitchen, main-floor laundry, a main-floor main bedroom and full bath, a half bath upstairs and an attached garage with an automatic opener. Property tax about US$1,466 a year. Asking US$209,000 (about €195,254), about €904/m².
+
+https://realhunt.co/deal/us-la-porte-house-195k-doqc
+
+### Spacious house with a cook's kitchen, a big family room and a whole-house generator on a double corner lot in Marshall
+
+€196,095 · Marshall, Texas · 261 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious house from 1950 at 2200 Grace Street in Marshall, Texas, on a double corner lot of 0.8 acres two blocks south of Pinecrest Drive. Three bedrooms in a split plan, two baths, a cook's kitchen with solid-surface worktops, an island, an ice maker and a window over the yard, an expansive family room with built-in storage and a fireplace, a long covered front porch, a whole-house hard-wired generator and a big yard for play or a garden; low taxes. Property tax about US$947 a year. Asking US$209,900 (about €196,095), about €751/m².
+
+https://realhunt.co/deal/us-marshall-house-196k-dfpu
+
+### Four-bedroom house with built-ins, a big deck, a second lower-level kitchen and a double garage near MSUM, Moorhead
+
+€196,188 · Moorhead, Minnesota · 213 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious house from 1954 at 415 10th Street S in South Moorhead, Minnesota, steps from Minnesota State University Moorhead and near Concordia College, parks and shops. Four bedrooms, two baths, over 2,200 sq ft, built-ins throughout, a lower level with a second kitchen and separate living area for guests or several generations, a large wood deck, a big back yard, a detached double garage, a storage shed and off-street parking. Property tax about US$3,190 a year. Asking US$210,000 (about €196,188), about €921/m².
+
+https://realhunt.co/deal/us-moorhead-house-196k-krqs
+
+### Big four-bedroom ranch with a wood stove and a large garage on about two acres inside Pittsburg, Kansas
+
+€196,188 · Pittsburg, Kansas · 274 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A large ranch house at 2710 N Michigan Street on about two acres inside the city limits of Pittsburg, Kansas. Four bedrooms, three baths, about 2,950 sq ft, a long living area with a wood stove on a brick hearth, plenty of kitchen cabinets, a large garage for cars, storage or hobbies and a storage shed with a fenced concrete area; ready for your own decorating touches. Asking US$210,000 (about €196,188), about €716/m².
+
+https://realhunt.co/deal/us-pittsburg-house-196k-av76
+
+### Light, airy move-in ready brick house with a double front door, a flex room and a big lawn near Cross Lake
+
+€200,859 · Shreveport, Louisiana · 208 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A light, airy, move-in ready brick house from 1993 at 2503 Parham Drive in Shreveport, Louisiana, a few minutes from Cross Lake, on 0.39 acres. Three bedrooms, two baths, a double wooden front door, a bright welcoming layout, a large room for formal dining, play or an office, a five-year-old HVAC system, a two-year-old water heater and a big lawn. Asking US$215,000 (about €200,859), about €966/m².
+
+https://realhunt.co/deal/us-shreveport-house-201k-yoai
+
+### Mid-century brick ranch with cork floors, a courtyard and a new roof across from the Country Club in Chickasha
+
+€204,596 · Chickasha, Oklahoma · 217 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-kept mid-century brick ranch house from 1957 at 1628 W Carolina Avenue in Chickasha, Oklahoma, directly across the street from the Country Club, with only three owners. Four bedrooms, three baths, original wood doors, cork floors, generous storage, lots of natural light, a dining room with large sliding glass doors to the courtyard patio, a brand-new roof, a new water heater, covered parking, fenced outdoor areas and over half an acre with mature shade trees. Asking US$219,000 (about €204,596), about €943/m².
+
+https://realhunt.co/deal/us-chickasha-house-205k-6r2p
+
+### Story-and-a-half house with a suite on each floor, a brick fireplace, a 2025 roof and HVAC and a double garage in Madisonville
+
+€205,437 · Madisonville, Kentucky · 220 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house at 155 Woodlawn Court in the sought-after Woodlawn area of Madisonville, Kentucky, on a level third of an acre on a quiet road. Four bedrooms, three baths, 2,370 sq ft, a main suite on each floor, a bonus room, a vaulted living room with a full-height brick fireplace, a new roof, water heater and HVAC system in 2025, a 150 sq ft porch and an attached 625 sq ft two-car garage. Asking US$219,900 (about €205,437), about €934/m².
+
+https://realhunt.co/deal/us-madisonville-house-205k-dxzv
+
+### 1904 Victorian with original woodwork, a beamed family room, a screened porch and a balcony bedroom in Massena
+
+€210,202 · Massena, New York · 245 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A one-of-a-kind house from 1904 at 11 Cherry Street in Massena, New York. Original woodwork and panelling, a graceful staircase with a built-in blanket chest on the landing, bevelled-glass front doors, a large eat-in kitchen with an island and laundry, an oversized back living room with open beams, a projector and sound system, a formal dining room, a front parlour, a first-floor bath with a jetted tub and shower, four bedrooms upstairs including one with a private balcony and a spiral staircase to a loft craft area, a newly remodelled upstairs bath, a walk-up attic, a screened front porch, newer windows, a storage shed and an attached garage. Property tax about US$7,159 a year. Asking US$225,000 (about €210,202), about €858/m².
+
+https://realhunt.co/deal/us-massena-house-210k-8uiu
+
+### Well-kept house with an updated wood-clad kitchen, a wooded acre and Rainy River access in International Falls
+
+€210,202 · International Falls, Minnesota · 214 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-maintained house from 1974 at 102 Shorewood Drive in one of the most desirable neighbourhoods of International Falls, Minnesota, with access to the Rainy River shoreline. Four bedrooms, two baths (one on each floor), an updated kitchen with an island and stainless appliances flowing into a wood-clad living room, hardwood floors, large windows, a nicely wooded lot of almost an acre and a 24 by 26 ft detached garage. Property tax about US$3,489 a year. Asking US$225,000 (about €210,202), about €982/m².
+
+https://realhunt.co/deal/us-international-falls-house-210k-7zcn
+
+### Well-kept rambler with hardwood floors, a deck and a double garage near Gooseberry Park in Moorhead
+
+€211,977 · Moorhead, Minnesota · 192 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-kept rambler from 1953 at 1820 5th Street S in Moorhead, Minnesota, close to Gooseberry Park, shops, schools and the three local colleges, with trails to Fargo and the Red River nearby. Three bedrooms, two baths, beautiful hardwood floors, plenty of natural light, a functional layout, a back deck, a spacious back yard and a detached two-car garage. Property tax about US$2,617 a year. Asking US$226,900 (about €211,977), about €1,104/m².
+
+https://realhunt.co/deal/us-moorhead-house-212k-fa2z
+
+### Large four-bedroom house with a modern kitchen and wood floors in Corning
+
+€213,939 · Corning, New York · 313 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A large two-storey house from 1900 at 351 E 2nd Street in Corning, New York, with about 3,350 sq ft. Four bedrooms, two baths, a modern kitchen with dark wood cabinets and stainless appliances, wood-look floors through the living and dining rooms, several living areas, a covered entrance and a side yard. Property tax about US$5,469 a year. Asking US$229,000 (about €213,939), about €684/m².
+
+https://realhunt.co/deal/us-corning-house-214k-udsj
+
+### Ranch with a front deck, bright living rooms, a big finished basement and a large garden near Lake Michigan, Michigan City
+
+€219,451 · Michigan City, Indiana · 211 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A ranch house from 1960 at 424 S Dickson Street in Michigan City, Indiana, close to Lake Michigan. Four bedrooms (one in the basement), two baths, a front deck, a bright living room with a picture window, an expansive basement with a generous family room, a spacious back yard for gardening and entertaining and garden sheds. Property tax about US$1,057 a year. Asking US$234,900 (about €219,451), about €1,040/m².
+
+https://realhunt.co/deal/us-michigan-city-house-219k-wiue
+
+### 2014 brick house with a new roof, a tray-ceiling main suite, a granite kitchen and a double garage near downtown Laurel
+
+€219,451 · Laurel, Mississippi · 242 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A brick house from 2014 at 2005 Wansley in Laurel, Mississippi, minutes from historic downtown, Laurel Mercantile Co. and the Lauren Rogers Museum of Art. Three bedrooms, two baths, a brand-new 2024 roof with warranty, an oversized main suite with tray ceilings, a kitchen with granite worktops, spacious living areas with wood-look floors, a staircase to an upstairs balcony room and a two-car garage. Property tax about US$3,938 a year. Asking US$234,900 (about €219,451), about €907/m².
+
+https://realhunt.co/deal/us-laurel-house-219k-wazx
+
+### Big five-bedroom foursquare with a wraparound porch and original floors and doors in historic Beaumont
+
+€219,544 · Beaumont, Texas · 290 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious two-storey house at 2199 Orange Avenue in the historic district of Beaumont, Texas, on a big corner lawn with a palm and old oaks. Five bedrooms, two baths, about 3,100 sq ft, original floors and doors, a wide wraparound porch, a red-painted staircase and generous living space with historic character. Asking US$235,000 (about €219,544), about €757/m².
+
+https://realhunt.co/deal/us-beaumont-house-220k-to1s
+
+### Stone house with a knotty pine den, a fireplace, an updated kitchen and an in-ground pool on a corner lot in Claremore
+
+€219,544 · Claremore, Oklahoma · 221 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-maintained stone house from 1954 at 1217 N Oklahoma Avenue on a spacious corner lot in Claremore, Oklahoma. Four bedrooms, two and a half baths, a knotty pine den with a wood ceiling and a fireplace, an updated kitchen with wood cabinets and stainless appliances included, generous living spaces with wood-look floors, numerous recent improvements, a spacious back yard and an in-ground swimming pool. Property tax about US$1,174 a year. Asking US$235,000 (about €219,544), about €993/m².
+
+https://realhunt.co/deal/us-claremore-house-220k-mhzf
+
+### Well-kept cape with a metal roof, a large island kitchen, a new composite deck and a two-car garage in Caribou
+
+€219,544 · Caribou, Maine · 209 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A very well maintained cape house from 1956 at 19 Elizabeth Avenue on half an acre in a quiet neighbourhood of Caribou, Maine. Three to four bedrooms, two and a half baths, one-floor living if needed, a large updated kitchen with an island, large bright rooms, plenty of storage, a partly finished basement, a newer metal roof, a brand-new composite deck, a heat pump, ceiling fans and a two-car garage; move-in ready. Property tax about US$2,658 a year. Asking US$235,000 (about €219,544), about €1,050/m².
+
+https://realhunt.co/deal/us-caribou-house-220k-kbby
+
+### Freshly painted five-bedroom brick house with a new roof, a private yard and a workshop in West Memphis
+
+€224,122 · West Memphis, Arkansas · 268 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A brick house from 1967 at 1020 Rich Road in the heart of West Memphis, Arkansas, surrounded by trees. Five bedrooms, three and a half baths, 2,889 sq ft, every room freshly painted, a new roof, a new dishwasher and double oven, a long carport, a private fenced back yard and a workshop at the back; move-in ready for a large family. Property tax about US$1,528 a year. Asking US$239,900 (about €224,122), about €836/m².
+
+https://realhunt.co/deal/us-west-memphis-house-224k-5tzh
+
+### Updated brick ranch with a sunroom, a shop, RV parking and a creek along the back on half an acre in Arkadelphia
+
+€224,215 · Arkadelphia, Arkansas · 215 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A beautifully updated brick ranch house from 1973 at 1350 Lee Street on about half an acre in Arkadelphia, Arkansas, minutes from Henderson State University, Ouachita Baptist University, shops and medical facilities. Three bedrooms, two baths, about 2,310 sq ft, fresh interior paint, stylish tile floors, a spacious floor plan, a sunroom overlooking the peaceful back yard, a detached shop, dedicated RV parking and a small creek along the back of the property. Property tax about US$1,852 a year. Asking US$240,000 (about €224,215), about €1,043/m².
+
+https://realhunt.co/deal/us-arkadelphia-house-224k-vzse
+
+### Cape Cod on a landscaped 1.2-acre corner lot with an island kitchen, a deck and a double garage in Alpena
+
+€224,215 · Alpena, Michigan · 234 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house from 1937 at 1460 Long Rapids Road on a beautifully landscaped 1.2 acre corner lot in one of the most sought-after neighbourhoods of Alpena, Michigan, a few minutes from town. Three bedrooms upstairs with a walk-in closet, two full baths, a bright open main floor, a spacious kitchen with a centre island and a bay window, a dining area overlooking the yard, a living room, main-floor laundry, a partly finished basement, a covered front porch, a back deck, an attached two-car garage and two outbuildings. Asking US$240,000 (about €224,215), about €958/m².
+
+https://realhunt.co/deal/us-alpena-house-224k-uvef
 
 ### 3-bedroom ranch house with sunroom and in-ground pool in Medway, Maine
 
@@ -1834,6 +2818,14 @@ This ranch has an eat-in kitchen, a sunny dining area and a living room with ori
 
 https://realhunt.co/deal/us-medway-ranch-sunroom-inground-pool-225k
 
+### Two-storey house with a deep screened porch, an upstairs suite and lovely gardens on a corner in the Garden District, Alexandria
+
+€227,485 · Alexandria, Louisiana · 249 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A two-storey house from 1920 at 2004 Albert Street on a corner lot in the heart of the Garden District of Alexandria, Louisiana, surrounded by well-kept gardens. Four bedrooms, three and a half baths, three bedrooms and two and a half baths downstairs, a private upstairs suite with a full bath and flexible space for guests, an office or media room, a turquoise front door, a deep screened porch, a brick walk, a carport and an 11 by 10 ft garden shed. Asking US$243,500 (about €227,485), about €914/m².
+
+https://realhunt.co/deal/us-alexandria-house-227k-eicg
+
 ### Move-in ready three-bedroom house a short walk from downtown Bedford, Virginia
 
 €227,700 · Bedford, Virginia · 109 m² · 3 bedrooms · RealHunt score 85 · added 2026-11-20
@@ -1841,6 +2833,54 @@ https://realhunt.co/deal/us-medway-ranch-sunroom-inground-pool-225k
 Asking US$249,996 (about €227,700) for a freshly updated 1960 house of about 109 m² in Bedford, a small town in the foothills of Virginia's Blue Ridge, within a short walk of the shops and restaurants downtown. It has three bedrooms, two full bathrooms, hardwood floors and a bright white kitchen with stainless appliances. The main costly items are recent: the roof was replaced in 2020, the heating and cooling system is four years old and the fridge one. Outside there is a lawn, a covered patio and a second sitting area under a metal canopy, plus a storage shed. Yearly property tax US$1,025, no HOA fee.
 
 https://realhunt.co/deal/us-bedford-va-move-in-ready-house-walk-to-downtown-250k
+
+### Circa 1900 Victorian-style house with a corner tower, a bay window and a covered porch in Houlton
+
+€228,886 · Houlton, Maine · 269 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A charming New England house from around 1900 with Victorian touches at 34 Pleasant Street on a 0.37 acre lot in Houlton, Maine. Four bedrooms including one on the ground floor, two full baths, a formal dining room, a living room with a bay window, a large eat-in kitchen with a stove, decorative trim, a distinctive corner tower, a covered front porch, updated electrics and plumbing and a third-floor attic with room to expand. Property tax about US$3,430 a year. Asking US$245,000 (about €228,886), about €851/m².
+
+https://realhunt.co/deal/us-houlton-house-229k-uhkk
+
+### Updated house with a 2024 granite kitchen, a new deck and a basement garage in the Canterberry subdivision, Gaffney
+
+€233,464 · Gaffney, South Carolina · 251 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A house from 1985 at 120 Chaucer Drive on a 0.37 acre lot in the Canterberry subdivision of Gaffney, South Carolina, cleaned inside and out and move-in ready. Three bedrooms, three full baths, about 1,712 sq ft of main living space plus a 992 sq ft basement with garage and ductwork in place, a kitchen completely remodelled in 2024 with new cabinets and granite worktops, HVAC replaced in 2023, a new water heater in 2024, fresh paint, new bedroom carpet, wood-look floors, a new 12 by 12 ft back deck, a new front door, blinds, lighting, fans, interior doors and gutters. Property tax about US$928 a year. Asking US$249,900 (about €233,464), about €930/m².
+
+https://realhunt.co/deal/us-gaffney-house-233k-9xcf
+
+### Updated old-style house with Vermont mountain views, an oak kitchen, hardwood floors and a double garage on 1.45 acres near Plattsburgh
+
+€233,464 · Plattsburgh, New York · 226 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A tastefully updated old-style house at 3845 New York 22 on 1.45 acres with beautiful views of the Vermont mountains, close to Plattsburgh, New York. Three bedrooms, two baths, an updated kitchen with oak cabinets and newer appliances, hardwood floors in the living room, main bedroom and bonus room, French doors to a deck, a new heating system, an extra large room upstairs, a covered front porch, a deep lot, a detached two-car garage with an enclosed lean-to and a pre-inspection done. Property tax about US$4,048 a year. Asking US$249,900 (about €233,464), about €1,033/m².
+
+https://realhunt.co/deal/us-plattsburgh-house-233k-6ip5
+
+### 1918 farmhouse with barns, ponds, a creek and a double garage on 20 acres near Route 66 east of Vinita
+
+€233,558 · Vinita, Oklahoma · 254 m² · 6 bedrooms · RealHunt score 85 · added 2026-12-22
+
+An old farm place with a farmhouse from 1918 at 0002 E 280 Road east of Vinita, Oklahoma, one mile off Route 66 and minutes from Grand Lake and I-44, on about 20 acres with ponds and a creek. Six bedrooms (two off the office could become hobby or school rooms), two full baths, an office with a separate entry, a patio, a ramp to the back door, a fenced back yard, two large barns, a storage or milk barn, grain bins and a detached two-car garage; 40 more acres can be bought separately. Property tax about US$750 a year. Asking US$250,000 (about €233,558), about €920/m².
+
+https://realhunt.co/deal/us-vinita-house-234k-csec
+
+### Refreshed brick ranch with quartz worktops, new floors and a big privacy-fenced yard on a dead-end street in south Lake Charles
+
+€238,135 · Lake Charles, Louisiana · 230 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A beautifully refreshed brick ranch house from 1966 at 4511 Young Lane, tucked away on a quiet dead-end street in south Lake Charles, Louisiana, on 0.4 acres. Three bedrooms, two and a half baths, brand-new vinyl plank floors throughout, quartz worktops, stainless appliances, a bright, spacious floor plan, a two-car carport and a large privacy-fenced back yard; move-in ready. Asking US$254,900 (about €238,135), about €1,035/m².
+
+https://realhunt.co/deal/us-lake-charles-house-238k-enzu
+
+### Updated 1922 bungalow with a main-floor suite, built-in shelves, a new deck and a fenced yard in central Hastings
+
+€238,229 · Hastings, Nebraska · 256 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-maintained house from 1922 at 1230 N Kansas Avenue in the middle of Hastings, Nebraska, with many new updates. Three bedrooms, two baths, a main-floor main bedroom with its own bath, a family room with built-in shelves, a living room with hardwood floors, a kitchen-dining area, laundry hookups on the main floor and in the basement, a covered front porch, a beautiful new deck, a fully fenced back yard, a detached one-car garage and an unfinished basement. Asking US$255,000 (about €238,229), about €931/m².
+
+https://realhunt.co/deal/us-hastings-house-238k-f4gm
 
 ### Bright corner 2-bed condo with private patio and parking, Old Irving Park, Chicago
 
@@ -1865,6 +2905,30 @@ https://realhunt.co/deal/us-plantation-791-214-280k
 A 3-bed, 2-bath townhouse with panoramic lake views, freshly painted and move-in ready, with central A/C, an in-unit washer and dryer, a fireplace and a private back patio over the water. Two bedrooms are downstairs and one upstairs. Two assigned parking spaces, and a low HOA. Asking US$285,000.
 
 https://realhunt.co/deal/us-miramar-3625-23x-285k
+
+### Carefully kept split-entry house with an eat-in kitchen and an oversized garage on three corner lots in Clearfield
+
+€289,611 · Clearfield, Pennsylvania · 350 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+An exceptionally well-kept split-entry house from 1973 at 602 Arnold Avenue in an established neighbourhood of Clearfield, Pennsylvania, on three corner lots totalling 0.43 acres. Three bedrooms, two full baths and a half bath, about 2,500 sq ft of finished space, a wooden staircase, a spacious, bright living room, an eat-in kitchen with plenty of cabinets, hardwood in the dining area and an oversized two-car attached garage. Property tax about US$2,465 a year. Asking US$310,000 (about €289,611), about €827/m².
+
+https://realhunt.co/deal/us-clearfield-house-290k-h35m
+
+### Newly renovated six-bedroom house with a sunroom and multiple living spaces on a quiet cul-de-sac in Dothan
+
+€308,203 · Dothan, Alabama · 420 m² · 6 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A spacious, newly renovated house from 1975 at 610 Collingswood Drive on a quiet cul-de-sac in Dothan, Alabama. Six bedrooms, four and a half baths, about 4,500 sq ft, a newer roof, HVAC, kitchen, floors and appliances, two bedrooms, several living spaces, a formal dining room and a skylit sunroom with a half bath on the main level, and four bedrooms and two full baths upstairs. Asking US$329,900 (about €308,203), about €734/m².
+
+https://realhunt.co/deal/us-dothan-house-308k-p2yp
+
+### Well-kept ranch with a sunroom and frontage on the Thunder Bay River, a pole barn and 1.3 acres near Alpena
+
+€316,704 · Alpena, Michigan · 247 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-22
+
+A well-maintained ranch house from 1970 at 7038 Long Rapids Road near Alpena, Michigan, with peaceful frontage on the Thunder Bay River and 1.3 acres of lawn and gardens. Three bedrooms, one and a half baths, an updated kitchen with wood cabinets, a stone backsplash and a gas range, a spacious sunroom overlooking the back yard, a pole barn and a storage shed; move-in ready. Asking US$339,000 (about €316,704), about €1,282/m².
+
+https://realhunt.co/deal/us-alpena-house-317k-ffp7
 
 ### Updated corner house with impact windows in Greenbriar at Boca Chase (55+ community)
 
@@ -1985,6 +3049,22 @@ https://realhunt.co/deal/us-paris-house-93k-2ciy
 A house from 1890 at 334 Denison Parkway E in central Corning, New York. Four bedrooms and two bathrooms, a good-sized kitchen, first-floor laundry and a full bath downstairs, with another bath upstairs; most windows have been replaced. Off-street parking and two garages. Property tax about US$3,575 a year. Asking US$99,999 (about €93,422), about €584/m².
 
 https://realhunt.co/deal/us-corning-house-93k-avpk
+
+### Character house with a covered porch, a big deck and a three-car garage in Richmond, Indiana
+
+€99,963 · Richmond, Indiana · 138 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from about 1900 at 228 Randolph Street in Richmond, Indiana, with three or four bedrooms and two full baths. On the main floor a spacious kitchen with the appliances open to the dining room, a living room, a flex room, a bedroom, a full bath and laundry; upstairs two large bedrooms and a second full bath. Vinyl siding, a newer water heater, a covered front porch, a privacy-fenced back yard with a large wooden deck, a shed and a three-car detached garage (the seller pays for a new garage door at closing). Asking US$107,000 (about €99,963), about €724/m².
+
+https://realhunt.co/deal/us-richmond-house-100k-yatp
+
+### Bright move-in ready house with updated kitchen cabinets and a covered patio in a fenced yard in Leesville
+
+€100,430 · Leesville, Louisiana · 136 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A bright, move-in ready house at 1402 Aaron Avenue in Leesville, Louisiana. Three good-sized bedrooms, a bathroom, an updated interior, a kitchen with updated cabinets, a sensible layout and a spacious, fully fenced back yard with a covered patio. Asking US$107,500 (about €100,430), about €738/m².
+
+https://realhunt.co/deal/us-leesville-house-100k-zqyo
 
 ### Move-in ready updated three-bedroom house with a new kitchen in DuBois, Pennsylvania
 
@@ -2234,6 +3314,398 @@ A spacious house at 1029 W First Street in Oil City, Pennsylvania. Four bedrooms
 
 https://realhunt.co/deal/us-oil-city-house-131k-luyr
 
+### Charming house with two sitting rooms, a new kitchen floor and a garage at the end of a dead-end street in Norwich
+
+€135,463 · Norwich, New York · 158 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A charming house from 1910 at 36 Maydole Street, at the very end of a dead-end street in Norwich, New York, about four miles from the hospital. Two sitting rooms, a first-floor laundry, two full baths, three large bedrooms (one with a vaulted ceiling, one with a loft reached by a ladder), a kitchen with new flooring from September 2026, a 16 by 20 ft detached garage with a partly finished back room and a partly fenced yard with a playground. Property tax about US$3,607 a year. Asking US$145,000 (about €135,463), about €857/m².
+
+https://realhunt.co/deal/us-norwich-house-135k-wokz
+
+### Large raised ranch with four bedrooms, a new kitchen, a new roof and a lower-level kitchen in Binghamton
+
+€135,463 · Binghamton, New York · 171 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A large raised ranch house from 1959 at 12 Bond Street in Binghamton, New York. Four bedrooms with room for a fifth, three baths, a new roof, some new windows, new gutters, a new kitchen with new cabinets, worktops, floor, sink and appliances, new bedroom doors, and a lower level with two bonus rooms, a full bath and a second kitchen and dining area; a deck at the back. Property tax about US$4,654 a year. Asking US$145,000 (about €135,463), about €792/m².
+
+https://realhunt.co/deal/us-binghamton-house-135k-4ddy
+
+### Updated brick house with two en-suite bedrooms, a carport and a fenced yard near a walking trail in Pittsburg
+
+€140,041 · Pittsburg, Kansas · 170 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An updated brick house from 1969 at 419 W 5th Street in Pittsburg, Kansas, near the elementary school, a walking trail and the bypass. Three bedrooms (two with their own bath), two and a half baths, a spacious living room, a separate dining room, LVP floors throughout, an attached covered carport, a fenced back yard and extra parking at the back. Asking US$149,900 (about €140,041), about €824/m².
+
+https://realhunt.co/deal/us-pittsburg-house-140k-4p1y
+
+### Updated four-bedroom colonial with a modern kitchen near Seneca Lake in Geneva
+
+€140,041 · Geneva, New York · 168 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An updated colonial house from 1910 at 199 William Street in the Hildreth Hill part of Geneva, New York, a few minutes from the colleges, Seneca Lake and the restaurants and breweries of the Finger Lakes. Four spacious bedrooms, a full bath on each floor, an open modern kitchen with newer stainless appliances and butcher-block worktops, a dining room with built-in shelves, a private yard and a shared driveway with parking for up to four cars. Property tax about US$5,247 a year. Asking US$149,900 (about €140,041), about €834/m².
+
+https://realhunt.co/deal/us-geneva-house-140k-yv9b
+
+### Four-bedroom house with a bedroom balcony, covered porches and a dry full basement in Ogdensburg
+
+€144,806 · Ogdensburg, New York · 173 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from about 1900 at 726 Jay Street in Ogdensburg, New York, near parks, schools and shops. A bedroom and a full bath on the first floor, a double living room, a dining room with a decorative parquet floor and a kitchen with updated appliances; three spacious bedrooms and a large new bathroom upstairs, the main bedroom with its own side balcony. A full, very dry basement with windows, new insulated doors, covered porches at the front and side, a patio and a detached garage. Property tax about US$4,186 a year. Asking US$155,000 (about €144,806), about €837/m².
+
+https://realhunt.co/deal/us-ogdensburg-house-145k-1xvx
+
+### Beautifully renovated four-bedroom Cape Cod with a fenced yard and a garage near Binghamton University
+
+€148,543 · Binghamton, New York · 166 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully renovated Cape Cod house from 1950 at 9 Bradley Street in a residential part of Binghamton, New York, near Binghamton University, the hospitals and downtown. Four bedrooms, two and a half baths, many recent updates, a back deck, a fenced back yard and a detached garage. Property tax about US$3,226 a year. Asking US$159,000 (about €148,543), about €895/m².
+
+https://realhunt.co/deal/us-binghamton-house-149k-7qle
+
+### Move-in ready bungalow with hardwood floors, a back deck and a fenced yard in Richmond, Indiana
+
+€148,543 · Richmond, Indiana · 185 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A charming, move-in ready bungalow from 1936 at 112 SW 15th Street in Richmond, Indiana. Hardwood floors throughout, an open living and dining room, two bedrooms and a full bath on the main floor, a kitchen with good cabinets and all the appliances opening to a back deck; one or two more bedrooms and a full bath upstairs, a newly painted basement, a covered front porch, a fenced back yard and a detached garage. Property tax about US$333 a year. Asking US$159,000 (about €148,543), about €803/m².
+
+https://realhunt.co/deal/us-richmond-house-149k-lhjp
+
+### Well-kept three-bedroom house with two living areas, a newer roof and a two-car garage in Beaumont
+
+€149,383 · Beaumont, Texas · 173 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-maintained house from 1978 at 4404 Diamond Street in Beaumont, Texas. Three bedrooms, two baths, a formal dining room, a living area and a second living space, a breakfast area and a laundry room; a roof and air-conditioning system replaced two or three years ago, a generous yard, a covered carport and a two-car garage with extra storage. Property tax about US$3,743 a year. Asking US$159,900 (about €149,383), about €863/m².
+
+https://realhunt.co/deal/us-beaumont-house-149k-qxvw
+
+### Brick house with original hardwood floors, a one-year-old roof and a new screened porch in Dothan
+
+€149,477 · Dothan, Alabama · 179 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A brick house from 1960 at 511 Highland in a quiet, well-kept neighbourhood of Dothan, Alabama. Four bedrooms, two full baths, original hardwood floors throughout, a roof and a heating and cooling system only a year old, a brand-new screened porch, a new wooden ramp and a carport. Asking US$160,000 (about €149,477), about €835/m².
+
+https://realhunt.co/deal/us-dothan-house-149k-2odm
+
+### Newly renovated four-bedroom house with a newer furnace and replacement windows near Millikin University
+
+€149,944 · Decatur, Illinois · 190 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1960 at 1320 W Forest Avenue in Decatur, Illinois, near Millikin University, newly renovated inside and out. Four bedrooms, two baths, new floors, a newer furnace and water heater, replacement windows and new appliances to be installed. Property tax about US$1,308 a year. Asking US$160,500 (about €149,944), about €789/m².
+
+https://realhunt.co/deal/us-decatur-house-150k-azxz
+
+### Light-filled house with an enclosed porch, a walk-up attic and a fenced yard in Binghamton
+
+€153,214 · Binghamton, New York · 182 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious house from 1940 at 120 Mason Avenue in Binghamton, New York. Three bedrooms, a bathroom, a light-filled living and dining area, a walk-up attic for more living space, a basement for a gym, workshop or storage, an enclosed front porch, a back deck and a fully fenced yard; the roof, furnace and water heater are all under nine years old. Property tax about US$2,533 a year. Asking US$164,000 (about €153,214), about €842/m².
+
+https://realhunt.co/deal/us-binghamton-house-153k-csyk
+
+### Three-bedroom house with hardwood floors, a wood stove, a two-car garage and a greenhouse on three lots in DuBois
+
+€154,055 · DuBois, Pennsylvania · 193 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A two-storey house from 1930 at 36 McLane Avenue in DuBois, Pennsylvania, on three lots totalling about 0.74 acres. Three bedrooms, a bath, hardwood floors, a first-floor laundry, mudrooms at both entrances, an efficient wood-burning stove plus gas baseboard heating, two walk-in closets upstairs, a back patio, a large driveway, a detached two-car garage with a 220 volt panel and a greenhouse. Property tax about US$428 a year. Asking US$164,900 (about €154,055), about €798/m².
+
+https://realhunt.co/deal/us-dubois-house-154k-rxt0
+
+### Roomy four-bedroom house with a sunroom, a cathedral-ceiling main suite and new central air in Decatur
+
+€154,055 · Decatur, Illinois · 218 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A roomy house from 1962 at 4 Sandcreek Place in Decatur, Illinois. Four bedrooms including a main suite above the sunroom with a cathedral ceiling, its own bath and a walk-in closet, three baths, separate living and family rooms, a large kitchen, a formal dining room, a large sunroom addition, original hardwood floors upstairs, replacement windows and new central air in 2022; an attached garage. Property tax about US$4,456 a year. Asking US$164,900 (about €154,055), about €707/m².
+
+https://realhunt.co/deal/us-decatur-house-154k-u2wq
+
+### Beautifully updated house with two living rooms, granite worktops and a garden-tub main suite in Lawton
+
+€154,148 · Lawton, Oklahoma · 186 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully updated house from 1941 at 1106 NW Maple Avenue in Lawton, Oklahoma, far larger than it looks from the street. Three large bedrooms, two updated bathrooms, two separate living rooms, a dining room, stylish new floors, double-pane windows, a bright kitchen with granite worktops and a secluded main suite with a garden tub and a shower; a big back yard with mature trees and a detached garage. Property tax about US$945 a year. Asking US$165,000 (about €154,148), about €829/m².
+
+https://realhunt.co/deal/us-lawton-house-154k-frwo
+
+### Five-bedroom house with hardwood floors, a finished third floor and a covered porch on a corner lot in Clearfield
+
+€154,148 · Clearfield, Pennsylvania · 214 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1910 at 525 Martin Street in Clearfield, Pennsylvania, on a spacious corner lot. Five bright bedrooms, three baths, hardwood floors throughout, a completely finished third floor, a large kitchen and dining room with a brick wall and a covered porch. Property tax about US$2,177 a year. Asking US$165,000 (about €154,148), about €720/m².
+
+https://realhunt.co/deal/us-clearfield-house-154k-ubn1
+
+### Four-bedroom 1935 house with a huge covered porch, a carport and an outbuilding on a fenced lot in Duncan
+
+€158,726 · Duncan, Oklahoma · 201 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1935 at 1106 W Spruce Avenue in Duncan, Oklahoma, a few blocks from the park, the schools and the shops, on a 0.39 acre lot. Four bedrooms, two baths, a huge covered concrete front porch, a carport, a large fenced back yard and an outbuilding with an overhead garage door reached from the alley. It is ready for the next owner's touch. Asking US$169,900 (about €158,726), about €790/m².
+
+https://realhunt.co/deal/us-duncan-house-159k-onsu
+
+### Historic house with a covered porch, beautiful woodwork and big windows on a corner lot in El Dorado
+
+€163,490 · El Dorado, Kansas · 207 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A historic house from 1917 at 327 N Atchison Street on a spacious corner lot of nearly a third of an acre in El Dorado, Kansas. Four bedrooms (two on the main floor, two upstairs), a full bath plus a second toilet in the basement, a covered front porch, spacious rooms with beautiful woodwork and large windows, French doors, a formal dining room, a white kitchen with all appliances included, an unfinished basement with laundry and an oversized one-car garage. Property tax about US$3,244 a year. Asking US$175,000 (about €163,490), about €790/m².
+
+https://realhunt.co/deal/us-el-dorado-house-163k-4sed
+
+### Remodelled move-in ready four-bedroom house with a new metal roof and new appliances in Mobile
+
+€163,490 · Mobile, Alabama · 204 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A remodelled, move-in ready house at 726 Wilshire Road in Mobile, Alabama, with about 2,200 sq ft and modern updates throughout. Four bedrooms, two baths, new floors, a kitchen with an island and all-new appliances including a washer and dryer, a new metal roof, a new privacy fence and a carport. Property tax about US$1,013 a year. Asking US$175,000 (about €163,490), about €801/m².
+
+https://realhunt.co/deal/us-mobile-house-163k-dfdr
+
+### Two-storey house with a fireplace, a main-floor suite, two HVAC systems and a new 2024 garage in Arkansas City
+
+€163,490 · Arkansas City, Kansas · 229 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A two-storey house from 1921 at 1125 N A Street in Arkansas City, Kansas, near parks and the middle school. Four bedrooms, two baths, a main-floor main bedroom, bath and laundry, three more bedrooms and a bath upstairs, a staircase in the entrance hall, a living room with a fireplace, a kitchen with grey cabinets and stainless appliances, a sunny dining room, separate HVAC systems for each floor and a detached garage built in 2024. Property tax about US$3,366 a year. Asking US$175,000 (about €163,490), about €714/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-163k-xl7a
+
+### Well-kept 1906 Craftsman with window seats, built-in bookshelves and a deck on a fenced corner lot in Sapulpa
+
+€166,293 · Sapulpa, Oklahoma · 179 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well maintained Craftsman house from 1906 at 303 N Adams Street on a fenced corner lot in Sapulpa, Oklahoma. Three bedrooms, two full baths, a covered front porch, wood details throughout, an upstairs space with built-in window seats and storage, a flex room with built-in bookshelves for an office or reading room, a good-sized kitchen, inside laundry, a living and dining area opening to a wood deck, a carport and a partly fenced yard. Property tax about US$2,061 a year. Asking US$178,000 (about €166,293), about €929/m².
+
+https://realhunt.co/deal/us-sapulpa-house-166k-wge3
+
+### Charming house with refinished hardwood, a loft bedroom, a garage and a fenced patio yard in Alpena
+
+€168,068 · Alpena, Michigan · 188 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A charming house from 1949 at 319 Helen Street in Alpena, Michigan. Two bedrooms and a full bath on the main floor, an upstairs loft bedroom with its own half bath, a spacious eat-in kitchen, a separate dining area, a laundry closet, beautifully refinished hardwood floors, a large basement for storage, a detached garage and a fenced back yard with a patio. Asking US$179,900 (about €168,068), about €894/m².
+
+https://realhunt.co/deal/us-alpena-house-168k-9m4o
+
+### 1900 house with character on about an acre with mature trees, sheds and a two-car garage in Clinton
+
+€168,161 · Clinton, Iowa · 221 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1900 at 1355 23rd Avenue in Clinton, Iowa, on about an acre of land with mature trees. Four bedrooms, two baths, generous rooms with original-style trim and doors and beamed ceilings, ceiling fans, a full basement for storage and laundry, outbuildings and sheds and a detached two-car garage; ready for a new owner to add their own ideas. Property tax about US$2,218 a year. Asking US$180,000 (about €168,161), about €761/m².
+
+https://realhunt.co/deal/us-clinton-house-168k-byba
+
+### Four-bedroom 1925 house with a covered patio, an above-ground pool and a detached garage in Elmira
+
+€172,833 · Elmira, New York · 181 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A traditional house from 1925 at 229 Scottwood Avenue in Elmira, New York, on 0.13 acres. Four bedrooms, two baths, a front porch, a covered back patio, an above-ground pool, a fenced back yard, a shed and a detached garage. Property tax about US$4,136 a year. Asking US$185,000 (about €172,833), about €955/m².
+
+https://realhunt.co/deal/us-elmira-house-173k-bkfz
+
+### Brick split-level with five bedrooms, a beamed living room, wood-look floors and 0.44 acres in the heart of Dillon
+
+€176,570 · Dillon, South Carolina · 218 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A brick split-level house from 1961 at 331 E Reaves Avenue on 0.44 acres in the heart of Dillon, South Carolina, close to shops, restaurants, schools and downtown, with Little Pee Dee State Park nearby for fishing, kayaking and hiking. Five bedrooms, three baths, multiple living areas, a living room with a wood beam, wood-look floors, an open kitchen with white cabinets and a functional layout. Asking US$189,000 (about €176,570), about €810/m².
+
+https://realhunt.co/deal/us-dillon-house-177k-m3cn
+
+### Updated split-level house with a new roof and air in 2026 and a big fenced yard in Forest Highlands, Mobile
+
+€177,410 · Mobile, Alabama · 182 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An updated split-level house from 1959 at 5320 Colonial Oaks Drive N in Forest Highlands, Mobile, Alabama, near the neighbourhood park. Four bedrooms, two remodelled baths, fresh paint, new floors and original hardwood, granite kitchen worktops, new lighting, a large living room, a second family room, an oversized main suite with room for a sitting area, a finished recreation room, a new roof, heating and cooling system and water heater in 2026 and an oversized fenced yard. Property tax about US$1,323 a year. Asking US$189,900 (about €177,410), about €975/m².
+
+https://realhunt.co/deal/us-mobile-house-177k-ptm6
+
+### 1904 house with a carved wooden staircase, bay windows and a fireplace in Erie
+
+€177,504 · Erie, Pennsylvania · 216 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1904 at 604 E 21st Street in Erie, Pennsylvania, full of character and classic details. Four bedrooms, two baths, beautiful original woodwork, a grand carved staircase with a chandelier, bay windows, a fireplace with a wooden mantel, radiators, a covered front porch and a garage; ready for the next owner to make it shine. Property tax about US$2,403 a year. Asking US$190,000 (about €177,504), about €822/m².
+
+https://realhunt.co/deal/us-erie-house-178k-hmcm
+
+### Completely remodelled 1929 house with a new white kitchen, new floors, a new roof and HVAC and a full basement in Michigan City
+
+€182,175 · Michigan City, Indiana · 187 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A completely remodelled house from 1929 at 428 N Carroll Avenue in Michigan City, Indiana. Three bedrooms plus an office or extra bedroom, one and a half baths, new floors, fresh paint, a bright white kitchen with a new refrigerator, stove, dishwasher and microwave, a large dining area, main-level laundry, a full basement and a new HVAC system, water heater, roof and plumbing. Property tax about US$1,402 a year. Asking US$195,000 (about €182,175), about €974/m².
+
+https://realhunt.co/deal/us-michigan-city-house-182k-hzzh
+
+### Country house with a long front porch, new floors, two living areas and tongue-and-groove ceilings on 1.8 acres near Laurel
+
+€185,912 · Laurel, Mississippi · 208 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1967 at 4218 Mississippi 15 on 1.8 acres of land near Laurel, Mississippi, in the North Jones Elementary and West Jones High school districts. Three bedrooms, two and a half baths, a long covered front porch, all-new LVT floors and carpet, a formal dining room, two living areas, a main bedroom with tongue-and-groove wood ceilings and plenty of outdoor space. Property tax about US$2,336 a year. Asking US$199,000 (about €185,912), about €894/m².
+
+https://realhunt.co/deal/us-laurel-house-186k-7bkw
+
+### Bright 1900 house with a long front porch, high ceilings and wood floors above a stone wall in Joplin
+
+€185,912 · Joplin, Missouri · 224 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1900 at 222 N Joplin Avenue in Joplin, Missouri, raised above the street behind a stone retaining wall. Four bedrooms, two baths, about 2,400 sq ft, a long covered front porch, bright rooms with high ceilings, tall windows and wood floors and a back yard with mature trees; very low taxes. Property tax about US$968 a year. Asking US$199,000 (about €185,912), about €830/m².
+
+https://realhunt.co/deal/us-joplin-house-186k-6wd5
+
+### Victorian house with two living rooms, a granite kitchen, a hot tub deck and a four-car garage in downtown Norwich
+
+€185,912 · Norwich, New York · 246 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A Victorian house from 1900 at 47 Fair Street in the heart of downtown Norwich, New York, with over 2,600 sq ft. Five bedrooms (one downstairs that could be an office), three baths, two living rooms, a new furnace, a formal dining room with a tray ceiling, a kitchen with granite worktops, a breakfast bar and room for another table, front and back staircases, a second-floor laundry, a covered front porch, an upgraded back deck with a hot tub included, a fully fenced yard with a playhouse and a detached four-car garage. Property tax about US$6,172 a year. Asking US$199,000 (about €185,912), about €756/m².
+
+https://realhunt.co/deal/us-norwich-house-186k-e6x2
+
+### Private custom cabin with a long covered porch, pine interiors and an oversized carport among trees near Corinth
+
+€185,912 · Corinth, Mississippi · 214 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A custom wood cabin at 7 County Road 323 near Corinth, Mississippi, set back from the road among trees and a beautiful yard for plenty of privacy. Three bedrooms, two baths, two bedrooms and a bath downstairs, a bedroom, bath and open living area upstairs, pine walls and ceilings, an open staircase, a large covered front porch with swings, a storage building, an oversized carport and all appliances included. Property tax about US$514 a year. Asking US$199,000 (about €185,912), about €869/m².
+
+https://realhunt.co/deal/us-corinth-house-186k-6eyx
+
+### Completely remodelled five-bedroom house with refinished hardwood and a new kitchen on a big lot in east Decatur
+
+€186,753 · Decatur, Illinois · 196 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A completely remodelled one-and-a-half-storey house from 1952 at 3230 E Chestnut Avenue in a sought-after east-end neighbourhood of Decatur, Illinois, on 0.37 acres near the Children's Museum and Scovill Zoo. Five bedrooms, two baths, refinished hardwood floors, new LVP in the kitchen and an upstairs bedroom, a custom kitchen with all-new stainless appliances, two pantries and a breakfast nook, a professionally waterproofed basement and a carport. Property tax about US$3,427 a year. Asking US$199,900 (about €186,753), about €953/m².
+
+https://realhunt.co/deal/us-decatur-house-187k-jusp
+
+### White 1910 house with a deep front porch, bright updated rooms and a corner yard in Arkansas City
+
+€186,753 · Arkansas City, Kansas · 231 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A white house from 1910 at 126 N 3rd Street in Arkansas City, Kansas. Four bedrooms, two baths, about 2,480 sq ft, a deep covered front porch with a blue front door, bright updated living rooms with dark wood-look floors, a dining room with a chandelier, a white kitchen and a corner yard with mature trees. Property tax about US$3,361 a year. Asking US$199,900 (about €186,753), about €808/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-187k-stpa
+
+### Historic two-storey house with fireplaces, high ceilings and a deep porch across from Crawford Park in Mobile
+
+€186,846 · Mobile, Alabama · 198 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A historic two-storey house at 352 Ann Street S in Mobile, Alabama, directly across the street from Crawford Park with its dog park, running trails, tennis and pickleball courts, splash pad and playground. Original trim, high ceilings, hardwood floors, fireplaces, generous rooms, a deep covered front porch, two upstairs bedrooms including an oversized main bedroom, fresh paint, LVP in the kitchen and keeping room, an updated open kitchen, an updated laundry and a partly fenced back yard with a deck. The listing mentions an assumable mortgage at 2.8% for a qualifying buyer. Property tax about US$2,252 a year. Asking US$200,000 (about €186,846), about €944/m².
+
+https://realhunt.co/deal/us-mobile-house-187k-5ub5
+
+### Beautifully renovated 1920 house with wood floors, French doors and an open kitchen in historic downtown Laurel
+
+€190,303 · Laurel, Mississippi · 208 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully renovated house from 1920 at 836 N 8th Avenue in the heart of historic downtown Laurel, Mississippi, close to shops, restaurants and attractions. Three bedrooms, two baths, about 2,200 sq ft updated from top to bottom while keeping its character, wood floors, panelled walls, French doors, large windows, an open kitchen with dark cabinets and open shelves and a welcoming layout. Property tax about US$7,410 a year. Asking US$203,700 (about €190,303), about €915/m².
+
+https://realhunt.co/deal/us-laurel-house-190k-imkr
+
+### Recently remodelled seven-bedroom house with an open plan and a big back yard in Orange, Texas
+
+€196,170 · Orange, Texas · 214 m² · 7 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A large, recently remodelled house from 1964 at 1025 Henderson Avenue in Orange, Texas, on almost half an acre. Seven bedrooms, three baths, an open floor plan with room for a large or multi-generation family, a kitchen with wood cabinets and a breakfast bar, a covered front porch and a large back yard for entertaining. Property tax about US$2,876 a year. Asking US$209,980 (about €196,170), about €917/m².
+
+https://realhunt.co/deal/us-orange-house-196k-miln
+
+### 1910 house with fine woodwork, pocket doors, a wraparound porch, third-floor bonus rooms and a fenced yard in Antigo
+
+€199,925 · Antigo, Wisconsin · 217 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1910 at 522 Lincoln Street in Antigo, Wisconsin, full of character. Four bedrooms, two full baths, beautiful woodwork and sliding pocket doors, a covered porch, a wood staircase, a kitchen, a dining area, a den, a living room, a main-floor main bedroom with direct access to a full bath, main-floor laundry, three bedrooms and a bath upstairs, two bonus rooms on the third floor, a fully fenced yard and a paved drive to a two-car detached garage. Property tax about US$2,857 a year. Asking US$214,000 (about €199,925), about €921/m².
+
+https://realhunt.co/deal/us-antigo-house-200k-x4lq
+
+### Four-bedroom 1951 house with brick floors, a beamed den and a kitchen island in Broadmoor Terrace, Shreveport
+
+€200,392 · Shreveport, Louisiana · 242 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house from 1951 at 196 Bruce Avenue in Broadmoor Terrace, Shreveport, Louisiana, among mature shade trees. Four bedrooms, two baths with refinished tubs, fresh paint, new blinds and bedroom carpet, brick floors in the living areas and kitchen, a bright kitchen with white cabinets, subway tile, an island and a gas range, a large den with wood panelling and exposed beams, a laundry room, a fenced yard, covered parking and a garage. Asking US$214,500 (about €200,392), about €828/m².
+
+https://realhunt.co/deal/us-shreveport-house-200k-ytlb
+
+### Updated three-bedroom house right on the Red Lake River with a deck and a heated hobby room in Crookston
+
+€200,859 · Crookston, Minnesota · 192 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An updated house from 1950 at 526 Washington Avenue in Crookston, Minnesota, right on the Red Lake River on 0.58 acres. Three bedrooms, two baths, new vinyl siding, windows and floors, a patio and a deck with river views, room to relax and fish by the water, a garage and an extra heated room behind it for hobbies or entertaining; move-in ready. Property tax about US$1,774 a year. Asking US$215,000 (about €200,859), about €1,046/m².
+
+https://realhunt.co/deal/us-crookston-house-201k-zriv
+
+### Rebuilt 1958 house with new systems, hardwood floors, a granite kitchen and a new deck in Florence
+
+€204,596 · Florence, Alabama · 209 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully rebuilt, move-in ready house from 1958 at 202 Bayless Avenue in Florence, Alabama, on 0.36 acres. Four bedrooms, two baths, new HVAC systems, roof, siding, windows, plumbing, wiring and appliances, hardwood floors in the living and dining areas, a kitchen with custom cabinets and new granite, a den or office, a lower level with an oversized bedroom with two walk-in closets, a second living room and a big laundry, a tankless gas water heater, LED lighting, a new back deck with a gas grill hookup, a carport with a 220 volt outlet and an outdoor shower. Property tax about US$1,091 a year. Asking US$219,000 (about €204,596), about €979/m².
+
+https://realhunt.co/deal/us-florence-house-205k-uy6z
+
+### Completely remodelled five-bedroom house with a fireplace wall, a granite kitchen and a spa-style suite in Fort Dodge
+
+€204,596 · Fort Dodge, Iowa · 200 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A completely remodelled, move-in ready house at 1117 S 18th Street in Fort Dodge, Iowa. Five bedrooms, four baths, two spacious living areas on the main floor with a long fireplace wall, an updated kitchen with granite worktops, main-floor laundry, a private main suite with a walk-in shower, a soaking tub and a large walk-in closet, three more bedrooms and a bath upstairs, a finished basement with another bath, a covered front porch and an attached 13 by 30 ft garage. Asking US$219,000 (about €204,596), about €1,023/m².
+
+https://realhunt.co/deal/us-fort-dodge-house-205k-k0k8
+
+### Remodelled 1912 house with a huge kitchen, French doors to the patio and an extra lot in St. Joseph
+
+€205,437 · St. Joseph, Missouri · 223 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully remodelled house from 1912 at 1809 Pacific Street in St. Joseph, Missouri, sold together with the adjoining lot at 1807 Pacific Street. Four bedrooms, three baths, spacious rooms, a large living room, a huge kitchen with grey cabinets, white worktops and stainless appliances, French doors to a patio and an expansive yard, alley access, a concrete driveway and parking at the back. Asking US$219,900 (about €205,437), about €921/m².
+
+https://realhunt.co/deal/us-st-joseph-house-205k-rl72
+
+### 1931 house with an enclosed sun porch, wood-framed doorways, a finished basement and a fruit garden in Wausau
+
+€205,437 · Wausau, Wisconsin · 196 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A charming one-and-a-half-storey house from 1931 at 129 N 2nd Avenue in Wausau, Wisconsin. Four bedrooms, three baths (two half), a bright finished enclosed porch, wood-framed doorways, a main floor with a living area, a bedroom, a kitchen with wood cabinets and stainless appliances and a dining room, three spacious bedrooms upstairs, a large finished basement, an expansive back yard with raspberry bushes and apple, pear and plum trees and a detached two-car garage. Asking US$219,900 (about €205,437), about €1,048/m².
+
+https://realhunt.co/deal/us-wausau-house-205k-4ka7
+
+### Fully renovated four-bedroom house with a quartz kitchen, new roof, rewiring and two HVAC systems near downtown Beckley
+
+€205,531 · Beckley, West Virginia · 248 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A house at 119 First Avenue just off downtown Beckley, West Virginia, renovated from top to bottom, close to WVU Tech, shops, restaurants and the I-64 and I-77 corridor. Four bedrooms, two full baths, nearly 2,700 sq ft, a new roof, new plumbing, a complete rewire, separate heating and cooling systems for each floor, beautifully refinished hardwood floors and a brand-new kitchen with quartz worktops; move-in ready. Asking US$220,000 (about €205,531), about €829/m².
+
+https://realhunt.co/deal/us-beckley-house-206k-hcrj
+
+### Raised coastal-style house with soaring wood ceilings, wide decks and a big workshop on a fenced corner lot in Slidell
+
+€205,531 · Slidell, Louisiana · 201 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A raised Louisiana coastal-style house from 1974 at 108 Faciane Lane on a 0.38 acre corner lot in Slidell, Louisiana. Three bedrooms, two full baths, 2,159 sq ft, a main level with soaring ceilings, warm wood panelling and an upstairs loft, an open living and dining area, lots of natural light, a kitchen with generous cabinets, expansive upper decks over a large fenced back yard and an oversized enclosed garage and workshop below. Asking US$220,000 (about €205,531), about €1,023/m².
+
+https://realhunt.co/deal/us-slidell-house-206k-7tph
+
+### Updated move-in ready house with a white kitchen, a basement family room and an office in Hays
+
+€209,268 · Hays, Kansas · 229 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An updated, move-in ready house from 1962 at 1300 Eisenhower Road in Hays, Kansas. Four bedrooms, two and a half baths, a spacious living room, a white kitchen, three bedrooms on the main floor, a basement family room, bedroom, bath and office or rec room, an HVAC system updated in the last two years, a new roof about to be installed and a garage. Property tax about US$2,691 a year. Asking US$224,000 (about €209,268), about €914/m².
+
+https://realhunt.co/deal/us-hays-house-209k-szqe
+
+### Brick 1949 house remodelled top to bottom with a screened porch and a big detached garage in Linden Heights, Pine Bluff
+
+€210,202 · Pine Bluff, Arkansas · 236 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A brick single-storey house from 1949 at 1300 W 28th Avenue in the Linden Heights area of Pine Bluff, Arkansas, totally remodelled from top to bottom with new floors and walls and a striking new kitchen. Three bedrooms, two baths, about 2,541 sq ft, central heating and air, an open porch, a screened porch, a 720 sq ft detached garage, a concrete driveway, a patio and wood fencing on almost half an acre; very low taxes. Property tax about US$474 a year. Asking US$225,000 (about €210,202), about €891/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-210k-f4sl
+
+### Refreshed white brick house with a sunken living room, a butcher-block island kitchen and a double garage in Paragould
+
+€210,202 · Paragould, Arkansas · 207 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A refreshed white brick house from 1982 at 407 Meriwether in an established neighbourhood of Paragould, Arkansas, with mature trees. Three large bedrooms, a bonus room for an office or playroom, two full baths, fresh paint, updated floors, a unique sunken living room with a fireplace, a kitchen with a butcher-block island and stainless appliances, a two-car garage and a privacy-fenced back yard. Property tax about US$1,745 a year. Asking US$225,000 (about €210,202), about €1,015/m².
+
+https://realhunt.co/deal/us-paragould-house-210k-29lf
+
+### Rambler with a wood stove, a sunroom, a recreation room and a double garage near the Mississippi in Saint Cloud
+
+€210,202 · Saint Cloud, Minnesota · 216 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A charming rambler from 1956 at 1119 15th Avenue S in a desirable neighbourhood of Saint Cloud, Minnesota, minutes from downtown and the Mississippi River. Four bedrooms, two baths, beautifully kept landscaping, a concrete driveway, a living room, a dining room and a kitchen with white cabinets, a family room with a wood-burning stove, a lower level with a bedroom, a bath and a recreation room, a sunroom, a spacious back yard and a detached two-car garage. Property tax about US$2,538 a year. Asking US$225,000 (about €210,202), about €973/m².
+
+https://realhunt.co/deal/us-saint-cloud-house-210k-au6d
+
 ### Top-floor 2-bed condo with balcony, parking and storage, Irving Park, Chicago
 
 €210,782 · Irving Park, Chicago, Illinois · 102 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-02
@@ -2241,6 +3713,22 @@ https://realhunt.co/deal/us-oil-city-house-131k-luyr
 A top-floor condo with 2 bedrooms, hardwood floors, an enclosed dining room that can be an office or third bedroom, a sunny living room opening to a private balcony, an assigned parking space and storage. HOA about $365 a month.
 
 https://realhunt.co/deal/us-chicago-irving-park-4337-230k
+
+### Beautifully renovated brick ranch with a new kitchen, a new third bath, a fireplace and a sunroom under pines in Union
+
+€219,077 · Union, South Carolina · 242 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully renovated, move-in ready brick ranch house from 1986 at 829 Duncan Bypass in Union, South Carolina, under tall pines. Four bedrooms, three baths including a new third bath, a brand-new modern kitchen, a new HVAC system, updated baths, refinished floors, a bright living room with a fireplace, a gorgeous sunroom and bright, spacious rooms. Property tax about US$3,865 a year. Asking US$234,500 (about €219,077), about €905/m².
+
+https://realhunt.co/deal/us-union-house-219k-wmlu
+
+### 1880 house with 10 ft ceilings, wood trim, hardwood floors and a three-season room in Dowagiac
+
+€219,451 · Dowagiac, Michigan · 265 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious house from 1880 at 106 Hamilton Street in Dowagiac, Michigan, full of character. Four bedrooms, two baths, 10 ft ceilings on most of the main floor, beautiful wood trim and crown moulding, hardwood floors, a wood front door with side lights, a three-season room, central air, newer roof shingles and a garage. Property tax about US$4,002 a year. Asking US$234,900 (about €219,451), about €828/m².
+
+https://realhunt.co/deal/us-dowagiac-house-219k-yc2v
 
 ### Remodeled lakefront townhouse with impact windows in Pembroke Pines
 
@@ -2250,6 +3738,110 @@ A fully remodeled 2-bed, 2-bath townhouse of 1,040 sq ft with porcelain floors, 
 
 https://realhunt.co/deal/us-pembroke-pines-8956-245k
 
+### One-owner rambler with a granite kitchen, a fenced yard with a pool and no rear neighbours in Saint Cloud
+
+€224,122 · Saint Cloud, Minnesota · 207 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A very clean one-owner rambler from 1962 at 2305 10th Avenue S on a 0.39 acre lot with no back-yard neighbours in Saint Cloud, Minnesota. Three bedrooms, two baths, an upgraded kitchen with granite worktops and stainless appliances, a large living room, a lower-level family room and office, steel siding, newer windows and roof, a large fenced back yard with a pool, a storage shed, flower gardens and an attached garage. Property tax about US$2,932 a year. Asking US$239,900 (about €224,122), about €1,083/m².
+
+https://realhunt.co/deal/us-saint-cloud-house-224k-llja
+
+### Well-kept ranch with wood-panelled rooms, a brick fireplace, a sunroom and a double garage in Dothan
+
+€224,122 · Dothan, Alabama · 206 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-maintained ranch house from 1978 at 103 Dover Court in Dothan, Alabama, on 0.39 acres. Three bedrooms, three baths, warm wood-panelled living and dining rooms, a brick fireplace, a sunroom, a fenced back yard, a two-car garage, an outdoor workshop, air-conditioning about two years old and a roof about ten years old. Asking US$239,900 (about €224,122), about €1,088/m².
+
+https://realhunt.co/deal/us-dothan-house-224k-wdtz
+
+### Raised ranch with a deck, a games room with pool table and a tuck-under garage a block from the golf course in Black River Falls
+
+€224,122 · Black River Falls, Wisconsin · 213 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A raised ranch house from 1973 at 1005 Golf Road on a corner lot a block from the golf course and the Little League field in Black River Falls, Wisconsin. Three bedrooms, two full baths, a bright living room, a dining area, a kitchen with wood cabinets, a lower-level games room with the pool table and bar fridge included, a back deck, a garden shed, a tuck-under two-car garage, appliances, two window air conditioners and an electric chair lift included and a one-year home warranty. Property tax about US$2,980 a year. Asking US$239,900 (about €224,122), about €1,052/m².
+
+https://realhunt.co/deal/us-black-river-falls-house-224k-3zxa
+
+### Split-level house with a screened deck over a big back yard in East View Acres, Madisonville
+
+€224,122 · Madisonville, Kentucky · 249 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious split-level house from 1970 at 1700 South Drive in East View Acres, Madisonville, Kentucky, close to shops and restaurants, on 0.56 acres. Four bedrooms, three baths, over 2,600 sq ft, a kitchen with cream cabinets and a gas range, a sunny screened deck overlooking a generously sized back yard and a garage. Asking US$239,900 (about €224,122), about €900/m².
+
+https://realhunt.co/deal/us-madisonville-house-224k-muq7
+
+### Restored 1906 house with a turquoise door, a covered porch, hardwood floors and updated systems in Roanoke
+
+€224,169 · Roanoke, Virginia · 224 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious two-storey house from 1906 at 920 Dale Avenue in Roanoke, Virginia, full of original character. Three bedrooms, one and a half baths, beautiful hardwood floors, a black-railed staircase with panelled walls, a fireplace in the living room, updated wiring, plumbing and HVAC, a covered front porch, a partly fenced back yard with privacy, off-street parking and a storage building. Property tax about US$2,424 a year. Asking US$239,950 (about €224,169), about €1,001/m².
+
+https://realhunt.co/deal/us-roanoke-house-224k-c1cs
+
+### Country raised ranch with an updated kitchen, a jacuzzi bath, a pellet stove and a big deck near Bath
+
+€228,886 · Bath, New York · 219 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A move-in ready raised ranch house from 1995 at 6807 County Route 15 in a peaceful country setting near Bath, New York, on half an acre. Four bedrooms, a full bath with a jacuzzi tub, a beautifully updated kitchen, a formal dining room, upper and lower living rooms, a fully finished basement, a pellet stove, a spacious deck, a garage and several storage sheds. Property tax about US$5,703 a year. Asking US$245,000 (about €228,886), about €1,045/m².
+
+https://realhunt.co/deal/us-bath-house-229k-ajme
+
+### Updated ranch with an in-ground pool and a creek on a wooded acre in the G.W. Long school zone near Ozark
+
+€228,886 · Ozark, Alabama · 190 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An updated ranch house from 1972 at 358 County Road 54 near Ozark, Alabama, on about an acre of wooded land with wildlife and a creek running through the back yard, in the sought-after G.W. Long school zone. Four bedrooms, two baths, about 2,050 sq ft, a spacious two-car garage and a gunite in-ground pool. Asking US$245,000 (about €228,886), about €1,205/m².
+
+https://realhunt.co/deal/us-ozark-house-229k-vezf
+
+### Updated two-storey brick house with five bedrooms, two offices, a recreation room and a new roof under shade trees in Aiken
+
+€232,623 · Aiken, South Carolina · 246 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious brick two-storey house from 1966 at 462 Morgan Street NW on a lot with mature shade trees in Aiken, South Carolina. Five generously sized bedrooms, two updated baths, fresh paint, updated floors, modern lighting, a new roof, a formal living room, two office spaces, a spacious recreation room for games or fitness, an updated kitchen with stainless appliances, a large laundry room and an expansive garage and workshop area. Asking US$249,000 (about €232,623), about €946/m².
+
+https://realhunt.co/deal/us-aiken-house-233k-q91u
+
+### Bright ranch with hardwood floors, a fireplace, a suite with a deck and a second living area with kitchenette in Carbondale
+
+€233,464 · Carbondale, Illinois · 249 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A bright, inviting house from 1952 at 1004 S Taylor Drive in Carbondale, Illinois, on a third of an acre with large trees. Four bedrooms, three baths, large windows, hardwood floors, a living room with a fireplace and built-in shelves, a clean kitchen with a pantry, a second living space with its own kitchenette and outdoor access, a main bedroom with deck access, a walk-in closet and a bath with double sinks, an office and a covered carport. Property tax about US$5,616 a year. Asking US$249,900 (about €233,464), about €938/m².
+
+https://realhunt.co/deal/us-carbondale-house-233k-vcyw
+
+### Stately 1940 house with a columned portico, soaring ceilings, a granite island kitchen and an upstairs wet bar in historic Quincy
+
+€233,464 · Quincy, Florida · 283 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A stately house from 1940 at 220 N Jackson in historic Quincy, Florida. Three bedrooms, two baths, about 3,000 sq ft, a columned front portico, soaring ceilings and floor-to-ceiling windows, wood floors, a staircase to an upstairs landing and entertaining area with a wet bar, a kitchen with dark wood cabinets and a granite island, a fireplace and a main bedroom with a spacious sitting area. Asking US$249,900 (about €233,464), about €825/m².
+
+https://realhunt.co/deal/us-quincy-house-233k-nzbi
+
+### Five-bedroom ranch with a three-season room, a deck, a pergola and a double garage in Freeport
+
+€233,558 · Freeport, Illinois · 294 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A ranch house at 720 S Greenfield Drive in Freeport, Illinois, with plenty of space. Five bedrooms, three baths including a main suite, a formal living room, a kitchen with an eat-in area, a dining area and family room leading to a three-season room, a deck, a fenced yard with a new pergola and bench seating, a lower-level recreation room with two bedrooms, a full bath, the laundry and an office or storage room, newer floors and paint, a 2011 roof and an attached two-car garage. Asking US$250,000 (about €233,558), about €794/m².
+
+https://realhunt.co/deal/us-freeport-house-234k-aegb
+
+### Spacious house with a second-storey porch, a knotty pine room and a double garage close to town in Alpena
+
+€233,558 · Alpena, Michigan · 283 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious house from 1956 at 1136 Long Rapids Road in Alpena, Michigan, close to town and all its amenities. Three bedrooms, two baths, about 3,050 sq ft, a kitchen with wood cabinets and stainless appliances, a large family room, a knotty pine room with French doors, light wood-look floors, a charming second-storey porch, a fenced yard and an attached two-car garage. Asking US$250,000 (about €233,558), about €825/m².
+
+https://realhunt.co/deal/us-alpena-house-234k-5sov
+
+### Well-kept brick ranch with hardwood floors, a part-finished basement and a garage in the Hollins area of Roanoke
+
+€244,768 · Roanoke, Virginia · 239 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-maintained brick ranch house from 1967 at 631 Santee Road in the sought-after Hollins area of Roanoke, Virginia, near shops, restaurants, schools and I-81. Three bedrooms, one and a half baths, beautiful hardwood floors, a kitchen with wood cabinets and stainless appliances, a partly finished basement plus an unfinished area for storage or a workshop, a detached one-car garage and a level yard. Property tax about US$2,704 a year. Asking US$262,000 (about €244,768), about €1,024/m².
+
+https://realhunt.co/deal/us-roanoke-house-245k-aiyc
+
 ### Updated 1,605 sq ft corner flat on Lake Maule with a wraparound balcony
 
 €246,400 · Aventura, Miami-Dade, Florida · 149 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-07
@@ -2257,6 +3849,46 @@ https://realhunt.co/deal/us-pembroke-pines-8956-245k
 A large updated two-bedroom, two-bath corner flat with wood floors, a modern white kitchen with a breakfast bar, a bright living and dining room and two balconies, one wrapping around the living room. It sits on Lake Maule in a building with a marina, pools and tennis, near Aventura Mall and the new Brightline station. Asking US$275,000 (about €246,400), 1,605 sq ft (149 m²).
 
 https://realhunt.co/deal/us-aventura-18011-705-275k
+
+### Remodelled white brick cottage of about 3,000 sq ft with two main suites, a fireplace and a workshop in Lawton
+
+€247,571 · Lawton, Oklahoma · 279 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A white brick house from 1943 at 1306 NW Ash Avenue in Lawton, Oklahoma, totally remodelled two years ago, with about 3,000 sq ft. Three bedrooms including two main suites, three baths, two living areas, a living room with a fireplace, an arched green front door, a covered porch, a new tankless water heater, a water softener and a workshop with a half bath and a new garage door. Property tax about US$2,680 a year. Asking US$265,000 (about €247,571), about €887/m².
+
+https://realhunt.co/deal/us-lawton-house-248k-bxdr
+
+### Spacious brick ranch with an island kitchen, a panelled den with a fireplace and a covered patio on 2.25 acres in Lake Charles
+
+€252,242 · Lake Charles, Louisiana · 258 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious brick ranch house from 1971 at 4130 Longpine Lane in Lake Charles, Louisiana, on about 2.25 acres. Four bedrooms, two baths, about 2,775 sq ft, a tiled entrance hall, generous living areas, a wood-panelled den with a brick fireplace and built-in shelves, a roomy kitchen with plenty of cabinets and an island, natural light throughout and a large covered outdoor area; ready for your own touches. Asking US$270,000 (about €252,242), about €978/m².
+
+https://realhunt.co/deal/us-lake-charles-house-252k-qqbg
+
+### Brick ranch with mountain views, hardwood floors and a garage in North County, Roanoke
+
+€256,726 · Roanoke, Virginia · 242 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-maintained brick ranch house from 1971 at 6641 Bryant Lane in North County, Roanoke, Virginia, with mountain views. Three bedrooms, two full baths, hardwood floors throughout the main level, a kitchen with wood cabinets and a peninsula, an unfinished lower level with a garage for future living space or storage, a patio, two storage sheds, new septic lines and a distribution box in 2026 and a roof about seven years old. Property tax about US$2,480 a year. Asking US$274,800 (about €256,726), about €1,061/m².
+
+https://realhunt.co/deal/us-roanoke-house-257k-i3fe
+
+### Restored 1920 Victorian with a wraparound porch, new systems, refinished hardwood and a sauna in Marshall
+
+€257,380 · Marshall, Texas · 254 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A Victorian house from 1920 at 515 E Houston Street in Marshall, Texas, with permitted and inspected upgrades completed in 2021. Four bedrooms, three baths, a wraparound porch, a new architectural shingle roof with a 35-year warranty, two new heating and cooling systems, new PEX and ABS plumbing, a tankless gas water heater, a new 300 amp panel and wiring, refinished original hardwood floors, a fireplace, a kitchen with quartz worktops, Italian tile and an apron sink, a remodelled laundry and mud room, a half bath with a four-person infrared sauna, a refurbished clawfoot tub, a workshop with its own power, a carport and a brick patio; the house won the Marshall Beautification Award. Property tax about US$4,277 a year. Asking US$275,500 (about €257,380), about €1,013/m².
+
+https://realhunt.co/deal/us-marshall-house-257k-eae3
+
+### Brick ranch with country views, a new well and septic, Andersen windows and a big deck just outside Hastings
+
+€266,256 · Hastings, Nebraska · 248 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-maintained brick ranch house from 1968 at 2760 S Baltimore Avenue just outside Hastings, Nebraska, with a country feel and wide views. Two generously sized bedrooms with hardwood floors, two baths, a spacious living area, main-floor laundry, newer carpet and LVP, Andersen windows, a new well and septic system under five years old, a roof about six years old, a large deck under two years old, a fenced back yard, a spacious basement with an egress window and an attached two-car garage. Property tax about US$1,755 a year. Asking US$285,000 (about €266,256), about €1,074/m².
+
+https://realhunt.co/deal/us-hastings-house-266k-mbhf
 
 ### Guard-gated lakeside condo with an oversized balcony at the Atriums, Kendall
 
@@ -2274,6 +3906,14 @@ A 2-bedroom garden unit in an all-brick building in East Lakeview, steps from Ha
 
 https://realhunt.co/deal/us-chicago-lakeview-746-295k
 
+### Updated ranch on over an acre with a cherry kitchen, hardwood floors, a bar room and a double garage near Binghamton
+
+€270,833 · Binghamton, New York · 233 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-maintained, updated ranch house from 1971 at 21 Edwards Road in Binghamton, New York, on over an acre of lawn with wooded hills around. Three bedrooms, one and a half baths, a new Trex front porch with an awning, a breezeway into an eat-in cherry kitchen with stainless appliances and a breakfast bar, a large living room with original hardwood floors, mini-splits in every room, a new oil tank and water softener, a finished lower level with a bar, a back deck and an attached two-car garage. Property tax about US$4,749 a year. Asking US$289,900 (about €270,833), about €1,162/m².
+
+https://realhunt.co/deal/us-binghamton-house-271k-guyx
+
 ### Renovated vintage 1-bedroom condo with fireplace near the lake, Lakeview, Chicago
 
 €274,961 · Lakeview, Chicago, Illinois · 107 m² · 1 bedrooms · RealHunt score 84 · added 2026-12-02
@@ -2281,6 +3921,86 @@ https://realhunt.co/deal/us-chicago-lakeview-746-295k
 An updated 1-bedroom condo of about 1,147 sq ft in East Lakeview: new floors and paint, a renovated kitchen with new cabinets and quartz, a living room with a classic fireplace and a separate dining area, close to Lake Michigan and parks. HOA about $490 a month.
 
 https://realhunt.co/deal/us-chicago-lakeview-2912-300k
+
+### Spacious brick ranch with three living areas, fireplaces and a carport on 0.75 acres in Southern Pines, Pine Bluff
+
+€279,335 · Pine Bluff, Arkansas · 362 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious brick house from 1958 at 8 Southern Pines Drive in the established Southern Pines subdivision of Pine Bluff, Arkansas, on 0.75 acres under tall trees. Four bedrooms, four full baths, two bedrooms and baths with three separate living spaces and fireplaces on the main level, two more bedrooms and baths upstairs plus a room for a fifth bedroom or office, a bonus games room, a covered front porch, a carport and an extra room off the carport for a gym or office. Property tax about US$3,184 a year. Asking US$299,000 (about €279,335), about €772/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-279k-i6h2
+
+### Updated two-storey with a 2025 addition, a quartz island kitchen, two main suites and a workshop garage near Freeport
+
+€280,176 · Freeport, Illinois · 275 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A beautifully updated two-storey house at 2128 Lancaster Heights Road near Freeport, Illinois, in the sought-after Dakota school district, on a quiet lot with woodland and country views. Five bedrooms, three baths, a large 2025 addition with a new kitchen with maple cabinets, white quartz worktops, a breakfast bar and stainless appliances, solid bamboo floors in the living and dining rooms, solid oak floors upstairs, two main suites including one with a tiled spa bath and an attached tandem room, new furnaces in 2024, a new water softener, an attached garage and a detached garage-workshop. Asking US$299,900 (about €280,176), about €1,019/m².
+
+https://realhunt.co/deal/us-freeport-house-280k-uocy
+
+### Brick Tudor with a grand staircase, a sunroom, a porte cochere and a garage apartment in Old Town Beaumont
+
+€280,176 · Beaumont, Texas · 326 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A brick Tudor house at 2370 Harrison Avenue in the historic Old Town district of Beaumont, Texas, framed by a large mature oak, on a third of an acre. Four bedrooms, three baths, spacious formal living and dining rooms with hardwood floors, a large den with a full bath, a kitchen and breakfast room, a grand staircase, a screened porch or sunroom, a porte cochere, a detached two-car garage and a garage apartment with a kitchen and living or bedroom space. Property tax about US$5,938 a year. Asking US$299,900 (about €280,176), about €859/m².
+
+https://realhunt.co/deal/us-beaumont-house-280k-hefa
+
+### Spacious brick ranch of over 3,200 sq ft with several living areas, a 2025 roof and a pool in the West End of Beaumont
+
+€280,176 · Beaumont, Texas · 298 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A spacious brick ranch house at 3455 Evalon Avenue in the West End of Beaumont, Texas. Four bedrooms, three baths, over 3,200 sq ft, several living areas, a large kitchen with plenty of cabinets and counter space, nicely sized bedrooms, a 2025 roof, a privacy-fenced back yard with an in-ground pool and a two-car garage. Property tax about US$6,872 a year. Asking US$299,900 (about €280,176), about €940/m².
+
+https://realhunt.co/deal/us-beaumont-house-280k-szmg
+
+### Completely renovated brick ranch with a white island kitchen and a walk-out basement near Grandin Village in Roanoke
+
+€288,677 · Roanoke, Virginia · 247 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A completely renovated brick ranch house from 1958 at 2758 Beverly Boulevard SW on a quiet road a few moments from Grandin Village and minutes from downtown Roanoke, Virginia. Three bedrooms, one and a half baths, one-level living with an updated white kitchen with an island and new appliances, recessed lighting, LVP floors, fresh paint, a full walk-out basement for storage or a workshop, a private fenced back yard with a patio, a 2018 roof, gas heat, central air and a new water heater. Property tax about US$2,946 a year. Asking US$309,000 (about €288,677), about €1,169/m².
+
+https://realhunt.co/deal/us-roanoke-house-289k-amow
+
+### Updated Cape Cod with a pond, a family room, a den and a double garage on 2 acres near Binghamton
+
+€294,283 · Binghamton, New York · 268 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+An exceptionally updated Cape Cod house from 1970 at 2 Edison Avenue near Binghamton, New York, in the Susquehanna Valley school district, on 2 acres in a country setting with a pond. Four bedrooms, two baths, brand-new appliances, new floors and paint, a family room, a den, a large back yard and a two-car garage. Property tax about US$6,158 a year. Asking US$315,000 (about €294,283), about €1,098/m².
+
+https://realhunt.co/deal/us-binghamton-house-294k-kxk7
+
+### Well-kept split-level with an in-ground pool, a screened patio and a top-floor suite on the south-west side of Binghamton
+
+€300,822 · Binghamton, New York · 260 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A carefully maintained split-level house from 1958 at 88 Aldrich Avenue on the south-west side of Binghamton, New York. Four bedrooms, two and a half baths, a main-floor den, half bath and laundry, a kitchen, living room and dining area, three bedrooms and a full bath on the next level, a large top-floor main suite, built-in storage, a lower-level family room, a fenced in-ground pool, a large screened concrete patio, a storage shed, extra insulation, updated electrical service, replacement windows and a garage. Property tax about US$7,159 a year. Asking US$322,000 (about €300,822), about €1,157/m².
+
+https://realhunt.co/deal/us-binghamton-house-301k-fi3s
+
+### Well-kept brick ranch with a white island kitchen, a hobby apartment and a workshop in the Spring Hill schools, Longview
+
+€302,691 · Longview, Texas · 292 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A well-kept brick ranch house from 1978 at 209 Cheryl Street in Longview, Texas, in the sought-after Spring Hill school district, on a third of an acre. Three bedrooms, two baths, two spacious living areas, a formal dining room, a white kitchen with an island and stainless appliances, hardwood in the entrance hall, plenty of storage, a separate apartment or craft room for guests, an office or hobbies, a workshop and a relaxing back yard. Property tax about US$1,055 a year. Asking US$324,000 (about €302,691), about €1,037/m².
+
+https://realhunt.co/deal/us-longview-house-303k-upao
+
+### Farmhouse on 11 acres with river frontage, a four-season porch, a heated garage and a big shed near Freeport
+
+€307,362 · Freeport, Illinois · 341 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A three-storey farmhouse at 1473 N Heine Road near Freeport, Illinois, on about 11 acres with Pecatonica River frontage at the end of a dead-end road. Three bedrooms, four baths, a kitchen with an eat-in area, a living room, a large four-season porch with windows on three sides and country views, an upstairs main suite, a finished lower level with a bath, an office and a rec room, a room with its own outside entrance for guests, a heated two-car garage and a 30 by 50 ft shed with a concrete floor and two overhead doors. Asking US$329,000 (about €307,362), about €901/m².
+
+https://realhunt.co/deal/us-freeport-house-307k-epe8
+
+### Brick house with a renovated quartz island kitchen, a bonus room and an oversized garage in Spring Hill, Mobile
+
+€308,296 · Mobile, Alabama · 268 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A brick house from 1964 at 559 Brawood Drive on a spacious lot in the sought-after Spring Hill neighbourhood of Mobile, Alabama, near schools, shops, hospitals and I-65. Four bedrooms, three baths, a living room, a dining room, a renovated eat-in kitchen with an island, custom cabinets, quartz worktops and stainless appliances overlooking the family room, a main bedroom with two closets and its own bath, a downstairs oversized bonus room, a fourth bedroom and bath, an oversized two-car garage and a covered back patio over a large yard. Property tax about US$1,463 a year. Asking US$330,000 (about €308,296), about €1,150/m².
+
+https://realhunt.co/deal/us-mobile-house-308k-h0sa
 
 ### Three-bedroom townhouse with a whole-floor primary suite and two decks, Norwood Park, Chicago
 
@@ -2329,6 +4049,14 @@ https://realhunt.co/deal/perryville-91599
 A house from 1920 at 9 Tracy Street in Massena, New York, on the St. Lawrence. A brand-new porch across the front, a spacious living room, a formal dining room with a built-in hutch, a well-equipped kitchen, a main-floor bathroom with a shower and a jetted tub and a den; three bedrooms and a second bath upstairs. Property tax about US$3,150 a year. Asking US$99,000 (about €92,489), about €701/m².
 
 https://realhunt.co/deal/us-massena-house-92k-ji85
+
+### Character house with high ceilings and two living areas on an oversized lot near downtown Alice
+
+€92,956 · Alice, Texas · 137 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+An older house at 712 E 2nd Street in Alice, Texas, full of character, on an oversized 0.34 acre lot close to downtown, the shops, restaurants, the county courthouse and the library. Two living areas with high ceilings, three bedrooms and two baths. Asking US$99,500 (about €92,956), about €679/m².
+
+https://realhunt.co/deal/us-alice-house-93k-66j0
 
 ### Two-bedroom 1890 house with a view of Barn Bluff a walk from downtown Red Wing
 
@@ -2385,6 +4113,14 @@ https://realhunt.co/deal/us-lake-charles-house-109k-daqt
 An American Foursquare from 1886 at 1010 E Knox Street in Galesburg, Illinois, remodelled in 2024 and ready to move into: new floors, fresh paint inside and out, a renovated kitchen with all new appliances, updated bathrooms and a new private bath for the main bedroom. A formal entry, two bright rooms joined by French doors, an eat-in kitchen, three large bedrooms and three full baths; a wrap-around porch and a garage. Property tax about US$3,010 a year. Asking US$119,000 (about €111,173), about €767/m².
 
 https://realhunt.co/deal/us-galesburg-house-111k-6rdl
+
+### Ranch house with a fireplace, a big basement and a fenced yard on almost a third of an acre in Arkansas City
+
+€112,014 · Arkansas City, Kansas · 134 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A ranch house from 1950 at 1416 W Kansas Avenue in Arkansas City, Kansas, on almost a third of an acre with schools about a mile away. Three bedrooms, two full baths, a living room with a fireplace and hardwood floors, a light-filled dining area, main-floor laundry hookups, an 876 sq ft unfinished basement for a gym, workshop or storage, new central heating and air, a fully fenced back yard and a detached garage with a carport. Property tax about US$1,069 a year. Asking US$119,900 (about €112,014), about €836/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-112k-owre
 
 ### Four-bedroom house with a covered front porch and a rear deck on a quiet street in Oil City
 
@@ -2465,6 +4201,14 @@ https://realhunt.co/deal/us-bloomington-house-121k-egvp
 A single-storey ranch house from 1946 at 2018 S Broadway Street in Pittsburg, Kansas, with 1,596 sq ft (148 m²) of living space on one level: four bedrooms, two full bathrooms, a kitchen with an island and a practical floor plan. It sits on a large 0.41 acre lot. Asking US$129,000 (about €120,516), about €814/m².
 
 https://realhunt.co/deal/us-pittsburg-house-121k-qv4q
+
+### Well-kept character house with original hardwood, a double living room and a three-stall garage in Ogdensburg
+
+€120,516 · Ogdensburg, New York · 131 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A large, beautifully maintained house from about 1900 at 414 Mansion Avenue in Ogdensburg, New York, on the St. Lawrence. A spacious foyer, a double living room, a generous kitchen, three bedrooms and a spacious bathroom upstairs and a walk-up attic for storage or more living space; original hardwood floors (also under the downstairs carpet) and well-kept woodwork throughout, a large lot with plenty of parking and a three-stall garage. Property tax about US$3,231 a year. Asking US$129,000 (about €120,516), about €920/m².
+
+https://realhunt.co/deal/us-ogdensburg-house-121k-lkc6
 
 ### One-level 1939 house with a brick porch and a detached garage in Richmond, Indiana
 
@@ -2578,6 +4322,14 @@ A house from 1968 at 302 Adams Street on a large corner lot in South Danville, I
 
 https://realhunt.co/deal/us-danville-house-131k-egkm
 
+### Spacious five-bedroom house with an enclosed porch and a two-car garage near Miller Pond in Elmira
+
+€130,792 · Elmira, New York · 163 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A two-storey house from about 1900 at 952 Erie Street in Elmira, New York, a short walk from Miller Pond, with over 1,700 sq ft. A large eat-in kitchen, a formal dining room, a first-floor bedroom or office, first-floor laundry and a half bath; four bedrooms and a full bath upstairs; an enclosed front porch, plenty of driveway parking and a detached two-car garage. Property tax about US$2,786 a year. Asking US$140,000 (about €130,792), about €802/m².
+
+https://realhunt.co/deal/us-elmira-house-131k-lsxd
+
 ### Three-bedroom house with a newer furnace and roof and a fenced yard in the village of Massena
 
 €130,792 · Massena, New York · 141 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
@@ -2594,6 +4346,38 @@ A house from about 1900 on a large corner lot at 501 N Perry Street in Titusvill
 
 https://realhunt.co/deal/us-titusville-house-131k-vuzj
 
+### Classic two-storey brick house with a grand foyer, hardwood floors and a butler's pantry in Uniontown
+
+€139,200 · Uniontown, Pennsylvania · 172 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A classic two-storey brick house from about 1900 at 141 Union Street just outside Uniontown, Pennsylvania. A grand foyer, hardwood floors throughout, a spacious living room, a formal dining room, a half bath, a kitchen with a butler's pantry; three generous bedrooms upstairs and a full bath with a walk-in closet; a partly finished basement, a multi-room attic, a covered front porch and a private back yard to bring back to life. Property tax about US$2,381 a year. Asking US$149,000 (about €139,200), about €809/m².
+
+https://realhunt.co/deal/us-uniontown-house-139k-byfj
+
+### Well-kept bright house with two covered porches and a jetted tub on a corner lot in Elmira
+
+€140,135 · Elmira, New York · 160 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained, move-in ready house from 1902 at 264 Lyon Street in Elmira, New York, on an easy-care corner lot, with over 1,700 sq ft and plenty of light. Three spacious bedrooms, one and a half baths (the full bath upstairs has a jetted tub and a separate shower), a first-floor bonus room for laundry, an office or another bedroom, fresh paint, new carpet and vinyl upstairs, a high-efficiency furnace, a covered front porch, a second covered porch off the kitchen and off-street parking. Property tax about US$2,786 a year. Asking US$150,000 (about €140,135), about €876/m².
+
+https://realhunt.co/deal/us-elmira-house-140k-xiiq
+
+### Country house restored from top to bottom with a new kitchen, new baths, a new roof and a new septic system near Leesville
+
+€147,608 · Leesville, Louisiana · 208 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A country house from 2004 at 1102 W Hawthorne Road near Leesville, Louisiana, beautifully restored from top to bottom and ready to move into. Three bedrooms, two full baths, new floors and paint throughout, a new kitchen with new cabinets, worktops, stove, fridge, microwave and dishwasher, new bathrooms, new lighting, a new roof and a new septic system. Asking US$158,000 (about €147,608), about €710/m².
+
+https://realhunt.co/deal/us-leesville-house-148k-1teh
+
+### Move-in ready split-foyer house with a finished lower level and a fenced yard in Erie
+
+€154,148 · Erie, Pennsylvania · 161 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious, move-in ready split-foyer house from 2002 at 1839 Linwood Avenue in Erie, Pennsylvania. An open living room, an eat-in kitchen, two bedrooms and a full bath on the main level; a third bedroom, a second full bath, a laundry, a family room and a bonus room on the finished lower level; a fully fenced private back yard with a deck, a shed and a driveway. A one-year home warranty comes with the sale. Property tax about US$2,373 a year. Asking US$165,000 (about €154,148), about €957/m².
+
+https://realhunt.co/deal/us-erie-house-154k-b2ct
+
 ### Brand-new 2024 log cabin surrounded by farmland in Kentucky
 
 €155,500 · Elk Horn, Kentucky · 114 m² · 2 bedrooms · RealHunt score 83 · added 2026-10-16
@@ -2601,6 +4385,334 @@ https://realhunt.co/deal/us-titusville-house-131k-vuzj
 A beautiful 2024 log cabin on a 1-acre lot surrounded by farmland in Elk Horn, Kentucky: 1,224 sq ft (114 m²) with a cathedral wood ceiling, a sage-green kitchen with a farmhouse sink and stainless appliances, hardwood floors, two bedrooms, a modern tiled bathroom and a covered front porch. The lot is part of a 29-acre tract. Asking $175,000 (about €155,500), about €1,364/m².
 
 https://realhunt.co/deal/us-kentucky-new-log-cabin-175k
+
+### Newly remodelled 1904 house with an island kitchen, wood-look floors, wood trim and a detached garage near the hospital in Cadillac
+
+€158,726 · Cadillac, Michigan · 158 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A newly remodelled house from 1904 at 801 Lester Street on a substantial lot in Cadillac, Michigan, very close to the hospital and an elementary school. Four bedrooms, one and a half baths, 1,700 sq ft of finished space, a kitchen with wood cabinets and an island, wood-look floors, dark wood door trim, a covered side entry, landscaped beds and a detached garage. Asking US$169,900 (about €158,726), about €1,005/m².
+
+https://realhunt.co/deal/us-cadillac-house-159k-hspp
+
+### Brick house with a huge bonus room, a jetted-tub main suite and two screened porches in West Memphis
+
+€158,726 · West Memphis, Arkansas · 179 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick house from 1980 at 1300 Goodwin Avenue in West Memphis, Arkansas. Three bedrooms, two baths, an inviting living area, a spacious kitchen with a breakfast bar, an oversized main suite with a jetted soaking tub, a separate shower and a custom walk-in closet, a huge bonus room opening to a screened back patio, a screened front porch, a one-car garage, a fenced back yard and a gated driveway. Property tax about US$959 a year. Asking US$169,900 (about €158,726), about €887/m².
+
+https://realhunt.co/deal/us-west-memphis-house-159k-ax1h
+
+### 1933 house with hardwood floors throughout, a white eat-in kitchen, a newer roof and furnace and a front porch in Niles
+
+€158,819 · Niles, Michigan · 174 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A charming house from 1933 at 1417 Oak Street in the City of Niles, Michigan. Three bedrooms, one and a half baths, hardwood floors throughout, a spacious eat-in kitchen with plenty of white cabinets, a formal dining area, a covered front porch, mature trees and a newer roof and furnace. Property tax about US$2,756 a year. Asking US$170,000 (about €158,819), about €913/m².
+
+https://realhunt.co/deal/us-niles-house-159k-y93m
+
+### Remodelled four-bedroom house with a 2024 roof and a two-car garage near the park in Pittsburg, Kansas
+
+€158,819 · Pittsburg, Kansas · 192 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1920 at 626 W Kansas Street in a nice neighbourhood of Pittsburg, Kansas, close to the grade school and the park. Four bedrooms, two baths, hardwood floors, lots of recent remodelling, a new roof in 2024, newer vinyl windows and a detached two-car garage. Asking US$170,000 (about €158,819), about €827/m².
+
+https://realhunt.co/deal/us-pittsburg-house-159k-wu2u
+
+### Spacious colonial with two covered porches, new furnace and air and parking for four cars in Greensburg
+
+€158,819 · Greensburg, Pennsylvania · 201 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious colonial house from 1940 at 702 Alexander Avenue in Greensburg, Pennsylvania. Three bedrooms, two baths, covered front and back porches, a tiled entrance hall, a kitchen and dining room with ceramic tile, a main-floor laundry and half bath, bonus rooms on both floors for a den, playroom or dressing room, a high-efficiency furnace from 2023, new air-conditioning in 2025, a new water heater in 2026 and a concrete parking area for up to four cars. Property tax about US$1,579 a year. Asking US$170,000 (about €158,819), about €790/m².
+
+https://realhunt.co/deal/us-greensburg-house-159k-pf6p
+
+### Spacious five-bedroom house with a covered porch, two living areas and a walk-up attic near downtown Hornell
+
+€163,397 · Hornell, New York · 217 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious, move-in ready house from about 1900 at 108 Chaddock Avenue in Hornell, New York, within walking distance of downtown. A covered front porch, a large flex room, a second living area, a bedroom and a full bath with laundry (washer and dryer stay) on the main floor, an eat-in kitchen with hardwood cabinets and two pantries next to the dining room; four more bedrooms and a second full bath upstairs, a walk-up attic, vinyl siding, replacement windows, updated systems and newer floors. Property tax about US$4,412 a year. Asking US$174,900 (about €163,397), about €753/m².
+
+https://realhunt.co/deal/us-hornell-house-163k-dkop
+
+### 1918 house with two covered porches, hardwood floors and the big repairs already done in Roanoke
+
+€163,444 · Roanoke, Virginia · 190 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1918 at 1032 15th Street in Roanoke, Virginia, with the big items already taken care of: a six-year-old roof, a heating and cooling system replaced in 2026, PEX water lines from the street through the whole house, tinted insulated windows, a French drain and a new storm door. Three bedrooms, a bath, hardwood and tile floors downstairs and hardwood under the carpet upstairs, two covered porches, a full basement with laundry hookups and a flat, fully fenced yard. Property tax about US$1,526 a year. Asking US$174,950 (about €163,444), about €860/m².
+
+https://realhunt.co/deal/us-roanoke-house-163k-kndq
+
+### Country ranch with a fireplace, two back decks and a two-car garage on over an acre near Charlotte
+
+€168,068 · Charlotte, Michigan · 178 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A ranch house from 1995 at 90 Flanders in a peaceful country setting on a paved road near Charlotte, Michigan, on 1.13 acres. Three bedrooms plus an office or fourth bedroom, a large bath, a living room and a family room with a fireplace at opposite ends of the house, a bay window, a covered front porch with wrought-iron railings, two back decks, a garage for two or more cars and a full basement with a new waterproofing system from May 2026. Property tax about US$2,540 a year. Asking US$179,900 (about €168,068), about €944/m².
+
+https://realhunt.co/deal/us-charlotte-house-168k-latc
+
+### Lovingly kept 1931 house with a long front porch, cherry kitchen and a two-car garage near Elmira College
+
+€168,068 · Elmira, New York · 188 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A meticulously kept house from 1931 at 660 W Washington Avenue in Elmira, New York, owned by one family for many years and a couple of blocks from Arnot Ogden Medical Center, LECOM and Elmira College. Three good-sized bedrooms, one and a half baths, a large, long front porch, a spacious living room and dining room, a kitchen with cherry cabinets and an eat-in nook, a sunroom off one bedroom, a back deck, a fenced back yard and a two-car garage. Property tax about US$4,997 a year. Asking US$179,900 (about €168,068), about €894/m².
+
+https://realhunt.co/deal/us-elmira-house-168k-o0nc
+
+### Well-kept updated house with a double garage and a vegetable garden in a quiet part of Austin
+
+€172,739 · Austin, Minnesota · 188 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well cared for house from 1946 at 804 13th Avenue SW in a quiet neighbourhood of Austin, Minnesota, updated throughout. Three bedrooms, two baths, wood floors, a kitchen with stainless appliances, a dry, liveable basement with good storage, a beautiful back yard with vegetables and flowers and a double garage; move-in ready. Property tax about US$1,504 a year. Asking US$184,900 (about €172,739), about €919/m².
+
+https://realhunt.co/deal/us-austin-house-173k-k8lu
+
+### Renovated blue two-storey house with a quartz kitchen, a new roof and a double garage near downtown Pontiac
+
+€172,739 · Pontiac, Illinois · 190 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A two-storey house from 1900 at 615 N Chicago Street in Pontiac, Illinois, on an extra-large 90 by 120 ft lot within walking distance of downtown, schools and parks, fully renovated over the last two years. Four bedrooms, two full baths, a family room, an entry living room, a main-floor main bedroom with its own bath, an updated kitchen with new cabinets, a quartz worktop and built-in pantry and hutch, a walk-up attic, a full basement, a new roof on the house and garage, 17 new windows, new floors, paint and mini-splits and a detached two-car garage with new doors. The seller provides a one-year home warranty. Property tax about US$2,656 a year. Asking US$184,900 (about €172,739), about €909/m².
+
+https://realhunt.co/deal/us-pontiac-house-173k-ouqa
+
+### Spacious four-bedroom house with an updated kitchen, a stained-glass window and a garage-office in Binghamton
+
+€172,833 · Binghamton, New York · 187 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1900 at 210 Clinton Street in Binghamton, New York, close to shops, services and bus lines. Four bedrooms, a full and a half bath on the first floor plus more upstairs, several living areas, brand-new floors and paint throughout, an updated kitchen with grey cabinets and stainless appliances, a stained-glass window, a covered front porch and a detached two-car garage with a half bath, an office area and storage. Property tax about US$5,926 a year. Asking US$185,000 (about €172,833), about €924/m².
+
+https://realhunt.co/deal/us-binghamton-house-173k-f4zm
+
+### Big private ranch on over three acres at the end of a dead-end road near Leesville
+
+€176,102 · Leesville, Louisiana · 277 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious ranch house from 1955 at 190 Roberts Acres Road near Leesville, Louisiana, on 3.18 acres at the end of a dead-end street with only two neighbours. Three bedrooms, two baths, about 3,000 sq ft, a covered front porch, wood-panelled living rooms with big windows onto the woods, a dining room, a large kitchen and a lot of privacy. Asking US$188,500 (about €176,102), about €636/m².
+
+https://realhunt.co/deal/us-leesville-house-176k-y0gr
+
+### Brick ranch with new windows, granite worktops, a family room and a fenced yard in El Dorado
+
+€177,037 · El Dorado, Arkansas · 201 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick ranch house from 1968 at 511 Casa Linda Drive in El Dorado, Arkansas. Three bedrooms, two baths, a formal living room and dining room, a large family room, new windows, granite worktops, a spacious laundry room, the washer, dryer and fridge included, a long carport, a covered patio and a fenced back yard; very low taxes. Property tax about US$310 a year. Asking US$189,500 (about €177,037), about €881/m².
+
+https://realhunt.co/deal/us-el-dorado-house-177k-n8fj
+
+### Stately 1905 house with a covered brick patio and a two-and-a-half-car garage on a corner lot in Hoopeston
+
+€177,410 · Hoopeston, Illinois · 204 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A stately house from 1905 at 804 E Washington Street in Hoopeston, Illinois, on a generous corner lot. New front steps into an airy entrance hall, a large living room with a fireplace and a dining room either side, a kitchen with updated worktops and floors, a half bath downstairs, three spacious bedrooms, a walk-in closet and a renovated bathroom upstairs, a basement with an updated furnace, water heater and reverse osmosis system, a covered brick patio and a 2.5-car garage. Property tax about US$4,296 a year. Asking US$189,900 (about €177,410), about €870/m².
+
+https://realhunt.co/deal/us-hoopeston-house-177k-7coz
+
+### Well-kept brick house with a fireplace, three garages and a new outbuilding on a fenced corner lot in West Memphis
+
+€177,410 · West Memphis, Arkansas · 185 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained brick house from 1956 at 1500 E Barton Avenue in West Memphis, Arkansas, on a corner lot close to downtown Memphis, Tennessee. Three bedrooms, two baths, over 1,900 sq ft, a living room with a fireplace, beams and French doors, a kitchen with wood cabinets and stainless appliances, an alarm system, all appliances included, a wrought-iron fence at the front, a wood fence at the back, three garages and a new outbuilding. Property tax about US$1,325 a year. Asking US$189,900 (about €177,410), about €959/m².
+
+https://realhunt.co/deal/us-west-memphis-house-177k-7pbo
+
+### Updated five-bedroom brick house with an open plan, a fireplace and a covered patio in Sherwood, Lawton
+
+€177,503 · Lawton, Oklahoma · 177 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious brick house from 1975 at 5320 NW Rotherwood Drive in the Sherwood neighbourhood of Lawton, Oklahoma, near shops, restaurants and entertainment. Five bedrooms, two baths, an open-concept living room with a fireplace and built-in shelves, wood-plank tile floors, recessed lighting, an updated kitchen with a large island and plenty of cabinets, a large pantry, a two-car garage and a covered back patio. Asking US$189,999 (about €177,503), about €1,003/m².
+
+https://realhunt.co/deal/us-lawton-house-178k-rpjd
+
+### Four-bedroom house with a vaulted great room, a fireplace, a new furnace and a double garage close to parks in Tomah
+
+€177,504 · Tomah, Wisconsin · 192 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1900 at 514 W Benton Street in Tomah, Wisconsin, close to parks, schools and shops. Four bedrooms, two baths, a great room with a vaulted ceiling, wood beams and a fireplace, a kitchen with wood cabinets, wood-look floors, a large yard, a two-car detached garage, a new furnace in January 2025 and a new metal roof over the great room in October 2025. Property tax about US$2,813 a year. Asking US$190,000 (about €177,504), about €924/m².
+
+https://realhunt.co/deal/us-tomah-house-178k-tgpy
+
+### Fully renovated 1945 house where every bedroom has its own bath, on a big lot in Napier Field near Dothan
+
+€181,241 · Dothan, Alabama · 184 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1945 at 282 Central Street in the quiet community of Napier Field near Dothan, Alabama, completely renovated this year. Three spacious bedrooms each with its own connecting bath plus a half bath for guests, fresh paint, new light fixtures, new kitchen appliances, a new water heater, vinyl siding, a covered porch, a sprawling 0.45 acre lot with a partly fenced section for pets, an attached carport and a detached two-car carport, a few minutes from the airport. Asking US$194,000 (about €181,241), about €985/m².
+
+https://realhunt.co/deal/us-dothan-house-181k-pnsh
+
+### Mid-century ranch with two living areas, a stone-topped kitchen and a long carport in Longview
+
+€181,241 · Longview, Texas · 209 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A mid-century ranch house from 1967 at 1505 Berry Lane in Longview, Texas, on a third of an acre. Three bedrooms, two baths, two spacious living areas with a brick feature wall, upgraded floors, a kitchen with stone worktops, a matching backsplash, lots of cabinets and a breakfast bar, a main suite with a walk-in shower and a large closet, walk-in closets with shelves in the other bedrooms and a long carport. The listing mentions an assumable loan at 3.85%. Property tax about US$4,429 a year. Asking US$194,000 (about €181,241), about €867/m².
+
+https://realhunt.co/deal/us-longview-house-181k-0w6m
+
+### Remodelled 1900 house with a wraparound porch, a new kitchen and new heating and air in Mexico, Missouri
+
+€182,175 · Mexico, Missouri · 202 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A charming one-and-a-half-storey house from 1900 at 726 W Monroe Street in Mexico, Missouri, beautifully remodelled and move-in ready. Three bedrooms (two on the main floor), a fully remodelled bath, a new kitchen with soft-close cabinets, new appliances and a tile backsplash, a breakfast nook, a formal dining room with a window seat, new floors throughout, a new HVAC system, an upstairs mini-split, a new water heater, gutters and water line, an unfinished basement, a wraparound porch and an 8 by 10 ft back deck; very low taxes. Property tax about US$682 a year. Asking US$195,000 (about €182,175), about €902/m².
+
+https://realhunt.co/deal/us-mexico-house-182k-hvyj
+
+### Big rambler with two kitchens, a family room and a large deck on a corner lot in Albert Lea
+
+€182,175 · Albert Lea, Minnesota · 235 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A big rambler house from 1951 at 430 Columbus Avenue on a corner lot in Albert Lea, Minnesota, in good shape. Two good-sized bedrooms and a flex room for a third on the main level, two baths, a near-formal dining area, a large front living room, a cosy back family room opening to a large deck, and downstairs a second big kitchen with a dining area and sitting room next to the tuck-under garage. Property tax about US$2,098 a year. Asking US$195,000 (about €182,175), about €775/m².
+
+https://realhunt.co/deal/us-albert-lea-house-182k-cgxy
+
+### Ranch with granite kitchen, a hot-tub bathroom, solar panels and a big fenced yard in the Mount Zion schools
+
+€182,175 · Decatur, Illinois · 206 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A ranch house from 1955 at 3045 Turpin Road in Decatur, Illinois, in the Mount Zion school district, on almost half an acre. Three bedrooms, two baths, a freshly painted open living room and kitchen with white cabinets, granite worktops and all appliances, a lower level with a large family room, a bar, a den and a bathroom with double sinks, a hot tub and a separate shower, a whole-house fan, a large fenced back yard with a pergola patio and a fenced dog run, and solar panels the seller will pay off with the right offer. Property tax about US$3,404 a year. Asking US$195,000 (about €182,175), about €884/m².
+
+https://realhunt.co/deal/us-decatur-house-182k-x9h4
+
+### Large move-in ready brick ranch with lots of storage and a workshop out back in Sulphur
+
+€184,978 · Sulphur, Louisiana · 183 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A move-in ready brick ranch house from 1962 at 248 Madison Street in Sulphur, Louisiana, on a third of an acre. Three large bedrooms, two baths, large living and dining areas with tile floors, a kitchen with wood cabinets and a skylight, a lot of storage inside and out, and an outbuilding for a den, workshop or hobby room. Asking US$198,000 (about €184,978), about €1,011/m².
+
+https://realhunt.co/deal/us-sulphur-house-185k-24n3
+
+### Bright brick ranch with refinished hardwood, a family room with a gas stove and a fenced yard in Newton
+
+€185,445 · Newton, Kansas · 212 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick ranch house from 1958 at 317 Alice Avenue in Newton, Kansas, freshly painted inside and on the exterior trim. Two bedrooms, two baths, refinished hardwood floors in the living room and bedrooms, a wall of windows, a kitchen with Corian worktops, a new microwave and fridge, a large added family room with a gas stove, mature shade trees, a fenced back yard, an attached garage and a storage shed. Property tax about US$3,507 a year. Asking US$198,500 (about €185,445), about €875/m².
+
+https://realhunt.co/deal/us-newton-house-185k-jwl3
+
+### Renovated 1827 carriage house with a four-season room, a pergola patio and an antique iron fence in Elmira
+
+€185,818 · Elmira, New York · 186 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+The Coleman carriage house from 1827 at 16 Coleman Avenue in Elmira, New York, renovated with a new roof, boiler, on-demand water heater, 200 amp service, LVP floors, kitchen appliances and paint inside and out. Three bedrooms, two baths, a four-season room, a poured patio with a pergola, no house immediately next door on either side, an antique wrought-iron fence that once belonged to the Langdon family, Mark Twain's in-laws, and a detached two-car garage by a spacious side yard. Property tax about US$4,683 a year. Asking US$198,900 (about €185,818), about €999/m².
+
+https://realhunt.co/deal/us-elmira-house-186k-yw8e
+
+### Clean brick house with a big living room, a covered patio and fruit trees in the garden in Marshall
+
+€185,912 · Marshall, Texas · 181 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A clean, cosy brick house from 1960 at 810 Caddo Street in Marshall, Texas. Three bedrooms, two baths, a spacious living area, a large dining room, durable wood-look tile floors, recent paint through most of the house, a new kitchen backsplash, a covered outdoor space that could become a carport and a garden with crabapple, persimmon and plum trees and herbs. Property tax about US$3,576 a year. Asking US$199,000 (about €185,912), about €1,027/m².
+
+https://realhunt.co/deal/us-marshall-house-186k-5g4d
+
+### Spacious split-level house with four bedrooms, a walk-out basement and a deck over a fenced yard in Richmond
+
+€185,912 · Richmond, Kentucky · 196 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious split-level house at 136 Hager Drive in Richmond, Kentucky, with over 2,100 sq ft. Four bedrooms, two baths, bright rooms, several living areas, a finished walk-out basement and a large deck overlooking the fenced back yard. Asking US$199,000 (about €185,912), about €949/m².
+
+https://realhunt.co/deal/us-richmond-house-186k-wyac
+
+### Spacious three-bath house with a big open kitchen-diner and a covered deck in Hastings
+
+€185,912 · Hastings, Nebraska · 225 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1910 at 1322 W 4th Street in Hastings, Nebraska. Three bedrooms, three baths, a large open kitchen and dining space for holidays and gatherings, wood floors in the bedrooms, newer air-conditioning, heating and water heater, a large covered deck and patio, a front porch and a driveway with room to add a garage. Property tax about US$2,898 a year. Asking US$199,000 (about €185,912), about €826/m².
+
+https://realhunt.co/deal/us-hastings-house-186k-idps
+
+### Freshly updated ranch with a stone fireplace, a grey kitchen and a lower-level family room in Hibbing
+
+€195,254 · Hibbing, Minnesota · 213 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A newly updated ranch house from 1960 at 416 Highland Drive in Hibbing, Minnesota. Three bedrooms, two baths, fresh paint, new light fixtures and hardware, an open floor plan with a stone fireplace and wood floors, a kitchen with grey cabinets and stainless appliances, a lower-level family room ready for a movie or games room and an attached garage. Property tax about US$2,082 a year. Asking US$209,000 (about €195,254), about €917/m².
+
+https://realhunt.co/deal/us-hibbing-house-195k-pmt7
+
+### 1910 house with beautiful woodwork, a new roof, a covered porch and a fenced yard in Connellsville
+
+€196,095 · Connellsville, Pennsylvania · 178 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+An attractive house from 1910 at 1212 Vine Street in Connellsville, Pennsylvania, full of character. Three bedrooms, two baths, beautiful woodwork, a new roof, a covered front porch, a back patio, a sizeable living room, a dining room, an extra room for an office or games, a kitchen with newer worktops, a finished attic, a detached garage and a fenced yard. Property tax about US$1,580 a year. Asking US$209,900 (about €196,095), about €1,102/m².
+
+https://realhunt.co/deal/us-connellsville-house-196k-abb2
+
+### Freshly painted four-bedroom house with new carpet, a back deck and a double garage in north Moorhead
+
+€200,766 · Moorhead, Minnesota · 193 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1979 at 1239 19th Street N in Moorhead, Minnesota. Four bedrooms, two baths, over 2,000 sq ft, fresh paint throughout, brand-new carpet upstairs, sliding doors to a back deck, a green yard with mature trees and a generously sized detached two-car garage. Property tax about US$3,096 a year. Asking US$214,900 (about €200,766), about €1,040/m².
+
+https://realhunt.co/deal/us-moorhead-house-201k-k8r0
+
+### Updated move-in ready four-bedroom house sold furnished, with a metal roof and a carport in Roanoke
+
+€200,766 · Roanoke, Virginia · 179 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+An immaculately kept, move-in ready house from 1946 at 1602 Gladstone in Roanoke, Virginia, sold completely furnished with its appliances. Four bedrooms, a bath, new LVP floors, fresh paint inside and out, new bathroom and kitchen tile, a newer metal roof, central air and a gas furnace, a covered front porch, a large yard with raised garden beds, a carport and a storage shed. Property tax about US$1,892 a year. Asking US$214,900 (about €200,766), about €1,122/m².
+
+https://realhunt.co/deal/us-roanoke-house-201k-v1ot
+
+### Spacious brick ranch with covered RV parking and a big yard at the end of the street in Goodwin Heights, El Dorado
+
+€200,859 · El Dorado, Arkansas · 227 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious brick ranch house at 500 Carol Avenue on a large 0.38 acre lot at the end of the street in the well-loved Goodwin Heights neighbourhood of El Dorado, Arkansas. Four bedrooms, three baths, an attached garage, covered RV parking, a large storage building and a big open back yard. Property tax about US$1,759 a year. Asking US$215,000 (about €200,859), about €885/m².
+
+https://realhunt.co/deal/us-el-dorado-house-201k-nfak
+
+### Ranch near the woods with a four-season room, a granite kitchen and a guest suite over the garage in Decatur
+
+€204,596 · Decatur, Illinois · 222 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1958 at 3425 N University Avenue, towards the wooded end of the street in Decatur, Illinois, on almost half an acre. Four bedrooms, three baths, 2,386 finished sq ft plus a 378 sq ft four-season room with windows all round, tile floors and its own heating, a living room and a family room, a kitchen with granite worktops and a breakfast bar, a main bedroom with its own bath, a fourth bedroom with a full bath and its own HVAC above the garage and two driveways. Property tax about US$5,213 a year. Asking US$219,000 (about €204,596), about €922/m².
+
+https://realhunt.co/deal/us-decatur-house-205k-jdz2
+
+### Four-bedroom house with a sunporch, a pergola, a greenhouse and a double garage on 0.8 acres on the Plateau in Meadville
+
+€205,437 · Meadville, Pennsylvania · 216 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1958 at 1171 Ridgemont Drive in the sought-after back section of the Plateau in Meadville, Pennsylvania, on 0.8 acres with mature trees. Four bedrooms upstairs, two and a half baths, beautiful hardwood floors, a sunporch opening to a backyard pergola and deck, a covered porch, an attached greenhouse, a two-car garage, a paved driveway and laundry hookups ready on three levels. Property tax about US$5,770 a year. Asking US$219,900 (about €205,437), about €951/m².
+
+https://realhunt.co/deal/us-meadville-house-205k-mogh
+
+### Remodelled 1930 two-storey house with five bedrooms, a granite kitchen, a new roof and a big workshop on two lots in Okmulgee
+
+€205,437 · Okmulgee, Oklahoma · 203 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully remodelled two-storey house from 1930 at 918 S Florida Street in the heart of Okmulgee, Oklahoma, on two generous lots. Five bedrooms, two full baths, formal living and dining rooms, hardwood floors, an updated kitchen with granite worktops, a tiled backsplash, fine woodwork and stainless appliances, a pantry, a large laundry room, new LED lighting and fans, fresh paint, a brand-new roof and siding, two HVAC systems, a new water heater, a large front porch with iron rails, a wood deck, a garage-workshop and a storage shed. Property tax about US$418 a year. Asking US$219,900 (about €205,437), about €1,012/m².
+
+https://realhunt.co/deal/us-okmulgee-house-205k-qakt
+
+### Spotless move-in ready house with a roomy wood kitchen, new carpet and a lower-level family room in Saint Cloud
+
+€205,437 · Saint Cloud, Minnesota · 190 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spotless, move-in ready house from 1960 at 344 25th Avenue N in Saint Cloud, Minnesota. Four bedrooms, two baths, new carpet, fresh paint, refreshed light fixtures, cleaned ductwork, a roomy open kitchen with wood cabinets, a bright living room, three bedrooms and a full bath on the main floor, a lower level with a large family room, a fourth bedroom with an egress window and a three-quarter bath, and a welcoming back yard. Property tax about US$2,746 a year. Asking US$219,900 (about €205,437), about €1,081/m².
+
+https://realhunt.co/deal/us-saint-cloud-house-205k-zc1o
+
+### Ranch with a panelled living room, an office, a new deck and a big vegetable garden on half an acre in Winona
+
+€205,531 · Winona, Minnesota · 200 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A ranch house from 1972 at 4618 W 5th Street on a generous half-acre lot in Winona, Minnesota. Three bedrooms, two baths, a private home office, new flooring in most of the house, a wood-panelled living room, a dining area, a kitchen with wood cabinets and a skylight, a lower-level family room, a large laundry room, a new back deck, a large vegetable garden and a detached garage. Property tax about US$1,992 a year. Asking US$220,000 (about €205,531), about €1,028/m².
+
+https://realhunt.co/deal/us-winona-house-206k-i9c7
+
+### 1930 two-storey country house with a granite kitchen, a basement and a garage on 1.78 acres with farmland views near El Campo
+
+€205,531 · El Campo, Texas · 210 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A charming two-storey house from 1930 at 676 County Road 426 on about 1.7 acres near a quiet country community outside El Campo, Texas, with no restrictions and neighbouring farmland for open views and privacy. Four bedrooms, two and a half baths, 2,265 sq ft plus a basement, large living and dining areas, granite worktops, wood-look floors, a back deck, mature shade trees and a detached garage. Property tax about US$5,176 a year. Asking US$220,000 (about €205,531), about €979/m².
+
+https://realhunt.co/deal/us-el-campo-house-206k-ql4b
+
+### Charming dormered house with two living areas, hardwood floors and a screened porch in the middle of Mayfield
+
+€210,108 · Mayfield, Kentucky · 237 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A charming house from 1960 at 710 Pryor Street in the middle of Mayfield, Kentucky, a short walk from Mayfield High School. Four bedrooms, two full baths, two living areas with hardwood floors, a formal dining room, a kitchen with wood cabinets and new floors, a new air unit for the upper floor, a screened back porch, fresh landscaping and a covered front porch. Asking US$224,900 (about €210,108), about €887/m².
+
+https://realhunt.co/deal/us-mayfield-house-210k-xcvi
 
 ### Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago
 
@@ -2610,6 +4722,190 @@ A first-floor condo of about 900 sq ft in Old Norwood Park, newly updated: new k
 
 https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k
 
+### Completely refreshed five-bedroom colonial with new floors, a new furnace and a country kitchen in the village of Bath
+
+€213,939 · Bath, New York · 247 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A large colonial house from 1900 at 8 Campbell Street in the village of Bath, New York, on a 0.3 acre lot, completely refreshed from top to bottom. Five bedrooms, two baths, over 2,600 sq ft, brand-new floors throughout, new paint inside and out, a new furnace and water heater, a spacious country kitchen with a full set of new appliances and first-floor laundry. Property tax about US$6,895 a year. Asking US$229,000 (about €213,939), about €866/m².
+
+https://realhunt.co/deal/us-bath-house-214k-i6sb
+
+### Five-bedroom house with an open staircase, wood-look floors, a white kitchen and an attached double garage in Michigan City
+
+€213,939 · Michigan City, Indiana · 221 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1955 at 304 Hoyt Street in Michigan City, Indiana, close to shops, schools and parks. Five bedrooms, two full baths, about 2,600 sq ft of living space, an open staircase, wood-look floors, sliding doors to the yard, a white kitchen with stainless appliances and an attached two-car garage. Property tax about US$2,026 a year. Asking US$229,000 (about €213,939), about €968/m².
+
+https://realhunt.co/deal/us-michigan-city-house-214k-w2yp
+
+### Four-bedroom house with fresh paint, a wood kitchen with stainless appliances, a private yard and an RV hookup in Minot
+
+€213,939 · Minot, North Dakota · 186 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1957 at 410 SW 17th Avenue in Minot, North Dakota. Four bedrooms, two baths, fresh paint on the main floor, a living room with a large window and wood-look floors, a kitchen with wood cabinets and updated stainless appliances, a private back yard with room to enjoy the outdoors, a 50 amp RV hookup and a detached garage. Property tax about US$2,796 a year. Asking US$229,000 (about €213,939), about €1,150/m².
+
+https://realhunt.co/deal/us-minot-house-214k-bzer
+
+### Grand white 1878 house with a fireplace, a staircase hall, a pergola and a double garage in central Jamestown
+
+€214,780 · Jamestown, North Dakota · 239 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A distinctive two-and-a-half-storey house from 1878 at 514 2nd Avenue SE in the heart of Jamestown, North Dakota, on a spacious 100 by 138 ft lot. Four bedrooms, two baths, over 2,500 sq ft, generous living and dining rooms with a fireplace, a wooden staircase, bright windows, a back pergola and a two-car garage. Property tax about US$3,233 a year. Asking US$229,900 (about €214,780), about €899/m².
+
+https://realhunt.co/deal/us-jamestown-house-215k-3vwf
+
+### Meticulously kept 1920 house with a covered porch, a fireplace, an upstairs deck and a two-storey carriage house in Piqua
+
+€214,780 · Piqua, Ohio · 197 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A meticulously maintained two-storey house from 1920 at 1001 Washington Avenue on a landscaped corner lot in Piqua, Ohio. Four bedrooms, two full baths, a covered front porch, hardwood floors in the foyer, an open staircase, a living area centred on a decorative fireplace, a formal dining room with shadowbox walls, a breakfast nook with a walk-in pantry and a breakfast bar, a study with a full bath on the ground floor, a covered upstairs deck, a private back yard with a deck and patio, a two-car, two-storey carriage house with storage above and a walk-out basement with a rec room and workshop. Asking US$229,900 (about €214,780), about €1,090/m².
+
+https://realhunt.co/deal/us-piqua-house-215k-vbri
+
+### Five-bedroom 1926 house with main-floor laundry, a double garage and a large fenced corner lot in Hammond
+
+€214,780 · Hammond, Indiana · 218 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1926 at 6846 Illinois Avenue in Hammond, Indiana, on a large, fully fenced corner lot. Five generously sized bedrooms, one and a half baths, wood-look floors, a kitchen with white cabinets, main-level laundry, a large two-car garage with extra driveway parking and a storage shed. Property tax about US$4,304 a year. Asking US$229,900 (about €214,780), about €985/m².
+
+https://realhunt.co/deal/us-hammond-house-215k-5izl
+
+### Three-bedroom house with an upstairs loft and deck, a main-floor suite and a double garage in Bradford
+
+€214,780 · Bradford, Pennsylvania · 220 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1984 at 36 Valleybrook Drive in a sought-after part of Bradford, Pennsylvania. Three bedrooms and two full baths on the main floor, including a main bedroom with its own bath and laundry, a large eat-in kitchen with sliding doors to the back deck, a living room, a spacious upstairs loft with its own deck, attic storage, a big lawn and an attached two-car garage. Property tax about US$4,694 a year. Asking US$229,900 (about €214,780), about €976/m².
+
+https://realhunt.co/deal/us-bradford-house-215k-0p16
+
+### Spacious 1880 house with an updated island kitchen, bay windows and generous rooms a walk from downtown La Porte
+
+€214,873 · La Porte, Indiana · 223 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious vintage house from 1880 at 611 Niles Street in La Porte, Indiana, a short walk from downtown cafes, the farmers market and antique shops. Three bedrooms, two baths, a slate-tiled entry hall and staircase, generous and flexible living spaces with bay windows and painted wood floors, and a centrally located updated kitchen with an island with a wood top, a pantry, plenty of storage and a breakfast area. Property tax about US$1,062 a year. Asking US$230,000 (about €214,873), about €964/m².
+
+https://realhunt.co/deal/us-la-porte-house-215k-5xdp
+
+### Colonial in the Oaks Historic District with original hardwood, a study and a pergola garden on half an acre in Beaumont
+
+€216,741 · Beaumont, Texas · 221 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A colonial house from 1962 at 2625 Gladys Avenue in the Oaks Historic District of Beaumont, Texas, on nearly half an acre. Three bedrooms and two full baths upstairs, a half bath downstairs, a study, original hardwood floors throughout, formal living and dining rooms, an updated kitchen with granite worktops and modern cabinets, plenty of storage and built-ins and a back yard with a covered pergola and mature trees. Property tax about US$4,328 a year. Asking US$232,000 (about €216,741), about €981/m².
+
+https://realhunt.co/deal/us-beaumont-house-217k-yale
+
+### Well-kept brick ranch with two living areas, a bright den, a dream pantry and a carport on a quiet street in Minden
+
+€219,077 · Minden, Louisiana · 208 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained brick ranch house from 1952 at 405 Tatum Street on a quiet street in Minden, Louisiana, on almost half an acre. Three bedrooms, two baths, two separate living areas, a dining room, a bonus room for an office or games, a den with lots of windows, a main bedroom with knotty pine panelling, a huge shelved pantry, a large laundry room, a carport with a concrete patio pad, a storage building with power, a private back yard with four French drains and very low taxes. Property tax about US$671 a year. Asking US$234,500 (about €219,077), about €1,053/m².
+
+https://realhunt.co/deal/us-minden-house-219k-u40e
+
+### Country house with a screened porch, a shop and a storage building on 2 acres inside Booneville city limits
+
+€219,451 · Booneville, Mississippi · 202 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained country house at 100 Cindy Lane on 2 acres inside the city limits of Booneville, Mississippi, five minutes from schools, Northeast Mississippi Community College, restaurants and shops. Four bedrooms, three baths, about 2,200 sq ft, a kitchen with cream cabinets and stainless appliances, wood floors, a screened back porch, an expansive yard, a shop for hobbies or equipment and a separate storage building. Property tax about US$1,351 a year. Asking US$234,900 (about €219,451), about €1,086/m².
+
+https://realhunt.co/deal/us-booneville-house-219k-2m7c
+
+### Well-built brick ranch with a full basement, an irrigated lawn and an oversized garage in a top Great Bend neighbourhood
+
+€219,451 · Great Bend, Kansas · 274 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-built all-brick ranch house from 1961 at 1720 Lincoln Street in one of the most sought-after neighbourhoods of Great Bend, Kansas, on a spacious lot with mature trees. About 1,685 sq ft on the main level with three bedrooms, two baths, a living room, a den and main-floor laundry, plus a full basement with a large family room, a rec room that could be a fourth bedroom and lots of storage, an irrigated lawn, established landscaping and an oversized two-car garage for a workshop. Property tax about US$4,664 a year. Asking US$234,900 (about €219,451), about €801/m².
+
+https://realhunt.co/deal/us-great-bend-house-219k-av4e
+
+### Well-kept brick ranch with a new roof, new HVAC and two garages in Hays
+
+€219,544 · Hays, Kansas · 194 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained brick ranch house from 1947 at 1507 Holmes Road in Hays, Kansas. Three bedrooms, two baths, a new roof in 2023, new HVAC in 2021, a new water heater in 2025, a kitchen with black cabinets, wood-look shelving and stainless appliances, comfortable living space, an attached one-car garage plus a detached one-car garage, a storage shed and a shaded back porch. Property tax about US$2,853 a year. Asking US$235,000 (about €219,544), about €1,132/m².
+
+https://realhunt.co/deal/us-hays-house-220k-q0si
+
+### 1900 house with a front porch, a sunroom, hardwood floors, an island kitchen and a double garage in Beaver Dam
+
+€219,544 · Beaver Dam, Wisconsin · 195 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A solid, character-filled house from 1900 at 110 S Vita Avenue in Beaver Dam, Wisconsin. Three bedrooms, one and a half baths, 2,104 sq ft, a welcoming front porch, an inviting sunroom, hardwood floors, a spacious kitchen with an island, a formal dining room, an office or bonus room, a walk-up attic, updated main-floor windows, a manageable yard and a two-car garage. Property tax about US$2,939 a year. Asking US$235,000 (about €219,544), about €1,126/m².
+
+https://realhunt.co/deal/us-beaver-dam-house-220k-6gk0
+
+### Move-in ready brick house with hardwood floors, a white kitchen with a breakfast bar and a basement workshop in Tupelo
+
+€219,544 · Tupelo, Mississippi · 186 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained, move-in ready brick house at 901 Lincoln Drive on a large corner lot in Lee Acres, Tupelo, Mississippi, minutes from downtown and North Mississippi Medical Center. Three bedrooms, two and a half baths, about 2,000 sq ft including a partly finished basement, a spacious living room, hardwood floors on the main level, an open kitchen and dining area with white cabinets and a breakfast bar, an unfinished basement workshop, a single attached garage, a roof and range about 5 years old and HVAC about 3 years old. Property tax about US$1,644 a year. Asking US$235,000 (about €219,544), about €1,180/m².
+
+https://realhunt.co/deal/us-tupelo-house-220k-ilfw
+
+### Spacious house with an island kitchen, a finished walk-out basement, a garage and sheds near the trails in Caribou
+
+€219,544 · Caribou, Maine · 224 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1972 at 19 Country Road in a desirable neighbourhood of Caribou, Maine, with easy access to ATV and snowmobile trails. Three or more bedrooms, one and a half baths, a large kitchen with an island, a pantry and a desk area, a separate dining area, a spacious living room and a family room, a finished walk-out basement with a kitchen area and three bonus rooms, hot water baseboard heat, a detached garage, two sheds and a paved driveway. Property tax about US$3,509 a year. Asking US$235,000 (about €219,544), about €980/m².
+
+https://realhunt.co/deal/us-caribou-house-220k-oifw
+
+### Rustic log-style house with vaulted ceilings, a loft suite with a jacuzzi and a fenced corner lot in Great Bend
+
+€222,347 · Great Bend, Kansas · 304 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A unique rustic log-style house from 1975 at 2608 Harrison Street on a spacious corner lot in a sought-after neighbourhood of Great Bend, Kansas. Four bedrooms plus a non-conforming fifth, three baths, impressive vaulted log ceilings, a kitchen flowing into the dining area, a loft-style bedroom with its own bath, a jacuzzi tub and a large walk-in closet, a large privacy-fenced yard with sprinklers and an attached two-car garage. Property tax about US$4,573 a year. Asking US$238,000 (about €222,347), about €731/m².
+
+https://realhunt.co/deal/us-great-bend-house-222k-eiwn
+
+### Reimagined 1927 house with a chef's island kitchen, a fireplace, a sunroom and a main-floor suite near Southwestern College
+
+€223,281 · Winfield, Kansas · 205 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully updated house from 1927 at 223 N College Street, on a tree-lined street a few steps from Southwestern College in Winfield, Kansas. Four bedrooms, two baths, fresh paint, new floors mixed with original hardwood, a living room with a fireplace and built-in shelves, a chef's kitchen with an oversized island and a gas cooktop, a main-floor main suite, three bedrooms upstairs, a sunny back sunroom with a new slider to a covered porch, landscaped grounds and a garden shed. The listing mentions up to 5,000 dollars in seller concessions. Property tax about US$3,873 a year. Asking US$239,000 (about €223,281), about €1,089/m².
+
+https://realhunt.co/deal/us-winfield-house-223k-xr6w
+
+### Family house with an in-ground pool, hardwood floors, a brick fireplace and two living areas on Estate Drive, Beaumont
+
+€224,122 · Beaumont, Texas · 207 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A family house at 4745 Estate Drive in Beaumont, Texas, on a third of an acre. Three bedrooms, three baths, a two-car garage plus an extra carport, hardwood floors, a living room with a brick fireplace, two living areas or a fourth bedroom with its own bath, a bright kitchen and a spacious back yard with an in-ground pool. Property tax about US$5,367 a year. Asking US$239,900 (about €224,122), about €1,083/m².
+
+https://realhunt.co/deal/us-beaumont-house-224k-gjrh
+
+### Reimagined 1946 house with a black and gold quartz kitchen, hardwood floors, a main-floor suite and a finished basement in Martinsville
+
+€224,122 · Martinsville, Virginia · 226 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully reimagined house from 1946 at 904 Spruce Street in Martinsville, Virginia, redesigned with high-end finishes. Four bedrooms, three spa-style baths, a striking open-concept black and gold kitchen with quartz worktops and an island, refinished hardwood floors, statement lighting, a vaulted living area, a main-level main suite with a private bath, all major systems updated in 2026, a fully finished basement with a recreation area, an extra bedroom and a full bath, a side patio, an expansive rear deck and off-street parking. Property tax about US$595 a year. Asking US$239,900 (about €224,122), about €992/m².
+
+https://realhunt.co/deal/us-martinsville-house-224k-e6rg
+
+### Renovated 1911 house with 9 ft ceilings, an open main floor and a covered porch on 0.39 acres in Dodge City
+
+€224,215 · Dodge City, Kansas · 213 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1911 at 1403 E Vine Street in Dodge City, Kansas, relocated and renovated through the CHAD programme. Four bedrooms, two and a half baths, about 2,200 sq ft, 9 ft ceilings, a bright open-concept main level with a beamed ceiling, new floors, a covered front porch with a wood ceiling and about 0.39 acres in an established neighbourhood; move-in ready. Property tax about US$3,881 a year. Asking US$240,000 (about €224,215), about €1,053/m².
+
+https://realhunt.co/deal/us-dodge-city-house-224k-0sxw
+
+### Spacious one-level house with a full basement, an open living area and a fenced yard in South Moorhead
+
+€228,793 · Moorhead, Minnesota · 225 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious one-level house from 1955 at 1812 4th Street S in a desirable South Moorhead neighbourhood of Moorhead, Minnesota, close to schools, parks, shops and restaurants. Four bedrooms, two baths, over 2,400 sq ft with a full basement, an open living area with wood floors flowing into the kitchen, several living areas, an attached single garage and a fully fenced back yard. Property tax about US$3,647 a year. Asking US$244,900 (about €228,793), about €1,017/m².
+
+https://realhunt.co/deal/us-moorhead-house-229k-yi4a
+
+### Brick 1922 house with hardwood floors, a fireplace and an updated kitchen on a corner lot in Shreveport
+
+€228,886 · Shreveport, Louisiana · 238 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick house from 1922 at 361 Boulevard Street on a corner lot in Shreveport, Louisiana, combining character with modern updates. Three bedrooms, four baths, hardwood floors through much of the house, a living room with a fireplace, a white staircase, a dining room, an updated kitchen with an island, spacious living areas and a large back yard for gardening and gatherings. Asking US$245,000 (about €228,886), about €962/m².
+
+https://realhunt.co/deal/us-shreveport-house-229k-nutz
+
 ### High-floor two-bedroom with city views at Commodore Plaza, Aventura
 
 €232,100 · Aventura, Miami-Dade, Florida · 100 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-07
@@ -2617,6 +4913,150 @@ https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k
 A move-in-ready two-bedroom, two-bath flat high up in Commodore Plaza, with a separate living and dining room, a balcony with panoramic city views and a primary suite with a big walk-in closet. The guard-gated building has two pools, a gym, sauna, tennis courts and a marina dock, with cable and water included; Aventura Mall and the Brightline station are close. Asking US$259,000 (about €232,100), 1,073 sq ft (100 m²).
 
 https://realhunt.co/deal/us-aventura-2750-2404-259k
+
+### Updated Victorian with a carved staircase, hardwood floors, a covered porch and a fenced yard near the college in DuBois
+
+€232,623 · DuBois, Pennsylvania · 216 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A Victorian house from 1900 at 112 E 2nd Avenue on the East Side of DuBois, Pennsylvania, three blocks from the college campus and close to shops and the hospital, tastefully updated while keeping its character. Four bedrooms, two baths, spacious rooms, a carved wooden staircase, hardwood floors, wood trim, French doors, a white kitchen, a walk-up attic, a covered front porch and a large fenced back yard. Property tax about US$1,648 a year. Asking US$249,000 (about €232,623), about €1,077/m².
+
+https://realhunt.co/deal/us-dubois-house-233k-1uyn
+
+### Brick ranch with a beamed living room, a brick fireplace, granite counters, a storm shelter and RV pads on 1.27 acres near Guthrie
+
+€233,090 · Guthrie, Oklahoma · 216 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+An energy-efficient brick ranch house from 1980 at 5501 N Post Road on 1.27 acres near Guthrie, Oklahoma. Four bedrooms, three baths, a living room with exposed wood beams, a brick fireplace with a wood mantel, granite worktops throughout, a large pantry, four cedar-lined closets, mostly tile floors with new carpet in 2026, a new roof this year, some new windows, a water purifier and softener, a mud room, a 12 by 12 ft storm shelter, two large concrete pads for RVs or outbuildings and a carport. Asking US$249,500 (about €233,090), about €1,079/m².
+
+https://realhunt.co/deal/us-guthrie-house-233k-8jda
+
+### Beautifully renovated four-bedroom ranch with a white granite kitchen and a big covered porch near Fort Rucker
+
+€233,464 · Enterprise, Alabama · 233 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully renovated ranch house from 1971 at 209 Washington Avenue in Enterprise, Alabama, near Fort Rucker, on a third of an acre. Four bedrooms with room for a fifth, three baths, a new roof, all-new appliances, fresh paint inside and out, new lighting and floors, a white kitchen with granite worktops, spacious living areas, a large covered back porch and a backyard storage building. Asking US$249,900 (about €233,464), about €1,002/m².
+
+https://realhunt.co/deal/us-enterprise-house-233k-uuao
+
+### Golf course house with a screened porch over the 8th fairway at the Country Club of Alabama in Eufaula
+
+€233,464 · Eufaula, Alabama · 273 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 2005 at 156 Canterbury Drive in the Country Club of Alabama in Eufaula, Alabama, on almost half an acre. Three bedrooms, two baths including a main suite with a walk-in closet, a columned front entrance, a living room, a full kitchen with a breakfast area, an attached garage and a screened back porch and deck overlooking the 8th fairway. Asking US$249,900 (about €233,464), about €855/m².
+
+https://realhunt.co/deal/us-eufaula-house-233k-ugyc
+
+### Updated 1896 house with an enclosed porch, two kitchens for an in-law suite, a four-season room and a patio near Beloit College
+
+€233,464 · Beloit, Wisconsin · 209 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A versatile, updated two-storey house from 1896 at 1119 Dewey Avenue close to Beloit College in Beloit, Wisconsin. Four bedrooms, two updated baths, a picket fence and an enclosed front porch, two full kitchens on the main floor that let it work as a single-family home with an in-law suite, a dining area and four-season room with French doors to a paver patio, a family room, a finished lower level with a recreation room, an oversized 1.5-car garage and newer furnace, AC, windows, electrics, plumbing and insulation. Property tax about US$1,772 a year. Asking US$249,900 (about €233,464), about €1,117/m².
+
+https://realhunt.co/deal/us-beloit-house-233k-oaih
+
+### Brick ranch with a covered porch, a separate dining room, a sunroom and a double garage near Texas Tech, Lubbock
+
+€233,558 · Lubbock, Texas · 211 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A charming brick ranch house from 1959 at 3308 53rd Street in Lubbock, Texas, a short drive from Texas Tech University and the Medical District. Three roomy bedrooms, two baths, a covered front porch with flower beds, a separate dining room off the entry, a sunroom, a back yard with a storage shed and an attached two-car garage. Property tax about US$1,611 a year. Asking US$250,000 (about €233,558), about €1,107/m².
+
+https://realhunt.co/deal/us-lubbock-house-234k-mevi
+
+### Ranch with a vaulted family room, a rec-room basement and a fenced yard in Fairplain near Lake Michigan beaches
+
+€233,558 · Benton Harbor, Michigan · 193 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A charming ranch house from 1953 at 2046 Gerald Street in the sought-after Fairplain area of Benton Harbor, Michigan, near shops, downtown St. Joseph and Lake Michigan beaches. Four bedrooms, one bath, a bright living and dining area, a vaulted family room addition opening onto the fenced back yard, a kitchen with oak cabinets and appliances included, a basement recreation room, a patio, a deck, a storage shed and a garage. Property tax about US$3,698 a year. Asking US$250,000 (about €233,558), about €1,210/m².
+
+https://realhunt.co/deal/us-benton-harbor-house-234k-olqc
+
+### Seven-bedroom 1890 house with two big decks, a fruit garden and a fenced yard backing onto Jefferson Park, Fargo
+
+€233,558 · Fargo, North Dakota · 205 m² · 7 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1890 at 1809 5th Avenue S in a mature neighbourhood of Fargo, North Dakota, backing onto Jefferson Park and half a block from Jefferson Elementary. Seven bedrooms, two baths plus a bonus room, engineered hardwood on the main floor, arched doorways, stainless appliances, a new roof, soffits and gutters to be installed on purchase, new AC in 2024, basement waterproofing with drain tile and sump pump from 2014, a fully fenced back yard, two large decks and a mature garden with fruit trees, berries and grapes. Property tax about US$3,080 a year. Asking US$250,000 (about €233,558), about €1,139/m².
+
+https://realhunt.co/deal/us-fargo-house-234k-vw1a
+
+### Brick ranch with a den, an office, an island kitchen with double ovens, a workshop and a generator in Beaumont
+
+€233,558 · Beaumont, Texas · 229 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick ranch house at 3255 Minglewood in Beaumont, Texas, on a third of an acre with large trees. Three bedrooms, two baths, a spacious living room, a separate den, a home office, a kitchen with granite worktops, a centre island, double ovens and lots of cabinets, a breakfast room, a formal dining room, a covered patio, a backyard workshop and storage building, an attached two-car garage, a two-car carport and an attached generator. Asking US$250,000 (about €233,558), about €1,020/m².
+
+https://realhunt.co/deal/us-beaumont-house-234k-6bni
+
+### Lovingly kept 1949 house with original woodwork, a beamed living room and a sunroom overlooking the Wisconsin River, Wisconsin Rapids
+
+€233,558 · Wisconsin Rapids, Wisconsin · 223 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A meticulously maintained house from 1949 at 1810 Riverview Drive in Wisconsin Rapids, Wisconsin, cared for by the same family for many years, with views of the Wisconsin River. Three bedrooms, two baths, original doors and woodwork in pristine condition, a large living room with a beamed ceiling and a fireplace, a dining room, a sunroom with river views, a central flex space for an office or hobbies, established perennial landscaping and a detached two-car garage. Property tax about US$2,511 a year. Asking US$250,000 (about €233,558), about €1,047/m².
+
+https://realhunt.co/deal/us-wisconsin-rapids-house-234k-hu1l
+
+### Storybook 1899 Victorian with a turret, working transoms, hardwood floors and fruit trees in the Charpentier District of Lake Charles
+
+€238,229 · Lake Charles, Louisiana · 229 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A storybook Victorian house from 1899 at 503 Moss Street in the Charpentier District of Lake Charles, Louisiana, with one of the only turrets in town. Three bedrooms, two baths, working transoms, beautiful hardwood floors, a fireplace with a carved mantel, a covered porch, Rhino-Shield paint with a 25-year warranty, double-pane windows, floor joists and floors replaced in 2022, mini-splits upstairs and in the laundry, a gas range, irrigation, a termite contract and an apple tree and a pear tree. Asking US$255,000 (about €238,229), about €1,040/m².
+
+https://realhunt.co/deal/us-lake-charles-house-238k-ekf3
+
+### Well-kept ranch with a stone fireplace, a basement with a wet bar, a breezeway garage and sprinklers in El Dorado
+
+€241,966 · El Dorado, Kansas · 240 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained ranch house from 1975 at 924 E Delmar Drive in a sought-after part of El Dorado, Kansas, on a third of an acre with large trees. Three bedrooms and two baths on the main floor, a living room with a stone fireplace, a kitchen and dining area with all appliances, a full basement with a full bath, a bonus room, a living area and a wet bar, an attached two-car garage linked by a breezeway, a full sprinkler system and a storage shed. Property tax about US$4,328 a year. Asking US$259,000 (about €241,966), about €1,008/m².
+
+https://realhunt.co/deal/us-el-dorado-house-242k-pquv
+
+### Large wood-sided family house with a covered deck overlooking the buffalo herd on the edge of Pittsburg, Kansas
+
+€241,966 · Pittsburg, Kansas · 273 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A large family house from 1983 at 304 S Highway 69 on the edge of Pittsburg, Kansas, on half an acre. Three bedrooms, three baths, about 2,900 sq ft, a living room, a wood-panelled kitchen and dining area, a basement with a large rec room, an office on the lower level and a big covered deck overlooking the Bob Grant buffalo herd. Asking US$259,000 (about €241,966), about €886/m².
+
+https://realhunt.co/deal/us-pittsburg-house-242k-j1uw
+
+### Big brick house that has never flooded, with a fireplace, a game room with a wet bar and a workshop on 0.7 acres in Orange
+
+€242,806 · Orange, Texas · 247 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A large brick house at 2698 Briggs in Orange, Texas, built on a slab and never flooded, on 0.7 acres. Four bedrooms in a split plan, three baths, a double wooden front door, a living room with a high tray ceiling, a brick fireplace and custom built-in shelves, a large kitchen with lots of cabinets, a breakfast area and a pantry, an oversized game room with a wet bar, an office or extra bedroom, an enclosed sunroom, an attached two-car garage and a large workshop; ready for some cosmetic updates. Property tax about US$5,398 a year. Asking US$259,900 (about €242,806), about €983/m².
+
+https://realhunt.co/deal/us-orange-house-243k-nyvr
+
+### Colonial on a corner lot with a sunroom, an office, a big island kitchen and a double garage in Freeport
+
+€247,571 · Freeport, Illinois · 262 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A colonial-style house at 1891 Indian Springs Court on a large corner lot of 0.4 acres in Freeport, Illinois. Four bedrooms and two full baths upstairs including a main suite with a large walk-in closet and a bath with a double vanity and a low step-in shower, a half bath, an office or music room, a formal dining room, a living room, a kitchen with all appliances, an eat-in area and a breakfast bar, a bright sunroom, a patio, a privacy-fenced yard, a mudroom, a laundry room, a 12 by 12 ft shed and an attached 22 by 22 ft garage. Asking US$265,000 (about €247,571), about €945/m².
+
+https://realhunt.co/deal/us-freeport-house-248k-rvkx
+
+### Newly remodelled Cape Cod with a front porch, a deck and an acre at the end of a quiet cul-de-sac in White Hall
+
+€251,775 · White Hall, Arkansas · 234 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A newly remodelled house from 1995 at 1900 Andy Cove, at the end of a quiet cul-de-sac in White Hall, Arkansas, on an acre. Three bedrooms, two and a half baths, 2,516 sq ft, a long covered front porch, a wooden staircase, an updated kitchen with marble-look worktops, a dining room, updated baths, a back deck, a detached garage and a large lawn. Property tax about US$2,190 a year. Asking US$269,500 (about €251,775), about €1,076/m².
+
+https://realhunt.co/deal/us-white-hall-house-252k-eqmw
+
+### Well-kept 2006 brick house with a garden-tub suite and a workshop on 1.6 acres near Pine Bluff
+
+€261,117 · Pine Bluff, Arkansas · 247 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained brick house from 2006 at 7711 Highway 54 near Pine Bluff, Arkansas, on 1.63 acres of lawn and woods. Four bedrooms, two baths, a spacious living room, a separate dining room, an eat-in kitchen with a wall oven, a main suite with a garden tub, a separate shower and a double vanity, a covered front porch, a patio overlooking the land, a long paved driveway and a storage shed and workshop. Property tax about US$2,654 a year. Asking US$279,500 (about €261,117), about €1,057/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-261k-bqck
+
+### Ranch on half an acre with a wood stove, a custom kitchen, a pool, a dog run and a workshop garage at the edge of El Dorado
+
+€261,584 · El Dorado, Kansas · 244 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious ranch house from 1953 at 702 W 10th Avenue on half an acre at the edge of El Dorado, Kansas, with wildlife such as turkey and deer often seen. Three bedrooms, two baths, over 2,600 sq ft, a living room with a wood-burning stove, a formal dining room with hardwood floors, a kitchen with custom cabinets, solid-surface worktops, an island bar, a breakfast nook and an office area, a main bedroom with its own small office, a partial basement rec room, a covered front porch, a deck with a covered grilling area, an above-ground pool, a fully fenced yard, a separate dog run and a detached two-car garage with a workshop. Property tax about US$5,173 a year. Asking US$280,000 (about €261,584), about €1,072/m².
+
+https://realhunt.co/deal/us-el-dorado-house-262k-sgkq
 
 ### Renovated corner condo with open views of Lake Michigan, Lakeview, Chicago
 
@@ -2634,6 +5074,134 @@ A 1,268 sq ft two-bedroom, two-bath flat with a separate living room and a priva
 
 https://realhunt.co/deal/us-aventura-2750-2208-295k
 
+### Mid-century brick ranch with built-in bookshelves, a 2020 roof and a workshop on over half an acre in Beaumont
+
+€266,256 · Beaumont, Texas · 261 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully kept mid-century brick ranch house from 1962 at 255 E Caldwood Drive in Beaumont, Texas, on 0.58 acres. Three bedrooms, two baths, 2,813 sq ft, new floors throughout and a roof from 2020 (per the seller), a covered entrance with a long overhang, spacious living areas, built-in bookshelves, a formal dining room, a roomy kitchen, a patio, an expansive yard with a circular drive and a workshop. Property tax about US$6,105 a year. Asking US$285,000 (about €266,256), about €1,020/m².
+
+https://realhunt.co/deal/us-beaumont-house-266k-rygf
+
+### Log cabin remodelled from the studs with soaring ceilings, a white kitchen and a loft on 0.71 acres in Lake Charles
+
+€266,256 · Lake Charles, Louisiana · 225 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A log cabin house from 1982 at 1683 Goos Road in Lake Charles, Louisiana, completely remodelled from the studs after Hurricane Laura, on 0.71 acres in flood zone X. Four bedrooms, two baths, a spacious living room with soaring beamed ceilings, white plank walls, a remodelled kitchen with a range hood and an island, lots of windows, two bedrooms and a bath downstairs, two bedrooms, a bath and a loft upstairs and a big lawn. Asking US$285,000 (about €266,256), about €1,183/m².
+
+https://realhunt.co/deal/us-lake-charles-house-266k-llem
+
+### One-owner brick ranch with two living areas, new floors and a new roof on five private acres in Dothan
+
+€266,256 · Dothan, Alabama · 252 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick ranch house from 1963 at 1620 Campbellton Highway in Dothan, Alabama, built and kept by one family, in a private setting on 5 acres of lawn and pines. Four bedrooms, three baths, two generous living areas, new waterproof vinyl plank floors in October 2026, a new roof in autumn 2025, a 2020 heat pump, fresh exterior and interior paint, a new steel back door and a well house, close to James O. Oates Park. Asking US$285,000 (about €266,256), about €1,057/m².
+
+https://realhunt.co/deal/us-dothan-house-266k-e9h9
+
+### 1939 two-storey with a fireplace, a formal dining room, a new furnace and a double garage in north-west Austin
+
+€269,993 · Austin, Minnesota · 223 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A well-maintained two-storey house from 1939 at 1102 10th Street NW in a sought-after north-west neighbourhood of Austin, Minnesota, with easy access to I-90. Four bedrooms, three baths, a large living room with a fireplace, a formal dining room with arched windows, an updated kitchen, a main-floor bedroom and half bath, three bedrooms and a full bath upstairs, a partly finished lower level with a family room and a three-quarter bath, a new furnace in November 2025, a patio, a partly fenced yard and a double garage. Property tax about US$3,030 a year. Asking US$289,000 (about €269,993), about €1,211/m².
+
+https://realhunt.co/deal/us-austin-house-270k-rrjw
+
+### Columned four-bedroom house with three living areas, a stone fireplace and a big deck near Minges Brook in Battle Creek
+
+€270,927 · Battle Creek, Michigan · 236 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A solidly built, carefully maintained house from 1968 at 840 Edgehill Place on a quiet street in Battle Creek, Michigan, near Minges Brook Elementary, shops and restaurants. Four bedrooms, three baths, a columned front porch, an updated kitchen with stainless appliances, solid-surface worktops and a tile backsplash, three separate living areas including a family room with a stone fireplace, a spacious main suite, an expansive deck over the back yard and an attached garage. Property tax about US$4,900 a year. Asking US$290,000 (about €270,927), about €1,148/m².
+
+https://realhunt.co/deal/us-battle-creek-house-271k-jl2h
+
+### Solid brick house with a fireplace, two living areas, a wraparound drive and a rear garage in Pharaoh Valley, Corpus Christi
+
+€275,598 · Corpus Christi, Texas · 247 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A solid brick house from 1977 at 918 Delta Drive in the Pharaoh Valley subdivision of Corpus Christi, Texas, on a 0.22 acre lot. Four bedrooms, two baths, two living areas including one with a white brick fireplace, two dining areas, hardwood floors, a white kitchen with a skylight, an extended wraparound driveway to a rear two-car garage with room for an RV or trailers, a covered patio deck, a private back yard, a 2019 roof, a 2020 AC condenser and new appliances, water heater and fixtures in 2026. Asking US$295,000 (about €275,598), about €1,116/m².
+
+https://realhunt.co/deal/us-corpus-christi-house-276k-bela
+
+### Country house with an in-ground pool, a barn and an oversized garage on 1.3 acres in the Crestwood schools near Paris
+
+€280,176 · Paris, Illinois · 232 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1890 with later renovations at 10489 925th Street near Paris, Illinois, in the Crestwood school district, on about 1.3 acres. Three bedrooms, three full baths, two separate living areas with a fireplace and an arched window, a kitchen with white cabinets, a dining room, a laundry and mudroom, an upstairs renovated about four years ago, an in-ground pool from 2012, a barn with a concrete floor, an oversized detached two-car garage and roofs from about 2016 and 2020. Property tax about US$3,296 a year. Asking US$299,900 (about €280,176), about €1,208/m².
+
+https://realhunt.co/deal/us-paris-house-280k-dxbo
+
+### Updated ranch with a metal roof, a quartz island kitchen and a spa-style suite on a full acre near Orange
+
+€280,176 · Orange, Texas · 286 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully updated ranch house at 232 County Road 4182 near Orange, Texas, on a full acre. Four bedrooms, three baths, 3,074 sq ft, a spacious living area, a formal dining room, a kitchen with an oversized island, quartz worktops, stainless appliances, a serving bar and a large walk-in pantry, a main suite with a freestanding soaking tub, an oversized tiled shower, dual vanities and two walk-in closets, a second bedroom with its own bath, an oversized utility room, a two-car garage and a durable metal roof. Property tax about US$2,505 a year. Asking US$299,900 (about €280,176), about €980/m².
+
+https://realhunt.co/deal/us-orange-house-280k-amaq
+
+### House with an open plan, a brick fireplace, a remodelled island kitchen, an office and a pool in Calder Highlands, Beaumont
+
+€280,176 · Beaumont, Texas · 260 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house at 4615 Coolidge in Calder Highlands Extension, Beaumont, Texas, on a corner lot with mature crepe myrtles and oaks. Three bedrooms in a split plan, two baths, an office with storage, a unique open floor plan with a vaulted living room and a brick fireplace, a remodelled white kitchen with a large island work centre and stainless appliances, a flexible dining or living area, French doors to a back yard with a pool and a large main bedroom with double sinks and two closets. Asking US$299,900 (about €280,176), about €1,078/m².
+
+https://realhunt.co/deal/us-beaumont-house-280k-qyqi
+
+### Spacious one-owner-family house with a beamed vaulted living room, a fireplace and a pool on a corner lot in Beaumont
+
+€280,176 · Beaumont, Texas · 292 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A spacious house from 1978 at 5710 Pickwick Lane on an oversized 0.32 acre corner lot two blocks from Regina Howell Elementary in Beaumont, Texas, owned by the same family since 1979. Four bedrooms, three baths, a vaulted living room with red-stained beams, a white brick fireplace and built-in bookshelves, very spacious rooms, a kitchen upgraded a few years ago with high-end appliances and an in-ground pool; ready for a refresh to your own style. Property tax about US$6,860 a year. Asking US$299,900 (about €280,176), about €960/m².
+
+https://realhunt.co/deal/us-beaumont-house-280k-gbc5
+
+### One-of-a-kind updated house with a tall foyer, a pool and a screened porch in the McKinney Addition of Great Bend
+
+€280,176 · Great Bend, Kansas · 290 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A one-of-a-kind, beautifully updated house from 1963 at 3633 Robin Road in the McKinney Addition of Great Bend, Kansas. Four bedrooms, two baths, over 2,300 sq ft on the main level, a bright open foyer with tall ceilings and a balcony, combined living and dining rooms, a separate sitting area, a spacious main suite with a large bath, a partial basement with a games and TV area, a pool, an enclosed screened porch and an oversized attached garage. Property tax about US$5,058 a year. Asking US$299,900 (about €280,176), about €966/m².
+
+https://realhunt.co/deal/us-great-bend-house-280k-jhkw
+
+### Brick country house with a big great room, four baths and a garage-workshop on 1.28 wooded acres in Spring Hill, Longview
+
+€294,283 · Longview, Texas · 316 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick country house from 1981 at 403 Sylvia Street in the peaceful Spring Hill area of Longview, Texas, on 1.28 acres of tall pines with easy access to town. Four bedrooms, four full baths, about 3,400 sq ft, a large, bright great room, an open layout and a two-car garage with a dedicated workshop. Property tax about US$6,450 a year. Asking US$315,000 (about €294,283), about €931/m².
+
+https://realhunt.co/deal/us-longview-house-294k-typo
+
+### Brick and stone ranch with a panelled family room, an office, an island kitchen and a pool under big oaks in Longview
+
+€294,283 · Longview, Texas · 272 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A brick and stone ranch house from 1982 at 2508 Northview Drive in Longview, Texas, with mature landscaping, wrought-iron fencing and large oak trees. Three bedrooms, three baths, an office with two workspaces, a formal dining room, a wood-panelled family room with a coffered ceiling and a brick fireplace, a den, a main suite with three closets and a soaking tub, an island kitchen with a breakfast bar and nook, a pool with seating areas, a spacious back porch and a garage. Property tax about US$2,741 a year. Asking US$315,000 (about €294,283), about €1,082/m².
+
+https://realhunt.co/deal/us-longview-house-294k-9r1g
+
+### Two-storey house with hardwood floors, a brick fireplace, a marble foyer and a finished basement in New Castle
+
+€294,283 · New Castle, Pennsylvania · 286 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A two-storey house from 1971 at 233 E Englewood Avenue in New Castle, Pennsylvania, on a third of an acre. Three bedrooms, three and a half baths, a marble-floored entrance hall with a chandelier, a living room with hardwood floors, a dining room, a kitchen with dark cabinets and stainless appliances, a family room with a brick fireplace, a finished basement, a patio and a beautiful yard. Property tax about US$6,178 a year. Asking US$315,000 (about €294,283), about €1,029/m².
+
+https://realhunt.co/deal/us-new-castle-house-294k-b6zm
+
+### Updated five-bedroom house with a white kitchen, a beamed living room, new windows and a yard down to the canal in Shreveport
+
+€298,019 · Shreveport, Louisiana · 266 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully updated house from 1976 at 7514 Camelback Drive in Shreveport, Louisiana, on a large lot that runs down to the canal. Five bedrooms in a split plan, three full baths, 2,864 sq ft, new floors in places, all-new windows, a completely updated white eat-in kitchen, a large living room with a beamed vaulted ceiling and a coffee bar, an oversized laundry room, a covered back patio and a two-car garage. Property tax about US$3,700 a year. Asking US$319,000 (about €298,019), about €1,120/m².
+
+https://realhunt.co/deal/us-shreveport-house-298k-pyqa
+
+### Well-kept Cape Cod with custom built-ins, a new furnace and air and a big deck on about an acre in Freeport
+
+€303,625 · Freeport, Illinois · 321 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully maintained, move-in ready Cape Cod house from 1978 at 2094 Running Deer Lane in Freeport, Illinois, on about an acre. Three or more bedrooms, two and a half baths, quality craftsmanship, custom built-ins, a new gas furnace and central air in August 2026, septic line and electrical updates in 2023, most appliances in 2022, kitchen improvements in 2024, a redesigned main-floor laundry with a water softener, a new well pump, a large deck and an attached garage. Property tax about US$6,723 a year. Asking US$325,000 (about €303,625), about €946/m².
+
+https://realhunt.co/deal/us-freeport-house-304k-cdlv
+
 ### Bright 3-bed condo with heat and water included, North Park, Chicago
 
 €311,635 · North Park, Chicago, Illinois · 135 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-02
@@ -2642,6 +5210,22 @@ A 3-bedroom, 2-bathroom condo of about 1,450 sq ft: freshly painted, refinished 
 
 https://realhunt.co/deal/us-chicago-north-park-3203-340k
 
+### Beautifully remodelled brick house with a grey island kitchen, new floors and remodelled baths in Beaumont
+
+€312,874 · Beaumont, Texas · 286 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A beautifully remodelled brick house at 4680 Reagan in Beaumont, Texas, on a 0.3 acre lot. Four bedrooms, three full baths, a flexible floor plan for guests, a home office or several generations, completely new floors, a remodelled kitchen with grey cabinets, a large island and stainless appliances, remodelled baths, bright living rooms with French doors and a two-car garage; move-in ready. Asking US$334,900 (about €312,874), about €1,094/m².
+
+https://realhunt.co/deal/us-beaumont-house-313k-za7c
+
+### 1942 house with a saltwater pool, a hot tub, a fireplace and hardwood floors under oaks in the historic district of Orange
+
+€312,967 · Orange, Texas · 247 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house from 1942 at 2009 W Rein Avenue on a shaded corner lot under large oak trees in the historic district of Orange, Texas, which has never flooded. Four bedrooms, two and a half baths plus an office, hardwood floors, a living room with a fireplace, a dining room with a green panelled wall, updated baths, an upstairs bonus room, a saltwater pool, a hot tub, an expansive covered patio, a pergola dining area, lush landscaping, a two-car garage and a two-car carport, close to I-10 and the new hospital. Property tax about US$5,193 a year. Asking US$335,000 (about €312,967), about €1,267/m².
+
+https://realhunt.co/deal/us-orange-house-313k-anzi
+
 ### Renovated high-floor two-bedroom with skyline and sunset views in Aventura
 
 €313,600 · Aventura, Miami-Dade, Florida · 149 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-07
@@ -2649,6 +5233,22 @@ https://realhunt.co/deal/us-chicago-north-park-3203-340k
 A renovated 1,605 sq ft two-bedroom, two-bath flat high up, with skyline and sunset views, a living and dining room and modern finishes, in a building with a private marina, two pools, tennis, a gym, sauna and a courtesy bus around Aventura. It is let until September, so it suits a buyer who does not need to move in before then. Asking US$350,000 (about €313,600), 1,605 sq ft (149 m²).
 
 https://realhunt.co/deal/us-aventura-18011-1904-350k
+
+### Completely remodelled farmette with a new island kitchen, a pellet stove, a big shop and two barns on 5 acres near Corning
+
+€316,704 · Corning, New York · 258 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A completely remodelled, move-in ready farmhouse from 1875 at 4432 Miller Road on a quiet, private 5.18 acres ten minutes from downtown Corning, New York. Three bedrooms with large closets, one and a half updated baths, 2,776 sq ft, a newly redone kitchen with a blue island, butcher-block worktops, double ovens and a gas cooktop, a new furnace, a pellet stove, updated wiring, a pergola, a paved drive, a large shop and garage for four or more vehicles with tall ceilings and two barns, one set up for livestock. Property tax about US$6,939 a year. Asking US$339,000 (about €316,704), about €1,228/m².
+
+https://realhunt.co/deal/us-corning-house-317k-ceav
+
+### Contemporary split-level with hardwood floors, a granite kitchen, a balcony suite and a fenced yard on a corner lot in Great Bend
+
+€317,638 · Great Bend, Kansas · 359 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A contemporary split-level house from 1957 at 1816 Lincoln Street on a corner lot in a sought-after neighbourhood of Great Bend, Kansas. Three bedrooms, three and a half baths, beautiful hardwood floors, a double wooden front door, a kitchen with granite worktops, a living room with a stone fireplace, a main suite with patio doors to a balcony, a 2024 roof, a high-efficiency furnace and air from 2015, a basement remodelled in 2025, a covered porch, a privacy-fenced back yard with a shed, sprinklers on a water well and an attached two-car garage. Property tax about US$5,316 a year. Asking US$340,000 (about €317,638), about €885/m².
+
+https://realhunt.co/deal/us-great-bend-house-318k-7gwf
 
 ### Lakefront three-bedroom house with a screened patio in Country Park, Boca Raton
 
@@ -2770,6 +5370,14 @@ A house from 1935 at 2912 Bath Avenue in Ashland, Kentucky, close to downtown an
 
 https://realhunt.co/deal/us-ashland-house-121k-swno
 
+### Well-kept three-bedroom ranch with an attached garage and a big storage building in El Dorado
+
+€120,516 · El Dorado, Kansas · 130 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-kept ranch house from 1948 at 1624 W Webb Avenue in El Dorado, Kansas. Three bedrooms, two baths, luxury vinyl plank floors in the living areas, a well-equipped kitchen with all appliances included, an attached one-car garage and a fully fenced back yard with a 40 by 14 ft storage building. Property tax about US$2,249 a year. Asking US$129,000 (about €120,516), about €927/m².
+
+https://realhunt.co/deal/us-el-dorado-house-121k-orgf
+
 ### Solid older house with large rooms, a window seat and a double garage in Mexico, Missouri
 
 €120,983 · Mexico, Missouri · 160 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -2818,6 +5426,14 @@ A house from 1934 on 2.06 acres at 2506 N Lorraine Street in Hutchinson, Kansas,
 
 https://realhunt.co/deal/us-hutchinson-house-121k-aekb
 
+### Three-bedroom house with a sunroom, a metal roof and a big workshop on 0.73 acres in Paragould
+
+€121,917 · Paragould, Arkansas · 138 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house at 1547 S Highway 135 in Paragould, Arkansas, on a quiet 0.73 acres. Three bedrooms, two baths, 1,482 sq ft with laminate and tile floors throughout (no carpet), a front sunroom, a back deck over the yard, a metal roof and a large detached shop building. Property tax about US$1,034 a year. Asking US$130,500 (about €121,917), about €883/m².
+
+https://realhunt.co/deal/us-paragould-house-122k-nqvh
+
 ### Fully renovated turnkey house with a new roof and windows on one acre in Watson Chapel, Pine Bluff
 
 €125,187 · Pine Bluff, Arkansas · 147 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -2833,6 +5449,14 @@ https://realhunt.co/deal/us-pine-bluff-house-125k-kijd
 A classic two-storey house from 1920 at 129 Verona Street in Elmira, New York, full of vintage detail. A crisp stucco front, a stone-pillared porch with a swing, a rare covered coach portico, a huge bright enclosed sunroom across the whole upper front, two bedrooms, two baths, a deep paved driveway, mature trees and a partly fenced back yard. Property tax about US$2,980 a year. Asking US$135,000 (about €126,121), about €852/m².
 
 https://realhunt.co/deal/us-elmira-house-126k-1flo
+
+### Newly updated four-bedroom house with a new kitchen, new baths and new floors in Mobile
+
+€126,121 · Mobile, Alabama · 133 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A newly updated, move-in ready house from 1983 at 1257 Pecan Street in Mobile, Alabama, with 1,431 sq ft. Four spacious bedrooms, two full baths, an extra room off the kitchen for a den or formal dining room, a kitchen with brand-new custom cabinets and new appliances including a fridge and a gas stove, fully updated bathrooms with new vanities and fixtures, brand-new vinyl wood floors and a front porch. Property tax about US$403 a year. Asking US$135,000 (about €126,121), about €948/m².
+
+https://realhunt.co/deal/us-mobile-house-126k-yogg
 
 ### Charming yellow house with a covered porch on a corner lot steps from downtown Duncan
 
@@ -2858,6 +5482,14 @@ A spacious house from about 1900 at 518 W Spruce Street in Titusville, Pennsylva
 
 https://realhunt.co/deal/us-titusville-house-130k-vhme
 
+### Well-kept four-bedroom house updated in 2023 with a new roof and solid wood cabinets in Leesville
+
+€130,512 · Leesville, Louisiana · 158 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-maintained house at 1036 Anderson Drive inside the Leesville city limits, Louisiana, a short drive from shops, restaurants and Fort Polk, with about 1,670 sq ft and an open floor plan. Updated in 2023 with a new roof, new floors, solid wood cabinets, custom worktops, new light fixtures and new kitchen and guest-bath fixtures (the guest bath has shiplap details); four bedrooms, two baths, mature shade trees and a fenced back yard. Asking US$139,700 (about €130,512), about €826/m².
+
+https://realhunt.co/deal/us-leesville-house-131k-tj4j
+
 ### Updated four-bedroom house with hardwood floors and a big basement in Beckley
 
 €130,699 · Beckley, West Virginia · 140 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -2865,6 +5497,190 @@ https://realhunt.co/deal/us-titusville-house-130k-vhme
 An updated house from 1947 at 227 E Prince Street in Beckley, West Virginia. Two bedrooms and a full bath on the main floor, two more bedrooms and a full bath upstairs, hardwood floors, a kitchen nook that could become laundry, a brand-new stove, microwave and fridge, air conditioning and a huge basement with its own outside door. The driveway is shared with the neighbours. Asking US$139,900 (about €130,699), about €934/m².
 
 https://realhunt.co/deal/us-beckley-house-131k-a9ib
+
+### Four-bedroom house with hardwood floors and a big shady yard on half an acre in Leesville
+
+€136,188 · Leesville, Louisiana · 180 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1980 at 2119 Jean Street in Leesville, Louisiana, 15 minutes from Fort Polk, on almost half an acre. Four bedrooms, two full baths, a large living room with hardwood floors throughout, two storage sheds and a fine yard with plenty of shade trees. Asking US$145,776 (about €136,188), about €757/m².
+
+https://realhunt.co/deal/us-leesville-house-136k-zxto
+
+### Perfectly remodelled house with new windows, new heating and air and a huge fenced yard on half an acre in Leesville
+
+€139,667 · Leesville, Louisiana · 158 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A perfectly remodelled, move-in ready house at 1708 Nolan Trace in Leesville, Louisiana, on half an acre. Three bedrooms, one and a half baths, new floors, new windows, a new heating and cooling system, new gutters, a French drain system, fresh paint and a huge fenced back yard. Asking US$149,500 (about €139,667), about €884/m².
+
+https://realhunt.co/deal/us-leesville-house-140k-6os3
+
+### Beautifully kept two-storey house with an upgraded kitchen and refinished hardwood in Titusville
+
+€140,041 · Titusville, Pennsylvania · 166 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully maintained house at 608 S Franklin Street in Titusville, Pennsylvania, cared for by one owner for twenty years, on Route 8 close to the town centre. Three bedrooms, one and a half baths both modernised, wood-look luxury vinyl and refinished original hardwood floors, fresh paint, an upgraded kitchen with modern cabinets and a custom bar, a main-floor half bath with laundry, a detached garage and a shed. Property tax about US$1,328 a year. Asking US$149,900 (about €140,041), about €844/m².
+
+https://realhunt.co/deal/us-titusville-house-140k-jcbu
+
+### Four-bedroom house with hardwood floors, a fireplace and new central air on a big lot in Beaumont
+
+€140,041 · Beaumont, Texas · 160 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1962 at 2151 Orange Street in Beaumont, Texas, with 1,724 sq ft on a generous 7,155 sq ft lot. Four spacious bedrooms, two baths, classic character with hardwood floors, a fireplace, a versatile floor plan, a covered front porch, a carport and a new central heating and cooling system included in the price. Property tax about US$2,494 a year. Asking US$149,900 (about €140,041), about €875/m².
+
+https://realhunt.co/deal/us-beaumont-house-140k-qwrt
+
+### Freshly remodelled four-bedroom house with new appliances, updated wiring and a fenced yard in Leesville
+
+€140,135 · Leesville, Louisiana · 158 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A freshly remodelled, move-in ready house at 115 Nelda Drive in Leesville, Louisiana, near Fort Polk. Four bedrooms, one and a half baths both redone, fresh paint, new carpet, updated wiring and modern fixtures, a living room with wainscoting, a kitchen with brand-new stainless appliances, a large laundry room, a carport, a covered back patio and a fenced back yard. Asking US$150,000 (about €140,135), about €887/m².
+
+https://realhunt.co/deal/us-leesville-house-140k-purt
+
+### Four-bedroom house on about three acres a few minutes from downtown Indiana, Pennsylvania
+
+€148,543 · Indiana, Pennsylvania · 169 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A two-storey house from 1967 at 6744 US 422 in White Township, a few minutes from downtown Indiana, Pennsylvania, and Indiana University of Pennsylvania, on about three acres across two lots. Four generously sized bedrooms, spacious living areas full of light, a kitchen with granite worktops, an island and plenty of cabinets, and a big lawn with trees and room to relax or entertain. Property tax about US$2,975 a year. Asking US$159,000 (about €148,543), about €879/m².
+
+https://realhunt.co/deal/us-indiana-house-149k-zfhm
+
+### Nicely renovated four-bedroom house with a quality kitchen and baths in Binghamton
+
+€149,383 · Binghamton, New York · 158 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1950 at 58 Burr Avenue in Binghamton, New York, with a nicely renovated interior. Four bedrooms, two baths, a high-quality kitchen with stainless appliances, renovated bathrooms, wood floors and a large basement with the washer and dryer included. Property tax about US$3,904 a year. Asking US$159,900 (about €149,383), about €945/m².
+
+https://realhunt.co/deal/us-binghamton-house-149k-3jlk
+
+### Beautifully renovated four-bedroom house with pocket doors, a new kitchen and a two-car garage in Paris, Illinois
+
+€151,345 · Paris, Illinois · 182 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully renovated, move-in ready two-storey house from about 1900 at 230 E Madison Street in Paris, Illinois. Four bedrooms and a main-floor room that could be a fifth, two fully remodelled baths, a completely new kitchen with new cabinets, worktops and appliances, new floors, fresh paint, fine woodwork and pocket doors, a full basement and a detached two-car garage. Property tax about US$1,840 a year. Asking US$162,000 (about €151,345), about €832/m².
+
+https://realhunt.co/deal/us-paris-house-151k-ter8
+
+### Four-bedroom house with an in-ground pool, a 2024 roof and Pella windows in a quiet street of Battle Creek
+
+€151,906 · Battle Creek, Michigan · 162 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A ready-to-move-into house from 1950 at 342 Cornell Drive in a quiet neighbourhood of Battle Creek, Michigan, with 1,747 sq ft. Four bedrooms, two full baths, lots of hardwood floors, a new roof and Pella windows in 2024, a carport and a beautifully updated 14 by 28 ft in-ground pool with a safety cover. Property tax about US$1,682 a year. Asking US$162,600 (about €151,906), about €938/m².
+
+https://realhunt.co/deal/us-battle-creek-house-152k-ydqk
+
+### Refreshed four-bedroom house with two living areas, a two-car carport and three sheds in Lawton
+
+€153,718 · Lawton, Oklahoma · 163 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A refreshed house from 1959 at 2313 NW 30th Street in Lawton, Oklahoma, with about 1,755 sq ft. Four bedrooms, one and three-quarter baths, fresh paint, brand-new carpet throughout, two separate living areas, a kitchen with a gas stove, a utility room, a two-car carport, a covered front porch, a covered back patio and three sheds. Property tax about US$1,200 a year. Asking US$164,540 (about €153,718), about €943/m².
+
+https://realhunt.co/deal/us-lawton-house-154k-rzyt
+
+### House with two kitchens, a finished walk-out basement and a two-car garage near Eastern Illinois University
+
+€158,726 · Charleston, Illinois · 192 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1947 at 1418 10th Street in Charleston, Illinois, a few minutes from Eastern Illinois University. Two bedrooms on the main floor and a third in the upstairs dormer, two complete kitchens (one on the main level and one in the finished walk-out basement), a rec room, new floors, windows, gutters and storm doors, fresh outside paint, a 2020 roof and water heater, a partly fenced back yard and a detached two-car garage. Property tax about US$1,678 a year. Asking US$169,900 (about €158,726), about €827/m².
+
+https://realhunt.co/deal/us-charleston-house-159k-twxx
+
+### Four-bedroom house with a 2024 roof, a whirlpool bath and a two-car garage on the north side of Decatur
+
+€158,819 · Decatur, Illinois · 184 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1964 at 415 Southampton Drive on the north side of Decatur, Illinois, close to schools and shops. Three bedrooms and a full bath upstairs, a fourth bedroom and a full bath with a whirlpool tub downstairs, all the appliances, a roof replaced in 2024, a furnace and air about six years old, a fenced back yard, a full concrete drive and a detached two-car garage. Property tax about US$3,200 a year. Asking US$170,000 (about €158,819), about €863/m².
+
+https://realhunt.co/deal/us-decatur-house-159k-7iuu
+
+### Upgraded brick ranch with a new roof, a huge family room and a fenced yard near the park in Leesville
+
+€160,688 · Leesville, Louisiana · 196 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick ranch house from 1975 at 149 Powell on the corner of Whispering Pines Loop in Leesville, Louisiana, within walking distance of the park and the high school, freshly upgraded and ready to move into. Three bedrooms, two baths, a new roof, new paint, lighting, floors and appliances, a huge family and entertainment room and a fenced yard. Property tax about US$950 a year. Asking US$172,000 (about €160,688), about €820/m².
+
+https://realhunt.co/deal/us-leesville-house-161k-wrzv
+
+### Neat house with a bright three-sided sunroom, a new metal roof and a big yard on a corner lot in Beckley
+
+€163,397 · Beckley, West Virginia · 165 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A neat, clean house from 1950 at 100 Marion Street on a corner lot in a quiet part of Beckley, West Virginia. Two bedrooms, two baths (one on the lower level, where a former bedroom could be restored for a third), a living room, a kitchen and dining room, a rear sunroom with windows on three sides, a new metal roof, a spacious back yard and a storage shed. Asking US$174,900 (about €163,397), about €990/m².
+
+https://realhunt.co/deal/us-beckley-house-163k-mup2
+
+### Cottage in the woods on over five acres at the end of a dead-end street with a screened porch in Streator
+
+€163,490 · Streator, Illinois · 200 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A charming cottage at 710 Short Street in Streator, Illinois, just past the high school, on over 5.5 acres of woodland in town at the end of a dead-end street, reached by a long private drive. Three bedrooms, a bath, original woodwork and cabinets, a long screened porch, a walk-out basement with full-size windows for a workspace and nature all around for walks. Asking US$175,000 (about €163,490), about €817/m².
+
+https://realhunt.co/deal/us-streator-house-163k-pvgg
+
+### Five-bedroom, three-bath house with several living areas and a big yard in Orange, Texas
+
+€167,218 · Orange, Texas · 182 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious house from 1949 at 3122 Western Avenue in Orange, Texas, with about 1,960 sq ft on a 9,016 sq ft lot. Five bedrooms, three full baths, a flexible floor plan with several living areas for an office, playroom or family and guests, a white kitchen, a front porch and a generous back yard for gardening and gatherings. Property tax about US$2,075 a year. Asking US$178,990 (about €167,218), about €919/m².
+
+https://realhunt.co/deal/us-orange-house-167k-zdof
+
+### 1926 house with original woodwork, hardwood floors and a fenced yard with two patios in Austin
+
+€168,068 · Austin, Minnesota · 177 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A charming house from 1926 at 709 10th Street NE in Austin, Minnesota. Three bedrooms and a full bath upstairs, a three-quarter bath in the full basement, beautiful original woodwork and hardwood floors in the spacious living and dining rooms, a knotty pine den, a kitchen with stainless appliances, plenty of cabinets and a breakfast nook, a large fenced back yard with mature trees, a front deck, two patios and an attached garage. Property tax about US$2,470 a year. Asking US$179,900 (about €168,068), about €950/m².
+
+https://realhunt.co/deal/us-austin-house-168k-fna6
+
+### Lovingly restored 1950s house with hardwood floors, new windows and a garage on a corner lot in Muskogee
+
+€168,161 · Muskogee, Oklahoma · 193 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A 1950s house at 575 N 7th Street in Muskogee, Oklahoma, carefully brought back to life on a spacious 0.39 acre corner lot. Three bedrooms, two baths, large bright rooms, hardwood floors, new windows, a white kitchen with an island and updated appliances and a detached garage with a bonus storage room; move-in ready with low taxes. Property tax about US$807 a year. Asking US$179,999 (about €168,161), about €871/m².
+
+https://realhunt.co/deal/us-muskogee-house-168k-4xqa
+
+### Fully remodelled 1940 two-storey house with a fireplace, a main-floor suite and a porch in Muskogee
+
+€170,964 · Muskogee, Oklahoma · 211 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A fully remodelled two-storey house from 1940 at 623 Lawrence Street in Muskogee, Oklahoma. Four bedrooms, two baths, the main bedroom and bath downstairs, a living room with a fireplace and a white staircase, a covered front porch, chain-link and brand-new privacy fencing and an outdoor storage room or workshop; very low taxes. Property tax about US$492 a year. Asking US$183,000 (about €170,964), about €810/m².
+
+https://realhunt.co/deal/us-muskogee-house-171k-zfjn
+
+### Updated move-in ready five-bedroom house with a new back porch a few minutes from downtown Bellefontaine
+
+€172,739 · Bellefontaine, Ohio · 181 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A move-in ready house at 528 S Main Street in Bellefontaine, Ohio, a few minutes from downtown dining, shops and entertainment. Five bedrooms, two full baths, an updated kitchen, both baths updated, new floors and paint, a new rear porch and deck, a covered front porch, a gas forced-air furnace installed in the last few years and a big lawn. Property tax about US$1,708 a year. Asking US$184,900 (about €172,739), about €954/m².
+
+https://realhunt.co/deal/us-bellefontaine-house-173k-ybft
+
+### Spacious brick house with two main suites, a jacuzzi bath, a deck and a newer roof in Eufaula
+
+€172,833 · Eufaula, Alabama · 195 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious brick house from 1962 at 516 Cherry Street in Eufaula, Alabama, close to the town amenities. Four bedrooms in a split plan with two main suites, two and a half baths, a main suite of about 15 by 17 ft with generous closets, a jacuzzi tub and a separate shower, a living room, a flex room, a kitchen-den combination, a private laundry, two HVAC units, a roof about two years old, wood floors, a deck and a large back yard. Asking US$185,000 (about €172,833), about €886/m².
+
+https://realhunt.co/deal/us-eufaula-house-173k-kik5
+
+### One-level house with a walk-out basement, a big deck and an oversized three-car garage in Albert Lea
+
+€175,635 · Albert Lea, Minnesota · 188 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1950 at 2004 S Broadway Avenue on the edge of Albert Lea, Minnesota. Three bedrooms on the main level, a bath, a walk-out basement with a tuck-under garage and room to add more living space, a large deck over a private fenced back yard with mature trees and an oversized three-car detached garage built in 2012, with plenty of extra parking. Property tax about US$2,330 a year. Asking US$188,000 (about €175,635), about €934/m².
+
+https://realhunt.co/deal/us-albert-lea-house-176k-gqpc
+
+### Two-storey 1895 house with hardwood floors and a detached garage on a corner lot in Atchison
+
+€177,410 · Atchison, Kansas · 202 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A white two-storey house from 1895 at 900 S 5th Street on a corner lot in Atchison, Kansas, raised above the street with a landscaped stair. Four bedrooms, one and a half baths, beautiful hardwood floors, generous living spaces, classic architectural details, a full basement and a detached garage. Asking US$189,900 (about €177,410), about €878/m².
+
+https://realhunt.co/deal/us-atchison-house-177k-xzco
 
 ### Log cabin at Canadohta Lake with a duck pond out front
 
@@ -2874,6 +5690,302 @@ A two-bedroom log cabin at Canadohta Lake in northwest Pennsylvania, with a pond
 
 https://realhunt.co/deal/us-pennsylvania-lake-cabin-200k
 
+### Mid-century house with knotty pine, a stone fireplace, a walk-out basement and a three-car garage in Clinton
+
+€181,241 · Clinton, Iowa · 203 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A charming mid-century-style house from 1952 at 223 Ruth Place in Clinton, Iowa, on just over a quarter acre. Three or four bedrooms, two and a half baths, an original hardwood staircase, French doors into a sunny living room with a picture window and a stone fireplace, a galley kitchen with a breakfast nook, a knotty pine office, a walk-out basement with a full bath and a 26 by 14 ft recreation room, a new water heater, a furnace and air conditioner about six years old and a 31 by 21 ft three-car garage. Property tax about US$2,634 a year. Asking US$194,000 (about €181,241), about €893/m².
+
+https://realhunt.co/deal/us-clinton-house-181k-skeb
+
+### Three-bedroom house with a flex room, a granite island kitchen, a carport and a detached garage near downtown Ozark
+
+€184,978 · Ozark, Alabama · 189 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious house from 1986 at 267 Barbara Drive in a quiet, established neighbourhood of Ozark, Alabama, close to downtown and Fort Rucker. Three bedrooms, two baths, a flex room for an office, playroom or fourth bedroom, wood floors, a kitchen with a granite island and a brand-new stainless fridge and dishwasher, a fully fenced yard, an attached two-car carport and a detached garage; the listing mentions 8,000 dollars in seller concessions with a full-price offer. Asking US$198,000 (about €184,978), about €979/m².
+
+https://realhunt.co/deal/us-ozark-house-185k-rgah
+
+### Renovated house with a green island kitchen, wood beams and a fireplace wall in Bath, New York
+
+€185,912 · Bath, New York · 180 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A renovated two-storey house at 42 Rumsey Street in Bath, New York, on 0.36 acres. Three bedrooms, two baths, an open kitchen with green cabinets, an island with seating, a range hood and stainless appliances, exposed wood beams, a reclaimed-wood fireplace wall with an electric fire, new floors, a laundry room and a long driveway. Property tax about US$3,603 a year. Asking US$199,000 (about €185,912), about €1,033/m².
+
+https://realhunt.co/deal/us-bath-house-186k-xghy
+
+### Four-bedroom brick house with a brick fireplace wall, an office and an in-ground pool in downtown Houma
+
+€186,753 · Houma, Louisiana · 195 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick house from 1973 at 1107 Franklin Avenue in downtown Houma, Louisiana, close to shops, restaurants and entertainment. Four bedrooms, two and a half baths, over 2,100 sq ft, an office, a formal dining room, a formal living room, a family room with a brick wall, a white kitchen with a skylight and an in-ground swimming pool in the back yard. Asking US$199,900 (about €186,753), about €958/m².
+
+https://realhunt.co/deal/us-houma-house-187k-xfl4
+
+### Spacious brick house with a brick fireplace, a den and a suite with an office in Pine Bluff
+
+€186,846 · Pine Bluff, Arkansas · 251 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious brick house from 1971 at 2600 Beau Monde in Pine Bluff, Arkansas, with 2,704 sq ft. Four bedrooms, two and a half baths, a formal living room, a formal dining room, a den with a large brick fireplace, wood floors through much of the house, a main suite with an adjoining office or nursery, a large pantry, a kitchen with double ovens and a carved double front door. Property tax about US$1,659 a year. Asking US$200,000 (about €186,846), about €744/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-187k-mabk
+
+### Brick ranch remodelled top to bottom with a white island kitchen, smart lighting and a carport in Ville Platte
+
+€186,846 · Ville Platte, Louisiana · 215 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick ranch house from 1965 at 452 Scenic Drive in Ville Platte, Louisiana, on a generous lot with large oak trees, remodelled from top to bottom. Three bedrooms, two full baths, new floors, a white kitchen with an island, butcher-block worktops and new stainless appliances, remote-controlled lights and fans, power locks, a carport and parking for three cars. Asking US$200,000 (about €186,846), about €869/m².
+
+https://realhunt.co/deal/us-ville-platte-house-187k-2cgw
+
+### Cottage-style two-storey house with a full-length porch, a huge family room and a private deck in Washington, PA
+
+€186,846 · Washington, Pennsylvania · 189 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A cottage-style two-storey house from 1927 at 730 Duncan Avenue in Washington, Pennsylvania, with over 2,000 sq ft. Three bedrooms, two baths, high ceilings, generous rooms with hardwood under the carpet, a huge family room at the back, a formal dining room, a full-length covered front porch with awnings, a 20 by 14 ft back deck with privacy fencing, a fully fenced yard, a finished basement games room and a detached one-car garage with power and an automatic door plus parking at the rear. Property tax about US$4,177 a year. Asking US$200,000 (about €186,846), about €989/m².
+
+https://realhunt.co/deal/us-washington-house-187k-ggdo
+
+### Completely renovated five-bedroom house with a main-floor suite and a covered porch in Battle Creek
+
+€195,254 · Battle Creek, Michigan · 203 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A completely renovated house from 1904 at 417 Capital Avenue SW in Battle Creek, Michigan, with over 2,000 sq ft. Five bedrooms, two full baths, new paint, floors, cabinets, worktops, windows and doors, several bright living spaces, a large tiled dining room, a main-floor main bedroom and laundry, four more bedrooms upstairs with hookups for a second kitchen for family or guests, and a covered front porch. Property tax about US$1,157 a year. Asking US$209,000 (about €195,254), about €962/m².
+
+https://realhunt.co/deal/us-battle-creek-house-195k-svyn
+
+### Renovated 1942 house with a new white kitchen on almost an acre in Columbus, Georgia
+
+€196,095 · Columbus, Georgia · 200 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A renovated house from 1942 at 3811 Woodland Drive in Columbus, Georgia, on almost an acre. Three bedrooms, two full baths, new LVP floors, fresh paint, a new white kitchen with stainless appliances, French doors between the living rooms and a bright entrance with sidelights. Asking US$209,900 (about €196,095), about €980/m².
+
+https://realhunt.co/deal/us-columbus-house-196k-3fnk
+
+### Country house with a family room, a sun deck and a big yard by the golf course two miles from Malone
+
+€200,859 · Malone, New York · 211 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1949 at 1342 County Route 25, two miles from the village of Malone, New York, with the golf course next door, the recreation park a quarter of a mile away and Titus Mountain three miles away. Three bedrooms, one and a half baths, a kitchen with stainless appliances and a dining area, a large family room with patio doors to a sun deck, an office or sitting area, a big back yard and an attached garage. Property tax about US$3,364 a year. Asking US$215,000 (about €200,859), about €952/m².
+
+https://realhunt.co/deal/us-malone-house-201k-bhgf
+
+### 1915 brick house with original hardwood floors, a Tiffany light fixture, a fireplace and a covered porch near downtown Vincennes
+
+€205,437 · Vincennes, Indiana · 208 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A charming brick house from 1915 at 706 Buntin Street in Vincennes, Indiana, minutes from downtown, once run as a bed and breakfast. Four spacious bedrooms, one and a half baths, beautiful original hardwood floors, intricate crown moulding and woodwork, a wood staircase, a living room with a white brick fireplace, a dining room with an original Tiffany light fixture, a beautiful kitchen, a covered front porch, a fenced back yard and a new gas meter. Property tax about US$955 a year. Asking US$219,900 (about €205,437), about €988/m².
+
+https://realhunt.co/deal/us-vincennes-house-205k-s91g
+
+### Brick house with a metal roof, a white kitchen, a vaulted upstairs room and a metal workshop in Thibodaux
+
+€205,531 · Thibodaux, Louisiana · 236 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious brick house from 1978 at 132 Bayou Vista Drive in Thibodaux, Louisiana. Four bedrooms, two baths, wood-look floors, a kitchen with white cabinets, stainless appliances and a breakfast bar, a dining area, a spacious vaulted upstairs room, a bath with a soaking tub, a laundry room with storage, a metal roof, an attached garage, extra covered parking, a fenced area, a long concrete driveway and a detached metal garage and workshop. Asking US$220,000 (about €205,531), about €871/m².
+
+https://realhunt.co/deal/us-thibodaux-house-206k-ohuw
+
+### West End house with tray ceilings, a vaulted wood kitchen ceiling, a sunroom and a jetted tub in Beaumont
+
+€205,531 · Beaumont, Texas · 212 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious house at 1220 Springmeadow in the established Evangeline Meadows neighbourhood of Beaumont's West End, Texas. Three bedrooms, two baths, over 2,200 sq ft, decorative tray ceilings, rich wood accents, a vaulted wood kitchen ceiling, a main suite with a jetted garden tub and a separate shower, a light-filled sunroom, extra living space, a two-car garage and mature shade trees; ready for your own decorating. Asking US$220,000 (about €205,531), about €969/m².
+
+https://realhunt.co/deal/us-beaumont-house-206k-j30p
+
+### 1881 house in the historic district with a main-floor bedroom, a finished attic and a three-car garage with loft on 0.43 acres, Marshfield
+
+€210,108 · Marshfield, Wisconsin · 195 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautiful house from 1881 at 803 W 5th Street in the historic district of Marshfield, Wisconsin, on a generous 0.43 acre lot. Four bedrooms, two baths (one on each level), a main-floor bedroom, wood-look floors, a stone accent wall, a laundry room that doubles as a pantry, a main-level bonus room for an office, a finished attic, a three-car detached garage with a storage loft and new shingles on the house and garage in 2023. Property tax about US$3,739 a year. Asking US$224,900 (about €210,108), about €1,077/m².
+
+https://realhunt.co/deal/us-marshfield-house-210k-jvls
+
+### Updated brick house with a shiplap ceiling, a grey kitchen and a detached guest room with half bath on a corner lot in Waco
+
+€210,108 · Waco, Texas · 190 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick house from 1961 at 900 N 59th Street on a corner lot in Waco, Texas, updated throughout. Four bedrooms, two and a half baths, white painted wood ceilings, wood-look floors, a kitchen with grey cabinets, French doors, an updated bath and a detached fourth bedroom with its own half bath for guests, a home office or a hobby room. Property tax about US$6,131 a year. Asking US$224,900 (about €210,108), about €1,106/m².
+
+https://realhunt.co/deal/us-waco-house-210k-1oze
+
+### Brick ranch with an office, an accessible suite and a big fenced yard with a huge oak on a double lot in Thibodaux
+
+€210,202 · Thibodaux, Louisiana · 186 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-maintained brick ranch house from 1973 at 202 South Hidalgo Lane in Thibodaux, Louisiana, on two lots totalling 0.45 acres in flood zone X. Three bedrooms, two and a half baths, an office, a separate dining room, generous living areas with a beamed ceiling, an accessible bedroom and bath with wide doorways and a ramp in the garage, a roof replaced after Hurricane Ida, a fully fenced yard with a huge oak tree, garden planters and a shed. Asking US$225,000 (about €210,202), about €1,130/m².
+
+https://realhunt.co/deal/us-thibodaux-house-210k-fzr7
+
+### Craftsman bungalow with a grand front porch, hardwood floors and a large shop overlooking Foster Park, Booneville
+
+€213,939 · Booneville, Mississippi · 196 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+An American Craftsman bungalow at 302 Foster Park Drive on a 1.1 acre lot overlooking historic Foster Park in Booneville, Mississippi, on a quiet circle in the Booneville city school district. Three bedrooms, two full baths, about 1,930 sq ft of living space plus about 3,300 sq ft of detached shop space, refinished hardwood floors, fresh paint inside and out, a newer roof and HVAC, a white kitchen, a large front porch and a main suite opening onto the side porch. Property tax about US$2,453 a year. Asking US$229,000 (about €213,939), about €1,092/m².
+
+https://realhunt.co/deal/us-booneville-house-214k-b6wv
+
+### Spacious five-bedroom house with a huge open kitchen-living area and a family room in Webster City
+
+€213,939 · Webster City, Iowa · 238 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house at 1204 Wood Street in Webster City, Iowa, much bigger than it looks from the road. Five bedrooms, three baths, a main-floor family room, a huge open kitchen, dining and living area with grey cabinets, a subway tile backsplash and black appliances, a main-floor bedroom and three-quarter bath with an all-in-one washer and dryer, two bedrooms and a full bath upstairs, two large lower-level bedrooms with egress windows, another three-quarter bath with a tiled shower, a second laundry, plenty of storage, a metal roof and an attached garage. Asking US$229,000 (about €213,939), about €899/m².
+
+https://realhunt.co/deal/us-webster-city-house-214k-vff6
+
+### Updated open-plan ranch with hardwood floors, a wood kitchen and a big rec room on a corner lot in Marshfield
+
+€214,780 · Marshfield, Wisconsin · 191 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+An updated ranch house from 1965 at 908 W 14th Street on a corner lot in Marshfield, Wisconsin, within walking distance of schools and a park. Three bedrooms, one and a half baths, beautiful hardwood floors, an open-concept layout, a kitchen with wood cabinets and a dining area, updates throughout and an amazing recreation room for games or a home gym. Property tax about US$3,753 a year. Asking US$229,900 (about €214,780), about €1,125/m².
+
+https://realhunt.co/deal/us-marshfield-house-215k-f4lg
+
+### Fully remodelled five-bedroom ranch with a two-tone kitchen and stainless appliances near downtown Dowagiac
+
+€214,780 · Dowagiac, Michigan · 199 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully remodelled ranch house from 1951 at 512 Green Street in Dowagiac, Michigan, near schools and downtown, on 0.38 acres with mature trees. Five bedrooms, two renovated baths, a completely renovated interior with new floors and fresh paint, a stylish kitchen with black lower and white upper cabinets and stainless appliances and plenty of room for family, guests or a home office. Property tax about US$1,586 a year. Asking US$229,900 (about €214,780), about €1,079/m².
+
+https://realhunt.co/deal/us-dowagiac-house-215k-5cnu
+
+### Brick house with two living areas, a fireplace, a remodelled kitchen and an oversized garage-game room in Amarillo
+
+€214,780 · Amarillo, Texas · 211 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick house from 1958 at 1909 S Pittsburg Street in Amarillo, Texas. Three bedrooms, two baths, two living areas, a wood-burning fireplace, a remodelled kitchen with an island range, a large utility room, central heating and air, new floors, fresh paint, a covered carport, a back yard set up for entertaining with two dog runs, an oversized detached rear-entry garage and game room and possible RV or boat parking at the back. Asking US$229,900 (about €214,780), about €1,018/m².
+
+https://realhunt.co/deal/us-amarillo-house-215k-a71p
+
+### House with a soaring beamed living room, a loft, a fireplace and a double garage in a quiet neighbourhood of Victoria
+
+€214,872 · Victoria, Texas · 193 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1982 at 1205 Westwood Street in a quiet, peaceful neighbourhood of Victoria, Texas. Three bedrooms, two baths, a soaring living room with a vaulted ceiling, dark beams and a fireplace, an open staircase to a loft for a playroom or office, wood-look floors, a relaxing back yard and an attached two-car garage. Property tax about US$4,176 a year. Asking US$229,999 (about €214,872), about €1,113/m².
+
+https://realhunt.co/deal/us-victoria-house-215k-utlv
+
+### Updated brick house with a class 4 roof, a stone fireplace, a renovated kitchen and a shop on a quiet dead-end street in Borger
+
+€214,873 · Borger, Texas · 190 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully updated brick house from 1972 at 1511 Canyon Drive on a quiet dead-end street in Borger, Texas. Three bedrooms, three renovated baths, a class 4 roof, heater, AC and water heater all under four years old, a living room with a stone fireplace, skylights, updated floors, an updated kitchen with wood cabinets and a wall oven, a quaint back yard with a shop and a two-car garage. Asking US$230,000 (about €214,873), about €1,131/m².
+
+https://realhunt.co/deal/us-borger-house-215k-kte0
+
+### Updated 1910 story-and-a-half house with two covered porches, a main-floor suite and two carports in Winchester
+
+€219,451 · Winchester, Kentucky · 210 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A recently updated story-and-a-half house from 1910 at 209 Boone Avenue in the heart of Winchester, Kentucky, with 2,260 sq ft. Three bedrooms, two and a half baths, a living room, a large family room, a dining area, a kitchen, a laundry room, a main-floor main suite with its own bath, two bedrooms and a half bath upstairs, dark wood floors, fresh paint, central heating and air, covered front and back porches, two carports, a storage building and rear drive access. Asking US$234,900 (about €219,451), about €1,045/m².
+
+https://realhunt.co/deal/us-winchester-house-219k-oel4
+
+### Bright brick ranch with a fireplace, a sunroom and a flex room on about three acres in Leesville
+
+€219,544 · Leesville, Louisiana · 228 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick ranch house from 1985 at 1991 Alexandria Highway in Leesville, Louisiana, on about three acres. Three bedrooms, two baths, bright living areas with tile floors and a brick fireplace, a sunny room full of windows, a kitchen with grey cabinets and a tiled backsplash, a flex room for an office, hobbies or media, a spacious main suite and plenty of land for gardening and recreation. Asking US$235,000 (about €219,544), about €963/m².
+
+https://realhunt.co/deal/us-leesville-house-220k-tbi9
+
+### Southern-style house with a stately front porch, high ceilings, hardwood floors and a fenced patio garden in Eunice
+
+€223,281 · Eunice, Louisiana · 229 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully maintained house from 1976 at 351 N 4th Street in Eunice, Louisiana, with mature trees. Three bedrooms, three baths, 2,466 sq ft, a stately front porch, soaring high ceilings, rich hardwood floors, crown moulding, spacious rooms, a kitchen with a large island, a covered back patio, a private fenced back yard with mature landscaping and a storage building. Asking US$239,000 (about €223,281), about €975/m².
+
+https://realhunt.co/deal/us-eunice-house-223k-9ndf
+
+### Solid brick story-and-a-half house with hardwood floors, a den and two detached garages in the heart of Waynesburg
+
+€223,281 · Waynesburg, Pennsylvania · 239 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-built solid brick story-and-a-half house from 1914 at 1065 E High Street in the heart of Waynesburg, Pennsylvania, close to shops and restaurants. Three bedrooms, two and a half baths, a first-floor den that could be a fourth bedroom, beautiful hardwood floors, multi-pane windows, quality construction, a nice lot of a third of an acre, a concrete driveway and two detached garages. Property tax about US$3,247 a year. Asking US$239,000 (about €223,281), about €934/m².
+
+https://realhunt.co/deal/us-waynesburg-house-223k-lsbq
+
+### Large one-owner brick ranch with a screened porch and a brick-surround kitchen beside Richland Elementary in West Memphis
+
+€224,122 · West Memphis, Arkansas · 240 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A large one-owner brick ranch house from 1979 at 913 W Barton Street, beside Richland Elementary School in West Memphis, Arkansas. Three bedrooms, two baths, a formal living room, a formal dining room, a family room with a brick fireplace, an eat-in kitchen with double ovens and brickwork around the stove, an office area, lots of space and a screened porch; very low taxes. Property tax about US$625 a year. Asking US$239,900 (about €224,122), about €934/m².
+
+https://realhunt.co/deal/us-west-memphis-house-224k-bgww
+
+### Completely renovated four-bedroom house with a new kitchen, a butcher-block bar and a new heating system in Rumford
+
+€224,122 · Rumford, Maine · 234 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A completely renovated house from 1926 at 74 Lincoln Avenue on an in-town corner lot in Rumford, Maine, close to shops, schools and services and near Black Mountain of Maine and Rumford Falls. Four bedrooms, two updated baths, over 2,500 sq ft, a brand-new white kitchen with a butcher-block breakfast bar and stainless appliances, wood-look floors, a new heating system, low-maintenance vinyl siding and generous, flexible rooms. Property tax about US$1,744 a year. Asking US$239,900 (about €224,122), about €958/m².
+
+https://realhunt.co/deal/us-rumford-house-224k-ltbq
+
+### Brick colonial with a sunroom, a game room and a staircase on over an acre in Albany, Georgia
+
+€224,122 · Albany, Georgia · 220 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick colonial house from 1978 at 207 Lockett Station Road in Albany, Georgia, on over an acre among tall pines. Four bedrooms, three full baths, a columned front entrance, a wooden staircase, new paint and LVP in the dining room, den, upstairs bedrooms and bath, an open kitchen with lots of cabinets and stainless fridge and stove, a living room, a sunroom, a game room and a huge back yard. Property tax about US$2,388 a year. Asking US$239,900 (about €224,122), about €1,019/m².
+
+https://realhunt.co/deal/us-albany-house-224k-3zyz
+
+### Split-level house with two living rooms, an office, a three-season porch and a fenced yard in Saint Cloud
+
+€224,215 · Saint Cloud, Minnesota · 198 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A split-level house from 1978 at 210 33rd Avenue N in an established neighbourhood of Saint Cloud, Minnesota, close to shops and schools. Four bedrooms, two baths, over 2,100 finished sq ft, two spacious living rooms, a dedicated home office, a bright upper level with a white kitchen and all appliances, a three-season porch, a private fenced back yard and an attached garage. Property tax about US$2,646 a year. Asking US$240,000 (about €224,215), about €1,132/m².
+
+https://realhunt.co/deal/us-saint-cloud-house-224k-6fdk
+
+### Lovingly kept brick ranch with a panelled living room, a coffered ceiling, a fireplace and an air-conditioned shop in Bartlesville
+
+€224,215 · Bartlesville, Oklahoma · 192 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A lovingly maintained brick ranch house from 1983 at 1013 King Drive in Bartlesville, Oklahoma, neat as a pin and move-in ready. Three bedrooms, two baths, a wood-panelled living room with a coffered wood ceiling, a brick fireplace and built-in shelves, a kitchen and dining area with tile floors, an attached two-car garage and an air-conditioned shop in the back yard for hobbies, projects or storage. Property tax about US$833 a year. Asking US$240,000 (about €224,215), about €1,168/m².
+
+https://realhunt.co/deal/us-bartlesville-house-224k-vv1p
+
+### 1900 house with a turned staircase, a stained glass window, dining room built-ins and an enclosed porch in Rutland
+
+€227,952 · Rutland, Vermont · 205 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1900 at 10 Evergreen Avenue on a side street in Rutland, Vermont, close to shops. Three bedrooms, two full baths, 2,202 sq ft of finished space, a turned wood staircase with a stained glass window on the landing, tall trim, wood doors, a living room opening into a formal dining room with hardwood floors and built-ins, a big eat-in kitchen with a long run of cabinets, first-floor laundry, an enclosed front porch used as a sunroom, a walk-up attic, mini-split cooling and a fenced yard. Property tax about US$5,371 a year. Asking US$244,000 (about €227,952), about €1,112/m².
+
+https://realhunt.co/deal/us-rutland-house-228k-ovhl
+
+### 1917 house with ornate woodwork, refinished hardwood floors, a tiled fireplace, a granite kitchen and an enclosed porch in Greenville
+
+€231,222 · Greenville, Ohio · 191 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A two-storey house from 1917 at 628 Wayne Avenue in Greenville, Ohio. Three bedrooms, two updated full baths, beautiful ornate woodwork, refinished hardwood floors, a living room with a tiled fireplace, newer windows, an enclosed front porch, an updated kitchen with white cabinets, granite worktops, an island and stainless appliances, a new water heater in 2026, a concrete driveway, a spacious two-car garage and a storage shed. Property tax about US$2,549 a year. Asking US$247,500 (about €231,222), about €1,211/m².
+
+https://realhunt.co/deal/us-greenville-house-231k-chdv
+
+### Brick split-level with a 2026 roof, an open kitchen, a fireplace, a pool and a hot tub behind a privacy fence in Bartlesville
+
+€231,222 · Bartlesville, Oklahoma · 201 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-maintained brick split-level house from 1966 at 6120 King Drive in Bartlesville, Oklahoma. Four bedrooms, three baths, a new roof in 2026, a new water heater in 2025, fresh paint inside and out, newer laminate floors, carpet and blinds, an open kitchen with a breakfast bar and stainless appliances, a serviced chimney, an above-ground pool with all equipment, a powered pool shed, a hot tub that stays, a newer privacy fence and an attached garage. Property tax about US$1,845 a year. Asking US$247,500 (about €231,222), about €1,150/m².
+
+https://realhunt.co/deal/us-bartlesville-house-231k-d4ug
+
+### Clean, well-kept 1997 house with an oak kitchen, a double garage and an open field behind in McPherson
+
+€231,689 · McPherson, Kansas · 233 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A clean, well-kept house from 1997 at 615 W Avenue A in a quiet, established neighbourhood of McPherson, Kansas, close to schools, shops and parks. Four bedrooms with room for a fifth, three baths, about 2,500 sq ft, a kitchen with oak cabinets and stainless appliances, a dining area with French doors, egress windows, a two-car garage and a large field with trees to the south that cannot be built on. Property tax about US$3,400 a year. Asking US$248,000 (about €231,689), about €994/m².
+
+https://realhunt.co/deal/us-mcpherson-house-232k-xwkk
+
+### Six-bedroom Victorian with a wraparound porch, a bay window and wood floors in Bangor
+
+€232,623 · Bangor, Maine · 208 m² · 6 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A Victorian house from 1900 at 199 Cedar Street in Bangor, Maine, on 0.26 acres with mature trees. Six bedrooms, three baths, about 2,240 sq ft, a wraparound porch, a turret-style bay window, wood floors, a kitchen with a professional-style range and a fenced side yard. Property tax about US$5,917 a year. Asking US$249,000 (about €232,623), about €1,118/m².
+
+https://realhunt.co/deal/us-bangor-house-233k-946i
+
 ### Waterfront two-bedroom plus den with two balconies at El Prado, Aventura
 
 €233,000 · Aventura, Miami-Dade, Florida · 145 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-07
@@ -2881,6 +5993,78 @@ https://realhunt.co/deal/us-pennsylvania-lake-cabin-200k
 A 1,565 sq ft two-bedroom flat with a den that works as an office, an open kitchen, a living room and two balconies, in a full-service waterfront building with two pools, a marina, tennis, a gym and 24-hour gated security. The HOA covers water, Wi-Fi, cable and a repair contract for the air conditioning, plumbing and electrics. Asking US$260,000 (about €233,000), 1,565 sq ft (145 m²).
 
 https://realhunt.co/deal/us-aventura-18041-1201-260k
+
+### Brick house with cathedral ceilings, a beamed living room and two sheds on a half-acre corner lot in Alice
+
+€233,090 · Alice, Texas · 247 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully kept brick house from 1982 at 1101 Jefferson Street on an oversized 0.51 acre corner lot in Alice, Texas, near schools, parks and shops. Three bedrooms in a split plan, two baths, a grand entrance with a double door, soaring cathedral ceilings with dark beams over the wood-panelled living room and fireplace, a large bonus room for games, an office or a fourth bedroom, a two-car garage, two large storage sheds and big oak trees. Asking US$249,500 (about €233,090), about €944/m².
+
+https://realhunt.co/deal/us-alice-house-233k-xtjh
+
+### One-level brick ranch with a fireplace, a covered deck and a heated and cooled workshop in Stonebridge, Dothan
+
+€233,464 · Dothan, Alabama · 205 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A one-level brick ranch house from 1993 at 2404 Stonewood Drive in the popular Stonebridge area of Dothan, Alabama. Three bedrooms in a split plan, two baths including an accessible walk-in shower and tub in the main suite, a living room with a fireplace, a large kitchen with a movable island, a big covered deck over the large back yard with an accessible ramp and a heated and cooled den and workshop. Asking US$249,900 (about €233,464), about €1,139/m².
+
+https://realhunt.co/deal/us-dothan-house-233k-hfot
+
+### Brick split-level with an in-ground pool, two living areas and a big yard in Valdosta
+
+€233,464 · Valdosta, Georgia · 187 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick split-level house from 1972 at 1208 Linda Drive in Valdosta, Georgia, on a third of an acre. Four spacious bedrooms, three full baths, two separate living areas, a dining room opening to a kitchen with plenty of cabinets, counter space and stainless appliances, a carport, a large yard and an in-ground pool in the back yard. Property tax about US$1,739 a year. Asking US$249,900 (about €233,464), about €1,248/m².
+
+https://realhunt.co/deal/us-valdosta-house-233k-plf2
+
+### Updated brick ranch with a white granite kitchen, a covered patio and newer roof and HVAC on a corner lot in Broadmoor, Houma
+
+€233,464 · Houma, Louisiana · 203 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-maintained brick ranch house from 1969 at 52 HMS Drive on a corner lot in the Broadmoor subdivision of Houma, Louisiana. Four bedrooms, two and a half baths, an updated kitchen with white cabinets, granite worktops, a tile backsplash, a gas cooktop, a range hood and stainless appliances, bright living and dining areas, a new roof and HVAC system in December 2021, a water heater from 2025, a fenced back yard, a covered patio, a storage shed and the fridge, washer, dryer and microwave included. Asking US$249,900 (about €233,464), about €1,150/m².
+
+https://realhunt.co/deal/us-houma-house-233k-idaf
+
+### Open-plan brick house with a granite island kitchen, an office and a double garage that has never flooded, in Orange
+
+€233,464 · Orange, Texas · 211 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick house at 2111 Live Oak in Orange, Texas, with 2,267 sq ft and a two-car garage; per the seller it has never flooded. Three bedrooms, two baths, an open living area flowing into a kitchen with granite worktops and a large island with bar seating, an office or study that could be a fourth bedroom, updated finishes, lots of natural light and a big front lawn and back yard. Asking US$249,900 (about €233,464), about €1,106/m².
+
+https://realhunt.co/deal/us-orange-house-233k-qh5x
+
+### Renovated five-bedroom house with a front porch, a main-floor suite and an open kitchen in downtown Sault Ste. Marie
+
+€233,557 · Sault Ste. Marie, Michigan · 204 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully renovated house from 1942 at 607 Carrie Street in the heart of downtown Sault Ste. Marie, Michigan, close to shops, restaurants, schools and parks. Five large bedrooms, three baths, a main-floor main suite with its own bath, a covered front porch, an open kitchen with wood cabinets, stainless appliances and a breakfast bar, wood-look floors and a bright living room; move-in ready. Property tax about US$1,285 a year. Asking US$249,999 (about €233,557), about €1,145/m².
+
+https://realhunt.co/deal/us-sault-ste-marie-house-234k-hwji
+
+### Old-world garden-style house with leaded-glass windows, a metal roof and a pergola patio on a cul-de-sac in Beaumont
+
+€233,558 · Beaumont, Texas · 222 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A one-of-a-kind garden-style house at 5855 Woodway Drive, tucked away on a quiet cul-de-sac under large oak trees in Beaumont, Texas. Three spacious bedrooms, three baths, Italian leaded-glass windows and Italian tile throughout, dentil crown moulding, a formal dining room, a sunny breakfast room, a kitchen with granite worktops, a gas range, an island and lots of cabinets, a walk-in closet with built-ins, a private garden patio under a pergola, a standing-seam metal roof, a covered carport and a built-in pet door. Property tax about US$3,100 a year. Asking US$250,000 (about €233,558), about €1,052/m².
+
+https://realhunt.co/deal/us-beaumont-house-234k-ib5r
+
+### Ranch on a cul-de-sac with bright living rooms, a pool with a new liner and big trees in the Highlands, Aiken
+
+€233,558 · Aiken, South Carolina · 203 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A ranch house from 1972 at 3 Melissa Court on a cul-de-sac in the established Highlands neighbourhood on the Southside of Aiken, South Carolina, near shops, restaurants, medical facilities and historic downtown. Three bedrooms, three baths, about 2,186 sq ft, a covered front entry, bright living areas with large windows, plenty of room for entertaining, mature trees and a back-yard swimming pool with a brand-new liner fitted in December 2026. Asking US$250,000 (about €233,558), about €1,151/m².
+
+https://realhunt.co/deal/us-aiken-house-234k-qf69
+
+### Four-bedroom brick house on 0.6 acres a few minutes from Ford Park and the Cross Lake boat launch in Shreveport
+
+€233,558 · Shreveport, Louisiana · 228 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick house from 1956 at 3057 Sandra Drive in Shreveport, Louisiana, on 0.6 acres with tall pines, a few minutes from Ford Park and the Cross Lake boat launch. Four bedrooms, two and a half baths, a large living room, a kitchen with white cabinets and stainless appliances, a dining area and plenty of room to spread out inside and out. Asking US$250,000 (about €233,558), about €1,024/m².
+
+https://realhunt.co/deal/us-shreveport-house-234k-8n7s
 
 ### Golf course and skyline views from a two-bedroom at Coronado, Aventura
 
@@ -2890,6 +6074,22 @@ A well-kept 1,138 sq ft two-bedroom, two-bath condo on the 23rd floor of Coronad
 
 https://realhunt.co/deal/us-aventura-20335-2302-265k
 
+### Spacious two-storey house with a new 2026 roof, HVAC and water heater and a fenced yard in Mt Vernon
+
+€238,229 · Mt Vernon, Illinois · 235 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious two-storey house from 1994 at 1409 Plum Avenue in Mt Vernon, Illinois, close to shops, restaurants and schools. Four generously sized bedrooms upstairs including a main suite with a walk-in closet and its own bath, two and a half baths, a large entrance hall, a formal dining room, a living room, a family room, a kitchen with a breakfast area opening to the patio, a new roof, water heater and HVAC system in 2026, an attached two-car garage, a fenced back yard and a storage building. Property tax about US$3,970 a year. Asking US$255,000 (about €238,229), about €1,014/m².
+
+https://realhunt.co/deal/us-mt-vernon-house-238k-ksfl
+
+### Brick house of over 2,500 sq ft with a family room, a sunroom and a heated workshop in the heart of West Memphis
+
+€242,806 · West Memphis, Arkansas · 234 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick house from 1957 at 519 Gibson Avenue in the heart of West Memphis, Arkansas, with over 2,500 sq ft on a third of an acre. Three bedrooms, two and a half baths, a large family room, a white kitchen, a sunroom leading to the back yard, a carport and a 20 by 30 ft heated and cooled workshop or den; very low taxes. Property tax about US$538 a year. Asking US$259,900 (about €242,806), about €1,038/m².
+
+https://realhunt.co/deal/us-west-memphis-house-243k-76vx
+
 ### Two-bed condo with a split plan over the gardens of Las Vistas, Doral
 
 €255,400 · Las Vistas at Doral, Doral, Miami-Dade County, Florida · 96 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-07
@@ -2897,6 +6097,62 @@ https://realhunt.co/deal/us-aventura-20335-2302-265k
 A 2-bed, 2-bath condo of 1,036 sq ft with a split floor plan for privacy, a washer and dryer and a balcony over the gardens and pool. One assigned parking space plus a guest space. Residents have a pool, gym and tennis courts, in the heart of Doral near shops, restaurants and the main highways. Asking US$285,000.
 
 https://realhunt.co/deal/us-doral-8290-236-285k
+
+### Beautifully renovated house with a new roof, HVAC and wiring, an open kitchen and a double garage in Lawton
+
+€261,584 · Lawton, Oklahoma · 223 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully renovated house from 1933 at 503 NW Fort Sill Boulevard in Lawton, Oklahoma. Three bedrooms, three baths with modern tiled showers, a large living room flowing into an open dining area and kitchen with stainless appliances, a gas stove and a pantry, a new roof, a new HVAC system, a new electrical panel, most of the plumbing in PEX and a two-car garage; move-in ready. Asking US$280,000 (about €261,584), about €1,173/m².
+
+https://realhunt.co/deal/us-lawton-house-262k-0exo
+
+### Spacious four-bedroom house with a finished basement, an attached double garage and a big patio yard in north-west Austin
+
+€269,993 · Austin, Minnesota · 242 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious house from 1940 at 2209 6th Street NW in Austin, Minnesota, moved to its current lot in 1997 and improved in 2017 with a hallway to the garage and a finished basement, on a third of an acre. Four bedrooms, three baths, a kitchen with wood cabinets, granite worktops and stainless appliances, an attached double garage, a driveway with two entrances and an expansive back yard with a large patio and fire pit. Property tax about US$3,738 a year. Asking US$289,000 (about €269,993), about €1,116/m².
+
+https://realhunt.co/deal/us-austin-house-270k-koza
+
+### Completely renovated brick house with a white island kitchen, a beamed ceiling and custom tile baths in central Lake Charles
+
+€269,993 · Lake Charles, Louisiana · 228 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A completely renovated brick house from 1969 at 2508 18th Street in the heart of Lake Charles, Louisiana, with easy access to I-210, a hospital and schools. Four bedrooms, two baths with custom tile showers, 2,455 sq ft, new crown moulding, wood-look floors, fresh paint, a beamed living room ceiling, an updated kitchen with custom white cabinets, a grey island and stainless appliances, recessed lighting and modern ceiling fans. Asking US$289,000 (about €269,993), about €1,184/m².
+
+https://realhunt.co/deal/us-lake-charles-house-270k-in3i
+
+### Brick house with a pool, a sunroom, a wet bar and a big main suite on a corner lot in west Beaumont
+
+€270,833 · Beaumont, Texas · 261 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious brick house at 6890 Hialeah Drive on a large corner lot in a quiet subdivision of west Beaumont, Texas. Three bedrooms, two and a half baths, a living room with a brick fireplace, a dining room, a den with built-in cabinets, a breakfast room, a wet bar, a spacious sunroom, a main suite with a sitting area and built-in storage, double sinks, a glass-door shower and two closets, tile floors throughout, a 2022 roof and a pool in the back yard. Property tax about US$6,946 a year. Asking US$289,900 (about €270,833), about €1,038/m².
+
+https://realhunt.co/deal/us-beaumont-house-271k-2hqo
+
+### Old Town brick cottage with a curved staircase, wood floors, a guest suite and an oversized garage in Beaumont
+
+€270,833 · Beaumont, Texas · 266 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A beautifully maintained brick house from 1962 at 2440 Hazel in Old Town Beaumont, Texas, one of the most established parts of town. Three bedrooms, three full baths plus a half bath, a curved wooden staircase, wood floors, built-in shelves, lots of natural light, a window over the landscaped back yard, a private guest suite with its own bedroom, full bath and flex area, a detached storage or flex building and an oversized two-car garage. Asking US$289,900 (about €270,833), about €1,018/m².
+
+https://realhunt.co/deal/us-beaumont-house-271k-wbyl
+
+### Brick ranch with a fireplace, new appliances and a new privacy fence around a level yard in north-east Roanoke
+
+€270,880 · Roanoke, Virginia · 225 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick ranch house from 1963 at 139 Monterey Avenue NE in Roanoke, Virginia, on a quarter acre. Three bedrooms, one and a half baths, a living room with a brick fireplace and wood panelling, hardwood floors, a dining area, a kitchen with all-new appliances, a new privacy fence around a level back yard and two storage sheds. Property tax about US$2,868 a year. Asking US$289,950 (about €270,880), about €1,204/m².
+
+https://realhunt.co/deal/us-roanoke-house-271k-vnaw
+
+### Brick ranch with refinished hardwood, an oversized island kitchen and a double garage in a top Great Bend neighbourhood
+
+€270,927 · Great Bend, Kansas · 255 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A brick ranch house from 1960 at 1936 McKinney Drive in a well-established, sought-after neighbourhood of Great Bend, Kansas, on a third of an acre. Three bedrooms, two baths, beautifully refinished hardwood floors on the main level, an updated oversized kitchen with an island, double ovens and wood cabinets, a partial basement with a living room and storage and an attached double garage. Asking US$290,000 (about €270,927), about €1,062/m².
+
+https://realhunt.co/deal/us-great-bend-house-271k-5ity
 
 ### 2-bed condo with exposed brick and fireplace near The 606, Logan Square, Chicago
 
@@ -2906,6 +6162,38 @@ A 2-bedroom, 2-bathroom condo near The 606 trail and Mozart Park: lots of light,
 
 https://realhunt.co/deal/us-chicago-logan-square-1951-300k
 
+### Brick 2007 house with a jetted-tub suite, a workshop garage and a private yard across from the Forever Wild Trails in Dothan
+
+€279,335 · Dothan, Alabama · 237 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious brick house from 2007 at 207 Petersburgh in Dothan, Alabama, just across Fortner Street from an entrance to the Forever Wild Trails for walking, running and mountain biking. Four bedrooms, two and a half baths, over 2,500 sq ft in a split plan, a downstairs main suite with a walk-in closet, a jetted tub and a separate shower, an upstairs bedroom, an eat-in kitchen with a pantry, a grand room with wood floors, a covered patio, a privacy-fenced back yard and a side-entry two-car garage with a workshop. The listing mentions an assumable mortgage at 5.25%. Asking US$299,000 (about €279,335), about €1,179/m².
+
+https://realhunt.co/deal/us-dothan-house-279k-ctko
+
+### Five-bedroom brick ranch with a white kitchen and a detached garage on a big lot under live oaks in Mobile
+
+€279,642 · Mobile, Alabama · 248 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A long brick ranch house from 1965 at 2020 Shelton Beach Road Extension in Mobile, Alabama, on a big lot under large live oaks. Five bedrooms, four baths, about 2,670 sq ft, a white kitchen with a double wall oven, a dining room, bright living rooms with wood-look floors, a wide covered front porch, a detached garage and a large paved parking area. Property tax about US$1,531 a year. Asking US$299,329 (about €279,642), about €1,128/m².
+
+https://realhunt.co/deal/us-mobile-house-280k-n1fm
+
+### Updated 1.5-storey house with new systems and a 2020 garage on 6.5 acres inside Crookston city limits
+
+€280,176 · Crookston, Minnesota · 239 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A one-and-a-half-storey house from 1903 at 707 Washington Avenue on about 6.5 acres inside the city limits of Crookston, Minnesota. Four bedrooms, two baths, a spacious kitchen and dining addition with oak cabinets, durable steel siding, a newer deck, updated wiring and plumbing, a new furnace and central air in 2020, an owned 1,000 gallon propane tank and a detached 32 by 36 ft garage built in 2020. Property tax about US$3,826 a year. Asking US$299,900 (about €280,176), about €1,172/m².
+
+https://realhunt.co/deal/us-crookston-house-280k-fwpy
+
+### Country house with two ponds, a creek, a horse paddock and a gazebo garden on 8.5 wooded acres near Decatur
+
+€280,268 · Decatur, Illinois · 240 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A house from 1948 at 6440 W Hill Road a few minutes from Decatur, Illinois, with easy access to Route 72 and small-town schools, on about 8.5 acres. Three bedrooms, two and a half baths plus a three-quarter bath, an open living and family room, a good-sized kitchen and eating area, a big main-floor laundry, a main-floor main suite with a walk-in closet and a door to the back yard, a dormer bedroom upstairs, a walk-out lower-level family room, a garage and barn, a fenced horse area, two ponds, a creek and a yard with a gazebo and perennials. Property tax about US$5,254 a year. Asking US$299,999 (about €280,268), about €1,168/m².
+
+https://realhunt.co/deal/us-decatur-house-280k-faae
+
 ### High-ceilinged 1-bed condo at 680 N Lake Shore Drive, Streeterville, Chicago
 
 €288,805 · Streeterville, Chicago, Illinois · 86 m² · 1 bedrooms · RealHunt score 82 · added 2026-12-02
@@ -2913,6 +6201,30 @@ https://realhunt.co/deal/us-chicago-logan-square-1951-300k
 About 931 sq ft at the landmark 680 N Lake Shore Drive: extra-high ceilings, hardwood floors, updated kitchen and bath, washer and dryer in the unit. The building has 24-hour door staff, a gym and an indoor lap pool. The listing does not state the monthly HOA.
 
 https://realhunt.co/deal/us-chicago-streeterville-680-315k
+
+### Brick colonial with hardwood floors, a main-floor suite, paid-off solar panels and a garage in Raleigh Court, Roanoke
+
+€289,565 · Roanoke, Virginia · 270 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A charming brick colonial house from 1940 at 2235 Brandon Avenue in the sought-after Raleigh Court neighbourhood of Roanoke, Virginia, a few minutes from Grandin Village. Four bedrooms, two and a half baths, hardwood floors throughout, a living room with a fireplace, a main-level addition with a bedroom and full bath for one-level living or guests, fully paid solar panels, zoned heating and cooling, a large basement workshop, a finished attic, an attached garage and alley parking. Property tax about US$3,224 a year. Asking US$309,950 (about €289,565), about €1,072/m².
+
+https://realhunt.co/deal/us-roanoke-house-290k-hole
+
+### Updated West End house with a sunroom, a generator, a granite kitchen and a double garage on a cul-de-sac in Beaumont
+
+€294,189 · Beaumont, Texas · 255 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A well-maintained house at 720 Randolph Circle on a cul-de-sac in the West End of Beaumont, Texas, close to shops, schools and restaurants, under large oak trees. Four bedrooms, two baths, two living areas, two dining areas, a sunroom, a kitchen with granite worktops and a backsplash open to the breakfast room, wood floors, two bedrooms downstairs and two upstairs, a large utility room, a new roof, new floors, a generator, a new driveway and a two-car garage. Asking US$314,900 (about €294,189), about €1,154/m².
+
+https://realhunt.co/deal/us-beaumont-house-294k-cdlb
+
+### Spacious house with a stone fireplace, a big wood kitchen with an island and a large main suite on half an acre in Orange
+
+€316,704 · Orange, Texas · 325 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A spacious house at 8114 Canterbury in Orange, Texas, on almost half an acre under mature trees. Four bedrooms, three and a half baths, about 3,500 sq ft, a living room with a stone fireplace and built-in bookshelves, a large kitchen with wood cabinets, an island and granite worktops, generously sized bedrooms, an oversized main bath, new upstairs air-conditioning in 2026 and a new garage door in 2024. Asking US$339,000 (about €316,704), about €974/m².
+
+https://realhunt.co/deal/us-orange-house-317k-qki4
 
 ### 2-bed duplex with two fireplaces and three bathrooms, South Loop, Chicago
 
@@ -3002,6 +6314,30 @@ A remodelled house from about 1900 at 226 Morton Avenue in Butler, Pennsylvania,
 
 https://realhunt.co/deal/us-butler-house-111k-h6e7
 
+### Country gable house with a screened porch and a galley kitchen on 0.6 acres outside Blytheville
+
+€116,312 · Blytheville, Arkansas · 142 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A gable-style house from 1983 at 4336 N County Road 531, out of town for country living near Blytheville, Arkansas, on 0.6 acres. Three bedrooms, one and a half baths, a galley kitchen with all the appliances staying, an electric heater and a screened porch. Asking US$124,500 (about €116,312), about €819/m².
+
+https://realhunt.co/deal/us-blytheville-house-116k-5xni
+
+### Updated move-in ready house with a stone front, new heating and air and a new roof at closing in Leesville
+
+€116,779 · Leesville, Louisiana · 130 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+An updated, move-in ready house at 1406 Kings Road in Leesville, Louisiana, near Fort Polk, shops and restaurants. Three bedrooms, a bathroom, updates throughout, a brand-new heating and cooling system with a transferable warranty, a fully fenced yard, and a new roof to be put on at closing. Asking US$125,000 (about €116,779), about €898/m².
+
+https://realhunt.co/deal/us-leesville-house-117k-exkb
+
+### Refreshed three-bedroom house with new floors and new heating and air at the end of a dead-end street in Sulphur
+
+€121,357 · Sulphur, Louisiana · 134 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1958 at 1016 Cass Street at the end of a dead-end street in Sulphur, Louisiana. Three bedrooms, two baths, fresh paint inside, brand-new floors, a brand-new heating and cooling system, a big, private back yard and a storage building. Asking US$129,900 (about €121,357), about €906/m².
+
+https://realhunt.co/deal/us-sulphur-house-121k-htfc
+
 ### Bright brick ranch house with a carport and an eat-in kitchen in Albany, Georgia
 
 €121,357 · Albany, Georgia · 131 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
@@ -3009,6 +6345,22 @@ https://realhunt.co/deal/us-butler-house-111k-h6e7
 A brick ranch house from 1965 at 2208 Tompkins Avenue in Albany, Georgia, with 1,411 sq ft full of natural light. Three bedrooms, a full bath and a half bath, a kitchen with an eat-in dining area, a carport and a 0.25 acre lot. Property tax about US$1,604 a year. Asking US$129,900 (about €121,357), about €926/m².
 
 https://realhunt.co/deal/us-albany-house-121k-73in
+
+### Fully remodelled four-bedroom house with a main-floor suite and a garage in Arkansas City
+
+€121,357 · Arkansas City, Kansas · 130 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A totally remodelled, move-in ready house at 617 N 4th Street in Arkansas City, Kansas. Three bedrooms and a full bath upstairs, a main bedroom with its own bath on the main level, a large kitchen with room for a breakfast table, laundry next to the kitchen, bright rooms, new laminate floors and carpet, a yard and a detached garage. Property tax about US$626 a year. Asking US$129,900 (about €121,357), about €934/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-121k-f8sj
+
+### Four-bedroom house with wood floors, covered parking and a bonus room on a quiet street in Alice
+
+€126,121 · Alice, Texas · 162 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 2005 at 1119 Dolores on a quiet street in the heart of Alice, Texas, close to shops, groceries and schools. Four bedrooms, a bathroom, a versatile bonus room for a fifth bedroom, an office or more living space, and covered parking. Asking US$135,000 (about €126,121), about €779/m².
+
+https://realhunt.co/deal/us-alice-house-126k-z8f9
 
 ### Brick house with three bedrooms, a bonus room and new plumbing in Great Bend
 
@@ -3018,6 +6370,14 @@ A brick house from 1953 at 2215 Van Buren Street in Great Bend, Kansas. A spacio
 
 https://realhunt.co/deal/us-great-bend-house-129k-m34c
 
+### Three-bedroom house with tile floors and a soaking tub a short walk from the park in West Memphis
+
+€129,858 · West Memphis, Arkansas · 146 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1967 at 614 Bellehaven in West Memphis, Arkansas, a short walk from the park. A generous living area with tile floors, a wood stove, a galley kitchen, three bedrooms and two baths including a large bathroom with a soaking tub. Some updating and personal touches are left to the next owner. Property tax about US$892 a year. Asking US$139,000 (about €129,858), about €889/m².
+
+https://realhunt.co/deal/us-west-memphis-house-130k-hq8v
+
 ### Beautifully remodelled two-bedroom house with a granite kitchen and two new baths in Parsons
 
 €129,858 · Parsons, Kansas · 138 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
@@ -3025,6 +6385,14 @@ https://realhunt.co/deal/us-great-bend-house-129k-m34c
 A beautifully remodelled, move-in ready house from 1895 at 1313 Washington Avenue in Parsons, Kansas, with 1,482 sq ft. A large updated kitchen with granite worktops and an island, two updated full bathrooms, two bedrooms, new windows, new attic wiring, a new water heater, central heating and air, vinyl siding and a covered front porch. Asking US$139,000 (about €129,858), about €941/m².
 
 https://realhunt.co/deal/us-parsons-house-130k-htoc
+
+### 1885 house with an antique staircase, wood floors and a two-car garage on a corner lot in Arkansas City
+
+€129,858 · Arkansas City, Kansas · 136 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1885 at 1025 S 2nd Street on a large corner lot in Arkansas City, Kansas. Three bedrooms, one and a half baths, refinished wood floors, an antique staircase with a carved banister, a bright living room and dining room, a large kitchen with a pantry and laundry, a finished attic, a covered porch, a fenced back yard and a detached two-car garage. Property tax about US$2,546 a year. Asking US$139,000 (about €129,858), about €955/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-130k-jsuf
 
 ### Updated bungalow with a new HVAC system, a formal dining room and a stone-pillar porch in Muskogee
 
@@ -3042,6 +6410,318 @@ A two-storey house from 1910 at 708 Riverside Avenue in Elmira, New York, with b
 
 https://realhunt.co/deal/us-elmira-house-131k-dzff
 
+### Inviting three-bedroom house with roomy living areas and a big back yard in Orange, Texas
+
+€130,792 · Orange, Texas · 160 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1955 at 1807 24th Street in Orange, Texas, with about 1,700 sq ft. Spacious living areas, a well-appointed kitchen, a dining area, generous bedrooms with ample closets, a full bath, durable floors throughout, an indoor utility room and a spacious back yard. Property tax about US$2,801 a year. Asking US$140,000 (about €130,792), about €817/m².
+
+https://realhunt.co/deal/us-orange-house-131k-jicc
+
+### Solid brick house with two living areas, a screened porch and three garages in Paris, Illinois
+
+€154,055 · Paris, Illinois · 174 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A solid brick house from 1953 at 306 W Blackburn Street in Paris, Illinois, with 1,874 sq ft. Three bedrooms, two full baths, two separate living areas, a front porch, a screened back porch, a fenced back yard, an attached one-car garage, a separate two-car garage behind and a storage shed. Property tax about US$3,202 a year. Asking US$164,900 (about €154,055), about €885/m².
+
+https://realhunt.co/deal/us-paris-house-154k-vj7r
+
+### Single-level ranch with a circle drive and a two-car garage a mile and a half north of Great Bend
+
+€154,055 · Great Bend, Kansas · 200 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A one-level ranch house from 1962 at 260 N Washington, a mile and a half north of Great Bend, Kansas, with a country feel. Three bedrooms and a possible fourth used as extra living space, a large living room, a spacious kitchen and dining combination, two baths, a two-car attached garage and a circle drive. Property tax about US$1,718 a year. Asking US$164,900 (about €154,055), about €770/m².
+
+https://realhunt.co/deal/us-great-bend-house-154k-gfwe
+
+### Character house with a renovated quartz kitchen and a two-car garage on historic Morgan Avenue, Parsons
+
+€158,726 · Parsons, Kansas · 175 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1910 on historic Morgan Avenue in Parsons, Kansas, known for its Victorian homes, at number 1314, with 1,883 sq ft. A living room, a dining room, a family room and a half bath on the main floor, a recently renovated kitchen with quartz worktops (all the appliances, washer and dryer included); three bedrooms, a full bath and a room for a fourth bedroom or office upstairs; separate heating and cooling for each floor, a back deck and a detached two-car garage. Asking US$169,900 (about €158,726), about €907/m².
+
+https://realhunt.co/deal/us-parsons-house-159k-buxb
+
+### Spacious four-bedroom house with several living areas and an oversized covered deck on a corner lot in Centralia
+
+€158,726 · Centralia, Illinois · 187 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A spacious house from 1965 at 1 Holiday Terrace in Centralia, Illinois, on a large corner lot with mature trees. Four bedrooms, two baths, several living areas, plenty of windows, a kitchen with the appliances, the washer and dryer, an attached one-car garage, a covered front porch and an oversized covered back deck. Property tax about US$2,917 a year. Asking US$169,900 (about €158,726), about €849/m².
+
+https://realhunt.co/deal/us-centralia-house-159k-0pd7
+
+### Updated four-bedroom house with two decks, a 2024 roof and a claw-foot tub in Richmond, Indiana
+
+€163,397 · Richmond, Indiana · 168 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A nicely updated house from about 1900 at 307 S I Street on the south side of Richmond, Indiana. Four bedrooms (used as five with one on the main floor), an updated main-floor bath and an upstairs bath with an original claw-foot tub, new outside paint, full-length glass doors to decks on both sides, a new roof in 2024, a furnace from 2022 under warranty plus a second furnace in the attic, a new water heater, all the kitchen appliances and a garage. Property tax about US$522 a year. Asking US$174,900 (about €163,397), about €973/m².
+
+https://realhunt.co/deal/us-richmond-house-163k-iizl
+
+### Move-in ready ranch with hardwood floors, a lower-level family room and a double garage near the park in Albert Lea
+
+€177,504 · Albert Lea, Minnesota · 177 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A move-in ready ranch house from 1967 at 205 Burr Oak Drive in Albert Lea, Minnesota, close to a park, the golf course and the fairgrounds. Two bedrooms with room for a third, two baths, an open floor plan with hardwood floors, a large lower-level family room and an attached two-car garage. Property tax about US$2,084 a year. Asking US$190,000 (about €177,504), about €1,003/m².
+
+https://realhunt.co/deal/us-albert-lea-house-178k-frfo
+
+### Five-bedroom village house with natural woodwork, a metal roof and a rare four-car garage in Malone
+
+€182,175 · Malone, New York · 186 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1915 at 9 Jones Street on a quiet side street in the village of Malone, New York, close to schools, parks and shops. Five bedrooms, two baths, three full floors of living space, beautiful natural woodwork and hardwood floors through most of the house, a wood stove, a large covered front porch, a rare four-car garage and new metal roofs on the house and the garage. Property tax about US$5,409 a year. Asking US$195,000 (about €182,175), about €979/m².
+
+https://realhunt.co/deal/us-malone-house-182k-6ssz
+
+### Bright three-bedroom house with a covered porch, a level lot and off-street parking near downtown Roanoke
+
+€186,636 · Roanoke, Virginia · 180 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1930 at 1217 10th Street NW in Roanoke, Virginia, close to downtown, shops, restaurants, public transport and main roads. Three bedrooms, three baths, nearly 2,000 sq ft, comfortable living areas with French doors, a dining room, a kitchen with grey cabinets and stainless appliances, a covered front porch, a level 0.34 acre lot and plenty of off-street parking. Property tax about US$2,387 a year. Asking US$199,775 (about €186,636), about €1,037/m².
+
+https://realhunt.co/deal/us-roanoke-house-187k-ofgo
+
+### Cute bungalow with an open floor plan, a sunroom, a family-room basement and a fenced yard in Hastings
+
+€186,753 · Hastings, Nebraska · 184 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A cute bungalow from 1920 at 1919 Bateman Street in Hastings, Nebraska. Three bedrooms, one and three-quarter baths, an open floor plan, a kitchen-dining room with appliances, nice wood floors, a front sunroom, a basement with a generous family room and storage, a large fenced yard with a deck and a patio, a detached garage and extra parking from the alley. Property tax about US$2,235 a year. Asking US$199,900 (about €186,753), about €1,015/m².
+
+https://realhunt.co/deal/us-hastings-house-187k-qx2n
+
+### Four-bedroom colonial with an enclosed porch, a bar room and updated systems near downtown Geneva
+
+€186,753 · Geneva, New York · 195 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A colonial house from 1900 at 29 Pulteney Street in Geneva, New York, owned by the same family for 70 years, close to downtown and a straight run to the colleges. Four bedrooms, two baths including a first-floor bedroom and bath, over 2,000 sq ft, a large eat-in kitchen, a recreation room with a wet bar, central air, a 10-year-old roof, an 8-year-old HVAC system, a 2-year-old water heater, an enclosed front porch and a large paved driveway. Property tax about US$3,677 a year. Asking US$199,900 (about €186,753), about €958/m².
+
+https://realhunt.co/deal/us-geneva-house-187k-k4w7
+
+### Classic 1920 two-storey house with an original hardwood staircase and covered porches in south-west Pittsburg
+
+€186,846 · Pittsburg, Kansas · 191 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A classic two-storey house from 1920 at 407 W Adams Street in south-west Pittsburg, Kansas, within walking distance of a school and a park. A beautiful entry with a half-turn staircase in original hardwood, four bedrooms, one and a half baths, a large dining room and kitchen with a dishwasher, fridge and electric range, a large laundry room with cabinets, covered porches, a back deck, a detached garage and a full basement for storage and shelter in storms. Asking US$200,000 (about €186,846), about €978/m².
+
+https://realhunt.co/deal/us-pittsburg-house-187k-sawf
+
+### Classic brick house with knotty pine kitchen, a cedar-lined laundry and a covered porch in Marshall
+
+€194,320 · Marshall, Texas · 190 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A classic brick house from 1955 at 110 Carson Street on a quiet street in Marshall, Texas. Three generously sized bedrooms, two baths, a kitchen with the original knotty pine cabinets opening into an oversized dining area, a large living room, a cedar-lined laundry room, a covered front porch, an open back patio, a spacious yard and a storage building; low taxes. Property tax about US$970 a year. Asking US$208,000 (about €194,320), about €1,023/m².
+
+https://realhunt.co/deal/us-marshall-house-194k-hi7x
+
+### Historic brick house with a pillared porch, original woodwork, a clawfoot tub and a three-car garage in Atchison
+
+€196,188 · Atchison, Kansas · 199 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A historic two-storey brick house from 1880 at 513 S 5th Street in Atchison, Kansas. Three bedrooms, two baths, a large covered front porch with pillars, classic woodwork, wood-framed windows and wooden doors, hardwood and vintage tile floors, a kitchen with built-ins, a gas range and all appliances, a clawfoot tub in the upstairs bath, a main-floor bath with laundry hookups, an attached three-car garage with openers and a generator. Asking US$210,000 (about €196,188), about €986/m².
+
+https://realhunt.co/deal/us-atchison-house-196k-09ff
+
+### Charming Cape Cod with new windows and HVAC, wood floors, a brick-accent kitchen and a home warranty to 2028 in Lynchburg
+
+€200,859 · Lynchburg, Virginia · 186 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A charming Cape Cod house from 1948 at 1133 Lindsay Street in Lynchburg, Virginia, with many major updates including windows and HVAC. Four bedrooms, two baths, a covered front entry, a living room with wood floors, a kitchen with teal lower cabinets and a brick accent wall, a dining area, a deep shaded lot and a transferable home warranty valid until 10 September 2028. Property tax about US$1,545 a year. Asking US$215,000 (about €200,859), about €1,080/m².
+
+https://realhunt.co/deal/us-lynchburg-house-201k-mynj
+
+### Completely rehabbed five-bedroom house with a quartz kitchen, new wiring and a fenced double lot with a patio in St. Joseph
+
+€205,437 · St. Joseph, Missouri · 211 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1907 at 3320 Saint Joseph Avenue in St. Joseph, Missouri, completely rehabbed by a licensed contractor. Five bedrooms, two full baths, a covered front porch, a formal dining room, main-floor laundry, a kitchen with beautiful cabinets, custom lighting and quartz worktops, new paint, doors and flooring, complete rewiring with new 200 amp service, a back porch and a fully fenced double lot with custom gates, a privacy wall and a large patio. Asking US$219,900 (about €205,437), about €974/m².
+
+https://realhunt.co/deal/us-st-joseph-house-205k-3b7o
+
+### White colonial with a red door, a sunroom, a grand staircase and a detached garage in the village of Potsdam
+
+€205,531 · Potsdam, New York · 209 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A white colonial house from 1900 at 18 Broad Street in the village of Potsdam, New York. Four bedrooms, two baths, a red front door, a bright sunroom wing, a grand staircase with white balusters and a dark handrail, wood floors, a wide lawn with mature trees, a paved driveway and a detached garage. Property tax about US$9,777 a year. Asking US$220,000 (about €205,531), about €983/m².
+
+https://realhunt.co/deal/us-potsdam-house-206k-usvm
+
+### Brick ranch remodelled in the last two years with four bedrooms and a sunroom in West Memphis
+
+€210,108 · West Memphis, Arkansas · 205 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick ranch house from 1967 at 202 N Bond Street in West Memphis, Arkansas, remodelled within the last two years. Four bedrooms, two baths, dark wood-look floors, a white kitchen, bright rooms, a sunroom and a yard; the listing notes that flood insurance is not required. Property tax about US$1,555 a year. Asking US$224,900 (about €210,108), about €1,025/m².
+
+https://realhunt.co/deal/us-west-memphis-house-210k-eiec
+
+### Brick 2006 house with a tray ceiling, tile floors and a garage on a corner lot in Houma
+
+€215,807 · Houma, Louisiana · 212 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick house from 2006 at 335 Daralyn Drive on a corner lot in Houma, Louisiana. Three bedrooms, two baths, about 2,280 sq ft, a large living room with a tray ceiling and tile floors, a covered entrance, an attached garage, a long concrete driveway and a lawn with shrubs. Asking US$231,000 (about €215,807), about €1,018/m².
+
+https://realhunt.co/deal/us-houma-house-216k-5mxr
+
+### Custom one-owner house at the end of a quiet dead-end street with a garage, close to Binghamton University
+
+€219,451 · Binghamton, New York · 217 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A custom-built, well cared for one-owner house from 1987 at 51 2nd Street, at the end of a peaceful dead-end street in Binghamton, New York, with quick access to the highways, downtown dining, Binghamton University and local shops. Three bedrooms, two and a half baths, a welcoming entrance hall and staircase, a spacious living room, a kitchen with wood cabinets, an island and stainless appliances, a dining area and an attached garage. Property tax about US$5,460 a year. Asking US$234,900 (about €219,451), about €1,011/m².
+
+https://realhunt.co/deal/us-binghamton-house-219k-y4ec
+
+### Five-bedroom 1930 foursquare with a deep covered porch above a stone retaining wall in Pittsburg, Kansas
+
+€219,544 · Pittsburg, Kansas · 224 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A two-storey house from 1930 at 124 W Monroe Street in Pittsburg, Kansas, set above the street behind a stone retaining wall among mature trees. Five bedrooms, two baths, about 2,400 sq ft, a deep covered front porch with a wooden ceiling and a large shaded lot. Asking US$235,000 (about €219,544), about €980/m².
+
+https://realhunt.co/deal/us-pittsburg-house-220k-ela4
+
+### Brick ranch with a whole-house generator, a guest studio, a workshop and RV cover on an oversized cul-de-sac lot in Slidell
+
+€219,544 · Slidell, Louisiana · 186 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick ranch house from 1977 at 134 W Forest Drive on an oversized cul-de-sac lot in Slidell, Louisiana. Four bedrooms, two baths, a living room with a brick fireplace, a kitchen with wood cabinets, granite worktops and a gas range, a main-house roof replaced in 2024, a whole-house generator, an RV and camper cover, a guest studio with a kitchenette and bath, a workshop, a covered entertaining area, a garage plus covered parking and rear yard access. Asking US$235,000 (about €219,544), about €1,180/m².
+
+https://realhunt.co/deal/us-slidell-house-220k-5v7h
+
+### 1925 house with a huge wraparound porch, tall ceilings, oversized mouldings, an updated kitchen and main suite in Morrilton
+
+€219,544 · Morrilton, Arkansas · 191 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1925 at 809 N Oak Street in an established neighbourhood of Morrilton, Arkansas, close to restaurants, shops and schools. Three bedrooms, two baths, a huge wraparound porch with a porch swing, tall ceilings, oversized crown and baseboard mouldings, large windows, wood floors, an updated white kitchen with stainless appliances and an updated main suite. Property tax about US$1,236 a year. Asking US$235,000 (about €219,544), about €1,149/m².
+
+https://realhunt.co/deal/us-morrilton-house-220k-j4cg
+
+### Sprawling ranch with solid oak cabinets, three outbuildings and a fenced acre in Muscle Shoals
+
+€219,544 · Muscle Shoals, Alabama · 189 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A sprawling ranch house from 1989 at 6527 2nd Street in Muscle Shoals, Alabama, on 1.04 fenced acres. Three bedrooms, two baths, an extra room for an office, den or bedroom, a kitchen with custom solid oak cabinets and a built-in pantry, all appliances including a new dishwasher, the washer and dryer, wood floors, a large living room and three outbuildings. Asking US$235,000 (about €219,544), about €1,162/m².
+
+https://realhunt.co/deal/us-muscle-shoals-house-220k-ftng
+
+### Completely renovated 1940 house with a white granite island kitchen, open living areas and a double garage in Guthrie
+
+€219,544 · Guthrie, Oklahoma · 190 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A completely renovated, move-in ready house from 1940 at 517 E Perkins Avenue in Guthrie, Oklahoma. Three bedrooms, two updated baths, a kitchen with white cabinets, granite worktops, stainless appliances, a subway tile backsplash, a large centre island and modern lighting, open living and dining areas with wood-look floors, plenty of natural light, mature shade trees and a detached two-car garage. Asking US$235,000 (about €219,544), about €1,155/m².
+
+https://realhunt.co/deal/us-guthrie-house-220k-4qfi
+
+### 1941 stone and wood rambler with a fireplace, boiler heat and a garage in South Moorhead
+
+€221,880 · Moorhead, Minnesota · 195 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A charming stone and wood rambler from 1941 at 922 4th Street S in Moorhead, Minnesota. Three bedrooms, two full baths, a bright living room with a fireplace, a kitchen with wood cabinets, a practical layout, hot water boiler heat and a detached single garage. Property tax about US$2,798 a year. Asking US$237,500 (about €221,880), about €1,138/m².
+
+https://realhunt.co/deal/us-moorhead-house-222k-5jwf
+
+### Brick house with a fireplace, an island kitchen, a sunroom and a covered pavilion in the back yard in Houma
+
+€223,281 · Houma, Louisiana · 236 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick house from 1985 at 205 Tina Street in Houma, Louisiana. Four bedrooms, three baths, about 2,540 sq ft, a brick chimney and fireplace, a kitchen with white cabinets and an island, a dining room with French doors, wood floors, a bright sunroom, a fenced back yard and a covered wooden pavilion. Asking US$239,000 (about €223,281), about €946/m².
+
+https://realhunt.co/deal/us-houma-house-223k-s4hh
+
+### Five-bedroom house with redone baths, a white kitchen, a hot tub and a well on a large corner lot in Hays
+
+€224,215 · Hays, Kansas · 204 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1979 at 1214 E 32nd Street on a large corner lot in a good neighbourhood of Hays, Kansas, close to shops and restaurants. Five bedrooms, two completely redone baths, several living spaces, a spacious white kitchen with stainless appliances, dark wood floors, a downstairs family room, a large back yard with a patio, a water well and a hot tub. Property tax about US$2,640 a year. Asking US$240,000 (about €224,215), about €1,099/m².
+
+https://realhunt.co/deal/us-hays-house-224k-jmpx
+
+### Split-level house with two living areas, a white brick fireplace, a cherry-wood kitchen, a deck and a fenced yard in Ponca City
+
+€227,952 · Ponca City, Oklahoma · 194 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A spacious split-level house from 1971 at 1612 Meadowbrook Drive in Ponca City, Oklahoma. Four generously sized bedrooms, two and a half baths, two living areas including one with a white brick fireplace, a well-appointed kitchen with cherry-tone cabinets and stainless appliances, an adjoining deck for outdoor dining, a large fenced back yard and an attached two-car garage. Property tax about US$2,228 a year. Asking US$244,000 (about €227,952), about €1,175/m².
+
+https://realhunt.co/deal/us-ponca-city-house-228k-a4r1
+
+### Updated brick house with a granite island kitchen, a stone fireplace and a new deck near JRMC in Pine Bluff
+
+€228,886 · Pine Bluff, Arkansas · 218 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A nicely maintained brick house from 1981 at 5903 Hampton Parkway in Pine Bluff, Arkansas, close to JRMC, shops and restaurants. Three spacious bedrooms with good closets, two baths, a kitchen with cream cabinets, a granite island and stainless appliances, a wood-panelled den with a beamed ceiling and a stone fireplace, new floors, a new deck, new soffits and Hardie board eaves, a new garage door, newer paint, HVAC and worktops and an attached two-car garage. Property tax about US$1,568 a year. Asking US$245,000 (about €228,886), about €1,050/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-229k-6nk0
+
+### Extensively renovated 1890 house with a new kitchen, high ceilings, a main-floor suite and a covered porch in Merrill
+
+€231,689 · Merrill, Wisconsin · 192 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+An extensively renovated, move-in ready house from 1890 at 106 N State Street in Merrill, Wisconsin. Four bedrooms, two and a half baths, about 2,070 sq ft, a bright open main level with high ceilings, oversized windows and vinyl plank floors, a completely new kitchen with new cabinets, worktops, backsplash and a pantry, a dining area with a bay window, a main-floor main suite with a renovated bath and double vanity, main-floor laundry, a covered side porch and a garage. Property tax about US$2,405 a year. Asking US$248,000 (about €231,689), about €1,207/m².
+
+https://realhunt.co/deal/us-merrill-house-232k-vjkp
+
+### Spacious brick house with a covered porch, two living areas, a granite kitchen and a new privacy fence in Ponca City
+
+€232,530 · Ponca City, Oklahoma · 225 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A spacious brick house from 1965 at 2205 Cardinal in Ponca City, Oklahoma. Three bedrooms, two and a half baths, 2,423 sq ft, a covered front porch, two separate living areas, a formal dining room, a spacious kitchen with granite worktops, a large laundry room with storage, a spacious back yard with a new privacy fence and a patio and a two-car garage. Property tax about US$1,713 a year. Asking US$248,900 (about €232,530), about €1,033/m².
+
+https://realhunt.co/deal/us-ponca-city-house-233k-ccyo
+
+### 1890 house with a front porch, a main-floor bedroom, a large deck and a garage close to downtown Winona
+
+€232,623 · Winona, Minnesota · 191 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1890 at 351 8th Street E in Winona, Minnesota, close to parks, schools, downtown, shops and restaurants. Three bedrooms, two baths, a spacious enclosed front porch, a spacious dining room with wood floors, an eat-in kitchen with plenty of cabinets, a main-floor bedroom, bath and laundry, a back porch, a partly fenced yard, a large deck, a one-car garage, forced-air heat, central air and all appliances included. Property tax about US$2,366 a year. Asking US$249,000 (about €232,623), about €1,218/m².
+
+https://realhunt.co/deal/us-winona-house-233k-ciiw
+
+### 1921 house with hardwood floors, an island kitchen, an enclosed front porch and a double garage in South Fargo
+
+€232,623 · Fargo, North Dakota · 190 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A house from 1921 at 1415 8th Avenue S in South Fargo, North Dakota, full of character. Three bedrooms, two baths, over 2,000 sq ft, an inviting open main level with hardwood floors, a spacious kitchen with white and blue cabinets and a centre island, plenty of natural light, a large lower-level family room, an enclosed front porch, a back deck, a partly fenced yard, a two-car garage, central air and all appliances including washer and dryer. Property tax about US$3,302 a year. Asking US$249,000 (about €232,623), about €1,224/m².
+
+https://realhunt.co/deal/us-fargo-house-233k-8r9n
+
+### Updated four-bedroom house with a loft, a wood kitchen and a bonus room over the garage near Arbor Park, Lexington
+
+€232,623 · Lexington, Nebraska · 215 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+An updated house from 1938 at 1404 N Madison Street in a peaceful neighbourhood steps from Arbor Park in Lexington, Nebraska. Four spacious bedrooms, two baths, 2,318 sq ft, a bright living room, a kitchen with wood cabinets flowing into a nice dining area, wood-look floors, a large loft for an office or playroom, a bonus room above the garage for a games room, gym or guest suite and a move-in ready interior. Property tax about US$1,121 a year. Asking US$249,000 (about €232,623), about €1,082/m².
+
+https://realhunt.co/deal/us-lexington-house-233k-4nc0
+
+### Beautifully updated midcentury house with a white brick entry, bright open rooms and a double garage in Lubbock
+
+€233,090 · Lubbock, Texas · 190 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A beautifully updated, move-in ready house from 1956 at 3418 48th Street in Lubbock, Texas, under mature trees. Three bedrooms, two baths, a white painted brick entry with a modern front door, bright living areas with large windows and wood-look floors, modern updates throughout and an attached two-car garage. Property tax about US$4,012 a year. Asking US$249,500 (about €233,090), about €1,227/m².
+
+https://realhunt.co/deal/us-lubbock-house-233k-4ss5
+
+### Newly remodelled 1930 two-storey with gable windows, a main-floor suite and a big shaded deck in Pittsburg, Kansas
+
+€247,571 · Pittsburg, Kansas · 227 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A newly remodelled two-storey house from 1930 at 616 E 22nd Street in a quiet, sought-after neighbourhood of Pittsburg, Kansas. Three bedrooms, two and a half baths, a fresh modern look, an updated kitchen with new appliances, updated wiring and plumbing fixtures, a spacious living room lit by gable windows, a spacious main-floor main suite, two distinctive bedrooms upstairs and a large shaded back deck. Asking US$265,000 (about €247,571), about €1,091/m².
+
+https://realhunt.co/deal/us-pittsburg-house-248k-eken
+
+### Five-bedroom house with a white granite kitchen and new floors backing onto woods at the end of a quiet street in Dothan
+
+€252,149 · Dothan, Alabama · 257 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A spacious house at 1804 Verde Trail in Dothan, Alabama, tucked away at the back of a quiet neighbourhood with a wooded backdrop and no neighbours directly behind. Five bedrooms, two baths, about 2,800 sq ft on 0.41 acres, beautiful new floors, a kitchen with freshly painted white cabinets, granite worktops and a full set of appliances, in-home laundry and a freshly painted wood and brick exterior. Asking US$269,900 (about €252,149), about €981/m².
+
+https://realhunt.co/deal/us-dothan-house-252k-ixzm
+
+### Brick and cedar country house with a long covered porch, a sunroom, a gazebo and a big shop on 1.8 acres near Pine Bluff
+
+€252,242 · Pine Bluff, Arkansas · 252 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick and cedar house from 1986 at 9410 Jimbert Drive on a paved road a few minutes from Pine Bluff, Arkansas, and Highway 530, on 1.8 acres. Two bedrooms, three baths, a long covered porch with a wood ceiling, a living room with a brick fireplace wall, a spacious kitchen with lots of cabinets, a breakfast area and a pantry, a dining room with built-ins, a sunroom, a back deck, a gazebo, a two-year-old roof and a 28 by 36 ft shop. Property tax about US$3,340 a year. Asking US$270,000 (about €252,242), about €1,001/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-252k-dszx
+
 ### Concrete loft with den, balcony and garage parking, West Loop, Chicago
 
 €255,799 · West Loop, Chicago, Illinois · 85 m² · 1 bedrooms · RealHunt score 81 · added 2026-12-02
@@ -3050,6 +6730,14 @@ A west-facing 1-bedroom plus den in a concrete loft building with door staff: ha
 
 https://realhunt.co/deal/us-chicago-west-loop-6-279k
 
+### Completely remodelled brick bungalow with a fireplace, a new white kitchen and new systems in Roanoke
+
+€261,538 · Roanoke, Virginia · 256 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A completely remodelled brick house from 1937 at 3216 Greenland Avenue in Roanoke, Virginia. Four bedrooms, two full baths, hardwood floors throughout, a living room with a stone fireplace, a new white kitchen, new windows, a new HVAC system, new 200 amp wiring, new paint, a covered brick front porch, two bedrooms and both baths on the entry level and two more bedrooms upstairs. Property tax about US$2,288 a year. Asking US$279,950 (about €261,538), about €1,022/m².
+
+https://realhunt.co/deal/us-roanoke-house-262k-zepa
+
 ### Two-bedroom with a screened balcony over the fairways at Coronado Tower II
 
 €267,900 · Aventura, Miami-Dade, Florida · 122 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-07
@@ -3057,6 +6745,62 @@ https://realhunt.co/deal/us-chicago-west-loop-6-279k
 A 1,313 sq ft two-bedroom, two-bath flat at Coronado Tower II with a screened balcony over the golf course and the skyline, wide sliding doors into the living and dining room, tile floors, a white kitchen and a walk-in closet. Gated building with a pool, gym and 24-hour security. Asking US$299,000 (about €267,900), 1,313 sq ft (122 m²).
 
 https://realhunt.co/deal/us-aventura-20301-523-299k
+
+### Brick 2010 house with a vaulted living room, a fireplace and an attached garage in Beaumont
+
+€275,598 · Beaumont, Texas · 246 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick house from 2010 at 5665 Nicole Lane in Beaumont, Texas. Four bedrooms, three baths, 2,646 sq ft, an arched entry, a vaulted living room with a fireplace, an open kitchen with wood cabinets and stainless appliances, a dining area, tile and wood-look floors and an attached garage. Property tax about US$7,470 a year. Asking US$295,000 (about €275,598), about €1,120/m².
+
+https://realhunt.co/deal/us-beaumont-house-276k-ts3z
+
+### Freshly painted 2002 brick house with a white kitchen on a big fenced corner lot in Tower Estates, Leesville
+
+€277,933 · Leesville, Louisiana · 297 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A brick house from 2002 at 708 Woodland Drive in Tower Estates, Leesville, Louisiana, on a fully fenced 0.75 acre corner lot. Four bedrooms, two baths, about 2,600 sq ft of heated space, fresh paint inside and out, new LVT floors in the living room, dining room and bedrooms, new fixtures, a large living room, a formal dining room, a white kitchen with stainless appliances and a stone front porch. Asking US$297,500 (about €277,933), about €936/m².
+
+https://realhunt.co/deal/us-leesville-house-278k-ko81
+
+### Dormered 2001 house with a long front porch, a main-floor suite and a garage in the heart of Covington
+
+€288,677 · Covington, Virginia · 246 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A spacious house from 2001 at 312 E Madison Street in the heart of Covington, Virginia, close to downtown shops, restaurants and recreation. Four bedrooms, three baths, about 2,646 sq ft, a long covered front porch, a welcoming foyer, living areas with wood floors, an eat-in kitchen, a dining space, a family room, a flexible room for an office or bedroom, a main-level main suite and laundry, two bedrooms, a den and a full bath upstairs, heated and cooled attic storage and a detached garage. Property tax about US$2,423 a year. Asking US$309,000 (about €288,677), about €1,173/m².
+
+https://realhunt.co/deal/us-covington-house-289k-kukt
+
+### Brick ranch with a fireplace, an outdoor kitchen pavilion and a sunroom on a big lot in Shreveport
+
+€294,283 · Shreveport, Louisiana · 270 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A charming brick ranch house from 1970 at 5910 Fern Avenue in Shreveport, Louisiana, on a spacious lot near restaurants, shops, schools and hospitals. Three bedrooms, two and a half baths, a flexible plan with a front living room that could be a fourth bedroom or office, a family room with a fireplace and built-in shelves, a kitchen with wood cabinets and a range hood, a dining room, a sunroom and a back yard with an outdoor kitchen under a pavilion. Property tax about US$4,749 a year. Asking US$315,000 (about €294,283), about €1,090/m².
+
+https://realhunt.co/deal/us-shreveport-house-294k-b7cb
+
+### Freshly painted two-storey brick house with a downstairs suite and a garage among pines in central Beaumont
+
+€298,019 · Beaumont, Texas · 257 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A two-storey brick house at 6820 Westgate Drive in Beaumont, Texas, freshly painted inside and out and close to shops and restaurants, among tall pines. Four bedrooms, two and a half baths, a downstairs main bedroom with its own bath, a half bath off the laundry room for guests, three bedrooms and a bath upstairs, wood-look floors, a dining room with a chandelier, a fenced back yard and a detached garage. Property tax about US$5,382 a year. Asking US$319,000 (about €298,019), about €1,160/m².
+
+https://realhunt.co/deal/us-beaumont-house-298k-w0fj
+
+### Ranch with a granite hickory kitchen, a jacuzzi suite, a storm shelter and a heated three-car garage in Candlebrook Estates, Decatur
+
+€312,967 · Decatur, Illinois · 261 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A ranch house from 2003 at 6711 Raintree Lane on a well-landscaped corner lot in Candlebrook Estates, Decatur, Illinois, in the Mt Zion school district. Three bedrooms, three baths, LVP floors, cove-lit ceilings, vinyl windows, an open plan into a kitchen with granite worktops, custom hickory cabinets and stainless appliances, a main-floor main suite with a large walk-in closet, double sinks, a jacuzzi tub and walk-in shower, a basement with another living room, two bedrooms and a bath, a concrete storm shelter, a screened porch, a heated 1,200 sq ft three-car garage, an EV charger, a generator hook-up, a newer roof and HVAC and no HOA. Property tax about US$6,038 a year. Asking US$335,000 (about €312,967), about €1,199/m².
+
+https://realhunt.co/deal/us-decatur-house-313k-7abp
+
+### Restored 1920 Victorian with a red roof, a wraparound porch, new floors and a long drive among trees in Richmond, Indiana
+
+€317,545 · Richmond, Indiana · 245 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A restored Victorian house from 1920 at 301 Henley Road S in Richmond, Indiana, set among mature trees with a long driveway. Four bedrooms, two baths, about 2,630 sq ft, a red roof, a wraparound covered porch, bright rooms with new wood-look floors, a kitchen with a bar counter and a detached garage. Asking US$339,900 (about €317,545), about €1,296/m².
+
+https://realhunt.co/deal/us-richmond-house-318k-cwat
 
 ### Extra-wide 2-bed condo with fireplace on a tree-lined street, Old Town, Chicago
 
@@ -3122,6 +6866,22 @@ https://realhunt.co/deal/us-chicago-wildwood-6755-1099k
 
 https://realhunt.co/deal/marion-95874
 
+### Two-bedroom house with new heating and air, a newer roof and a carport in Forrest City
+
+€120,516 · Forrest City, Arkansas · 142 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A house from 1977 at 1110 N Division Street in Forrest City, Arkansas. Two bedrooms, two baths, a new heating and cooling system and water heater in the last two years, a roof covering under three years old and a carport. Property tax about US$770 a year. Asking US$129,000 (about €120,516), about €849/m².
+
+https://realhunt.co/deal/us-forrest-city-house-121k-g7c5
+
+### Charming three-bedroom house in a mature neighbourhood near Highway 80 and Interstate 20 in Marshall
+
+€126,121 · Marshall, Texas · 137 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A charming house from 1945 at 2407 Bryan Street in a well-established, mature neighbourhood of Marshall, Texas, with easy access to Highway 80, Highway 59 and Interstate 20. Three bedrooms, two baths, a dining room and a kitchen with wood cabinets. Property tax about US$1,096 a year. Asking US$135,000 (about €126,121), about €921/m².
+
+https://realhunt.co/deal/us-marshall-house-126k-yk6o
+
 ### Two-storey house with two full baths, a walk-up attic and a garage in Oil City
 
 €127,055 · Oil City, Pennsylvania · 130 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
@@ -3137,6 +6897,166 @@ https://realhunt.co/deal/us-oil-city-house-127k-uwig
 A house from 1878 at 362 South Avenue in the village of Medina, New York, near the Erie Canal, close to the schools. Three bedrooms, two bathrooms, first-floor laundry, a formal dining room that could become a first-floor bedroom and a shed. Property tax about US$3,773 a year. Asking US$136,000 (about €127,055), about €927/m².
 
 https://realhunt.co/deal/us-medina-house-127k-cbyn
+
+### Brick house with a deck, a new septic system and a big garage just outside Danville
+
+€130,559 · Danville, Illinois · 136 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A brick house from 1960 at 119 Brewer Road just outside Danville, Illinois, for country living close to town. Three bedrooms, two baths, a wood kitchen, a deck, a new septic system and a spacious 2.5-car detached garage. Property tax about US$2,626 a year. Asking US$139,750 (about €130,559), about €960/m².
+
+https://realhunt.co/deal/us-danville-house-131k-5uz5
+
+### Character 1930 house with wood-panelled rooms, exposed beams and a front porch in Muskogee
+
+€130,699 · Muskogee, Oklahoma · 144 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A house from 1930 at 703 N J Street in Muskogee, Oklahoma, full of character. Wood-panelled rooms with exposed ceiling beams and built-ins, a fireplace, three bedrooms with room for a fourth, two bathrooms including a Jack-and-Jill bath, extra space created upstairs by the seller and a covered front porch. Asking US$139,900 (about €130,699), about €908/m².
+
+https://realhunt.co/deal/us-muskogee-house-131k-5lz8
+
+### Three-bedroom house with a new 2026 roof, a bonus room and a storage building in Alice, Texas
+
+€130,699 · Alice, Texas · 133 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A house from 1982 at 912 N Almond Street in the heart of Alice, Texas. Three bedrooms, two baths, an extra bonus room at the back, a new roof in August 2026, a spacious back yard and a good storage building. Asking US$139,900 (about €130,699), about €983/m².
+
+https://realhunt.co/deal/us-alice-house-131k-t1t9
+
+### Three-bedroom brick house with French doors and a large fenced yard on a quiet dead-end street in Mobile
+
+€130,792 · Mobile, Alabama · 138 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A brick house from 1967 at 6000 Sunnyside Drive on a quiet dead-end street in Mobile, Alabama, close to shops and restaurants with easy access to Interstate 10. Three bedrooms, two baths, tiled living areas with French doors and a large fenced back yard. Property tax about US$1,175 a year. Asking US$140,000 (about €130,792), about €948/m².
+
+https://realhunt.co/deal/us-mobile-house-131k-eel7
+
+### Three-bedroom house from 2012 with a new metal roof, fresh paint and new carpet in Leesville
+
+€149,383 · Leesville, Louisiana · 162 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A house built in 2012 at 515 Whittington Street in Leesville, Louisiana. Three bedrooms, two baths, a comfortable layout, a new metal roof, newly painted interiors, new carpet throughout, a galley kitchen and a carport. Asking US$159,900 (about €149,383), about €922/m².
+
+https://realhunt.co/deal/us-leesville-house-149k-pw0q
+
+### House renovated from the framing out, with a new kitchen, new systems and a metal roof in Marion, Ohio
+
+€158,726 · Marion, Ohio · 159 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A house at 644 Park Street in Marion, Ohio, renovated from the interior framing out rather than just cosmetically. Three bedrooms, a beautifully renovated bath, new wiring, plumbing, drywall, siding, furnace, central air, floors and light fixtures, a brand-new kitchen, a covered front porch, a metal roof and very low taxes. Property tax about US$703 a year. Asking US$169,900 (about €158,726), about €998/m².
+
+https://realhunt.co/deal/us-marion-house-159k-yppp
+
+### Three-bedroom house with a front porch, new furnace and air and an oversized two-car garage on half an acre in Sidney
+
+€163,490 · Sidney, Ohio · 164 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A house from 1911 at 891 Fielding Road in Sidney, Ohio, on a spacious in-town lot of about half an acre, a short walk from a public park. Three bedrooms, one and a half baths, a front porch, a new furnace, central air and water heater in 2023, new sewer lines in October 2026 and an oversized detached two-car garage. Property tax about US$3,034 a year. Asking US$175,000 (about €163,490), about €997/m².
+
+https://realhunt.co/deal/us-sidney-house-163k-mtyg
+
+### Completely remodelled brick house with a flex room and a gated private drive by a park in Shreveport
+
+€177,504 · Shreveport, Louisiana · 182 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A completely remodelled brick house from 1960 at 626 Columbia Street in Shreveport, Louisiana, with a park across the street and close to shops, Ochsner Medical Center and Centenary College. Three bedrooms, two baths, almost everything brand new, a flex room, a new privacy fence with a gate for private parking and a slab already poured, with power and plumbing run, for a future in-law suite. Property tax about US$1,500 a year. Asking US$190,000 (about €177,504), about €975/m².
+
+https://realhunt.co/deal/us-shreveport-house-178k-gkkn
+
+### Brick country house with a fireplace and granite kitchen on three acres just outside Pine Bluff
+
+€180,960 · Pine Bluff, Arkansas · 179 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A brick house from 1993 at 5906 Gwen Lane on 3 acres just outside Pine Bluff, Arkansas, with easy access to I-530. Three bedrooms, two baths, a living room with a brick fireplace, tile floors, a kitchen with wood cabinets, granite worktops and stainless appliances, a covered front porch, a long driveway and a carport; the roof and air-conditioning are under five years old. Property tax about US$744 a year. Asking US$193,700 (about €180,960), about €1,011/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-181k-r3kq
+
+### Brick house with two fireplaces, a large den and a carport on a big lot in an established part of Bainbridge
+
+€191,517 · Bainbridge, Georgia · 187 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A brick house from 1952 at 719 Spruce Street on a large lot in an established neighbourhood of Bainbridge, Georgia. Three large bedrooms, two full baths and a half bath, 2,010 sq ft, a spacious kitchen, a breakfast room, a formal dining room, a living room with a fireplace, a large wood-panelled den with a second fireplace, a carport and a storage building. Asking US$205,000 (about €191,517), about €1,024/m².
+
+https://realhunt.co/deal/us-bainbridge-house-192k-zqdo
+
+### Brick house with a split floor plan, a fireplace and big oak trees in the West End of Beaumont
+
+€191,517 · Beaumont, Texas · 180 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A brick house at 1576 Bryant Way, tucked away in the West End of Beaumont, Texas, a few minutes from shops and restaurants. Three bedrooms, two and a half baths, nearly 1,940 sq ft with a split floor plan, a living room with a fireplace, a staircase to the upper rooms and mature oak trees shading the house. Asking US$205,000 (about €191,517), about €1,064/m².
+
+https://realhunt.co/deal/us-beaumont-house-192k-oc6y
+
+### Ranch with a stone fireplace on three quarters of an acre near Fort Polk, Leesville
+
+€195,254 · Leesville, Louisiana · 186 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A ranch house from 1980 at 204 Old Oak in Leesville, Louisiana, on 0.75 acres, close to Fort Polk and a few minutes from Leesville and DeRidder. Three bedrooms, two baths, fresh paint and some new floors, a living room with a stone fireplace and built-in shelves, a white kitchen, a very spacious yard and a storage shed. Asking US$209,000 (about €195,254), about €1,050/m².
+
+https://realhunt.co/deal/us-leesville-house-195k-etat
+
+### Five-bedroom open-plan house with a basement kitchenette and a garage on a large lot in South Moorhead
+
+€228,793 · Moorhead, Minnesota · 193 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A spacious house from 1961 at 1107 17th Street S on a large lot with mature trees in South Moorhead, Minnesota, near schools, parks, shops and restaurants. Five bedrooms, two baths, an open-concept layout, generous living spaces, a second kitchenette in the basement for guests or several generations and an attached single garage. Property tax about US$3,717 a year. Asking US$244,900 (about €228,793), about €1,185/m².
+
+https://realhunt.co/deal/us-moorhead-house-229k-4qzg
+
+### Charming cottage on a wooded corner lot with hardwood floors and a fireplace a few blocks from UNA in Florence
+
+€228,793 · Florence, Alabama · 217 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A charming cottage from 1955 at 1151 Wildwood Park Road on a wooded corner lot in north Florence, Alabama, a few blocks from the University of North Alabama and downtown. Four bedrooms, two baths, original hardwood floors, a living room with a fireplace, a bonus room, fresh paint, new light fixtures and lots of windows. Property tax about US$1,660 a year. Asking US$244,900 (about €228,793), about €1,054/m².
+
+https://realhunt.co/deal/us-florence-house-229k-yupg
+
+### Beautifully kept 1935 house with a tiled front porch, French doors, a sunroom and a garage in the heart of historic Quincy
+
+€233,464 · Quincy, Florida · 199 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A beautifully maintained house from 1935 at 237 E Washington Street in the heart of historic Quincy, Florida, once used for many years as a law office. Three bedrooms, two baths, a tiled front porch with brick steps, wood floors, French doors, a delightful sunroom, a bonus room for an office or study, a one-car garage, landscaped grounds and clean 2026 four-point and wind mitigation inspection reports. Asking US$249,900 (about €233,464), about €1,173/m².
+
+https://realhunt.co/deal/us-quincy-house-233k-d4fm
+
+### Mid-century modern brick house with a huge open living-dining room in the heart of the West End, Beaumont
+
+€233,558 · Beaumont, Texas · 225 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A striking mid-century modern brick house at 1440 Edson Drive in the heart of Beaumont's West End, Texas. Three spacious bedrooms, two baths, a huge open living and dining room with wood floors and a white brick wall, a very large main bathroom, lots of closet space and a long driveway. Asking US$250,000 (about €233,558), about €1,038/m².
+
+https://realhunt.co/deal/us-beaumont-house-234k-sy14
+
+### Split-level house with new heat and air, new floors and a deck in Cloverdale, Danville
+
+€242,806 · Danville, Kentucky · 239 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A split-level house from 1975 at 618 Carrigan Drive in the Cloverdale area of Danville, Kentucky, close to shops, restaurants and entertainment. Three bedrooms, three baths, about 2,570 sq ft, new heating and air-conditioning, new floors, a new ceiling, a new garage door, a black-railed staircase, a white kitchen and a side deck. Asking US$259,900 (about €242,806), about €1,016/m².
+
+https://realhunt.co/deal/us-danville-house-243k-7rpe
+
+### Two-storey house with a sunroom, a huge main suite and a covered patio on a big corner lot in Mt Vernon
+
+€247,478 · Mt Vernon, Illinois · 232 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A spacious two-storey house from 1983 at 4401 Woodglen Lane on a corner lot of nearly half an acre in Mt Vernon, Illinois. Four bedrooms, four baths, about 2,500 sq ft, a bright living room, a fully equipped kitchen, a bonus room for dining or a second living room, a bright sunroom, a covered patio with a wood ceiling, a main bedroom of about 625 sq ft with a soaking tub and a separate shower, an extra room for an office and an attached garage. Property tax about US$6,882 a year. Asking US$264,900 (about €247,478), about €1,067/m².
+
+https://realhunt.co/deal/us-mt-vernon-house-247k-ukhe
+
+### Storybook house with hardwood floors, a vaulted island kitchen and a downstairs suite on a corner lot in Wolflin, Amarillo
+
+€289,611 · Amarillo, Texas · 254 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+A storybook-style house from 1950 at 2201 Peach Tree Street on a corner lot with mature trees in the Wolflin neighbourhood of Amarillo, Texas. Three bedrooms, two baths, gorgeous hardwood floors, fresh paint, new carpet, a kitchen with a vaulted ceiling, a centre island and an arched window, a private downstairs main suite with a soaking tub, a separate shower and dual vanities, two bedrooms upstairs and an oversized two-car garage. Asking US$310,000 (about €289,611), about €1,140/m².
+
+https://realhunt.co/deal/us-amarillo-house-290k-05bn
+
+### Architect-designed house by E. Fay Jones on the 18th hole of the Pine Bluff Country Club
+
+€298,954 · Pine Bluff, Arkansas · 292 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-22
+
+An architect-designed house from 1974 by Pine Bluff's renowned E. Fay Jones at 1206 W 46th Avenue in Pine Bluff, Arkansas, along the 18th hole of the Pine Bluff Country Club with golf course views, two miles from Jefferson Regional Medical Center. Three bedrooms, two and a half baths, a spacious living room, an extra sitting area, a kitchen with a gas cooktop and a breakfast area, Jack and Jill bedrooms, a generous main suite with plenty of storage, a wood-sided pergola and a carport. Property tax about US$4,028 a year. Asking US$320,000 (about €298,954), about €1,024/m².
+
+https://realhunt.co/deal/us-pine-bluff-house-299k-daak
 
 ### Corner duplex loft with 16 ft ceilings and big outdoor space, Lincoln Park, Chicago
 

@@ -1,6 +1,6 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 22 de diciembre de 2026, se añadieron 1.488 casas a RealHunt, en 44 países. La mayoría están en Estados Unidos (328), Dinamarca (264) y Suecia (174). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 22 de diciembre de 2026, se añadieron 1.988 casas a RealHunt, en 44 países. La mayoría están en Estados Unidos (818), Dinamarca (264) y Suecia (174). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
@@ -10,17 +10,17 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | País | Casas añadidas | Desde | Precio mediano |
 | --- | --- | --- | --- |
-| Estados Unidos | 328 | 30.090 € | 111.173 € |
+| Estados Unidos | 818 | 30.090 € | 172.739 € |
 | Dinamarca | 264 | 17.158 € | 66.354 € |
 | Suecia | 174 | 17.283 € | 71.610 € |
-| Francia | 103 | 28.000 € | 81.700 € |
-| Grecia | 71 | 38.000 € | 105.000 € |
+| Francia | 105 | 28.000 € | 81.700 € |
+| Grecia | 72 | 38.000 € | 105.000 € |
 | Sudáfrica | 60 | 21.997 € | 53.008 € |
-| Canadá | 55 | 55.501 € | 135.249 € |
-| Tailandia | 51 | 15.065 € | 48.062 € |
+| Canadá | 57 | 55.501 € | 129.425 € |
+| Tailandia | 53 | 15.065 € | 48.062 € |
 | Polonia | 40 | 26.722 € | 56.583 € |
 | España | 32 | 65.000 € | 129.000 € |
-| Panamá | 29 | 59.464 € | 93.423 € |
+| Panamá | 31 | 59.464 € | 93.423 € |
 | Brasil | 25 | 16.139 € | 56.600 € |
 | Japón | 22 | 50.816 € | 74.847 € |
 | Bolivia | 20 | 39.811 € | 61.309 € |
@@ -28,8 +28,8 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Estonia | 17 | 29.000 € | 75.000 € |
 | Italia | 17 | 33.000 € | 100.000 € |
 | Bulgaria | 14 | 20.450 € | 32.000 € |
+| Portugal | 14 | 41.000 € | 79.000 € |
 | Finlandia | 13 | 25.000 € | 49.000 € |
-| Portugal | 13 | 41.000 € | 78.500 € |
 | Túnez | 12 | 25.159 € | 96.460 € |
 | Reino Unido | 12 | 53.797 € | 75.502 € |
 | Uruguay | 11 | 23.489 € | 71.660 € |
@@ -57,14 +57,14 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| diciembre de 2026 | 1488 | 44 | 79.410 € |
+| diciembre de 2026 | 1988 | 44 | 102.765 € |
 | noviembre de 2026 | 856 | 44 | 125.000 € |
 | octubre de 2026 | 294 | 17 | 87.100 € |
 | septiembre de 2026 | 110 | 10 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.248 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

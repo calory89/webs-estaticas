@@ -1,6 +1,6 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 22 December 2026, RealHunt lists 74 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 74 homes is €127,654 (€903 per m², from the 74 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 22 December 2026, RealHunt lists 76 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 76 homes is €127,100 (€903 per m², from the 76 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/canada · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 74 |
-| Median asking price | €127,654 |
-| Median price per m² | €903 (74 homes with a known size) |
+| Homes on RealHunt | 76 |
+| Median asking price | €127,100 |
+| Median price per m² | €903 (76 homes with a known size) |
 | Median size | 140 m² |
 | Cheapest and most expensive | €54,029 · €224,324 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 74 homes, best score first
+## The 76 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -229,6 +229,14 @@ A house of about 194 m² in the heart of Les Méchins, a village on the south sh
 
 https://realhunt.co/deal/ca-les-mechins-house-109k-usi8
 
+### Flexible four-bedroom house with a 20 by 30 ft garage on a large lot in Labrecque, Quebec
+
+€116,767 · Labrecque, Saguenay-Lac-Saint-Jean, Quebec · 166 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A house of about 166 m² in Labrecque (Lac-Saint-Jean, Quebec) on a lot of about 1,150 m², with four bedrooms and two bathrooms and a layout that can stay one family home, become two dwellings or house several generations. A 20 by 30 ft garage; a few small renovations will make it your own. Asking about €116,767 (Green-Acres conversion from Canadian dollars), about €703/m².
+
+https://realhunt.co/deal/ca-labrecque-house-117k-64oj
+
 ### Cottage-style house with a new kitchen near the waterfront in Pictou, Nova Scotia
 
 €127,100 · Pictou, Nova Scotia · 132 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-18
@@ -308,6 +316,14 @@ https://realhunt.co/deal/ca-new-richmond-house-96k-bkns
 A house of about 124 m² in Paspébiac on the Baie des Chaleurs side of the Gaspé, with a view of the water, on a lot of about 930 m². A large, bright living room with a bay window and hardwood floors, three bedrooms upstairs, a bathroom and a roomy entrance hall with laundry and storage; outside there are garages and a shed. The broker says a few renovations will make it your own; the stove, fridge, freezer and an old dishwasher are included. Asking C$169,000 (about €109,364), about €882/m².
 
 https://realhunt.co/deal/ca-paspebiac-house-109k-d1vj
+
+### Century-old five-bedroom farmhouse with a covered porch and a new roof on 2,400 m² in Saint-Alphonse
+
+€109,744 · Saint-Alphonse-de-Granby, Quebec · 112 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-22
+
+A two-storey house from 1910 set back from the road in a quiet rural part of Saint-Alphonse, Quebec, on a lot of 25,836 sq ft (about 2,400 m²). Five bedrooms, a bathroom, a kitchen with a back kitchen, plenty of storage, a lovely covered front porch, a paved drive, a detached garage and a chicken coop; the roof covering was replaced in 2023. The garage does not meet current municipal rules and may only be protected by acquired rights, to be confirmed with the municipality. Asking about €109,744 (Green-Acres conversion from Canadian dollars), about €980/m².
+
+https://realhunt.co/deal/ca-saint-alphonse-house-110k-s5bt
 
 ### Two-storey village house 800 m from the Rouge River beaches in L'Ascension
 

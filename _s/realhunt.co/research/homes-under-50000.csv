@@ -2,10 +2,10 @@
 country,Denmark,,71,14,12,17158,,https://realhunt.co/homes/denmark/under-50000
 country,Sweden,,37,18,7,17283,,https://realhunt.co/homes/sweden/under-50000
 country,Italy,,34,27,13,12000,,https://realhunt.co/homes/italy/under-50000
-country,Thailand,,28,51,7,15065,,https://realhunt.co/homes/thailand/under-50000
-country,United States,,26,7,0,30090,,https://realhunt.co/homes/united-states/under-50000
+country,Thailand,,29,51,7,15065,,https://realhunt.co/homes/thailand/under-50000
+country,United States,,26,3,0,30090,,https://realhunt.co/homes/united-states/under-50000
 country,South Africa,,25,41,2,21997,,https://realhunt.co/homes/south-africa/under-50000
-country,France,,21,5,1,28000,,https://realhunt.co/homes/france/under-50000
+country,France,,22,5,1,28000,,https://realhunt.co/homes/france/under-50000
 country,Poland,,17,23,3,26722,,https://realhunt.co/homes/poland/under-50000
 country,Japan,,16,31,11,7400,,https://realhunt.co/homes/japan/under-50000
 country,Bulgaria,,13,52,7,20450,,https://realhunt.co/homes/bulgaria/under-50000
@@ -22,11 +22,11 @@ region,United States,Pennsylvania,8,,,,42040,https://realhunt.co/homes/united-st
 region,South Africa,Gauteng,8,,,,47732,https://realhunt.co/homes/south-africa/gauteng
 region,Sweden,Värmland,7,,,,39883,https://realhunt.co/homes/sweden/varmland
 region,United States,Louisiana,7,,,,41663,https://realhunt.co/homes/united-states/louisiana
+region,Thailand,Nonthaburi,7,,,,42651,https://realhunt.co/homes/thailand/nonthaburi
 region,Greece,Crete,7,,,,45000,https://realhunt.co/homes/greece/crete
 region,Finland,Lapland,7,,,,46000,https://realhunt.co/homes/finland/lapland
 region,Italy,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Bulgaria,Vidin,6,,,,42000,https://realhunt.co/homes/bulgaria/vidin
-region,Thailand,Nonthaburi,6,,,,43216,https://realhunt.co/homes/thailand/nonthaburi
 region,Germany,Chemnitz,6,,,,50000,https://realhunt.co/homes/germany/chemnitz
 region,Denmark,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
 region,South Africa,North West,5,,,,33947,https://realhunt.co/homes/south-africa/north-west
@@ -42,6 +42,7 @@ region,Italy,Tuscany,3,,,,24000,https://realhunt.co/homes/italy/tuscany
 region,Denmark,Roslev,3,,,,26139,https://realhunt.co/homes/denmark/roslev
 region,Italy,Sicily,3,,,,30000,https://realhunt.co/homes/italy/sicily
 region,Denmark,Aars,3,,,,30161,https://realhunt.co/homes/denmark/aars
+region,France,Haute-Vienne,3,,,,36000,https://realhunt.co/homes/france/haute-vienne
 region,Denmark,Løkken,3,,,,36863,https://realhunt.co/homes/denmark/lokken
 region,Denmark,Lolland,3,,,,39531,https://realhunt.co/homes/denmark/lolland
 region,Sweden,Gävleborg,3,,,,41230,https://realhunt.co/homes/sweden/gavleborg

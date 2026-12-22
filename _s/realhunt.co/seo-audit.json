@@ -1,11 +1,11 @@
 {
  "summary": {
-  "pages": 11302,
-  "indexable": 10425,
+  "pages": 12542,
+  "indexable": 11665,
   "noindex": 877,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
-  "title_over_60": 18,
+  "title_over_60": 17,
   "desc_over_155": 0,
   "desc_under_120": 2,
   "desc_out_of_range": 2,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 10406,
+  "pages_with_hreflang": 11646,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 9765,
-  "redirects": 3800,
-  "moved_stubs": 601
+  "with_lastmod": 11005,
+  "redirects": 3782,
+  "moved_stubs": 593
  },
  "failures": [],
  "groups": {
@@ -130,17 +130,17 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4285,
+   "median_words": 4326,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 651,
-   "indexable": 651,
+   "pages": 650,
+   "indexable": 650,
    "noindex": 0,
-   "median_words": 2105,
-   "title_over_60": 3,
+   "median_words": 2108,
+   "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -199,10 +199,10 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 2748,
-   "indexable": 2748,
+   "pages": 3248,
+   "indexable": 3248,
    "noindex": 0,
-   "median_words": 1605,
+   "median_words": 1636,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -247,7 +247,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 478,
+   "median_words": 486,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,17 +355,17 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 5221,
+   "median_words": 5288,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 651,
-   "indexable": 651,
+   "pages": 650,
+   "indexable": 650,
    "noindex": 0,
-   "median_words": 2391,
-   "title_over_60": 2,
+   "median_words": 2392,
+   "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -424,11 +424,11 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 2748,
-   "indexable": 2748,
+   "pages": 3248,
+   "indexable": 3248,
    "noindex": 0,
-   "median_words": 1573,
-   "title_over_60": 3,
+   "median_words": 1614,
+   "title_over_60": 4,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
@@ -445,7 +445,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 509,
+   "median_words": 513,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -463,7 +463,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 924,
+   "median_words": 925,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -514,10 +514,10 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 945,
-   "indexable": 945,
+   "pages": 1066,
+   "indexable": 1066,
    "noindex": 0,
-   "median_words": 1856,
+   "median_words": 1890,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1427,
+   "median_words": 1674,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -589,7 +589,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 2154,
+   "median_words": 2263,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -634,7 +634,7 @@
    "pages": 19,
    "indexable": 19,
    "noindex": 0,
-   "median_words": 1928,
+   "median_words": 2010,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -760,7 +760,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 865,
+   "median_words": 866,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,10 +820,10 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 945,
-   "indexable": 945,
+   "pages": 1066,
+   "indexable": 1066,
    "noindex": 0,
-   "median_words": 1650,
+   "median_words": 1682,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1274,
+   "median_words": 1542,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -958,7 +958,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1759,
+   "median_words": 1855,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1003,7 +1003,7 @@
    "pages": 20,
    "indexable": 20,
    "noindex": 0,
-   "median_words": 1615,
+   "median_words": 1673,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1160,7 +1160,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 10423,
+   "pages with JSON-LD changed": 11663,
    "RealEstateListing: availability left out (advert not confirmed)": 894,
    "Article: image added from the share card": 52
   },
@@ -1197,7 +1197,6 @@
    "/blog/stone-and-village-houses-southern-europe-2026",
    "/cheap-houses/most-space-for-the-money-in-south-africa",
    "/cheap-houses/unusual-buildings-in-denmark",
-   "/cheap-houses/unusual-buildings-in-united-states",
    "/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
    "/es/blog/best-home-deals-this-week-2026-w45",
@@ -1208,42 +1207,42 @@
    "/es/blog/move-in-ready-houses-usa-canada-december-2026",
    "/es/blog/stone-and-village-houses-southern-europe-2026",
    "/es/cheap-houses/unusual-buildings-in-denmark",
-   "/es/cheap-houses/unusual-buildings-in-united-states",
    "/es/deal/fr-barbezieux-saint-hilaire-townhouse-fireplace-cellar-quiet-street-124k",
    "/es/deal/fr-saint-christophe-en-brionnais-house-garden-orchard-garage-125k",
-   "/es/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k"
+   "/es/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k",
+   "/es/deal/us-beaumont-house-280k-szmg"
   ]
  },
  "spanish": {
-  "twins": 2290,
+  "twins": 2410,
   "groups": {
    "homes": {
-    "pages": 2748,
-    "twins": 2748,
+    "pages": 3248,
+    "twins": 3248,
     "words": 0,
     "english": 0,
-    "by_hand": 2748,
+    "by_hand": 3248,
     "spanish_pct": 0
    },
    "places": {
-    "pages": 1642,
-    "twins": 1642,
-    "words": 1589188,
+    "pages": 1762,
+    "twins": 1762,
+    "words": 1809164,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3763,
+    "words": 3985,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.81
+    "spanish_pct": 86.6
    },
    "content": {
     "pages": 690,
     "twins": 688,
-    "words": 577718,
+    "words": 577799,
     "english": 88,
     "by_hand": 46,
     "spanish_pct": 99.98
@@ -1259,17 +1258,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 11302,
-   "indexable": 10425,
+   "checked": 12542,
+   "indexable": 11665,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 340,
-   "click_handler_instead_of_link": 3178,
-   "year_in_title": 3,
+   "click_handler_instead_of_link": 3384,
+   "year_in_title": 4,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 21,
+   "keyword_stuffing": 22,
    "html_over_300kb": 2,
-   "near_identical_pages": 650,
+   "near_identical_pages": 654,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1316,10 +1315,11 @@
     "/cheap-houses/cabins-and-cottages-in-japan: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-japan.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
     "/cheap-houses/cabins-and-cottages-in-portugal: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-portugal.csv\" onclick=\"var t=this.closest('[data-ls]').querySelecto",
     "/cheap-houses/cabins-and-cottages-in-sweden: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 3 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "... 3138 more"
+    "... 3344 more"
    ],
    "year_in_title": [
-    "/cheap-houses/new-this-month: Cheap houses added in the last 30 days (2021, from €15,065)",
+    "/cheap-houses/over-120-sqm: Houses over 120 m² (2040, from €16,139) · RealHunt",
+    "/es/cheap-houses/over-120-sqm: Casas de más de 120 m² en venta (2040, desde 16.139 €)",
     "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
     "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
    ],
@@ -1328,9 +1328,10 @@
    ],
    "keyword_stuffing": [
     "/es/homes/denmark/page/6: \"copenhague apartamento\" 27 times, 11% of the words",
+    "/es/homes/france/page/10: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/homes/france/page/6: \"dormitorios con jardín\" 10 times, 7% of the words",
-    "/es/homes/france/page/9: \"dormitorios con jardín\" 11 times, 7% of the words",
-    "/es/homes/greece/page/4: \"dormitorios con jardín\" 11 times, 7% of the words",
+    "/es/homes/france/page/9: \"dormitorios con jardín\" 10 times, 6% of the words",
+    "/es/homes/greece/page/4: \"dormitorios con jardín\" 10 times, 7% of the words",
     "/es/regions: \"todas las viviendas\" 28 times, 29% of the words",
     "/es/research/property-portals: \"green acres\" 51 times, 7% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 21 times, 9% of the words",
@@ -1341,17 +1342,17 @@
     "/homes/denmark/page/16: \"bedroom house\" 20 times, 11% of the words",
     "/homes/denmark/page/5: \"bedroom house\" 15 times, 8% of the words",
     "/homes/denmark/page/9: \"bedroom house\" 13 times, 6% of the words",
+    "/homes/france/page/10: \"house with garden\" 10 times, 7% of the words",
     "/homes/france/page/11: \"house with garden\" 10 times, 8% of the words",
     "/homes/france/page/6: \"house with garden\" 11 times, 8% of the words",
-    "/homes/france/page/9: \"house with garden\" 10 times, 7% of the words",
     "/homes/spain/page/2: \"bedroom house\" 14 times, 8% of the words",
     "/regions: \"every home\" 28 times, 22% of the words",
     "/research/property-portals: \"green acres\" 51 times, 7% of the words",
     "/tools/residency-by-buying-a-home: \"home gives\" 19 times, 6% of the words"
    ],
    "html_over_300kb": [
-    "/sitemap/homes (409 KB)",
-    "/es/sitemap/homes (442 KB)"
+    "/sitemap/homes (495 KB)",
+    "/es/sitemap/homes (536 KB)"
    ],
    "near_identical_pages": [
     "/can-i-buy/british-in-canada ~ /can-i-buy/dutch-in-canada (94%)",
@@ -1394,14 +1395,14 @@
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/french-in-estonia (98%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/german-in-estonia (97%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/irish-in-estonia (95%)",
-    "... 610 more"
+    "... 614 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 198,
-   "2": 7071,
-   "3": 3154
+   "2": 7193,
+   "3": 4272
   },
   "noindex": {
    "set by its template": 427,
@@ -1497,42 +1498,42 @@
     "other": {
      "limit_kb": 100,
      "pages": 2501,
-     "over": 16,
+     "over": 18,
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 453.4
+       "kb": 549
       },
       {
        "path": "/sitemap/homes",
-       "kb": 418.8
+       "kb": 506
+      },
+      {
+       "path": "/es/sitemap/united-states",
+       "kb": 210.4
+      },
+      {
+       "path": "/sitemap/united-states",
+       "kb": 193
       },
       {
        "path": "/es/research/country-facts",
        "kb": 136.9
-      },
-      {
-       "path": "/es/rentals/copenhagen",
-       "kb": 129.1
-      },
-      {
-       "path": "/rentals/copenhagen",
-       "kb": 128.2
       }
      ]
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 3907,
-     "over": 1004,
+     "pages": 4139,
+     "over": 1091,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 179.7
+       "kb": 181.1
       },
       {
        "path": "/cheap-houses",
-       "kb": 172.9
+       "kb": 174.2
       },
       {
        "path": "/es/homes/denmark",
@@ -1540,65 +1541,65 @@
       },
       {
        "path": "/es/homes/united-states/illinois/under-300000",
-       "kb": 153.5
+       "kb": 156
       },
       {
-       "path": "/es/homes/france",
-       "kb": 152.6
+       "path": "/es/homes/united-states/illinois/under-200000",
+       "kb": 155.4
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 921,
+     "over": 970,
      "biggest": [
       {
        "path": "/ru/homes/france",
-       "kb": 132.5
+       "kb": 131.9
       },
       {
        "path": "/ru/homes/denmark",
-       "kb": 132
-      },
-      {
-       "path": "/ru/homes/canada",
-       "kb": 127.6
+       "kb": 131.8
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 127.3
+       "kb": 128.5
+      },
+      {
+       "path": "/ru/homes/canada",
+       "kb": 127.8
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
-       "kb": 127.2
+       "kb": 126.7
       }
      ]
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 5496,
+     "pages": 6496,
      "over": 0,
      "biggest": [
       {
        "path": "/es/deal/us-alpena-mi-cedar-ceiling-house-across-from-lake-huron-250k",
-       "kb": 57.7
-      },
-      {
-       "path": "/es/deal/us-aventura-2750-2404-259k",
-       "kb": 56.9
+       "kb": 59.3
       },
       {
        "path": "/deal/us-alpena-mi-cedar-ceiling-house-across-from-lake-huron-250k",
-       "kb": 56.8
+       "kb": 58.4
       },
       {
-       "path": "/es/deal/us-aventura-18041-1201-260k",
-       "kb": 56.6
+       "path": "/es/deal/us-shreveport-house-205k-v9vp",
+       "kb": 57.3
       },
       {
-       "path": "/es/deal/us-aventura-18011-1904-350k",
-       "kb": 56.5
+       "path": "/es/deal/us-aventura-2750-2404-259k",
+       "kb": 57.1
+      },
+      {
+       "path": "/es/deal/us-binghamton-house-215k-qpcb",
+       "kb": 57.1
       }
      ]
     }
@@ -1608,9 +1609,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 834,
-  "sitemap-prices.xml": 155,
-  "sitemap-cheap-houses.xml": 652,
+  "sitemap-countries.xml": 953,
+  "sitemap-prices.xml": 157,
+  "sitemap-cheap-houses.xml": 651,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 54,
@@ -1622,7 +1623,7 @@
   "sitemap-homes-bolivia.xml": 20,
   "sitemap-homes-brazil.xml": 28,
   "sitemap-homes-bulgaria.xml": 25,
-  "sitemap-homes-canada.xml": 74,
+  "sitemap-homes-canada.xml": 76,
   "sitemap-homes-cape-verde.xml": 2,
   "sitemap-homes-chile.xml": 7,
   "sitemap-homes-colombia.xml": 9,
@@ -1636,10 +1637,10 @@
   "sitemap-homes-egypt.xml": 2,
   "sitemap-homes-estonia.xml": 17,
   "sitemap-homes-finland.xml": 22,
-  "sitemap-homes-france.xml": 410,
+  "sitemap-homes-france.xml": 412,
   "sitemap-homes-georgia.xml": 1,
   "sitemap-homes-germany.xml": 21,
-  "sitemap-homes-greece.xml": 137,
+  "sitemap-homes-greece.xml": 138,
   "sitemap-homes-guatemala.xml": 2,
   "sitemap-homes-hungary.xml": 1,
   "sitemap-homes-indonesia.xml": 1,
@@ -1654,11 +1655,11 @@
   "sitemap-homes-netherlands.xml": 18,
   "sitemap-homes-nicaragua.xml": 3,
   "sitemap-homes-norway.xml": 1,
-  "sitemap-homes-panama.xml": 32,
+  "sitemap-homes-panama.xml": 34,
   "sitemap-homes-paraguay.xml": 3,
   "sitemap-homes-peru.xml": 2,
   "sitemap-homes-poland.xml": 75,
-  "sitemap-homes-portugal.xml": 50,
+  "sitemap-homes-portugal.xml": 51,
   "sitemap-homes-romania.xml": 15,
   "sitemap-homes-senegal.xml": 11,
   "sitemap-homes-serbia.xml": 8,
@@ -1667,18 +1668,18 @@
   "sitemap-homes-spain.xml": 200,
   "sitemap-homes-sweden.xml": 211,
   "sitemap-homes-switzerland.xml": 10,
-  "sitemap-homes-thailand.xml": 55,
+  "sitemap-homes-thailand.xml": 57,
   "sitemap-homes-tunisia.xml": 14,
   "sitemap-homes-turkey.xml": 4,
   "sitemap-homes-united-kingdom.xml": 20,
-  "sitemap-homes-united-states.xml": 394,
+  "sitemap-homes-united-states.xml": 884,
   "sitemap-homes-uruguay.xml": 17,
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 116,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 834,
-  "sitemap-es-prices.xml": 155,
-  "sitemap-es-cheap-houses.xml": 652,
+  "sitemap-es-countries.xml": 953,
+  "sitemap-es-prices.xml": 157,
+  "sitemap-es-cheap-houses.xml": 651,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 52,
@@ -1690,7 +1691,7 @@
   "sitemap-es-homes-bolivia.xml": 20,
   "sitemap-es-homes-brazil.xml": 28,
   "sitemap-es-homes-bulgaria.xml": 25,
-  "sitemap-es-homes-canada.xml": 74,
+  "sitemap-es-homes-canada.xml": 76,
   "sitemap-es-homes-cape-verde.xml": 2,
   "sitemap-es-homes-chile.xml": 7,
   "sitemap-es-homes-colombia.xml": 9,
@@ -1704,10 +1705,10 @@
   "sitemap-es-homes-egypt.xml": 2,
   "sitemap-es-homes-estonia.xml": 17,
   "sitemap-es-homes-finland.xml": 22,
-  "sitemap-es-homes-france.xml": 410,
+  "sitemap-es-homes-france.xml": 412,
   "sitemap-es-homes-georgia.xml": 1,
   "sitemap-es-homes-germany.xml": 21,
-  "sitemap-es-homes-greece.xml": 137,
+  "sitemap-es-homes-greece.xml": 138,
   "sitemap-es-homes-guatemala.xml": 2,
   "sitemap-es-homes-hungary.xml": 1,
   "sitemap-es-homes-indonesia.xml": 1,
@@ -1722,11 +1723,11 @@
   "sitemap-es-homes-netherlands.xml": 18,
   "sitemap-es-homes-nicaragua.xml": 3,
   "sitemap-es-homes-norway.xml": 1,
-  "sitemap-es-homes-panama.xml": 32,
+  "sitemap-es-homes-panama.xml": 34,
   "sitemap-es-homes-paraguay.xml": 3,
   "sitemap-es-homes-peru.xml": 2,
   "sitemap-es-homes-poland.xml": 75,
-  "sitemap-es-homes-portugal.xml": 50,
+  "sitemap-es-homes-portugal.xml": 51,
   "sitemap-es-homes-romania.xml": 15,
   "sitemap-es-homes-senegal.xml": 11,
   "sitemap-es-homes-serbia.xml": 8,
@@ -1735,25 +1736,25 @@
   "sitemap-es-homes-spain.xml": 200,
   "sitemap-es-homes-sweden.xml": 211,
   "sitemap-es-homes-switzerland.xml": 10,
-  "sitemap-es-homes-thailand.xml": 55,
+  "sitemap-es-homes-thailand.xml": 57,
   "sitemap-es-homes-tunisia.xml": 14,
   "sitemap-es-homes-turkey.xml": 4,
   "sitemap-es-homes-united-kingdom.xml": 20,
-  "sitemap-es-homes-united-states.xml": 394,
+  "sitemap-es-homes-united-states.xml": 884,
   "sitemap-es-homes-uruguay.xml": 17,
   "sitemap-es-more.xml": 110
  },
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 2748,
-   "es": 2748
+   "en": 3248,
+   "es": 3248
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 5496,
+  "in_sitemaps": 6496,
   "in_sitemaps_not_served": []
  }
 }

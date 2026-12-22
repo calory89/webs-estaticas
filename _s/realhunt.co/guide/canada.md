@@ -36,15 +36,15 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 - [€76,721 · 3-bedroom house with an attached garage near Lake Schryer, Montpellier](https://realhunt.co/deal/ca-montpellier-house-77k-e76s) · Montpellier, Quebec · score 91 · 214 m² · 3 bed
 - [€185,115 · 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · score 91 · 1258 m² · 4 bed
 
-[All 74 homes in Canada](https://realhunt.co/homes/canada)
+[All 76 homes in Canada](https://realhunt.co/homes/canada)
 
 [Costs, taxes and sources for Canada](https://realhunt.co/costs/canada) · [Buying-cost calculator for Canada](https://realhunt.co/buying-costs/canada) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
 ### Compare Canada
 
+- [Canada vs United States](https://realhunt.co/countries/canada-vs-united-states)
 - [Canada vs Denmark](https://realhunt.co/countries/canada-vs-denmark)
 - [Canada vs France](https://realhunt.co/countries/canada-vs-france)
-- [Canada vs United States](https://realhunt.co/countries/canada-vs-united-states)
 - [Canada vs Sweden](https://realhunt.co/countries/canada-vs-sweden)
 - [Canada vs Spain](https://realhunt.co/countries/canada-vs-spain)
 - [Canada vs Greece](https://realhunt.co/countries/canada-vs-greece)

@@ -7,45 +7,45 @@
    "by_kind": {
     "country": 31,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 24,
     "gband": 5,
-    "band": 74,
-    "feature": 238,
-    "setting": 27,
-    "ptype": 14,
-    "beds": 36,
+    "band": 73,
+    "feature": 220,
+    "beds": 35,
+    "setting": 25,
     "area": 12,
-    "combo": 36,
-    "near": 10,
-    "regionBand": 56,
-    "region": 41,
-    "town": 1
+    "combo": 33,
+    "near": 9,
+    "ptype": 11,
+    "region": 45,
+    "regionBand": 71,
+    "town": 9
    },
    "by_country": {
-    "denmark": 51,
-    "united-states": 56,
-    "france": 50,
-    "sweden": 47,
-    "spain": 62,
-    "greece": 47,
-    "italy": 50,
-    "poland": 27,
-    "canada": 29,
+    "united-states": 89,
+    "denmark": 49,
+    "france": 47,
+    "sweden": 42,
+    "spain": 60,
+    "greece": 46,
+    "italy": 48,
+    "canada": 27,
+    "poland": 26,
     "thailand": 18,
-    "south-africa": 27,
-    "japan": 22,
+    "south-africa": 25,
+    "japan": 21,
     "portugal": 19,
-    "panama": 14,
-    "brazil": 11,
-    "bulgaria": 11,
-    "germany": 5,
+    "panama": 13,
+    "brazil": 10,
+    "bulgaria": 10,
+    "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 9,
-    "estonia": 5,
+    "united-kingdom": 8,
+    "estonia": 4,
     "uruguay": 3,
-    "romania": 3,
-    "slovenia": 5,
-    "finland": 2,
+    "romania": 1,
+    "slovenia": 3,
+    "finland": 1,
     "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
@@ -53,11 +53,11 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 57
+    "all countries": 56
    },
-   "homes": 2593,
-   "homes_with_title": 2593,
-   "not_published": 865,
+   "homes": 3093,
+   "homes_with_title": 3093,
+   "not_published": 956,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -157,10 +157,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -298,6 +294,10 @@
     {
      "path": "/cheap-houses/with-garden-in-senegal",
      "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -306,43 +306,43 @@
    "pages": 341,
    "by_kind": {
     "country": 31,
-    "ccyBand": 24,
+    "ccyBand": 23,
     "gband": 5,
-    "band": 80,
-    "setting": 27,
-    "ptype": 14,
-    "beds": 39,
-    "area": 13,
-    "regionBand": 60,
-    "region": 46,
-    "town": 1
+    "band": 73,
+    "beds": 35,
+    "setting": 25,
+    "area": 12,
+    "ptype": 11,
+    "region": 45,
+    "regionBand": 71,
+    "town": 9
    },
    "by_country": {
-    "denmark": 30,
-    "united-states": 33,
-    "france": 31,
-    "sweden": 28,
-    "spain": 38,
-    "greece": 21,
-    "italy": 26,
-    "poland": 10,
+    "united-states": 66,
+    "denmark": 28,
+    "france": 24,
+    "sweden": 23,
+    "spain": 35,
+    "greece": 20,
+    "italy": 25,
     "canada": 16,
-    "thailand": 10,
-    "south-africa": 13,
+    "poland": 10,
+    "thailand": 11,
+    "south-africa": 12,
     "japan": 13,
-    "portugal": 8,
-    "panama": 7,
-    "brazil": 8,
-    "bulgaria": 7,
-    "germany": 5,
-    "netherlands": 3,
-    "united-kingdom": 5,
-    "estonia": 3,
+    "portugal": 7,
+    "panama": 6,
+    "brazil": 6,
+    "bulgaria": 6,
+    "germany": 4,
+    "netherlands": 2,
+    "united-kingdom": 4,
+    "estonia": 2,
     "uruguay": 2,
-    "romania": 2,
-    "slovenia": 4,
+    "romania": 1,
+    "slovenia": 1,
     "finland": 1,
-    "mexico": 2,
+    "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
     "dominican-republic": 1,
@@ -351,9 +351,9 @@
     "czech-republic": 1,
     "all countries": 8
    },
-   "homes": 2593,
-   "homes_with_title": 2593,
-   "not_published": 580,
+   "homes": 3093,
+   "homes_with_title": 3093,
+   "not_published": 672,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -413,10 +413,6 @@
     },
     {
      "path": "/homes/bolivia/santa-cruz-de-la-sierra/under-80000",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -594,6 +590,10 @@
     {
      "path": "/homes/nicaragua",
      "why": "buying rules of nicaragua not translated"
+    },
+    {
+     "path": "/homes/nicaragua/under-150000",
+     "why": "buying rules of nicaragua not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -603,45 +603,45 @@
    "by_kind": {
     "country": 31,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 24,
     "gband": 5,
-    "band": 74,
-    "feature": 238,
-    "setting": 27,
-    "ptype": 14,
-    "beds": 36,
+    "band": 73,
+    "feature": 220,
+    "beds": 35,
+    "setting": 25,
     "area": 12,
-    "combo": 36,
-    "near": 10,
-    "regionBand": 56,
-    "region": 41,
-    "town": 1
+    "combo": 33,
+    "near": 9,
+    "ptype": 11,
+    "region": 45,
+    "regionBand": 71,
+    "town": 9
    },
    "by_country": {
-    "denmark": 51,
-    "united-states": 56,
-    "france": 50,
-    "sweden": 47,
-    "spain": 62,
-    "greece": 47,
-    "italy": 50,
-    "poland": 27,
-    "canada": 29,
+    "united-states": 89,
+    "denmark": 49,
+    "france": 47,
+    "sweden": 42,
+    "spain": 60,
+    "greece": 46,
+    "italy": 48,
+    "canada": 27,
+    "poland": 26,
     "thailand": 18,
-    "south-africa": 27,
-    "japan": 22,
+    "south-africa": 25,
+    "japan": 21,
     "portugal": 19,
-    "panama": 14,
-    "brazil": 11,
-    "bulgaria": 11,
-    "germany": 5,
+    "panama": 13,
+    "brazil": 10,
+    "bulgaria": 10,
+    "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 9,
-    "estonia": 5,
+    "united-kingdom": 8,
+    "estonia": 4,
     "uruguay": 3,
-    "romania": 3,
-    "slovenia": 5,
-    "finland": 2,
+    "romania": 1,
+    "slovenia": 3,
+    "finland": 1,
     "mexico": 1,
     "switzerland": 1,
     "colombia": 1,
@@ -649,11 +649,11 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 57
+    "all countries": 56
    },
-   "homes": 2593,
-   "homes_with_title": 2593,
-   "not_published": 865,
+   "homes": 3093,
+   "homes_with_title": 3093,
+   "not_published": 956,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -753,10 +753,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -893,6 +889,10 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -903,44 +903,44 @@
    "by_kind": {
     "country": 31,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 23,
     "gband": 5,
     "band": 73,
-    "feature": 226,
-    "setting": 27,
-    "ptype": 14,
-    "beds": 36,
+    "feature": 210,
+    "beds": 34,
+    "setting": 25,
     "area": 12,
-    "combo": 35,
-    "near": 9,
-    "regionBand": 54,
-    "region": 38,
-    "town": 1
+    "combo": 33,
+    "near": 8,
+    "ptype": 11,
+    "region": 44,
+    "regionBand": 68,
+    "town": 6
    },
    "by_country": {
-    "denmark": 51,
-    "united-states": 53,
-    "france": 48,
-    "sweden": 43,
-    "spain": 62,
-    "greece": 47,
+    "united-states": 85,
+    "denmark": 49,
+    "france": 46,
+    "sweden": 39,
+    "spain": 59,
+    "greece": 45,
     "italy": 48,
-    "poland": 26,
-    "canada": 28,
-    "thailand": 16,
-    "south-africa": 27,
-    "japan": 22,
-    "portugal": 19,
-    "panama": 14,
-    "brazil": 11,
+    "canada": 27,
+    "poland": 25,
+    "thailand": 18,
+    "south-africa": 24,
+    "japan": 21,
+    "portugal": 18,
+    "panama": 13,
+    "brazil": 10,
     "bulgaria": 10,
-    "germany": 5,
+    "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 8,
-    "estonia": 5,
+    "united-kingdom": 5,
+    "estonia": 3,
     "uruguay": 3,
-    "romania": 2,
-    "slovenia": 5,
+    "romania": 1,
+    "slovenia": 1,
     "finland": 1,
     "mexico": 1,
     "switzerland": 1,
@@ -949,11 +949,11 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 56
+    "all countries": 55
    },
-   "homes": 2593,
-   "homes_with_title": 2593,
-   "not_published": 885,
+   "homes": 3093,
+   "homes_with_title": 3093,
+   "not_published": 976,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1053,10 +1053,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1193,6 +1189,10 @@
     },
     {
      "path": "/cheap-houses/with-garden-in-senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
      "why": "buying rules of senegal not translated"
     }
    ],
@@ -1203,44 +1203,44 @@
    "by_kind": {
     "country": 31,
     "gfeature": 37,
-    "ccyBand": 22,
+    "ccyBand": 23,
     "gband": 5,
     "band": 73,
-    "feature": 226,
-    "setting": 27,
-    "ptype": 14,
-    "beds": 36,
+    "feature": 210,
+    "beds": 34,
+    "setting": 25,
     "area": 12,
-    "combo": 35,
-    "near": 9,
-    "regionBand": 54,
-    "region": 38,
-    "town": 1
+    "combo": 33,
+    "near": 8,
+    "ptype": 11,
+    "region": 44,
+    "regionBand": 68,
+    "town": 6
    },
    "by_country": {
-    "denmark": 51,
-    "united-states": 53,
-    "france": 48,
-    "sweden": 43,
-    "spain": 62,
-    "greece": 47,
+    "united-states": 85,
+    "denmark": 49,
+    "france": 46,
+    "sweden": 39,
+    "spain": 59,
+    "greece": 45,
     "italy": 48,
-    "poland": 26,
-    "canada": 28,
-    "thailand": 16,
-    "south-africa": 27,
-    "japan": 22,
-    "portugal": 19,
-    "panama": 14,
-    "brazil": 11,
+    "canada": 27,
+    "poland": 25,
+    "thailand": 18,
+    "south-africa": 24,
+    "japan": 21,
+    "portugal": 18,
+    "panama": 13,
+    "brazil": 10,
     "bulgaria": 10,
-    "germany": 5,
+    "germany": 4,
     "netherlands": 3,
-    "united-kingdom": 8,
-    "estonia": 5,
+    "united-kingdom": 5,
+    "estonia": 3,
     "uruguay": 3,
-    "romania": 2,
-    "slovenia": 5,
+    "romania": 1,
+    "slovenia": 1,
     "finland": 1,
     "mexico": 1,
     "switzerland": 1,
@@ -1249,11 +1249,11 @@
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 56
+    "all countries": 55
    },
-   "homes": 2593,
-   "homes_with_title": 2593,
-   "not_published": 885,
+   "homes": 3093,
+   "homes_with_title": 3093,
+   "not_published": 976,
    "not_published_sample": [
     {
      "path": "/homes/latvia",
@@ -1353,10 +1353,6 @@
     },
     {
      "path": "/cheap-houses/score-90-plus-in-bolivia",
-     "why": "buying rules of bolivia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-50000-pounds-in-bolivia",
      "why": "buying rules of bolivia not translated"
     },
     {
@@ -1494,15 +1490,19 @@
     {
      "path": "/cheap-houses/with-garden-in-senegal",
      "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/cheap-houses/with-pool-in-senegal",
+     "why": "buying rules of senegal not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 662,
-  "spanish_pages_linked": 662
+  "english_pages_linked": 641,
+  "spanish_pages_linked": 641
  },
- "home_pages_linked": 4940,
+ "home_pages_linked": 5940,
  "failures": []
 }

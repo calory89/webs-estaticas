@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 22 December 2026, RealHunt lists 50 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 50 homes is €140,000 (€1,190 per m², from the 50 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 22 December 2026, RealHunt lists 51 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 51 homes is €139,000 (€1,162 per m², from the 51 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 50 |
-| Median asking price | €140,000 |
-| Median price per m² | €1,190 (50 homes with a known size) |
-| Median size | 123 m² |
+| Homes on RealHunt | 51 |
+| Median asking price | €139,000 |
+| Median price per m² | €1,162 (51 homes with a known size) |
+| Median size | 120 m² |
 | Cheapest and most expensive | €41,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 50 homes, best score first
+## The 51 homes, best score first
 
 ### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
 
@@ -245,6 +245,14 @@ https://realhunt.co/deal/pt-candal-renovated-storey-house-wood-stove-160k
 A two-storey house with a spacious attic and 3 bedrooms in a quiet, picturesque village in Proença-a-Nova, with 1,194 m² of land. Photos show a hillside village with terracotta roofs, a sunny terrace and views over the valley. Asking €41,000, about €436/m².
 
 https://realhunt.co/deal/pt-montes-da-senhora-house-41k-xljc
+
+### Village house with a blue and ochre azulejo façade, wooden ceilings and a balcony in Trás-os-Montes
+
+€79,000 · Lombo, Macedo de Cavaleiros, Bragança · 98 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-22
+
+A house of 98 m² in good condition in the village of Lombo (Macedo de Cavaleiros, Trás-os-Montes), with a façade of blue and ochre azulejo tiles, wooden floors, patterned tiles and wooden ceilings. On the ground floor an entrance hall, a fitted kitchen, a second room, storage and a full bathroom with a bath; on the first floor a second fitted kitchen with a traditional fireplace, a living room, a balcony along the main façade and three rooms. Double-glazed PVC windows and a recently installed electric water heater; it faces south. Asking €79,000, about €806/m².
+
+https://realhunt.co/deal/pt-macedo-de-cavaleiros-house-79k-5mpq
 
 ### Move-in ready 3-bedroom house with garden and views in Sousel, Portalegre, Alentejo
 

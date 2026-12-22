@@ -1,8 +1,8 @@
 # Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)
 
-Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 758 €/m² (886 casas); entre 30 y 60 km es de 714 €/m² (1.024 casas), un 6 % menos, y entre 60 y 100 km, de 714 €/m² (626 casas). El precio mediano de la casa entera pasa de 99.800 € a 93.200 € y 93.310 €.
+Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 850 €/m² (1.134 casas); entre 30 y 60 km es de 760 €/m² (1.182 casas), un 11 % menos, y entre 60 y 100 km, de 765 €/m² (720 casas). El precio mediano de la casa entera pasa de 124.677 € a 99.950 € y 100.000 €.
 
-2.729 casas con distancia conocida, a 22 de diciembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
+3.229 casas con distancia conocida, a 22 de diciembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
 
 Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.es.csv
 
@@ -10,9 +10,9 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Distancia al aeropuerto | Casas | Precio mediano | Mediana €/m² | Casas con superficie | Nota mediana |
 | --- | --- | --- | --- | --- | --- |
-| menos de 30 km | 909 | 99.800 € | 758 € | 886 | 86 |
-| de 30 a 60 km | 1048 | 93.200 € | 714 € | 1024 | 85 |
-| de 60 a 100 km | 638 | 93.310 € | 714 € | 626 | 84 |
+| menos de 30 km | 1157 | 124.677 € | 850 € | 1134 | 85 |
+| de 30 a 60 km | 1206 | 99.950 € | 760 € | 1182 | 85 |
+| de 60 a 100 km | 732 | 100.000 € | 765 € | 720 | 84 |
 | 100 km o más | 134 | 85.423 € | 680 € | 131 | 83 |
 
 | País | Distancia mediana al aeropuerto | A menos de 60 km | Casas |
@@ -23,16 +23,16 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Países Bajos | 14 km | 100% | 18 |
 | Colombia | 16 km | 100% | 9 |
 | México | 20 km | 100% | 12 |
-| Tailandia | 20 km | 91% | 55 |
-| Estados Unidos | 20 km | 81% | 394 |
+| Tailandia | 20 km | 91% | 57 |
 | Túnez | 21 km | 64% | 14 |
 | República Dominicana | 25 km | 100% | 5 |
 | Reino Unido | 25 km | 85% | 20 |
-| Panamá | 26 km | 81% | 31 |
+| Panamá | 26 km | 82% | 33 |
 | Rumanía | 26 km | 87% | 15 |
 | Senegal | 26 km | 100% | 10 |
+| Estados Unidos | 28 km | 81% | 884 |
 | Eslovenia | 30 km | 100% | 15 |
-| Grecia | 33 km | 90% | 137 |
+| Grecia | 33 km | 90% | 138 |
 | Japón | 34 km | 90% | 51 |
 | Dinamarca | 35 km | 85% | 488 |
 | Chipre | 36 km | 100% | 5 |
@@ -43,10 +43,10 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Brasil | 53 km | 61% | 28 |
 | Suecia | 53 km | 62% | 207 |
 | Estonia | 55 km | 76% | 17 |
-| Francia | 59 km | 52% | 410 |
-| Canadá | 62 km | 45% | 74 |
+| Francia | 59 km | 52% | 412 |
+| Canadá | 61 km | 46% | 76 |
 | Polonia | 62 km | 47% | 75 |
-| Portugal | 64 km | 46% | 50 |
+| Portugal | 63 km | 47% | 51 |
 | Alemania | 66 km | 33% | 21 |
 | Letonia | 67 km | 33% | 9 |
 | Serbia | 68 km | 50% | 8 |
@@ -60,7 +60,7 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - Es una descripción de las casas publicadas, no una prueba de que la distancia cause el precio: el país, la región, el tamaño y el estado cambian a la vez.
 - La distancia se mide en línea recta, en kilómetros, hasta el aeropuerto con vuelos de pasajeros más cercano; el tiempo en coche es mayor y depende de las carreteras. Cada tramo incluye su límite inferior.
 - El precio por m² solo usa las casas que indican su superficie y se muestra a partir de 5 casas. Los tramos o países con menos de 10 casas van marcados como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.248 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 

@@ -42,9 +42,9 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 
 ### Compara Polonia
 
+- [Polonia vs Estados Unidos](https://realhunt.co/es/countries/poland-vs-united-states)
 - [Polonia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-poland)
 - [Polonia vs Francia](https://realhunt.co/es/countries/france-vs-poland)
-- [Polonia vs Estados Unidos](https://realhunt.co/es/countries/poland-vs-united-states)
 - [Polonia vs Suecia](https://realhunt.co/es/countries/poland-vs-sweden)
 - [Polonia vs España](https://realhunt.co/es/countries/poland-vs-spain)
 - [Polonia vs Grecia](https://realhunt.co/es/countries/greece-vs-poland)

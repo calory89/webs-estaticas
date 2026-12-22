@@ -688,14 +688,6 @@ A large village house of 353 m² in Macisvenda, in the municipality of Abanilla 
 
 https://realhunt.co/deal/es-macisvenda-house-131k-vv86
 
-### Traditional seven-bedroom townhouse with hydraulic tiles and a garage in central Pinoso
-
-€135,000 · Pinoso, Alicante · 322 m² · 7 bedrooms · RealHunt score 85 · added 2026-12-20
-
-A large traditional townhouse of 322 m² in the centre of Pinoso (Alicante), a short walk from the town hall, shops and cafés. Ground floor: an entrance hall, two bedrooms, a living room with a fireplace, a kitchen, a bathroom, a storeroom and the original staircase; upstairs several more bedrooms and a very large room with four balconies over the street. Original hydraulic tiled floors, old wooden doors, a wrought iron staircase and high ceilings; a terrace and a garage. It needs renovating. Asking €135,000, about €419/m².
-
-https://realhunt.co/deal/es-pinoso-townhouse-135k-vp24
-
 ### Townhouse with covered terrace and countryside views in El Colmenar, Málaga, Andalusia
 
 €135,000 · El Colmenar, Málaga, Andalusia · 158 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-28
@@ -703,6 +695,14 @@ https://realhunt.co/deal/es-pinoso-townhouse-135k-vp24
 Two-storey townhouse in the white village of El Colmenar, with 158 m2 of living area. It has two bedrooms, two bathrooms, an open-plan kitchen and an open-plan living room with French terrace windows. Outdoors there is a covered terrace, a balcony, an internal patio and countryside views. The property sits on 807 sq ft of land. Double-glazed PVC windows and ceramic floor tiles run throughout. Asking €135,000, about €854/m².
 
 https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
+
+### Traditional seven-bedroom townhouse with hydraulic tiles and a garage in central Pinoso
+
+€135,000 · Pinoso, Alicante · 322 m² · 7 bedrooms · RealHunt score 85 · added 2026-12-20
+
+A large traditional townhouse of 322 m² in the centre of Pinoso (Alicante), a short walk from the town hall, shops and cafés. Ground floor: an entrance hall, two bedrooms, a living room with a fireplace, a kitchen, a bathroom, a storeroom and the original staircase; upstairs several more bedrooms and a very large room with four balconies over the street. Original hydraulic tiled floors, old wooden doors, a wrought iron staircase and high ceilings; a terrace and a garage. It needs renovating. Asking €135,000, about €419/m².
+
+https://realhunt.co/deal/es-pinoso-townhouse-135k-vp24
 
 ### Spacious 6-bedroom house with garage and fireplace in Zurgena, Almería
 
