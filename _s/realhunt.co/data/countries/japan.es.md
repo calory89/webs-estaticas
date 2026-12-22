@@ -1,8 +1,8 @@
 # Casas baratas en Japón: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 52 casas en venta en Japón, revisadas una a una por una persona. En Japón, el precio de salida mediano de esas 52 casas es de 62.560 € (340 € por m², calculado con las 37 casas de superficie conocida); la más barata cuesta 7.400 € y la más cara, 125.400 €. Los impuestos y gastos de compra suman alrededor del 6–9% del precio de una casa en Japón (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 52 casas en venta en Japón, revisadas una a una por una persona. En Japón, el precio de salida mediano de esas 52 casas es de 62.560 € (340 € por m², calculado con las 37 casas de superficie conocida); la más barata cuesta 7.400 € y la más cara, 125.400 €. Los impuestos y gastos de compra suman alrededor del 6–9% del precio de una casa en Japón (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/japan · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/japan · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/japan.json · PDF: https://realhunt.co/data/countries/japan.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/japan.json · PDF: https://
 | Impuestos y gastos de compra | 6–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar tierra y viviendas en propiedad absoluta en los mismos términos que los ciudadanos japoneses, incluso con un visado de turista, aunque la compra no da visado ni residencia. |
 | Impuesto anual sobre la vivienda | El impuesto sobre bienes inmuebles (fixed asset tax) es del 1,4% del valor tasado por la Administración, más el impuesto de urbanismo de hasta el 0,3% en zonas urbanas, y las parcelas residenciales pequeñas tienen una base imponible reducida. |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -125,7 +125,7 @@ https://realhunt.co/es/deal/Dc_EC5LDMeg
 
 ### Casa de campo renovada de ocho habitaciones en una parcela de 760 m² en Kamiebata, Agano
 
-53.204 € · Kamiebata, Agano, Niigata · 235 m² · nota RealHunt 88 · añadida el 2026-12-18
+50.816 € · Kamiebata, Agano, Niigata · 235 m² · nota RealHunt 88 · añadida el 2026-12-18
 
 Una casa de aproximadamente 235 m² en 1765 Kamiebata en la ciudad de Agano, Prefectura de Niigata, en una parcela de aproximadamente 230 tsubo (aproximadamente 760 m²) en un entorno rural tranquilo. Una distribución 8DK con cocina y comedor de 10,5 tatamis, aparcamiento para hasta cuatro coches, y una renovación terminada en mayo de 2026, por lo que está lista para entrar a vivir. Precio solicitado US$ 56.950 (aproximadamente 53.204 €), aproximadamente 226 €/m².
 
@@ -133,7 +133,7 @@ https://realhunt.co/es/deal/jp-agano-house-53k-2zlo
 
 ### Casa japonesa de dos plantas renovada con ocho habitaciones y garaje en 830 m² en Manganji
 
-55.082 € · Manganji, Akiha-ku, Niigata · 232 m² · nota RealHunt 88 · añadida el 2026-12-18
+57.340 € · Manganji, Akiha-ku, Niigata · 232 m² · nota RealHunt 88 · añadida el 2026-12-18
 
 Una casa japonesa tradicional de dos plantas de aproximadamente 232 m² en 3212-2 Manganji en la ciudad de Niigata, recientemente renovada y lista para entrar a vivir, en una parcela de aproximadamente 251 tsubo (aproximadamente 830 m²) con garaje. La distribución 8DK proporciona ocho habitaciones más una cocina comedor; las fotos muestran un tejado de tejas, suelos de madera, pantallas de papel deslizantes y una gran cocina comedor. El anuncio menciona un baño. Precio solicitado US$ 58.960 (aproximadamente 55.082 €), aproximadamente 237 €/m².
 
@@ -213,7 +213,7 @@ https://realhunt.co/es/deal/Db59YYrjN5h
 
 ### Casa de granja de 67 años con almacén, tierras de cultivo y arrozales en Teradomari
 
-73.860 € · Teradomari, Nagaoka, Niigata · 274 m² · nota RealHunt 86 · añadida el 2026-12-18
+70.545 € · Teradomari, Nagaoka, Niigata · 274 m² · nota RealHunt 86 · añadida el 2026-12-18
 
 Una gran casa japonesa tradicional de 67 años en 1013 Teradomari Manzenji en Nagaoka, en aproximadamente 377 tsubo (aproximadamente 1.250 m²) de terreno rodeado de naturaleza. Aproximadamente 274 m² con distribución 11LDK alrededor de un área de sala de estar, comedor y cocina de 13 tatami; la casa se renovó en noviembre de 2023 y las fotos muestran una cocina y baño nuevos. Un almacén, un almacén, un cobertizo, tierras de cultivo y arrozales lo acompañan, y hay aparcamiento para seis coches desde una carretera de 5 m. Precio solicitado US$79.060 (aproximadamente €73.860), aproximadamente €270/m².
 
@@ -229,7 +229,7 @@ https://realhunt.co/es/deal/DcjCuYlkrFY
 
 ### Casa de siete dormitorios renovada en 2024, a siete minutos a pie de la estación de Hanyuda en Tagami
 
-59.464 € · Yoshidashinden, Tagami, Niigata · 207 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-18
+55.584 € · Yoshidashinden, Tagami, Niigata · 207 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-18
 
 Una casa espaciosa de aproximadamente 207 m² en 410 Yoshidashinden en Tagami, Prefectura de Niigata, en un entorno abierto, en una parcela de aproximadamente 121 tsubo (aproximadamente 400 m²). Siete dormitorios más una sala de estar, comedor y cocina; construida en marzo de 1971 y renovada en mayo de 2024, con reparaciones del tejado y papel pintado nuevo en parte de la casa. La estación de Hanyuda en la línea JR Shinetsu está a aproximadamente 500 m de distancia, siete minutos a pie, con tiendas y servicios cercanos. Precio solicitado US$ 63.650 (aproximadamente 59.464 €), aproximadamente 287 €/m².
 
@@ -237,11 +237,19 @@ https://realhunt.co/es/deal/jp-tagami-house-59k-xw9x
 
 ### Casa de nueve habitaciones renovada en mayo de 2026 con aparcamiento para cinco coches en Togashira
 
-75.112 € · Togashira, Minami-ku, Niigata · 248 m² · nota RealHunt 85 · añadida el 2026-12-18
+71.740 € · Togashira, Minami-ku, Niigata · 248 m² · nota RealHunt 85 · añadida el 2026-12-18
 
 Una casa espaciosa de aproximadamente 248 m² con distribución 9LDK en 1007 Togashira en Minami Ward, Niigata City, completamente renovada en 1993 y de nuevo en mayo de 2026. Una zona de sala de estar, comedor y cocina de 10.5 tatami, una parcela generosa de aproximadamente 600 m² con espacio para un jardín, una carretera de 5.5 m en el lado este y aparcamiento para cinco coches. Libre para mudarse ahora. Se pide US$80,400 (aproximadamente 75,112 €), aproximadamente 303 €/m².
 
 https://realhunt.co/es/deal/jp-niigata-house-75k-i9yq
+
+### Casa tradicional renovada con vistas al Monte Yahiko, garaje y almacén en Yahiko
+
+74.847 € · Odo, Yahiko, Niigata · 272 m² · nota RealHunt 85 · añadida el 2026-12-18
+
+Una casa tradicional renovada de unos 272 m² con distribución 8DK en 432 Oaza Odo en la aldea de Yahiko, Prefectura de Niigata, en una parcela de unos 299 tsubo (aproximadamente 990 m²) con vistas al Monte Yahiko. Se encuentra en una esquina con carreteras en tres lados y viene con un garaje, un edificio de almacenamiento y aparcamiento para cuatro coches; la renovación se terminó en marzo de 2025. Precio solicitado US$87.100 (unos €81.371), unos €299/m².
+
+https://realhunt.co/es/deal/jp-yahiko-house-81k-52vv
 
 ### Auténtica casa japonesa de 150 años con jardín, colina de bambú y kura
 
@@ -251,14 +259,6 @@ Una auténtica casa japonesa de 150 años por solo 85.000 $ en Echizen, Fukui, e
 
 https://realhunt.co/es/deal/DcbA4gjAVct
 
-### Casa tradicional renovada con vistas al Monte Yahiko, garaje y almacén en Yahiko
-
-81.371 € · Odo, Yahiko, Niigata · 272 m² · nota RealHunt 85 · añadida el 2026-12-18
-
-Una casa tradicional renovada de unos 272 m² con distribución 8DK en 432 Oaza Odo en la aldea de Yahiko, Prefectura de Niigata, en una parcela de unos 299 tsubo (aproximadamente 990 m²) con vistas al Monte Yahiko. Se encuentra en una esquina con carreteras en tres lados y viene con un garaje, un edificio de almacenamiento y aparcamiento para cuatro coches; la renovación se terminó en marzo de 2025. Precio solicitado US$87.100 (unos €81.371), unos €299/m².
-
-https://realhunt.co/es/deal/jp-yahiko-house-81k-52vv
-
 ### Casa de madera con playa privada
 
 56.120 € · Kushimoto, Wakayama, Japan · nota RealHunt 84 · añadida el 2026-09-23
@@ -267,25 +267,25 @@ Esta casa monísima en Japón viene con playa privada por solo 61.000 $. En la t
 
 https://realhunt.co/es/deal/DcEQh3AjBbN
 
-### Casa japonesa orientada al sur en un muro de piedra con ocho habitaciones en Teradomari
-
-68.853 € · Teradomari, Nagaoka, Niigata · 220 m² · nota RealHunt 84 · añadida el 2026-12-18
-
-Una casa japonesa de aproximadamente 220 m² con distribución 8DK en 1427 Teradomari Irikari en Nagaoka, construida en un muro de piedra y rodeada de naturaleza, en una parcela de aproximadamente 1.190 m². Orientada al sur para buena iluminación natural, tiene un camino de 4,9 m en el lado sur y aparcamiento para cinco coches, y fue renovada en diciembre de 2022. Precio solicitado US$ 73.700 (aproximadamente 68.853 €), aproximadamente 313 €/m².
-
-https://realhunt.co/es/deal/jp-nagaoka-house-69k-q1vv
-
 ### Casa restaurada de 1956 con cinco dormitorios cerca de las aguas termales de Iwamuro en Hiso
 
-68.853 € · Hiso, Nishikan-ku, Niigata · 214 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
+64.361 € · Hiso, Nishikan-ku, Niigata · 214 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
 
 Una casa tradicional de 1956 en 536-1 Hiso en Nishikan Ward, Niigata City, restaurada en un entorno natural y renovada en febrero de 2022. Aproximadamente 214 m² con cinco dormitorios y una amplia sala de estar, comedor y zona de cocina de aproximadamente 22 tatami, en una parcela esquinera de aproximadamente 400 m² con calles al este y sur, un garaje y aparcamiento para tres coches. El área de aguas termales de Iwamuro está a aproximadamente cinco minutos en coche. Se pide US$73,700 (aproximadamente 68,853 €), aproximadamente 322 €/m².
 
 https://realhunt.co/es/deal/jp-niigata-house-69k-uo3j
 
+### Casa japonesa orientada al sur en un muro de piedra con ocho habitaciones en Teradomari
+
+65.762 € · Teradomari, Nagaoka, Niigata · 220 m² · nota RealHunt 84 · añadida el 2026-12-18
+
+Una casa japonesa de aproximadamente 220 m² con distribución 8DK en 1427 Teradomari Irikari en Nagaoka, construida en un muro de piedra y rodeada de naturaleza, en una parcela de aproximadamente 1.190 m². Orientada al sur para buena iluminación natural, tiene un camino de 4,9 m en el lado sur y aparcamiento para cinco coches, y fue renovada en diciembre de 2022. Precio solicitado US$ 73.700 (aproximadamente 68.853 €), aproximadamente 313 €/m².
+
+https://realhunt.co/es/deal/jp-nagaoka-house-69k-q1vv
+
 ### Casa de estilo tradicional en una colina con vistas, renovada en 2024, en Nakamura en Niigata
 
-68.853 € · Nakamura, Niigata · 193 m² · nota RealHunt 84 · añadida el 2026-12-18
+67.286 € · Nakamura, Niigata · 193 m² · nota RealHunt 84 · añadida el 2026-12-18
 
 Una casa espaciosa de estilo tradicional de aproximadamente 193 m² en 174 Nakamura en la ciudad de Niigata, situada en una colina con una buena vista, en una gran parcela de aproximadamente 207 tsubo (aproximadamente 685 m²). Fue renovada en octubre de 2024 y tiene garaje y aparcamiento para dos coches. Precio solicitado US$ 73.700 (aproximadamente 68.853 €), aproximadamente 357 €/m².
 
@@ -293,7 +293,7 @@ https://realhunt.co/es/deal/jp-niigata-house-69k-0jpe
 
 ### Casa tradicional renovada de nueve habitaciones con garaje en una parcela de esquina de 1.440 m² en Usui
 
-80.120 € · Usui, Minami-ku, Niigata · 246 m² · nota RealHunt 84 · añadida el 2026-12-18
+78.914 € · Usui, Minami-ku, Niigata · 246 m² · nota RealHunt 84 · añadida el 2026-12-18
 
 Una casa tradicional renovada de aproximadamente 246 m² con distribución 9LDK en 1180 Usui en el barrio de Minami, ciudad de Niigata, en una gran parcela de esquina orientada al sur de aproximadamente 435 tsubo (aproximadamente 1.440 m²). La renovación se terminó en noviembre de 2024; las fotos muestran vigas vistas, suelos de madera y puertas de cristal corredera. Un garaje, un cobertizo de almacenamiento y aparcamiento para hasta cinco coches. Precio solicitado US$85.760 (aproximadamente €80.120), aproximadamente €326/m².
 
@@ -301,7 +301,7 @@ https://realhunt.co/es/deal/jp-niigata-house-80k-vzz7
 
 ### Casa de 1930 con once habitaciones, cocina nueva y garaje en parcela esquinera de 764 m² en Niigata
 
-81.371 € · Shioya, Niigata · 281 m² · nota RealHunt 84 · añadida el 2026-12-18
+78.989 € · Shioya, Niigata · 281 m² · nota RealHunt 84 · añadida el 2026-12-18
 
 Una casa grande de unos 281 m² con distribución 11DK en 526 Shioya en la ciudad de Niigata, construida en 1930 y sometida a una renovación importante en junio de 2023 con cocina nueva, baño nuevo y paredes exteriores nuevas. Una cocina equipada con placa de inducción, una parcela esquinera de 764 m², un garaje y aparcamiento para seis coches; listo para ocupar ahora. Precio solicitado US$87.100 (unos €81.371), unos €290/m².
 
@@ -317,7 +317,7 @@ https://realhunt.co/es/deal/jp-akagi-villa-28k-082879
 
 ### Casa de siete habitaciones con vistas al mar al atardecer desde la planta superior en Teradomari
 
-68.853 € · Teradomari, Nagaoka, Niigata · 162 m² · nota RealHunt 83 · añadida el 2026-12-18
+64.361 € · Teradomari, Nagaoka, Niigata · 162 m² · nota RealHunt 83 · añadida el 2026-12-18
 
 Una casa de aproximadamente 162 m² con distribución 7DK y cocina comedor de 8,5 tatamis en 8900-59 Teradomari Koyaba en Nagaoka, con vistas al mar al atardecer desde la segunda planta. Un garaje, un jardín, aparcamiento para tres coches y un camino de 6 m enfrente; renovada en marzo de 2022. Precio solicitado US$ 73.700 (aproximadamente 68.853 €), aproximadamente 425 €/m².
 
@@ -341,7 +341,7 @@ https://realhunt.co/es/deal/jp-shibata-house-80k-zgw3
 
 ### Casa japonesa de madera de dos pisos con edificio de almacenamiento en 940 m² en Yotsugoya
 
-92.638 € · Yotsugoya, Nishi-ku, Niigata · 275 m² · nota RealHunt 82 · añadida el 2026-12-18
+86.595 € · Yotsugoya, Nishi-ku, Niigata · 275 m² · nota RealHunt 82 · añadida el 2026-12-18
 
 Una casa japonesa de madera tradicional de dos pisos de aproximadamente 275 m² con distribución 8LDK en 979 Yotsugōya en el barrio de Nishi, ciudad de Niigata, en aproximadamente 284 tsubo (aproximadamente 940 m²) con un edificio de almacenamiento separado y un garaje. El área de sala, comedor y cocina de 14,5 tatami se renovó en 2026. Carreteras en ambos lados (5,0 m hacia el norte, 3,4 m hacia el sur), aparcamiento para cinco vehículos, y listo para ocupar ahora. Precio solicitado US$99.160 (aproximadamente €92.638), aproximadamente €337/m².
 
@@ -349,7 +349,7 @@ https://realhunt.co/es/deal/jp-niigata-house-93k-5yip
 
 ### Casa de una planta de 337 m² con almacén de la era Taisho en una parcela esquinera de 1,545 m² en Agano
 
-123.935 € · Jishako, Agano, Niigata · 337 m² · nota RealHunt 82 · añadida el 2026-12-18
+118.372 € · Jishako, Agano, Niigata · 337 m² · nota RealHunt 82 · añadida el 2026-12-18
 
 Una casa de una planta de 337 m² con distribución 11DK en una parcela esquinera de 1,545 m² en 2386 Jishakō en Agano City, Prefectura de Niigata, renovada en enero de 2026 y lista para mudarse. Una cocina equipada con placa de inducción y asientos de inodoro calefactados; afuera un almacén tradicional de dos plantas de la era Taisho, un garaje más nuevo, un jardín y aparcamiento para seis vehículos, en un entorno rural tranquilo. Se pide US$132,660 (aproximadamente 123,935 €), aproximadamente 368 €/m².
 
@@ -373,7 +373,7 @@ https://realhunt.co/es/deal/Dc56aI-icMP
 
 ### Casa de madera de dos plantas completamente reformada en mayo de 2026 en parcela esquinera en Tsubame
 
-78.242 € · Yonaizu, Tsubame, Niigata · 210 m² · nota RealHunt 81 · añadida el 2026-12-18
+74.729 € · Yonaizu, Tsubame, Niigata · 210 m² · nota RealHunt 81 · añadida el 2026-12-18
 
 Una casa de madera de dos plantas de unos 210 m² con distribución 8DK en 3040 Yonaizu en Tsubame, Prefectura de Niigata, completamente reformada en mayo de 2026 con más luz natural y decoración de estilo japonés. Una parcela esquinera de 257 m² con carreteras al sur y este y aparcamiento para cuatro coches. El anuncio indica el impuesto anual sobre la propiedad como ¥39.300, y el propietario vende directamente sin comisión de agencia. Precio solicitado US$83.750 (unos €78.242), unos €373/m².
 
@@ -381,7 +381,7 @@ https://realhunt.co/es/deal/jp-tsubame-house-78k-sedp
 
 ### Casa tradicional de una planta renovada con más de 110 años de antigüedad y jardín en Kokuchi
 
-80.120 € · Kokuchi, Niigata · 181 m² · nota RealHunt 81 · añadida el 2026-12-18
+74.893 € · Kokuchi, Niigata · 181 m² · nota RealHunt 81 · añadida el 2026-12-18
 
 Una casa tradicional de una planta renovada de unos 181 m², con más de 110 años de antigüedad, en 1071 Kokuchi en la ciudad de Niigata, rodeada de naturaleza en una parcela de unos 975 m². Un jardín, un cobertizo de almacenamiento, un garaje y aparcamiento para dos coches, con una carretera de 4,4 a 5,9 m en el lado oeste; renovada en marzo de 2025. Precio solicitado US$85.760 (unos €80.120), unos €443/m².
 
@@ -389,7 +389,7 @@ https://realhunt.co/es/deal/jp-niigata-house-80k-seuc
 
 ### Casa de estructura de acero de tres plantas con terraza azotea, reformada en 2026, en Kurumaba
 
-86.379 € · Kurumaba, Akiha-ku, Niigata · 211 m² · nota RealHunt 81 · añadida el 2026-12-18
+80.744 € · Kurumaba, Akiha-ku, Niigata · 211 m² · nota RealHunt 81 · añadida el 2026-12-18
 
 Una casa de estructura de acero de tres plantas de unos 211 m² con distribución 6DK en 5-23 Kurumaba 1-chome en la ciudad de Niigata, con una amplia terraza azotea abierta al cielo. Una parcela esquinera de unos 260 m² con 8,7 m de fachada de carretera al norte y 4,3 m al este, un garaje y aparcamiento para cuatro vehículos. Completamente reformada en mayo de 2026, incluyendo pintura exterior nueva y paredes y suelos nuevos en parte de la casa; lista para ocupar ahora. Precio solicitado US$92.460 (unos €86.379), unos €409/m².
 
@@ -405,7 +405,7 @@ https://realhunt.co/es/deal/DbA4_hKEThx
 
 ### Dos casas en una parcela con jardín de estaciones, reformadas en 2026, en Maki
 
-100.149 € · Makiotsu, Nishikan-ku, Niigata · 257 m² · nota RealHunt 81 · añadida el 2026-12-18
+93.616 € · Makiotsu, Nishikan-ku, Niigata · 257 m² · nota RealHunt 81 · añadida el 2026-12-18
 
 Dos viviendas en una parcela de 231 m² en 1817-1 Makiotsu en el Distrito de Nishikan, ciudad de Niigata, mezclando estilos japonés y occidental: una casa principal con distribución 6LDK construida en 1974 y una segunda vivienda con distribución 2LDK construida en 1986, unos 257 m² en total. Completamente reformadas en mayo de 2026 con cocina, baño y tocador nuevos; un jardín que cambia con las estaciones, carreteras al oeste y este, y aparcamiento para cinco coches. La estación de Maki está a 14 minutos a pie, y el propietario vende directamente sin comisión de agencia. Precio solicitado US$107.200 (unos €100.149), unos €390/m².
 
@@ -413,7 +413,7 @@ https://realhunt.co/es/deal/jp-niigata-house-100k-uxt1
 
 ### Patrimonio de granja de 158 años de antigüedad con dos almacenes y 3,605 m² de terreno en Tainai
 
-125.187 € · Higashikawauchi, Tainai, Niigata · 333 m² · nota RealHunt 81 · añadida el 2026-12-18
+120.067 € · Higashikawauchi, Tainai, Niigata · 333 m² · nota RealHunt 81 · añadida el 2026-12-18
 
 Un patrimonio de granja tradicional de 158 años de antigüedad de aproximadamente 333 m² en 172 Higashikawauchi en Tainai, Prefectura de Niigata, renovado en marzo de 2026. Una distribución 9+1LDK alrededor de una zona de sala de estar, comedor y cocina de 16 tatami; las fotos muestran suelos de pino, vigas expuestas y una cocina equipada nueva. El terreno abarca 3,605 m² con dos construcciones de almacenamiento y aparcamiento para seis coches, más aproximadamente 572 tsubo de tierras de cultivo. La Estación JR Nakajo está a aproximadamente 2.1 km de distancia. Se pide US$134,000 (aproximadamente 125,187 €), aproximadamente 376 €/m².
 
@@ -421,7 +421,7 @@ https://realhunt.co/es/deal/jp-tainai-farmhouse-125k-6h0v
 
 ### Casa de nueve habitaciones con almacén cerca de la ruta de senderismo del Monte Yahiko en Yahiko
 
-73.860 € · Kamizumi, Yahiko, Niigata · 195 m² · nota RealHunt 80 · añadida el 2026-12-18
+70.545 € · Kamizumi, Yahiko, Niigata · 195 m² · nota RealHunt 80 · añadida el 2026-12-18
 
 Una casa de aproximadamente 195 m² con distribución 9DK y una cocina comedor de 10.6 tatami en 1938 Kamizumi en Yahiko Village, Prefectura de Niigata, cerca de la ruta de senderismo hacia el Monte Yahiko y rodeada de naturaleza. Un edificio de almacenamiento y un almacén, una carretera de 6 m en el lado sureste y aparcamiento para dos coches; renovada en mayo de 2023. Se pide US$79,060 (aproximadamente 73,860 €), aproximadamente 379 €/m².
 

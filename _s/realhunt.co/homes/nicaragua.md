@@ -9,7 +9,7 @@ List last changed 18 December 2026. Jump to the homes
 
 3 homes from €71,063 median €76,011
 
-RealHunt lists 3 houses for sale in Nicaragua today, priced from €71,063 to €130,699. The cheapest costs €71,063: [Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, Managua](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb), in Laureano Mairena (170 m², 3 bedrooms). The median price is €76,011 (€418/m²), against €93,423 (€721/m²) for the 2740 homes on RealHunt in 45 countries.
+RealHunt lists 3 houses for sale in Nicaragua today, priced from €71,063 to €128,325. The cheapest costs €71,063: [Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, Managua](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb), in Laureano Mairena (170 m², 3 bedrooms). The median price is €76,011 (€418/m²), against €93,423 (€719/m²) for the 2748 homes on RealHunt in 45 countries.
 
 Homes
 3
@@ -29,15 +29,15 @@ Median size
 Top score
 92
 
-Data of 21 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 22 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Nicaragua)
 
-- [Score 92€71,063Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 bed · €418/m² · 18 days on RealHuntA corner house of 170 m² on about 169 m² of land, 3 minutes from UPOLI university in Managua.](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb)
-- [Score 91€76,0112-bedroom house with front and rear terraces and a garageSan Rafael del Sur, Managua190 m² · 2 bed · €400/m² · 18 days on RealHuntA detached house on about 497 m² of land in San Rafael del Sur, Managua department.](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6)
-- [Score 82New€130,699Four-bedroom house with a covered terrace and garden in a gated community off the Masaya HighwayManagua156 m² · 4 bed · €838/m² · 3 days on RealHuntA single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua.](https://realhunt.co/deal/ni-managua-house-131k-uem4)
+- [Score 92€71,063Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 bed · €418/m² · 19 days on RealHuntA corner house of 170 m² on about 169 m² of land, 3 minutes from UPOLI university in Managua.](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb)
+- [Score 91€76,0112-bedroom house with front and rear terraces and a garageSan Rafael del Sur, Managua190 m² · 2 bed · €400/m² · 19 days on RealHuntA detached house on about 497 m² of land in San Rafael del Sur, Managua department.](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6)
+- [Score 82Price cut 2%€128,325Four-bedroom house with a covered terrace and garden in a gated community off the Masaya HighwayManagua156 m² · 4 bed · €823/m² · 4 days on RealHuntA single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua.](https://realhunt.co/deal/ni-managua-house-131k-uem4)
 
 ### Compare the 3 homes, cheapest first
 
@@ -46,7 +46,7 @@ Median price per m² of this list: €418/m².
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, Managua](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb) | Laureano Mairena, Managua | €71,063 | 170 m² | €418/m² | 3 | 92 | 3 Dec 2026
 [2-bedroom house with front and rear terraces and a garage in San Rafael del Sur](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6) | San Rafael del Sur, Managua | €76,011 | 190 m² | €400/m² | 2 | 91 | 3 Dec 2026
-[Four-bedroom house with a covered terrace and garden in a gated community off the Masaya Highway](https://realhunt.co/deal/ni-managua-house-131k-uem4) | Managua | €130,699 | 156 m² | €838/m² | 4 | 82 | 18 Dec 2026
+[Four-bedroom house with a covered terrace and garden in a gated community off the Masaya Highway](https://realhunt.co/deal/ni-managua-house-131k-uem4) | Managua | €128,325 | 156 m² | €823/m² | 4 | 82 | 18 Dec 2026
 
 ### The 3 homes in numbers
 
@@ -66,7 +66,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 
 #### How much does a house for sale in Nicaragua cost?
 
-Asking prices run from €71,063 to €130,699 across 3 homes. The median is €76,011, or €418/m².
+Asking prices run from €71,063 to €128,325 across 3 homes. The median is €76,011, or €418/m².
 
 #### What is the cheapest house for sale in Nicaragua?
 
@@ -76,7 +76,7 @@ Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, Managua
 
 By budget [Under €150,000 3](https://realhunt.co/homes/nicaragua/under-150000)
 
-By country [Denmark 488](https://realhunt.co/homes/denmark) [United States 376](https://realhunt.co/homes/united-states) [France 361](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 114](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [South Africa 54](https://realhunt.co/homes/south-africa) [Thailand 53](https://realhunt.co/homes/thailand) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 16](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 11](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Finland 9](https://realhunt.co/homes/finland) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [Denmark 491](https://realhunt.co/homes/denmark) [United States 376](https://realhunt.co/homes/united-states) [France 360](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 122](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Poland 75](https://realhunt.co/homes/poland) [Canada 74](https://realhunt.co/homes/canada) [Thailand 53](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 49](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Finland 13](https://realhunt.co/homes/finland) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 3 of these 3 homes were checked against the original listing in the last 30 days.
 

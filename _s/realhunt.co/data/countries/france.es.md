@@ -1,8 +1,8 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 410 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 410 casas es de 115.000 € (970 € por m², calculado con las 407 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 410 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 410 casas es de 115.000 € (970 € por m², calculado con las 407 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto anual sobre bienes inmuebles (taxe foncière) que fijan las administraciones locales, y los propietarios de una segunda vivienda amueblada pagan además el impuesto de habitación (taxe d'habitation), que algunos municipios incrementan con un recargo del 5% al 60%. |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -577,14 +577,6 @@ Esta casa de pueblo de unos 125 m2 se distribuye en dos plantas. Tiene tres dorm
 
 https://realhunt.co/es/deal/fr-jaulnay-village-house-fireplace-barn-garden-93k
 
-### Dos casas de pueblo con un jardín de 900 m² y un garaje de 45 m² en un valle cerca de Saint-Girons
-
-97.000 € · Saint-Girons, Ariège · 225 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
-
-Dos casas adyacentes de aproximadamente 220 m² en total en el corazón de un pueblo en un valle de Saint-Girons (Ariège, Pirineos), con un jardín de 900 m². La casa principal tiene un salón, un comedor, una cocina, un cuarto de ducha, una galería y dos dormitorios arriba; la segunda un comedor, una cocina, una despensa y tres dormitorios y un cuarto de ducha arriba. Un garaje de 45 m² con un taller encima, calefacción de gasoil y doble acristalamiento. Pidiendo 97.000 €, aproximadamente 431 €/m².
-
-https://realhunt.co/es/deal/fr-saint-girons-house-97k-u6kx
-
 ### Casa adosada lista para entrar a vivir de 3 dormitorios con ático y parking en Lisle, Dordogne
 
 97.000 € · Lisle, Dordogne · 122 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
@@ -592,6 +584,14 @@ https://realhunt.co/es/deal/fr-saint-girons-house-97k-u6kx
 Esta casa adosada lista para entrar a vivir en Lisle no necesita obras. La planta baja tiene un salón luminoso, una cocina abierta equipada, un cuarto de servicio de más de 15 m² y un aseo. En la planta alta hay tres dormitorios, uno de más de 19 m², un vestidor y un baño con ducha. El ático tiene espacio bajo cubierta con potencial para convertirlo, y hay dos plazas de aparcamiento frente a la casa. La casa tiene calefacción de gasoil, doble acristalamiento y saneamiento conectado a la red. Precio 97.000 €, unos 795 €/m².
 
 https://realhunt.co/es/deal/fr-lisle-move-in-ready-townhouse-attic-97k
+
+### Dos casas de pueblo con un jardín de 900 m² y un garaje de 45 m² en un valle cerca de Saint-Girons
+
+97.000 € · Saint-Girons, Ariège · 225 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Dos casas adyacentes de aproximadamente 220 m² en total en el corazón de un pueblo en un valle de Saint-Girons (Ariège, Pirineos), con un jardín de 900 m². La casa principal tiene un salón, un comedor, una cocina, un cuarto de ducha, una galería y dos dormitorios arriba; la segunda un comedor, una cocina, una despensa y tres dormitorios y un cuarto de ducha arriba. Un garaje de 45 m² con un taller encima, calefacción de gasoil y doble acristalamiento. Pidiendo 97.000 €, aproximadamente 431 €/m².
+
+https://realhunt.co/es/deal/fr-saint-girons-house-97k-u6kx
 
 ### Casa de pueblo de piedra con galería, balcón y jardín en Villeneuve-sur-Lot
 

@@ -1,18 +1,18 @@
 # How the price of a cheap home changes with the distance to the airport (2026)
 
-Homes on RealHunt less than 30 km from an airport have a median asking price of €758/m² (883 homes); between 30 and 60 km it is €714/m² (1,021 homes), 6% less, and between 60 and 100 km €716/m² (624 homes). The median price of a whole home goes from €99,862 to €93,200 and €93,310.
+Homes on RealHunt less than 30 km from an airport have a median asking price of €758/m² (886 homes); between 30 and 60 km it is €714/m² (1,024 homes), 6% less, and between 60 and 100 km €714/m² (626 homes). The median price of a whole home goes from €99,800 to €93,200 and €93,310.
 
-2,721 homes with a known distance, 21 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
+2,729 homes with a known distance, 22 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
 
-Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.csv
+Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.csv
 
 ## The table
 
 | Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score |
 | --- | --- | --- | --- | --- | --- |
-| under 30 km | 906 | €99,862 | €758 | 883 | 86 |
-| 30 to 60 km | 1045 | €93,200 | €714 | 1021 | 85 |
-| 60 to 100 km | 636 | €93,310 | €716 | 624 | 84 |
+| under 30 km | 909 | €99,800 | €758 | 886 | 86 |
+| 30 to 60 km | 1048 | €93,200 | €714 | 1024 | 85 |
+| 60 to 100 km | 638 | €93,310 | €714 | 626 | 84 |
 | 100 km or more | 134 | €85,423 | €680 | 131 | 83 |
 
 | Country | Median distance to the airport | Under 60 km | Homes |
@@ -34,11 +34,11 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 | Slovenia | 30 km | 100% | 15 |
 | Greece | 33 km | 90% | 137 |
 | Japan | 34 km | 90% | 51 |
-| Denmark | 35 km | 85% | 485 |
+| Denmark | 35 km | 85% | 488 |
 | Cyprus | 36 km | 100% | 5 |
+| Uruguay | 37 km | 65% | 17 |
 | South Africa | 39 km | 58% | 59 |
 | Spain | 40 km | 77% | 200 |
-| Uruguay | 41 km | 63% | 16 |
 | Italy | 44 km | 70% | 120 |
 | Brazil | 53 km | 61% | 28 |
 | Sweden | 53 km | 62% | 207 |
@@ -51,8 +51,8 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 | Latvia | 67 km | 33% | 9 |
 | Serbia | 68 km | 50% | 8 |
 | Chile | 69 km | 29% | 7 |
+| Finland | 71 km | 50% | 22 |
 | Switzerland | 71 km | 30% | 10 |
-| Finland | 75 km | 44% | 18 |
 | Bulgaria | 81 km | 25% | 24 |
 
 ## Method and limits
@@ -60,7 +60,7 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 - This is a description of the homes listed, not proof that distance causes the price: country, region, size and condition change at the same time.
 - Distance is measured in a straight line, in kilometres, to the nearest airport with passenger flights; driving time is longer and depends on the roads. Bands include their lower bound.
 - Price per m² uses only homes that state their size and is shown from 5 homes. Bands or countries with fewer than 10 homes are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,740 chosen listings (55% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,748 chosen listings (55% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 

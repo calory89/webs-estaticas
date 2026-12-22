@@ -2,7 +2,7 @@
 
 Este es un directorio de 179 portales inmobiliarios de 54 países: los portales nacionales, las grandes webs de anuncios clasificados y los portales pensados para compradores extranjeros, cada uno con su dirección. Aparecen en el orden en que RealHunt los consulta cuando busca casas en ese país. Estar en la lista no es una recomendación ni una valoración.
 
-Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
+Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
 
 ## España
 
@@ -118,7 +118,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/austria
 3. [home.dk](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 488 casas revisadas, https://realhunt.co/es/homes/denmark
+RealHunt: 491 casas revisadas, https://realhunt.co/es/homes/denmark
 
 ## Suecia
 
@@ -137,7 +137,7 @@ RealHunt: 211 casas revisadas, https://realhunt.co/es/homes/sweden
 1. [Etuovi](https://www.etuovi.com/)
 2. [Oikotie](https://asunnot.oikotie.fi/)
 
-RealHunt: 18 casas revisadas, https://realhunt.co/es/homes/finland
+RealHunt: 22 casas revisadas, https://realhunt.co/es/homes/finland
 
 ## Polonia
 
@@ -293,7 +293,7 @@ RealHunt: 18 casas revisadas, https://realhunt.co/es/homes/ecuador
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 16 casas revisadas, https://realhunt.co/es/homes/uruguay
+RealHunt: 17 casas revisadas, https://realhunt.co/es/homes/uruguay
 
 ## Brasil
 

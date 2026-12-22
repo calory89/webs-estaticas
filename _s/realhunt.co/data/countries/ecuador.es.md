@@ -1,8 +1,8 @@
 # Casas baratas en Ecuador: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 18 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 18 casas es de 68.380 € (542 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €.
+A 22 de diciembre de 2026, RealHunt publica 18 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 18 casas es de 68.380 € (542 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/ecuador · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/ecuador · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https:
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 41.052 € · 132.023 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Las 18 casas, de mejor a peor nota
 

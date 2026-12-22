@@ -1,8 +1,8 @@
 # Cheap homes in the United Kingdom: key facts and every home on RealHunt
 
-On 21 December 2026, RealHunt lists 20 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 20 homes is €95,449 (€1,150 per m², from the 20 homes with a known size); the cheapest costs €53,797 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
+On 22 December 2026, RealHunt lists 20 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 20 homes is €95,449 (€1,150 per m², from the 20 homes with a known size); the cheapest costs €53,797 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: htt
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there. |
 | Yearly property tax | Owners or occupiers pay council tax to the local council, and many councils in England charge second homes a premium of up to 100% from April 2025. |
-| Date of these figures | 21 December 2026 |
+| Date of these figures | 22 December 2026 |
 
 ## Costs and taxes
 
@@ -92,7 +92,7 @@ https://realhunt.co/deal/gb-peterlee-house-54k-zpnx
 
 ### Renovated two-bedroom first-floor flat with a modern kitchen in Greenock
 
-€73,522 · Greenock, Inverclyde · 71 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-18
+€75,502 · Greenock, Inverclyde · 71 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-18
 
 A first-floor flat of about 71 m² on Murdieston Street in Greenock, comprehensively renovated with contemporary finishes and freshly presented throughout. An entrance hallway, a bright lounge with a fireplace, an upgraded fitted kitchen, two double bedrooms and a modern bathroom, with gas central heating and a garden. Some rooms look out over green space and the hills. Close to local amenities and transport links on the Clyde. Asking £61,500 (about €73,522), about €1,036/m².
 

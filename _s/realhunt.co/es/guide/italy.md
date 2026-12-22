@@ -32,8 +32,8 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 - [95.000 € · Casa de piedra reformada con balcón con vistas al lago de Como](https://realhunt.co/es/deal/it-san-siro-95k-057133) · San Siro, Lago de Como · nota 91 · 60 m² · 2 dorm.
 - [29.000 € · Apartamento vacacional con una gran terraza con vistas al mar y jardín en Calabria](https://realhunt.co/es/deal/it-falconara-torremezzo-sea-terrace-29k-942544) · Torremezzo, Falconara Albanese, Calabria · nota 91 · 55 m² · 1 dorm.
 - [12.000 € · Casa de piedra en un pueblo de colina a 55 min de Roma](https://realhunt.co/es/deal/DcoUnwBDDxF) · Lacio, Italia · nota 89 · 1 dorm.
-- [105.000 € · Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Toscana · nota 89 · 260 m² · 6 dorm.
 - [85.000 € · Casa de 3 dormitorios en buen estado con terraza y terreno en San Venanzo, Umbría](https://realhunt.co/es/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbría · nota 89 · 166 m² · 3 dorm.
+- [105.000 € · Casa de campo de 6 dormitorios en buen estado con jardín, terraza y chimenea en Piteglio, Toscana](https://realhunt.co/es/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Toscana · nota 89 · 260 m² · 6 dorm.
 
 [Las 125 casas en Italia](https://realhunt.co/es/homes/italy)
 
@@ -59,4 +59,4 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/italy (RealHunt, 2026-12-21)
+Fuente: https://realhunt.co/es/guide/italy (RealHunt, 2026-12-22)

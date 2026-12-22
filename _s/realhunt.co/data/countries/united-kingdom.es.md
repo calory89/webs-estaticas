@@ -1,8 +1,8 @@
 # Casas baratas en el Reino Unido: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 20 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 20 casas es de 95.449 € (1.150 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 20 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 20 casas es de 95.449 € (1.150 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF:
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Los propietarios u ocupantes pagan el council tax al ayuntamiento, y muchos ayuntamientos de Inglaterra cobran a las segundas viviendas un recargo de hasta el 100% desde abril de 2025. |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -92,7 +92,7 @@ https://realhunt.co/es/deal/gb-peterlee-house-54k-zpnx
 
 ### Piso de dos dormitorios en planta baja reformado con cocina moderna en Greenock
 
-73.522 € · Greenock, Inverclyde · 71 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
+75.502 € · Greenock, Inverclyde · 71 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
 
 Un piso en planta baja de unos 71 m² en Murdieston Street en Greenock, completamente reformado con acabados contemporáneos y presentado recientemente. Un vestíbulo de entrada, un salón luminoso con chimenea, una cocina equipada mejorada, dos dormitorios dobles y un baño moderno, con calefacción central de gas y jardín. Algunas habitaciones tienen vistas a espacios verdes y colinas. Cerca de servicios locales y conexiones de transporte en el Clyde. Precio solicitado £61.500 (unos €73.522), unos €1.036/m².
 

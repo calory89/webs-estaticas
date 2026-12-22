@@ -2,9 +2,9 @@
 
 Entre las 128 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 21 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 22 de diciembre de 2026.
 
-Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -23,11 +23,10 @@ Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Roslev | Dinamarca | 8 | 90 | 94 | 60.322 € | 314 € |
 | Djerba | Túnez | 6 | 90 | 93 | 135.438 € | 542 € |
 | Puy-de-Dôme | Francia | 6 | 90 | 91 | 67.840 € | 429 € |
-| North Jutland | Dinamarca | 84 | 89 | 98 | 99.900 € | 666 € |
+| North Jutland | Dinamarca | 86 | 89 | 98 | 99.900 € | 647 € |
 | West Jutland | Dinamarca | 61 | 89 | 96 | 105.200 € | 723 € |
 | Gauteng | Sudáfrica | 26 | 89 | 92 | 59.049 € | 293 € |
 | Funen | Dinamarca | 19 | 89 | 94 | 93.100 € | 717 € |
-| Lapland | Finlandia | 8 | 89 | 92 | 48.000 € | 495 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
 | Vidin | Bulgaria | 9 | 88 | 91 | 45.000 € | 253 € |
 | Ohio | Estados Unidos | 7 | 88 | 95 | 129.391 € | 892 € |
@@ -56,6 +55,7 @@ Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Vienne | Francia | 16 | 86 | 92 | 109.000 € | 970 € |
 | Indiana | Estados Unidos | 12 | 86 | 91 | 95.874 € | 609 € |
 | County Durham | Reino Unido | 10 | 86 | 91 | 83.684 € | 1.049 € |
+| Lapland | Finlandia | 10 | 86 | 92 | 49.000 € | 495 € |
 | Ariège | Francia | 8 | 86 | 87 | 107.000 € | 574 € |
 | Aveyron | Francia | 8 | 86 | 91 | 75.000 € | 625 € |
 | Mbour | Senegal | 8 | 86 | 93 | 237.700 € | 993 € |
@@ -79,9 +79,9 @@ Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Guayaquil | Ecuador | 6 | 85 | 93 | 56.223 € | 402 € |
 | Abruzzo | Italia | 5 | 85 | 87 | 59.000 € | 556 € |
 | Illinois | Estados Unidos | 99 | 84 | 93 | 130.791 € | 954 € |
-| Quebec | Canadá | 50 | 84 | 93 | 129.425 € | 879 € |
+| Quebec | Canadá | 50 | 84 | 93 | 129.425 € | 857 € |
 | Florida | Estados Unidos | 25 | 84 | 88 | 255.400 € | 2.196 € |
-| Niigata | Japón | 24 | 84 | 90 | 78.242 € | 357 € |
+| Niigata | Japón | 24 | 84 | 90 | 74.729 € | 349 € |
 | Murcia | España | 22 | 84 | 88 | 99.950 € | 1.283 € |
 | Dordogne | Francia | 18 | 84 | 87 | 139.000 € | 1.006 € |
 | Gävleborg | Suecia | 13 | 84 | 95 | 72.000 € | 628 € |
@@ -144,7 +144,7 @@ Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.740 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

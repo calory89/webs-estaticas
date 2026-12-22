@@ -1,8 +1,8 @@
 {
- "noindex_copies": 13,
+ "noindex_copies": 12,
  "written_by_hand": {
-  "pages": 2856,
-  "words": 5120750,
+  "pages": 2864,
+  "words": 5135816,
   "english": 36,
   "failed": [
    {
@@ -113,7 +113,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcTSbXtj9qu",
     "english": 1,
-    "words": 1888,
+    "words": 1900,
     "hits": [
      "map"
     ]
@@ -121,7 +121,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcjKIfMDIaB",
     "english": 1,
-    "words": 1764,
+    "words": 1771,
     "hits": [
      "map"
     ]
@@ -163,7 +163,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
     "english": 1,
-    "words": 1989,
+    "words": 1950,
     "hits": [
      "map"
     ]
@@ -187,7 +187,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-shima-2018-house-large-plot-85k-596606",
     "english": 1,
-    "words": 1964,
+    "words": 1974,
     "hits": [
      "map"
     ]
@@ -195,7 +195,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-awaji-misawa-house-54k-788413",
     "english": 1,
-    "words": 1920,
+    "words": 1926,
     "hits": [
      "map"
     ]
@@ -203,7 +203,7 @@
    {
     "url": "https://realhunt.co/es/deal/Da7vZIFDIuo",
     "english": 1,
-    "words": 1750,
+    "words": 1756,
     "hits": [
      "map"
     ]
@@ -219,7 +219,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcbA4gjAVct",
     "english": 1,
-    "words": 1867,
+    "words": 1865,
     "hits": [
      "map"
     ]
@@ -227,7 +227,7 @@
    {
     "url": "https://realhunt.co/es/deal/DbA4_hKEThx",
     "english": 1,
-    "words": 1769,
+    "words": 1773,
     "hits": [
      "map"
     ]
@@ -235,7 +235,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcEQh3AjBbN",
     "english": 1,
-    "words": 1690,
+    "words": 1708,
     "hits": [
      "map"
     ]
@@ -251,7 +251,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc56aI-icMP",
     "english": 1,
-    "words": 1799,
+    "words": 1804,
     "hits": [
      "map"
     ]
@@ -259,7 +259,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dbk8HHgCAHX",
     "english": 1,
-    "words": 1821,
+    "words": 1827,
     "hits": [
      "map"
     ]
@@ -276,35 +276,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2275,
+ "twins": 2290,
  "groups": {
   "homes": {
-   "pages": 2740,
-   "twins": 2740,
+   "pages": 2748,
+   "twins": 2748,
    "words": 0,
    "english": 0,
-   "by_hand": 2740,
+   "by_hand": 2748,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1628,
-   "twins": 1628,
-   "words": 1581711,
+   "pages": 1642,
+   "twins": 1642,
+   "words": 1589188,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3791,
+   "words": 3763,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.91
+   "spanish_pct": 85.81
   },
   "content": {
-   "pages": 689,
-   "twins": 687,
-   "words": 576642,
+   "pages": 690,
+   "twins": 688,
+   "words": 577718,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.98

@@ -1,24 +1,24 @@
 # Casas baratas en Finlandia: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 18 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 18 casas es de 49.000 € (509 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 22 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 22 casas es de 49.000 € (495 € por m², calculado con las 22 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 18 |
+| Casas en RealHunt | 22 |
 | Precio de salida mediano | 49.000 € |
-| Precio mediano por m² | 509 € (18 casas de superficie conocida) |
+| Precio mediano por m² | 495 € (22 casas de superficie conocida) |
 | Superficie mediana | 116 m² |
 | La más barata y la más cara | 25.000 € · 134.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 90 |
+| Nota RealHunt mediana (de 70 a 98) | 89 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, pero algunos compradores necesitan un permiso. Los ciudadanos de la UE y del EEE compran como los finlandeses. Quien viene de fuera de la UE y del EEE suele necesitar un permiso del Ministerio de Defensa para comprar un inmueble (una casa con su propio terreno), y el ministerio ha denegado algunos por motivos de seguridad; no hace falta permiso para un piso en una sociedad de vivienda (acciones de vivienda) ni si compras junto con tu cónyuge de la UE o del EEE. |
 | Impuesto anual sobre la vivienda | Impuesto sobre bienes inmuebles (kiinteistövero) que fija cada año el municipio: en 2026, del 0,41% al 1,00% del valor fiscal para edificios de vivienda habitual, del 0,93% al 2,00% para otras viviendas como las de vacaciones, y del 1,30% al 2,00% para el terreno. |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -35,7 +35,7 @@ Fuentes:
 - https://www.globalpropertyguide.com/europe/finland/buying-guide
 - https://valtioneuvosto.fi/en/-/236553176/six-negative-decisions-on-real-estate-transactions-1
 
-## Las 18 casas, de mejor a peor nota
+## Las 22 casas, de mejor a peor nota
 
 ### Casa renovada de 5 dormitorios con terraza y garaje en Keminmaa
 
@@ -125,6 +125,14 @@ Esta casa independiente bien cuidada fue construida en 1969 y ofrece 86 m² de s
 
 https://realhunt.co/es/deal/fi-aavasaksa-well-kept-house-barn-garage-59k
 
+### Casa nórdica bien mantenida con cabaña de troncos cerca de la orilla en Savonlinna
+
+65.000 € · Kallislahti, Savonlinna, South Savo · 169 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-22
+
+Casa bien mantenida de 1967 y 169 m² en Kallislahti, a unos 13 km del centro de Savonlinna, en una parcela soleada de 2.100 m². Gran espacio abierto de salón, comedor y cocina con estufa de leña, tres dormitorios, suelos de madera lijados y pintados en 2023 y bomba de calor de 2022. Fuera, un antiguo granero de troncos, cochera para dos coches y jardín con plantas, con una orilla para bañarse y navegar muy cerca. Precio: 65.000 € (unos 385 €/m²). Los compradores de fuera de la UE y el EEE necesitan un permiso del Ministerio de Defensa finlandés.
+
+https://realhunt.co/es/deal/fi-savonlinna-house-65k-kl1967
+
 ### Casa de 1960 parcialmente renovada con sauna y veranda acristalada cerca del centro de Mäntyharju
 
 39.000 € · Mäntyharju, South Savo · 94 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-18
@@ -140,6 +148,30 @@ https://realhunt.co/es/deal/fi-mantyharju-house-39k-l2hh
 Una casa de una sola planta construida en 1975, aproximadamente 93 m², en un lugar tranquilo en Liakka cerca de Tornio en la Laponia finlandesa, en su propia parcela de 7.052 m². Dos dormitorios, una sala de estar, una cocina, un cuarto de baño, una sauna, un WC separado y un armario de acceso total, con un horno de pan construido en 2000. Un garaje con almacenamiento y dos edificios de almacenamiento separados. Actualizaciones: tejado nuevo y horno de pan en 2000, cuarto de baño y sauna renovados y nuevo revestimiento exterior en 2002, nuevos suelos en 2005 y WC renovado en 2010. Precio solicitado 46.000 €, aproximadamente 495 €/m².
 
 https://realhunt.co/es/deal/fi-tornio-house-46k-cmgh
+
+### Casa luminosa de una planta con sauna, jardín e invernadero en Kemi
+
+49.000 € · Kemi, Lapland · 110 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Casa de una planta de 1960 y 110 m² al final de una calle tranquila de Kemi, con parcela de 837 m². Se renovó casi por completo en 2004 tras una fuga de agua: cubierta, suelo de la planta baja, tuberías, puertas y ventanas son de entonces, con suelo radiante eléctrico. Cocina blanca con rincón de comedor, salón luminoso, tres dormitorios y sauna, además de trastero e invernadero pequeño en el jardín. Una inspección reciente no encontró fallos importantes, según el anuncio. Precio: 49.000 € (unos 445 €/m²). Los compradores de fuera de la UE y el EEE necesitan un permiso del Ministerio de Defensa finlandés.
+
+https://realhunt.co/es/deal/fi-kemi-house-49k-kv1960
+
+### Casa familiar bien cuidada con cocina de 2019, chimenea y sauna en Varkaus
+
+87.000 € · Varkaus, North Savo · 200 m² · nota RealHunt 85 · añadida el 2026-12-22
+
+Casa bien cuidada de 1958 y 200 m² en Kuoppakangas, zona familiar de Varkaus, con parcela propia de 1.118 m² entre árboles. La cocina se renovó en 2019, el baño y la sauna en 2009 y la calefacción urbana en 2020. Salón comedor con chimenea, dormitorios amplios bajo cubierta con techos de madera, tres aseos, sala de ocio y garaje. Precio: 87.000 € (unos 435 €/m²). Los compradores de fuera de la UE y el EEE necesitan un permiso del Ministerio de Defensa finlandés.
+
+https://realhunt.co/es/deal/fi-varkaus-house-87k-kk1958
+
+### Casa de posguerra renovada con jardín en flor y cuarto de invitados en Kemi
+
+105.000 € · Kemi, Lapland · 188 m² · nota RealHunt 85 · añadida el 2026-12-22
+
+Casa renovada de 1957 y 188 m² en tres plantas, en la zona tranquila de Haukkari, en Kemi, con parcela de 1.250 m². Se han renovado tuberías, tejado, ventanas y electricidad. Cocina blanca con puerta directa a la terraza, balcón y un jardín frondoso con manzano, invernadero y bañera exterior de agua caliente. El edificio de la cochera tiene un cuarto de invitados con cocina y sauna aparte. Precio: 105.000 € (unos 559 €/m²). Los compradores de fuera de la UE y el EEE necesitan un permiso del Ministerio de Defensa finlandés.
+
+https://realhunt.co/es/deal/fi-kemi-house-105k-hk1957
 
 ### Casa de campo lista para mudarse de 1974 con sauna y granero antiguo en 6.000 m² en Halmeniemi
 

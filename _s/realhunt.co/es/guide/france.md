@@ -32,9 +32,9 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 - [39.950 € · Casa de 171 m² con antiguo local comercial en el centro de Bussière-Poitevine](https://realhunt.co/es/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · nota 92 · 171 m² · 3 dorm.
 - [95.700 € · Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · nota 92 · 238 m² · 4 dorm.
 - [45.000 € · Casa urbana de piedra con dependencias y jardín en Miramont-de-Guyenne](https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) · Miramont-de-Guyenne, Lot-et-Garonne · nota 91 · 235 m² · 4 dorm.
+- [59.400 € · Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · nota 91 · 132 m² · 2 dorm.
 - [67.840 € · Casa de piedra de 4 dormitorios con jardín y árboles en Courpière](https://realhunt.co/es/deal/fr-courpiere-house-68k-wc2g) · Courpière, Puy-de-Dôme · nota 91 · 158 m² · 4 dorm.
 - [100.000 € · Casa familiar de 4 dormitorios totalmente reformada con jardín y garajes en Magnac-Laval, Limusín](https://realhunt.co/es/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · nota 91 · 158 m² · 4 dorm.
-- [59.400 € · Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · nota 91 · 132 m² · 2 dorm.
 
 [Las 410 casas en Francia](https://realhunt.co/es/homes/france)
 
@@ -63,4 +63,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/france (RealHunt, 2026-12-21)
+Fuente: https://realhunt.co/es/guide/france (RealHunt, 2026-12-22)

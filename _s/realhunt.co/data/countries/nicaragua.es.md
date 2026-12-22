@@ -1,8 +1,8 @@
 # Casas baratas en Nicaragua: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 3 casas en venta en Nicaragua, revisadas una a una por una persona. En Nicaragua, el precio de salida mediano de esas 3 casas es de 76.011 € (418 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 130.699 €. Con 3 casas la muestra es pequeña, así que la mediana de Nicaragua es solo orientativa.
+A 22 de diciembre de 2026, RealHunt publica 3 casas en venta en Nicaragua, revisadas una a una por una persona. En Nicaragua, el precio de salida mediano de esas 3 casas es de 76.011 € (418 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 128.325 €. Con 3 casas la muestra es pequeña, así que la mediana de Nicaragua es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/nicaragua · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/nicaragua · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/nicaragua.json · PDF: https://realhunt.co/data/countries/nicaragua.es.pdf
 
 ## Datos clave
@@ -13,9 +13,9 @@ También en JSON: https://realhunt.co/data/countries/nicaragua.json · PDF: http
 | Precio de salida mediano | 76.011 € |
 | Precio mediano por m² | 418 € (3 casas de superficie conocida) |
 | Superficie mediana | 170 m² |
-| La más barata y la más cara | 71.063 € · 130.699 € |
+| La más barata y la más cara | 71.063 € · 128.325 € |
 | Nota RealHunt mediana (de 70 a 98) | 91 |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 
@@ -37,7 +37,7 @@ https://realhunt.co/es/deal/ni-san-rafael-del-sur-house-76k-sjr6
 
 ### Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera Masaya
 
-130.699 € · Managua · 156 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
+128.325 € · Managua · 156 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
 
 Una casa de una planta de 156 m² en un lote de 300 m² en una comunidad residencial privada en el kilómetro 17 de la Carretera Masaya fuera de Managua. Cuatro dormitorios, dos baños familiares, dos zonas de sala de estar y comedor, un porche de entrada y una cocina separada, más un dormitorio de personal con su propio baño y una zona separada de lavandería y secado. Un jardín delantero, un gran patio trasero con terraza cubierta y aparcamiento privado. Se pide US$139,900 (aproximadamente 130,699 €), aproximadamente 838 €/m².
 

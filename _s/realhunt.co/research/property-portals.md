@@ -2,7 +2,7 @@
 
 This is a directory of 179 property portals in 54 countries: the national portals, the large classified sites and the portals made for foreign buyers, each with its web address. They are in the order RealHunt checks them when it looks for homes in that country. Being listed here is not a recommendation or a rating.
 
-Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
+Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
 
 ## Spain
 
@@ -118,7 +118,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/austria
 3. [home](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 488 checked homes, https://realhunt.co/homes/denmark
+RealHunt: 491 checked homes, https://realhunt.co/homes/denmark
 
 ## Sweden
 
@@ -137,7 +137,7 @@ RealHunt: 211 checked homes, https://realhunt.co/homes/sweden
 1. [Etuovi](https://www.etuovi.com/)
 2. [Oikotie](https://asunnot.oikotie.fi/)
 
-RealHunt: 18 checked homes, https://realhunt.co/homes/finland
+RealHunt: 22 checked homes, https://realhunt.co/homes/finland
 
 ## Poland
 
@@ -293,7 +293,7 @@ RealHunt: 18 checked homes, https://realhunt.co/homes/ecuador
 2. [Gallito](https://www.gallito.com.uy/)
 3. [Mercado Libre UY](https://inmuebles.mercadolibre.com.uy/)
 
-RealHunt: 16 checked homes, https://realhunt.co/homes/uruguay
+RealHunt: 17 checked homes, https://realhunt.co/homes/uruguay
 
 ## Brazil
 

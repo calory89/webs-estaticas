@@ -1,5 +1,5 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
-pais,Dinamarca,,71,15,12,17158,,https://realhunt.co/homes/denmark/under-50000
+pais,Dinamarca,,71,14,12,17158,,https://realhunt.co/homes/denmark/under-50000
 pais,Suecia,,37,18,7,17283,,https://realhunt.co/homes/sweden/under-50000
 pais,Italia,,34,27,13,12000,,https://realhunt.co/homes/italy/under-50000
 pais,Tailandia,,28,51,7,15065,,https://realhunt.co/homes/thailand/under-50000
@@ -9,8 +9,8 @@ pais,Francia,,21,5,1,28000,,https://realhunt.co/homes/france/under-50000
 pais,Polonia,,17,23,3,26722,,https://realhunt.co/homes/poland/under-50000
 pais,Japón,,16,31,11,7400,,https://realhunt.co/homes/japan/under-50000
 pais,Bulgaria,,13,52,7,20450,,https://realhunt.co/homes/bulgaria/under-50000
+pais,Finlandia,,12,55,2,25000,,https://realhunt.co/homes/finland/under-50000
 pais,Brasil,,11,39,5,16139,,https://realhunt.co/homes/brazil/under-50000
-pais,Finlandia,,11,61,2,25000,,https://realhunt.co/homes/finland/under-50000
 pais,Grecia,,10,7,0,38000,,https://realhunt.co/homes/greece/under-50000
 pais,Alemania,,7,33,0,40000,,https://realhunt.co/homes/germany/under-50000
 pais,Estonia,,6,35,2,29000,,https://realhunt.co/homes/estonia/under-50000
@@ -23,10 +23,10 @@ region,Sudáfrica,Gauteng,8,,,,47732,https://realhunt.co/homes/south-africa/gaut
 region,Suecia,Värmland,7,,,,39883,https://realhunt.co/homes/sweden/varmland
 region,Estados Unidos,Louisiana,7,,,,41663,https://realhunt.co/homes/united-states/louisiana
 region,Grecia,Crete,7,,,,45000,https://realhunt.co/homes/greece/crete
+region,Finlandia,Lapland,7,,,,46000,https://realhunt.co/homes/finland/lapland
 region,Italia,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Bulgaria,Vidin,6,,,,42000,https://realhunt.co/homes/bulgaria/vidin
 region,Tailandia,Nonthaburi,6,,,,43216,https://realhunt.co/homes/thailand/nonthaburi
-region,Finlandia,Lapland,6,,,,46000,https://realhunt.co/homes/finland/lapland
 region,Alemania,Chemnitz,6,,,,50000,https://realhunt.co/homes/germany/chemnitz
 region,Dinamarca,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
 region,Sudáfrica,North West,5,,,,33947,https://realhunt.co/homes/south-africa/north-west

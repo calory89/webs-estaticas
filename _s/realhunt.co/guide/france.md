@@ -32,9 +32,9 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 - [€39,950 · 171 m² house with a former shop in the centre of Bussière-Poitevine](https://realhunt.co/deal/fr-bussiere-poitevine-39k-088775) · Bussière-Poitevine, Haute-Vienne · score 92 · 171 m² · 3 bed
 - [€95,700 · Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k) · Monts-sur-Guesnes, Vienne · score 92 · 238 m² · 4 bed
 - [€45,000 · Stone town house with outbuildings and a garden in Miramont-de-Guyenne](https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6) · Miramont-de-Guyenne, Lot-et-Garonne · score 91 · 235 m² · 4 bed
+- [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 - [€67,840 · 4-bedroom stone house with a garden and trees in Courpière](https://realhunt.co/deal/fr-courpiere-house-68k-wc2g) · Courpière, Puy-de-Dôme · score 91 · 158 m² · 4 bed
 - [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
-- [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 
 [All 410 homes in France](https://realhunt.co/homes/france)
 
@@ -63,4 +63,4 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/france (RealHunt, 2026-12-21)
+Source: https://realhunt.co/guide/france (RealHunt, 2026-12-22)

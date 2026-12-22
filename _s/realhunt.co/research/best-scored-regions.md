@@ -2,9 +2,9 @@
 
 Among the 128 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 21 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 22 December 2026.
 
-Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -23,11 +23,10 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Roslev | Denmark | 8 | 90 | 94 | €60,322 | €314 |
 | Djerba | Tunisia | 6 | 90 | 93 | €135,438 | €542 |
 | Puy-de-Dôme | France | 6 | 90 | 91 | €67,840 | €429 |
-| North Jutland | Denmark | 84 | 89 | 98 | €99,900 | €666 |
+| North Jutland | Denmark | 86 | 89 | 98 | €99,900 | €647 |
 | West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
 | Gauteng | South Africa | 26 | 89 | 92 | €59,049 | €293 |
 | Funen | Denmark | 19 | 89 | 94 | €93,100 | €717 |
-| Lapland | Finland | 8 | 89 | 92 | €48,000 | €495 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
 | Vidin | Bulgaria | 9 | 88 | 91 | €45,000 | €253 |
 | Ohio | United States | 7 | 88 | 95 | €129,391 | €892 |
@@ -56,6 +55,7 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Vienne | France | 16 | 86 | 92 | €109,000 | €970 |
 | Indiana | United States | 12 | 86 | 91 | €95,874 | €609 |
 | County Durham | United Kingdom | 10 | 86 | 91 | €83,684 | €1,049 |
+| Lapland | Finland | 10 | 86 | 92 | €49,000 | €495 |
 | Ariège | France | 8 | 86 | 87 | €107,000 | €574 |
 | Aveyron | France | 8 | 86 | 91 | €75,000 | €625 |
 | Mbour | Senegal | 8 | 86 | 93 | €237,700 | €993 |
@@ -79,9 +79,9 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Guayaquil | Ecuador | 6 | 85 | 93 | €56,223 | €402 |
 | Abruzzo | Italy | 5 | 85 | 87 | €59,000 | €556 |
 | Illinois | United States | 99 | 84 | 93 | €130,791 | €954 |
-| Quebec | Canada | 50 | 84 | 93 | €129,425 | €879 |
+| Quebec | Canada | 50 | 84 | 93 | €129,425 | €857 |
 | Florida | United States | 25 | 84 | 88 | €255,400 | €2,196 |
-| Niigata | Japan | 24 | 84 | 90 | €78,242 | €357 |
+| Niigata | Japan | 24 | 84 | 90 | €74,729 | €349 |
 | Murcia | Spain | 22 | 84 | 88 | €99,950 | €1,283 |
 | Dordogne | France | 18 | 84 | 87 | €139,000 | €1,006 |
 | Gävleborg | Sweden | 13 | 84 | 95 | €72,000 | €628 |
@@ -144,7 +144,7 @@ Updated 21 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,740 chosen listings (55% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 2,748 chosen listings (55% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

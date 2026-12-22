@@ -2,9 +2,9 @@
 
 RealHunt publica 104 casas junto al mar de 100.000 € o menos, en 19 países. La mayoría están en Dinamarca (18), España (16) y Japón (15). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 16.139 €.
 
-Casas revisadas por una persona, a su precio de salida a 21 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
+Casas revisadas por una persona, a su precio de salida a 22 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
 
-Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
+Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
 
 ## La tabla
 
@@ -14,7 +14,7 @@ Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | España | 16 | 49.000 € | 97.000 € | 59 m² | Alicante (5), Murcia (3), Almería (2), Alpujarra (Granada) (1) |
 | Japón | 15 | 19.320 € | 54.300 € | 106 m² | Wakayama (3), Hyogo (2), Kanagawa (2), Kyoto (2) |
 | Italia | 8 | 28.000 € | 39.000 € | 55 m² | Calabria (4), Sicily (2), Imperia (1), Sardinia (1) |
-| Canadá | 8 | 62.901 € | 90.400 € | 107 m² | Nova Scotia (3), Newfoundland (2), Minganie-Basse-Côte-Nord (1), New Brunswick (1) |
+| Canadá | 8 | 62.901 € | 92.552 € | 107 m² | Nova Scotia (3), Newfoundland (2), Minganie-Basse-Côte-Nord (1), New Brunswick (1) |
 | Grecia | 7 | 68.000 € | 80.000 € | 80 m² | Crete (2), Samos (Greece) (2), Crete (Greece) (1), North Evia (Greece) (1) |
 | Bulgaria | 6 | 58.900 € | 69.000 € | 90 m² | Kavarna (Black Sea) (4), Burgas (1), Varna (1) |
 | Suecia | 4 | 59.000 € | 64.000 € | 50 m² | Medelpad (1), Norrbotten (1), Västerbotten (1), Västernorrland (1) |
@@ -32,7 +32,7 @@ Actualizado el 21 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.740 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 2.748 anuncios escogidos (el 55% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Junto al mar: a 5 km o menos de la costa cuando se conoce la distancia; si no, casas que una persona clasificó como playa y costa.
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

@@ -32,8 +32,8 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [€95,000 · Renovated stone house with a lake-view balcony above Lake Como](https://realhunt.co/deal/it-san-siro-95k-057133) · San Siro, Lake Como · score 91 · 60 m² · 2 bed
 - [€29,000 · Holiday flat with a big sea-view terrace and garden in Calabria](https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544) · Torremezzo, Falconara Albanese, Calabria · score 91 · 55 m² · 1 bed
 - [€12,000 · Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF) · Lazio, Italy · score 89 · 1 bed
-- [€105,000 · Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Tuscany · score 89 · 260 m² · 6 bed
 - [€85,000 · In good condition 3-bedroom house with terrace and land in San Venanzo, Umbria](https://realhunt.co/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbria · score 89 · 166 m² · 3 bed
+- [€105,000 · Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Tuscany · score 89 · 260 m² · 6 bed
 
 [All 125 homes in Italy](https://realhunt.co/homes/italy)
 
@@ -59,4 +59,4 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/italy (RealHunt, 2026-12-21)
+Source: https://realhunt.co/guide/italy (RealHunt, 2026-12-22)

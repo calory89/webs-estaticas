@@ -5,59 +5,57 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 23,
-    "gfeature": 25,
-    "gband": 3,
-    "feature": 240,
+    "country": 28,
+    "feature": 239,
     "ptype": 14,
-    "band": 76,
+    "band": 81,
     "setting": 26,
-    "beds": 37,
-    "region": 46,
+    "ccyBand": 21,
+    "gfeature": 17,
+    "beds": 38,
+    "region": 49,
     "combo": 42,
-    "near": 9,
-    "regionBand": 56,
-    "area": 12,
+    "near": 8,
+    "gband": 2,
+    "regionBand": 60,
+    "area": 14,
     "town": 1
    },
    "by_country": {
     "united-states": 59,
-    "france": 56,
-    "sweden": 48,
-    "spain": 65,
-    "greece": 47,
+    "france": 60,
+    "sweden": 50,
+    "spain": 68,
+    "greece": 48,
     "italy": 54,
-    "poland": 29,
-    "canada": 28,
-    "south-africa": 29,
+    "poland": 30,
+    "canada": 30,
     "thailand": 18,
-    "japan": 24,
+    "south-africa": 27,
+    "japan": 27,
     "portugal": 20,
     "panama": 15,
     "brazil": 15,
-    "bulgaria": 15,
+    "bulgaria": 16,
     "germany": 5,
-    "united-kingdom": 11,
     "netherlands": 4,
+    "united-kingdom": 10,
     "estonia": 7,
-    "uruguay": 4,
-    "romania": 4,
-    "slovenia": 7,
-    "mexico": 1,
+    "romania": 5,
+    "slovenia": 8,
+    "mexico": 2,
     "switzerland": 1,
     "colombia": 1,
-    "finland": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 42,
-    "denmark": 26
+    "all countries": 31,
+    "denmark": 25
    },
-   "homes": 2591,
-   "homes_with_title": 2588,
-   "not_published": 852,
+   "homes": 2593,
+   "homes_with_title": 2582,
+   "not_published": 865,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -81,6 +79,10 @@
     },
     {
      "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/central-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -132,6 +134,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -145,6 +151,10 @@
     },
     {
      "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -286,18 +296,6 @@
     {
      "path": "/homes/tunisia/village-houses",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -305,55 +303,54 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 23,
-    "gband": 3,
+    "country": 28,
     "ptype": 14,
     "band": 82,
     "setting": 26,
+    "ccyBand": 24,
     "beds": 38,
     "region": 49,
-    "regionBand": 60,
+    "gband": 2,
+    "regionBand": 61,
     "area": 14,
-    "town": 1
+    "town": 2
    },
    "by_country": {
-    "united-states": 34,
+    "united-states": 35,
     "france": 34,
-    "sweden": 29,
+    "sweden": 30,
     "spain": 41,
     "greece": 22,
     "italy": 26,
     "poland": 11,
     "canada": 17,
-    "south-africa": 13,
     "thailand": 10,
+    "south-africa": 13,
     "japan": 15,
     "portugal": 8,
     "panama": 7,
     "brazil": 8,
     "bulgaria": 8,
     "germany": 5,
-    "united-kingdom": 6,
     "netherlands": 3,
+    "united-kingdom": 6,
     "estonia": 3,
-    "uruguay": 2,
     "romania": 3,
-    "slovenia": 4,
+    "slovenia": 5,
     "mexico": 2,
-    "switzerland": 1,
+    "switzerland": 2,
     "colombia": 1,
-    "finland": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 5,
-    "denmark": 17
+    "all countries": 3,
+    "denmark": 17,
+    "uruguay": 1
    },
-   "homes": 2591,
-   "homes_with_title": 2588,
-   "not_published": 573,
+   "homes": 2593,
+   "homes_with_title": 2582,
+   "not_published": 580,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -377,6 +374,10 @@
     },
     {
      "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/central-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -590,10 +591,6 @@
     {
      "path": "/homes/ecuador/under-60000",
      "why": "buying rules of ecuador not translated"
-    },
-    {
-     "path": "/homes/ecuador/in-town",
-     "why": "buying rules of ecuador not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -601,59 +598,57 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 23,
-    "gfeature": 25,
-    "gband": 3,
-    "feature": 240,
+    "country": 28,
+    "feature": 239,
     "ptype": 14,
-    "band": 76,
+    "band": 81,
     "setting": 26,
-    "beds": 37,
-    "region": 46,
+    "ccyBand": 21,
+    "gfeature": 17,
+    "beds": 38,
+    "region": 49,
     "combo": 42,
-    "near": 9,
-    "regionBand": 56,
-    "area": 12,
+    "near": 8,
+    "gband": 2,
+    "regionBand": 60,
+    "area": 14,
     "town": 1
    },
    "by_country": {
     "united-states": 59,
-    "france": 56,
-    "sweden": 48,
-    "spain": 65,
-    "greece": 47,
+    "france": 60,
+    "sweden": 50,
+    "spain": 68,
+    "greece": 48,
     "italy": 54,
-    "poland": 29,
-    "canada": 28,
-    "south-africa": 29,
+    "poland": 30,
+    "canada": 30,
     "thailand": 18,
-    "japan": 24,
+    "south-africa": 27,
+    "japan": 27,
     "portugal": 20,
     "panama": 15,
     "brazil": 15,
-    "bulgaria": 15,
+    "bulgaria": 16,
     "germany": 5,
-    "united-kingdom": 11,
     "netherlands": 4,
+    "united-kingdom": 10,
     "estonia": 7,
-    "uruguay": 4,
-    "romania": 4,
-    "slovenia": 7,
-    "mexico": 1,
+    "romania": 5,
+    "slovenia": 8,
+    "mexico": 2,
     "switzerland": 1,
     "colombia": 1,
-    "finland": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 42,
-    "denmark": 26
+    "all countries": 31,
+    "denmark": 25
    },
-   "homes": 2591,
-   "homes_with_title": 2588,
-   "not_published": 852,
+   "homes": 2593,
+   "homes_with_title": 2582,
+   "not_published": 865,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -677,6 +672,10 @@
     },
     {
      "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/central-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -728,6 +727,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -741,6 +744,10 @@
     },
     {
      "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -881,18 +888,6 @@
     },
     {
      "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -901,59 +896,57 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 22,
-    "gfeature": 24,
-    "gband": 3,
-    "feature": 227,
+    "country": 28,
+    "feature": 236,
     "ptype": 14,
     "band": 76,
     "setting": 26,
+    "ccyBand": 21,
+    "gfeature": 17,
     "beds": 37,
-    "region": 43,
+    "region": 46,
     "combo": 40,
-    "near": 9,
+    "near": 8,
+    "gband": 2,
     "regionBand": 56,
     "area": 12,
     "town": 1
    },
    "by_country": {
-    "united-states": 56,
-    "france": 55,
-    "sweden": 48,
+    "united-states": 59,
+    "france": 56,
+    "sweden": 49,
     "spain": 65,
     "greece": 47,
-    "italy": 51,
+    "italy": 53,
     "poland": 29,
-    "canada": 28,
-    "south-africa": 28,
+    "canada": 29,
     "thailand": 18,
-    "japan": 23,
+    "south-africa": 27,
+    "japan": 24,
     "portugal": 20,
     "panama": 15,
-    "brazil": 13,
-    "bulgaria": 13,
+    "brazil": 14,
+    "bulgaria": 14,
     "germany": 5,
-    "united-kingdom": 10,
     "netherlands": 4,
-    "estonia": 6,
-    "uruguay": 3,
-    "romania": 3,
-    "slovenia": 5,
-    "mexico": 1,
+    "united-kingdom": 10,
+    "estonia": 7,
+    "romania": 4,
+    "slovenia": 8,
+    "mexico": 2,
     "switzerland": 1,
     "colombia": 1,
-    "finland": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 41,
-    "denmark": 26
+    "all countries": 31,
+    "denmark": 24
    },
-   "homes": 2591,
-   "homes_with_title": 2588,
-   "not_published": 872,
+   "homes": 2593,
+   "homes_with_title": 2582,
+   "not_published": 885,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -977,6 +970,10 @@
     },
     {
      "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/central-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1028,6 +1025,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1041,6 +1042,10 @@
     },
     {
      "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1181,18 +1186,6 @@
     },
     {
      "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -1201,59 +1194,57 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 30,
-    "ccyBand": 22,
-    "gfeature": 24,
-    "gband": 3,
-    "feature": 227,
+    "country": 28,
+    "feature": 236,
     "ptype": 14,
     "band": 76,
     "setting": 26,
+    "ccyBand": 21,
+    "gfeature": 17,
     "beds": 37,
-    "region": 43,
+    "region": 46,
     "combo": 40,
-    "near": 9,
+    "near": 8,
+    "gband": 2,
     "regionBand": 56,
     "area": 12,
     "town": 1
    },
    "by_country": {
-    "united-states": 56,
-    "france": 55,
-    "sweden": 48,
+    "united-states": 59,
+    "france": 56,
+    "sweden": 49,
     "spain": 65,
     "greece": 47,
-    "italy": 51,
+    "italy": 53,
     "poland": 29,
-    "canada": 28,
-    "south-africa": 28,
+    "canada": 29,
     "thailand": 18,
-    "japan": 23,
+    "south-africa": 27,
+    "japan": 24,
     "portugal": 20,
     "panama": 15,
-    "brazil": 13,
-    "bulgaria": 13,
+    "brazil": 14,
+    "bulgaria": 14,
     "germany": 5,
-    "united-kingdom": 10,
     "netherlands": 4,
-    "estonia": 6,
-    "uruguay": 3,
-    "romania": 3,
-    "slovenia": 5,
-    "mexico": 1,
+    "united-kingdom": 10,
+    "estonia": 7,
+    "romania": 4,
+    "slovenia": 8,
+    "mexico": 2,
     "switzerland": 1,
     "colombia": 1,
-    "finland": 1,
     "dominican-republic": 1,
     "ireland": 1,
     "cyprus": 1,
     "czech-republic": 1,
-    "all countries": 41,
-    "denmark": 26
+    "all countries": 31,
+    "denmark": 24
    },
-   "homes": 2591,
-   "homes_with_title": 2588,
-   "not_published": 872,
+   "homes": 2593,
+   "homes_with_title": 2582,
+   "not_published": 885,
    "not_published_sample": [
     {
      "path": "/homes/denmark",
@@ -1277,6 +1268,10 @@
     },
     {
      "path": "/homes/denmark/north-jutland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/denmark/central-jutland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1328,6 +1323,10 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/cheap-houses/on-an-island-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/cheap-houses/near-an-airport-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
@@ -1341,6 +1340,10 @@
     },
     {
      "path": "/cheap-houses/new-this-week-in-denmark",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/single-storey-in-denmark",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1482,27 +1485,15 @@
     {
      "path": "/homes/tunisia/village-houses",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-pl.xml"
   }
  },
  "hreflang": {
-  "english_pages_linked": 657,
-  "spanish_pages_linked": 657
+  "english_pages_linked": 647,
+  "spanish_pages_linked": 647
  },
- "home_pages_linked": 3958,
+ "home_pages_linked": 3898,
  "failures": []
 }

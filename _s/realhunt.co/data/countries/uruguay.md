@@ -1,23 +1,23 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 21 December 2026, RealHunt lists 16 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 16 homes is €107,436 (€547 per m², from the 16 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 22 December 2026, RealHunt lists 17 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 17 homes is €107,436 (€547 per m², from the 17 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 16 |
+| Homes on RealHunt | 17 |
 | Median asking price | €107,436 |
-| Median price per m² | €547 (16 homes with a known size) |
-| Median size | 175 m² |
+| Median price per m² | €547 (17 homes with a known size) |
+| Median size | 173 m² |
 | Cheapest and most expensive | €23,489 · €186,300 |
-| Median RealHunt score (70 to 98) | 88 |
+| Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
-| Date of these figures | 21 December 2026 |
+| Date of these figures | 22 December 2026 |
 
 ## Costs and taxes
 
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 16 homes, best score first
+## The 17 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -102,6 +102,14 @@ https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cab
 A rural property of almost 1,200 m² on two independent adjoining plots near Cuchilla Alta, Los Titanes and La Tuna, with a 210 m² traditionally built main house on one and a large garage on the other. Photos show flowering bushes, a shady garden and a cosy lounge. Asking US$77,400 (about €71,660), about €341/m².
 
 https://realhunt.co/deal/uy-cuchilla-alta-house-72k-3414
+
+### Chalet-Style House with a Pool and Barbecue Room near the Beach in Costa Azul
+
+€130,848 · Costa Azul, Canelones · 150 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-22
+
+A well-maintained two-storey, cabin-style house of 150 m² on an 800 m² plot in Costa Azul, Canelones, less than ten blocks from the sea. Three bedrooms, two bathrooms, a living room with a fireplace open to the kitchen, an enclosed barbecue room with its grill, a swimming pool, a garden and a children's play area. Asking US$140,000, about €130,848 (about €872/m²), cash buyers only.
+
+https://realhunt.co/deal/uy-costa-azul-house-131k-ca150
 
 ### Brick chalet with three bedrooms one block from the beach in La Aguada, La Paloma
 

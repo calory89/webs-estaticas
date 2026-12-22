@@ -1,8 +1,8 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 21 December 2026, RealHunt lists 410 homes for sale in France, each one checked by a person. In France, the median asking price of those 410 homes is €115,000 (€970 per m², from the 407 homes with a known size); the cheapest costs €28,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 22 December 2026, RealHunt lists 410 homes for sale in France, each one checked by a person. In France, the median asking price of those 410 homes is €115,000 (€970 per m², from the 407 homes with a known size); the cheapest costs €28,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/france · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/france · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
 | Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%. |
-| Date of these figures | 21 December 2026 |
+| Date of these figures | 22 December 2026 |
 
 ## Costs and taxes
 
@@ -577,14 +577,6 @@ This village house of about 125 m2 is arranged over two levels. It has three bed
 
 https://realhunt.co/deal/fr-jaulnay-village-house-fireplace-barn-garden-93k
 
-### Two village houses with a 900 m² garden and a 45 m² garage in a valley near Saint-Girons
-
-€97,000 · Saint-Girons, Ariège · 225 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
-
-Two adjoining homes of about 220 m² in all in the heart of a village in a valley of Saint-Girons (Ariège, Pyrenees), with a 900 m² garden. The main house has a living room, a dining room, a kitchen, a shower room, a veranda and two bedrooms upstairs; the second a dining room, a kitchen, a pantry and three bedrooms and a shower room upstairs. A 45 m² garage with a workshop above, oil heating and double glazing. Asking €97,000, about €431/m².
-
-https://realhunt.co/deal/fr-saint-girons-house-97k-u6kx
-
 ### Move-in ready 3-bedroom townhouse with attic and parking in Lisle, Dordogne
 
 €97,000 · Lisle, Dordogne · 122 m² · 3 bedrooms · RealHunt score 86 · added 2026-11-28
@@ -592,6 +584,14 @@ https://realhunt.co/deal/fr-saint-girons-house-97k-u6kx
 This move-in ready townhouse in the village of Lisle needs no work and can be lived in straight away. The ground floor has a bright living room, a fitted open-plan kitchen, a utility room of over 15 m², and a WC. Upstairs, three bedrooms include one over 19 m², alongside a dressing room and a shower room. The attic offers roof space with potential for conversion, and there are two parking spaces in front of the house. The home has oil-fired heating, double glazing and mains drainage. Asking €97,000, about €795/m².
 
 https://realhunt.co/deal/fr-lisle-move-in-ready-townhouse-attic-97k
+
+### Two village houses with a 900 m² garden and a 45 m² garage in a valley near Saint-Girons
+
+€97,000 · Saint-Girons, Ariège · 225 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
+
+Two adjoining homes of about 220 m² in all in the heart of a village in a valley of Saint-Girons (Ariège, Pyrenees), with a 900 m² garden. The main house has a living room, a dining room, a kitchen, a shower room, a veranda and two bedrooms upstairs; the second a dining room, a kitchen, a pantry and three bedrooms and a shower room upstairs. A 45 m² garage with a workshop above, oil heating and double glazing. Asking €97,000, about €431/m².
+
+https://realhunt.co/deal/fr-saint-girons-house-97k-u6kx
 
 ### Stone town house with a veranda, a balcony and a garden in Villeneuve-sur-Lot
 

@@ -1,8 +1,8 @@
 # Casas baratas en Argentina: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 106.798 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
+A 22 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 106.798 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: http
 | Superficie mediana | 120 m² |
 | La más barata y la más cara | 71.063 € · 186.896 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Las 7 casas, de mejor a peor nota
 

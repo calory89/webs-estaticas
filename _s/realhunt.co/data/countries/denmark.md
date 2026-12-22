@@ -1,24 +1,24 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 21 December 2026, RealHunt lists 488 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 488 homes is €86,400 (€508 per m², from the 486 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 22 December 2026, RealHunt lists 491 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 491 homes is €86,400 (€506 per m², from the 489 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/denmark · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/denmark · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 488 |
+| Homes on RealHunt | 491 |
 | Median asking price | €86,400 |
-| Median price per m² | €508 (486 homes with a known size) |
-| Median size | 154 m² |
+| Median price per m² | €506 (489 homes with a known size) |
+| Median size | 155 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
-| Median RealHunt score (70 to 98) | 90 |
+| Median RealHunt score (70 to 98) | 89 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
 | Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value. |
-| Date of these figures | 21 December 2026 |
+| Date of these figures | 22 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 488 homes, best score first
+## The 491 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -2597,6 +2597,14 @@ A very large house of 402 m² in Ilbjerg, outside Roslev, about 500 metres from 
 
 https://realhunt.co/deal/dk-ilbjerg-house-107k-233a
 
+### Move-in Ready Villa with a White Kitchen and Garden Views in Kvissel
+
+€106,568 · Kvissel, North Jutland · 248 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-22
+
+A move-in ready 248 m² villa from 1972 in Kvissel, near Frederikshavn, on a 1,118 m² plot. White kitchen with a dining corner, a big garden room with wide windows, five bedrooms, two bathrooms and a guest toilet, plus a south-facing balcony, a west-facing terrace and a carport. The seller says offers are welcome. Asking 795,000 DKK, about €106,568 (about €430/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-kvissel-villa-107k-13s248
+
 ### Well-kept 2-bedroom house with garage and cellar in Mou, North Jutland
 
 €110,600 · Mou, North Jutland · 133 m² · 2 bedrooms · RealHunt score 88 · added 2026-11-30
@@ -2789,6 +2797,14 @@ A villa of 166 m² from 1923 in Vester Smidstrup near Gadbjerg that was once the
 
 https://realhunt.co/deal/dk-v-smidstrup-house-80k-af0a
 
+### Well-Kept Single-Storey Villa with a Garage and Garden in Rakkeby
+
+€79,759 · Rakkeby, Mors, North Jutland · 170 m² · RealHunt score 87 · added 2026-12-22
+
+A well-kept, move-in ready villa from 1970 in Rakkeby, on the island of Mors, with 170 m² all on one level and a 1,281 m² plot. Bright living room with big windows, a white kitchen, a large utility room, outdoor seating areas, a garage and a hedged garden. Asking 595,000 DKK, about €79,759 (about €469/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-rakkeby-villa-80k-ra6170
+
 ### Well-kept villa with energy label C and an updated kitchen
 
 €87,000 · Ruds Vedby, West Zealand · 88 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-11
@@ -2852,6 +2868,14 @@ https://realhunt.co/deal/dk-doverodde-93k-9ed12a
 This well-maintained, move-in ready house was built in 1932 and keeps its classic architectural style, combined with modern improvements. The 117 square metres are spread over two floors, and the ground floor includes a bright kitchen. The property has an energy label C and sits on a plot of 918 square metres. It is located in the local community of Vejrumstad. Asking DKK 745,000 (about €99,800), about €853/m².
 
 https://realhunt.co/deal/dk-vejrum-well-maintained-house-100k
+
+### Big Brick Family House with a Fenced Garden in Breum
+
+€99,866 · Breum, Central Jutland · 242 m² · 6 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A 242 m² red-brick house from 1938 in the village of Breum, on a 797 m² plot. Bright living and dining room with wooden floors, a modern wood-tone kitchen, six bedrooms, a shower room upstairs and a guest toilet. The large fenced back garden has a terrace, barbecue area and pavilion. School, shops and the sports hall are within walking distance. Asking 745,000 DKK, about €99,866 (about €413/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-breum-villa-100k-sy8242
 
 ### Village villa at the end of a quiet cul-de-sac, new windows 2017
 

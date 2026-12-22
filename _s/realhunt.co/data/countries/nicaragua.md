@@ -1,8 +1,8 @@
 # Cheap homes in Nicaragua: key facts and every home on RealHunt
 
-On 21 December 2026, RealHunt lists 3 homes for sale in Nicaragua, each one checked by a person. In Nicaragua, the median asking price of those 3 homes is €76,011 (€418 per m², from the 3 homes with a known size); the cheapest costs €71,063 and the most expensive €130,699. With 3 homes this is a small sample, so the median for Nicaragua is a rough guide.
+On 22 December 2026, RealHunt lists 3 homes for sale in Nicaragua, each one checked by a person. In Nicaragua, the median asking price of those 3 homes is €76,011 (€418 per m², from the 3 homes with a known size); the cheapest costs €71,063 and the most expensive €128,325. With 3 homes this is a small sample, so the median for Nicaragua is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/nicaragua · Updated 21 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/nicaragua · Updated 22 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/nicaragua.json · PDF: https://realhunt.co/data/countries/nicaragua.pdf
 
 ## Key facts
@@ -13,9 +13,9 @@ Also as JSON: https://realhunt.co/data/countries/nicaragua.json · PDF: https://
 | Median asking price | €76,011 |
 | Median price per m² | €418 (3 homes with a known size) |
 | Median size | 170 m² |
-| Cheapest and most expensive | €71,063 · €130,699 |
+| Cheapest and most expensive | €71,063 · €128,325 |
 | Median RealHunt score (70 to 98) | 91 |
-| Date of these figures | 21 December 2026 |
+| Date of these figures | 22 December 2026 |
 
 ## The 3 homes, best score first
 
@@ -37,7 +37,7 @@ https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6
 
 ### Four-bedroom house with a covered terrace and garden in a gated community off the Masaya Highway
 
-€130,699 · Managua · 156 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-18
+€128,325 · Managua · 156 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-18
 
 A single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua. Four bedrooms, two family bathrooms, two living and dining areas, an entrance porch and a separate kitchen, plus a staff bedroom with its own bathroom and a separate laundry and drying area. A front garden, a big back patio with a covered terrace, and private parking. Asking US$139,900 (about €130,699), about €838/m².
 

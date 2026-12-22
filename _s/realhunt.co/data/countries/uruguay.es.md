@@ -1,23 +1,23 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 21 de diciembre de 2026, RealHunt publica 16 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 16 casas es de 107.436 € (547 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 22 de diciembre de 2026, RealHunt publica 17 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 17 casas es de 107.436 € (547 € por m², calculado con las 17 casas de superficie conocida); la más barata cuesta 23.489 € y la más cara, 186.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 21 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 16 |
+| Casas en RealHunt | 17 |
 | Precio de salida mediano | 107.436 € |
-| Precio mediano por m² | 547 € (16 casas de superficie conocida) |
-| Superficie mediana | 175 m² |
+| Precio mediano por m² | 547 € (17 casas de superficie conocida) |
+| Superficie mediana | 173 m² |
 | La más barata y la más cara | 23.489 € · 186.300 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 5–8% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos. |
-| Fecha de estas cifras | 21 de diciembre de 2026 |
+| Fecha de estas cifras | 22 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 16 casas, de mejor a peor nota
+## Las 17 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -102,6 +102,14 @@ https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-
 Una propiedad rural de casi 1.200 m² en dos parcelas independientes adyacentes cerca de Cuchilla Alta, Los Titanes y La Tuna, con una casa principal de construcción tradicional de 210 m² en una y un garaje grande en la otra. Las fotos muestran arbustos con flores, un jardín sombreado y una sala de estar acogedora. Pidiendo US$77.400 (aproximadamente €71.660), aproximadamente €341/m².
 
 https://realhunt.co/es/deal/uy-cuchilla-alta-house-72k-3414
+
+### Casa tipo cabaña con piscina y barbacoa cerca de la playa en Costa Azul
+
+130.848 € · Costa Azul, Canelones · 150 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
+
+Casa de dos plantas estilo cabaña, muy bien mantenida, de 150 m² en un terreno de 800 m² en Costa Azul, Canelones, a menos de diez cuadras del mar. Tres dormitorios, dos baños, salón con chimenea integrado con la cocina, barbacoa cerrada con parrilla, piscina, jardín y juegos para niños. Precio: 140.000 US$, unos 130.848 € (unos 872 €/m²), solo al contado.
+
+https://realhunt.co/es/deal/uy-costa-azul-house-131k-ca150
 
 ### Chalet de ladrillo con tres dormitorios a una manzana de la playa en La Aguada, La Paloma
 
