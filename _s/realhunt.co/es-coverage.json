@@ -285,7 +285,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2443,
+ "twins": 2442,
  "groups": {
   "homes": {
    "pages": 3256,
@@ -296,9 +296,9 @@
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1773,
-   "twins": 1773,
-   "words": 1817238,
+   "pages": 1772,
+   "twins": 1772,
+   "words": 1816504,
    "english": 0,
    "spanish_pct": 100
   },
