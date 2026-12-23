@@ -4,6 +4,219 @@
 WA = "https://www.waingapu.com/"
 BRIEFS = [
 {'section': 'living',
+ 'slug': 'waingapu-police-curb-modified-loud-horns-christmas-new-year-2026',
+ 'slugs': {'es': 'waingapu-policia-frena-cornetas-modificadas-navidad-ano-nuevo-2026',
+           'id': 'polisi-waingapu-tertibkan-terompet-modifikasi-nataru-2026'},
+ 'date': '2026-12-24',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Waingapu police horns',
+                     'East Sumba traffic police',
+                     'modified horns Indonesia',
+                     'Waingapu Christmas 2026',
+                     'Sumba noise complaints'],
+              'es': ['policía Waingapu cornetas',
+                     'policía de tráfico Sumba Oriental',
+                     'cornetas modificadas Indonesia',
+                     'Waingapu Navidad 2026',
+                     'ruido Sumba'],
+              'id': ['polisi Waingapu terompet',
+                     'Satlantas Polres Sumba Timur',
+                     'terompet modifikasi',
+                     'Waingapu Natal 2026',
+                     'kebisingan Sumba']},
+ 'en': {'title': 'Waingapu police move against ultra-loud modified horns',
+        'dek': 'East Sumba traffic police are targeting modified horns, not all horns, after residents '
+               'complained ahead of Christmas, Waingapu.Com reports.',
+        'answer': 'Polres Sumba Timur traffic police are cracking down on modified, ultra-loud horns in '
+                  'Waingapu ahead of Christmas 2026 and New Year 2027, Waingapu.Com reported on 23 December. '
+                  "Police say they acted on residents' complaints and that ordinary horns are not banned. No "
+                  'accidents linked to the horns were reported.',
+        'keys': ['Waingapu.Com, 23 December: Polres Sumba Timur traffic police are enforcing against '
+                 'modified, ultra-loud horns.',
+                 'Police say they acted after residents complained in person and on social media.',
+                 'Ordinary horns are not banned; the focus is on modified ones, some built from water gallon '
+                 'bottles and paint buckets.',
+                 'No accidents linked to the horns have been reported, and police stress education and '
+                 'persuasion.',
+                 'Penalties, legal basis and number of horns seized are not in the report, which rests on '
+                 'one outlet.'],
+        'visitors': 'Expect more police attention to vehicles in Waingapu over the holidays; if you rent a '
+                    'scooter or car, do not use an aftermarket horn.',
+        'body': '<p>Waingapu.Com reported on 23 December that East Sumba police are cracking down on '
+                'modified, ultra-loud horns, nicknamed "trompet brutal" by locals, ahead of Christmas 2026 '
+                'and New Year 2027. All dates and times here are WITA (UTC+8).</p><h2>What the police are '
+                'doing</h2><p>The traffic unit (Satlantas) of Polres Sumba Timur is running a "penertiban", '
+                'an enforcement and clean-up drive, against vehicles fitted with modified horns. The force '
+                'is led by AKBP Nanang Wahyudi and the traffic chief is Iptu Gede Adhi Arya Wiryanatha. '
+                'Police say they acted after residents complained, both in person and on social media. '
+                'Families with elderly people, small children and sick relatives were the most affected, '
+                'according to the report.</p><p>Some of the seized units were homemade, built around large '
+                'containers such as mineral-water gallon bottles and paint buckets, Waingapu.Com '
+                'says.</p><h2>Horns are not banned</h2><p>Police stress that ordinary horns stay legal. The '
+                'target is modified equipment that is far louder than the factory unit. No accidents linked '
+                'to the horns have been reported, and officers describe the approach as preventive and '
+                'persuasive, mixing education with enforcement. Residents quoted in the report welcomed the '
+                'move.</p><h2>What is not in the report</h2><p>The article gives no legal basis, no '
+                'penalties, no number of horns seized, no dates or hours for the operations and no limit on '
+                'selling such horns. It rests on one outlet, so treat the details as provisional until '
+                'police publish them. Police leadership also took part in a 22 December inspection at '
+                'Waingapu port, which Waingapu.Com covered separately; see our earlier report on <a '
+                'href="/en/news/waingapu-ksop-christmas-new-year-sea-safety-campaign-2026/">sea-safety '
+                'checks at the port</a>.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p><strong>Visitors:</strong> expect more police attention to vehicles in '
+                'Waingapu over the holidays. If you rent a scooter or car, do not fit or use an aftermarket '
+                'horn, and keep the standard one for real warnings.</p><p><strong>Residents:</strong> police '
+                'say they acted on complaints, so noise from modified horns is a matter you can raise with '
+                'the Polres Sumba Timur traffic unit. Quiet streets matter most for households with elderly '
+                'or sick relatives.</p><p><strong>Investors and builders:</strong> no rule for businesses '
+                'has been announced. For guesthouses and homestays near main roads in town, noise is a '
+                'quality factor worth watching, and the report shows local police responding to public '
+                'complaints.</p>',
+        'faq': [['Are horns banned in Waingapu?',
+                 'No. According to Waingapu.Com, police do not ban horns; they are targeting modified, '
+                 'ultra-loud ones.'],
+                ['Why did police act?',
+                 'Police say residents complained in person and on social media, especially families with '
+                 'elderly people, children and sick relatives.']]},
+ 'es': {'title': 'Waingapu: la policía frena las cornetas modificadas ultrarruidosas',
+        'dek': 'La policía de Sumba Oriental persigue las cornetas modificadas, no todas, tras quejas '
+               'vecinales antes de Navidad, informa Waingapu.Com.',
+        'answer': 'La policía de tráfico de Polres Sumba Timur actúa contra las cornetas modificadas y '
+                  'ultrarruidosas en Waingapu antes de la Navidad de 2026 y el Año Nuevo de 2027, informó '
+                  'Waingapu.Com el 23 de diciembre. La policía dice que intervino por las quejas de los '
+                  'vecinos y que las cornetas normales no están prohibidas. No se informó de accidentes '
+                  'ligados a ellas.',
+        'keys': ['Waingapu.Com, 23 de diciembre: la policía de tráfico de Polres Sumba Timur actúa contra '
+                 'cornetas modificadas y ultrarruidosas.',
+                 'La policía dice que intervino tras quejas vecinales, en persona y en redes sociales.',
+                 'Las cornetas normales no están prohibidas; el foco son las modificadas, algunas hechas con '
+                 'garrafas de agua y cubos de pintura.',
+                 'No se han informado accidentes ligados a las cornetas, y la policía destaca la educación y '
+                 'la persuasión.',
+                 'La noticia no da sanciones, base legal ni número de cornetas incautadas, y se apoya en un '
+                 'solo medio.'],
+        'visitors': 'Cuente con más atención policial a los vehículos en Waingapu durante las fiestas; si '
+                    'alquila una moto o un coche, no use una corneta ajena a la de fábrica.',
+        'body': '<p>Waingapu.Com informó el 23 de diciembre de que la policía de Sumba Oriental actúa contra '
+                'las cornetas modificadas y ultrarruidosas, apodadas «trompet brutal» por los vecinos, antes '
+                'de la Navidad de 2026 y el Año Nuevo de 2027. Todas las fechas y horas de este texto son '
+                'WITA (UTC+8).</p><h2>Qué hace la policía</h2><p>La unidad de tráfico (Satlantas) de Polres '
+                'Sumba Timur lleva a cabo una «penertiban», una campaña de control y sanción, contra '
+                'vehículos con cornetas modificadas. La jefatura la ejerce el comisario AKBP Nanang Wahyudi '
+                'y el jefe de tráfico es Iptu Gede Adhi Arya Wiryanatha. La policía dice que intervino tras '
+                'las quejas de los vecinos, hechas en persona y en redes sociales. Según la noticia, las más '
+                'afectadas eran las familias con ancianos, niños pequeños y enfermos.</p><p>Algunas de las '
+                'piezas incautadas eran caseras, montadas sobre recipientes grandes como garrafas de agua '
+                'mineral y cubos de pintura, según Waingapu.Com.</p><h2>Las cornetas no están '
+                'prohibidas</h2><p>La policía subraya que las cornetas normales siguen siendo legales. El '
+                'objetivo es el equipo modificado, mucho más ruidoso que el de fábrica. No se ha informado '
+                'de accidentes relacionados con las cornetas, y los agentes describen un enfoque preventivo '
+                'y persuasivo que combina educación y sanción. Los vecinos citados en la noticia valoraron '
+                'la medida.</p><h2>Lo que la noticia no dice</h2><p>El artículo no da la base legal, las '
+                'sanciones, el número de cornetas incautadas, las fechas ni los horarios de los controles, '
+                'ni ningún límite a la venta de estos aparatos. Se apoya en un solo medio, así que conviene '
+                'tomar los detalles como provisionales hasta que la policía los publique. La cúpula policial '
+                'también participó en una inspección del puerto de Waingapu el 22 de diciembre, que '
+                'Waingapu.Com cubrió aparte; vea nuestro reportaje anterior sobre <a '
+                'href="/es/news/ksop-waingapu-campana-seguridad-maritima-navidad-ano-nuevo-2026/">los '
+                'controles de seguridad marítima en el puerto</a>.</p><h2>Qué significa para visitantes, '
+                'residentes e inversores</h2><p><strong>Visitantes:</strong> cuente con más atención '
+                'policial a los vehículos en Waingapu durante las fiestas. Si alquila una moto o un coche, '
+                'no instale ni use una corneta ajena a la de fábrica y reserve la original para avisos '
+                'reales.</p><p><strong>Residentes:</strong> la policía dice que actuó por las quejas, así '
+                'que el ruido de las cornetas modificadas es un asunto que puede plantear a la unidad de '
+                'tráfico de Polres Sumba Timur. La calma en la calle importa sobre todo en hogares con '
+                'ancianos o enfermos.</p><p><strong>Inversores y constructores:</strong> no se ha anunciado '
+                'ninguna norma para empresas. Para casas de huéspedes y alojamientos familiares junto a las '
+                'vías principales de la ciudad, el ruido es un factor de calidad que conviene vigilar, y la '
+                'noticia muestra a la policía local respondiendo a quejas públicas.</p>',
+        'faq': [['¿Están prohibidas las cornetas en Waingapu?',
+                 'No. Según Waingapu.Com, la policía no prohíbe las cornetas; persigue las modificadas y '
+                 'ultrarruidosas.'],
+                ['¿Por qué actuó la policía?',
+                 'La policía dice que los vecinos se quejaron en persona y en redes sociales, sobre todo '
+                 'familias con ancianos, niños y enfermos.']]},
+ 'id': {'title': 'Polisi Waingapu tertibkan terompet modifikasi berbunyi sangat keras',
+        'dek': 'Polres Sumba Timur menertibkan terompet modifikasi, bukan semua klakson, setelah keluhan '
+               'warga jelang Natal, lapor Waingapu.Com.',
+        'answer': 'Satlantas Polres Sumba Timur menertibkan terompet modifikasi bersuara sangat keras di '
+                  'Waingapu jelang Natal 2026 dan Tahun Baru 2027, lapor Waingapu.Com pada 23 Desember. '
+                  'Polisi menyebut bertindak atas keluhan warga dan klakson biasa tidak dilarang. Belum ada '
+                  'kecelakaan akibat terompet itu yang dilaporkan.',
+        'keys': ['Waingapu.Com, 23 Desember: Satlantas Polres Sumba Timur menertibkan terompet modifikasi '
+                 'bersuara sangat keras.',
+                 'Polisi menyebut bertindak setelah warga mengeluh langsung dan lewat media sosial.',
+                 'Klakson biasa tidak dilarang; sasarannya yang modifikasi, sebagian dibuat dari galon air '
+                 'dan ember cat.',
+                 'Belum ada kecelakaan akibat terompet yang dilaporkan, dan polisi menekankan edukasi dan '
+                 'pendekatan persuasif.',
+                 'Sanksi, dasar hukum, dan jumlah terompet yang disita tidak ada dalam laporan yang '
+                 'bersumber dari satu media.'],
+        'visitors': 'Bersiaplah menghadapi perhatian polisi yang lebih besar pada kendaraan di Waingapu '
+                    'selama liburan; jika menyewa motor atau mobil, jangan pakai klakson non-standar.',
+        'body': '<p>Waingapu.Com melaporkan pada 23 Desember bahwa Polres Sumba Timur menertibkan terompet '
+                'modifikasi bersuara sangat keras, yang oleh warga disebut "trompet brutal", jelang Natal '
+                '2026 dan Tahun Baru 2027. Semua tanggal dan jam di sini memakai WITA '
+                '(UTC+8).</p><h2>Langkah polisi</h2><p>Satlantas Polres Sumba Timur melakukan penertiban '
+                'terhadap kendaraan yang memakai terompet modifikasi. Kapolres adalah AKBP Nanang Wahyudi '
+                'dan Kasat Lantas adalah Iptu Gede Adhi Arya Wiryanatha. Polisi menyebut langkah ini diambil '
+                'setelah warga mengeluh, baik langsung maupun lewat media sosial. Menurut laporan itu, yang '
+                'paling terganggu adalah keluarga dengan lansia, anak kecil, dan orang sakit.</p><p>Sebagian '
+                'perangkat yang disita buatan sendiri, dibuat dari wadah besar seperti galon air mineral dan '
+                'ember cat, menurut Waingapu.Com.</p><h2>Klakson biasa tidak dilarang</h2><p>Polisi '
+                'menegaskan klakson biasa tetap boleh. Sasarannya adalah perangkat modifikasi yang jauh '
+                'lebih keras daripada bawaan pabrik. Belum ada kecelakaan akibat terompet itu yang '
+                'dilaporkan, dan petugas menyebut pendekatannya preventif dan persuasif, memadukan edukasi '
+                'dengan penindakan. Warga yang dikutip dalam laporan menyambut baik langkah ini.</p><h2>Yang '
+                'tidak ada dalam laporan</h2><p>Artikel tidak memuat dasar hukum, sanksi, jumlah terompet '
+                'yang disita, tanggal atau jam operasi, maupun pembatasan penjualan perangkat semacam ini. '
+                'Laporan ini bersumber dari satu media, jadi anggap rincian sebagai sementara sampai polisi '
+                'merilisnya. Pimpinan kepolisian juga ikut dalam inspeksi Pelabuhan Waingapu pada 22 '
+                'Desember yang diliput terpisah oleh Waingapu.Com; baca laporan kami sebelumnya tentang <a '
+                'href="/id/news/ksop-waingapu-kampanye-keselamatan-pelayaran-nataru-2026/">pemeriksaan '
+                'keselamatan pelayaran di pelabuhan</a>.</p><h2>Apa artinya bagi pengunjung, warga, dan '
+                'investor</h2><p><strong>Pengunjung:</strong> bersiaplah menghadapi perhatian polisi yang '
+                'lebih besar pada kendaraan di Waingapu selama liburan. Jika menyewa motor atau mobil, '
+                'jangan memasang atau memakai klakson non-standar, dan pakai klakson bawaan untuk peringatan '
+                'yang sungguh perlu.</p><p><strong>Warga:</strong> polisi menyebut bertindak berdasarkan '
+                'keluhan, sehingga gangguan suara dari terompet modifikasi dapat disampaikan kepada '
+                'Satlantas Polres Sumba Timur. Ketenangan jalan paling penting bagi rumah tangga dengan '
+                'lansia atau orang sakit.</p><p><strong>Investor dan pembangun:</strong> belum ada aturan '
+                'untuk pelaku usaha yang diumumkan. Bagi penginapan dan homestay di dekat jalan utama kota, '
+                'kebisingan adalah faktor mutu yang layak dipantau, dan laporan ini menunjukkan polisi '
+                'setempat menanggapi keluhan publik.</p>',
+        'faq': [['Apakah klakson dilarang di Waingapu?',
+                 'Tidak. Menurut Waingapu.Com, polisi tidak melarang klakson; yang ditertibkan adalah '
+                 'terompet modifikasi yang sangat keras.'],
+                ['Mengapa polisi bertindak?',
+                 'Polisi menyebut warga mengeluh langsung dan lewat media sosial, terutama keluarga dengan '
+                 'lansia, anak, dan orang sakit.']]},
+ 'sources': [['Waingapu.Com: Polusi Suara Trompet Brutal, Polres Sumba Timur Ambil Langkah Tegas (23 Dec '
+              '2026)',
+              'https://www.waingapu.com/polusi-suara-trompet-brutal-polres-sumba-timur-ambil-langkah-tegas/'],
+             ['Waingapu.Com: Forkopimda Sumba Timur Sidak Pelabuhan Waingapu, Keselamatan Penumpang Jadi '
+              'Prioritas Nataru 2026 (23 Dec 2026)',
+              'https://www.waingapu.com/forkopimda-sumba-timur-sidak-pelabuhan-waingapu-keselamatan-penumpang-jadi-prioritas-nataru-2026/']],
+ 'image': {'ai': False,
+           'credit': 'Supomo Hanasti',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Bukit_Wairinding,_Sumba_Timur,_Nusa_Tenggara_Timur_20170527.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: grassy hills at Bukit Wairinding, East Sumba, about 30 km from '
+                             'Waingapu. It does not show the events reported. Photo: Supomo Hanasti, CC '
+                             'BY-SA 4.0.',
+                       'es': 'Foto de archivo: colinas de hierba en Bukit Wairinding, Sumba Oriental, a unos '
+                             '30 km de Waingapu. No muestra los hechos informados. Foto: Supomo Hanasti, CC '
+                             'BY-SA 4.0.',
+                       'id': 'Foto arsip: perbukitan sabana di Bukit Wairinding, Sumba Timur, sekitar 30 km '
+                             'dari Waingapu. Foto ini tidak menunjukkan peristiwa yang dilaporkan. Foto: '
+                             'Supomo Hanasti, CC BY-SA 4.0.'}}},
+{'section': 'living',
  'slug': 'ntt-extreme-weather-cyclone-outlook-sumba-early-2027',
  'slugs': {'es': 'perspectiva-clima-extremo-ciclones-ntt-sumba-principios-2027',
            'id': 'prakiraan-cuaca-ekstrem-siklon-ntt-sumba-awal-2027'},
@@ -11,7 +224,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
  'keywords': {'en': ['Sumba weather outlook 2027',
                      'NTT cyclone season',
                      'Sumba rainy season',
