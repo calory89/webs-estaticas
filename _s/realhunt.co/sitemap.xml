@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>https://realhunt.co/sitemap-main.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-countries.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-prices.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-cheap-houses.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-main.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-countries.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-prices.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-cheap-houses.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-guides.xml</loc><lastmod>2026-11-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-costs.xml</loc><lastmod>2026-11-15</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-blog.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-blog.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-can-i-buy.xml</loc><lastmod>2026-11-07</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-compare.xml</loc></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-argentina.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
@@ -23,7 +23,7 @@
   <sitemap><loc>https://realhunt.co/sitemap-homes-croatia.xml</loc><lastmod>2026-12-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-cyprus.xml</loc><lastmod>2026-11-28</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-czech-republic.xml</loc><lastmod>2026-11-21</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-homes-denmark.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-homes-denmark.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-dominican-republic.xml</loc><lastmod>2026-12-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-ecuador.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-egypt.xml</loc><lastmod>2026-11-28</lastmod></sitemap>
@@ -46,7 +46,7 @@
   <sitemap><loc>https://realhunt.co/sitemap-homes-morocco.xml</loc><lastmod>2026-11-28</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-netherlands.xml</loc><lastmod>2026-10-13</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-nicaragua.xml</loc><lastmod>2026-12-18</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-homes-norway.xml</loc><lastmod>2026-09-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-homes-norway.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-panama.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-paraguay.xml</loc><lastmod>2026-12-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-peru.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
@@ -67,14 +67,14 @@
   <sitemap><loc>https://realhunt.co/sitemap-homes-united-states.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-homes-uruguay.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-new-builds.xml</loc></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-more.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-main.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-countries.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-prices.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-cheap-houses.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-more.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-main.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-countries.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-prices.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-cheap-houses.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-guides.xml</loc><lastmod>2026-11-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-costs.xml</loc><lastmod>2026-11-15</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-blog.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-blog.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-can-i-buy.xml</loc><lastmod>2026-11-07</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-compare.xml</loc></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-argentina.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
@@ -91,7 +91,7 @@
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-croatia.xml</loc><lastmod>2026-12-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-cyprus.xml</loc><lastmod>2026-11-28</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-czech-republic.xml</loc><lastmod>2026-11-21</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-homes-denmark.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-homes-denmark.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-dominican-republic.xml</loc><lastmod>2026-12-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-ecuador.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-egypt.xml</loc><lastmod>2026-11-28</lastmod></sitemap>
@@ -114,7 +114,7 @@
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-morocco.xml</loc><lastmod>2026-11-28</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-netherlands.xml</loc><lastmod>2026-10-13</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-nicaragua.xml</loc><lastmod>2026-12-18</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-homes-norway.xml</loc><lastmod>2026-09-23</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-homes-norway.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-panama.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-paraguay.xml</loc><lastmod>2026-12-14</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-peru.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
@@ -134,7 +134,7 @@
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-united-kingdom.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-united-states.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-es-homes-uruguay.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
-  <sitemap><loc>https://realhunt.co/sitemap-es-more.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
+  <sitemap><loc>https://realhunt.co/sitemap-es-more.xml</loc><lastmod>2026-12-23</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-de.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-ru.xml</loc><lastmod>2026-12-22</lastmod></sitemap>
   <sitemap><loc>https://realhunt.co/sitemap-fr.xml</loc><lastmod>2026-12-22</lastmod></sitemap>

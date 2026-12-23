@@ -4,17 +4,17 @@ Press
 
 RealHunt (realhunt.co) is a website where foreigners find, check and buy property: it lists cheap homes for sale around the world, each one checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing and buyers pay nothing. It also publishes, free to quote, the buying rules, taxes and costs of 22 countries and data on what cheap homes cost.
 
-Numbers updated 22 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
+Numbers updated 23 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt in numbers
 
-- 3,248homes for sale on the site
-- 45countries with at least 3 homes
+- 3,256homes for sale on the site
+- 46countries with at least 3 homes
 - €106,500median asking price
 - €7,400cheapest home today
 - 47%of homes cost €100,000 or less
 - 70–98range of scores today (scale 70 to 98)
-- 2,647homes added in the last 30 days
+- 2,655homes added in the last 30 days
 - 78portals and agencies the homes come from
 - 308answers to "can I buy there?" (14 nationalities, 22 countries)
 
@@ -30,11 +30,11 @@ Computed from the homes on the site each time it is updated. Asking prices in eu
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000). 368 homes at or under €50,000; most in Denmark (71).
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary). 1.5 years of net pay in Germany, 8 in the Netherlands.
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator). 9% of 583 homes are marked medium or high; 13 are marked high.
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €850/m² under 30 km from an airport, €760/m² between 30 and 60 km.
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €849/m² under 30 km from an airport, €760/m² between 30 and 60 km.
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices). From €1,366/m² in Batumi to €3,661/m² in Phuket.
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe). Lowest in Europe: €89/m² in Uglen, Lovech; lowest median: Latvia, €301/m².
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 104 homes by the sea at or under €100,000; most in Denmark (18).
-- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 1,988 homes added in December 2026; most in the United States (818).
+- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 1,996 homes added in December 2026; most in the United States (818).
 
 Each page has its chart, table, CSV, method and a ready citation. Need a different cut (one country, one price band, one month)? Ask at carlos@equinoxinvestmentgroup.com.
 
@@ -69,4 +69,4 @@ Press, data requests and interviews: carlos@equinoxinvestmentgroup.com. We answe
 Write to the press contact[All the data](https://realhunt.co/research)[Badges and widgets](https://realhunt.co/embed)
 
 ---
-Source: https://realhunt.co/press (RealHunt, 2026-12-22)
+Source: https://realhunt.co/press (RealHunt, 2026-12-23)

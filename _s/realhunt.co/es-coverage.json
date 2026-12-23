@@ -1,14 +1,14 @@
 {
- "noindex_copies": 12,
+ "noindex_copies": 11,
  "written_by_hand": {
-  "pages": 3364,
-  "words": 6281358,
+  "pages": 3372,
+  "words": 6301593,
   "english": 38,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056",
     "english": 1,
-    "words": 1686,
+    "words": 1653,
     "hits": [
      "map"
     ]
@@ -24,7 +24,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
     "english": 1,
-    "words": 1609,
+    "words": 1645,
     "hits": [
      "map"
     ]
@@ -40,7 +40,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
     "english": 1,
-    "words": 1748,
+    "words": 1804,
     "hits": [
      "map"
     ]
@@ -48,7 +48,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430",
     "english": 1,
-    "words": 1891,
+    "words": 1821,
     "hits": [
      "map"
     ]
@@ -137,7 +137,7 @@
    {
     "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
     "english": 2,
-    "words": 2269,
+    "words": 2280,
     "hits": [
      "under",
      "under"
@@ -285,38 +285,38 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2410,
+ "twins": 2443,
  "groups": {
   "homes": {
-   "pages": 3248,
-   "twins": 3248,
+   "pages": 3256,
+   "twins": 3256,
    "words": 0,
    "english": 0,
-   "by_hand": 3248,
+   "by_hand": 3256,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1762,
-   "twins": 1762,
-   "words": 1809164,
+   "pages": 1773,
+   "twins": 1773,
+   "words": 1817238,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3985,
+   "words": 3937,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 86.6
+   "spanish_pct": 86.44
   },
   "content": {
-   "pages": 690,
-   "twins": 688,
-   "words": 577799,
+   "pages": 712,
+   "twins": 710,
+   "words": 590370,
    "english": 88,
    "by_hand": 46,
-   "spanish_pct": 99.98
+   "spanish_pct": 99.99
   },
   "top": {
    "pages": 434,

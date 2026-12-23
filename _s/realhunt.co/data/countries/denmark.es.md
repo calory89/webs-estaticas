@@ -1,24 +1,24 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 491 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 491 casas es de 86.400 € (506 € por m², calculado con las 489 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 23 de diciembre de 2026, RealHunt publica 494 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 494 casas es de 86.400 € (507 € por m², calculado con las 492 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 491 |
+| Casas en RealHunt | 494 |
 | Precio de salida mediano | 86.400 € |
-| Precio mediano por m² | 506 € (489 casas de superficie conocida) |
+| Precio mediano por m² | 507 € (492 casas de superficie conocida) |
 | Superficie mediana | 155 m² |
 | La más barata y la más cara | 17.158 € · 2.742.952 € |
 | Nota RealHunt mediana (de 70 a 98) | 89 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan el impuesto sobre el valor de la vivienda (ejendomsværdiskat) del 0,51% sobre el 80% de la valoración oficial (1,4% por encima de 9,2 millones de DKK) más el impuesto municipal sobre el suelo (grundskyld) al tipo que fija cada municipio, con un máximo del 30 por mil del valor del suelo. |
-| Fecha de estas cifras | 22 de diciembre de 2026 |
+| Fecha de estas cifras | 23 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 491 casas, de mejor a peor nota
+## Las 494 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -2453,6 +2453,14 @@ Una villa bien renovada en Gammel Smidievej en el tranquilo pueblo de Smidie cer
 
 https://realhunt.co/es/deal/dk-smidie-house-66k-5a90
 
+### Casa de campo blanca con estufa de leña y gran parcela en la isla de Mors
+
+71.565 € · Frøslev, Mors, North Jutland · 162 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-23
+
+Casa de campo de 1915 y 162 m², renovada por completo en 2010, en una gran parcela de 4.483 m² en Frøslev, en la isla de Mors, con vistas a campos abiertos. Cocina clara bien cuidada, salón comedor amplio con estufa de leña y dos dormitorios en la planta baja, y otros dos dormitorios y una segunda sala arriba. Fuera hay sitio para huerto, frutales y terraza. Nykøbing Mors está a unos 7 minutos en coche. Precio: 535.000 DKK (unos 71.565 €, 442 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-froslev-farmhouse-72k-ev284
+
 ### Casa de campo de 232 m² con un cuarto de servicios grande cerca de Tårs
 
 73.032 € · Tårs, North Jutland · 232 m² · nota RealHunt 88 · añadida el 2026-12-14
@@ -3133,6 +3141,14 @@ Una villa bien planificada de 133 m² de 1963 en Anlægsgade en Durup cerca de R
 
 https://realhunt.co/es/deal/dk-durup-house-66k-7127
 
+### Villa renovada de una planta con vistas abiertas y garaje en Kvong
+
+79.993 € · Kvong, Varde, West Jutland · 127 m² · nota RealHunt 86 · añadida el 2026-12-23
+
+Villa de una planta de 1975 y 127 m², renovada a fondo en 2008 y lista para entrar a vivir, en una calle cerrada y tranquila del pueblo de Kvong, cerca de Varde. Cocina blanca con claraboya, azulejo oscuro y encimeras de aspecto piedra, salón comedor alargado con estufa de leña, suelos cálidos de madera y ventanales, y baño moderno. La parcela de 875 m² tiene jardín con seto y vistas a campos y praderas, además de garaje de 42 m². Precio: 598.000 DKK (unos 79.993 €, 630 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-kvong-villa-80k-bv8
+
 ### Antigua casa de granja de 233 m² en 8.500 m² entre Spjald y Videbæk
 
 93.164 € · Brejning, Spjald · 233 m² · 7 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
@@ -3396,6 +3412,14 @@ https://realhunt.co/es/deal/dk-fjerritslev-99k-69e4a9
 115 m² con tres dormitorios en una parcela de 750 m² al final de una calle sin salida en Dybvad, Jutlandia Septentrional. Modernizada poco a poco, la última en 2026 con ventanas y puertas nuevas de madera-aluminio. Sirve como casa familiar o base de verano cerca de la costa del Kattegat. Precio: 745.000 coronas danesas. Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
 
 https://realhunt.co/es/deal/dk-dybvad-99k-f51461
+
+### Casa con encanto con galería acristalada, estufa de leña y terraza en Brovst
+
+100.325 € · Brovst, North Jutland · 133 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-23
+
+Casa de 1923 bien cuidada, de 133 m², en una calle tranquila a un paseo del centro de Brovst. Cocina blanca de 2006 abierta al comedor y al salón con estufa de leña, galería acristalada de 14 m² (1989), baño más reciente con suelo radiante, despacho o dormitorio en la planta baja y dormitorio grande con vigas vistas y vestidor arriba. La parcela de 583 m², fácil de mantener, tiene jardín acogedor y terraza de madera, además de garaje y trastero de 40 m². Precio: 750.000 DKK (unos 100.325 €, 754 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-brovst-villa-100k-cj7
 
 ### Casa de 2 dormitorios cuidada y actualizada con bomba de calor en Stouby, Jutlandia Oriental
 

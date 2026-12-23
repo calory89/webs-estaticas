@@ -2,9 +2,9 @@
 
 Among the 136 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 22 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 23 December 2026.
 
-Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 23 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -22,8 +22,8 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Roslev | Denmark | 8 | 90 | 94 | €60,322 | €314 |
 | Djerba | Tunisia | 6 | 90 | 93 | €135,438 | €542 |
 | Puy-de-Dôme | France | 6 | 90 | 91 | €67,840 | €429 |
-| North Jutland | Denmark | 86 | 89 | 98 | €99,900 | €647 |
-| West Jutland | Denmark | 61 | 89 | 96 | €105,200 | €723 |
+| North Jutland | Denmark | 88 | 89 | 98 | €99,900 | €647 |
+| West Jutland | Denmark | 62 | 89 | 96 | €105,200 | €723 |
 | Gauteng | South Africa | 26 | 89 | 92 | €59,049 | €293 |
 | Funen | Denmark | 19 | 89 | 94 | €93,100 | €717 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
@@ -152,7 +152,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,248 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,256 chosen listings (47% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

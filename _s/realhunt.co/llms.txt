@@ -2,7 +2,7 @@
 
 > RealHunt lists cheap homes for sale around the world (mostly under €100,000), each checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing.
 
-Today: 3248 homes in 45 countries (a country counts from 3 homes). Updated 2026-12-22 22:31 UTC.
+Today: 3256 homes in 46 countries (a country counts from 3 homes). Updated 2026-12-23 07:19 UTC.
 
 ## Key pages
 
@@ -24,13 +24,13 @@ Today: 3248 homes in 45 countries (a country counts from 3 homes). Updated 2026-
 
 ### To find homes
 
-- [Homes for sale by country: 3248 homes in 45 countries](https://realhunt.co/homes)
+- [Homes for sale by country: 3256 homes in 46 countries](https://realhunt.co/homes)
 - [New homes on RealHunt, newest first](https://realhunt.co/new)
 - [Price drops: homes that just got cheaper](https://realhunt.co/price-drops)
 - [The best homes on RealHunt, by country](https://realhunt.co/best)
-- [What €100,000 buys in 37 countries](https://realhunt.co/what-100k-buys)
+- [What €100,000 buys in 38 countries](https://realhunt.co/what-100k-buys)
 - [Houses for sale in the United States (866, from €30,090)](https://realhunt.co/homes/united-states)
-- [Houses for sale in Denmark (491, from €17,158)](https://realhunt.co/homes/denmark)
+- [Houses for sale in Denmark (494, from €17,158)](https://realhunt.co/homes/denmark)
 - [Houses for sale in France (362, from €28,000)](https://realhunt.co/homes/france)
 - [Houses for sale in Sweden (211, from €17,283)](https://realhunt.co/homes/sweden)
 - [Houses for sale in Spain (185, from €39,000)](https://realhunt.co/homes/spain)
@@ -66,7 +66,7 @@ Today: 3248 homes in 45 countries (a country counts from 3 homes). Updated 2026-
 - [RealHunt data: home prices, costs and rules by country](https://realhunt.co/research)
 - [Home prices by country 2026: median price and €/m²](https://realhunt.co/research/prices)
 - [RealHunt open data: JSON, CSV and Markdown files, CC BY 4.0](https://realhunt.co/research/open-data)
-- [Buying a cheap home abroad: key facts for 44 countries](https://realhunt.co/research/country-facts)
+- [Buying a cheap home abroad: key facts for 45 countries](https://realhunt.co/research/country-facts)
 - [What changed in RealHunt's data: homes added day by day](https://realhunt.co/research/data-changelog)
 - [Homes taken off the site, month by month](https://realhunt.co/research/removed-homes)
 - [What €50,000, €100,000 and €200,000 buy, by country](https://realhunt.co/research/what-your-budget-buys)
@@ -200,7 +200,7 @@ Each article uses only RealHunt homes and figures, dated.
 Each file holds the country's listing page, its buying guide and costs, and every home: https://realhunt.co/llms/<country>.txt
 
 - [United States](https://realhunt.co/llms/united-states.txt): 884 homes
-- [Denmark](https://realhunt.co/llms/denmark.txt): 491 homes
+- [Denmark](https://realhunt.co/llms/denmark.txt): 494 homes
 - [France](https://realhunt.co/llms/france.txt): 412 homes
 - [Sweden](https://realhunt.co/llms/sweden.txt): 211 homes
 - [Spain](https://realhunt.co/llms/spain.txt): 200 homes
@@ -235,6 +235,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Argentina](https://realhunt.co/llms/argentina.txt): 7 homes
 - [Chile](https://realhunt.co/llms/chile.txt): 7 homes
 - [Dominican Republic](https://realhunt.co/llms/dominican-republic.txt): 6 homes
+- [Norway](https://realhunt.co/llms/norway.txt): 6 homes
 - [Cyprus](https://realhunt.co/llms/cyprus.txt): 5 homes
 - [Belgium](https://realhunt.co/llms/belgium.txt): 4 homes
 - [Ireland](https://realhunt.co/llms/ireland.txt): 4 homes
@@ -243,10 +244,10 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Nicaragua](https://realhunt.co/llms/nicaragua.txt): 3 homes
 - [Paraguay](https://realhunt.co/llms/paraguay.txt): 3 homes
 
-## Countries (figures of 2026-12-22)
+## Countries (figures of 2026-12-23)
 
 - [United States](https://realhunt.co/homes/united-states): 884 homes from €30,090, median €172,833 (€881/m²); buying costs about 2 to 5% on top of the price. Text: https://realhunt.co/homes/united-states.md. Data: https://realhunt.co/data/countries/united-states.json, https://realhunt.co/data/countries/united-states.md
-- [Denmark](https://realhunt.co/homes/denmark): 491 homes from €17,158, median €86,400 (€506/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
+- [Denmark](https://realhunt.co/homes/denmark): 494 homes from €17,158, median €86,400 (€507/m²); buying costs about 1.5 to 3% on top of the price. Text: https://realhunt.co/homes/denmark.md. Data: https://realhunt.co/data/countries/denmark.json, https://realhunt.co/data/countries/denmark.md
 - [France](https://realhunt.co/homes/france): 412 homes from €28,000, median €115,000 (€962/m²); buying costs about 7 to 8.5% on top of the price. Text: https://realhunt.co/homes/france.md. Data: https://realhunt.co/data/countries/france.json, https://realhunt.co/data/countries/france.md
 - [Sweden](https://realhunt.co/homes/sweden): 211 homes from €17,283, median €71,610 (€611/m²); buying costs about 1.5 to 3.5% on top of the price. Text: https://realhunt.co/homes/sweden.md. Data: https://realhunt.co/data/countries/sweden.json, https://realhunt.co/data/countries/sweden.md
 - [Spain](https://realhunt.co/homes/spain): 200 homes from €39,000, median €125,000 (€1,097/m²); buying costs about 7.5 to 14% on top of the price. Text: https://realhunt.co/homes/spain.md. Data: https://realhunt.co/data/countries/spain.json, https://realhunt.co/data/countries/spain.md
@@ -281,6 +282,7 @@ Each file holds the country's listing page, its buying guide and costs, and ever
 - [Argentina](https://realhunt.co/homes/argentina): 7 homes from €71,063, median €106,798 (€760/m²) (small sample). Text: https://realhunt.co/homes/argentina.md. Data: https://realhunt.co/data/countries/argentina.json, https://realhunt.co/data/countries/argentina.md
 - [Chile](https://realhunt.co/homes/chile): 7 homes from €63,980, median €94,292 (€615/m²) (small sample). Text: https://realhunt.co/homes/chile.md. Data: https://realhunt.co/data/countries/chile.json, https://realhunt.co/data/countries/chile.md
 - [Dominican Republic](https://realhunt.co/homes/dominican-republic): 6 homes from €150,000, median €223,600 (€2,130/m²); buying costs about 4.25 to 7% on top of the price (small sample). Text: https://realhunt.co/homes/dominican-republic.md. Data: https://realhunt.co/data/countries/dominican-republic.json, https://realhunt.co/data/countries/dominican-republic.md
+- [Norway](https://realhunt.co/homes/norway): 6 homes from €65,431, median €98,973 (€647/m²); buying costs about 2.5 to 3% on top of the price (small sample). Text: https://realhunt.co/homes/norway.md. Data: https://realhunt.co/data/countries/norway.json, https://realhunt.co/data/countries/norway.md
 - [Cyprus](https://realhunt.co/homes/cyprus): 5 homes from €130,000, median €187,000 (€2,527/m²); buying costs about 2.5 to 3.5% on top of the price (small sample). Text: https://realhunt.co/homes/cyprus.md. Data: https://realhunt.co/data/countries/cyprus.json, https://realhunt.co/data/countries/cyprus.md
 - [Belgium](https://realhunt.co/homes/belgium): 4 homes from €99,000, median €249,000 (€1,131/m²) (small sample). Text: https://realhunt.co/homes/belgium.md. Data: https://realhunt.co/data/countries/belgium.json, https://realhunt.co/data/countries/belgium.md
 - [Ireland](https://realhunt.co/homes/ireland): 4 homes from €170,000, median €230,000 (€2,255/m²); buying costs about 2.5 to 3.5% on top of the price (small sample). Text: https://realhunt.co/homes/ireland.md. Data: https://realhunt.co/data/countries/ireland.json, https://realhunt.co/data/countries/ireland.md

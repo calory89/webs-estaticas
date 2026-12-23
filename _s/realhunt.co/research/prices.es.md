@@ -2,9 +2,9 @@
 
 Entre los 30 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Sudáfrica (262 €/m²), Bolivia (314 €/m²) y Tailandia (334 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Bulgaria (48.500 €) y Finlandia (49.000 €).
 
-Medianas de 3.248 anuncios en 45 países, revisados uno a uno por una persona, a 22 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 3.256 anuncios en 46 países, revisados uno a uno por una persona, a 23 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
-Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
+Actualizado el 23 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
 ## La tabla
 
@@ -25,12 +25,13 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Finlandia | 22 | 49.000 € | 495 € | 22 | 116 m² | 25.000 € | 134.000 € | 9 | 89 |
 | Panamá | 34 | 98.094 € | 504 € | 31 | 210 m² | 59.464 € | 155.322 € | 19 | 85 |
 | Túnez | 14 | 102.734 € | 505 € | 13 | 240 m² | 25.159 € | 205.486 € | 5 | 90 |
-| Dinamarca | 491 | 86.400 € | 506 € | 489 | 155 m² | 17.158 € | 2.742.952 € | 134 | 89 |
+| Dinamarca | 494 | 86.400 € | 507 € | 492 | 155 m² | 17.158 € | 2.742.952 € | 134 | 89 |
 | Serbia (muestra pequeña) | 8 | 86.000 € | 527 € | 8 | 193 m² | 50.000 € | 189.000 € | 7 | 90 |
 | Ecuador | 18 | 68.380 € | 542 € | 18 | 140 m² | 41.052 € | 132.023 € | 6 | 85 |
 | Uruguay | 17 | 107.436 € | 547 € | 17 | 173 m² | 23.489 € | 186.300 € | 7 | 87 |
 | Suecia | 211 | 71.610 € | 611 € | 193 | 115 m² | 17.283 € | 178.900 € | 31 | 84 |
 | Chile (muestra pequeña) | 7 | 94.292 € | 615 € | 7 | 160 m² | 63.980 € | 210.220 € | 6 | 86 |
+| Noruega (muestra pequeña) | 6 | 98.973 € | 647 € | 5 | 162 m² | 65.431 € | 121.595 € | 5 | 88 |
 | Argentina (muestra pequeña) | 7 | 106.798 € | 760 € | 7 | 120 m² | 71.063 € | 186.896 € | 4 | 84 |
 | Polonia | 75 | 71.971 € | 776 € | 75 | 110 m² | 26.722 € | 226.337 € | 51 | 86 |
 | Eslovenia | 15 | 105.000 € | 787 € | 15 | 143 m² | 29.000 € | 229.000 € | 15 | 87 |
@@ -58,7 +59,7 @@ Actualizado el 22 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.248 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.256 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 - Los países con menos de 10 casas aparecen marcados como muestra pequeña; con menos de 3 no se publican.

@@ -1,6 +1,6 @@
 ﻿month,country,homes_added,cheapest_eur,median_price_eur,best_home_url,best_home_score
 2026-12,United States,818,30090,172739,https://realhunt.co/deal/us-johnstown-house-63k-pfez,94
-2026-12,Denmark,264,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
+2026-12,Denmark,267,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
 2026-12,Sweden,174,17283,71610,https://realhunt.co/deal/se-hassela-house-37k-5261,95
 2026-12,France,105,28000,81700,https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6,91
 2026-12,Greece,72,38000,105000,https://realhunt.co/deal/gr-spartilas-house-69k-zfaa,93
@@ -30,6 +30,7 @@
 2026-12,Argentina,6,71063,130792,https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu,85
 2026-12,Chile,6,63980,94292,https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61,92
 2026-12,Colombia,6,37421,72291,https://realhunt.co/deal/co-narino-house-52k-6599,95
+2026-12,Norway,5,93317,98973,https://realhunt.co/deal/no-hoyanger-villa-99k-sh3,89
 2026-12,Belgium,3,99000,199000,https://realhunt.co/deal/be-herstal-house-99k-wi6v,91
 2026-12,Croatia,3,25000,110000,https://realhunt.co/deal/hr-cestica-house-25k-1m47,90
 2026-12,Germany,3,87000,89000,https://realhunt.co/deal/de-ruhla-house-89k-wi1a,81

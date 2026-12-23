@@ -1,8 +1,8 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 22 de diciembre de 2026, RealHunt publica 61 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 61 casas es de 53.008 € (262 € por m², calculado con las 60 casas de superficie conocida); la más barata cuesta 21.997 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
+A 23 de diciembre de 2026, RealHunt publica 61 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 61 casas es de 53.008 € (262 € por m², calculado con las 60 casas de superficie conocida); la más barata cuesta 21.997 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 22 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros, también los no residentes, pueden comprar y tener viviendas en plena propiedad en Sudáfrica en las mismas condiciones que los ciudadanos. Tener una casa no da derecho a vivir allí, y un no residente suele conseguir como mucho el 50% del precio en préstamo de un banco sudafricano, así que al menos la mitad tiene que venir de dinero traído del extranjero. |
 | Impuesto anual sobre la vivienda | Impuesto municipal sobre la propiedad (property rates), que cada municipio fija cada año como un tipo sobre la valoración municipal de la casa. Por ley, los primeros R15.000 del valor de mercado de una vivienda no tributan, y muchos municipios eximen más. |
-| Fecha de estas cifras | 22 de diciembre de 2026 |
+| Fecha de estas cifras | 23 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

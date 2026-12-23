@@ -1,28 +1,28 @@
-Title: Houses for sale in Thailand (55, from €15,065) · RealHunt
+Title: Houses for sale in Thailand (54, from €15,065) · RealHunt
 URL: https://realhunt.co/homes/thailand
-Updated: 2026-12-22
+Updated: 2026-12-23
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Thailand
 
 List last changed 22 December 2026. Jump to the homes
 
-55 homes from €15,065 median €49,120
+54 homes from €15,065 median €49,120
 
 ### Three picks from this list
 
-- [Best score€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 24 days on RealHunt](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [CheapestNew€15,065Two-storey three-bedroom house in the Eua Arthorn Laplae estate, UttaraditLaplae, Uttaradit100 m² · 3 bed · €151/m² · 2 days on RealHunt](https://realhunt.co/deal/th-laplae-house-15k-pnrp)
-- [Most space for the money€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 16 days on RealHunt](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
+- [Best score€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 25 days on RealHunt](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [CheapestNew€15,065Two-storey three-bedroom house in the Eua Arthorn Laplae estate, UttaraditLaplae, Uttaradit100 m² · 3 bed · €151/m² · 3 days on RealHunt](https://realhunt.co/deal/th-laplae-house-15k-pnrp)
+- [Most space for the money€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 17 days on RealHunt](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
 
-RealHunt lists 55 houses for sale in Thailand today, priced from €15,065 to €139,500. The cheapest costs €15,065: [Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit](https://realhunt.co/deal/th-laplae-house-15k-pnrp), in Laplae (100 m², 3 bedrooms). The median price is €49,120 (€334/m²), against €106,500 (€790/m²) for the 3248 homes on RealHunt in 45 countries.
+RealHunt lists 54 houses for sale in Thailand today, priced from €15,065 to €99,862. The cheapest costs €15,065: [Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit](https://realhunt.co/deal/th-laplae-house-15k-pnrp), in Laplae (100 m², 3 bedrooms). The median price is €49,120 (€334/m²), against €106,500 (€789/m²) for the 3256 homes on RealHunt in 46 countries.
 Can you buy here? Read this first
 Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right.
 
 [Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Thailand
 
 Homes
-55
+54
 
 From
 [€15,065](https://realhunt.co/deal/th-laplae-house-15k-pnrp)
@@ -45,48 +45,48 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 22 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 23 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
-### The 30 best of 55, by score
+### The 30 best of 54, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Thailand)
 
-- [Score 94€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 24 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
-- [Score 94€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 16 days on RealHuntA single-storey detached house with 300 m² of usable area in Khua Mung, Saraphi, Chiang Mai, on a plot of about 437 m², with 2 bedrooms and a…](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
-- [Score 92€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 24 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
-- [Score 89New€70,678Empty three-bedroom house of 200 m² near the Pink Line in Baleeya village, BangkokBangkok, Khlong Sam Wa200 m² · 3 bed · €353/m² · 2 days on RealHuntA two-storey house of 200 m² on a 28 square wah plot (about 112 m²) in the Baleeya Surao Khlong 1 estate in Khlong Sam Wa, Bangkok.](https://realhunt.co/deal/th-bangkok-house-71k-thym)
-- [Score 88New€21,696Single-storey detached house on a 373 m² plot in the Thanida 2 estate, LaplaeLaplae, Uttaradit150 m² · 2 bed · €145/m² · 2 days on RealHuntA single-storey detached house in the Thanida 2 estate, Soi 19, Chai Chumphon, Laplae district (Uttaradit, northern Thailand), on a plot of 93.3…](https://realhunt.co/deal/th-laplae-house-22k-6dr3)
-- [Score 88New€47,755Newly renovated three-bedroom townhouse ready to move intoSan Kamphaeng, Chiang Mai120 m² · 3 bed · €398/m² · 2 days on RealHuntA two-storey townhouse of 120 m² on an 18 square wah plot (about 72 m²) on the Old San Kamphaeng Road near the Bo Sang junction, east of Chiang Mai.](https://realhunt.co/deal/th-san-kamphaeng-townhouse-48k-sfww)
-- [Score 87New€56,611Recently renovated three-storey townhome with four bedrooms in Sinsap Nakorn Garden, Bang KhaeNong Khaem, Bangkok200 m² · 4 bed · €283/m² · 2 days on RealHuntA three-storey townhome of 200 m² on a 19.8 square wah plot (79 m²) in Sinsap Nakorn Garden village, Nong Khaem (west Bangkok), recently renovated…](https://realhunt.co/deal/th-bangkok-townhouse-57k-apt1)
-- [Score 87New€44,287Single-storey detached house of 180 m² on a 200 m² plot in Thanamankong village, RangsitKhlong Luang, Pathum Thani180 m² · 3 bed · €246/m² · 2 days on RealHuntA single-storey detached house with about 180 m² of usable space on a 50 square wah plot (200 m²) in Thanamankong village, Soi Rangsit-Nakhon…](https://realhunt.co/deal/th-khlong-luang-house-44k-co3d)
-- [Score 87New€28,720Freshly renovated 2-bedroom townhouseLam Luk Ka, Pathum Thani100 m² · 2 bed · €287/m² · 8 days on RealHuntA 100 m² two-storey townhouse with 2 bedrooms in the Master Home project along Khlong 7, Lam Luk Ka, Pathum Thani.](https://realhunt.co/deal/th-lam-luk-ka-townhouse-29k-1hfe)
-- [Score 86New€68,712Fully furnished four-bedroom townhouse of 220 m² in an estate with a pool and gym, Si RachaSi Racha, Chon Buri220 m² · 4 bed · €312/m² · 2 days on RealHuntA fully furnished townhouse of 220 m² in Si Racha (Chon Buri, on the Gulf coast between Bangkok and Pattaya), with four bedrooms, two bathrooms…](https://realhunt.co/deal/th-si-racha-townhouse-69k-8va5)
-- [Score 86New€54,078Fully renovated corner townhome of 196 m² with an added kitchenPruksa Ville 79, Pathum Thani196 m² · 3 bed · €276/m² · 2 days on RealHuntA two-storey corner townhome of 196 m² on a 31 square wah plot (124 m²) in Pruksa Ville 79 Phaholyothin-Rangsit (Pathum Thani, north of Bangkok)…](https://realhunt.co/deal/th-pathum-thani-townhouse-54k-ux7e)
-- [Score 86New€64,418Corner townhouse with side parking and a back yard in Yu Charoen village, Phahonyothin 50Phahonyothin 50, Bangkok232 m² · 2 bed · €278/m² · 2 days on RealHuntA corner townhouse on a 29 square wah plot (116 m²) in Yu Charoen village, Phahonyothin 50 (north Bangkok), with about 232 m² of living space…](https://realhunt.co/deal/th-bangkok-townhouse-64k-zwa2)
-- [Score 85New€15,065Two-storey three-bedroom house in the Eua Arthorn Laplae estate, UttaraditLaplae, Uttaradit100 m² · 3 bed · €151/m² · 2 days on RealHuntA two-storey detached house on a 28 square wah plot in the Eua Arthorn Laplae estate on the Laplae-Na Thale road, Chai Chumphon (Uttaradit…](https://realhunt.co/deal/th-laplae-house-15k-pnrp)
-- [Score 85New€34,604Newly renovated three-bedroom townhouse on Bang Kruai-Sai Noi Road in Nanthicha 3, Bang Bua ThongBang Bua Thong, Nonthaburi115 m² · 3 bed · €301/m² · 2 days on RealHuntA newly renovated townhouse ready to move into, with 115 m² of living space on a 16 square wah plot, in Nanthicha 3 on the main Bang Kruai-Sai Noi…](https://realhunt.co/deal/th-bang-bua-thong-townhouse-35k-xgvr)
-- [Score 85New€33,531Three-storey townhouse in a quiet street near Central Nakhon SawanNakhon Sawan155 m² · 3 bed · €216/m² · 2 days on RealHuntA three-storey townhouse on a 12.9 square wah plot (52 m²) near Central Nakhon Sawan (central Thailand), with about 155 m² of living space…](https://realhunt.co/deal/th-nakhon-sawan-townhouse-34k-1xv3)
-- [Score 85New€58,964Two-storey detached house with a big front lawn on a 202 m² plot in Baan Pruksa Village 2, RangsitThanyaburi, Pathum Thani200 m² · 3 bed · €295/m² · 2 days on RealHuntA two-storey detached house on a 50.5 square wah plot (202 m²) in Pruksa Village 2, Rangsit Khlong 7 (Thanyaburi, Pathum Thani), with about 200 m²…](https://realhunt.co/deal/th-thanyaburi-house-59k-p82x)
-- [Score 85New€25,098Single-storey townhouse with a covered carport in Baan Klom Phirun, PhraeksaSamut Prakan100 m² · 1 bed · €251/m² · 2 days on RealHuntA single-storey townhouse on a 16 square wah plot in Baan Klom Phirun on Phraeksa Road (Samut Prakan, south-east of Bangkok), facing east, with…](https://realhunt.co/deal/th-samut-prakan-townhouse-25k-lwn3)
-- [Score 85New€20,543Extended two-storey townhouse at the start of the soi in Charoen Suk, Plaeng YaoPlaeng Yao, Chachoengsao100 m² · 2 bed · €205/m² · 2 days on RealHuntA two-storey townhouse on an 18 square wah plot in the Charoen Suk estate, Wang Yen, Plaeng Yao (Chachoengsao), in the first soi of the estate…](https://realhunt.co/deal/th-plaeng-yao-townhouse-21k-gwoq)
-- [Score 85New€43,118Two-storey townhouse in Kittinakorn Town off Theparak Road, Samut PrakanSamut Prakan150 m² · 2 bed · €287/m² · 2 days on RealHuntA two-storey townhouse on a 16.1 square wah plot in Kittinakorn Town, Soi Mangkon off Theparak Road, Phraeksa (Samut Prakan, just south-east of…](https://realhunt.co/deal/th-samut-prakan-townhouse-43k-1lez)
-- [Score 85New€43,216Two-storey house with parking for two in Pimonrat 2, Bang Bua ThongBang Bua Thong, Nonthaburi140 m² · 2 bed · €309/m² · 2 days on RealHuntA two-storey house of 140 m² on a 35 square wah plot in the Pimonrat 2 estate, Ban Kluay-Sai Noi, Bang Bua Thong (Nonthaburi, north-west of…](https://realhunt.co/deal/th-bang-bua-thong-house-43k-ewcq)
-- [Score 85New€48,645Two-storey townhouse with a mountain-view balcony near Mabprachan Reservoir, PattayaPong, Bang Lamung (Pattaya)155 m² · 2 bed · €314/m² · 2 days on RealHuntA two-storey townhouse of about 155 m² on a 22.5 square wah plot (90 m²) on Mabprachan-Na Mueang 3 Road in Pong, Bang Lamung, 1 km from the…](https://realhunt.co/deal/th-pattaya-townhouse-49k-jk7t)
-- [Score 85New€40,648Newly built single-storey detached house with new wiring and plumbing in Nong Chok, BangkokBangkok, Nong Chok100 m² · 2 bed · €406/m² · 2 days on RealHuntA newly built single-storey detached house on a 22.8 square wah plot (about 91 m²) in the Chalong Krung estate off Sangkhaprachanusorn Road, Lam…](https://realhunt.co/deal/th-bangkok-house-41k-clvu)
-- [Score 84New€68,220Roomy family house with four bedrooms near the Rojana industrial estateBang Pa-in, Ayutthaya260 m² · 4 bed · €262/m² · 2 days on RealHuntA roomy family house of about 260 m² on a 45.3 square wah plot in the Narongchai 3 estate, Sam Ruean, Bang Pa-in (Ayutthaya).](https://realhunt.co/deal/th-bang-pa-in-house-68k-lu03)
-- [Score 84New€99,862Three-storey townhome of 360 m² with parking for two off Soi Tiwanon 43, NonthaburiTiwanon, Nonthaburi360 m² · 4 bed · €277/m² · 2 days on RealHuntA three-storey townhome with 360 m² of usable space on a 29 square wah plot (116 m²) off Soi Tiwanon 43 (Mueang Nonthaburi, north of Bangkok)…](https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u)
-- [Score 84New€59,303Three-storey townhouse of 200 m² off Ramkhamhaeng 124 near the future Orange LineRamkhamhaeng 124, Bangkok200 m² · 4 bed · €297/m² · 2 days on RealHuntA three-storey townhouse of 200 m² on a 17 square wah plot (68 m²) in Kedsri 2, Ramkhamhaeng 124 (Saphan Sung, east Bangkok), 150 m from…](https://realhunt.co/deal/th-bangkok-townhouse-59k-4wco)
-- [Score 84New€42,651Newly renovated two-storey townhome in Manawadee Green Park, Bang Bua ThongBang Bua Thong, Nonthaburi120 m² · 2 bed · €355/m² · 2 days on RealHuntA newly renovated two-storey townhome of 120 m² on a 16 square wah plot (64 m²) in Manawadee Green Park on Ban Kluay-Sai Noi Road (Bang Bua Thong…](https://realhunt.co/deal/th-bang-bua-thong-townhouse-43k-8g0w)
-- [Score 84New€64,699Three-storey townhouse of 220 m² off Sukhumvit 115 near BTS Pu Chao, Samut PrakanThepharak, Samut Prakan220 m² · 3 bed · €294/m² · 2 days on RealHuntA three-storey townhouse of 220 m² on a 16 square wah plot (64 m²) in Ban Chu Charoen, off Sukhumvit 115 in Thepharak (Samut Prakan, south-east of…](https://realhunt.co/deal/th-samut-prakan-townhouse-65k-8d3b)
-- [Score 84New€30,017Well-kept townhouse with marble and parquet floors in Piyawararom 2, Bang Bua ThongBang Bua Thong, Nonthaburi90 m² · 2 bed · €334/m² · 2 days on RealHuntA two-storey townhouse of 90 m² on a 16 square wah plot in Piyawararom phase 2 on Bang Kruai-Sai Noi Road, Bang Bua Thong (Nonthaburi), in good…](https://realhunt.co/deal/th-bang-bua-thong-townhouse-30k-cflg)
-- [Score 84€139,500Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua HinKhao Takiab, Prachuap Khiri Khan85 m² · 2 bed · €1,641/m² · 32 days on RealHuntCommunity fee not statedAn 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab…](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k)
-- [Score 83New€50,950Newly renovated single-storey house in Baan Kritsada Nakhon 10, Bang Bua ThongBang Bua Thong, Nonthaburi140 m² · 3 bed · €364/m² · 2 days on RealHuntA newly renovated single-storey house of 140 m² on a 20 square wah plot (80 m²) in Baan Kritsada Nakhon 10 off Rattanathibet Road (Bang Bua Thong…](https://realhunt.co/deal/th-bang-bua-thong-house-51k-0bip)
+- [Score 94€65,664Move-in ready furnished 3-bedroom house with garden and parkingSaraphi, Chiang Mai140 m² · 3 bed · €469/m² · 25 days on RealHuntThis move-in ready single-storey house is furnished, so it can be lived in now.](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k)
+- [Score 94€24,089Single-storey house with 300 m² of living space in Saraphi, Chiang MaiKhua Mung, Saraphi300 m² · 2 bed · €80/m² · 17 days on RealHuntA single-storey detached house with 300 m² of usable area in Khua Mung, Saraphi, Chiang Mai, on a plot of about 437 m², with 2 bedrooms and a…](https://realhunt.co/deal/th-khua-mung-house-24k-pdfv)
+- [Score 92€60,392Furnished corner townhouse with pool and air conditioningMin Buri, Bangkok140 m² · 3 bed · €431/m² · 25 days on RealHuntThis is a 2-storey townhouse in a corner unit in Min Buri, Bangkok, with a usable area of 140 square metres.](https://realhunt.co/deal/th-min-buri-corner-townhouse-pool-furnished-60k)
+- [Score 89New€70,678Empty three-bedroom house of 200 m² near the Pink Line in Baleeya village, BangkokBangkok, Khlong Sam Wa200 m² · 3 bed · €353/m² · 3 days on RealHuntA two-storey house of 200 m² on a 28 square wah plot (about 112 m²) in the Baleeya Surao Khlong 1 estate in Khlong Sam Wa, Bangkok.](https://realhunt.co/deal/th-bangkok-house-71k-thym)
+- [Score 88New€21,696Single-storey detached house on a 373 m² plot in the Thanida 2 estate, LaplaeLaplae, Uttaradit150 m² · 2 bed · €145/m² · 3 days on RealHuntA single-storey detached house in the Thanida 2 estate, Soi 19, Chai Chumphon, Laplae district (Uttaradit, northern Thailand), on a plot of 93.3…](https://realhunt.co/deal/th-laplae-house-22k-6dr3)
+- [Score 88New€47,755Newly renovated three-bedroom townhouse ready to move intoSan Kamphaeng, Chiang Mai120 m² · 3 bed · €398/m² · 3 days on RealHuntA two-storey townhouse of 120 m² on an 18 square wah plot (about 72 m²) on the Old San Kamphaeng Road near the Bo Sang junction, east of Chiang Mai.](https://realhunt.co/deal/th-san-kamphaeng-townhouse-48k-sfww)
+- [Score 87New€56,611Recently renovated three-storey townhome with four bedrooms in Sinsap Nakorn Garden, Bang KhaeNong Khaem, Bangkok200 m² · 4 bed · €283/m² · 3 days on RealHuntA three-storey townhome of 200 m² on a 19.8 square wah plot (79 m²) in Sinsap Nakorn Garden village, Nong Khaem (west Bangkok), recently renovated…](https://realhunt.co/deal/th-bangkok-townhouse-57k-apt1)
+- [Score 87New€44,287Single-storey detached house of 180 m² on a 200 m² plot in Thanamankong village, RangsitKhlong Luang, Pathum Thani180 m² · 3 bed · €246/m² · 3 days on RealHuntA single-storey detached house with about 180 m² of usable space on a 50 square wah plot (200 m²) in Thanamankong village, Soi Rangsit-Nakhon…](https://realhunt.co/deal/th-khlong-luang-house-44k-co3d)
+- [Score 87New€28,720Freshly renovated 2-bedroom townhouseLam Luk Ka, Pathum Thani100 m² · 2 bed · €287/m² · 9 days on RealHuntA 100 m² two-storey townhouse with 2 bedrooms in the Master Home project along Khlong 7, Lam Luk Ka, Pathum Thani.](https://realhunt.co/deal/th-lam-luk-ka-townhouse-29k-1hfe)
+- [Score 86New€68,712Fully furnished four-bedroom townhouse of 220 m² in an estate with a pool and gym, Si RachaSi Racha, Chon Buri220 m² · 4 bed · €312/m² · 3 days on RealHuntA fully furnished townhouse of 220 m² in Si Racha (Chon Buri, on the Gulf coast between Bangkok and Pattaya), with four bedrooms, two bathrooms…](https://realhunt.co/deal/th-si-racha-townhouse-69k-8va5)
+- [Score 86New€54,078Fully renovated corner townhome of 196 m² with an added kitchenPruksa Ville 79, Pathum Thani196 m² · 3 bed · €276/m² · 3 days on RealHuntA two-storey corner townhome of 196 m² on a 31 square wah plot (124 m²) in Pruksa Ville 79 Phaholyothin-Rangsit (Pathum Thani, north of Bangkok)…](https://realhunt.co/deal/th-pathum-thani-townhouse-54k-ux7e)
+- [Score 86New€64,418Corner townhouse with side parking and a back yard in Yu Charoen village, Phahonyothin 50Phahonyothin 50, Bangkok232 m² · 2 bed · €278/m² · 3 days on RealHuntA corner townhouse on a 29 square wah plot (116 m²) in Yu Charoen village, Phahonyothin 50 (north Bangkok), with about 232 m² of living space…](https://realhunt.co/deal/th-bangkok-townhouse-64k-zwa2)
+- [Score 85New€15,065Two-storey three-bedroom house in the Eua Arthorn Laplae estate, UttaraditLaplae, Uttaradit100 m² · 3 bed · €151/m² · 3 days on RealHuntA two-storey detached house on a 28 square wah plot in the Eua Arthorn Laplae estate on the Laplae-Na Thale road, Chai Chumphon (Uttaradit…](https://realhunt.co/deal/th-laplae-house-15k-pnrp)
+- [Score 85New€34,604Newly renovated three-bedroom townhouse on Bang Kruai-Sai Noi Road in Nanthicha 3, Bang Bua ThongBang Bua Thong, Nonthaburi115 m² · 3 bed · €301/m² · 3 days on RealHuntA newly renovated townhouse ready to move into, with 115 m² of living space on a 16 square wah plot, in Nanthicha 3 on the main Bang Kruai-Sai Noi…](https://realhunt.co/deal/th-bang-bua-thong-townhouse-35k-xgvr)
+- [Score 85New€33,531Three-storey townhouse in a quiet street near Central Nakhon SawanNakhon Sawan155 m² · 3 bed · €216/m² · 3 days on RealHuntA three-storey townhouse on a 12.9 square wah plot (52 m²) near Central Nakhon Sawan (central Thailand), with about 155 m² of living space…](https://realhunt.co/deal/th-nakhon-sawan-townhouse-34k-1xv3)
+- [Score 85New€58,964Two-storey detached house with a big front lawn on a 202 m² plot in Baan Pruksa Village 2, RangsitThanyaburi, Pathum Thani200 m² · 3 bed · €295/m² · 3 days on RealHuntA two-storey detached house on a 50.5 square wah plot (202 m²) in Pruksa Village 2, Rangsit Khlong 7 (Thanyaburi, Pathum Thani), with about 200 m²…](https://realhunt.co/deal/th-thanyaburi-house-59k-p82x)
+- [Score 85New€25,098Single-storey townhouse with a covered carport in Baan Klom Phirun, PhraeksaSamut Prakan100 m² · 1 bed · €251/m² · 3 days on RealHuntA single-storey townhouse on a 16 square wah plot in Baan Klom Phirun on Phraeksa Road (Samut Prakan, south-east of Bangkok), facing east, with…](https://realhunt.co/deal/th-samut-prakan-townhouse-25k-lwn3)
+- [Score 85New€20,543Extended two-storey townhouse at the start of the soi in Charoen Suk, Plaeng YaoPlaeng Yao, Chachoengsao100 m² · 2 bed · €205/m² · 3 days on RealHuntA two-storey townhouse on an 18 square wah plot in the Charoen Suk estate, Wang Yen, Plaeng Yao (Chachoengsao), in the first soi of the estate…](https://realhunt.co/deal/th-plaeng-yao-townhouse-21k-gwoq)
+- [Score 85New€43,118Two-storey townhouse in Kittinakorn Town off Theparak Road, Samut PrakanSamut Prakan150 m² · 2 bed · €287/m² · 3 days on RealHuntA two-storey townhouse on a 16.1 square wah plot in Kittinakorn Town, Soi Mangkon off Theparak Road, Phraeksa (Samut Prakan, just south-east of…](https://realhunt.co/deal/th-samut-prakan-townhouse-43k-1lez)
+- [Score 85New€43,216Two-storey house with parking for two in Pimonrat 2, Bang Bua ThongBang Bua Thong, Nonthaburi140 m² · 2 bed · €309/m² · 3 days on RealHuntA two-storey house of 140 m² on a 35 square wah plot in the Pimonrat 2 estate, Ban Kluay-Sai Noi, Bang Bua Thong (Nonthaburi, north-west of…](https://realhunt.co/deal/th-bang-bua-thong-house-43k-ewcq)
+- [Score 85New€48,645Two-storey townhouse with a mountain-view balcony near Mabprachan Reservoir, PattayaPong, Bang Lamung (Pattaya)155 m² · 2 bed · €314/m² · 3 days on RealHuntA two-storey townhouse of about 155 m² on a 22.5 square wah plot (90 m²) on Mabprachan-Na Mueang 3 Road in Pong, Bang Lamung, 1 km from the…](https://realhunt.co/deal/th-pattaya-townhouse-49k-jk7t)
+- [Score 85New€40,648Newly built single-storey detached house with new wiring and plumbing in Nong Chok, BangkokBangkok, Nong Chok100 m² · 2 bed · €406/m² · 3 days on RealHuntA newly built single-storey detached house on a 22.8 square wah plot (about 91 m²) in the Chalong Krung estate off Sangkhaprachanusorn Road, Lam…](https://realhunt.co/deal/th-bangkok-house-41k-clvu)
+- [Score 84New€68,220Roomy family house with four bedrooms near the Rojana industrial estateBang Pa-in, Ayutthaya260 m² · 4 bed · €262/m² · 3 days on RealHuntA roomy family house of about 260 m² on a 45.3 square wah plot in the Narongchai 3 estate, Sam Ruean, Bang Pa-in (Ayutthaya).](https://realhunt.co/deal/th-bang-pa-in-house-68k-lu03)
+- [Score 84New€99,862Three-storey townhome of 360 m² with parking for two off Soi Tiwanon 43, NonthaburiTiwanon, Nonthaburi360 m² · 4 bed · €277/m² · 3 days on RealHuntA three-storey townhome with 360 m² of usable space on a 29 square wah plot (116 m²) off Soi Tiwanon 43 (Mueang Nonthaburi, north of Bangkok)…](https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u)
+- [Score 84New€59,303Three-storey townhouse of 200 m² off Ramkhamhaeng 124 near the future Orange LineRamkhamhaeng 124, Bangkok200 m² · 4 bed · €297/m² · 3 days on RealHuntA three-storey townhouse of 200 m² on a 17 square wah plot (68 m²) in Kedsri 2, Ramkhamhaeng 124 (Saphan Sung, east Bangkok), 150 m from…](https://realhunt.co/deal/th-bangkok-townhouse-59k-4wco)
+- [Score 84New€42,651Newly renovated two-storey townhome in Manawadee Green Park, Bang Bua ThongBang Bua Thong, Nonthaburi120 m² · 2 bed · €355/m² · 3 days on RealHuntA newly renovated two-storey townhome of 120 m² on a 16 square wah plot (64 m²) in Manawadee Green Park on Ban Kluay-Sai Noi Road (Bang Bua Thong…](https://realhunt.co/deal/th-bang-bua-thong-townhouse-43k-8g0w)
+- [Score 84New€64,699Three-storey townhouse of 220 m² off Sukhumvit 115 near BTS Pu Chao, Samut PrakanThepharak, Samut Prakan220 m² · 3 bed · €294/m² · 3 days on RealHuntA three-storey townhouse of 220 m² on a 16 square wah plot (64 m²) in Ban Chu Charoen, off Sukhumvit 115 in Thepharak (Samut Prakan, south-east of…](https://realhunt.co/deal/th-samut-prakan-townhouse-65k-8d3b)
+- [Score 84New€30,017Well-kept townhouse with marble and parquet floors in Piyawararom 2, Bang Bua ThongBang Bua Thong, Nonthaburi90 m² · 2 bed · €334/m² · 3 days on RealHuntA two-storey townhouse of 90 m² on a 16 square wah plot in Piyawararom phase 2 on Bang Kruai-Sai Noi Road, Bang Bua Thong (Nonthaburi), in good…](https://realhunt.co/deal/th-bang-bua-thong-townhouse-30k-cflg)
+- [Score 83New€50,950Newly renovated single-storey house in Baan Kritsada Nakhon 10, Bang Bua ThongBang Bua Thong, Nonthaburi140 m² · 3 bed · €364/m² · 3 days on RealHuntA newly renovated single-storey house of 140 m² on a 20 square wah plot (80 m²) in Baan Kritsada Nakhon 10 off Rattanathibet Road (Bang Bua Thong…](https://realhunt.co/deal/th-bang-bua-thong-house-51k-0bip)
+- [Score 83New€46,104Newly renovated two-storey townhome behind Big CNakhon Pathom109 m² · 2 bed · €423/m² · 3 days on RealHuntA newly renovated two-storey townhome on a 21.7 square wah plot in Soi Phai Toei 2, Huai Chorakhe, behind Big C in Nakhon Pathom, west of Bangkok.](https://realhunt.co/deal/th-nakhon-pathom-townhouse-46k-lalx)
 
-Showing the 30 best-scored of 55 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 54 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 55 homes, cheapest first
+### Compare the 54 homes, cheapest first
 
 Median price per m² of this list: €334/m².
 
@@ -145,23 +145,22 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Furnished 200 m² townhome with parking for three in Pruksa Ville Bangna-ABAC](https://realhunt.co/deal/th-samut-prakan-townhouse-73k-fyy0) | Bang Sao Thong, Samut Prakan | €73,385 | 200 m² | €367/m² | 2 | 81 | 20 Dec 2026
 [Two-storey corner house of 280 m² on a 276 m² plot with parking for six near the BTS, Samut Prakan](https://realhunt.co/deal/th-bang-phli-house-82k-g7zw) | Bang Phli, Samut Prakan | €81,508 | 280 m² | €291/m² | 4 | 83 | 20 Dec 2026
 [Three-storey townhome of 360 m² with parking for two off Soi Tiwanon 43, Nonthaburi](https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u) | Tiwanon, Nonthaburi | €99,862 | 360 m² | €277/m² | 4 | 84 | 20 Dec 2026
-[Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua Hin](https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k) | Khao Takiab, Prachuap Khiri Khan | €139,500 | 85 m² | €1,641/m² | 2 | 84 | 20 Nov 2026
 
-### The 55 homes in numbers
+### The 54 homes in numbers
 
 - Size: half of them have 140 m² or more. The largest has 360 m²: [Three-storey townhome of 360 m² with parking for two off Soi Tiwanon 43, Nonthaburi](https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u).
-- Bedrooms: 1 with 1 bedroom, 28 with 2, 19 with 3, 7 with 4 or more.
-- Type: 1 apartment and 44 houses.
-- Setting: 1 by the sea, 9 in villages, 45 in towns.
+- Bedrooms: 1 with 1 bedroom, 27 with 2, 19 with 3, 7 with 4 or more.
+- Type: 44 houses.
+- Setting: 9 in villages, 45 in towns.
 - Where: Nonthaburi (14), Samut Prakan (6), Pathum Thani (5), Bangkok (4), Chiang Mai (3), Chachoengsao (2).
 - Lowest median price: Pathum Thani, €44,287 across 5 homes. Highest: Samut Prakan, €64,699 across 6.
-- Extras named in the listings: 9 with a garden, 3 with a terrace, 45 with a garage, 4 with a pool.
+- Extras named in the listings: 9 with a garden, 2 with a terrace, 45 with a garage, 3 with a pool.
 - Scores: 79 to 94 out of 98. The best rated: [Move-in ready furnished 3-bedroom house with garden and parking in Saraphi, Chiang Mai](https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k).
 - Newest, added 22 December 2026: [Newly renovated two-storey townhouse ready to move into in Sai Noi, Nonthaburi](https://realhunt.co/deal/th-sai-noi-townhouse-38k-6apf). 54 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €15,065 to €43,216, 18 homes with a median of 108 m², most often 2 bedrooms; from €43,825 to €53,335, 19 homes with a median of 135 m², most often 2 bedrooms; from €54,078 to €139,500, 18 homes with a median of 200 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €15,065 to €43,216, 18 homes with a median of 108 m², most often 2 bedrooms; from €43,825 to €52,042, 18 homes with a median of 135 m², most often 2 bedrooms; from €53,335 to €99,862, 18 homes with a median of 200 m², most often 3 bedrooms.
 
 ### Median price by region in Thailand
 
@@ -189,7 +188,6 @@ Ayutthaya | 1 | €68,220
 Chon Buri | 1 | €68,712
 Khlong Sam Wa | 1 | €70,678
 Nakhon Pathom | 2 | €72,016
-Prachuap Khiri Khan | 1 | €139,500
 
 ### Buying costs and rules for foreigners in Thailand
 
@@ -211,15 +209,13 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 1 is in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 1 of 55 sits where our rough flood check reads medium or high. Each home page links the official flood map.
 - As a group these homes score lowest on price (53/100 on average) and highest on distance to an airport (93/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Thailand cost?
 
-Asking prices run from €15,065 to €139,500 across 55 homes. The median is €49,120, or €334/m².
+Asking prices run from €15,065 to €99,862 across 54 homes. The median is €49,120, or €334/m².
 
 #### What is the cheapest house for sale in Thailand?
 
@@ -245,11 +241,11 @@ By setting [Village houses 9](https://realhunt.co/homes/thailand/village-houses)
 
 By type [Houses 44](https://realhunt.co/homes/thailand/houses)
 
-By bedrooms [2 bedrooms 28](https://realhunt.co/homes/thailand/2-bedroom) [3 bedrooms 19](https://realhunt.co/homes/thailand/3-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/thailand/4-bedroom)
+By bedrooms [2 bedrooms 27](https://realhunt.co/homes/thailand/2-bedroom) [3 bedrooms 19](https://realhunt.co/homes/thailand/3-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/thailand/4-bedroom)
 
 By region [Nonthaburi 14](https://realhunt.co/homes/thailand/nonthaburi) [Samut Prakan 6](https://realhunt.co/homes/thailand/samut-prakan) [Pathum Thani 5](https://realhunt.co/homes/thailand/pathum-thani) [Bangkok 4](https://realhunt.co/homes/thailand/bangkok) [Chiang Mai 3](https://realhunt.co/homes/thailand/chiang-mai)
 
-By feature [With a garden 9](https://realhunt.co/cheap-houses/with-garden-in-thailand) [With a terrace 3](https://realhunt.co/cheap-houses/with-a-terrace-in-thailand) [Move-in ready 16](https://realhunt.co/cheap-houses/turnkey-in-thailand) [With a garage 45](https://realhunt.co/cheap-houses/with-garage-in-thailand) [Near an airport 38](https://realhunt.co/cheap-houses/near-an-airport-in-thailand) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-thailand) [Single-storey 11](https://realhunt.co/cheap-houses/single-storey-in-thailand) [Over 120 m² 34](https://realhunt.co/cheap-houses/over-120-sqm-in-thailand)
+By feature [With a garden 9](https://realhunt.co/cheap-houses/with-garden-in-thailand) [Move-in ready 16](https://realhunt.co/cheap-houses/turnkey-in-thailand) [With a garage 45](https://realhunt.co/cheap-houses/with-garage-in-thailand) [Near an airport 37](https://realhunt.co/cheap-houses/near-an-airport-in-thailand) [Score 90+ 3](https://realhunt.co/cheap-houses/score-90-plus-in-thailand) [Single-storey 11](https://realhunt.co/cheap-houses/single-storey-in-thailand) [Over 120 m² 34](https://realhunt.co/cheap-houses/over-120-sqm-in-thailand)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-thailand) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-thailand) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-thailand)
 
@@ -257,15 +253,15 @@ By feature and budget [Houses under €50,000 24](https://realhunt.co/cheap-hous
 
 In pounds and dollars [Under $50,000 23](https://realhunt.co/cheap-houses/under-50000-dollars-in-thailand)
 
-By country [United States 866](https://realhunt.co/homes/united-states) [Denmark 491](https://realhunt.co/homes/denmark) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 123](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 76](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 49](https://realhunt.co/homes/japan) [Portugal 47](https://realhunt.co/homes/portugal) [Panama 34](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Finland 13](https://realhunt.co/homes/finland) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 866](https://realhunt.co/homes/united-states) [Denmark 494](https://realhunt.co/homes/denmark) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 122](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 76](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 34](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Finland 13](https://realhunt.co/homes/finland) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Norway 6](https://realhunt.co/homes/norway) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 52 of these 55 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 53 of these 54 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (54), th.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (54). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Thailand](https://realhunt.co/alerts?country=Thailand)[Filter and sort these homes](https://realhunt.co/?country=Thailand#filters)[See these homes on the map](https://realhunt.co/map?country=Thailand)
 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Thailand](https://realhunt.co/sitemap/thailand)
 
 ---
-Source: https://realhunt.co/homes/thailand (RealHunt, 2026-12-22). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/thailand (RealHunt, 2026-12-23). Licence CC BY 4.0: quote it with a link to the page.

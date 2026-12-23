@@ -1,6 +1,6 @@
 Título: Casas en venta en Chipre (3, desde 130.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/cyprus
-Actualizado: 2026-12-22
+Actualizado: 2026-12-23
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Chipre
@@ -9,7 +9,7 @@ Lista cambiada por última vez el 28 de noviembre de 2026. Ir a las viviendas
 
 3 viviendas desde 130.000 € mediana 187.000 €
 
-RealHunt tiene hoy 3 casas en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 187.000 € (2.527 €/m²), frente a 106.500 € (790 €/m²) de las 3248 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 3 casas en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 187.000 € (2.527 €/m²), frente a 106.500 € (789 €/m²) de las 3256 viviendas de RealHunt en 46 países.
 ¿Puedes comprar aquí? Lee esto primero
 Los ciudadanos de la UE compran sin restricciones. Los compradores no ciudadanos de la UE necesitan permiso del Consejo de Ministros, solicitado a través del Oficial de Distrito, y normalmente están limitados a una vivienda o una parcela de hasta 4.014 m².
 
@@ -39,15 +39,15 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 22 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 23 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
 
-- [Nota 90130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 24 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 71 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
-- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 32 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Nota 90130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 25 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 72 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
+- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 33 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -126,9 +126,9 @@ Alrededor de un 2,5 a 3,5 % además del precio: Tasas de transmisión del Regis
 
 ### Más búsquedas en Chipre
 
-Países vecinos [Grecia 123](https://realhunt.co/es/homes/greece)
+Países vecinos [Grecia 122](https://realhunt.co/es/homes/greece)
 
-Por país [Estados Unidos 866](https://realhunt.co/es/homes/united-states) [Dinamarca 491](https://realhunt.co/es/homes/denmark) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 123](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Canadá 76](https://realhunt.co/es/homes/canada) [Polonia 75](https://realhunt.co/es/homes/poland) [Tailandia 55](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 49](https://realhunt.co/es/homes/japan) [Portugal 47](https://realhunt.co/es/homes/portugal) [Panamá 34](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Estados Unidos 866](https://realhunt.co/es/homes/united-states) [Dinamarca 494](https://realhunt.co/es/homes/denmark) [Francia 362](https://realhunt.co/es/homes/france) [Suecia 211](https://realhunt.co/es/homes/sweden) [España 185](https://realhunt.co/es/homes/spain) [Grecia 122](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Canadá 76](https://realhunt.co/es/homes/canada) [Polonia 75](https://realhunt.co/es/homes/poland) [Tailandia 54](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 51](https://realhunt.co/es/homes/japan) [Portugal 46](https://realhunt.co/es/homes/portugal) [Panamá 34](https://realhunt.co/es/homes/panama) [Brasil 28](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Alemania 20](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Finlandia 13](https://realhunt.co/es/homes/finland) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Noruega 6](https://realhunt.co/es/homes/norway) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 3 de estas 3 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -139,4 +139,4 @@ Estos anuncios proceden de cy.green-acres.com (1), green-acres.fr (1), rightmove
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chipre](https://realhunt.co/es/sitemap/cyprus)
 
 ---
-Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-22). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-23). Licencia CC BY 4.0: se puede citar con un enlace a la página.

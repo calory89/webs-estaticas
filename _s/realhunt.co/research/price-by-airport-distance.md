@@ -1,18 +1,18 @@
 # How the price of a cheap home changes with the distance to the airport (2026)
 
-Homes on RealHunt less than 30 km from an airport have a median asking price of €850/m² (1,134 homes); between 30 and 60 km it is €760/m² (1,182 homes), 11% less, and between 60 and 100 km €765/m² (720 homes). The median price of a whole home goes from €124,677 to €99,950 and €100,000.
+Homes on RealHunt less than 30 km from an airport have a median asking price of €849/m² (1,137 homes); between 30 and 60 km it is €760/m² (1,182 homes), 10% less, and between 60 and 100 km €757/m² (725 homes). The median price of a whole home goes from €124,597 to €99,950 and €99,900.
 
-3,229 homes with a known distance, 22 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
+3,237 homes with a known distance, 23 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
 
-Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.csv
+Updated 23 December 2026. Source: RealHunt, https://realhunt.co/research/price-by-airport-distance (CC BY 4.0). CSV: https://realhunt.co/research/price-by-airport-distance.csv
 
 ## The table
 
 | Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score |
 | --- | --- | --- | --- | --- | --- |
-| under 30 km | 1157 | €124,677 | €850 | 1134 | 85 |
+| under 30 km | 1160 | €124,597 | €849 | 1137 | 85 |
 | 30 to 60 km | 1206 | €99,950 | €760 | 1182 | 85 |
-| 60 to 100 km | 732 | €100,000 | €765 | 720 | 84 |
+| 60 to 100 km | 737 | €99,900 | €757 | 725 | 84 |
 | 100 km or more | 134 | €85,423 | €680 | 131 | 83 |
 
 | Country | Median distance to the airport | Under 60 km | Homes |
@@ -34,7 +34,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 | Slovenia | 30 km | 100% | 15 |
 | Greece | 33 km | 90% | 138 |
 | Japan | 34 km | 90% | 51 |
-| Denmark | 35 km | 85% | 488 |
+| Denmark | 35 km | 85% | 491 |
 | Cyprus | 36 km | 100% | 5 |
 | Uruguay | 37 km | 65% | 17 |
 | South Africa | 39 km | 58% | 59 |
@@ -51,6 +51,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 | Latvia | 67 km | 33% | 9 |
 | Serbia | 68 km | 50% | 8 |
 | Chile | 69 km | 29% | 7 |
+| Norway | 70 km | 17% | 6 |
 | Finland | 71 km | 50% | 22 |
 | Switzerland | 71 km | 30% | 10 |
 | Bulgaria | 81 km | 25% | 24 |
@@ -60,7 +61,7 @@ Updated 22 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 - This is a description of the homes listed, not proof that distance causes the price: country, region, size and condition change at the same time.
 - Distance is measured in a straight line, in kilometres, to the nearest airport with passenger flights; driving time is longer and depends on the roads. Bands include their lower bound.
 - Price per m² uses only homes that state their size and is shown from 5 homes. Bands or countries with fewer than 10 homes are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,248 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,256 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
