@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €200
 - **Saving:** 49 %
-- **Checked:** 2026-12-22
+- **Checked:** 2026-12-23
 
 ## FAQ
 
 ### How much is the flight from Gran Canaria to Hamburg?
 
-€103 return with Eurowings, leaving 24 Dec 2026 and coming back 1 Jan 2027. Price last checked on 22 Dec 2026.
+€103 return with Eurowings, leaving 24 Dec 2026 and coming back 1 Jan 2027. Price last checked on 23 Dec 2026.
 
 ### How much do I save?
 

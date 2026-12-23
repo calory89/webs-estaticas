@@ -222,10 +222,6 @@ Yes. The JETT bus runs daily from Amman to Wadi Musa for about 10-11 JOD and tak
 
 April, October and November are best, with mild days and good light. March and late September are also good and slightly cheaper.
 
-### How much is a cheap flight to Jordan and Petra?
-
-Today the cheapest deal we have to Jordan and Petra is €191 return from Barcelona. Fares change by the hour: check the live price on the deal page.
-
 ### What to see in Jordan and Petra in two days?
 
 With two days, follow days 1 and 2 of this itinerary. Day 1: Amman. Morning: Arrive and drop your bags in downtown or Jabal Amman. Day 2: Jerash, then down to the Dead Sea. Morning: Leave early for Jerash and spend three hours there.

@@ -148,10 +148,6 @@ Pompeii is larger and more famous, and needs most of a day. Herculaneum is compa
 
 Yes, Naples tap water is safe and widely praised. Fill a bottle and save money.
 
-### How much is a cheap flight to Naples?
-
-Today the cheapest deal we have to Naples is €46 return from Madrid. Fares change by the hour: check the live price on the deal page.
-
 ### Is Naples worth visiting?
 
 For the traveller who wrote this guide, yes: Naples is loud, crowded, a bit scruffy and completely unlike anywhere else in Italy. 3 days are enough for the essentials. Budget: Budget: about €60 to 80, with a hostel bed, street food and pizza, and public transport.

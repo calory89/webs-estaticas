@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €650
 - **Saving:** 43 %
-- **Checked:** 2026-12-22
+- **Checked:** 2026-12-23
 
 ## FAQ
 
 ### How much is the flight from Prague to Toronto?
 
-€373 return with Condor, leaving 19 Jan 2027 and coming back 29 Jan 2027. Price last checked on 22 Dec 2026.
+€373 return with Condor, leaving 19 Jan 2027 and coming back 29 Jan 2027. Price last checked on 23 Dec 2026.
 
 ### How much do I save?
 

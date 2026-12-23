@@ -117,6 +117,10 @@ En general sí, pero hay carteristas en el transporte y en la Grand-Place. Evita
 
 Sí, si es tu primera vez en Bélgica. Pero si prefieres evitar las multitudes, Gante o Amberes son una mejor opción.
 
+### ¿Cuánto cuesta un vuelo barato a Bruselas?
+
+Hoy el chollo más barato que tenemos a Bruselas cuesta 45 € ida y vuelta desde Valencia. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Bruselas en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Grand-Place, Manneken Pis, Galerías Saint-Hubert, catedral y paseo por Sainte-Catherine.

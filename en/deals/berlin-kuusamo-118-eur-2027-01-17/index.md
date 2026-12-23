@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €260
 - **Saving:** 55 %
-- **Checked:** 2026-12-22
+- **Checked:** 2026-12-23
 
 ## FAQ
 
 ### How much is the flight from Berlin to Kuusamo?
 
-€118 return with Eurowings, leaving 17 Jan 2027 and coming back 24 Jan 2027. Price last checked on 22 Dec 2026.
+€118 return with Eurowings, leaving 17 Jan 2027 and coming back 24 Jan 2027. Price last checked on 23 Dec 2026.
 
 ### How much do I save?
 

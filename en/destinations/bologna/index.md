@@ -141,7 +141,7 @@ Early morning, before the shops open, when the porticoes are quiet and the light
 
 ### How much is a cheap flight to Bologna?
 
-Today the cheapest deal we have to Bologna is €48 return from Madrid. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Bologna is €37 return from Barcelona. Fares change by the hour: check the live price on the deal page.
 
 ### What to see in Bologna in one day?
 

@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €80
 - **Saving:** 54 %
-- **Checked:** 2026-12-22
+- **Checked:** 2026-12-23
 
 ## FAQ
 
 ### How much is the flight from Málaga to Porto?
 
-€37 return with Ryanair, leaving 20 Feb 2027 and coming back 27 Feb 2027. Price last checked on 22 Dec 2026.
+€37 return with Ryanair, leaving 20 Feb 2027 and coming back 27 Feb 2027. Price last checked on 23 Dec 2026.
 
 ### How much do I save?
 

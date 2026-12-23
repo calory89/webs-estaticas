@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 160 €
 - **Ahorro:** 69 %
-- **Comprobado:** 2026-12-22
+- **Comprobado:** 2026-12-23
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Zaragoza a Marrakech?
 
-49 € ida y vuelta con Ryanair, saliendo el 21 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 22 dic 2026.
+49 € ida y vuelta con Ryanair, saliendo el 21 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 23 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

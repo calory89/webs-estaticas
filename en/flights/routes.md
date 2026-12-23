@@ -1,6 +1,6 @@
 # Happy Low Cost: cheap flight routes with real prices
 
-> 979 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-12-22T14:01Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
+> 979 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-12-23T13:50Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
 
 - [Alicante → Venice](https://www.happylowcost.com/en/flights/alicante-venice/): from 32 € return, usual 32 €, nonstop, Wizz Air Malta, 1,330 km, checked 2026-12-14
 - [Alicante → Milan](https://www.happylowcost.com/en/flights/alicante-milan/): from 34 € return, usual 36 €, nonstop, Wizz Air Malta, 1,130 km, checked 2026-12-13
@@ -24,8 +24,8 @@
 - [Alicante → Burbank](https://www.happylowcost.com/en/flights/alicante-burbank/): from 1014 € return, usual 1028 €, 2 stop(s), Ryanair, 9,720 km, checked 2026-12-12
 - [Alicante → Buenos Aires](https://www.happylowcost.com/en/flights/alicante-buenos-aires/): from 1148 € return, usual 1247 €, 1 stop(s), Iberia Airlines, 10,060 km, checked 2026-12-12
 - [Barcelona → Naples](https://www.happylowcost.com/en/flights/barcelona-naples/): from 33 € return, usual 38 €, nonstop, Vueling, cheapest month 2027-01 (37 €), 1,020 km, checked 2026-12-04
-- [Barcelona → Malta](https://www.happylowcost.com/en/flights/barcelona-malta/): from 37 € return, usual 46 €, nonstop, Ryanair, cheapest month 2027-01 (36 €), 1,230 km, checked 2026-12-03
-- [Barcelona → Palermo](https://www.happylowcost.com/en/flights/barcelona-palermo/): from 37 € return, usual 38 €, nonstop, Vueling, cheapest month 2027-01 (32 €), 1,000 km, checked 2026-12-04
+- [Barcelona → Malta](https://www.happylowcost.com/en/flights/barcelona-malta/): from 37 € return, usual 46 €, nonstop, Ryanair, cheapest month 2027-02 (39 €), 1,230 km, checked 2026-12-03
+- [Barcelona → Palermo](https://www.happylowcost.com/en/flights/barcelona-palermo/): from 37 € return, usual 38 €, nonstop, Vueling, cheapest month 2027-01 (34 €), 1,000 km, checked 2026-12-04
 - [Barcelona → Fez](https://www.happylowcost.com/en/flights/barcelona-fez/): from 40 € return, usual 50 €, nonstop, Ryanair, cheapest month 2027-02 (44 €), airport Fes, 1,030 km, checked 2026-12-03
 - [Barcelona → Bologna](https://www.happylowcost.com/en/flights/barcelona-bologna/): from 41 € return, usual 61 €, nonstop, Ryanair, cheapest month 2027-01 (39 €), 830 km, checked 2026-12-03
 - [Barcelona → Vienna](https://www.happylowcost.com/en/flights/barcelona-vienna/): from 56 € return, usual 82 €, nonstop, Ryanair, cheapest month 2027-02 (57 €), 1,370 km, checked 2026-12-04
@@ -36,12 +36,12 @@
 - [Barcelona → Tallinn](https://www.happylowcost.com/en/flights/barcelona-tallinn/): from 110 € return, usual 118 €, nonstop, Ryanair, cheapest month 2027-01 (86 €), 2,550 km, checked 2026-12-04
 - [Barcelona → Salzburg](https://www.happylowcost.com/en/flights/barcelona-salzburg/): from 131 € return, usual 152 €, nonstop, Eurowings, cheapest month 2027-02 (125 €), 1,120 km, checked 2026-12-04
 - [Barcelona → Cyprus](https://www.happylowcost.com/en/flights/barcelona-cyprus/): from 133 € return, usual 143 €, nonstop, Wizz Air, cheapest month 2027-01 (120 €), airport Larnaca, 2,830 km, checked 2026-12-03
-- [Barcelona → Iceland](https://www.happylowcost.com/en/flights/barcelona-iceland/): from 147 € return, usual 184 €, 1 stop(s), Wizz Air, cheapest month 2027-02 (163 €), airport Keflavik, 2,980 km, checked 2026-12-04
+- [Barcelona → Iceland](https://www.happylowcost.com/en/flights/barcelona-iceland/): from 147 € return, usual 184 €, 1 stop(s), Wizz Air, cheapest month 2027-03 (158 €), airport Keflavik, 2,980 km, checked 2026-12-04
 - [Barcelona → Istanbul](https://www.happylowcost.com/en/flights/barcelona-istanbul/): from 177 € return, usual 200 €, nonstop, Vueling, cheapest month 2027-01 (152 €), 2,230 km, checked 2026-12-03
 - [Barcelona → Helsinki](https://www.happylowcost.com/en/flights/barcelona-helsinki/): from 203 € return, usual 219 €, 1 stop(s), Ryanair, cheapest month 2027-02 (147 €), 2,630 km, checked 2026-12-03
-- [Barcelona → Sal Island](https://www.happylowcost.com/en/flights/barcelona-sal-island/): from 229 € return, usual 269 €, 1 stop(s), easyJet, cheapest month 2027-03 (210 €), airport Amilcar Cabral, 3,630 km, checked 2026-12-04
+- [Barcelona → Sal Island](https://www.happylowcost.com/en/flights/barcelona-sal-island/): from 229 € return, usual 269 €, 1 stop(s), easyJet, cheapest month 2027-03 (193 €), airport Amilcar Cabral, 3,630 km, checked 2026-12-04
 - [Barcelona → Cairo](https://www.happylowcost.com/en/flights/barcelona-cairo/): from 262 € return, usual 275 €, nonstop, Vueling, cheapest month 2026-12 (210 €), 2,910 km, checked 2026-12-03
-- [Barcelona → New York](https://www.happylowcost.com/en/flights/barcelona-new-york/): from 392 € return, usual 392 €, nonstop, KLM Royal Dutch Airlines, cheapest month 2027-04 (389 €), 6,160 km, checked 2026-12-04
+- [Barcelona → New York](https://www.happylowcost.com/en/flights/barcelona-new-york/): from 392 € return, usual 392 €, nonstop, KLM Royal Dutch Airlines, cheapest month 2027-01 (393 €), 6,160 km, checked 2026-12-04
 - [Barcelona → San Francisco](https://www.happylowcost.com/en/flights/barcelona-san-francisco/): from 520 € return, usual 619 €, 1 stop(s), Lufthansa, cheapest month 2027-04 (454 €), 9,590 km, checked 2026-12-04
 - [Barcelona → Bangkok](https://www.happylowcost.com/en/flights/barcelona-bangkok/): from 616 € return, usual 713 €, 1 stop(s), Etihad Airways, cheapest month 2027-01 (611 €), 9,710 km, checked 2026-12-03
 - [Barcelona → Las Vegas](https://www.happylowcost.com/en/flights/barcelona-las-vegas/): from 677 € return, usual 780 €, 2 stop(s), TAP Portugal, cheapest month 2027-01 (649 €), 9,300 km, checked 2026-12-03
@@ -350,7 +350,7 @@
 - [London → Florence](https://www.happylowcost.com/en/flights/london-florence/): from 59 € return, usual 59 €, nonstop, Vueling, cheapest month 2027-03 (77 €), 1,200 km, checked 2026-10-22
 - [London → Salzburg](https://www.happylowcost.com/en/flights/london-salzburg/): from 59 € return, usual 60 €, nonstop, Ryanair, cheapest month 2027-01 (88 €), 1,030 km, checked 2026-10-22
 - [London → Athens](https://www.happylowcost.com/en/flights/london-athens/): from 83 € return, usual 109 €, nonstop, easyJet, cheapest month 2027-03 (90 €), 2,410 km, checked 2026-10-22
-- [London → Munich](https://www.happylowcost.com/en/flights/london-munich/): from 94 € return, usual 150 €, nonstop, easyJet, cheapest month 2027-02 (137 €), 920 km, checked 2026-10-22
+- [London → Munich](https://www.happylowcost.com/en/flights/london-munich/): from 94 € return, usual 150 €, nonstop, easyJet, cheapest month 2027-02 (120 €), 920 km, checked 2026-10-22
 - [London → Iceland](https://www.happylowcost.com/en/flights/london-iceland/): from 104 € return, usual 107 €, nonstop, easyJet, cheapest month 2027-01 (81 €), airport Keflavik, 1,900 km, checked 2026-10-22
 - [London → Cairo](https://www.happylowcost.com/en/flights/london-cairo/): from 279 € return, usual 286 €, 1 stop(s), Wizz Air UK, cheapest month 2027-02 (277 €), 3,520 km, checked 2026-10-22
 - [London → Hong Kong](https://www.happylowcost.com/en/flights/london-hong-kong/): from 437 € return, usual 477 €, 1 stop(s), China Eastern Airlines, cheapest month 2027-04 (447 €), 9,610 km, checked 2026-10-22
@@ -363,7 +363,7 @@
 - [London → San Juan](https://www.happylowcost.com/en/flights/london-san-juan/): from 746 € return, usual 787 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-01 (636 €), 6,750 km, checked 2026-10-22
 - [London → Zanzibar](https://www.happylowcost.com/en/flights/london-zanzibar/): from 750 € return, usual 762 €, 1 stop(s), easyJet, cheapest month 2027-01 (599 €), 7,430 km, checked 2026-10-22
 - [London → Nassau](https://www.happylowcost.com/en/flights/london-nassau/): from 764 € return, usual 764 €, 1 stop(s), Air Canada, cheapest month 2027-03 (746 €), 7,000 km, checked 2026-10-22
-- [London → Mexico City](https://www.happylowcost.com/en/flights/london-mexico-city/): from 952 € return, usual 992 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-04 (842 €), 8,920 km, checked 2026-10-22
+- [London → Mexico City](https://www.happylowcost.com/en/flights/london-mexico-city/): from 952 € return, usual 992 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-02 (827 €), 8,920 km, checked 2026-10-22
 - [Madrid → Fez](https://www.happylowcost.com/en/flights/madrid-fez/): from 40 € return, usual 43 €, nonstop, Ryanair, cheapest month 2027-02 (37 €), airport Fes, 740 km, checked 2026-12-05
 - [Madrid → London](https://www.happylowcost.com/en/flights/madrid-london/): from 41 € return, usual 44 €, nonstop, Ryanair, cheapest month 2027-01 (39 €), 1,250 km, checked 2026-12-05
 - [Madrid → Porto](https://www.happylowcost.com/en/flights/madrid-porto/): from 43 € return, usual 49 €, nonstop, Ryanair, cheapest month 2026-12 (42 €), 440 km, checked 2026-12-06
@@ -663,40 +663,40 @@
 - [Rome → Buenos Aires](https://www.happylowcost.com/en/flights/rome-buenos-aires/): from 929 € return, usual 1072 €, 1 stop(s), Ethiopian Airlines, 11,150 km, checked 2026-10-23
 - [Rome → Bogota](https://www.happylowcost.com/en/flights/rome-bogota/): from 935 € return, usual 947 €, 1 stop(s), KLM Royal Dutch Airlines, 9,380 km, checked 2026-10-23
 - [Rome → Peru](https://www.happylowcost.com/en/flights/rome-peru/): from 1056 € return, usual 1109 €, 2 stop(s), Ryanair, airport Lima, 10,860 km, checked 2026-10-23
-- [Santiago de Compostela → London](https://www.happylowcost.com/en/flights/santiago-de-compostela-london/): from 53 € return, usual 61 €, nonstop, Ryanair, 1,140 km, checked 2026-12-01
-- [Santiago de Compostela → Paris](https://www.happylowcost.com/en/flights/santiago-de-compostela-paris/): from 68 € return, usual 75 €, nonstop, Vueling, 1,060 km, checked 2026-12-02
+- [Santiago de Compostela → Paris](https://www.happylowcost.com/en/flights/santiago-de-compostela-paris/): from 70 € return, usual 76 €, nonstop, Vueling, 1,060 km, checked 2026-12-23
+- [Santiago de Compostela → London](https://www.happylowcost.com/en/flights/santiago-de-compostela-london/): from 82 € return, usual 86 €, nonstop, Ryanair, 1,140 km, checked 2026-12-22
 - [Santiago de Compostela → Rome](https://www.happylowcost.com/en/flights/santiago-de-compostela-rome/): from 87 € return, usual 87 €, nonstop, Wizz Air Malta, 1,720 km, checked 2026-12-02
-- [Santiago de Compostela → Lisbon](https://www.happylowcost.com/en/flights/santiago-de-compostela-lisbon/): from 112 € return, usual 124 €, 1 stop(s), Vueling, 460 km, checked 2026-12-01
-- [Santiago de Compostela → Marrakesh](https://www.happylowcost.com/en/flights/santiago-de-compostela-marrakesh/): from 123 € return, usual 129 €, 1 stop(s), Wizz Air Malta, airport Marrakech, 1,260 km, checked 2026-12-02
+- [Santiago de Compostela → Lisbon](https://www.happylowcost.com/en/flights/santiago-de-compostela-lisbon/): from 122 € return, usual 131 €, 1 stop(s), Wizz Air Malta, 460 km, checked 2026-12-22
+- [Santiago de Compostela → Marrakesh](https://www.happylowcost.com/en/flights/santiago-de-compostela-marrakesh/): from 122 € return, usual 129 €, 1 stop(s), Wizz Air Malta, airport Marrakech, 1,260 km, checked 2026-12-23
+- [Santiago de Compostela → Porto](https://www.happylowcost.com/en/flights/santiago-de-compostela-porto/): from 123 € return, usual 131 €, 1 stop(s), Wizz Air Malta, 180 km, checked 2026-12-23
 - [Santiago de Compostela → Sardinia](https://www.happylowcost.com/en/flights/santiago-de-compostela-sardinia/): from 125 € return, usual 148 €, 1 stop(s), Vueling, airport Cagliari, 1,520 km, checked 2026-12-22
-- [Santiago de Compostela → Malta](https://www.happylowcost.com/en/flights/santiago-de-compostela-malta/): from 125 € return, usual 147 €, 1 stop(s), Vueling, 2,110 km, checked 2026-12-02
 - [Santiago de Compostela → Venice](https://www.happylowcost.com/en/flights/santiago-de-compostela-venice/): from 125 € return, usual 127 €, 1 stop(s), Vueling, 1,680 km, checked 2026-12-02
+- [Santiago de Compostela → Edinburgh](https://www.happylowcost.com/en/flights/santiago-de-compostela-edinburgh/): from 127 € return, usual 180 €, 1 stop(s), Wizz Air Malta, 1,500 km, checked 2026-12-22
 - [Santiago de Compostela → Agadir](https://www.happylowcost.com/en/flights/santiago-de-compostela-agadir/): from 131 € return, usual 142 €, 1 stop(s), Ryanair, 1,400 km, checked 2026-12-22
-- [Santiago de Compostela → Porto](https://www.happylowcost.com/en/flights/santiago-de-compostela-porto/): from 131 € return, usual 138 €, 1 stop(s), Wizz Air Malta, 180 km, checked 2026-12-02
-- [Santiago de Compostela → Edinburgh](https://www.happylowcost.com/en/flights/santiago-de-compostela-edinburgh/): from 134 € return, usual 153 €, 1 stop(s), Wizz Air Malta, 1,500 km, checked 2026-12-01
 - [Santiago de Compostela → Bologna](https://www.happylowcost.com/en/flights/santiago-de-compostela-bologna/): from 137 € return, usual 148 €, 1 stop(s), Iberia Airlines, 1,590 km, checked 2026-12-22
-- [Santiago de Compostela → Hamburg](https://www.happylowcost.com/en/flights/santiago-de-compostela-hamburg/): from 143 € return, usual 164 €, 1 stop(s), easyJet, 1,800 km, checked 2026-12-01
+- [Santiago de Compostela → Stockholm](https://www.happylowcost.com/en/flights/santiago-de-compostela-stockholm/): from 140 € return, usual 155 €, 1 stop(s), Ryanair, 2,570 km, checked 2026-12-22
 - [Santiago de Compostela → Bucharest](https://www.happylowcost.com/en/flights/santiago-de-compostela-bucharest/): from 151 € return, usual 157 €, 1 stop(s), Wizz Air Malta, 2,760 km, checked 2026-12-22
 - [Santiago de Compostela → Copenhagen](https://www.happylowcost.com/en/flights/santiago-de-compostela-copenhagen/): from 153 € return, usual 165 €, 1 stop(s), Ryanair, 2,070 km, checked 2026-12-22
-- [Santiago de Compostela → Stockholm](https://www.happylowcost.com/en/flights/santiago-de-compostela-stockholm/): from 154 € return, usual 156 €, 1 stop(s), Vueling, 2,570 km, checked 2026-12-01
+- [Santiago de Compostela → Riga](https://www.happylowcost.com/en/flights/santiago-de-compostela-riga/): from 154 € return, usual 173 €, 1 stop(s), Ryanair, 2,750 km, checked 2026-12-23
+- [Santiago de Compostela → Malta](https://www.happylowcost.com/en/flights/santiago-de-compostela-malta/): from 155 € return, usual 157 €, 1 stop(s), Wizz Air Malta, 2,110 km, checked 2026-12-23
 - [Santiago de Compostela → Vienna](https://www.happylowcost.com/en/flights/santiago-de-compostela-vienna/): from 161 € return, usual 168 €, 1 stop(s), Vueling, 2,020 km, checked 2026-12-02
-- [Santiago de Compostela → Oslo](https://www.happylowcost.com/en/flights/santiago-de-compostela-oslo/): from 170 € return, usual 183 €, 1 stop(s), Wizz Air Malta, 2,330 km, checked 2026-12-02
 - [Santiago de Compostela → Vilnius](https://www.happylowcost.com/en/flights/santiago-de-compostela-vilnius/): from 170 € return, usual 185 €, 2 stop(s), Iberia Airlines, 2,760 km, checked 2026-12-02
-- [Santiago de Compostela → Riga](https://www.happylowcost.com/en/flights/santiago-de-compostela-riga/): from 185 € return, usual 196 €, 1 stop(s), Ryanair, 2,750 km, checked 2026-12-02
+- [Santiago de Compostela → Hamburg](https://www.happylowcost.com/en/flights/santiago-de-compostela-hamburg/): from 180 € return, usual 197 €, 1 stop(s), easyJet, 1,800 km, checked 2026-12-22
+- [Santiago de Compostela → Oslo](https://www.happylowcost.com/en/flights/santiago-de-compostela-oslo/): from 182 € return, usual 193 €, 1 stop(s), Wizz Air Malta, 2,330 km, checked 2026-12-23
 - [Santiago de Compostela → Tallinn](https://www.happylowcost.com/en/flights/santiago-de-compostela-tallinn/): from 194 € return, usual 224 €, 1 stop(s), Wizz Air, 2,910 km, checked 2026-12-02
-- [Santiago de Compostela → Iceland](https://www.happylowcost.com/en/flights/santiago-de-compostela-iceland/): from 195 € return, usual 213 €, 1 stop(s), Ryanair, airport Keflavik, 2,510 km, checked 2026-12-02
-- [Santiago de Compostela → Helsinki](https://www.happylowcost.com/en/flights/santiago-de-compostela-helsinki/): from 220 € return, usual 251 €, 1 stop(s), Wizz Air, 2,960 km, checked 2026-12-01
+- [Santiago de Compostela → Helsinki](https://www.happylowcost.com/en/flights/santiago-de-compostela-helsinki/): from 199 € return, usual 241 €, 1 stop(s), Ryanair, 2,960 km, checked 2026-12-22
+- [Santiago de Compostela → Iceland](https://www.happylowcost.com/en/flights/santiago-de-compostela-iceland/): from 215 € return, usual 221 €, 2 stop(s), Wizz Air Malta, airport Keflavik, 2,510 km, checked 2026-12-23
 - [Santiago de Compostela → The Azores](https://www.happylowcost.com/en/flights/santiago-de-compostela-azores/): from 255 € return, usual 277 €, 2 stop(s), Wizz Air Malta, airport Ponta Delgada, 1,570 km, checked 2026-12-22
 - [Santiago de Compostela → Santorini](https://www.happylowcost.com/en/flights/santiago-de-compostela-santorini/): from 274 € return, usual 300 €, 2 stop(s), Vueling, airport Thira, 2,970 km, checked 2026-12-02
-- [Santiago de Compostela → Los Angeles](https://www.happylowcost.com/en/flights/santiago-de-compostela-los-angeles/): from 593 € return, usual 671 €, 2 stop(s), Iberia Airlines, 8,900 km, checked 2026-12-01
-- [Santiago de Compostela → Manila](https://www.happylowcost.com/en/flights/santiago-de-compostela-manila/): from 725 € return, usual 2088 €, 3 stop(s), Wizz Air Malta, 11,820 km, checked 2026-12-02
+- [Santiago de Compostela → Los Angeles](https://www.happylowcost.com/en/flights/santiago-de-compostela-los-angeles/): from 495 € return, usual 622 €, 2 stop(s), Wizz Air Malta, 8,900 km, checked 2026-12-23
 - [Santiago de Compostela → Burbank](https://www.happylowcost.com/en/flights/santiago-de-compostela-burbank/): from 733 € return, usual 1045 €, 3 stop(s), Wizz Air Malta, 8,880 km, checked 2026-12-22
+- [Santiago de Compostela → Jacksonville](https://www.happylowcost.com/en/flights/santiago-de-compostela-jacksonville/): from 765 € return, usual 877 €, 3 stop(s), Iberia Airlines, 6,470 km, checked 2026-12-22
 - [Santiago de Compostela → Charleston](https://www.happylowcost.com/en/flights/santiago-de-compostela-charleston/): from 766 € return, usual 782 €, 2 stop(s), Iberia Airlines, 6,190 km, checked 2026-12-22
 - [Santiago de Compostela → Cape Town](https://www.happylowcost.com/en/flights/santiago-de-compostela-cape-town/): from 788 € return, usual 788 €, 2 stop(s), Wizz Air Malta, 8,980 km, checked 2026-12-22
-- [Santiago de Compostela → The Maldives](https://www.happylowcost.com/en/flights/santiago-de-compostela-maldives/): from 832 € return, usual 1142 €, 2 stop(s), Iberia Airlines, airport Male, 9,040 km, checked 2026-12-02
-- [Santiago de Compostela → Jacksonville](https://www.happylowcost.com/en/flights/santiago-de-compostela-jacksonville/): from 860 € return, usual 938 €, 2 stop(s), Level, 6,470 km, checked 2026-12-01
-- [Santiago de Compostela → Kyoto](https://www.happylowcost.com/en/flights/santiago-de-compostela-kyoto/): from 863 € return, usual 1073 €, 2 stop(s), Iberia Airlines, airport Osaka, 10,640 km, checked 2026-12-01
-- [Santiago de Compostela → Mauritius](https://www.happylowcost.com/en/flights/santiago-de-compostela-mauritius/): from 982 € return, usual 1038 €, 3 stop(s), Wizz Air Malta, airport Plaisance, 9,750 km, checked 2026-12-02
+- [Santiago de Compostela → The Maldives](https://www.happylowcost.com/en/flights/santiago-de-compostela-maldives/): from 852 € return, usual 861 €, 2 stop(s), Wizz Air Malta, airport Male, 9,040 km, checked 2026-12-23
+- [Santiago de Compostela → Kyoto](https://www.happylowcost.com/en/flights/santiago-de-compostela-kyoto/): from 855 € return, usual 881 €, 2 stop(s), Wizz Air Malta, airport Osaka, 10,640 km, checked 2026-12-22
+- [Santiago de Compostela → Manila](https://www.happylowcost.com/en/flights/santiago-de-compostela-manila/): from 863 € return, usual 865 €, 2 stop(s), Wizz Air Malta, 11,820 km, checked 2026-12-23
+- [Santiago de Compostela → Mauritius](https://www.happylowcost.com/en/flights/santiago-de-compostela-mauritius/): from 1008 € return, usual 1023 €, 2 stop(s), Wizz Air Malta, airport Plaisance, 9,750 km, checked 2026-12-23
 - [Santiago de Compostela → Rio de Janeiro](https://www.happylowcost.com/en/flights/santiago-de-compostela-rio-de-janeiro/): from 1036 € return, usual 1366 €, 3 stop(s), Wizz Air Malta, 8,140 km, checked 2026-12-02
 - [Santiago de Compostela → Buenos Aires](https://www.happylowcost.com/en/flights/santiago-de-compostela-buenos-aires/): from 1100 € return, usual 1289 €, 2 stop(s), Iberia Airlines, 10,000 km, checked 2026-12-22
 - [Seville → Venice](https://www.happylowcost.com/en/flights/seville-venice/): from 36 € return, usual 36 €, nonstop, Wizz Air Malta, 1,760 km, checked 2026-12-10

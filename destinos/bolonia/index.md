@@ -121,7 +121,7 @@ Con 3 días ves lo esencial de Bolonia sin prisas. La ruta de esta guía está o
 
 ### ¿Cuánto cuesta un vuelo barato a Bolonia?
 
-Hoy el chollo más barato que tenemos a Bolonia cuesta 48 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Bolonia cuesta 37 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Bolonia?
 

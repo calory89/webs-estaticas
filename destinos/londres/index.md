@@ -110,6 +110,10 @@ Mayo, junio y septiembre combinan buen clima, luz y precios más razonables. Jul
 
 Pasaporte en vigor y la autorización electrónica ETA. Los requisitos cambian, así que verifícalos en la web oficial antes de reservar.
 
+### ¿Cuánto cuesta un vuelo barato a Londres?
+
+Hoy el chollo más barato que tenemos a Londres cuesta 54 € ida y vuelta desde Santiago de Compostela. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Londres?
 
 Para quien escribió esta guía, sí: Londres es cara, sí, pero también es una de las pocas capitales grandes donde los mejores museos no cobran entrada. Con 4 días ves lo esencial.

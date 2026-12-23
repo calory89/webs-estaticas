@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 80 €
 - **Ahorro:** 54 %
-- **Comprobado:** 2026-12-22
+- **Comprobado:** 2026-12-23
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Málaga a Oporto?
 
-37 € ida y vuelta con Ryanair, saliendo el 20 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 22 dic 2026.
+37 € ida y vuelta con Ryanair, saliendo el 20 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 23 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

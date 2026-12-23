@@ -135,6 +135,10 @@ Yes. Direct trains take about an hour, and it is better on a weekday morning, wh
 
 3 days are enough to see the essentials of Brussels without rushing. The route in this guide is organised day by day.
 
+### How much is a cheap flight to Brussels?
+
+Today the cheapest deal we have to Brussels is €45 return from Valencia. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Brussels in one day?
 
 If you only have one day, follow day 1 of this itinerary: Grand-Place at opening hours, the Galleries, Manneken Pis, lunch of frites, then Sablon and the Marolles, finishing with beers around Saint-Géry.
