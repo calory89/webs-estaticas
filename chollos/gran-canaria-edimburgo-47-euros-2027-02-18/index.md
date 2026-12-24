@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 150 €
 - **Ahorro:** 69 %
-- **Comprobado:** 2026-12-23
+- **Comprobado:** 2026-12-24
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Gran Canaria a Edimburgo?
 
-47 € ida y vuelta con Ryanair, saliendo el 18 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 23 dic 2026.
+47 € ida y vuelta con Ryanair, saliendo el 18 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 24 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

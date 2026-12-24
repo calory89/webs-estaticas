@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 280 €
 - **Ahorro:** 43 %
-- **Comprobado:** 2026-12-22
+- **Comprobado:** 2026-12-23
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Bakú?
 
-161 € ida y vuelta con Vueling, saliendo el 15 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 22 dic 2026.
+161 € ida y vuelta con Vueling, saliendo el 15 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 23 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

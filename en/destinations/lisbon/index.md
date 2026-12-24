@@ -135,7 +135,7 @@ Yes, if you accept some rain. Temperatures are mild, crowds are lighter and hote
 
 ### How much is a cheap flight to Lisbon?
 
-Today the cheapest deal we have to Lisbon is €38 return from Valencia. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Lisbon is €42 return from Barcelona. Fares change by the hour: check the live price on the deal page.
 
 ### Is Lisbon worth visiting?
 

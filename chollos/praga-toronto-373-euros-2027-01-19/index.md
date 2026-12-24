@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 650 €
 - **Ahorro:** 43 %
-- **Comprobado:** 2026-12-23
+- **Comprobado:** 2026-12-24
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Praga a Toronto?
 
-373 € ida y vuelta con Condor, saliendo el 19 ene 2027 y volviendo el 29 ene 2027. Precio comprobado por última vez el 23 dic 2026.
+373 € ida y vuelta con Condor, saliendo el 19 ene 2027 y volviendo el 29 ene 2027. Precio comprobado por última vez el 24 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

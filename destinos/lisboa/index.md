@@ -114,7 +114,7 @@ Tres para lo esencial y cuatro si quieres añadir Sintra sin correr. Si sumas pl
 
 ### ¿Cuánto cuesta un vuelo barato a Lisboa?
 
-Hoy el chollo más barato que tenemos a Lisboa cuesta 38 € ida y vuelta desde Valencia. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Lisboa cuesta 42 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Lisboa?
 

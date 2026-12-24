@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 130 €
 - **Ahorro:** 50 %
-- **Comprobado:** 2026-12-23
+- **Comprobado:** 2026-12-24
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Palma de Mallorca a Estocolmo?
 
-65 € ida y vuelta con Ryanair, saliendo el 13 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 23 dic 2026.
+65 € ida y vuelta con Ryanair, saliendo el 13 feb 2027 y volviendo el 22 feb 2027. Precio comprobado por última vez el 24 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

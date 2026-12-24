@@ -230,7 +230,7 @@ Suele montarse desde finales de noviembre hasta finales de diciembre o principio
 
 ### ¿Cuánto cuesta un vuelo barato a Luxemburgo?
 
-Hoy el chollo más barato que tenemos a Luxemburgo cuesta 48 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Luxemburgo cuesta 41 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Qué hacer en Luxemburgo en 2 días?
 

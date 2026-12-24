@@ -1,25 +1,25 @@
-# Madrid → Luxembourg from €48 return for February 2027 dates
+# Direct Madrid → Luxembourg from €41 return with Ryanair in February
 
-> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/madrid-luxembourg-48-eur-2027-02-20/
+> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/madrid-luxembourg-41-eur-2027-02-20/
 
-- **Price:** €48 return
+- **Price:** €41 return
 - **Outbound:** 2027-02-20
 - **Return:** 2027-02-26
 - **Airline:** Ryanair
 - **Stops:** 0
-- **Usual price on this route:** €130
-- **Saving:** 63 %
-- **Checked:** 2026-12-22
+- **Usual price on this route:** €120
+- **Saving:** 66 %
+- **Checked:** 2026-12-23
 
 ## FAQ
 
 ### How much is the flight from Madrid to Luxembourg?
 
-€48 return with Ryanair, leaving 20 Feb 2027 and coming back 26 Feb 2027. Price last checked on 22 Dec 2026.
+€41 return with Ryanair, leaving 20 Feb 2027 and coming back 26 Feb 2027. Price last checked on 23 Dec 2026.
 
 ### How much do I save?
 
-The usual price for this route and trip length is about €130, so this fare is 63% cheaper.
+The usual price for this route and trip length is about €120, so this fare is 66% cheaper.
 
 ### Is it a nonstop flight?
 
