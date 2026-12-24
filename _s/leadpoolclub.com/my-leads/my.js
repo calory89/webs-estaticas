@@ -4,6 +4,8 @@ import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
+// tanda 196b: dates and numbers in the panel language
+const LOC = ES ? 'es-ES' : undefined;
 window.LP_LABELS = ES
   ? { wanted: 'pedidos', sent_on: 'fecha', channel: 'canal', subject: 'asunto', by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
   : { full_name: 'name', ready: 'ready to buy', at: 'date', n: 'leads', what: 'what they did' };
@@ -14,7 +16,7 @@ const TABS = [['batches', t('My batches', 'Mis tandas')], ['alerts', t('Hot now'
 const body = $('#body');
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
 
-const NEWS_V = '2026-12-23';
+const NEWS_V = '2026-12-24';
 const newsSeen = () => { try { return localStorage.getItem('lp-news-seen') === NEWS_V; } catch (e) { return true; } };
 function tabs() {
   if (S.tab === 'help') { try { localStorage.setItem('lp-news-seen', NEWS_V); } catch (e) { /* private mode */ } }
@@ -128,7 +130,7 @@ async function openBatch(id, q) {
       status: (v, r) => `<select data-tok="${r.token}" style="min-width:140px">${STATUS.map(([k, l]) => `<option value="${k}"${k === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`,
     }) + (rows.length > 500 ? `<p class="mut">${t('Showing 500. Download the CSV for all.', 'Se muestran 500. Descarga el CSV para verlos todos.')}</p>` : '');
   };
-  if (OFF) { const w = document.createElement('div'); w.className = 'card'; w.style.borderColor = '#d98a1c'; w.innerHTML = `<p style="margin:0"><b>${t('No connection: read-only copy saved on', 'Sin conexión: copia de solo lectura guardada el')} ${new Date(OFF.at).toLocaleString()}.</b> ${t('Changes are disabled until you are back online.', 'Los cambios están desactivados hasta que vuelvas a tener conexión.')}</p>`; $('#rows').insertBefore(w, $('#rows').firstChild); setInterval(() => document.querySelectorAll('#rows select[data-tok], #rows .lpx-nb').forEach((x) => { x.disabled = true; }), 1000); }
+  if (OFF) { const w = document.createElement('div'); w.className = 'card'; w.style.borderColor = '#d98a1c'; w.innerHTML = `<p style="margin:0"><b>${t('No connection: read-only copy saved on', 'Sin conexión: copia de solo lectura guardada el')} ${new Date(OFF.at).toLocaleString(LOC)}.</b> ${t('Changes are disabled until you are back online.', 'Los cambios están desactivados hasta que vuelvas a tener conexión.')}</p>`; $('#rows').insertBefore(w, $('#rows').firstChild); setInterval(() => document.querySelectorAll('#rows select[data-tok], #rows .lpx-nb').forEach((x) => { x.disabled = true; }), 1000); }
   if (q) $('#flt').value = q;
   let ft = null; $('#flt').oninput = () => { clearTimeout(ft); ft = setTimeout(draw, 160); }; draw();
   insights(S.rows);
@@ -333,7 +335,7 @@ async function data() {
         if (window.lpLogExport) window.lpLogExport('company data', 1, 'json'); m.textContent = t('Downloaded.', 'Descargado.'); } catch (e) { m.textContent = e.message; } }; }
   $('#dl').onclick = () => { csv(sup, 'leadpool-do-not-email.csv'); if (window.lpLogExport) window.lpLogExport('do-not-email', sup.length, 'csv'); };
   const ex = await pEx;
-  if (ex && ex.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Downloads by your team', 'Descargas de tu equipo')}</h2><p class="mut">${t('Who downloaded leads and when. Lists stay inside your company.', 'Quién descargó leads y cuándo. Las listas se quedan dentro de tu empresa.')}</p>${table(ex.map((x) => ({ at: x.at, by: x.by || '-', what: x.what, rows: x.rows, fmt: x.fmt })), ['at', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString() })}`; body.appendChild(c); }
+  if (ex && ex.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<h2>${t('Downloads by your team', 'Descargas de tu equipo')}</h2><p class="mut">${t('Who downloaded leads and when. Lists stay inside your company.', 'Quién descargó leads y cuándo. Las listas se quedan dentro de tu empresa.')}</p>${table(ex.map((x) => ({ at: x.at, by: x.by || '-', what: x.what, rows: x.rows, fmt: x.fmt })), ['at', 'by', 'what', 'rows', 'fmt'], { at: (v) => new Date(v).toLocaleString(LOC) })}`; body.appendChild(c); }
 }
 
 // tanda 39: ask LeadPool for more leads in a zone
@@ -436,6 +438,8 @@ const HELP = [
   [t('I need help', 'Necesito ayuda'), t('Write to partners@leadpoolclub.com and we answer within one working day.', 'Escribe a partners@leadpoolclub.com y respondemos en un día laborable.')],
 ];
 const NEWS = [
+  [t('Dates in your language', 'Fechas en tu idioma'), t('Dates and figures in the panel now follow the language you chose, even if your browser is in another one.', 'Las fechas y las cifras del panel siguen ahora el idioma que elegiste, aunque tu navegador est\u00e9 en otro.')],
+  [t('Panel tour with a video', 'Recorrido del panel con v\u00eddeo'), t('A 36-second video and screenshots of this panel with example data, to show your team: leadpoolclub.com/panel-tour/.', 'Un v\u00eddeo de 36 segundos y capturas de este panel con datos de ejemplo, para ense\u00f1arlo a tu equipo: leadpoolclub.com/es/recorrido-del-panel/.')],
   [t('Languages of each list', 'Idiomas de cada lista'), t('Every list of leads shows which languages its buyers speak, so your team writes to each one in theirs. The templates in Send come in English, Spanish, German, French, Portuguese, Italian and Dutch.', 'Cada lista de leads muestra en qu\u00e9 idiomas hablan sus compradores, para que tu equipo escriba a cada uno en el suyo. Las plantillas de Enviar est\u00e1n en ingl\u00e9s, espa\u00f1ol, alem\u00e1n, franc\u00e9s, portugu\u00e9s, italiano y neerland\u00e9s.')],
   [t('Is your webhook working?', '\u00bfFunciona tu webhook?'), t('Send shows how many signals have arrived through your webhook and when the last one came in. The format for any email tool, not only Brevo, is on leadpoolclub.com/webhook/.', 'Enviar muestra cu\u00e1ntas se\u00f1ales han llegado por tu webhook y cu\u00e1ndo fue la \u00faltima. El formato para cualquier herramienta de email, no solo Brevo, est\u00e1 en leadpoolclub.com/es/webhook/.')],
   [t('Five new free tools', 'Cinco herramientas gratis nuevas'), t('A short project description and buyer questions in five languages, your price in your buyers\u2019 currencies, a contact card for their phone and a one-link page for your project. Send links to them, and the tools page has a search box.', 'Una descripci\u00f3n corta del proyecto y las preguntas de los compradores en cinco idiomas, tu precio en las monedas de tus compradores, una tarjeta de contacto para su m\u00f3vil y una p\u00e1gina de enlaces del proyecto. Enviar enlaza a ellas y la p\u00e1gina de herramientas tiene un buscador.')],
