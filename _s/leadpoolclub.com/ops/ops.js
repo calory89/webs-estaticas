@@ -735,7 +735,7 @@ async function tasks() {
     <ul class="ops-tks">${open.map(row).join('') || `<li class="mut">${t('Nothing pending.', 'Nada pendiente.')}</li>`}</ul>
     ${done.length ? `<details><summary class="mut">${t('Done in the last 30 days', 'Hechas en los últimos 30 días')} (${done.length})</summary><ul class="ops-tks">${done.map(row).join('')}</ul></details>` : ''}
     <p class="mut">${t('Tasks are closed, never deleted.', 'Las tareas se cierran, nunca se borran.')}</p></div>`;
-  $('#tkf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_admin_task_add', { p_title: f.ti.value.trim(), p_owner: f.ow.value.trim() || null, p_due: f.du.value || null, p_org: f.or.value || null }); audit('task_add', f.ti.value.trim().slice(0, 80)); show(); } catch (err) { toastErr(err); } };
+  $('#tkf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; if (f.dataset.busy) return; f.dataset.busy = '1'; const sbt = f.querySelector('button[type=submit],button:not([type])'); if (sbt) sbt.disabled = true; try { await rpc('lp_admin_task_add', { p_title: f.ti.value.trim(), p_owner: f.ow.value.trim() || null, p_due: f.du.value || null, p_org: f.or.value || null }); audit('task_add', f.ti.value.trim().slice(0, 80)); show(); } catch (err) { toastErr(err); } finally { delete f.dataset.busy; if (sbt) sbt.disabled = false; } };
   body.onchange = async (e) => { const c = e.target.closest('[data-tk]'); if (!c) return; try { await rpc('lp_admin_task_done', { p_id: Number(c.dataset.tk), p_done: c.checked }); audit(c.checked ? 'task_done' : 'task_reopen', c.dataset.tk); show(); } catch (err) { toastErr(err); } };
 }
 function compareOrgs() {
