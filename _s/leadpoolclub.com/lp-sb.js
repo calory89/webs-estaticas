@@ -4,8 +4,10 @@ export const sb = createClient('https://gmdalfsvtfhzepyrdmjj.supabase.co', 'sb_p
 export const FN = 'https://gmdalfsvtfhzepyrdmjj.supabase.co/functions/v1/lp-signal';
 export const $ = (s, r = document) => r.querySelector(s);
 export const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-export const nf = (n) => (n == null || n === '' ? '-' : Number(n).toLocaleString());
-export const dt = (d) => (d ? new Date(d).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '-');
+// tanda 196: numbers and dates follow the panel language, not only the browser (a Spanish panel in an English browser showed "Dec 14")
+const LOC = () => (/^es/.test(document.documentElement.lang || '') ? 'es-ES' : undefined);
+export const nf = (n) => (n == null || n === '' ? '-' : Number(n).toLocaleString(LOC()));
+export const dt = (d) => (d ? new Date(d).toLocaleDateString(LOC(), { day: 'numeric', month: 'short', year: 'numeric' }) : '-');
 export async function rpc(name, args) {
   const { data, error } = await sb.rpc(name, args || {});
   if (error) throw new Error(error.message);

@@ -1,6 +1,6 @@
 // LeadPool Club admin console (/ops/). 5-dec-2026. Only admin emails (lp_is_admin) get data; everything else errors.
 // 7-dec-2026: English and Spanish (button in the top bar, saved in localStorage lp-lang, shared with /my-leads/).
-import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=3';
+import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=4';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);

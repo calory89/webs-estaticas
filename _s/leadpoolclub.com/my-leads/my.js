@@ -1,6 +1,6 @@
 // LeadPool Club company panel (/my-leads/): batches received, status per lead, alerts, earnings, templates,
 // Brevo webhook, suppression list and CSV with tracking links. 5-dec-2026. EN / ES.
-import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=3';
+import { sb, $, esc, nf, dt, rpc, needLogin, table, csv, links } from '/lp-sb.js?v=4';
 
 const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice(0, 2) === 'es';
 const t = (en, es) => (ES ? es : en);
@@ -494,7 +494,7 @@ window.addEventListener('lp:wake', (e) => { if (e.detail && e.detail.ms > 5 * 60
 window.addEventListener('lp:online', () => silentRefresh(true));
 // tanda 101: the template studio also feeds the suggested template in the lead card, so load it in idle time after the first view
 let STP = null;
-window.lpLoadTpl = () => (STP = STP || import('/my-leads/studio.js?v=6').catch((e) => { STP = null; throw e; }));
+window.lpLoadTpl = () => (STP = STP || import('/my-leads/studio.js?v=7').catch((e) => { STP = null; throw e; }));
 setTimeout(() => (window.lpIdle || setTimeout)(() => window.lpLoadTpl().catch(() => null)), 2500);
 function show() { guard(VIEWS[S.tab]); }
 (async () => {
