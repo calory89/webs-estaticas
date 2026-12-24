@@ -430,12 +430,14 @@ async function survey(b) {
   const done = await rpc('lp_my_surveys').catch(() => ({}));
   const x = (b.batches || []).find((y) => y.n && y.used / y.n >= 0.3 && !(done || {})[y.batch_id]);
   if (!x || !$('#srv')) return;
-  $('#srv').innerHTML = `<div class="card"><h2>${t('One question about your batch of', 'Una pregunta sobre tu tanda del')} ${dt(x.at)}</h2><p class="mut">${t('How useful were these leads for your sales team? It helps us choose your next batch.', '¿Lo útiles que fueron estos leads para tu equipo comercial? Nos ayuda a elegir tu próxima tanda.')}</p>
+  $('#srv').innerHTML = `<div class="card"><h2>${t('One question about your batch of', 'Una pregunta sobre tu tanda del')} ${dt(x.at)}</h2><p class="mut">${t('How useful were these leads for your sales team? It helps us choose your next batch.', '¿Hasta qué punto fueron útiles estos leads para tu equipo comercial? Nos ayuda a elegir tu próxima tanda.')}</p>
     <div class="row" role="group" aria-label="${t('From 1, not useful, to 5, very useful', 'De 1, nada útil, a 5, muy útil')}">${[1, 2, 3, 4, 5].map((n) => `<button class="btn" type="button" data-sv="${n}">${n}</button>`).join('')}<span class="mut">${t('1 not useful · 5 very useful', '1 nada útil · 5 muy útil')}</span></div>
     <input id="svc" maxlength="1000" placeholder="${t('Anything to tell us? (optional)', '¿Algo que contarnos? (opcional)')}" style="margin-top:10px"></div>`;
   $('#srv').onclick = async (e) => { const v = e.target.closest('[data-sv]'); if (!v) return;
+    // tanda 207: one answer per click, even on a double click
+    const box = $('#srv'); if (box.dataset.busy) return; box.dataset.busy = '1'; box.querySelectorAll('[data-sv]').forEach((x) => { x.disabled = true; });
     try { await rpc('lp_batch_survey_add', { p_batch: x.batch_id, p_score: Number(v.dataset.sv), p_comment: $('#svc').value.trim() || null }); $('#srv').innerHTML = `<div class="card"><p class="okmsg">${t('Thank you. We use it to choose your next batch.', 'Gracias. Lo usamos para elegir tu próxima tanda.')}</p></div>`; }
-    catch (err) { toastErr(err); } };
+    catch (err) { toastErr(err); box.querySelectorAll('[data-sv]').forEach((x) => { x.disabled = false; }); } finally { delete box.dataset.busy; } };
 }
 const GUIDE30 = [
   [t('Minutes 0-5', 'Minutos 0-5'), t('Open the envelope in the top bar: reminders due, leads waiting for your answer and forgotten leads. Answer those first.', 'Abre el sobre de la barra de arriba: recordatorios del día, leads que esperan tu respuesta y olvidados. Atiende eso primero.')],
