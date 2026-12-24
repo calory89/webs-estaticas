@@ -3,6 +3,223 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'business',
+ 'slug': 'kambata-bundung-arabica-coffee-east-sumba-farmers-2026',
+ 'slugs': {'es': 'cafe-arabica-kambata-bundung-sumba-oriental-agricultores-2026',
+           'id': 'kopi-arabika-kambata-bundung-sumba-timur-petani-2026'},
+ 'date': '2026-12-25',
+ 'time': '06:00',
+ 'dateline': 'KAMBATA BUNDUNG',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['East Sumba coffee',
+                     'Kambata Bundung coffee',
+                     'Sumba arabica',
+                     'Kahaungu Eti',
+                     'Sumba agriculture 2026'],
+              'es': ['café Sumba Oriental',
+                     'café Kambata Bundung',
+                     'café arábica Sumba',
+                     'Kahaungu Eti',
+                     'agricultura Sumba 2026'],
+              'id': ['kopi Sumba Timur',
+                     'kopi Kambata Bundung',
+                     'kopi arabika Sumba',
+                     'Kahaungu Eti',
+                     'pertanian Sumba 2026']},
+ 'en': {'title': 'East Sumba village plants arabica coffee, first harvest years off',
+        'dek': 'Kambata Bundung farmers have 600 young arabica trees and a target of Rp120 million a year, '
+               'but no harvest yet, Republika and JawaPos report.',
+        'answer': 'Farmers in Kambata Bundung village, Kahaungu Eti district, East Sumba, are growing '
+                  'arabica coffee under a Ministry of Villages programme, Republika and JawaPos reported on '
+                  '24 December 2026. About 600 trees are growing from 1,000 seedlings handed out to 20 '
+                  'farmers. The reported income of up to Rp120 million a year is a projection: the first '
+                  'harvest is 3 to 4 years away.',
+        'keys': ['Republika and JawaPos, 24 December 2026: farmers in Kambata Bundung, Kahaungu Eti '
+                 'district, are planting arabica coffee.',
+                 '1,000 seedlings were given free to 20 pioneer farmers; about 600 trees are growing.',
+                 'Projected yield is 600 to 1,200 kg a year and potential income Rp60 million to Rp120 '
+                 'million a year; the first harvest takes 3 to 4 years.',
+                 'Vegetables between the young trees bring Rp200,000 to Rp350,000 per harvest in the '
+                 'meantime.',
+                 'No harvest, price, buyer or planted area is reported, and both outlets carry identical '
+                 'figures.'],
+        'visitors': 'There is no Kambata Bundung coffee to buy yet. If you are in East Sumba, ask at the '
+                    'Agriculture Office in Waingapu before planning a farm visit.',
+        'body': '<p>Farmers in Kambata Bundung village, in Kahaungu Eti district, East Sumba, are switching '
+                'part of their land from dryland rice (padi ladang) to arabica coffee, Republika and JawaPos '
+                'reported on 24 December 2026. All dates here are WITA (UTC+8).</p><h2>What is being '
+                'planted</h2><p>Both reports describe a pilot under the TEKAD programme of the Ministry of '
+                'Villages and Disadvantaged Regions (Kemendesa PDT). Village cadre Erwin Umbu Raing Maundima '
+                'has worked with the farmers since 2024. According to the reports, 1,000 arabica seedlings '
+                'were handed out free to 20 pioneer farmers, and about 600 trees are growing.</p><p>The '
+                'farmer group Kelompok Tani Malakata Ndahar, the village government, technical offices, '
+                'extension workers, the regency council (DPRD) and lecturers from Nusa Cendana University '
+                '(Undana) in Kupang are involved. The lecturers trained villagers in packaging. The East '
+                'Sumba Agriculture Office supplied a coffee grinder, and an early brand, "Kopi Kambata '
+                'Bundung", is taking shape.</p><h2>Income is a projection, not a harvest</h2><p>Coffee trees '
+                'need 3 to 4 years before the first harvest. The reports project 600 to 1,200 kg a year and '
+                'potential income of Rp60 million to Rp120 million a year. These are forecasts: no harvest, '
+                'selling price, buyer or planted area is given. To earn in the meantime, a farmer group and '
+                'five village youths grow mustard greens (sawi), water spinach (kangkung) and shallots '
+                'between the young trees, earning Rp200,000 to Rp350,000 per harvest.</p><h2>Obstacles and '
+                'the wider plan</h2><p>Farmers cite a shortage of water for nurseries and roads that are '
+                'hard to use in the rainy season. The reports quote Minister Yandri Susanto as saying that '
+                'the 1,110 villages in TEKAD aim to narrow the east-west gap through export-oriented '
+                'commodities. Both outlets carry identical figures, which points to a common source, so '
+                'treat the details as provisional until farmers or the Agriculture Office publish their own '
+                'numbers.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p><strong>Visitors:</strong> there is no Kambata Bundung coffee to buy yet '
+                'and no tourism offer has been announced. If you want to see a coffee plot, ask the East '
+                'Sumba Agriculture Office in Waingapu first.</p><p><strong>Residents:</strong> the pilot '
+                'shows a way for dryland farmers to add income with a perennial crop, though water and roads '
+                'remain the limits. Vegetables between the trees give cash while the trees '
+                'grow.</p><p><strong>Investors and builders:</strong> this is an early-stage village pilot. '
+                'With no harvest, price or buyer reported, any business case, from roasting to packaging, '
+                'rests on forecasts. Watch for the first harvest around 2029 or 2030 and for published '
+                'yields.</p>',
+        'faq': [['Is there coffee from East Sumba on sale yet?',
+                 'Not from this project. Republika and JawaPos say the trees are young and the first harvest '
+                 'is 3 to 4 years away.'],
+                ['How much could the farmers earn?',
+                 'The reports project Rp60 million to Rp120 million a year from 600 to 1,200 kg of coffee, a '
+                 'forecast and not a result.']]},
+ 'es': {'title': 'Sumba Oriental: una aldea planta café arábica; la cosecha está lejos',
+        'dek': 'Kambata Bundung tiene 600 cafetos jóvenes y aspira a 120 millones de rupias al año, pero aún '
+               'no hay cosecha, según Republika y JawaPos.',
+        'answer': 'Los agricultores de Kambata Bundung, distrito de Kahaungu Eti, en Sumba Oriental, '
+                  'cultivan café arábica dentro de un programa del Ministerio de Aldeas, informaron '
+                  'Republika y JawaPos el 24 de diciembre de 2026. Unos 600 cafetos crecen a partir de 1.000 '
+                  'plantones entregados a 20 agricultores. Los ingresos de hasta 120 millones de rupias al '
+                  'año son una proyección: la primera cosecha está a 3 o 4 años.',
+        'keys': ['Republika y JawaPos, 24 de diciembre de 2026: agricultores de Kambata Bundung, distrito de '
+                 'Kahaungu Eti, plantan café arábica.',
+                 'Se entregaron 1.000 plantones gratis a 20 agricultores pioneros; unos 600 cafetos crecen.',
+                 'La proyección es de 600 a 1.200 kg al año y unos ingresos potenciales de 60 a 120 millones '
+                 'de rupias anuales; la primera cosecha tarda de 3 a 4 años.',
+                 'Mientras tanto, las hortalizas entre los cafetos dejan de 200.000 a 350.000 rupias por '
+                 'cosecha.',
+                 'No se informa de cosecha, precio, comprador ni superficie plantada, y ambos medios '
+                 'publican las mismas cifras.'],
+        'visitors': 'Todavía no hay café de Kambata Bundung a la venta. Si está en Sumba Oriental, consulte '
+                    'en la Oficina de Agricultura de Waingapu antes de planear una visita a una finca.',
+        'body': '<p>Agricultores de Kambata Bundung, en el distrito de Kahaungu Eti (Sumba Oriental), '
+                'reconvierten parte de sus tierras, antes dedicadas al arroz de secano (padi ladang), al '
+                'café arábica, informaron Republika y JawaPos el 24 de diciembre de 2026. Todas las fechas '
+                'de este texto son WITA (UTC+8).</p><h2>Qué se está plantando</h2><p>Ambas crónicas '
+                'describen un proyecto piloto dentro del programa TEKAD del Ministerio de Aldeas y Regiones '
+                'Desfavorecidas (Kemendesa PDT). Erwin Umbu Raing Maundima, cuadro del programa en la aldea, '
+                'trabaja con los agricultores desde 2024. Según los textos, se entregaron 1.000 plantones de '
+                'arábica gratis a 20 agricultores pioneros y unos 600 cafetos crecen ya.</p><p>Participan el '
+                'grupo de agricultores Kelompok Tani Malakata Ndahar, el gobierno de la aldea, oficinas '
+                'técnicas, técnicos de extensión agraria, el consejo de la regencia (DPRD) y profesores de '
+                'la Universidad Nusa Cendana (Undana) de Kupang, que formaron a los vecinos en envasado. La '
+                'Oficina de Agricultura de Sumba Oriental aportó un molinillo de café, y empieza a '
+                'perfilarse una marca, «Kopi Kambata Bundung».</p><h2>Los ingresos son una proyección, no '
+                'una cosecha</h2><p>Los cafetos tardan de 3 a 4 años en dar la primera cosecha. Los textos '
+                'proyectan de 600 a 1.200 kg al año y unos ingresos potenciales de 60 a 120 millones de '
+                'rupias anuales. Son previsiones: no se da ninguna cosecha, precio de venta, comprador ni '
+                'superficie plantada. Para ganar algo entretanto, un grupo de agricultores y cinco jóvenes '
+                'de la aldea cultivan mostaza (sawi), espinaca de agua (kangkung) y chalotas entre los '
+                'cafetos jóvenes, con unas 200.000 a 350.000 rupias por cosecha.</p><h2>Obstáculos y plan '
+                'general</h2><p>Los agricultores mencionan la falta de agua para los viveros y unos caminos '
+                'difíciles de transitar en la estación de lluvias. Los textos citan al ministro Yandri '
+                'Susanto, que afirma que las 1.110 aldeas de TEKAD buscan reducir la brecha entre el este y '
+                'el oeste con productos orientados a la exportación. Ambos medios publican las mismas '
+                'cifras, lo que apunta a una fuente común; conviene tomar los detalles como provisionales '
+                'hasta que los agricultores o la Oficina de Agricultura den sus propios datos.</p><h2>Qué '
+                'significa para visitantes, residentes e inversores</h2><p><strong>Visitantes:</strong> aún '
+                'no hay café de Kambata Bundung a la venta ni se ha anunciado oferta turística. Si quiere '
+                'ver una parcela de café, pregunte antes en la Oficina de Agricultura de Sumba Oriental, en '
+                'Waingapu.</p><p><strong>Residentes:</strong> el piloto muestra cómo los agricultores de '
+                'secano pueden sumar ingresos con un cultivo perenne, aunque el agua y los caminos siguen '
+                'siendo el límite. Las hortalizas entre los cafetos dan dinero mientras crecen los '
+                'árboles.</p><p><strong>Inversores y constructores:</strong> es un piloto aldeano en fase '
+                'inicial. Sin cosecha, precio ni comprador conocidos, cualquier plan de negocio, del tostado '
+                'al envasado, se apoya en previsiones. Conviene vigilar la primera cosecha, hacia 2029 o '
+                '2030, y los rendimientos que se publiquen.</p>',
+        'faq': [['¿Ya se vende café de Sumba Oriental de este proyecto?',
+                 'No. Republika y JawaPos explican que los cafetos son jóvenes y la primera cosecha está a 3 '
+                 'o 4 años.'],
+                ['¿Cuánto podrían ganar los agricultores?',
+                 'Los textos proyectan de 60 a 120 millones de rupias al año con 600 a 1.200 kg de café: una '
+                 'previsión, no un resultado.']]},
+ 'id': {'title': 'Petani Kambata Bundung Tanam Kopi Arabika, Panen Masih Lama',
+        'dek': 'Petani Kambata Bundung punya sekitar 600 pohon kopi arabika muda dan membidik Rp120 juta per '
+               'tahun, tetapi belum panen, lapor Republika dan JawaPos.',
+        'answer': 'Petani Desa Kambata Bundung, Kecamatan Kahaungu Eti, Kabupaten Sumba Timur, menanam kopi '
+                  'arabika lewat program Kementerian Desa, lapor Republika dan JawaPos pada 24 Desember '
+                  '2026. Sekitar 600 pohon tumbuh dari 1.000 bibit yang dibagikan kepada 20 petani. '
+                  'Pendapatan hingga Rp120 juta per tahun baru proyeksi: panen perdana masih 3 sampai 4 '
+                  'tahun lagi.',
+        'keys': ['Republika dan JawaPos, 24 Desember 2026: petani Kambata Bundung, Kecamatan Kahaungu Eti, '
+                 'menanam kopi arabika.',
+                 'Sebanyak 1.000 bibit dibagikan gratis kepada 20 petani perintis; sekitar 600 pohon tumbuh.',
+                 'Proyeksi hasil 600 hingga 1.200 kg per tahun dan potensi pendapatan Rp60 juta hingga Rp120 '
+                 'juta per tahun; panen perdana butuh 3 sampai 4 tahun.',
+                 'Sayuran di sela pohon muda memberi Rp200.000 hingga Rp350.000 per panen.',
+                 'Belum ada panen, harga, pembeli, maupun luas tanam yang dilaporkan, dan kedua media memuat '
+                 'angka yang sama.'],
+        'visitors': 'Kopi Kambata Bundung belum bisa dibeli. Jika Anda di Sumba Timur, tanyakan dulu ke '
+                    'Dinas Pertanian di Waingapu sebelum merencanakan kunjungan ke kebun.',
+        'body': '<p>Petani Desa Kambata Bundung, Kecamatan Kahaungu Eti, Kabupaten Sumba Timur, mengalihkan '
+                'sebagian lahan dari padi ladang ke kopi arabika, lapor Republika dan JawaPos pada 24 '
+                'Desember 2026. Semua tanggal dan waktu di sini memakai WITA (UTC+8).</p><h2>Apa yang '
+                'ditanam</h2><p>Kedua pemberitaan menggambarkan uji coba dalam program TEKAD Kementerian '
+                'Desa dan Pembangunan Daerah Tertinggal (Kemendesa PDT). Kader desa Erwin Umbu Raing '
+                'Maundima mendampingi petani sejak 2024. Menurut laporan itu, 1.000 bibit arabika dibagikan '
+                'gratis kepada 20 petani perintis, dan sekitar 600 pohon kini tumbuh.</p><p>Kelompok Tani '
+                'Malakata Ndahar, pemerintah desa, dinas teknis, penyuluh, DPRD, serta dosen Universitas '
+                'Nusa Cendana (Undana) Kupang ikut terlibat. Para dosen melatih warga soal kemasan. Dinas '
+                'Pertanian Sumba Timur memberi bantuan mesin giling kopi, dan sebuah merek awal, "Kopi '
+                'Kambata Bundung", mulai terbentuk.</p><h2>Pendapatan masih proyeksi, bukan hasil '
+                'panen</h2><p>Pohon kopi butuh 3 sampai 4 tahun sebelum panen perdana. Laporan '
+                'memproyeksikan 600 hingga 1.200 kg per tahun dan potensi pendapatan Rp60 juta hingga Rp120 '
+                'juta per tahun. Angka itu perkiraan: tidak ada data panen, harga jual, pembeli, atau luas '
+                'tanam. Sambil menunggu, satu kelompok tani dan lima pemuda desa menanam sawi, kangkung, dan '
+                'bawang merah di sela pohon muda, dengan penghasilan Rp200.000 hingga Rp350.000 per '
+                'panen.</p><h2>Kendala dan rencana yang lebih luas</h2><p>Petani menyebut kurangnya air '
+                'untuk pembibitan dan jalan yang sulit dilalui saat musim hujan. Laporan mengutip Menteri '
+                'Yandri Susanto yang menyatakan 1.110 desa dalam TEKAD bertujuan mempersempit kesenjangan '
+                'timur dan barat lewat komoditas berorientasi ekspor. Kedua media memuat angka yang sama, '
+                'yang menandakan sumber yang sama, sehingga rincian ini perlu dianggap sementara sampai '
+                'petani atau Dinas Pertanian merilis data sendiri.</p><h2>Apa artinya bagi wisatawan, warga, '
+                'dan investor</h2><p><strong>Wisatawan:</strong> Kopi Kambata Bundung belum dijual dan belum '
+                'ada paket wisata yang diumumkan. Jika ingin melihat kebun kopi, tanyakan dulu ke Dinas '
+                'Pertanian Sumba Timur di Waingapu.</p><p><strong>Warga:</strong> uji coba ini menunjukkan '
+                'cara petani lahan kering menambah penghasilan dengan tanaman tahunan, meski air dan jalan '
+                'masih menjadi batasan. Sayuran di sela pohon memberi uang tunai selama pohon '
+                'tumbuh.</p><p><strong>Investor dan pembangun:</strong> ini uji coba desa tahap awal. Tanpa '
+                'panen, harga, atau pembeli yang dilaporkan, setiap rencana usaha, dari penyangraian hingga '
+                'kemasan, bertumpu pada perkiraan. Pantau panen perdana sekitar 2029 atau 2030 dan data '
+                'hasil yang dipublikasikan.</p>',
+        'faq': [['Apakah kopi dari proyek ini sudah dijual?',
+                 'Belum. Republika dan JawaPos menyebut pohonnya masih muda dan panen perdana 3 sampai 4 '
+                 'tahun lagi.'],
+                ['Berapa potensi penghasilan petani?',
+                 'Laporan memproyeksikan Rp60 juta hingga Rp120 juta per tahun dari 600 hingga 1.200 kg '
+                 'kopi: perkiraan, bukan hasil.']]},
+ 'sources': [['Republika: Kopi Kambata Bundung Dikembangkan, Pemuda Sumba Timur Mulai Terlibat dalam '
+              'Pertanian (24 Dec 2026)',
+              'https://ekonomi.republika.co.id/berita/tqjnmu416/kopi-kambata-bundung-dikembangkan-pemuda-sumba-timur-mulai-terlibat-dalam-pertanian'],
+             ['JawaPos: Dari Padi Ladang ke Kopi, Petani Sumba Timur Bidik Pendapatan Rp 120 Juta per Tahun '
+              '(24 Dec 2026)',
+              'https://www.jawapos.com/berita-daerah/2612240524/dari-padi-ladang-ke-kopi-petani-sumba-timur-bidik-pendapatan-rp-120-juta-per-tahun']],
+ 'image': {'ai': False,
+           'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Bukit_Lembah_Napu,_Sumba_Timur_10.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: green hills and a papaya tree in the Napu Valley, East Sumba. It '
+                             'does not show the coffee plots reported. Photo: 06Ivonne, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: colinas verdes y una papaya en el valle de Napu, Sumba '
+                             'Oriental. No muestra las parcelas de café informadas. Foto: 06Ivonne, CC BY-SA '
+                             '4.0.',
+                       'id': 'Foto arsip: perbukitan hijau dan pohon pepaya di Lembah Napu, Sumba Timur. '
+                             'Foto ini tidak menunjukkan kebun kopi yang dilaporkan. Foto: 06Ivonne, CC '
+                             'BY-SA 4.0.'}}},
 {'section': 'living',
  'slug': 'waingapu-police-curb-modified-loud-horns-christmas-new-year-2026',
  'slugs': {'es': 'waingapu-policia-frena-cornetas-modificadas-navidad-ano-nuevo-2026',
@@ -11,7 +228,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
+ 
  'keywords': {'en': ['Waingapu police horns',
                      'East Sumba traffic police',
                      'modified horns Indonesia',
