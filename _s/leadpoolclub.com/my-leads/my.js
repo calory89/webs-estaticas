@@ -16,7 +16,7 @@ const TABS = [['batches', t('My batches', 'Mis tandas')], ['alerts', t('Hot now'
 const body = $('#body');
 const kpi = (label, v) => `<div class="kpi"><b>${v}</b><span>${esc(label)}</span></div>`;
 
-const NEWS_V = '2026-12-24';
+const NEWS_V = '2026-12-24b';
 const newsSeen = () => { try { return localStorage.getItem('lp-news-seen') === NEWS_V; } catch (e) { return true; } };
 function tabs() {
   if (S.tab === 'help') { try { localStorage.setItem('lp-news-seen', NEWS_V); } catch (e) { /* private mode */ } }
@@ -438,6 +438,7 @@ const HELP = [
   [t('I need help', 'Necesito ayuda'), t('Write to partners@leadpoolclub.com and we answer within one working day.', 'Escribe a partners@leadpoolclub.com y respondemos en un día laborable.')],
 ];
 const NEWS = [
+  [t('Help centre', 'Centro de ayuda'), t('All 32 guides in one place, grouped by task, with a search box: leadpoolclub.com/help/. The link is also at the end of this tab.', 'Las 32 gu\u00edas en un solo sitio, agrupadas por tarea y con buscador: leadpoolclub.com/es/ayuda/. El enlace est\u00e1 tambi\u00e9n al final de esta pesta\u00f1a.')],
   [t('Dates in your language', 'Fechas en tu idioma'), t('Dates and figures in the panel now follow the language you chose, even if your browser is in another one.', 'Las fechas y las cifras del panel siguen ahora el idioma que elegiste, aunque tu navegador est\u00e9 en otro.')],
   [t('Panel tour with a video', 'Recorrido del panel con v\u00eddeo'), t('A 36-second video and screenshots of this panel with example data, to show your team: leadpoolclub.com/panel-tour/.', 'Un v\u00eddeo de 36 segundos y capturas de este panel con datos de ejemplo, para ense\u00f1arlo a tu equipo: leadpoolclub.com/es/recorrido-del-panel/.')],
   [t('Languages of each list', 'Idiomas de cada lista'), t('Every list of leads shows which languages its buyers speak, so your team writes to each one in theirs. The templates in Send come in English, Spanish, German, French, Portuguese, Italian and Dutch.', 'Cada lista de leads muestra en qu\u00e9 idiomas hablan sus compradores, para que tu equipo escriba a cada uno en el suyo. Las plantillas de Enviar est\u00e1n en ingl\u00e9s, espa\u00f1ol, alem\u00e1n, franc\u00e9s, portugu\u00e9s, italiano y neerland\u00e9s.')],
@@ -471,6 +472,8 @@ async function help() {
   const draw = () => { const q = ($('#hq').value || '').toLowerCase().trim(), L = HELP.filter(([a, b]) => !q || (a + ' ' + b).toLowerCase().includes(q));
     $('#hl').innerHTML = L.length ? L.map(([a, b]) => `<details class="lpx-scr"${q ? ' open' : ''}><summary>${esc(a)}</summary><p style="margin:8px 0 0">${esc(b)}</p></details>`).join('') : `<p class="mut">${t('Nothing found. Write to partners@leadpoolclub.com.', 'No se encontró nada. Escribe a partners@leadpoolclub.com.')}</p>`; };
   $('#hq').oninput = draw; draw(); $('#hq').focus();
+  // tanda 198: link to the public help centre with all guides
+  body.insertAdjacentHTML('beforeend', `<div class="card" id="lpx-hc"><h2>${t('All guides', 'Todas las gu\u00edas')}</h2><p>${t('32 short guides grouped by task: getting started, writing to your leads, selling the project, scores and data, tools.', '32 gu\u00edas cortas agrupadas por tarea: para empezar, escribir a tus leads, vender el proyecto, notas y datos, herramientas.')}</p><a class="btn" href="${t('/help/', '/es/ayuda/')}" target="_blank" rel="noopener">${t('Open the help centre', 'Abrir el centro de ayuda')}</a></div>`);
   body.insertAdjacentHTML('beforeend', `<div class="card"><h2>${t('Diagnostics and backup', 'Diagnóstico y copia')}</h2><p class="mut">${t('If something looks slow or broken, open the diagnostics panel: it runs a self-test and lets you copy a report with no personal data. You can also back up your filters, quick notes and reminders to move them to another computer. Shortcut: Ctrl+Shift+D.', 'Si algo va lento o falla, abre el panel de diagnóstico: hace una autoprueba y te deja copiar un informe sin datos personales. También puedes hacer una copia de tus filtros, notas rápidas y recordatorios para pasarlos a otro ordenador. Atajo: Ctrl+Shift+D.')}</p><p class="row"><button class="btn" type="button" id="hdiag">${t('Open diagnostics', 'Abrir diagnóstico')}</button></p></div>`);
   const hd = $('#hdiag'); if (hd) hd.onclick = () => window.LPT && window.LPT.open();
   const oc = document.createElement('div'); oc.className = 'card'; const paintOff = () => { oc.innerHTML = `<h2>${t('Read without connection', 'Leer sin conexión')}</h2><p>${t('Keep a read-only copy of the last batch you opened on this device, for trips or bad coverage. It is stored only in this browser. Do not turn it on in a shared computer.', 'Guarda en este dispositivo una copia de solo lectura de la última tanda que abriste, para viajes o mala cobertura. Solo se guarda en este navegador. No lo actives en un ordenador compartido.')}</p><button class="btn" type="button" id="offb">${offOn() ? t('Turn off and remove the copy', 'Desactivar y quitar la copia') : t('Turn on', 'Activar')}</button>`; oc.querySelector('#offb').onclick = () => { offToggle(); paintOff(); }; }; paintOff(); body.appendChild(oc);
