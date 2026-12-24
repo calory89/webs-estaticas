@@ -7,11 +7,11 @@ const t = (en, es) => (ES ? es : en);
 // tanda 196b: dates and numbers in the panel language
 const LOC = ES ? 'es-ES' : undefined;
 // tanda 205: errors after an action show in a banner that does not block the page (was a browser alert)
-const toastErr = (err) => {
+const toastErr = (err, kind) => {
   const net = /fetch|network|abort|load failed/i.test((err && err.message) || '');
   let el = document.getElementById('lpx-etoast');
   if (!el) { el = document.createElement('div'); el.id = 'lpx-etoast'; el.setAttribute('role', 'alert'); el.style.cssText = 'position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9999;max-width:min(560px,calc(100vw - 24px));background:#fff;color:#7a1610;border:1px solid #f1b8b2;border-left:4px solid #b42318;border-radius:10px;padding:10px 40px 10px 14px;box-shadow:0 6px 24px rgba(11,27,51,.18);font-size:14px'; document.body.appendChild(el); }
-  el.innerHTML = `<b>${t('Not saved.', 'No guardado.')}</b> ${net ? t('No connection. Check it and try again.', 'Sin conexi\u00f3n. Rev\u00edsala y vuelve a intentarlo.') : t('Try again in a minute.', 'Vuelve a intentarlo en un minuto.')}<br><small style="color:#5b6b80">${esc((err && err.message) || '')}</small><button type="button" aria-label="${t('Close', 'Cerrar')}" style="position:absolute;top:6px;right:6px;border:0;background:none;font-size:18px;cursor:pointer;min-width:32px;min-height:32px;color:#5b6b80">\u00d7</button>`;
+  el.innerHTML = `<b>${kind === 'dl' ? t('Download failed.', 'No se ha podido descargar.') : t('Not saved.', 'No guardado.')}</b> ${net ? t('No connection. Check it and try again.', 'Sin conexi\u00f3n. Rev\u00edsala y vuelve a intentarlo.') : t('Try again in a minute.', 'Vuelve a intentarlo en un minuto.')}<br><small style="color:#5b6b80">${esc((err && err.message) || '')}</small><button type="button" aria-label="${t('Close', 'Cerrar')}" style="position:absolute;top:6px;right:6px;border:0;background:none;font-size:18px;cursor:pointer;min-width:32px;min-height:32px;color:#5b6b80">\u00d7</button>`;
   el.querySelector('button').onclick = () => el.remove();
   clearTimeout(el._t); el._t = setTimeout(() => { if (el.isConnected) el.remove(); }, 10000);
 };
@@ -211,7 +211,7 @@ body.addEventListener('click', async (e) => {
   if (x) {
     x.disabled = true;
     try { const rows = await rpc('lp_admin_batch_export', { p_batch: x.dataset.exp }); audit('export_batch', x.dataset.exp, { rows: rows.length }); csv(rows.map((r) => ({ ...r, interests: JSON.stringify(r.interests) })), 'leadpool-batch-' + x.dataset.exp.slice(0, 8) + '.csv'); }
-    catch (err) { toastErr(err); }
+    catch (err) { toastErr(err, 'dl'); }
     x.disabled = false;
   }
 });
