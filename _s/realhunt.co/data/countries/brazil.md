@@ -1,8 +1,8 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 23 December 2026, RealHunt lists 28 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 28 homes is €63,182 (€347 per m², from the 27 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 24 December 2026, RealHunt lists 28 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 28 homes is €63,182 (€347 per m², from the 27 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 23 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
-| Date of these figures | 23 December 2026 |
+| Date of these figures | 24 December 2026 |
 
 ## Costs and taxes
 
@@ -75,14 +75,6 @@ This single-storey rural house offers 280 m² of built area on a 981 m² plot. I
 
 https://realhunt.co/deal/br-atibaia-rural-house-pool-garden-121k
 
-### 2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia
-
-€27,628 · Madre Germana 2, Goiânia, Goiás · 125 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-03
-
-A 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road. 2 bedrooms (one en-suite with a glass shower screen), a living room connected to the dining room, a kitchen with cupboards, an outside family bathroom, a rear veranda with utility area, a storeroom and covered parking for 2 cars. Porcelain tile floors. Asking €27,628, about €221/m².
-
-https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
-
 ### Two-storey 4-bedroom house with a balcony and yard in Rio Claro
 
 €40,360 · Recanto Paraíso, Rio Claro · 220 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
@@ -90,6 +82,14 @@ https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 A two-storey house of 220 m² on a 207 m² plot in the Recanto Paraíso neighbourhood of Rio Claro, São Paulo, with 4 bedrooms, 2 bathrooms, 2 living rooms, 2 kitchens, a laundry room, a covered parking space, a balcony, a yard with a tree and 2 rooms under construction. Photos show a green and red house front and a covered terrace. Asking €38,179, about €174/m².
 
 https://realhunt.co/deal/br-recanto-paraiso-house-38k-tuao
+
+### 2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia
+
+€29,593 · Madre Germana 2, Goiânia, Goiás · 125 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-03
+
+A 125 m² house on a 250 m² plot in Madre Germana 2, a few metres from shops and the GO-040 road. 2 bedrooms (one en-suite with a glass shower screen), a living room connected to the dining room, a kitchen with cupboards, an outside family bathroom, a rear veranda with utility area, a storeroom and covered parking for 2 cars. Porcelain tile floors. Asking €27,628, about €221/m².
+
+https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 
 ### 4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro
 

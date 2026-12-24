@@ -1,8 +1,8 @@
 # Casas baratas en Finlandia: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 22 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 22 casas es de 49.000 € (495 € por m², calculado con las 22 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026).
+A 24 de diciembre de 2026, RealHunt publica 22 casas en venta en Finlandia, revisadas una a una por una persona. En Finlandia, el precio de salida mediano de esas 22 casas es de 49.000 € (495 € por m², calculado con las 22 casas de superficie conocida); la más barata cuesta 25.000 € y la más cara, 134.000 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Finlandia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/finland · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/finland.json · PDF: https:
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, pero algunos compradores necesitan un permiso. Los ciudadanos de la UE y del EEE compran como los finlandeses. Quien viene de fuera de la UE y del EEE suele necesitar un permiso del Ministerio de Defensa para comprar un inmueble (una casa con su propio terreno), y el ministerio ha denegado algunos por motivos de seguridad; no hace falta permiso para un piso en una sociedad de vivienda (acciones de vivienda) ni si compras junto con tu cónyuge de la UE o del EEE. |
 | Impuesto anual sobre la vivienda | Impuesto sobre bienes inmuebles (kiinteistövero) que fija cada año el municipio: en 2026, del 0,41% al 1,00% del valor fiscal para edificios de vivienda habitual, del 0,93% al 2,00% para otras viviendas como las de vacaciones, y del 1,30% al 2,00% para el terreno. |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

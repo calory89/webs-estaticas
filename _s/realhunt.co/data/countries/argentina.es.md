@@ -1,8 +1,8 @@
 # Casas baratas en Argentina: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 106.798 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
+A 24 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 112.428 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.es.pdf
 
 ## Datos clave
@@ -10,18 +10,18 @@ También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: http
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 7 (muestra pequeña) |
-| Precio de salida mediano | 106.798 € |
+| Precio de salida mediano | 112.428 € |
 | Precio mediano por m² | 760 € (7 casas de superficie conocida) |
 | Superficie mediana | 120 m² |
 | La más barata y la más cara | 71.063 € · 186.896 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Las 7 casas, de mejor a peor nota
 
 ### Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires
 
-106.798 € · Burzaco, Buenos Aires Province · 106 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-28
+112.428 € · Burzaco, Buenos Aires Province · 106 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-28
 
 Casa totalmente reformada en Burzaco con 3 dormitorios y 106 m2 de superficie habitable. La vivienda cuenta con salón, un altillo de madera y una cocina-comedor amplia. Dos dormitorios, un baño completo y un jardín de invierno cerrado con baño completo completan la distribución. En el exterior hay jardín delantero, patio y un jardín trasero abierto con piscina integrada. Incluye entrada para vehículos con portón corredizo y 3.821 sq ft de terreno. Precio 106.798 €, unos 1.008 €/m².
 

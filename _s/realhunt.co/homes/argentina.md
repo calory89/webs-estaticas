@@ -1,21 +1,21 @@
 Title: Houses for sale in Argentina (7, from €71,063) · RealHunt
 URL: https://realhunt.co/homes/argentina
-Updated: 2026-12-23
+Updated: 2026-12-24
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Argentina
 
 List last changed 20 December 2026. Jump to the homes
 
-7 homes from €71,063 median €106,798
+7 homes from €71,063 median €112,428
 
 ### Three picks from this list
 
-- [Best score€106,798Fully renovated 3-bedroom house with pool and gardenBurzaco, Buenos Aires Province106 m² · 3 bed · €1,008/m² · 25 days on RealHunt](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
-- [CheapestNew€71,0632-bedroom house plus apartment on 697 m² in Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 bed · €711/m² · 9 days on RealHunt](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00)
-- [Most space for the moneyNew€79,208Three-bedroom chalet with a garden, barbecue patio and garageAlmirante Brown, Buenos Aires120 m² · 3 bed · €660/m² · 5 days on RealHunt](https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu)
+- [Best score€112,428Fully renovated 3-bedroom house with pool and gardenBurzaco, Buenos Aires Province106 m² · 3 bed · €1,061/m² · 26 days on RealHunt](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
+- [CheapestNew€71,0632-bedroom house plus apartment on 697 m² in Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 bed · €711/m² · 10 days on RealHunt](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00)
+- [Most space for the moneyNew€79,208Three-bedroom chalet with a garden, barbecue patio and garageAlmirante Brown, Buenos Aires120 m² · 3 bed · €660/m² · 6 days on RealHunt](https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu)
 
-RealHunt lists 7 houses for sale in Argentina today, priced from €71,063 to €186,896. The cheapest costs €71,063: [2-bedroom house plus apartment on 697 m² in Carlos Paz](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00), in Villa Carlos Paz (100 m², 2 bedrooms). The median price is €106,798 (€760/m²), against €106,500 (€789/m²) for the 3256 homes on RealHunt in 46 countries.
+RealHunt lists 7 houses for sale in Argentina today, priced from €71,063 to €186,896. The cheapest costs €71,063: [2-bedroom house plus apartment on 697 m² in Carlos Paz](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00), in Villa Carlos Paz (100 m², 2 bedrooms). The median price is €112,428 (€760/m²), against €106,500 (€787/m²) for the 3268 homes on RealHunt in 46 countries.
 
 Homes
 7
@@ -24,7 +24,7 @@ From
 [€71,063](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00)
 
 Median price
-€106,798
+€112,428
 
 Median per m²
 €760/m²
@@ -33,9 +33,9 @@ Median size
 120 m²
 
 Top score
-88
+87
 
-Data of 23 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 24 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -43,13 +43,13 @@ Data of 23 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Argentina)
 
-- [Score 88€106,798Fully renovated 3-bedroom house with pool and gardenBurzaco, Buenos Aires Province106 m² · 3 bed · €1,008/m² · 25 days on RealHuntFully renovated house in Burzaco with 3 bedrooms and 106 m2 of living area.](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
-- [Score 85New€79,208Three-bedroom chalet with a garden, barbecue patio and garageAlmirante Brown, Buenos Aires120 m² · 3 bed · €660/m² · 5 days on RealHuntA brick chalet-style house of about 120 m² in Almirante Brown, in the southern suburbs of Greater Buenos Aires, behind a gated front garden and…](https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu)
-- [Score 84New€84,548Three-bedroom house with a swimming pool and barbecue patioLongchamps, Buenos Aires120 m² · 3 bed · €705/m² · 5 days on RealHuntA single-storey house of about 120 m² in Longchamps (Almirante Brown), in the southern suburbs of Greater Buenos Aires, with a front driveway for…](https://realhunt.co/deal/ar-longchamps-house-85k-c8u9)
-- [Score 84New€186,8964-bedroom house on two plots with a garden and barbecueAvellaneda, Buenos Aires246 m² · 4 bed · €760/m² · 9 days on RealHuntA 5-room house in Avellaneda occupying two plots: one with a 3-car garage, a barbecue area and a garden, the other with a front garden, living and…](https://realhunt.co/deal/ar-avellaneda-house-187k-cwqa)
-- [Score 83New€71,0632-bedroom house plus apartment on 697 m² in Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 bed · €711/m² · 9 days on RealHuntA two-bedroom main house plus an attachable apartment at the quiet rear of a block in the Miguel Muñoz neighbourhood of Villa Carlos Paz, on a 697…](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00)
-- [Score 82New€130,792House in very good condition with a pool, garden and barbecue areaAlmirante Brown, Buenos Aires120 m² · 3 bed · €1,090/m² · 3 days on RealHuntA house in very good condition in Almirante Brown, south of Buenos Aires (Argentina), on a 364 m² plot with a driveway behind a sliding gate.](https://realhunt.co/deal/ar-almirante-brown-house-131k-dnxx)
-- [Score 82New€151,6453-bedroom house with mountain views and a deckEpuyén, Cushamen180 m² · 3 bed · €842/m² · 13 days on RealHuntThis single-storey house has 3 bedrooms and 2 full bathrooms, including an en-suite.](https://realhunt.co/deal/ar-epuyen-house-mountain-views-deck-152k)
+- [Score 87€112,428Fully renovated 3-bedroom house with pool and gardenBurzaco, Buenos Aires Province106 m² · 3 bed · €1,061/m² · 26 days on RealHuntFully renovated house in Burzaco with 3 bedrooms and 106 m2 of living area.](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
+- [Score 85New€79,208Three-bedroom chalet with a garden, barbecue patio and garageAlmirante Brown, Buenos Aires120 m² · 3 bed · €660/m² · 6 days on RealHuntA brick chalet-style house of about 120 m² in Almirante Brown, in the southern suburbs of Greater Buenos Aires, behind a gated front garden and…](https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu)
+- [Score 84New€84,548Three-bedroom house with a swimming pool and barbecue patioLongchamps, Buenos Aires120 m² · 3 bed · €705/m² · 6 days on RealHuntA single-storey house of about 120 m² in Longchamps (Almirante Brown), in the southern suburbs of Greater Buenos Aires, with a front driveway for…](https://realhunt.co/deal/ar-longchamps-house-85k-c8u9)
+- [Score 84New€186,8964-bedroom house on two plots with a garden and barbecueAvellaneda, Buenos Aires246 m² · 4 bed · €760/m² · 10 days on RealHuntA 5-room house in Avellaneda occupying two plots: one with a 3-car garage, a barbecue area and a garden, the other with a front garden, living and…](https://realhunt.co/deal/ar-avellaneda-house-187k-cwqa)
+- [Score 83New€71,0632-bedroom house plus apartment on 697 m² in Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 bed · €711/m² · 10 days on RealHuntA two-bedroom main house plus an attachable apartment at the quiet rear of a block in the Miguel Muñoz neighbourhood of Villa Carlos Paz, on a 697…](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00)
+- [Score 82New€130,792House in very good condition with a pool, garden and barbecue areaAlmirante Brown, Buenos Aires120 m² · 3 bed · €1,090/m² · 4 days on RealHuntA house in very good condition in Almirante Brown, south of Buenos Aires (Argentina), on a 364 m² plot with a driveway behind a sliding gate.](https://realhunt.co/deal/ar-almirante-brown-house-131k-dnxx)
+- [Score 82New€151,6453-bedroom house with mountain views and a deckEpuyén, Cushamen180 m² · 3 bed · €842/m² · 14 days on RealHuntThis single-storey house has 3 bedrooms and 2 full bathrooms, including an en-suite.](https://realhunt.co/deal/ar-epuyen-house-mountain-views-deck-152k)
 
 ### Compare the 7 homes, cheapest first
 
@@ -59,7 +59,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [2-bedroom house plus apartment on 697 m² in Carlos Paz](https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00) | Villa Carlos Paz, Córdoba | €71,063 | 100 m² | €711/m² | 2 | 83 | 14 Dec 2026
 [Three-bedroom chalet with a garden, barbecue patio and garage in Almirante Brown](https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu) | Almirante Brown, Buenos Aires | €79,208 | 120 m² | €660/m² | 3 | 85 | 18 Dec 2026
 [Three-bedroom house with a swimming pool and barbecue patio in Longchamps](https://realhunt.co/deal/ar-longchamps-house-85k-c8u9) | Longchamps, Buenos Aires | €84,548 | 120 m² | €705/m² | 3 | 84 | 18 Dec 2026
-[Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k) | Burzaco, Buenos Aires Province | €106,798 | 106 m² | €1,008/m² | 3 | 88 | 28 Nov 2026
+[Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k) | Burzaco, Buenos Aires Province | €112,428 | 106 m² | €1,061/m² | 3 | 87 | 28 Nov 2026
 [House in very good condition with a pool, garden and barbecue area in Almirante Brown](https://realhunt.co/deal/ar-almirante-brown-house-131k-dnxx) | Almirante Brown, Buenos Aires | €130,792 | 120 m² | €1,090/m² | 3 | 82 | 20 Dec 2026
 [3-bedroom house with mountain views and a deck in Epuyén, Cushamen](https://realhunt.co/deal/ar-epuyen-house-mountain-views-deck-152k) | Epuyén, Cushamen | €151,645 | 180 m² | €842/m² | 3 | 82 | 10 Dec 2026
 [4-bedroom house on two plots with a garden and barbecue in Avellaneda](https://realhunt.co/deal/ar-avellaneda-house-187k-cwqa) | Avellaneda, Buenos Aires | €186,896 | 246 m² | €760/m² | 4 | 84 | 14 Dec 2026
@@ -72,14 +72,14 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Setting: 1 in villages, 6 in towns.
 - Where: Buenos Aires (4), Buenos Aires Province (1), Córdoba (1), Cushamen (1).
 - Extras named in the listings: 5 with a garden, 5 with a terrace, 3 with a garage, 3 with a pool, 1 with a fireplace.
-- Scores: 82 to 88 out of 98. The best rated: [Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k).
+- Scores: 82 to 87 out of 98. The best rated: [Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k).
 - Newest, added 20 December 2026: [House in very good condition with a pool, garden and barbecue area in Almirante Brown](https://realhunt.co/deal/ar-almirante-brown-house-131k-dnxx). 7 of these homes were added in the last 30 days.
 
 ### Median price by region in Argentina
 
 Region | Homes | Median price
 Córdoba | 1 | €71,063
-Buenos Aires Province | 1 | €106,798
+Buenos Aires Province | 1 | €112,428
 [Buenos Aires](https://realhunt.co/homes/argentina/buenos-aires) | 4 | €130,792
 Cushamen | 1 | €151,645
 
@@ -91,7 +91,7 @@ Cushamen | 1 | €151,645
 
 #### How much does a house for sale in Argentina cost?
 
-Asking prices run from €71,063 to €186,896 across 7 homes. The median is €106,798, or €760/m².
+Asking prices run from €71,063 to €186,896 across 7 homes. The median is €112,428, or €760/m².
 
 #### What is the cheapest house for sale in Argentina?
 
@@ -109,7 +109,7 @@ By region [Buenos Aires 4](https://realhunt.co/homes/argentina/buenos-aires)
 
 By feature [With a garden 5](https://realhunt.co/cheap-houses/with-garden-in-argentina) [With a garage 3](https://realhunt.co/cheap-houses/with-garage-in-argentina)
 
-By country [United States 866](https://realhunt.co/homes/united-states) [Denmark 494](https://realhunt.co/homes/denmark) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 122](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 76](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 34](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Finland 13](https://realhunt.co/homes/finland) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Norway 6](https://realhunt.co/homes/norway) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 864](https://realhunt.co/homes/united-states) [Denmark 497](https://realhunt.co/homes/denmark) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 184](https://realhunt.co/homes/spain) [Greece 121](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 84](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Finland 20](https://realhunt.co/homes/finland) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Norway 7](https://realhunt.co/homes/norway) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 7 of these 7 homes were checked against the original listing in the last 30 days.
 
@@ -120,4 +120,4 @@ These listings come from green-acres.fr (6), green-acres.es (1). RealHunt is not
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Argentina](https://realhunt.co/sitemap/argentina)
 
 ---
-Source: https://realhunt.co/homes/argentina (RealHunt, 2026-12-23). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/argentina (RealHunt, 2026-12-24). Licence CC BY 4.0: quote it with a link to the page.

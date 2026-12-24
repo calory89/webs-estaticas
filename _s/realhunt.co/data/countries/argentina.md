@@ -1,8 +1,8 @@
 # Cheap homes in Argentina: key facts and every home on RealHunt
 
-On 23 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €106,798 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
+On 24 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €112,428 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/argentina · Updated 23 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/argentina · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
 
 ## Key facts
@@ -10,18 +10,18 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 | Fact | Value |
 | --- | --- |
 | Homes on RealHunt | 7 (small sample) |
-| Median asking price | €106,798 |
+| Median asking price | €112,428 |
 | Median price per m² | €760 (7 homes with a known size) |
 | Median size | 120 m² |
 | Cheapest and most expensive | €71,063 · €186,896 |
 | Median RealHunt score (70 to 98) | 84 |
-| Date of these figures | 23 December 2026 |
+| Date of these figures | 24 December 2026 |
 
 ## The 7 homes, best score first
 
 ### Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province
 
-€106,798 · Burzaco, Buenos Aires Province · 106 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-28
+€112,428 · Burzaco, Buenos Aires Province · 106 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
 
 Fully renovated house in Burzaco with 3 bedrooms and 106 m2 of living area. The home has a living room, a wooden mezzanine and a spacious kitchen-diner. Two bedrooms, a full bathroom and an enclosed winter garden with its own full bathroom complete the layout. Outside there is a front garden, a patio and an open rear garden with a built-in swimming pool. There is also a driveway with a sliding gate and 3,821 sq ft of land. Asking €106,798, about €1,008/m².
 

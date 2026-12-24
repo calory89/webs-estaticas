@@ -1,6 +1,6 @@
 Title: Homes for sale in Mexico (12, from €50,575) · RealHunt
 URL: https://realhunt.co/homes/mexico
-Updated: 2026-12-23
+Updated: 2026-12-24
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Homes for sale in Mexico
@@ -11,11 +11,11 @@ List last changed 20 November 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 91 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
-- [Cheapest€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 91 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cuautlancingo-68984)
-- [Most space for the money€195,300Five-bed stone and brick house with a Lake Chapala view terraceEl Tepehuaje, Jalisco245 m² · 5 bed · €797/m² · 33 days on RealHunt](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
+- [Best score€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 92 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
+- [Cheapest€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 92 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/cuautlancingo-68984)
+- [Most space for the money€195,300Five-bed stone and brick house with a Lake Chapala view terraceEl Tepehuaje, Jalisco245 m² · 5 bed · €797/m² · 34 days on RealHunt](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
 
-RealHunt lists 12 homes for sale in Mexico today, priced from €50,575 to €216,600. The cheapest costs €50,575: [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), in San Pedro Tlaquepaque (49 m², 2 bedrooms). The median price is €98,621 (€1,354/m²), against €106,500 (€789/m²) for the 3256 homes on RealHunt in 46 countries.
+RealHunt lists 12 homes for sale in Mexico today, priced from €50,575 to €216,600. The cheapest costs €50,575: [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), in San Pedro Tlaquepaque (49 m², 2 bedrooms). The median price is €98,621 (€1,354/m²), against €106,500 (€787/m²) for the 3268 homes on RealHunt in 46 countries.
 Can you buy here? Read this first
 Yes, but in the Restricted Zone (within 50 km of the coast or 100 km of borders, which covers Tulum and Playa del Carmen) only through a fideicomiso bank trust or a Mexican company; direct ownership elsewhere.
 
@@ -45,7 +45,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 23 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 24 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -53,18 +53,18 @@ Data of 23 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/mexico/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Mexico)
 
-- [Score 93€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 91 days on RealHuntCommunity fee not stated49 m², 2 bed.](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
-- [Score 89€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 91 days on RealHunt65 m², 2 bed.](https://realhunt.co/deal/tonala-70805)
-- [Score 88€195,300Five-bed stone and brick house with a Lake Chapala view terraceEl Tepehuaje, Jalisco245 m² · 5 bed · €797/m² · 33 days on RealHuntAsking MX$4,080,000 (about €195,300).](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
-- [Score 87€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 91 days on RealHuntCommunity fee not stated78 m², 3 bed, 2 bath.](https://realhunt.co/deal/cuautlancingo-68984)
-- [Score 86€216,600Colonial house with a pool and garden in Barrio de Santiago, Mérida centreMérida, Yucatán160 m² · 2 bed · €1,354/m² · 33 days on RealHuntAsking MX$4,450,000 (about €216,600) for Casa Ya'axche', a single-storey colonial house of 160 m² on a 279 m² plot in Barrio de Santiago, one of…](https://realhunt.co/deal/mx-merida-centro-colonial-house-pool-barrio-santiago-4-45m)
-- [Score 86€98,6212-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa89 m² · 2 bed · €1,108/m² · 91 days on RealHuntCommunity fee not statedAn 89 m² apartment with two bedrooms and two bathrooms in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-98621)
-- [Score 86€83,2982-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,388/m² · 91 days on RealHuntCommunity fee not stated60 m², 2 bed.](https://realhunt.co/deal/mazatlan-83298)
-- [Score 85€152,100Three-bedroom house in a gated estate with pool and tennisEl Marqués, Querétaro146 m² · 3 bed · €1,042/m² · 33 days on RealHuntCommunity fee not statedAsking MX$3,125,000 (about €152,100) for a three-year-old two-storey house of about 146 m² in Alleza Mirador, a gated estate in El Marqués on the…](https://realhunt.co/deal/mx-queretaro-el-marques-three-bed-house-pool-tennis-3-1m)
-- [Score 84€97,1002-bed, 2-bath apartment with pool in a gated Mazatlán complexMazatlán, Sinaloa65 m² · 2 bed · €1,494/m² · 79 days on RealHuntCommunity fee not statedA 65 m² apartment in Adora Residencial, a private gated community in Mazatlán: two bedrooms, two bathrooms and covered parking, with a pool…](https://realhunt.co/deal/mx-mazatlan-97k-889034)
-- [Score 84€83,4482-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,391/m² · 91 days on RealHuntCommunity fee not statedA 60 m² two-bedroom apartment in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-83448)
-- [Score 82€160,200Three-bedroom house in a gated complex with a poolPuerto Vallarta, Jalisco94 m² · 3 bed · €1,704/m² · 35 days on RealHuntCommunity fee not statedAsking MX$3,250,000 (about €160,200), and the advert says the price is negotiable, for a two-storey house of about 94 m² in the Rosales complex in…](https://realhunt.co/deal/mx-puerto-vallarta-three-bed-house-pool-condo-3-25m)
-- [Score 81€143,000Three-bedroom house in a gated community with a poolMazatlán, Sinaloa75 m² · 3 bed · €1,907/m² · 35 days on RealHuntCommunity fee not statedAsking MX$2,900,000 (about €143,000) for a two-storey house of about 75 m² in Coto San Julio, a gated cluster in the Hacienda del Seminario area…](https://realhunt.co/deal/mx-mazatlan-three-bed-house-gated-pool-2-9m)
+- [Score 93€50,5752-bed apartment in San Pedro Tlaquepaque, JaliscoSan Pedro Tlaquepaque, Jalisco49 m² · 2 bed · €1,032/m² · 92 days on RealHuntCommunity fee not stated49 m², 2 bed.](https://realhunt.co/deal/san-pedro-tlaquepaque-50575)
+- [Score 89€70,8052-bed house in Tonalá, JaliscoTonalá, Jalisco65 m² · 2 bed · €1,089/m² · 92 days on RealHunt65 m², 2 bed.](https://realhunt.co/deal/tonala-70805)
+- [Score 88€195,300Five-bed stone and brick house with a Lake Chapala view terraceEl Tepehuaje, Jalisco245 m² · 5 bed · €797/m² · 34 days on RealHuntAsking MX$4,080,000 (about €195,300).](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
+- [Score 87€68,9843-bed apartment in Cuautlancingo, PueblaCuautlancingo, Puebla78 m² · 3 bed · €884/m² · 92 days on RealHuntCommunity fee not stated78 m², 3 bed, 2 bath.](https://realhunt.co/deal/cuautlancingo-68984)
+- [Score 86€216,600Colonial house with a pool and garden in Barrio de Santiago, Mérida centreMérida, Yucatán160 m² · 2 bed · €1,354/m² · 34 days on RealHuntAsking MX$4,450,000 (about €216,600) for Casa Ya'axche', a single-storey colonial house of 160 m² on a 279 m² plot in Barrio de Santiago, one of…](https://realhunt.co/deal/mx-merida-centro-colonial-house-pool-barrio-santiago-4-45m)
+- [Score 86€98,6212-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa89 m² · 2 bed · €1,108/m² · 92 days on RealHuntCommunity fee not statedAn 89 m² apartment with two bedrooms and two bathrooms in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-98621)
+- [Score 86€83,2982-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,388/m² · 92 days on RealHuntCommunity fee not stated60 m², 2 bed.](https://realhunt.co/deal/mazatlan-83298)
+- [Score 85€152,100Three-bedroom house in a gated estate with pool and tennisEl Marqués, Querétaro146 m² · 3 bed · €1,042/m² · 34 days on RealHuntCommunity fee not statedAsking MX$3,125,000 (about €152,100) for a three-year-old two-storey house of about 146 m² in Alleza Mirador, a gated estate in El Marqués on the…](https://realhunt.co/deal/mx-queretaro-el-marques-three-bed-house-pool-tennis-3-1m)
+- [Score 84€97,1002-bed, 2-bath apartment with pool in a gated Mazatlán complexMazatlán, Sinaloa65 m² · 2 bed · €1,494/m² · 80 days on RealHuntCommunity fee not statedA 65 m² apartment in Adora Residencial, a private gated community in Mazatlán: two bedrooms, two bathrooms and covered parking, with a pool…](https://realhunt.co/deal/mx-mazatlan-97k-889034)
+- [Score 84€83,4482-bed apartment in Mazatlán, SinaloaMazatlán, Sinaloa60 m² · 2 bed · €1,391/m² · 92 days on RealHuntCommunity fee not statedA 60 m² two-bedroom apartment in Mazatlán, Sinaloa.](https://realhunt.co/deal/mazatlan-83448)
+- [Score 82€160,200Three-bedroom house in a gated complex with a poolPuerto Vallarta, Jalisco94 m² · 3 bed · €1,704/m² · 36 days on RealHuntCommunity fee not statedAsking MX$3,250,000 (about €160,200), and the advert says the price is negotiable, for a two-storey house of about 94 m² in the Rosales complex in…](https://realhunt.co/deal/mx-puerto-vallarta-three-bed-house-pool-condo-3-25m)
+- [Score 81€143,000Three-bedroom house in a gated community with a poolMazatlán, Sinaloa75 m² · 3 bed · €1,907/m² · 36 days on RealHuntCommunity fee not statedAsking MX$2,900,000 (about €143,000) for a two-storey house of about 75 m² in Coto San Julio, a gated cluster in the Hacienda del Seminario area…](https://realhunt.co/deal/mx-mazatlan-three-bed-house-gated-pool-2-9m)
 
 ### Compare the 12 homes, cheapest first
 
@@ -175,9 +175,9 @@ Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-mex
 
 In pounds and dollars [Under $100,000 5](https://realhunt.co/cheap-houses/under-100000-dollars-in-mexico)
 
-Neighbouring countries [United States 866](https://realhunt.co/homes/united-states)
+Neighbouring countries [United States 864](https://realhunt.co/homes/united-states)
 
-By country [United States 866](https://realhunt.co/homes/united-states) [Denmark 494](https://realhunt.co/homes/denmark) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 185](https://realhunt.co/homes/spain) [Greece 122](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 76](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 34](https://realhunt.co/homes/panama) [Brazil 28](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Finland 13](https://realhunt.co/homes/finland) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Norway 6](https://realhunt.co/homes/norway) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 864](https://realhunt.co/homes/united-states) [Denmark 497](https://realhunt.co/homes/denmark) [France 362](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 184](https://realhunt.co/homes/spain) [Greece 121](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 84](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 46](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Bolivia 20](https://realhunt.co/homes/bolivia) [Finland 20](https://realhunt.co/homes/finland) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Norway 7](https://realhunt.co/homes/norway) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 0 of these 12 homes were checked against the original listing in the last 30 days.
 
@@ -188,4 +188,4 @@ These listings come from casasyterrenos.com (12). RealHunt is not an estate agen
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Mexico](https://realhunt.co/sitemap/mexico)
 
 ---
-Source: https://realhunt.co/homes/mexico (RealHunt, 2026-12-23). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/mexico (RealHunt, 2026-12-24). Licence CC BY 4.0: quote it with a link to the page.

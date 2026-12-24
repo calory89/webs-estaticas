@@ -1,8 +1,8 @@
 # Casas baratas en Austria: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 3 casas en venta en Austria, revisadas una a una por una persona. En Austria, el precio de salida mediano de esas 3 casas es de 149.000 € (993 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 139.000 € y la más cara, 197.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Austria es solo orientativa.
+A 24 de diciembre de 2026, RealHunt publica 3 casas en venta en Austria, revisadas una a una por una persona. En Austria, el precio de salida mediano de esas 3 casas es de 149.000 € (993 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 139.000 € y la más cara, 197.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Austria es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/austria · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/austria · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/austria.json · PDF: https://realhunt.co/data/countries/austria.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/austria.json · PDF: https:
 | Superficie mediana | 150 m² |
 | La más barata y la más cara | 139.000 € · 197.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Las 3 casas, de mejor a peor nota
 

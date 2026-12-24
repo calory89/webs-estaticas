@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 - [52.949 € · Villa bien mantenida de 244 m² con tres salones en el centro de Balling](https://realhunt.co/es/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · nota 96 · 244 m² · 7 dorm.
 - [66.300 € · Casa de 3 dormitorios bien conservada con terraza y chimenea en Håsum, Jutlandia Occidental](https://realhunt.co/es/deal/dk-haasum-modernised-house-garden-66k) · Håsum, Jutlandia Occidental · nota 96 · 155 m² · 3 dorm.
 
-[Las 494 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
+[Las 497 casas en Dinamarca](https://realhunt.co/es/homes/denmark)
 
 [Gastos, impuestos y fuentes de Dinamarca](https://realhunt.co/es/costs/denmark) · [Calculadora de gastos de compra para Dinamarca](https://realhunt.co/es/buying-costs/denmark) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -67,4 +67,4 @@ Impuesto sobre los ingresos por alquiler: Un no residente que alquila una vivien
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/denmark (RealHunt, 2026-12-23)
+Fuente: https://realhunt.co/es/guide/denmark (RealHunt, 2026-12-24)

@@ -1,11 +1,11 @@
 ﻿month,country,homes_added,cheapest_eur,median_price_eur,best_home_url,best_home_score
 2026-12,United States,818,30090,172739,https://realhunt.co/deal/us-johnstown-house-63k-pfez,94
-2026-12,Denmark,267,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
+2026-12,Denmark,270,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
 2026-12,Sweden,174,17283,71610,https://realhunt.co/deal/se-hassela-house-37k-5261,95
 2026-12,France,105,28000,81700,https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6,91
 2026-12,Greece,72,38000,105000,https://realhunt.co/deal/gr-spartilas-house-69k-zfaa,93
+2026-12,Canada,65,55501,129425,https://realhunt.co/deal/ca-temiscaming-house-56k-f2ai,91
 2026-12,South Africa,60,21997,53008,https://realhunt.co/deal/za-kingsview-house-42k-kmtg,95
-2026-12,Canada,57,55501,129425,https://realhunt.co/deal/ca-temiscaming-house-56k-f2ai,91
 2026-12,Thailand,53,15065,48062,https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2,94
 2026-12,Poland,40,26722,56583,https://realhunt.co/deal/pl-wilkow-house-27k-asfc,93
 2026-12,Spain,32,65000,129000,https://realhunt.co/deal/es-oria-house-70k-d07q,90
@@ -30,7 +30,7 @@
 2026-12,Argentina,6,71063,130792,https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu,85
 2026-12,Chile,6,63980,94292,https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61,92
 2026-12,Colombia,6,37421,72291,https://realhunt.co/deal/co-narino-house-52k-6599,95
-2026-12,Norway,5,93317,98973,https://realhunt.co/deal/no-hoyanger-villa-99k-sh3,89
+2026-12,Norway,6,93317,103591,https://realhunt.co/deal/no-malm-house-150k-gm718,89
 2026-12,Belgium,3,99000,199000,https://realhunt.co/deal/be-herstal-house-99k-wi6v,91
 2026-12,Croatia,3,25000,110000,https://realhunt.co/deal/hr-cestica-house-25k-1m47,90
 2026-12,Germany,3,87000,89000,https://realhunt.co/deal/de-ruhla-house-89k-wi1a,81
@@ -76,7 +76,7 @@
 2026-11,Mauritius,2,99090,235000,https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k,88
 2026-11,Senegal,2,199500,205200,https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k,88
 2026-11,Tunisia,2,176874,205486,https://realhunt.co/deal/tn-midoun-furnished-villa-pool-garden-beach-205k,93
-2026-11,Argentina,1,106798,106798,https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k,88
+2026-11,Argentina,1,112428,112428,https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k,87
 2026-11,Belgium,1,249900,249900,https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k,78
 2026-11,Chile,1,105455,105455,https://realhunt.co/deal/cl-limache-ready-house-pool-valley-views-105k,89
 2026-11,Croatia,1,95000,95000,https://realhunt.co/deal/hr-vuksici-family-house-konoba-outbuildings-95k,88

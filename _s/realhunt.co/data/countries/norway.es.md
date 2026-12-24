@@ -1,24 +1,24 @@
 # Casas baratas en Noruega: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 6 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 6 casas es de 98.973 € (647 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 121.595 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Noruega es solo orientativa.
+A 24 de diciembre de 2026, RealHunt publica 7 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 7 casas es de 98.973 € (647 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 149.647 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Noruega es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
+| Casas en RealHunt | 7 (muestra pequeña) |
 | Precio de salida mediano | 98.973 € |
-| Precio mediano por m² | 647 € (5 casas de superficie conocida) |
-| Superficie mediana | 162 m² |
-| La más barata y la más cara | 65.431 € · 121.595 € |
+| Precio mediano por m² | 647 € (6 casas de superficie conocida) |
+| Superficie mediana | 188 m² |
+| La más barata y la más cara | 65.431 € · 149.647 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 2,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Cualquiera con los fondos puede comprar una propiedad en Noruega, y una parcela construida de hasta 2 decáreas normalmente no necesita concesión (konsesjon) ni autodeclaración; ser propietario de una propiedad no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Algunos municipios cobran impuesto sobre la propiedad (eiendomsskatt), como máximo el 4 por mil del valor tras una reducción de al menos el 30%, y algunos aplican además una deducción básica; muchos no cobran nada. |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -50,7 +50,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/norway
 
-## Las 6 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Villa blanca de 1916 con interiores modernos y vistas al fiordo en Høyanger
 
@@ -59,6 +59,14 @@ Guía completa: https://realhunt.co/es/guide/norway
 La última casa original del antiguo barrio de villas de Høyanger, de 1916 e incluida en el registro nacional de edificios antiguos, con interiores renovados hacia 2020. 197 m² en dos plantas con cuatro dormitorios: salón comedor con estufa de leña y puertas acristaladas a una pequeña terraza, cocina blanca, gran baño alicatado con lavadero, y otra sala y segundo baño arriba. Sótano con ocho trasteros y parcela de 445 m² con jardín. Vistas al pueblo, al fiordo de Høyanger y a las montañas, a 15 minutos a pie del centro. La planta de aluminio del pueblo queda cerca. Precio: 1.050.000 NOK (unos 98.973 €, 502 €/m²); los gastos de compra suman un 2,5 % de impuesto.
 
 https://realhunt.co/es/deal/no-hoyanger-villa-99k-sh3
+
+### Casa con estilo, cinco dormitorios y terrazas con vistas al fiordo en Malm
+
+149.647 € · Malm, Steinkjer, Trøndelag · 275 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-24
+
+Casa de 1953 bien cuidada, de 275 m², en una ladera de Malm, con terrazas y una pérgola con zona de estar que miran al fiordo. Cocina negra de hacia 2015 con barra de desayuno, salón redecorado hace poco con estufa de leña, comedor con bomba de calor y un gran baño alicatado con suelo radiante. Cinco dormitorios, sala en la buhardilla, sótano completo, cochera cubierta y caseta. El propietario actual cambió ventanas y revestimiento. Tiendas, guardería y colegio están a un paseo. El ayuntamiento no tiene certificado de fin de obra de la casa ni de la cochera de 2018, la parcela está en una zona cartografiada de precaución por deslizamientos y la caseta sobrepasa un poco el lindero, así que conviene preguntarlo a la agencia. Precio: 1.590.000 NOK (unos 149.650 €); los gastos de compra suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-malm-house-150k-gm718
 
 ### Casa actualizada en pueblo de montaña con cocina abierta cerca de Rondane, Folldal
 

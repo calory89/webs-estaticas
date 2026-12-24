@@ -1,24 +1,24 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 23 December 2026, RealHunt lists 494 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 494 homes is €86,400 (€507 per m², from the 492 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 24 December 2026, RealHunt lists 497 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 497 homes is €86,400 (€508 per m², from the 495 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/denmark · Updated 23 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/denmark · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 494 |
+| Homes on RealHunt | 497 |
 | Median asking price | €86,400 |
-| Median price per m² | €507 (492 homes with a known size) |
-| Median size | 155 m² |
+| Median price per m² | €508 (495 homes with a known size) |
+| Median size | 154 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
 | Median RealHunt score (70 to 98) | 89 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
 | Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value. |
-| Date of these figures | 23 December 2026 |
+| Date of these figures | 24 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 494 homes, best score first
+## The 497 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -2757,6 +2757,14 @@ A house from 1880 on a large, private plot framed by tall trees in the middle of
 
 https://realhunt.co/deal/dk-o-torslev-house-77k-7155
 
+### Bright House with Skylit Kitchen and Open Field Views near Skive
+
+€79,592 · Hvidbjerg, Spøttrup, Jutland · 129 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-24
+
+A bright, move-in ready house of 129 m² on a small gravel road just outside the village of Hvidbjerg, with views over open fields from the terrace and garden. The best room is the white kitchen, open to the living area under a sloping ceiling with large skylights. Four bedrooms, a bathroom with shower, a walk-in closet and a utility room, on an 859 m² plot. Trails, a lake and woodland are close, and Skive is a short drive away. Asking DKK 595,000 (about €79,600). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-hvidbjerg-villa-80k-ln7b
+
 ### Thatched 1850 country house with a wood stove near Gudme, Funen
 
 €79,732 · Gudme, Funen · 182 m² · RealHunt score 87 · added 2026-12-14
@@ -3341,6 +3349,14 @@ A 109 m² house from 1907 near Snedsted in Thy, with views over a lake and open 
 
 https://realhunt.co/deal/dk-snedsted-house-46k-0425
 
+### Move-In Ready Village House with Long Dining Room and Terrace in Balling
+
+€66,215 · Balling, Spøttrup, Jutland · 113 m² · RealHunt score 85 · added 2026-12-24
+
+A 113 m² house from 1900 in the middle of Balling, opposite the town park and close to the school and shops. It has been updated over the years and is ready to move into: white kitchen with wood worktops, plank floors, a dining room big enough for a very long table and a living room with a dark green wall. Outside there is a large terrace, several smaller ones, a garden and a big garage with workshop. Skive is about 10 minutes away by car. Asking DKK 495,000 (about €66,200). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-balling-villa-66k-ng25
+
 ### 1860 brick village house on a 2,746 m² plot near Hesnæs beach, Falster
 
 €66,332 · Bregninge, Falster · 149 m² · RealHunt score 85 · added 2026-12-14
@@ -3420,6 +3436,14 @@ https://realhunt.co/deal/dk-dybvad-99k-f51461
 A well-kept 1923 house of 133 m² on a quiet residential street, within walking distance of the centre of Brovst. White kitchen from 2006 open to the dining and living area with wood stove, a conservatory of 14 m² (1989), a newer bathroom with underfloor heating, a study or bedroom on the ground floor and a large bedroom with exposed beams and walk-in wardrobe upstairs. The easy 583 m² plot has a cosy garden and a wooden terrace, plus a 40 m² garage and shed. Asking DKK 750,000 (about €100,325, €754/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-brovst-villa-100k-cj7
+
+### Modernised Brick House with Large White Kitchen in Stenum
+
+€106,346 · Stenum, Brønderslev, Jutland · 161 m² · RealHunt score 85 · added 2026-12-24
+
+A 161 m² brick house that was rebuilt and modernised in 2013 with new floors and underfloor heating on the whole ground floor, a new kitchen, bathroom and roof, and repointed walls. The white kitchen has an island with bar seats and two built-in ovens. Heating is by an air-to-water heat pump from 2021, plus a wood stove. Easy-care garden, and an outbuilding with garage and hobby room. The house stands right on the road through the village. Asking DKK 795,000 (about €106,300). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-stenum-villa-106k-lk348
 
 ### Well-maintained updated 2-bedroom house with heat pump and land in Stouby, East Jutland
 

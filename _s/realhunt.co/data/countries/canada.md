@@ -1,24 +1,24 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 23 December 2026, RealHunt lists 76 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 76 homes is €127,100 (€903 per m², from the 76 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 24 December 2026, RealHunt lists 84 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 84 homes is €127,100 (€860 per m², from the 84 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/canada · Updated 23 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/canada · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 76 |
+| Homes on RealHunt | 84 |
 | Median asking price | €127,100 |
-| Median price per m² | €903 (76 homes with a known size) |
-| Median size | 140 m² |
+| Median price per m² | €860 (84 homes with a known size) |
+| Median size | 146 m² |
 | Cheapest and most expensive | €54,029 · €224,324 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
-| Date of these figures | 23 December 2026 |
+| Date of these figures | 24 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 76 homes, best score first
+## The 84 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -101,6 +101,14 @@ This brick house has 4 spacious bedrooms and views of Lac Saint-Jean. Its large,
 
 https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k
 
+### Renovated Furnished Bungalow with Ocean Views in Point Leamington
+
+€116,567 · Point Leamington, Newfoundland · 195 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-24
+
+A renovated two-bedroom bungalow sold fully furnished, 195 m² including the basement, on a long lot of about 22 by 99 metres. The kitchen has black cabinets, wood worktops and a coffee bar, and the living room has an electric fireplace and a big window towards the water. A back deck suits outdoor meals. It currently runs as a short-term rental. Heating is by electric baseboards. Asking C$179,000 (about €116,600).
+
+https://realhunt.co/deal/ca-point-leamington-bungalow-117k-pl862
+
 ### Updated five-bedroom house with a bathroom for every bedroom in Twillingate, Newfoundland
 
 €123,400 · Twillingate, Newfoundland · 203 m² · 5 bedrooms · RealHunt score 90 · added 2026-11-20
@@ -124,6 +132,22 @@ https://realhunt.co/deal/ca-metis-sur-mer-house-162k-j5n7
 A single-storey house of about 98 m² with four bedrooms and a bathroom near Ripon in Quebec's Outaouais region, on a mostly flat lot of about 2,350 m² bordered by the Saint-Sixte river and woodland. Inside there is a renovated open kitchen with an island, laminate floors and an unfinished basement. Highway 50 is about 15 minutes away, with services and major roads close by. Asking C$110,000 (about €71,184), about €726/m².
 
 https://realhunt.co/deal/ca-ripon-house-71k-c3uu
+
+### Updated Bungalow with Ocean Views and White Kitchen in Garnish
+
+€113,897 · Garnish, Burin Peninsula, Newfoundland · 187 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-24
+
+A three-bedroom home of 187 m² including the basement, in the coastal town of Garnish. The white kitchen has black appliances and a wood-topped island, and opens to the living room through a timber-framed doorway. The bathroom has been renovated, the central heat pump and roof shingles date from 2024, and the back deck looks out to the ocean. Downstairs there is a rec room, a bonus room (its window does not meet egress rules) and a part-unfinished basement with a workshop. Asking C$174,900 (about €113,900).
+
+https://realhunt.co/deal/ca-garnish-house-114k-gn441
+
+### Cape Cod-Style House with Custom Kitchen near Salmon Cove Beach
+
+€182,274 · Carbonear, near Salmon Cove Sands, Newfoundland · 284 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-24
+
+A yellow Cape Cod-style house of 284 m² on a 0.77-acre lot with mature trees, steps from the sandy beach of Salmon Cove. The custom kitchen mixes light wood and white cabinets with a large island and opens to a dining nook. There is a separate dining room, a sunroom with propane stove, new flooring, updated lighting and some new windows. Four bedrooms, attached garage with loft and a part-finished basement. The bathrooms are older and the listing says the house still awaits a few finishing touches. Asking C$279,900 (about €182,300).
+
+https://realhunt.co/deal/ca-carbonear-house-182k-cb139
 
 ### Updated 2-bed house in Bulyea, Saskatchewan
 
@@ -149,6 +173,14 @@ https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
 
 https://realhunt.co/deal/avonlea-68327
 
+### Character House with Updated Kitchen and Big Deck in Point Leamington
+
+€113,311 · Point Leamington, Newfoundland · 203 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-24
+
+A red two-storey house of 203 m² that keeps its original staircase and details. The recently updated kitchen has white cabinets, stainless appliances, a pantry and subway tiles, next to a large dining area. The living room has a white fireplace surround and French doors. Upstairs are three bedrooms, one with ensuite, and a landing sitting area that looks over the ocean. Behind the house is a big private deck with a firepit area. Asking C$174,000 (about €113,300).
+
+https://realhunt.co/deal/ca-point-leamington-house-113k-pl437
+
 ### Freshly painted three-bedroom house with ocean views in Hillsburn, Nova Scotia
 
 €124,000 · Hillsburn, Nova Scotia · 106 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-20
@@ -156,6 +188,22 @@ https://realhunt.co/deal/avonlea-68327
 Asking C$194,900 (about €124,000) for a three-bedroom house of about 106 m² on a hillside plot in Hillsburn, a shore village on the Bay of Fundy about 10 minutes from Annapolis Royal. The aerial photos show the sea just below. It is move-in ready, with a freshly painted exterior and new windows. The main floor has a large country kitchen with an island, a dining room, a living room with a pellet stove and a sea view, and a big bathroom with soaker tub and walk-in shower. Upstairs are the three bedrooms and a storage room. Outside are raised garden beds, a shed, a deck and a viewing platform.
 
 https://realhunt.co/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k
+
+### Bright House near Gros Morne National Park and Woody Point
+
+€139,945 · Bonne Bay, near Woody Point, Newfoundland · 219 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-24
+
+A well-maintained 1995 home of 219 m² including the basement, minutes from Woody Point and Gros Morne National Park. The white kitchen with green island has been refinished, the dining room opens to the patio, and the main bedroom has its own deck and walk-in closet. Since 2024 it has had new heat pumps on both levels, fresh paint, two exterior doors and a new deck, under a metal roof. The walkout basement has a full bathroom but still needs finishing to become living space. Attached garage. Asking C$214,900 (about €139,900).
+
+https://realhunt.co/deal/ca-bonne-bay-house-140k-bb718
+
+### Bay-View House with Vaulted Living Room and Two Garages in Winterbrook
+
+€143,201 · Winterbrook, Bonavista Bay, Newfoundland · 209 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-24
+
+A well-maintained 1995 house of 209 m² with wide views of the bay. The living room has a vaulted wood ceiling, an electric fireplace and a wall of windows that opens to a large front deck. Upstairs is one very large bedroom with ensuite and walk-in closet; the second bedroom, a bathroom and a rec room are in the basement. Outside there are two big detached garages, a barn with a loft and a paved drive. Shingles are from 2018 and the heat pumps from 2020. The public boat launch is minutes away. Asking C$219,900 (about €143,200).
+
+https://realhunt.co/deal/ca-winterbrook-house-143k-wb665
 
 ### Renovated 3-bedroom house with open plan kitchen and land in Saint-Fabien, Quebec
 
@@ -277,6 +325,14 @@ A roomy house at 184 Rue Principale in the heart of Les Méchins, on the Gaspé 
 
 https://realhunt.co/deal/ca-les-mechins-house-122k-ldm9
 
+### Hillside House with Pond, Balcony and Double Garage in Rose Blanche
+
+€126,986 · Rose Blanche, Newfoundland · 253 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-24
+
+A quality-built 1995 house of 253 m² on a hill, with a large pond connected to the property. The main floor has arched doorways, a cream kitchen with stainless appliances and an open living and dining room with a fireplace and sliding doors to the balcony. Three bedrooms and two full bathrooms, including a main bedroom with ensuite and two closets. The lower level holds the double garage, a workshop and a wood stove. Rose Blanche is a remote coastal village on the south-west tip of Newfoundland. Asking C$195,000 (about €127,000).
+
+https://realhunt.co/deal/ca-rose-blanche-house-127k-rb140
+
 ### Updated character house with a wood stove and workshop in Liverpool, Nova Scotia
 
 €140,000 · Liverpool, Nova Scotia · 155 m² · 3 bedrooms · RealHunt score 85 · added 2026-11-20
@@ -284,6 +340,14 @@ https://realhunt.co/deal/ca-les-mechins-house-122k-ldm9
 Asking C$220,000 (about €140,000) for a 1935 house of about 155 m², a few minutes from downtown Liverpool, a harbour town on Nova Scotia's South Shore about 90 minutes from Halifax. Much of the work is done: refinished original wood floors, a renovated kitchen with custom cabinets, wooden worktops and a cast-iron farmhouse sink, replastered and painted walls, updated wiring and plumbing, new gutters and a certified wood stove in the newly insulated living room. There is a bathroom with shower downstairs, a new half bath upstairs and a flexible two-plus-one bedroom layout. Outside are a large workshop and a stocked woodshed.
 
 https://realhunt.co/deal/ca-liverpool-ns-updated-character-house-workshop-220k
+
+### Move-In Ready House Renovated in 2019 with Decks in Bay Roberts
+
+€162,738 · Bay Roberts, Newfoundland · 197 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-24
+
+A split-level home of 197 m², almost completely renovated in 2019 and ready to move into. The eat-in kitchen has warm wood cabinets and stainless appliances and opens to a large living room with dark floors and wood-clad accent walls. Two bedrooms, a renovated bathroom and laundry are on the main floor; below are a very large rec room, two more rooms and a second full bathroom. Outside there are wooden decks and a lawn. The propane fireplace needs a new tank. Furniture is optional. Asking C$249,900 (about €162,700).
+
+https://realhunt.co/deal/ca-bay-roberts-house-163k-br591
 
 ### Spacious multi-generation house with a sunroom and outbuildings on 2,100 m² in Pontiac
 

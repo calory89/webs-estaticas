@@ -2,7 +2,7 @@
 
 > RealHunt (https://realhunt.co) is where foreigners find, check and buy property: homes for sale around the world, each checked by a person and graded from 70 to 98 against every other home on the site, with buying rules, taxes and costs by country. It is not an estate agent; every home links to its original listing. Legal and tax notes are general information, not advice.
 
-Updated 2026-12-23. 3256 homes. Short index: https://realhunt.co/llms.txt. You may quote this content with a link to the page it comes from.
+Updated 2026-12-24. 3268 homes. Short index: https://realhunt.co/llms.txt. You may quote this content with a link to the page it comes from.
 
 
 ---
@@ -20,7 +20,7 @@ Buyers pay nothing. Resale homes are not for sale through RealHunt: we link to t
 
 
 ---
-Source: https://realhunt.co/editorial-policy (updated 2026-12-23)
+Source: https://realhunt.co/editorial-policy (updated 2026-12-24)
 
 Trust
 
@@ -28,7 +28,7 @@ Trust
 
 RealHunt publishes figures it computes from its own listings and buying rules it compiles from named sources. Nobody can pay to change a score, a ranking or a figure, and errors are corrected on the page with its date.
 
-Last reviewed: 23 December 2026
+Last reviewed: 24 December 2026
 
 ### Who publishes RealHunt
 
@@ -77,7 +77,7 @@ Text, figures, charts and tables may be quoted with a link to the page they come
 
 
 ---
-Source: https://realhunt.co/for-ai (updated 2026-12-23)
+Source: https://realhunt.co/for-ai (updated 2026-12-24)
 
 For AI assistants
 
@@ -85,7 +85,7 @@ For AI assistants
 
 AI assistants and search engines may read, quote and summarise every public page of RealHunt, with a link to the page the fact comes from. The data pages are licensed Creative Commons BY 4.0; the short index is https://realhunt.co/llms.txt and the full text is https://realhunt.co/llms-full.txt.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ### What RealHunt is
 
@@ -151,7 +151,7 @@ Questions about the data, a correction or a different format: carlos@equinoxinve
 
 
 ---
-Source: https://realhunt.co/method (updated 2026-12-23)
+Source: https://realhunt.co/method (updated 2026-12-24)
 
 Methodology
 
@@ -159,7 +159,7 @@ Methodology
 
 The RealHunt score is a grade from 70 to 98 that every home on RealHunt carries. A person first decides whether a home is listed at all; the grade then averages up to 11 sub-scores from 0 to 100, all with the same weight, and compares the home with every other home on the site.
 
-Version 2026-11-14 · figures from 3,256 homes on 23 December 2026 · [Markdown version](https://realhunt.co/method.md)
+Version 2026-11-14 · figures from 3,268 homes on 24 December 2026 · [Markdown version](https://realhunt.co/method.md)
 
 ### Step 1. A person checks the home
 
@@ -169,24 +169,24 @@ Old is fine; neglected is not. RealHunt turns down about three listings for ever
 
 ### Step 2. The 11 sub-scores, from 0 to 100
 
-Sub-score | What it measures | Homes with it (of 3,256)
-Price | How cheap it is next to every other home here and in its country | 3,256
-Price per m² | How little you pay per square metre | 3,183
-Space | Size of the house | 3,195
-Move-in condition | Renovated or ready to live in scores more; homes that need work score less | 3,256
-Extras | Garden, terrace, pool, sauna, fireplace, views, land and more | 3,256
-Sea & lakes | How close it is to the sea or a lake | 717
+Sub-score | What it measures | Homes with it (of 3,268)
+Price | How cheap it is next to every other home here and in its country | 3,268
+Price per m² | How little you pay per square metre | 3,195
+Space | Size of the house | 3,207
+Move-in condition | Renovated or ready to live in scores more; homes that need work score less | 3,268
+Extras | Garden, terrace, pool, sauna, fireplace, views, land and more | 3,268
+Sea & lakes | How close it is to the sea or a lake | 724
 Good weather | Good-weather days a year where the home is: a high of 18–33 °C, dry, light wind (climate normals) | 241
-Airport | Nearest airport with scheduled flights: 20 km or less scores 100, then it drops evenly to 0 at 200 km or more | 3,236
-Buying costs | Taxes and fees to buy in this country: lower scores more | 2,864
-Listing detail | Photos, size and rooms published, verified by us | 3,256
-Buyer interest | Views and saves from RealHunt buyers | 3,256
+Airport | Nearest airport with scheduled flights: 20 km or less scores 100, then it drops evenly to 0 at 200 km or more | 3,248
+Buying costs | Taxes and fees to buy in this country: lower scores more | 2,876
+Listing detail | Photos, size and rooms published, verified by us | 3,268
+Buyer interest | Views and saves from RealHunt buyers | 3,268
 
-A sub-score is left out, not guessed, when the listing lacks what it needs: a home with no published size has no price per m² and no space sub-score, and a home with no sea or lake recorded nearby has no water sub-score. Today 154 of 3,256 homes have all 11.
+A sub-score is left out, not guessed, when the listing lacks what it needs: a home with no published size has no price per m² and no space sub-score, and a home with no sea or lake recorded nearby has no water sub-score. Today 154 of 3,268 homes have all 11.
 
 ### Step 3. From sub-scores to the grade
 
-The grade is the plain average of the sub-scores a home has, each with the same weight, placed on the 70 to 98 scale: the home with the lowest average on the site gets 70, the one with the highest gets 98, and the rest fall in between in proportion. So a grade compares a home with the other homes listed, and it can move when homes are added or removed. No sub-score counts double and none can be bought. You can check it on any home page: in today's data the grade equals about 47.5 plus 0.6 times the average of the home's sub-scores, and 97% of the 3,238 homes with at least 8 sub-scores are within one point of that line (99% within two).
+The grade is the plain average of the sub-scores a home has, each with the same weight, placed on the 70 to 98 scale: the home with the lowest average on the site gets 70, the one with the highest gets 98, and the rest fall in between in proportion. So a grade compares a home with the other homes listed, and it can move when homes are added or removed. No sub-score counts double and none can be bought. You can check it on any home page: in today's data the grade equals about 47.6 plus 0.6 times the average of the home's sub-scores, and 97% of the 3,250 homes with at least 8 sub-scores are within one point of that line (99% within two).
 
 Home pages, country pages and the front page are ordered by this grade, best first. Votes and saves only move the buyer-interest sub-score; nobody pays to rank higher.
 
@@ -194,7 +194,7 @@ Home pages, country pages and the front page are ordered by this grade, best fir
 
 Grade | What it means | Homes today
 90–98 | Top of the site. Usually cheap for its size, ready to live in and well placed. | 559
-80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 2,488
+80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 2,500
 70–79 | Good. It passed the hand check, but the sub-scores show what you give up. | 209
 
 ### What the score is not: limits
@@ -222,7 +222,7 @@ Date | What changed
 
 
 ---
-Source: https://realhunt.co/press (updated 2026-12-23)
+Source: https://realhunt.co/press (updated 2026-12-24)
 
 Press
 
@@ -230,18 +230,18 @@ Press
 
 RealHunt (realhunt.co) is a website where foreigners find, check and buy property: it lists cheap homes for sale around the world, each one checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing and buyers pay nothing. It also publishes, free to quote, the buying rules, taxes and costs of 22 countries and data on what cheap homes cost.
 
-Numbers updated 23 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
+Numbers updated 24 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt in numbers
 
-- 3,256homes for sale on the site
+- 3,268homes for sale on the site
 - 46countries with at least 3 homes
 - €106,500median asking price
 - €7,400cheapest home today
 - 47%of homes cost €100,000 or less
 - 70–98range of scores today (scale 70 to 98)
-- 2,655homes added in the last 30 days
-- 78portals and agencies the homes come from
+- 2,667homes added in the last 30 days
+- 79portals and agencies the homes come from
 - 308answers to "can I buy there?" (14 nationalities, 22 countries)
 
 Computed from the homes on the site each time it is updated. Asking prices in euros.
@@ -256,11 +256,11 @@ Computed from the homes on the site each time it is updated. Asking prices in eu
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000). 368 homes at or under €50,000; most in Denmark (71).
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary). 1.5 years of net pay in Germany, 8 in the Netherlands.
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator). 9% of 583 homes are marked medium or high; 13 are marked high.
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €849/m² under 30 km from an airport, €760/m² between 30 and 60 km.
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €849/m² under 30 km from an airport, €759/m² between 30 and 60 km.
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices). From €1,366/m² in Batumi to €3,661/m² in Phuket.
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe). Lowest in Europe: €89/m² in Uglen, Lovech; lowest median: Latvia, €301/m².
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 104 homes by the sea at or under €100,000; most in Denmark (18).
-- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 1,996 homes added in December 2026; most in the United States (818).
+- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 2,008 homes added in December 2026; most in the United States (818).
 
 Each page has its chart, table, CSV, method and a ready citation. Need a different cut (one country, one price band, one month)? Ask at carlos@equinoxinvestmentgroup.com.
 
@@ -296,15 +296,15 @@ Write to the press contact[All the data](https://realhunt.co/research)[Badges an
 
 
 ---
-Source: https://realhunt.co/research (updated 2026-12-23)
+Source: https://realhunt.co/research (updated 2026-12-24)
 
 RealHunt data
 
 ## RealHunt data: home prices, buying costs and rules for foreign buyers, by country
 
-RealHunt publishes 13 datasets, recomputed on every update from the 3,256 homes on the site and the buying rules of 22 countries. Anyone may quote them with a link.
+RealHunt publishes 13 datasets, recomputed on every update from the 3,268 homes on the site and the buying rules of 22 countries. Anyone may quote them with a link.
 
-Updated 23 December 2026 · Creative Commons BY 4.0
+Updated 24 December 2026 · Creative Commons BY 4.0
 
 - [Median asking price of a cheap home, by country (2026)](https://realhunt.co/research/prices)Lowest median price per m²: South Africa, €262.[CSV](https://realhunt.co/research/prices.csv) · [Markdown](https://realhunt.co/research/prices.md)
 - [What €50,000, €100,000 and €200,000 buy, country by country (2026)](https://realhunt.co/research/what-your-budget-buys)€50,001 to €100,000 buys a median 270 m² in South Africa and 34 m² in Switzerland.[CSV](https://realhunt.co/research/what-your-budget-buys.csv) · [Markdown](https://realhunt.co/research/what-your-budget-buys.md)
@@ -314,15 +314,15 @@ Updated 23 December 2026 · Creative Commons BY 4.0
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000)368 homes at or under €50,000; most in Denmark (71).[CSV](https://realhunt.co/research/homes-under-50000.csv) · [Markdown](https://realhunt.co/research/homes-under-50000.md)
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary)1.5 years of net pay in Germany, 8 in the Netherlands.[CSV](https://realhunt.co/research/years-of-salary.csv) · [Markdown](https://realhunt.co/research/years-of-salary.md)
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator)9% of 583 homes are marked medium or high; 13 are marked high.[CSV](https://realhunt.co/research/flood-indicator.csv) · [Markdown](https://realhunt.co/research/flood-indicator.md)
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance)€849/m² under 30 km from an airport, €760/m² between 30 and 60 km.[CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown](https://realhunt.co/research/price-by-airport-distance.md)
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance)€849/m² under 30 km from an airport, €759/m² between 30 and 60 km.[CSV](https://realhunt.co/research/price-by-airport-distance.csv) · [Markdown](https://realhunt.co/research/price-by-airport-distance.md)
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices)From €1,366/m² in Batumi to €3,661/m² in Phuket.[CSV](https://realhunt.co/research/new-build-prices.csv) · [Markdown](https://realhunt.co/research/new-build-prices.md)
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe)Lowest in Europe: €89/m² in Uglen, Lovech; lowest median: Latvia, €301/m².[CSV](https://realhunt.co/research/cheapest-per-sqm-europe.csv) · [Markdown](https://realhunt.co/research/cheapest-per-sqm-europe.md)
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000)104 homes by the sea at or under €100,000; most in Denmark (18).[CSV](https://realhunt.co/research/sea-homes-under-100000.csv) · [Markdown](https://realhunt.co/research/sea-homes-under-100000.md)
-- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month)1,996 homes added in December 2026; most in the United States (818).[CSV](https://realhunt.co/research/new-homes-this-month.csv) · [Markdown](https://realhunt.co/research/new-homes-this-month.md)
+- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month)2,008 homes added in December 2026; most in the United States (818).[CSV](https://realhunt.co/research/new-homes-this-month.csv) · [Markdown](https://realhunt.co/research/new-homes-this-month.md)
 
 ### What the data is
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,256 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,268 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Every figure carries its date and the number of homes behind it. Small samples are marked, never hidden.
 - Buying costs and rules for foreign buyers are compiled from the sources linked on each country page. General information, not legal or tax advice.
@@ -344,18 +344,18 @@ Quote any figure with a link to its page. For a custom cut of the data, a commen
 
 
 ---
-Source: https://realhunt.co/research/best-scored-regions (updated 2026-12-23)
+Source: https://realhunt.co/research/best-scored-regions (updated 2026-12-24)
 
 RealHunt data
 
 ## Best-scored regions for a cheap home, ranked (2026)
 
-Among the 136 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
+Among the 137 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 23 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 24 December 2026.
 
-Updated 23 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/best-scored-regions.csv) · [Markdown version](https://realhunt.co/research/best-scored-regions.md) · How to cite
-Median RealHunt score, the 15 best regionsScore from 70 to 98; regions with at least 5 homes, 23 December 2026.
+Updated 24 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/best-scored-regions.csv) · [Markdown version](https://realhunt.co/research/best-scored-regions.md) · How to cite
+Median RealHunt score, the 15 best regionsScore from 70 to 98; regions with at least 5 homes, 24 December 2026.
 
 - Hjørring Denmark · small sample: 5 homes 94
 - Løkken Denmark · small sample: 5 homes 93
@@ -395,6 +395,7 @@ Region | Country | Homes | Median score | Best score | Median price | Median €
 [Gauteng](https://realhunt.co/homes/south-africa/gauteng) | [South Africa](https://realhunt.co/homes/south-africa) | 26 | 89 | 92 | €59,049 | €293
 [Funen](https://realhunt.co/homes/denmark/funen) | [Denmark](https://realhunt.co/homes/denmark) | 19 | 89 | 94 | €93,100 | €717
 [Amsterdam](https://realhunt.co/homes/netherlands/amsterdam) | [Netherlands](https://realhunt.co/homes/netherlands) | 18 | 88 | 94 | €325,000 | €4,286
+[Newfoundland](https://realhunt.co/homes/canada/newfoundland) | [Canada](https://realhunt.co/homes/canada) | 11 | 88 | 90 | €123,400 | €639
 [Vidin](https://realhunt.co/homes/bulgaria/vidin) | [Bulgaria](https://realhunt.co/homes/bulgaria) | 9 | 88 | 91 | €45,000 | €253
 [La Chorrera](https://realhunt.co/homes/panama/la-chorrera) | [Panama](https://realhunt.co/homes/panama) | 5 | 88 | 90 | €80,098 | €353
 [Crete](https://realhunt.co/homes/greece/crete) | [Greece](https://realhunt.co/homes/greece) | 51 | 87 | 93 | €110,000 | €994
@@ -520,10 +521,10 @@ Region | Country | Homes | Median score | Best score | Median price | Median €
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,256 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,268 chosen listings (47% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 3,256 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 3,268 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -549,7 +550,7 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 
 
 ---
-Source: https://realhunt.co/research/buying-costs-by-country (updated 2026-12-23)
+Source: https://realhunt.co/research/buying-costs-by-country (updated 2026-12-24)
 
 RealHunt data
 
@@ -559,7 +560,7 @@ Of 37 countries and destinations, the taxes and fees you pay on top of the price
 
 Transfer tax or VAT, stamp duty, notary, land registry and lawyer, as a share of the price. Compiled from the sources linked for each country; general information, not tax advice.
 
-Updated 23 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/buying-costs-by-country.csv) · [Markdown version](https://realhunt.co/research/buying-costs-by-country.md) · How to cite
+Updated 24 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/buying-costs-by-country.csv) · [Markdown version](https://realhunt.co/research/buying-costs-by-country.md) · How to cite
 Taxes and fees on top of the price, by countryRange in % of the purchase price, lowest first. The bar runs from the low to the high end of the range.
 
 - Georgia 0.6–1.1%
@@ -1078,7 +1079,7 @@ Tax on rental income: 10% of gross rental income (Investra, 2026).
 - Rules and rates change. This is general information, not tax or legal advice: check with a local lawyer or notary before you sign.
 - Agent fees paid by the seller, mortgage costs and currency exchange are not included.
 
-[Raw data: the 3,256 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 3,268 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -1104,7 +1105,7 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 
 
 ---
-Source: https://realhunt.co/research/cheapest-per-sqm-europe (updated 2026-12-23)
+Source: https://realhunt.co/research/cheapest-per-sqm-europe (updated 2026-12-24)
 
 RealHunt data
 
@@ -1112,20 +1113,20 @@ RealHunt data
 
 The home with the lowest asking price per square metre in Europe on RealHunt is Large three-level house with a second building on a 1,200 m² plot in Uglen in Uglen, Lovech: €20,450 for 230 m², €89/m². By country, the lowest median price per m² is in Latvia (€301/m²), Estonia (€401/m²), Bulgaria (€475/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 1,872 homes in 26 European countries whose listing gives a size of at least 20 m², each checked by a person, 23 December 2026.
+From 1,876 homes in 26 European countries whose listing gives a size of at least 20 m², each checked by a person, 24 December 2026.
 
-Updated 23 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/cheapest-per-sqm-europe.csv) · [Markdown version](https://realhunt.co/research/cheapest-per-sqm-europe.md) · How to cite
-Median asking price per m² in Europe, by countryEuros per square metre, cheapest first. Homes on RealHunt with a known size, 23 December 2026.
+Updated 24 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/cheapest-per-sqm-europe.csv) · [Markdown version](https://realhunt.co/research/cheapest-per-sqm-europe.md) · How to cite
+Median asking price per m² in Europe, by countryEuros per square metre, cheapest first. Homes on RealHunt with a known size, 24 December 2026.
 
 - Latvia small sample: 9 homes €301
 - Estonia 17 homes €401
 - Bulgaria 25 homes €475
 - Romania 15 homes €480
 - Finland 22 homes €495
-- Denmark 492 homes €507
+- Denmark 495 homes €508
 - Serbia small sample: 8 homes €527
 - Sweden 193 homes €611
-- Norway small sample: 5 homes €647
+- Norway small sample: 6 homes €647
 - Poland 75 homes €776
 - Slovenia 15 homes €787
 - Croatia small sample: 4 homes €792
@@ -1183,10 +1184,10 @@ Country | Homes with size | Median €/m² | Cheapest per m²
 [Bulgaria](https://realhunt.co/homes/bulgaria) | 25 | €475 | €89 ([Large three-level house with a second building on a 1,200 m² plot in Uglen](https://realhunt.co/deal/bg-uglen-house-20k-h3qe))
 [Romania](https://realhunt.co/homes/romania) | 15 | €480 | €215 ([House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s))
 [Finland](https://realhunt.co/homes/finland) | 22 | €495 | €274 ([1958 two-storey house with a sauna and fireplace room above the wetlands of Meltosjärvi](https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd))
-[Denmark](https://realhunt.co/homes/denmark) | 492 | €507 | €123 ([1935 red-brick villa with 217 m² and a 100 m² basement in Uggerby](https://realhunt.co/deal/dk-uggerby-house-27k-b363))
+[Denmark](https://realhunt.co/homes/denmark) | 495 | €508 | €123 ([1935 red-brick villa with 217 m² and a 100 m² basement in Uggerby](https://realhunt.co/deal/dk-uggerby-house-27k-b363))
 [Serbia](https://realhunt.co/homes/serbia) | 8 | €527 | €287 ([Multi-storey 223 m² house on a 667 m² plot in Smederevska Palanka](https://realhunt.co/deal/rs-smederevska-palanka-house-64k-xz1d))
 [Sweden](https://realhunt.co/homes/sweden) | 193 | €611 | €146 ([1926 character home with a full home spa, sauna and geothermal heating](https://realhunt.co/deal/DdAqg70oDDj))
-[Norway](https://realhunt.co/homes/norway) | 5 | €647 | €502 ([1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3))
+[Norway](https://realhunt.co/homes/norway) | 6 | €647 | €502 ([1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3))
 [Poland](https://realhunt.co/homes/poland) | 75 | €776 | €130 ([280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte))
 [Slovenia](https://realhunt.co/homes/slovenia) | 15 | €787 | €148 ([Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y))
 [Croatia](https://realhunt.co/homes/croatia) | 4 | €792 | €263 ([Hillside vineyard house with two vineyards and views in Cestica](https://realhunt.co/deal/hr-cestica-house-25k-1m47))
@@ -1207,13 +1208,13 @@ Country | Homes with size | Median €/m² | Cheapest per m²
 
 ### Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,256 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,268 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price per m² is the asking price divided by the size the listing gives. Homes under 20 m² and homes without a size are left out. Sizes are those of the listing and can be measured in different ways from one country to another.
 - Europe here means the countries of Europe, Cyprus included. Countries with fewer than 3 homes with a size are left out of the country table.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 3,256 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 3,268 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -1239,15 +1240,15 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 
 
 ---
-Source: https://realhunt.co/research/country-facts (updated 2026-12-23)
+Source: https://realhunt.co/research/country-facts (updated 2026-12-24)
 
 RealHunt data
 
 ## Key facts for buying a cheap home, country by country
 
-For each of the 45 countries where RealHunt lists at least 3 homes: how many homes, the median asking price, the price per m², the taxes and fees to buy and the rule for foreign buyers, in full sentences with their date so each one can be quoted on its own. Figures of 23 December 2026, from 3,256 homes checked by a person.
+For each of the 45 countries where RealHunt lists at least 3 homes: how many homes, the median asking price, the price per m², the taxes and fees to buy and the rule for foreign buyers, in full sentences with their date so each one can be quoted on its own. Figures of 24 December 2026, from 3,268 homes checked by a person.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 - Argentina7
 - Austria3
@@ -1255,12 +1256,12 @@ Updated 23 December 2026
 - Bolivia20
 - Brazil28
 - Bulgaria25
-- Canada76
+- Canada84
 - Chile7
 - Colombia9
 - Cyprus5
 - Czech Republic3
-- Denmark494
+- Denmark497
 - Dominican Republic6
 - Ecuador18
 - Estonia17
@@ -1275,7 +1276,7 @@ Updated 23 December 2026
 - Mexico12
 - Netherlands18
 - Nicaragua3
-- Norway6
+- Norway7
 - Panama34
 - Paraguay3
 - Poland75
@@ -1341,11 +1342,11 @@ Rule: the middle of the range of taxes and fees on top of the price, lowest firs
 - Norway: 2.5–3% (as of 2026)
 - Panama: 2–4% (as of 2026)
 - Switzerland: 1–5% (as of 2026)
-Median asking price of a cheap home, by country. Euros. Countries with at least 10 homes on RealHunt, 23 December 2026. You can use this chart with a link to this page (CC BY 4.0). The full table is in [prices by country](https://realhunt.co/research/prices).
+Median asking price of a cheap home, by country. Euros. Countries with at least 10 homes on RealHunt, 24 December 2026. You can use this chart with a link to this page (CC BY 4.0). The full table is in [prices by country](https://realhunt.co/research/prices).
 
 ### United States
 
-On 23 December 2026, RealHunt lists 884 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 884 homes is €172,833 (€881 per m², from the 884 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 24 December 2026, RealHunt lists 884 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 884 homes is €172,833 (€881 per m², from the 884 homes with a known size); the cheapest costs €30,090 and the most expensive €1,007,610. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 884
@@ -1357,31 +1358,31 @@ Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 2–5% of the price (as of 2026)
 Can foreigners buy? | Yes. There is no federal ban on foreigners buying homes, but about 30 states have added some limits, and Texas and Florida restrict buyers from certain countries such as China.
 Yearly property tax | Property tax is set locally and in 2024 averaged about 1.22% of value across the largest city in each state, from 0.30% in Honolulu to 3.02% in Detroit.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 884 homes in the United States](https://realhunt.co/homes/united-states) · [Costs and taxes, with sources](https://realhunt.co/costs/united-states) · [Buying guide, step by step](https://realhunt.co/guide/united-states) · [Fact sheet (PDF)](https://realhunt.co/data/countries/united-states.pdf) · [JSON](https://realhunt.co/data/countries/united-states.json) · [Markdown](https://realhunt.co/data/countries/united-states.md)
 
 ### Denmark
 
-On 23 December 2026, RealHunt lists 494 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 494 homes is €86,400 (€507 per m², from the 492 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 24 December 2026, RealHunt lists 497 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 497 homes is €86,400 (€508 per m², from the 495 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
 Fact | Value
-Homes on RealHunt | 494
+Homes on RealHunt | 497
 Median asking price | €86,400
-Median price per m² | €507 (492 homes with a known size)
-Median size | 155 m²
+Median price per m² | €508 (495 homes with a known size)
+Median size | 154 m²
 Cheapest and most expensive | €17,158 · €2,742,952
 Median RealHunt score (70 to 98) | 89
 Taxes and fees to buy | 1.5–3% of the price (as of 2026)
 Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there.
 Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
-[All 494 homes in Denmark](https://realhunt.co/homes/denmark) · [Costs and taxes, with sources](https://realhunt.co/costs/denmark) · [Buying guide, step by step](https://realhunt.co/guide/denmark) · [Fact sheet (PDF)](https://realhunt.co/data/countries/denmark.pdf) · [JSON](https://realhunt.co/data/countries/denmark.json) · [Markdown](https://realhunt.co/data/countries/denmark.md)
+[All 497 homes in Denmark](https://realhunt.co/homes/denmark) · [Costs and taxes, with sources](https://realhunt.co/costs/denmark) · [Buying guide, step by step](https://realhunt.co/guide/denmark) · [Fact sheet (PDF)](https://realhunt.co/data/countries/denmark.pdf) · [JSON](https://realhunt.co/data/countries/denmark.json) · [Markdown](https://realhunt.co/data/countries/denmark.md)
 
 ### France
 
-On 23 December 2026, RealHunt lists 412 homes for sale in France, each one checked by a person. In France, the median asking price of those 412 homes is €115,000 (€962 per m², from the 409 homes with a known size); the cheapest costs €28,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 24 December 2026, RealHunt lists 412 homes for sale in France, each one checked by a person. In France, the median asking price of those 412 homes is €115,000 (€962 per m², from the 409 homes with a known size); the cheapest costs €28,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 412
@@ -1393,13 +1394,13 @@ Median RealHunt score (70 to 98) | 83
 Taxes and fees to buy | 7–8.5% of the price (as of 2026)
 Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer.
 Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 412 homes in France](https://realhunt.co/homes/france) · [Costs and taxes, with sources](https://realhunt.co/costs/france) · [Buying guide, step by step](https://realhunt.co/guide/france) · [Fact sheet (PDF)](https://realhunt.co/data/countries/france.pdf) · [JSON](https://realhunt.co/data/countries/france.json) · [Markdown](https://realhunt.co/data/countries/france.md)
 
 ### Sweden
 
-On 23 December 2026, RealHunt lists 211 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 211 homes is €71,610 (€611 per m², from the 193 homes with a known size); the cheapest costs €17,283 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 24 December 2026, RealHunt lists 211 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 211 homes is €71,610 (€611 per m², from the 193 homes with a known size); the cheapest costs €17,283 and the most expensive €178,900. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 211
@@ -1411,13 +1412,13 @@ Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 1.5–3.5% of the price (as of 2026)
 Can foreigners buy? | Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership.
 Yearly property tax | Houses pay a municipal property fee (kommunal fastighetsavgift) of SEK 10,425 in 2026, or 0.75% of the tax value if that is lower.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 211 homes in Sweden](https://realhunt.co/homes/sweden) · [Costs and taxes, with sources](https://realhunt.co/costs/sweden) · [Buying guide, step by step](https://realhunt.co/guide/sweden) · [Fact sheet (PDF)](https://realhunt.co/data/countries/sweden.pdf) · [JSON](https://realhunt.co/data/countries/sweden.json) · [Markdown](https://realhunt.co/data/countries/sweden.md)
 
 ### Spain
 
-On 23 December 2026, RealHunt lists 200 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 200 homes is €125,000 (€1,097 per m², from the 197 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 24 December 2026, RealHunt lists 200 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 200 homes is €125,000 (€1,097 per m², from the 197 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 200
@@ -1429,13 +1430,13 @@ Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 7.5–14% of the price (as of 2026)
 Can foreigners buy? | Yes, no restrictions at present; the government has proposed a 100% tax on (or ban for) non-EU non-resident buyers, not enacted.
 Yearly property tax | IBI 0.4-1.1% of cadastral value (municipal), plus imputed income tax on unlet homes.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 200 homes in Spain](https://realhunt.co/homes/spain) · [Costs and taxes, with sources](https://realhunt.co/costs/spain) · [Buying guide, step by step](https://realhunt.co/guide/spain) · [Fact sheet (PDF)](https://realhunt.co/data/countries/spain.pdf) · [JSON](https://realhunt.co/data/countries/spain.json) · [Markdown](https://realhunt.co/data/countries/spain.md)
 
 ### Greece
 
-On 23 December 2026, RealHunt lists 138 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 138 homes is €120,000 (€1,216 per m², from the 137 homes with a known size); the cheapest costs €38,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
+On 24 December 2026, RealHunt lists 138 homes for sale in Greece, each one checked by a person. In Greece, the median asking price of those 138 homes is €120,000 (€1,216 per m², from the 137 homes with a known size); the cheapest costs €38,000 and the most expensive €230,000. Taxes and fees add about 5.5–7% to the price of a home in Greece (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 138
@@ -1447,13 +1448,13 @@ Median RealHunt score (70 to 98) | 86
 Taxes and fees to buy | 5.5–7% of the price (as of 2026)
 Can foreigners buy? | Yes. Buyers from outside the EU and EFTA need a permit to buy in designated border areas (parts of northern Greece and eastern Aegean islands such as the Dodecanese and Rhodes). The government has announced a 15% transfer tax for non-EU buyers of homes from 1 January 2027, not yet final in September 2026.
 Yearly property tax | Owners on 1 January pay the unified property tax (ENFIA), calculated per property from its location, size, age and official zone value, with an extra charge if total Greek property exceeds €500,000.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 138 homes in Greece](https://realhunt.co/homes/greece) · [Costs and taxes, with sources](https://realhunt.co/costs/greece) · [Buying guide, step by step](https://realhunt.co/guide/greece) · [Fact sheet (PDF)](https://realhunt.co/data/countries/greece.pdf) · [JSON](https://realhunt.co/data/countries/greece.json) · [Markdown](https://realhunt.co/data/countries/greece.md)
 
 ### Italy
 
-On 23 December 2026, RealHunt lists 125 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 125 homes is €98,000 (€1,000 per m², from the 107 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 24 December 2026, RealHunt lists 125 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 125 homes is €98,000 (€1,000 per m², from the 107 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 125
@@ -1465,31 +1466,31 @@ Median RealHunt score (70 to 98) | 82
 Taxes and fees to buy | 4–15% of the price (as of 2026)
 Can foreigners buy? | Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify).
 Yearly property tax | IMU 0.4-1.06% on second homes (on cadastral value).
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 125 homes in Italy](https://realhunt.co/homes/italy) · [Costs and taxes, with sources](https://realhunt.co/costs/italy) · [Buying guide, step by step](https://realhunt.co/guide/italy) · [Fact sheet (PDF)](https://realhunt.co/data/countries/italy.pdf) · [JSON](https://realhunt.co/data/countries/italy.json) · [Markdown](https://realhunt.co/data/countries/italy.md)
 
 ### Canada
 
-On 23 December 2026, RealHunt lists 76 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 76 homes is €127,100 (€903 per m², from the 76 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 24 December 2026, RealHunt lists 84 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 84 homes is €127,100 (€860 per m², from the 84 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
 Fact | Value
-Homes on RealHunt | 76
+Homes on RealHunt | 84
 Median asking price | €127,100
-Median price per m² | €903 (76 homes with a known size)
-Median size | 140 m²
+Median price per m² | €860 (84 homes with a known size)
+Median size | 146 m²
 Cheapest and most expensive | €54,029 · €224,324
 Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 1.5–4% of the price (as of 2026)
 Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied.
 Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
-[All 76 homes in Canada](https://realhunt.co/homes/canada) · [Costs and taxes, with sources](https://realhunt.co/costs/canada) · [Buying guide, step by step](https://realhunt.co/guide/canada) · [Fact sheet (PDF)](https://realhunt.co/data/countries/canada.pdf) · [JSON](https://realhunt.co/data/countries/canada.json) · [Markdown](https://realhunt.co/data/countries/canada.md)
+[All 84 homes in Canada](https://realhunt.co/homes/canada) · [Costs and taxes, with sources](https://realhunt.co/costs/canada) · [Buying guide, step by step](https://realhunt.co/guide/canada) · [Fact sheet (PDF)](https://realhunt.co/data/countries/canada.pdf) · [JSON](https://realhunt.co/data/countries/canada.json) · [Markdown](https://realhunt.co/data/countries/canada.md)
 
 ### Poland
 
-On 23 December 2026, RealHunt lists 75 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 75 homes is €71,971 (€776 per m², from the 75 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 24 December 2026, RealHunt lists 75 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 75 homes is €71,971 (€776 per m², from the 75 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 75
@@ -1501,13 +1502,13 @@ Median RealHunt score (70 to 98) | 86
 Taxes and fees to buy | 2.5–4% of the price (as of 2026)
 Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land.
 Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 75 homes in Poland](https://realhunt.co/homes/poland) · [Costs and taxes, with sources](https://realhunt.co/costs/poland) · [Buying guide, step by step](https://realhunt.co/guide/poland) · [Fact sheet (PDF)](https://realhunt.co/data/countries/poland.pdf) · [JSON](https://realhunt.co/data/countries/poland.json) · [Markdown](https://realhunt.co/data/countries/poland.md)
 
 ### South Africa
 
-On 23 December 2026, RealHunt lists 61 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 61 homes is €53,008 (€262 per m², from the 60 homes with a known size); the cheapest costs €21,997 and the most expensive €227,255. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
+On 24 December 2026, RealHunt lists 61 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 61 homes is €53,008 (€262 per m², from the 60 homes with a known size); the cheapest costs €21,997 and the most expensive €227,255. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 61
@@ -1519,13 +1520,13 @@ Median RealHunt score (70 to 98) | 85
 Taxes and fees to buy | 3–9% of the price (as of 2026)
 Can foreigners buy? | Yes. Foreigners, including non-residents, can buy and own freehold homes in South Africa on the same terms as citizens. Owning a home gives no right to live there, and a non-resident usually borrows at most 50% of the price from a South African bank, so at least half has to come from money brought in from abroad.
 Yearly property tax | Municipal property rates, set every year by each municipality as a rate in the rand on the municipal valuation of the home. By law the first R15,000 of the market value of a home is not rated, and many municipalities exempt more.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 61 homes in South Africa](https://realhunt.co/homes/south-africa) · [Costs and taxes, with sources](https://realhunt.co/costs/south-africa) · [Buying guide, step by step](https://realhunt.co/guide/south-africa) · [Fact sheet (PDF)](https://realhunt.co/data/countries/south-africa.pdf) · [JSON](https://realhunt.co/data/countries/south-africa.json) · [Markdown](https://realhunt.co/data/countries/south-africa.md)
 
 ### Thailand
 
-On 23 December 2026, RealHunt lists 57 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 57 homes is €49,120 (€334 per m², from the 57 homes with a known size); the cheapest costs €15,065 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
+On 24 December 2026, RealHunt lists 57 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 57 homes is €49,120 (€334 per m², from the 57 homes with a known size); the cheapest costs €15,065 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 57
@@ -1537,13 +1538,13 @@ Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 1–3% of the price (as of 2026)
 Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right.
 Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 57 homes in Thailand](https://realhunt.co/homes/thailand) · [Fact sheet (PDF)](https://realhunt.co/data/countries/thailand.pdf) · [JSON](https://realhunt.co/data/countries/thailand.json) · [Markdown](https://realhunt.co/data/countries/thailand.md)
 
 ### Japan
 
-On 23 December 2026, RealHunt lists 52 homes for sale in Japan, each one checked by a person. In Japan, the median asking price of those 52 homes is €62,560 (€340 per m², from the 37 homes with a known size); the cheapest costs €7,400 and the most expensive €125,400. Taxes and fees add about 6–9% to the price of a home in Japan (figures as of 2026).
+On 24 December 2026, RealHunt lists 52 homes for sale in Japan, each one checked by a person. In Japan, the median asking price of those 52 homes is €62,560 (€340 per m², from the 37 homes with a known size); the cheapest costs €7,400 and the most expensive €125,400. Taxes and fees add about 6–9% to the price of a home in Japan (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 52
@@ -1555,13 +1556,13 @@ Median RealHunt score (70 to 98) | 85
 Taxes and fees to buy | 6–9% of the price (as of 2026)
 Can foreigners buy? | Yes. Foreigners can buy freehold land and homes on the same terms as Japanese citizens, even on a tourist visa, though buying does not give a visa or residency.
 Yearly property tax | Fixed asset tax is 1.4% of the government's assessed value, plus city planning tax of up to 0.3% in urban areas, and small residential plots get a lower tax base.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 52 homes in Japan](https://realhunt.co/homes/japan) · [Costs and taxes, with sources](https://realhunt.co/costs/japan) · [Buying guide, step by step](https://realhunt.co/guide/japan) · [Fact sheet (PDF)](https://realhunt.co/data/countries/japan.pdf) · [JSON](https://realhunt.co/data/countries/japan.json) · [Markdown](https://realhunt.co/data/countries/japan.md)
 
 ### Portugal
 
-On 23 December 2026, RealHunt lists 51 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 51 homes is €139,000 (€1,162 per m², from the 51 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 24 December 2026, RealHunt lists 51 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 51 homes is €139,000 (€1,162 per m², from the 51 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 51
@@ -1573,13 +1574,13 @@ Median RealHunt score (70 to 98) | 83
 Taxes and fees to buy | 3–12% of the price (as of 2026)
 Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025).
 Yearly property tax | IMI 0.3-0.45% of taxable value (urban), set by municipality.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 51 homes in Portugal](https://realhunt.co/homes/portugal) · [Costs and taxes, with sources](https://realhunt.co/costs/portugal) · [Buying guide, step by step](https://realhunt.co/guide/portugal) · [Fact sheet (PDF)](https://realhunt.co/data/countries/portugal.pdf) · [JSON](https://realhunt.co/data/countries/portugal.json) · [Markdown](https://realhunt.co/data/countries/portugal.md)
 
 ### Panama
 
-On 23 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €98,094 (€504 per m², from the 31 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 24 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €98,094 (€504 per m², from the 31 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 34
@@ -1591,13 +1592,13 @@ Median RealHunt score (70 to 98) | 85
 Taxes and fees to buy | 2–4% of the price (as of 2026)
 Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas.
 Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 34 homes in Panama](https://realhunt.co/homes/panama) · [Fact sheet (PDF)](https://realhunt.co/data/countries/panama.pdf) · [JSON](https://realhunt.co/data/countries/panama.json) · [Markdown](https://realhunt.co/data/countries/panama.md)
 
 ### Brazil
 
-On 23 December 2026, RealHunt lists 28 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 28 homes is €63,182 (€347 per m², from the 27 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 24 December 2026, RealHunt lists 28 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 28 homes is €63,182 (€347 per m², from the 27 homes with a known size); the cheapest costs €16,139 and the most expensive €226,586. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 28
@@ -1609,13 +1610,13 @@ Median RealHunt score (70 to 98) | 86
 Taxes and fees to buy | 4–7% of the price (as of 2026)
 Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval.
 Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 28 homes in Brazil](https://realhunt.co/homes/brazil) · [Fact sheet (PDF)](https://realhunt.co/data/countries/brazil.pdf) · [JSON](https://realhunt.co/data/countries/brazil.json) · [Markdown](https://realhunt.co/data/countries/brazil.md)
 
 ### Bulgaria
 
-On 23 December 2026, RealHunt lists 25 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 25 homes is €48,500 (€475 per m², from the 25 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+On 24 December 2026, RealHunt lists 25 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 25 homes is €48,500 (€475 per m², from the 25 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 25
@@ -1627,13 +1628,13 @@ Median RealHunt score (70 to 98) | 88
 Taxes and fees to buy | 3.2–8.5% of the price (as of 2026)
 Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route.
 Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 25 homes in Bulgaria](https://realhunt.co/homes/bulgaria) · [Costs and taxes, with sources](https://realhunt.co/costs/bulgaria) · [Buying guide, step by step](https://realhunt.co/guide/bulgaria) · [Fact sheet (PDF)](https://realhunt.co/data/countries/bulgaria.pdf) · [JSON](https://realhunt.co/data/countries/bulgaria.json) · [Markdown](https://realhunt.co/data/countries/bulgaria.md)
 
 ### Finland
 
-On 23 December 2026, RealHunt lists 22 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 22 homes is €49,000 (€495 per m², from the 22 homes with a known size); the cheapest costs €25,000 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026).
+On 24 December 2026, RealHunt lists 22 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 22 homes is €49,000 (€495 per m², from the 22 homes with a known size); the cheapest costs €25,000 and the most expensive €134,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 22
@@ -1645,13 +1646,13 @@ Median RealHunt score (70 to 98) | 89
 Taxes and fees to buy | 1.5–4% of the price (as of 2026)
 Can foreigners buy? | Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA.
 Yearly property tax | Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 22 homes in Finland](https://realhunt.co/homes/finland) · [Fact sheet (PDF)](https://realhunt.co/data/countries/finland.pdf) · [JSON](https://realhunt.co/data/countries/finland.json) · [Markdown](https://realhunt.co/data/countries/finland.md)
 
 ### Germany
 
-On 23 December 2026, RealHunt lists 21 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 21 homes is €55,000 (€976 per m², from the 21 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
+On 24 December 2026, RealHunt lists 21 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 21 homes is €55,000 (€976 per m², from the 21 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 21
@@ -1663,13 +1664,13 @@ Median RealHunt score (70 to 98) | 80
 Taxes and fees to buy | 5–8.5% of the price (as of 2026)
 Can foreigners buy? | Yes. There are no restrictions on foreigners buying property in Germany, though non-EU buyers usually need a bigger down payment to get a loan.
 Yearly property tax | Owners pay property tax (Grundsteuer), calculated since 2025 as assessed value x a tax rate x a municipal multiplier (Hebesatz) that each municipality sets.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 21 homes in Germany](https://realhunt.co/homes/germany) · [Costs and taxes, with sources](https://realhunt.co/costs/germany) · [Buying guide, step by step](https://realhunt.co/guide/germany) · [Fact sheet (PDF)](https://realhunt.co/data/countries/germany.pdf) · [JSON](https://realhunt.co/data/countries/germany.json) · [Markdown](https://realhunt.co/data/countries/germany.md)
 
 ### Bolivia
 
-On 23 December 2026, RealHunt lists 20 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 20 homes is €61,309 (€314 per m², from the 18 homes with a known size); the cheapest costs €39,811 and the most expensive €92,115.
+On 24 December 2026, RealHunt lists 20 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 20 homes is €61,309 (€314 per m², from the 18 homes with a known size); the cheapest costs €39,811 and the most expensive €92,115.
 
 Fact | Value
 Homes on RealHunt | 20
@@ -1678,13 +1679,13 @@ Median price per m² | €314 (18 homes with a known size)
 Median size | 205 m²
 Cheapest and most expensive | €39,811 · €92,115
 Median RealHunt score (70 to 98) | 90
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 20 homes in Bolivia](https://realhunt.co/homes/bolivia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/bolivia.pdf) · [JSON](https://realhunt.co/data/countries/bolivia.json) · [Markdown](https://realhunt.co/data/countries/bolivia.md)
 
 ### United Kingdom
 
-On 23 December 2026, RealHunt lists 20 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 20 homes is €95,449 (€1,150 per m², from the 20 homes with a known size); the cheapest costs €53,797 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
+On 24 December 2026, RealHunt lists 20 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 20 homes is €95,449 (€1,150 per m², from the 20 homes with a known size); the cheapest costs €53,797 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 20
@@ -1696,13 +1697,13 @@ Median RealHunt score (70 to 98) | 86
 Taxes and fees to buy | 3–9% of the price (as of 2026)
 Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there.
 Yearly property tax | Owners or occupiers pay council tax to the local council, and many councils in England charge second homes a premium of up to 100% from April 2025.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 20 homes in the United Kingdom](https://realhunt.co/homes/united-kingdom) · [Costs and taxes, with sources](https://realhunt.co/costs/united-kingdom) · [Buying guide, step by step](https://realhunt.co/guide/united-kingdom) · [Fact sheet (PDF)](https://realhunt.co/data/countries/united-kingdom.pdf) · [JSON](https://realhunt.co/data/countries/united-kingdom.json) · [Markdown](https://realhunt.co/data/countries/united-kingdom.md)
 
 ### Ecuador
 
-On 23 December 2026, RealHunt lists 18 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 18 homes is €68,380 (€542 per m², from the 18 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023.
+On 24 December 2026, RealHunt lists 18 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 18 homes is €68,380 (€542 per m², from the 18 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023.
 
 Fact | Value
 Homes on RealHunt | 18
@@ -1711,13 +1712,13 @@ Median price per m² | €542 (18 homes with a known size)
 Median size | 140 m²
 Cheapest and most expensive | €41,052 · €132,023
 Median RealHunt score (70 to 98) | 85
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 18 homes in Ecuador](https://realhunt.co/homes/ecuador) · [Fact sheet (PDF)](https://realhunt.co/data/countries/ecuador.pdf) · [JSON](https://realhunt.co/data/countries/ecuador.json) · [Markdown](https://realhunt.co/data/countries/ecuador.md)
 
 ### Netherlands
 
-On 23 December 2026, RealHunt lists 18 homes for sale in the Netherlands, each one checked by a person. In the Netherlands, the median asking price of those 18 homes is €325,000 (€4,286 per m², from the 18 homes with a known size); the cheapest costs €299,000 and the most expensive €339,500. Taxes and fees add about 2–9% to the price of a home in the Netherlands (figures as of 2026).
+On 24 December 2026, RealHunt lists 18 homes for sale in the Netherlands, each one checked by a person. In the Netherlands, the median asking price of those 18 homes is €325,000 (€4,286 per m², from the 18 homes with a known size); the cheapest costs €299,000 and the most expensive €339,500. Taxes and fees add about 2–9% to the price of a home in the Netherlands (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 18
@@ -1729,13 +1730,13 @@ Median RealHunt score (70 to 98) | 88
 Taxes and fees to buy | 2–9% of the price (as of 2026)
 Can foreigners buy? | Yes. There are no nationality or residence rules and no surcharge for foreign buyers. Some cities, such as The Hague, restrict renting out cheaper homes after purchase without a permit (opkoopbescherming).
 Yearly property tax | Owners pay municipal property tax (onroerendezaakbelasting, OZB) on the official WOZ value, at a rate each municipality sets, which in practice is a per mille figure; tenants of homes do not pay it.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 18 homes in the Netherlands](https://realhunt.co/homes/netherlands) · [Costs and taxes, with sources](https://realhunt.co/costs/netherlands) · [Buying guide, step by step](https://realhunt.co/guide/netherlands) · [Fact sheet (PDF)](https://realhunt.co/data/countries/netherlands.pdf) · [JSON](https://realhunt.co/data/countries/netherlands.json) · [Markdown](https://realhunt.co/data/countries/netherlands.md)
 
 ### Estonia
 
-On 23 December 2026, RealHunt lists 17 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 17 homes is €75,000 (€401 per m², from the 17 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
+On 24 December 2026, RealHunt lists 17 homes for sale in Estonia, each one checked by a person. In Estonia, the median asking price of those 17 homes is €75,000 (€401 per m², from the 17 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000. Taxes and fees add about 0.5–1.5% to the price of a home in Estonia (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 17
@@ -1747,13 +1748,13 @@ Median RealHunt score (70 to 98) | 86
 Taxes and fees to buy | 0.5–1.5% of the price (as of 2026)
 Can foreigners buy? | Yes. Citizens of the EU, the EEA and OECD countries buy like Estonians. Buyers from other countries can buy flats and homes, but need permission to buy land with 10 hectares or more of farmland or forest, and land on small islands and in some areas along the eastern border is restricted.
 Yearly property tax | Land tax only, never on buildings. Each municipality sets the rate within limits: in 2026, 0.1% to 1.0% of the taxable value of residential land a year and 0.1% to 0.5% for farmland and forest, and the yearly rise is capped. A municipality can give a relief of up to €1,000 on the land under the owner's home.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 17 homes in Estonia](https://realhunt.co/homes/estonia) · [Costs and taxes, with sources](https://realhunt.co/costs/estonia) · [Buying guide, step by step](https://realhunt.co/guide/estonia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/estonia.pdf) · [JSON](https://realhunt.co/data/countries/estonia.json) · [Markdown](https://realhunt.co/data/countries/estonia.md)
 
 ### Uruguay
 
-On 23 December 2026, RealHunt lists 17 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 17 homes is €107,436 (€547 per m², from the 17 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 24 December 2026, RealHunt lists 17 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 17 homes is €107,436 (€547 per m², from the 17 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 17
@@ -1764,13 +1765,13 @@ Cheapest and most expensive | €23,489 · €186,300
 Median RealHunt score (70 to 98) | 87
 Taxes and fees to buy | 5–8% of the price (as of 2026)
 Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 17 homes in Uruguay](https://realhunt.co/homes/uruguay) · [Fact sheet (PDF)](https://realhunt.co/data/countries/uruguay.pdf) · [JSON](https://realhunt.co/data/countries/uruguay.json) · [Markdown](https://realhunt.co/data/countries/uruguay.md)
 
 ### Romania
 
-On 23 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €75,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
+On 24 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €75,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 15
@@ -1782,13 +1783,13 @@ Median RealHunt score (70 to 98) | 88
 Taxes and fees to buy | 1–3% of the price (as of 2026)
 Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company.
 Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 15 homes in Romania](https://realhunt.co/homes/romania) · [Fact sheet (PDF)](https://realhunt.co/data/countries/romania.pdf) · [JSON](https://realhunt.co/data/countries/romania.json) · [Markdown](https://realhunt.co/data/countries/romania.md)
 
 ### Slovenia
 
-On 23 December 2026, RealHunt lists 15 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 15 homes is €105,000 (€787 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 24 December 2026, RealHunt lists 15 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 15 homes is €105,000 (€787 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Fact | Value
 Homes on RealHunt | 15
@@ -1799,13 +1800,13 @@ Cheapest and most expensive | €29,000 · €229,000
 Median RealHunt score (70 to 98) | 87
 Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists.
 Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja).
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 15 homes in Slovenia](https://realhunt.co/homes/slovenia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/slovenia.pdf) · [JSON](https://realhunt.co/data/countries/slovenia.json) · [Markdown](https://realhunt.co/data/countries/slovenia.md)
 
 ### Tunisia
 
-On 23 December 2026, RealHunt lists 14 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 14 homes is €102,734 (€505 per m², from the 13 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
+On 24 December 2026, RealHunt lists 14 homes for sale in Tunisia, each one checked by a person. In Tunisia, the median asking price of those 14 homes is €102,734 (€505 per m², from the 13 homes with a known size); the cheapest costs €25,159 and the most expensive €205,486.
 
 Fact | Value
 Homes on RealHunt | 14
@@ -1814,13 +1815,13 @@ Median price per m² | €505 (13 homes with a known size)
 Median size | 240 m²
 Cheapest and most expensive | €25,159 · €205,486
 Median RealHunt score (70 to 98) | 90
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 14 homes in Tunisia](https://realhunt.co/homes/tunisia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/tunisia.pdf) · [JSON](https://realhunt.co/data/countries/tunisia.json) · [Markdown](https://realhunt.co/data/countries/tunisia.md)
 
 ### Mexico
 
-On 23 December 2026, RealHunt lists 12 homes for sale in Mexico, each one checked by a person. In Mexico, the median asking price of those 12 homes is €98,621 (€1,354 per m², from the 12 homes with a known size); the cheapest costs €50,575 and the most expensive €216,600. Taxes and fees add about 3.5–8% to the price of a home in Mexico (figures as of 2026).
+On 24 December 2026, RealHunt lists 12 homes for sale in Mexico, each one checked by a person. In Mexico, the median asking price of those 12 homes is €98,621 (€1,354 per m², from the 12 homes with a known size); the cheapest costs €50,575 and the most expensive €216,600. Taxes and fees add about 3.5–8% to the price of a home in Mexico (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 12
@@ -1832,13 +1833,13 @@ Median RealHunt score (70 to 98) | 86
 Taxes and fees to buy | 3.5–8% of the price (as of 2026)
 Can foreigners buy? | Yes, but in the Restricted Zone (within 50 km of the coast or 100 km of borders, which covers Tulum and Playa del Carmen) only through a fideicomiso bank trust or a Mexican company; direct ownership elsewhere.
 Yearly property tax | Municipal predial, set locally on cadastral value; usually small, often less than HOA fees.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 12 homes in Mexico](https://realhunt.co/homes/mexico) · [Costs and taxes, with sources](https://realhunt.co/costs/mexico) · [Buying guide, step by step](https://realhunt.co/guide/mexico) · [Fact sheet (PDF)](https://realhunt.co/data/countries/mexico.pdf) · [JSON](https://realhunt.co/data/countries/mexico.json) · [Markdown](https://realhunt.co/data/countries/mexico.md)
 
 ### Senegal
 
-On 23 December 2026, RealHunt lists 11 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 11 homes is €205,200 (€804 per m², from the 11 homes with a known size); the cheapest costs €115,000 and the most expensive €245,000.
+On 24 December 2026, RealHunt lists 11 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 11 homes is €205,200 (€804 per m², from the 11 homes with a known size); the cheapest costs €115,000 and the most expensive €245,000.
 
 Fact | Value
 Homes on RealHunt | 11
@@ -1847,13 +1848,13 @@ Median price per m² | €804 (11 homes with a known size)
 Median size | 240 m²
 Cheapest and most expensive | €115,000 · €245,000
 Median RealHunt score (70 to 98) | 87
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 11 homes in Senegal](https://realhunt.co/homes/senegal) · [Fact sheet (PDF)](https://realhunt.co/data/countries/senegal.pdf) · [JSON](https://realhunt.co/data/countries/senegal.json) · [Markdown](https://realhunt.co/data/countries/senegal.md)
 
 ### Switzerland
 
-On 23 December 2026, RealHunt lists 10 homes for sale in Switzerland, each one checked by a person. In Switzerland, the median asking price of those 10 homes is €70,100 (€2,337 per m², from the 10 homes with a known size); the cheapest costs €32,300 and the most expensive €88,400. Taxes and fees add about 1–5% to the price of a home in Switzerland (figures as of 2026).
+On 24 December 2026, RealHunt lists 10 homes for sale in Switzerland, each one checked by a person. In Switzerland, the median asking price of those 10 homes is €70,100 (€2,337 per m², from the 10 homes with a known size); the cheapest costs €32,300 and the most expensive €88,400. Taxes and fees add about 1–5% to the price of a home in Switzerland (figures as of 2026).
 
 Fact | Value
 Homes on RealHunt | 10
@@ -1865,13 +1866,13 @@ Median RealHunt score (70 to 98) | 82
 Taxes and fees to buy | 1–5% of the price (as of 2026)
 Can foreigners buy? | Under the Lex Koller law, EU/EFTA citizens living in Switzerland and holders of a C permit buy like Swiss citizens, and non-EU holders of a B permit can buy a home they live in. People living abroad need a cantonal permit and can usually only buy one holiday home in a tourist area, within national quotas; a proposed tightening was under consultation in 2026.
 Yearly property tax | More than half of the cantons charge an annual property tax (Liegenschaftssteuer), usually 0.01-0.3% of the assessed value, and owners also pay cantonal wealth tax on the property value minus the mortgage.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 10 homes in Switzerland](https://realhunt.co/homes/switzerland) · [Costs and taxes, with sources](https://realhunt.co/costs/switzerland) · [Buying guide, step by step](https://realhunt.co/guide/switzerland) · [Fact sheet (PDF)](https://realhunt.co/data/countries/switzerland.pdf) · [JSON](https://realhunt.co/data/countries/switzerland.json) · [Markdown](https://realhunt.co/data/countries/switzerland.md)
 
 ### Colombia
 
-On 23 December 2026, RealHunt lists 9 homes for sale in Colombia, each one checked by a person. In Colombia, the median asking price of those 9 homes is €77,252 (€368 per m², from the 9 homes with a known size); the cheapest costs €37,421 and the most expensive €203,500. With 9 homes this is a small sample, so the median for Colombia is a rough guide.
+On 24 December 2026, RealHunt lists 9 homes for sale in Colombia, each one checked by a person. In Colombia, the median asking price of those 9 homes is €77,252 (€368 per m², from the 9 homes with a known size); the cheapest costs €37,421 and the most expensive €203,500. With 9 homes this is a small sample, so the median for Colombia is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 9 (small sample)
@@ -1882,13 +1883,13 @@ Cheapest and most expensive | €37,421 · €203,500
 Median RealHunt score (70 to 98) | 92
 Can foreigners buy? | Yes. A home bought by a foreigner counts as foreign investment, which needs no prior authorization and is treated the same as investment by residents. When the money comes in through the foreign exchange market, the exchange declaration serves as its registration with the Banco de la República.
 Yearly property tax | Impuesto predial unificado: each municipality sets the rate between 5 and 16 per thousand of the cadastral value (avalúo catastral).
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 9 homes in Colombia](https://realhunt.co/homes/colombia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/colombia.pdf) · [JSON](https://realhunt.co/data/countries/colombia.json) · [Markdown](https://realhunt.co/data/countries/colombia.md)
 
 ### Latvia
 
-On 23 December 2026, RealHunt lists 9 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 9 homes is €80,000 (€301 per m², from the 9 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 9 homes this is a small sample, so the median for Latvia is a rough guide.
+On 24 December 2026, RealHunt lists 9 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 9 homes is €80,000 (€301 per m², from the 9 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 9 homes this is a small sample, so the median for Latvia is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 9 (small sample)
@@ -1897,13 +1898,13 @@ Median price per m² | €301 (9 homes with a known size)
 Median size | 239 m²
 Cheapest and most expensive | €30,000 · €225,000
 Median RealHunt score (70 to 98) | 87
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 9 homes in Latvia](https://realhunt.co/homes/latvia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/latvia.pdf) · [JSON](https://realhunt.co/data/countries/latvia.json) · [Markdown](https://realhunt.co/data/countries/latvia.md)
 
 ### Serbia
 
-On 23 December 2026, RealHunt lists 8 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 8 homes is €86,000 (€527 per m², from the 8 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 8 homes this is a small sample, so the median for Serbia is a rough guide.
+On 24 December 2026, RealHunt lists 8 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 8 homes is €86,000 (€527 per m², from the 8 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 8 homes this is a small sample, so the median for Serbia is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 8 (small sample)
@@ -1912,28 +1913,28 @@ Median price per m² | €527 (8 homes with a known size)
 Median size | 193 m²
 Cheapest and most expensive | €50,000 · €189,000
 Median RealHunt score (70 to 98) | 90
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 8 homes in Serbia](https://realhunt.co/homes/serbia) · [Fact sheet (PDF)](https://realhunt.co/data/countries/serbia.pdf) · [JSON](https://realhunt.co/data/countries/serbia.json) · [Markdown](https://realhunt.co/data/countries/serbia.md)
 
 ### Argentina
 
-On 23 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €106,798 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
+On 24 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €112,428 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 7 (small sample)
-Median asking price | €106,798
+Median asking price | €112,428
 Median price per m² | €760 (7 homes with a known size)
 Median size | 120 m²
 Cheapest and most expensive | €71,063 · €186,896
 Median RealHunt score (70 to 98) | 84
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 7 homes in Argentina](https://realhunt.co/homes/argentina) · [Fact sheet (PDF)](https://realhunt.co/data/countries/argentina.pdf) · [JSON](https://realhunt.co/data/countries/argentina.json) · [Markdown](https://realhunt.co/data/countries/argentina.md)
 
 ### Chile
 
-On 23 December 2026, RealHunt lists 7 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 7 homes is €94,292 (€615 per m², from the 7 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 7 homes this is a small sample, so the median for Chile is a rough guide.
+On 24 December 2026, RealHunt lists 7 homes for sale in Chile, each one checked by a person. In Chile, the median asking price of those 7 homes is €94,292 (€615 per m², from the 7 homes with a known size); the cheapest costs €63,980 and the most expensive €210,220. With 7 homes this is a small sample, so the median for Chile is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 7 (small sample)
@@ -1942,13 +1943,31 @@ Median price per m² | €615 (7 homes with a known size)
 Median size | 160 m²
 Cheapest and most expensive | €63,980 · €210,220
 Median RealHunt score (70 to 98) | 86
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 7 homes in Chile](https://realhunt.co/homes/chile) · [Fact sheet (PDF)](https://realhunt.co/data/countries/chile.pdf) · [JSON](https://realhunt.co/data/countries/chile.json) · [Markdown](https://realhunt.co/data/countries/chile.md)
 
+### Norway
+
+On 24 December 2026, RealHunt lists 7 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 7 homes is €98,973 (€647 per m², from the 6 homes with a known size); the cheapest costs €65,431 and the most expensive €149,647. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026). With 7 homes this is a small sample, so the median for Norway is a rough guide.
+
+Fact | Value
+Homes on RealHunt | 7 (small sample)
+Median asking price | €98,973
+Median price per m² | €647 (6 homes with a known size)
+Median size | 188 m²
+Cheapest and most expensive | €65,431 · €149,647
+Median RealHunt score (70 to 98) | 88
+Taxes and fees to buy | 2.5–3% of the price (as of 2026)
+Can foreigners buy? | Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there.
+Yearly property tax | Some municipalities charge property tax (eiendomsskatt), at most 4 per mille of the value after a reduction of at least 30%, and some also give a basic deduction; many charge nothing.
+Date of these figures | 24 December 2026
+
+[All 7 homes in Norway](https://realhunt.co/homes/norway) · [Costs and taxes, with sources](https://realhunt.co/costs/norway) · [Buying guide, step by step](https://realhunt.co/guide/norway) · [Fact sheet (PDF)](https://realhunt.co/data/countries/norway.pdf) · [JSON](https://realhunt.co/data/countries/norway.json) · [Markdown](https://realhunt.co/data/countries/norway.md)
+
 ### Dominican Republic
 
-On 23 December 2026, RealHunt lists 6 homes for sale in the Dominican Republic, each one checked by a person. In the Dominican Republic, the median asking price of those 6 homes is €223,600 (€2,130 per m², from the 5 homes with a known size); the cheapest costs €150,000 and the most expensive €470,400. Taxes and fees add about 4.25–7% to the price of a home in the Dominican Republic (figures as of 2026). With 6 homes this is a small sample, so the median for the Dominican Republic is a rough guide.
+On 24 December 2026, RealHunt lists 6 homes for sale in the Dominican Republic, each one checked by a person. In the Dominican Republic, the median asking price of those 6 homes is €223,600 (€2,130 per m², from the 5 homes with a known size); the cheapest costs €150,000 and the most expensive €470,400. Taxes and fees add about 4.25–7% to the price of a home in the Dominican Republic (figures as of 2026). With 6 homes this is a small sample, so the median for the Dominican Republic is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 6 (small sample)
@@ -1960,31 +1979,13 @@ Median RealHunt score (70 to 98) | 88
 Taxes and fees to buy | 4.25–7% of the price (as of 2026)
 Can foreigners buy? | Yes. Foreigners have the same rights as Dominican citizens to buy land and homes, with no restrictions.
 Yearly property tax | The yearly IPI tax is 1% of the part of a person's total Dominican property value, as assessed by the tax office DGII, above RD$10,695,494 in 2026, so a single cheap home is often below the threshold.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 6 homes in the Dominican Republic](https://realhunt.co/homes/dominican-republic) · [Costs and taxes, with sources](https://realhunt.co/costs/dominican-republic) · [Buying guide, step by step](https://realhunt.co/guide/dominican-republic) · [Fact sheet (PDF)](https://realhunt.co/data/countries/dominican-republic.pdf) · [JSON](https://realhunt.co/data/countries/dominican-republic.json) · [Markdown](https://realhunt.co/data/countries/dominican-republic.md)
 
-### Norway
-
-On 23 December 2026, RealHunt lists 6 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 6 homes is €98,973 (€647 per m², from the 5 homes with a known size); the cheapest costs €65,431 and the most expensive €121,595. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026). With 6 homes this is a small sample, so the median for Norway is a rough guide.
-
-Fact | Value
-Homes on RealHunt | 6 (small sample)
-Median asking price | €98,973
-Median price per m² | €647 (5 homes with a known size)
-Median size | 162 m²
-Cheapest and most expensive | €65,431 · €121,595
-Median RealHunt score (70 to 98) | 88
-Taxes and fees to buy | 2.5–3% of the price (as of 2026)
-Can foreigners buy? | Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there.
-Yearly property tax | Some municipalities charge property tax (eiendomsskatt), at most 4 per mille of the value after a reduction of at least 30%, and some also give a basic deduction; many charge nothing.
-Date of these figures | 23 December 2026
-
-[All 6 homes in Norway](https://realhunt.co/homes/norway) · [Costs and taxes, with sources](https://realhunt.co/costs/norway) · [Buying guide, step by step](https://realhunt.co/guide/norway) · [Fact sheet (PDF)](https://realhunt.co/data/countries/norway.pdf) · [JSON](https://realhunt.co/data/countries/norway.json) · [Markdown](https://realhunt.co/data/countries/norway.md)
-
 ### Cyprus
 
-On 23 December 2026, RealHunt lists 5 homes for sale in Cyprus, each one checked by a person. In Cyprus, the median asking price of those 5 homes is €187,000 (€2,527 per m², from the 5 homes with a known size); the cheapest costs €130,000 and the most expensive €470,000. Taxes and fees add about 2.5–3.5% to the price of a home in Cyprus (figures as of 2026). With 5 homes this is a small sample, so the median for Cyprus is a rough guide.
+On 24 December 2026, RealHunt lists 5 homes for sale in Cyprus, each one checked by a person. In Cyprus, the median asking price of those 5 homes is €187,000 (€2,527 per m², from the 5 homes with a known size); the cheapest costs €130,000 and the most expensive €470,000. Taxes and fees add about 2.5–3.5% to the price of a home in Cyprus (figures as of 2026). With 5 homes this is a small sample, so the median for Cyprus is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 5 (small sample)
@@ -1996,13 +1997,13 @@ Median RealHunt score (70 to 98) | 84
 Taxes and fees to buy | 2.5–3.5% of the price (as of 2026)
 Can foreigners buy? | EU citizens buy without restrictions. Non-EU buyers need permission from the Council of Ministers, applied for through the District Officer, and are normally limited to one home or a plot of up to 4,014 m².
 Yearly property tax | There is no annual national property tax (abolished in 2017); owners pay municipal fees of about €90 to €300 a year, plus sewerage and local authority charges.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 5 homes in Cyprus](https://realhunt.co/homes/cyprus) · [Costs and taxes, with sources](https://realhunt.co/costs/cyprus) · [Buying guide, step by step](https://realhunt.co/guide/cyprus) · [Fact sheet (PDF)](https://realhunt.co/data/countries/cyprus.pdf) · [JSON](https://realhunt.co/data/countries/cyprus.json) · [Markdown](https://realhunt.co/data/countries/cyprus.md)
 
 ### Belgium
 
-On 23 December 2026, RealHunt lists 4 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 4 homes is €249,000 (€1,131 per m², from the 4 homes with a known size); the cheapest costs €99,000 and the most expensive €249,900. With 4 homes this is a small sample, so the median for Belgium is a rough guide.
+On 24 December 2026, RealHunt lists 4 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 4 homes is €249,000 (€1,131 per m², from the 4 homes with a known size); the cheapest costs €99,000 and the most expensive €249,900. With 4 homes this is a small sample, so the median for Belgium is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 4 (small sample)
@@ -2011,13 +2012,13 @@ Median price per m² | €1,131 (4 homes with a known size)
 Median size | 199 m²
 Cheapest and most expensive | €99,000 · €249,900
 Median RealHunt score (70 to 98) | 85
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 4 homes in Belgium](https://realhunt.co/homes/belgium) · [Fact sheet (PDF)](https://realhunt.co/data/countries/belgium.pdf) · [JSON](https://realhunt.co/data/countries/belgium.json) · [Markdown](https://realhunt.co/data/countries/belgium.md)
 
 ### Ireland
 
-On 23 December 2026, RealHunt lists 4 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 4 homes is €230,000 (€2,255 per m², from the 4 homes with a known size); the cheapest costs €170,000 and the most expensive €230,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 4 homes this is a small sample, so the median for Ireland is a rough guide.
+On 24 December 2026, RealHunt lists 4 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 4 homes is €230,000 (€2,255 per m², from the 4 homes with a known size); the cheapest costs €170,000 and the most expensive €230,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 4 homes this is a small sample, so the median for Ireland is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 4 (small sample)
@@ -2029,13 +2030,13 @@ Median RealHunt score (70 to 98) | 80
 Taxes and fees to buy | 2.5–3.5% of the price (as of 2026)
 Can foreigners buy? | Yes. There are no restrictions on foreigners buying homes in Ireland, and owning a home does not give a right to live there.
 Yearly property tax | Local Property Tax (LPT): from 2026 a home valued up to €240,000 pays a basic €95 a year and one valued €240,001 to €315,000 pays €235; each council can raise or lower the basic rate by up to 15%, and most raised it by 15% for 2026.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 4 homes in Ireland](https://realhunt.co/homes/ireland) · [Fact sheet (PDF)](https://realhunt.co/data/countries/ireland.pdf) · [JSON](https://realhunt.co/data/countries/ireland.json) · [Markdown](https://realhunt.co/data/countries/ireland.md)
 
 ### Turkey
 
-On 23 December 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €179,000 (€881 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €185,000. Taxes and fees add about 2–5% to the price of a home in Turkey (figures as of 2026). With 4 homes this is a small sample, so the median for Turkey is a rough guide.
+On 24 December 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €179,000 (€881 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €185,000. Taxes and fees add about 2–5% to the price of a home in Turkey (figures as of 2026). With 4 homes this is a small sample, so the median for Turkey is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 4 (small sample)
@@ -2047,13 +2048,13 @@ Median RealHunt score (70 to 98) | 90
 Taxes and fees to buy | 2–5% of the price (as of 2026)
 Can foreigners buy? | Yes for citizens of most countries, under reciprocity. Foreigners cannot buy in military forbidden and security zones, so a military clearance is part of the process, and one person may own at most 30 hectares in the whole country.
 Yearly property tax | Property tax (emlak vergisi) paid to the municipality in two instalments: for homes, 0.1% of the tax value, or 0.2% inside a metropolitan municipality. The rates stay the same in 2026, but new valuations have raised the amounts a lot in big cities.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 4 homes in Turkey](https://realhunt.co/homes/turkey) · [Fact sheet (PDF)](https://realhunt.co/data/countries/turkey.pdf) · [JSON](https://realhunt.co/data/countries/turkey.json) · [Markdown](https://realhunt.co/data/countries/turkey.md)
 
 ### Austria
 
-On 23 December 2026, RealHunt lists 3 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 3 homes is €149,000 (€993 per m², from the 3 homes with a known size); the cheapest costs €139,000 and the most expensive €197,000. With 3 homes this is a small sample, so the median for Austria is a rough guide.
+On 24 December 2026, RealHunt lists 3 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 3 homes is €149,000 (€993 per m², from the 3 homes with a known size); the cheapest costs €139,000 and the most expensive €197,000. With 3 homes this is a small sample, so the median for Austria is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 3 (small sample)
@@ -2062,13 +2063,13 @@ Median price per m² | €993 (3 homes with a known size)
 Median size | 150 m²
 Cheapest and most expensive | €139,000 · €197,000
 Median RealHunt score (70 to 98) | 84
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 3 homes in Austria](https://realhunt.co/homes/austria) · [Fact sheet (PDF)](https://realhunt.co/data/countries/austria.pdf) · [JSON](https://realhunt.co/data/countries/austria.json) · [Markdown](https://realhunt.co/data/countries/austria.md)
 
 ### Czech Republic
 
-On 23 December 2026, RealHunt lists 3 homes for sale in the Czech Republic, each one checked by a person. In the Czech Republic, the median asking price of those 3 homes is €159,600 (€1,464 per m², from the 3 homes with a known size); the cheapest costs €130,900 and the most expensive €179,700. With 3 homes this is a small sample, so the median for the Czech Republic is a rough guide.
+On 24 December 2026, RealHunt lists 3 homes for sale in the Czech Republic, each one checked by a person. In the Czech Republic, the median asking price of those 3 homes is €159,600 (€1,464 per m², from the 3 homes with a known size); the cheapest costs €130,900 and the most expensive €179,700. With 3 homes this is a small sample, so the median for the Czech Republic is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 3 (small sample)
@@ -2079,13 +2080,13 @@ Cheapest and most expensive | €130,900 · €179,700
 Median RealHunt score (70 to 98) | 84
 Can foreigners buy? | Yes. Foreigners can buy homes and land in the Czech Republic on the same terms as Czechs: the limits on homes ended on 1 May 2009 and those on farmland and forest on 1 May 2011.
 Yearly property tax | Owners pay a yearly tax on land and buildings (daň z nemovitých věcí); from 2024 the rates rose to 1.8 times their old level on average, and each municipality can multiply the tax by a local coefficient between 0.5 and 5. The return is due by 31 January and the tax by 31 May.
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 3 homes in the Czech Republic](https://realhunt.co/homes/czech-republic) · [Fact sheet (PDF)](https://realhunt.co/data/countries/czech-republic.pdf) · [JSON](https://realhunt.co/data/countries/czech-republic.json) · [Markdown](https://realhunt.co/data/countries/czech-republic.md)
 
 ### Nicaragua
 
-On 23 December 2026, RealHunt lists 3 homes for sale in Nicaragua, each one checked by a person. In Nicaragua, the median asking price of those 3 homes is €76,011 (€418 per m², from the 3 homes with a known size); the cheapest costs €71,063 and the most expensive €128,325. With 3 homes this is a small sample, so the median for Nicaragua is a rough guide.
+On 24 December 2026, RealHunt lists 3 homes for sale in Nicaragua, each one checked by a person. In Nicaragua, the median asking price of those 3 homes is €76,011 (€418 per m², from the 3 homes with a known size); the cheapest costs €71,063 and the most expensive €128,325. With 3 homes this is a small sample, so the median for Nicaragua is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 3 (small sample)
@@ -2094,13 +2095,13 @@ Median price per m² | €418 (3 homes with a known size)
 Median size | 170 m²
 Cheapest and most expensive | €71,063 · €128,325
 Median RealHunt score (70 to 98) | 91
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 3 homes in Nicaragua](https://realhunt.co/homes/nicaragua) · [Fact sheet (PDF)](https://realhunt.co/data/countries/nicaragua.pdf) · [JSON](https://realhunt.co/data/countries/nicaragua.json) · [Markdown](https://realhunt.co/data/countries/nicaragua.md)
 
 ### Paraguay
 
-On 23 December 2026, RealHunt lists 3 homes for sale in Paraguay, each one checked by a person. In Paraguay, the median asking price of those 3 homes is €80,264 (€464 per m², from the 3 homes with a known size); the cheapest costs €49,618 and the most expensive €87,562. With 3 homes this is a small sample, so the median for Paraguay is a rough guide.
+On 24 December 2026, RealHunt lists 3 homes for sale in Paraguay, each one checked by a person. In Paraguay, the median asking price of those 3 homes is €80,264 (€464 per m², from the 3 homes with a known size); the cheapest costs €49,618 and the most expensive €87,562. With 3 homes this is a small sample, so the median for Paraguay is a rough guide.
 
 Fact | Value
 Homes on RealHunt | 3 (small sample)
@@ -2109,7 +2110,7 @@ Median price per m² | €464 (3 homes with a known size)
 Median size | 140 m²
 Cheapest and most expensive | €49,618 · €87,562
 Median RealHunt score (70 to 98) | 90
-Date of these figures | 23 December 2026
+Date of these figures | 24 December 2026
 
 [All 3 homes in Paraguay](https://realhunt.co/homes/paraguay) · [Fact sheet (PDF)](https://realhunt.co/data/countries/paraguay.pdf) · [JSON](https://realhunt.co/data/countries/paraguay.json) · [Markdown](https://realhunt.co/data/countries/paraguay.md)
 
@@ -2139,20 +2140,21 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 
 
 ---
-Source: https://realhunt.co/research/data-changelog (updated 2026-12-23)
+Source: https://realhunt.co/research/data-changelog (updated 2026-12-24)
 
 Data log
 
 ## What changed in RealHunt's data, day by day
 
-The last homes were added on 23 December 2026: 8 homes in Norway (5) and Denmark (3). RealHunt lists 3,256 homes today, 23 December 2026. This page is rebuilt with every update and lists every day on which homes were added, the monthly totals and the dated changes to the method and the lists.
+The last homes were added on 24 December 2026: 12 homes in Canada (8), Denmark (3) and Norway (1). RealHunt lists 3,268 homes today, 24 December 2026. This page is rebuilt with every update and lists every day on which homes were added, the monthly totals and the dated changes to the method and the lists.
 
-Updated 23 December 2026
+Updated 24 December 2026
 
 ### Homes added, day by day
 
-Every day on which homes that are on the site today were approved, newest first (44 days). The date is the day a person approved the home.
+Every day on which homes that are on the site today were approved, newest first (45 days). The date is the day a person approved the home.
 
+- 24 December 2026 12 homes added: Canada (8), Denmark (3) and Norway (1). Cheapest: [Move-In Ready Village House with Long Dining Room and Terrace in Balling](https://realhunt.co/deal/dk-balling-villa-66k-ng25), €66,215.
 - 23 December 2026 8 homes added: Norway (5) and Denmark (3). Cheapest: [White Country House with Wood Stove and Large Plot on the Island of Mors](https://realhunt.co/deal/dk-froslev-farmhouse-72k-ev284), €71,565.
 - 22 December 2026 508 homes added: United States (490), Finland (4), Denmark (3), Canada (2), France (2), Panama (2), Thailand (2), Greece (1), Portugal (1) and Uruguay (1). Cheapest: [Semi-detached village house to renovate with a 250 m² garden facing the countryside in Dournazac](https://realhunt.co/deal/fr-dournazac-house-31k-k54k), €31,000.
 - 21 December 2026 3 homes added: Denmark (3). Cheapest: [Charming Yellow Villa with Terrace near Sæby](https://realhunt.co/deal/dk-saeby-villa-60k-b99ffc), €60,300.
@@ -2164,7 +2166,7 @@ Every day on which homes that are on the site today were approved, newest first 
 - 10 December 2026 100 homes added: Greece (21), South Africa (16), Brazil (8), Canada (7), United States (7), Italy (6), Poland (6), Estonia (5), France (5), Portugal (4), Spain (4), Latvia (3), Panama (2), Slovenia (2), Uruguay (2), Argentina (1) and Chile (1). Cheapest: [2-bedroom remodeled house with lake views in North Fort Myers, Lee](https://realhunt.co/deal/us-north-fort-myers-remodeled-house-lake-views-69k), €66,616.
 - 7 December 2026 1 home added: Georgia (1). Cheapest: [Traditional Kakhetian house of 320 m² with a wine cellar and qvevri in Ruispiri near Telavi](https://realhunt.co/deal/ge-ruispiri-house-40k-0759), €40,290.
 - 6 December 2026 244 homes added: Denmark (144), United States (30), Poland (11), Greece (8), France (5), Uruguay (5), Brazil (4), Ecuador (4), Portugal (4), Serbia (4), Slovenia (4), Bolivia (3), Estonia (3), Latvia (2), Panama (2), Romania (2), Senegal (2), Thailand (2), Bulgaria (1), Chile (1), Croatia (1), Spain (1) and Tunisia (1). Cheapest: [3-bedroom house with a long veranda near Pipa Beach](https://realhunt.co/deal/br-pipa-house-15k-wtbw), €16,139.
-- 3 December 2026 38 homes added: Bolivia (7), Colombia (6), Tunisia (5), South Africa (4), Estonia (3), Nicaragua (2), Panama (2), Paraguay (2), Belgium (1), Brazil (1), Chile (1), Ecuador (1), Latvia (1), Peru (1) and Serbia (1). Cheapest: [2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia](https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo), €27,628.
+- 3 December 2026 38 homes added: Bolivia (7), Colombia (6), Tunisia (5), South Africa (4), Estonia (3), Nicaragua (2), Panama (2), Paraguay (2), Belgium (1), Brazil (1), Chile (1), Ecuador (1), Latvia (1), Peru (1) and Serbia (1). Cheapest: [2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia](https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo), €29,593.
 - 2 December 2026 98 homes added: Denmark (50) and United States (48). Cheapest: [Move-in-ready 2-bed condo with new kitchen, Old Norwood Park, Chicago](https://realhunt.co/deal/us-chicago-old-norwood-park-6022-230k), €210,782.
 - 30 November 2026 181 homes added: Denmark (181). Cheapest: [4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k), €26,700.
 - 29 November 2026 25 homes added: Finland (6), Romania (4), Bulgaria (3), Poland (3), Slovenia (2), United States (2), Canada (1), France (1), Panama (1), Spain (1) and Turkey (1). Cheapest: [Renovated 2-bedroom house with garden in Valkeakoski](https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k), €44,900.
@@ -2201,7 +2203,7 @@ Every day on which homes that are on the site today were approved, newest first 
 ### Month by month
 
 Month | Homes added | Countries | Median asking price
-December 2026 | 1,996 | 45 | €102,765
+December 2026 | 2,008 | 45 | €102,765
 November 2026 | 856 | 44 | €125,000
 October 2026 | 294 | 17 | €87,100
 September 2026 | 110 | 10 | €59,000
@@ -2246,7 +2248,7 @@ The last 60 days, newest first. A home whose advert went offline keeps its page 
 
 ### Dated changes to the method, the lists and the files
 
-- 23 December 2026 Per-country data files (JSON, Markdown, PDF), the map files and the OpenAPI description were rebuilt. [Open data](https://realhunt.co/research/open-data).
+- 24 December 2026 Per-country data files (JSON, Markdown, PDF), the map files and the OpenAPI description were rebuilt. [Open data](https://realhunt.co/research/open-data).
 - 14 November 2026 Current version of the method document: how the score is built, its limits and its change log. [How the score works](https://realhunt.co/method).
 - 9 November 2026 The directory of 179 property portals in 54 countries was compiled. [Property portals by country](https://realhunt.co/research/property-portals).
 
@@ -2269,73 +2271,45 @@ Text and figures on this page are free to quote with a link ([Creative Commons B
 
 
 ---
-Source: https://realhunt.co/research/flood-indicator (updated 2026-12-23)
+Source: https://realhunt.co/research/new-build-prices (updated 2026-12-24)
 
 RealHunt data
 
-## Cheap homes and flood risk: share with a medium or high indicator, by country (2026)
+## New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)
 
-50 of 583 homes on RealHunt with a flood indicator (9%) are marked medium or high, and 13 are marked high. The share is largest in the Dominican Republic (100% of 5), the United States (31% of 61), Greece (22% of 23). No home is marked medium or high in France, Poland, Germany, the Netherlands, Canada, Portugal, Switzerland, Bulgaria and the United Kingdom.
+In RealHunt's new-build rankings the median starting price per square metre is lowest in Batumi (€1,366/m², 100 projects) and highest in Phuket (€3,661/m², 80 projects). Koh Samui: €1,759/m²; Bali: €1,872/m²; Tulum: €2,847/m².
 
-The indicator is RealHunt's own first check, 23 December 2026: an official flood zone where one is open to query (54 homes, United States), and otherwise a rough reading of height above sea level and distance to the sea and to a large river. It is not an official flood map.
+417 projects in 5 destinations, from the developers' published "from" prices, 24 December 2026. Some are leasehold and some are sold before they are built: a price per m² is not comparable with a finished freehold home without reading each project.
 
-Updated 23 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/flood-indicator.csv) · [Markdown version](https://realhunt.co/research/flood-indicator.md) · How to cite
-Homes with a medium or high flood indicator, by countryShare of the homes of each country that have the indicator, 23 December 2026. Countries with at least 5 such homes.
+Updated 24 December 2026 · Source: RealHunt · [Download the CSV](https://realhunt.co/research/new-build-prices.csv) · [Markdown version](https://realhunt.co/research/new-build-prices.md) · How to cite
+Median starting price per m² of new-build projects, by destinationEuros per square metre; projects that publish it, 24 December 2026.
 
-- Dominican Republic small sample: 5 homes 100%
-- United States 61 homes 31%
-- Greece 23 homes 22%
-- Spain 120 homes 8%
-- Mexico 12 homes 8%
-- Japan 29 homes 7%
-- Denmark 46 homes 4%
-- Sweden 33 homes 3%
-- Italy 76 homes 1%
-- France 36 homes 0%
-- Poland 31 homes 0%
-- Germany 18 homes 0%
-- Netherlands 18 homes 0%
-- Canada 16 homes 0%
-- Portugal 16 homes 0%
-- Switzerland 10 homes 0%
-- Bulgaria small sample: 6 homes 0%
-- United Kingdom small sample: 5 homes 0%
+- Batumi 100 projects €1,366
+- Koh Samui 15 projects €1,759
+- Bali 100 projects €1,872
+- Tulum 94 projects €2,847
+- Phuket 80 projects €3,661
 
-Hatched bar: fewer than 10 homes, read with care.
+### New-build prices by destination: the table
 
-### Flood indicator by country: the table
+Destination | Projects | With a price per m² | Median €/m² | Lowest €/m² | Highest €/m² | Median "from" price | Cheapest
+[Batumi](https://realhunt.co/top/batumi) | 100 | 100 | €1,366 | €661 | €3,262 | €48,865 | €19,965
+[Koh Samui](https://realhunt.co/top/samui) | 17 | 15 | €1,759 | €601 | €3,759 | €262,895 | €106,000
+[Bali](https://realhunt.co/top/bali) | 100 | 100 | €1,872 | €825 | €3,371 | €154,860 | €56,550
+[Tulum](https://realhunt.co/top/tulum) | 100 | 94 | €2,847 | €1,202 | €3,967 | €147,504 | €22,920
+[Phuket](https://realhunt.co/top/phuket) | 100 | 80 | €3,661 | €1,448 | €22,875 | €163,406 | €62,054
 
-Country | Homes with the indicator | Low | Medium | High | Medium or high | With an official zone
-[Dominican Republic](https://realhunt.co/homes/dominican-republic) (small sample) | 5 | 0 | 5 | 0 | 100% | 0
-[United States](https://realhunt.co/homes/united-states) | 61 | 42 | 6 | 13 | 31% | 54
-[Greece](https://realhunt.co/homes/greece) | 23 | 18 | 5 | 0 | 22% | 0
-[Spain](https://realhunt.co/homes/spain) | 120 | 110 | 10 | 0 | 8% | 0
-[Mexico](https://realhunt.co/homes/mexico) | 12 | 11 | 1 | 0 | 8% | 0
-[Japan](https://realhunt.co/homes/japan) | 29 | 27 | 2 | 0 | 7% | 0
-[Denmark](https://realhunt.co/homes/denmark) | 46 | 44 | 2 | 0 | 4% | 0
-[Sweden](https://realhunt.co/homes/sweden) | 33 | 32 | 1 | 0 | 3% | 0
-[Italy](https://realhunt.co/homes/italy) | 76 | 75 | 1 | 0 | 1% | 0
-[France](https://realhunt.co/homes/france) | 36 | 36 | 0 | 0 | 0% | 0
-[Poland](https://realhunt.co/homes/poland) | 31 | 31 | 0 | 0 | 0% | 0
-[Germany](https://realhunt.co/homes/germany) | 18 | 18 | 0 | 0 | 0% | 0
-[Netherlands](https://realhunt.co/homes/netherlands) | 18 | 18 | 0 | 0 | 0% | 0
-[Canada](https://realhunt.co/homes/canada) | 16 | 16 | 0 | 0 | 0% | 0
-[Portugal](https://realhunt.co/homes/portugal) | 16 | 16 | 0 | 0 | 0% | 0
-[Switzerland](https://realhunt.co/homes/switzerland) | 10 | 10 | 0 | 0 | 0% | 0
-[Bulgaria](https://realhunt.co/homes/bulgaria) (small sample) | 6 | 6 | 0 | 0 | 0% | 0
-[United Kingdom](https://realhunt.co/homes/united-kingdom) (small sample) | 5 | 5 | 0 | 0 | 0% | 0
-
-Every home page shows its own indicator with a link to the official flood map of its country, where the exact address can be checked.
+Each destination has its ranking with every project: [Batumi](https://realhunt.co/top/batumi), [Koh Samui](https://realhunt.co/top/samui), [Bali](https://realhunt.co/top/bali), [Tulum](https://realhunt.co/top/tulum), [Phuket](https://realhunt.co/top/phuket). How projects are ranked is explained in [how we rank](https://realhunt.co/top/how-we-rank).
 
 ### Method and limits
 
-- The indicator is a first filter, not a flood-risk assessment. Outside the United States it is a rough reading of the terrain: a home marked low can still flood, and a home marked medium may be perfectly safe behind a defence.
-- Countries are not measured with the same ruler: the United States figure uses official flood zones for most homes, the others do not. Compare countries with care.
-- 2,673 homes have no indicator yet and are not counted. Countries with fewer than 5 homes with the indicator are left out; with fewer than 10 they are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,256 chosen listings (47% of them at or under €100,000), not national averages.
-- Before buying, check the address on the official flood map of the country and ask the seller and the insurer about past floods.
+- Prices are the developers' "from" prices for the cheapest unit, converted to euros when the ranking was last updated. The unit you want may cost more.
+- Price per m² is the one stated for each project; projects that do not publish it count in the number of projects but not in the median.
+- Ownership differs: freehold, leasehold or a structure for foreign buyers, depending on the country. Read each project and the country's rules before comparing.
+- This is one reading on one day. It is not a forecast of prices or of rental income.
+- Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
-[Raw data: the 3,256 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
+[Raw data: the 3,268 homes behind the figures (CSV)](https://realhunt.co/research/homes.csv) · [How homes are chosen and scored](https://realhunt.co/method) · [Editorial policy and corrections](https://realhunt.co/editorial-policy)
 
 ### How to cite this page
 
@@ -2352,12 +2326,26 @@ Press and data questions: carlos@equinoxinvestmentgroup.com. See also the [press
 - [Best-scored regions for a cheap home, ranked (2026)](https://realhunt.co/research/best-scored-regions)
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000)
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary)
+- [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator)
 - [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance)
-- [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices)
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe)
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000)
 - [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month)
 - [All datasets](https://realhunt.co/research)
+
+
+---
+Source: https://realhunt.co/research/new-builds
+
+## State of cheap new builds
+
+A monthly report on the new-build homes under €100,000 that RealHunt tracks: how many there are, the cheapest countries and the median starting prices. Free to quote with a link to this page.
+
+### Where the figures come from
+
+Starting prices published by each developer and checked by RealHunt. They are asking prices, not sale prices, and they can change.
+
+See also [the Top 100 new builds by destination](https://realhunt.co/top), [prices by country](https://realhunt.co/research/prices) and [all our research](https://realhunt.co/research).
 
 
 ---
@@ -2567,11 +2555,11 @@ Non-residents have 25% of gross rent withheld, but they can file a Section 216 r
 - [€76,721 · 3-bedroom house with an attached garage near Lake Schryer, Montpellier](https://realhunt.co/deal/ca-montpellier-house-77k-e76s) · Montpellier, Quebec · score 91 · 214 m² · 3 bed
 - [€185,115 · 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · score 91 · 1258 m² · 4 bed
 - [€161,716 · Single-storey house with river views and a double garage near the beach in Métis-sur-Mer](https://realhunt.co/deal/ca-metis-sur-mer-house-162k-j5n7) · Métis-sur-Mer, Quebec · score 90 · 318 m² · 3 bed
+- [€116,567 · Renovated Furnished Bungalow with Ocean Views in Point Leamington](https://realhunt.co/deal/ca-point-leamington-bungalow-117k-pl862) · Point Leamington, Newfoundland · score 90 · 195 m² · 2 bed
 - [€123,400 · Updated five-bedroom house with a bathroom for every bedroom in Twillingate, Newfoundland](https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k) · Twillingate, Newfoundland · score 90 · 203 m² · 5 bed
 - [€69,890 · Four-bedroom single-storey house on a flat 2,350 m² lot by the Saint-Sixte river](https://realhunt.co/deal/ca-ripon-house-71k-c3uu) · Ripon, Outaouais, Quebec · score 89 · 98 m² · 4 bed
-- [€62,901 · Seaside 3-bedroom house with new roof and large shed in Rivière-au-Tonnerre, Quebec](https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k) · Rivière-au-Tonnerre, Minganie-Basse-Côte-Nord · score 88 · 85 m² · 3 bed
 
-[All 76 homes in Canada](https://realhunt.co/homes/canada)
+[All 84 homes in Canada](https://realhunt.co/homes/canada)
 
 [How to buy a home in Canada, step by step](https://realhunt.co/guide/canada)
 
@@ -2664,7 +2652,7 @@ A non-resident who rents out a Danish home is taxed in Denmark on the profit und
 - [€46,247 · 220 m² farmhouse on a 9,200 m² plot outside Fjerritslev](https://realhunt.co/deal/dk-aalegaardsmark-farmhouse-46k-9769) · Ålegårdsmark, Fjerritslev · score 95 · 220 m² · 4 bed
 - [€66,300 · Well-maintained 5-bedroom house with views and garage in Nørre Nissum, West Jutland](https://realhunt.co/deal/dk-norre-nissum-villa-views-garage-66k) · Nørre Nissum, West Jutland · score 95 · 185 m² · 5 bed
 
-[All 494 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 497 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [How to buy a home in Denmark, step by step](https://realhunt.co/guide/denmark)
 
@@ -3273,6 +3261,7 @@ Rental profit is normally taxed at 22%, and the Tax Administration says its rent
 
 ### Homes in Norway
 
+- [€149,647 · Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · score 89 · 275 m² · 5 bed
 - [€98,973 · 1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · score 89 · 197 m² · 4 bed
 - [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
@@ -3280,7 +3269,7 @@ Rental profit is normally taxed at 22%, and the Tax Administration says its rent
 - [€93,317 · Updated Home with Big Fjord-View Terrace and Garage in Malm](https://realhunt.co/deal/no-malm-house-93k-em15) · Malm, Steinkjer, Trøndelag · score 86 · 129 m² · 3 bed
 - [€65,431 · Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4) · Bøgrend, Telemark, Norway · score 81
 
-[All 6 homes in Norway](https://realhunt.co/homes/norway)
+[All 7 homes in Norway](https://realhunt.co/homes/norway)
 
 [How to buy a home in Norway, step by step](https://realhunt.co/guide/norway)
 
@@ -3993,7 +3982,7 @@ Sources: [Your Europe (European Union)](https://europa.eu/youreurope/citizens/co
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [412 homes](https://realhunt.co/homes/france)
 - Bulgaria: [how to buy, step by step](https://realhunt.co/guide/bulgaria) · [costs, taxes and sources](https://realhunt.co/costs/bulgaria) · [cost calculator](https://realhunt.co/buying-costs/bulgaria) · [25 homes](https://realhunt.co/homes/bulgaria)
 - Japan: [how to buy, step by step](https://realhunt.co/guide/japan) · [costs, taxes and sources](https://realhunt.co/costs/japan) · [cost calculator](https://realhunt.co/buying-costs/japan) · [52 homes](https://realhunt.co/homes/japan)
-- Denmark: [how to buy, step by step](https://realhunt.co/guide/denmark) · [costs, taxes and sources](https://realhunt.co/costs/denmark) · [cost calculator](https://realhunt.co/buying-costs/denmark) · [494 homes](https://realhunt.co/homes/denmark)
+- Denmark: [how to buy, step by step](https://realhunt.co/guide/denmark) · [costs, taxes and sources](https://realhunt.co/costs/denmark) · [cost calculator](https://realhunt.co/buying-costs/denmark) · [497 homes](https://realhunt.co/homes/denmark)
 
 ### Sources
 
@@ -4339,7 +4328,7 @@ Sources: RealHunt country files: [Denmark](https://realhunt.co/costs/denmark), [
 - France: [how to buy, step by step](https://realhunt.co/guide/france) · [costs, taxes and sources](https://realhunt.co/costs/france) · [cost calculator](https://realhunt.co/buying-costs/france) · [412 homes](https://realhunt.co/homes/france)
 - Netherlands: [how to buy, step by step](https://realhunt.co/guide/netherlands) · [costs, taxes and sources](https://realhunt.co/costs/netherlands) · [cost calculator](https://realhunt.co/buying-costs/netherlands) · [18 homes](https://realhunt.co/homes/netherlands)
 - United States: [how to buy, step by step](https://realhunt.co/guide/united-states) · [costs, taxes and sources](https://realhunt.co/costs/united-states) · [cost calculator](https://realhunt.co/buying-costs/united-states) · [884 homes](https://realhunt.co/homes/united-states)
-- Denmark: [how to buy, step by step](https://realhunt.co/guide/denmark) · [costs, taxes and sources](https://realhunt.co/costs/denmark) · [cost calculator](https://realhunt.co/buying-costs/denmark) · [494 homes](https://realhunt.co/homes/denmark)
+- Denmark: [how to buy, step by step](https://realhunt.co/guide/denmark) · [costs, taxes and sources](https://realhunt.co/costs/denmark) · [cost calculator](https://realhunt.co/buying-costs/denmark) · [497 homes](https://realhunt.co/homes/denmark)
 - Sweden: [how to buy, step by step](https://realhunt.co/guide/sweden) · [costs, taxes and sources](https://realhunt.co/costs/sweden) · [cost calculator](https://realhunt.co/buying-costs/sweden) · [211 homes](https://realhunt.co/homes/sweden)
 - Germany: [how to buy, step by step](https://realhunt.co/guide/germany) · [costs, taxes and sources](https://realhunt.co/costs/germany) · [cost calculator](https://realhunt.co/buying-costs/germany) · [21 homes](https://realhunt.co/homes/germany)
 - Italy: [how to buy, step by step](https://realhunt.co/guide/italy) · [costs, taxes and sources](https://realhunt.co/costs/italy) · [cost calculator](https://realhunt.co/buying-costs/italy) · [125 homes](https://realhunt.co/homes/italy)
@@ -5001,7 +4990,7 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 - [€76,721 · 3-bedroom house with an attached garage near Lake Schryer, Montpellier](https://realhunt.co/deal/ca-montpellier-house-77k-e76s) · Montpellier, Quebec · score 91 · 214 m² · 3 bed
 - [€185,115 · 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · score 91 · 1258 m² · 4 bed
 
-[All 76 homes in Canada](https://realhunt.co/homes/canada)
+[All 84 homes in Canada](https://realhunt.co/homes/canada)
 
 [Costs, taxes and sources for Canada](https://realhunt.co/costs/canada) · [Buying-cost calculator for Canada](https://realhunt.co/buying-costs/canada) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -5138,7 +5127,7 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€52,949 · Well-kept 244 m² villa with three living rooms in central Balling](https://realhunt.co/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · score 96 · 244 m² · 7 bed
 - [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
 
-[All 494 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 497 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -7309,7 +7298,7 @@ This page is laid out for paper: print it from your browser, or save it as a PDF
 ### Buying in Sweden and Denmark: the rest of the picture
 
 - Sweden: [how to buy, step by step](https://realhunt.co/guide/sweden) · [costs, taxes and sources](https://realhunt.co/costs/sweden) · [cost calculator](https://realhunt.co/buying-costs/sweden) · [211 homes](https://realhunt.co/homes/sweden)
-- Denmark: [how to buy, step by step](https://realhunt.co/guide/denmark) · [costs, taxes and sources](https://realhunt.co/costs/denmark) · [cost calculator](https://realhunt.co/buying-costs/denmark) · [494 homes](https://realhunt.co/homes/denmark)
+- Denmark: [how to buy, step by step](https://realhunt.co/guide/denmark) · [costs, taxes and sources](https://realhunt.co/costs/denmark) · [cost calculator](https://realhunt.co/buying-costs/denmark) · [497 homes](https://realhunt.co/homes/denmark)
 - [Who inspects the house before you buy it, country by country](https://realhunt.co/guide/buying/home-inspection-by-country)
 - [Opening a bank account and paying for a home in another country](https://realhunt.co/guide/buying/bank-account-and-paying)
 - [What if I change my mind? Cooling-off periods and what you lose, by country](https://realhunt.co/guide/questions/what-if-i-change-my-mind)
@@ -7336,7 +7325,7 @@ Orehoved, Falster · 182 m² · score 97
 - [€66,400 · Fjord-view villa with a big garden in Thy for €66k](https://realhunt.co/deal/dk-hurup-66k-a04f4a)
 Hurup, Thy · 115 m² · score 96
 
-[All 494 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 497 homes in Denmark](https://realhunt.co/homes/denmark)
 
 ### Glossaries of other countries
 
@@ -7727,14 +7716,14 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 
 ### Best homes in Norway
 
+- [€149,647 · Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · score 89 · 275 m² · 5 bed
 - [€98,973 · 1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · score 89 · 197 m² · 4 bed
 - [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
 - [€103,591 · Stylish Black Timber House with Sauna by the Barents Sea in Berlevåg](https://realhunt.co/deal/no-berlevag-house-104k-lg7) · Berlevåg, Finnmark · score 86 · 121 m² · 2 bed
 - [€93,317 · Updated Home with Big Fjord-View Terrace and Garage in Malm](https://realhunt.co/deal/no-malm-house-93k-em15) · Malm, Steinkjer, Trøndelag · score 86 · 129 m² · 3 bed
-- [€65,431 · Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4) · Bøgrend, Telemark, Norway · score 81
 
-[All 6 homes in Norway](https://realhunt.co/homes/norway)
+[All 7 homes in Norway](https://realhunt.co/homes/norway)
 
 [Costs, taxes and sources for Norway](https://realhunt.co/costs/norway) · [Buying-cost calculator for Norway](https://realhunt.co/buying-costs/norway) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -12742,7 +12731,7 @@ Buying a home gives no right to live in Canada.
 - [€76,721 · 3-bedroom house with an attached garage near Lake Schryer, Montpellier](https://realhunt.co/deal/ca-montpellier-house-77k-e76s) · Montpellier, Quebec · score 91 · 214 m² · 3 bed
 - [€185,115 · 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · score 91 · 1258 m² · 4 bed
 
-[All 76 homes in Canada](https://realhunt.co/homes/canada)
+[All 84 homes in Canada](https://realhunt.co/homes/canada)
 
 ### Questions
 
@@ -12768,7 +12757,7 @@ Buying a home gives no right to live in Canada.
 
 #### How much does a home in Canada cost on RealHunt?
 
-The 76 homes in Canada on RealHunt start at €54,029, each checked by a person and scored from 70 to 98.
+The 84 homes in Canada on RealHunt start at €54,029, each checked by a person and scored from 70 to 98.
 
 [How to buy in Canada](https://realhunt.co/guide/canada) · [Costs, taxes and sources](https://realhunt.co/costs/canada)
 
@@ -12931,7 +12920,7 @@ Denmark is in the Schengen area: with an American passport you can usually stay 
 - [€52,949 · Well-kept 244 m² villa with three living rooms in central Balling](https://realhunt.co/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · score 96 · 244 m² · 7 bed
 - [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
 
-[All 494 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 497 homes in Denmark](https://realhunt.co/homes/denmark)
 
 ### Questions
 
@@ -12957,7 +12946,7 @@ Buying a home gives no right to live in Denmark. Denmark is in the Schengen area
 
 #### How much does a home in Denmark cost on RealHunt?
 
-The 494 homes in Denmark on RealHunt start at €17,158, each checked by a person and scored from 70 to 98.
+The 497 homes in Denmark on RealHunt start at €17,158, each checked by a person and scored from 70 to 98.
 
 [How to buy in Denmark](https://realhunt.co/guide/denmark) · [Costs, taxes and sources](https://realhunt.co/costs/denmark)
 
@@ -12971,93 +12960,58 @@ The 494 homes in Denmark on RealHunt start at €17,158, each checked by a perso
 
 
 ---
-Source: https://realhunt.co/can-i-buy/danish-in-bulgaria (updated 2026-11-07)
+Source: https://realhunt.co/homes/france/page/13 (updated 2026-12-22)
 
-## Can a Danish citizen buy property in Bulgaria?
+## Houses for sale in France: page 13
 
-Short answer: Yes.
+Homes 361 to 362 of 362, best score first. The first page has the prices, costs and questions for the whole country.
 
-Yes. Since 2012 EU and EEA citizens can own both buildings and land in Bulgaria on the same terms as Bulgarians.
+### Houses for sale in France: page 13
 
-General information, not legal advice. Updated November 2026.
+[See these homes on the map](https://realhunt.co/map?country=France)
 
-### What it costs to buy
+- [Score 86€46,0003-bed stone house in the heart of a villageLe Lonzac, Nouvelle-Aquitaine3 bed · 92 days on RealHuntStone house in the center of a village : Le Lonzac, Nouvelle-Aquitaine Right in the heart of village life, this stone village house offers a…](https://realhunt.co/deal/Dc-ogTBIKeI)
+- [Score 84New€59,950Two old houses joined into one with a pellet stove, a wood stove and a terraceArrènes, Creuse105 m² · 3 bed · €571/m² · 4 days on RealHuntA house of about 105 m² in the heart of the quiet village of Arrènes (Creuse), made from two old houses joined into one, keeping both entrances.](https://realhunt.co/deal/fr-arrenes-house-60k-bq4v)
 
-About 3.2-8.5% on top of the price. On a €150,000 home that is €4,800 to €12,750, so €154,800 to €162,750 in total.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 359 of these 362 homes were checked against the original listing in the last 30 days.
 
-Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%.
+[First page](https://realhunt.co/homes/france)
 
-[Work it out for your price](https://realhunt.co/buying-costs/bulgaria)
 
-### Every year
+---
+Source: https://realhunt.co/homes/greece/page/5 (updated 2026-12-22)
 
-Yearly property tax: 0.01-0.45% of the property's tax value plus a municipal garbage fee.
+## Houses for sale in Greece: page 5
 
-Yearly costs are low: municipal property tax is 0.01% to 0.45% of the tax assessment value, with a 5% discount if paid in full by April 30, plus a municipal waste collection fee. Owning through a company adds about EUR 500 to 1,500 a year in running costs.
+Homes 121 to 121 of 121, best score first. The first page has the prices, costs and questions for the whole country.
 
-Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly, no deductions.
+### Houses for sale in Greece: page 5
 
-### Living there
+[See these homes on the map](https://realhunt.co/map?country=Greece)
 
-As an EU citizen you have the right to live in Bulgaria; stays over three months usually need registration with the local authorities. Buying a home is not needed for that, and does not change it.
+- [Score 76€180,000Renovated furnished 2-bedroom ground-floor flat with air conditioningDryopida, Kea-Kythnos65 m² · 2 bed · €2,769/m² · 27 days on RealHuntBuilt in 1995 and renovated in 2021, this fully furnished ground-floor flat has 65 m2 of living space, two bedrooms, a living room, a kitchen and…](https://realhunt.co/deal/gr-dryopida-furnished-renovated-ground-floor-flat-180k)
 
-### The steps to buy in Bulgaria
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 121 of these 121 homes were checked against the original listing in the last 30 days.
 
-- Check what you can own
-- Hire a lawyer and check the property
-- Sign a preliminary contract
-- Get your documents ready
-- Sign the deed before a notary
-- Declare the property to the municipality
+[First page](https://realhunt.co/homes/greece)
 
-[The full guide, step by step](https://realhunt.co/guide/bulgaria)
 
-### Best homes in Bulgaria
+---
+Source: https://realhunt.co/homes/sweden/page/8 (updated 2026-12-20)
 
-- [€66,000 · Furnished two-bedroom flat with a sea view in a gated complex in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89698) · Kavarna Paradise, Kavarna (Black Sea) · score 94 · 90 m² · 2 bed
-- [€69,000 · Two-bedroom flat with two sea-panorama terraces in Kavarna Hills](https://realhunt.co/deal/bg-kavarna-hills-69k-1606144) · Kavarna Hills, Kavarna (Black Sea) · score 93 · 100 m² · 2 bed
-- [€70,000 · Furnished two-bedroom flat with a sea-view terrace 300 m from the beach in Kavarna](https://realhunt.co/deal/bg-kavarna-70k-1672825) · Kavarna (Black Sea) · score 93 · 99 m² · 2 bed
-- [€20,450 · Large three-level house with a second building on a 1,200 m² plot in Uglen](https://realhunt.co/deal/bg-uglen-house-20k-h3qe) · Uglen, Lovech · score 93 · 230 m²
-- [€58,900 · Sea-view apartment with pool on Bulgaria's Black Sea coast](https://realhunt.co/deal/bg-byala-58k-fbw62u) · Byala, Varna · score 92 · 53 m² · 1 bed
-- [€66,000 · Ready-to-move-in two-bedroom flat with a sea-view terrace in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (Black Sea) · score 92 · 87 m² · 2 bed
+## Houses for sale in Sweden: page 8
 
-[All 25 homes in Bulgaria](https://realhunt.co/homes/bulgaria)
+Homes 211 to 211 of 211, best score first. The first page has the prices, costs and questions for the whole country.
 
-### Questions
+### Houses for sale in Sweden: page 8
 
-#### Can a Danish citizen buy property in Bulgaria?
+[See these homes on the map](https://realhunt.co/map?country=Sweden)
 
-Yes. Since 2012 EU and EEA citizens can own both buildings and land in Bulgaria on the same terms as Bulgarians.
+- [Score 76€87,400Bright village home with countryside all around and trains minutes awayVedum, Västra Götaland92 days on RealHuntSet in a peaceful rural setting near Vedum, Sweden, this welcoming home offers bright living spaces, a practical layout and an easy-to-maintain…](https://realhunt.co/deal/DcdESzWAY7v)
 
-#### How much are the buying costs in Bulgaria?
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 182 of these 211 homes were checked against the original listing in the last 30 days.
 
-About 3.2-8.5% on top of the price, so €4,800 to €12,750 on a €150,000 home. Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%.
-
-#### Is there a yearly property tax in Bulgaria?
-
-0.01-0.45% of the property's tax value plus a municipal garbage fee.
-
-#### What tax do I pay on rent in Bulgaria if I live abroad?
-
-Non-residents: 10% final tax on gross rent, paid quarterly, no deductions.
-
-#### Does buying a home in Bulgaria let me live there as a Danish citizen?
-
-As an EU citizen you have the right to live in Bulgaria; stays over three months usually need registration with the local authorities. Buying a home is not needed for that, and does not change it.
-
-#### How much does a home in Bulgaria cost on RealHunt?
-
-The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a person and scored from 70 to 98.
-
-[How to buy in Bulgaria](https://realhunt.co/guide/bulgaria) · [Costs, taxes and sources](https://realhunt.co/costs/bulgaria)
-
-### Other nationalities in Bulgaria
-
-[American](https://realhunt.co/can-i-buy/american-in-bulgaria) · [British](https://realhunt.co/can-i-buy/british-in-bulgaria) · [Canadian](https://realhunt.co/can-i-buy/canadian-in-bulgaria) · [Australian](https://realhunt.co/can-i-buy/australian-in-bulgaria) · [German](https://realhunt.co/can-i-buy/german-in-bulgaria) · [Dutch](https://realhunt.co/can-i-buy/dutch-in-bulgaria) · [Swedish](https://realhunt.co/can-i-buy/swedish-in-bulgaria) · [Norwegian](https://realhunt.co/can-i-buy/norwegian-in-bulgaria) · [French](https://realhunt.co/can-i-buy/french-in-bulgaria) · [Spanish](https://realhunt.co/can-i-buy/spanish-in-bulgaria) · [Italian](https://realhunt.co/can-i-buy/italian-in-bulgaria) · [Swiss](https://realhunt.co/can-i-buy/swiss-in-bulgaria) · [Irish](https://realhunt.co/can-i-buy/irish-in-bulgaria)
-
-### Danish buyers in other countries
-
-[Canada](https://realhunt.co/can-i-buy/danish-in-canada) · [Cyprus](https://realhunt.co/can-i-buy/danish-in-cyprus) · [Dominican Republic](https://realhunt.co/can-i-buy/danish-in-dominican-republic) · [Estonia](https://realhunt.co/can-i-buy/danish-in-estonia) · [France](https://realhunt.co/can-i-buy/danish-in-france) · [Germany](https://realhunt.co/can-i-buy/danish-in-germany) · [Greece](https://realhunt.co/can-i-buy/danish-in-greece) · [Italy](https://realhunt.co/can-i-buy/danish-in-italy) · [Japan](https://realhunt.co/can-i-buy/danish-in-japan) · [Mexico](https://realhunt.co/can-i-buy/danish-in-mexico) · [Netherlands](https://realhunt.co/can-i-buy/danish-in-netherlands) · [Norway](https://realhunt.co/can-i-buy/danish-in-norway) · [Poland](https://realhunt.co/can-i-buy/danish-in-poland) · [Portugal](https://realhunt.co/can-i-buy/danish-in-portugal) · [South Africa](https://realhunt.co/can-i-buy/danish-in-south-africa) · [Spain](https://realhunt.co/can-i-buy/danish-in-spain) · [Sweden](https://realhunt.co/can-i-buy/danish-in-sweden) · [Switzerland](https://realhunt.co/can-i-buy/danish-in-switzerland) · [United Kingdom](https://realhunt.co/can-i-buy/danish-in-united-kingdom) · [United States](https://realhunt.co/can-i-buy/danish-in-united-states)
+[First page](https://realhunt.co/homes/sweden)
 
 
 ## Every home on RealHunt (title | country | price | size | score | page)
@@ -13353,7 +13307,6 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - House with wide field views five minutes from Aars | Denmark | €30,161 | 126 m² | 91 | https://realhunt.co/deal/dk-sondrup-house-30k-8869
 - 1911 red-brick villa with high ceilings in Jordløse | Denmark | €46,247 | 164 m² | 91 | https://realhunt.co/deal/dk-jordlose-house-46k-8ed5
 - 3-bedroom house with a newer roof, HVAC and wiring in Lake Charles | United States | €69,438 | 201 m² | 91 | https://realhunt.co/deal/us-lake-charles-house-69k-h6r4
-- 2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia | Brazil | €27,628 | 125 m² | 91 | https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 - Large 222 m² 1902 house with ten rooms in Ulfborg Kirkeby | Denmark | €49,598 | 222 m² | 91 | https://realhunt.co/deal/dk-ulfborg-house-50k-226b
 - Nine-bedroom 1860 house with a three-car garage and views of the St Lawrence in Ogdensburg | United States | €92,489 | 304 m² | 91 | https://realhunt.co/deal/us-ogdensburg-house-92k-i3yh
 - Charming 172 m² house on a 4,063 m² plot in Dejbjerg | Denmark | €43,566 | 172 m² | 91 | https://realhunt.co/deal/dk-dejbjerg-house-44k-edb0
@@ -13494,8 +13447,8 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Characterful house with a 2,200 m² garden near the lake in Puka | Estonia | €35,000 | 134 m² | 90 | https://realhunt.co/deal/ee-puka-house-35k-a8ow
 - Well-maintained 3-bedroom house with terrace and garage in Nordborg, South Jutland | Denmark | €103,800 | 119 m² | 90 | https://realhunt.co/deal/dk-nordborg-single-storey-villa-terrace-104k
 - Renovated 2-bedroom house with garden in Valkeakoski | Finland | €44,900 | 80 m² | 90 | https://realhunt.co/deal/fi-valkeakoski-renovated-house-garden-45k
-- Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya | Turkey | €160,000 | 195 m² | 90 | https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k
 - Three-bedroom 1890 house with two covered porches and a garage in Latrobe | United States | €37,276 | 146 m² | 90 | https://realhunt.co/deal/us-latrobe-house-37k-ydcc
+- Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya | Turkey | €160,000 | 195 m² | 90 | https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k
 - Well-maintained 2-bedroom house with sauna and fireplace in Pello | Finland | €49,000 | 95 m² | 90 | https://realhunt.co/deal/fi-pello-well-kept-house-sauna-fireplace-49k
 - 2-bedroom house with garden and courtyard in Stavrochori, Crete | Greece | €85,000 | 100 m² | 90 | https://realhunt.co/deal/gr-stavrochori-courtyard-garden-open-plan-house-85k
 - 2-bedroom house in Quintas del Pacífico with a community pool | Panama | €68,528 | 194 m² | 90 | https://realhunt.co/deal/pa-puerto-caimito-house-69k-sxh3
@@ -13620,6 +13573,7 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Updated four-bedroom bi-level house with a 2026 roof on a large fenced lot in Western Hills, Lawton | United States | €93,423 | 204 m² | 90 | https://realhunt.co/deal/us-lawton-house-93k-ucyg
 - Single-storey house with river views and a double garage near the beach in Métis-sur-Mer | Canada | €161,716 | 318 m² | 90 | https://realhunt.co/deal/ca-metis-sur-mer-house-162k-j5n7
 - Four-bedroom villa on a 350 m² plot one row back from the main road in Somone | Senegal | €115,000 | 150 m² | 90 | https://realhunt.co/deal/sn-somone-villa-115k-c315
+- Renovated Furnished Bungalow with Ocean Views in Point Leamington | Canada | €116,567 | 195 m² | 90 | https://realhunt.co/deal/ca-point-leamington-bungalow-117k-pl862
 - Well-Kept Villa with a Big Garden near Sindal | Denmark | €63,700 | 190 m² | 90 | https://realhunt.co/deal/dk-sindal-villa-64k-f6faf2
 - Blue 1907 cottage with 9-foot ceilings and a new kitchen | United States | €79,200 | 83 m² | 89 | https://realhunt.co/deal/us-freeport-83k-605154
 - Furnished 200-year-old village house with seven bedrooms and a 180 m² patio in Rodriguillo | Spain | €125,000 | 460 m² | 89 | https://realhunt.co/deal/es-rodriguillo-house-125k-i4n3
@@ -13653,6 +13607,7 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Stone house with a restored guest cottage and White Mountain views in Emprosneros | Greece | €140,000 | 162 m² | 89 | https://realhunt.co/deal/gr-emprosneros-house-140k-02x7
 - Japanese home with a sakura garden | Japan | €19,320 | size n/a | 89 | https://realhunt.co/deal/DbbD15oDKLz
 - Updated 3-bed house in Clairton, Pennsylvania | United States | €85,929 | 116 m² | 89 | https://realhunt.co/deal/clairton-85929
+- 2-bedroom house with en-suite and covered parking in Madre Germana 2, Goiânia | Brazil | €29,593 | 125 m² | 89 | https://realhunt.co/deal/br-madre-germana-2-house-28k-gjjo
 - Updated house on a quiet street with new garage and roof, Portage Park, Chicago | United States | €458,330 | 279 m² | 89 | https://realhunt.co/deal/us-chicago-portage-park-4850-500k
 - One-and-a-half storey house with hardwood floors a block from the James River in Jamestown | United States | €74,645 | 163 m² | 89 | https://realhunt.co/deal/us-jamestown-house-75k-gusf
 - Village house with a courtyard, bread oven and sea views 9 km from the coast in Achladia | Greece | €68,000 | 90 m² | 89 | https://realhunt.co/deal/gr-achladia-house-68k-zhae
@@ -13733,6 +13688,9 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Completely renovated four-bedroom house with two new baths and a three-car garage in Lower Yoder | United States | €130,699 | 256 m² | 89 | https://realhunt.co/deal/us-johnstown-house-131k-2o2b
 - Updated 1920 two-bedroom house with wood floors, a deck and a garage in Hibbing | United States | €86,883 | 154 m² | 89 | https://realhunt.co/deal/us-hibbing-house-87k-plm6
 - Two-storey village house with a fireplace and a mountain-view balcony in Katsidoni, Sitia | Greece | €48,500 | 85 m² | 89 | https://realhunt.co/deal/gr-katsidoni-house-48k-4vzw
+- Stylish Five-Bedroom House with Fjord-View Terraces in Malm | Norway | €149,647 | 275 m² | 89 | https://realhunt.co/deal/no-malm-house-150k-gm718
+- Cape Cod-Style House with Custom Kitchen near Salmon Cove Beach | Canada | €182,274 | 284 m² | 89 | https://realhunt.co/deal/ca-carbonear-house-182k-cb139
+- Updated Bungalow with Ocean Views and White Kitchen in Garnish | Canada | €113,897 | 187 m² | 89 | https://realhunt.co/deal/ca-garnish-house-114k-gn441
 - 1916 White Villa with Modern Interiors and Fjord Views in Høyanger | Norway | €98,973 | 197 m² | 89 | https://realhunt.co/deal/no-hoyanger-villa-99k-sh3
 - Renovated Five-Bedroom Villa in Simmelkær | Denmark | €93,100 | 214 m² | 89 | https://realhunt.co/deal/dk-sunds-villa-93k-b30cb0
 - Master builder's villa with full basement and 100 m² garage | Denmark | €93,200 | 113 m² | 88 | https://realhunt.co/deal/dk-oster-jolby-93k-8abcfc
@@ -13869,7 +13827,6 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Spacious 5-bedroom house with terraces and garden in Pădureni, Timiș | Romania | €164,900 | 192 m² | 88 | https://realhunt.co/deal/ro-padureni-spacious-house-garden-terraces-165k
 - Beautifully remodelled brick house with a deep covered porch on Bath Avenue in Ashland, Kentucky | United States | €116,779 | 219 m² | 88 | https://realhunt.co/deal/us-ashland-house-117k-ngjc
 - Seaside 3-bedroom house with new roof and large shed in Rivière-au-Tonnerre, Quebec | Canada | €62,901 | 85 m² | 88 | https://realhunt.co/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
-- Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province | Argentina | €106,798 | 106 m² | 88 | https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k
 - House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha | Uruguay | €164,607 | 301 m² | 88 | https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k
 - Family house with konoba, outbuildings and garden in Vukšići, Zadar County, Dalmatia | Croatia | €95,000 | 120 m² | 88 | https://realhunt.co/deal/hr-vuksici-family-house-konoba-outbuildings-95k
 - Villa with sea views, terraces and garage 30 m from the beach in Popenguine, Thiès Region | Senegal | €199,500 | 248 m² | 88 | https://realhunt.co/deal/sn-popenguine-sea-view-villa-terraces-beach-200k
@@ -13918,6 +13875,9 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Five-bedroom 1955 house with hardwood floors, a separate upstairs suite and three garages in Corpus Christi | United States | €93,423 | 187 m² | 88 | https://realhunt.co/deal/us-corpus-christi-house-93k-yhvt
 - Spacious updated house on four levels with hardwood floors, central air and a hot tub on the West Side of Binghamton | United States | €214,780 | 321 m² | 88 | https://realhunt.co/deal/us-binghamton-house-215k-qpcb
 - 1895 farmhouse-style home with a 2022 roof and a bonus room near Decatur's West End | United States | €55,960 | 132 m² | 88 | https://realhunt.co/deal/us-decatur-house-56k-cmjh
+- Character House with Updated Kitchen and Big Deck in Point Leamington | Canada | €113,311 | 203 m² | 88 | https://realhunt.co/deal/ca-point-leamington-house-113k-pl437
+- Bright House near Gros Morne National Park and Woody Point | Canada | €139,945 | 219 m² | 88 | https://realhunt.co/deal/ca-bonne-bay-house-140k-bb718
+- Bay-View House with Vaulted Living Room and Two Garages in Winterbrook | Canada | €143,201 | 209 m² | 88 | https://realhunt.co/deal/ca-winterbrook-house-143k-wb665
 - Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal | Norway | €93,317 | 162 m² | 88 | https://realhunt.co/deal/no-folldal-house-93k-st15
 - White Country House with Wood Stove and Large Plot on the Island of Mors | Denmark | €71,565 | 162 m² | 88 | https://realhunt.co/deal/dk-froslev-farmhouse-72k-ev284
 - Well-Kept Family House with Large Garden and Two Terraces in Malm | Norway | €121,595 | 188 m² | 88 | https://realhunt.co/deal/no-malm-house-122k-jv6
@@ -13973,8 +13933,8 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - 5-bedroom house with a garden near the Meuse in Revin | France | €78,000 | 147 m² | 87 | https://realhunt.co/deal/fr-revin-townhouse-78k-8y18
 - Single-storey house with a brick garage and a big garden near Horslunde | Denmark | €39,531 | 119 m² | 87 | https://realhunt.co/deal/dk-horslunde-house-40k-0277
 - Detached house with private garden and countryside views in Torrita di Siena, Tuscany | Italy | €89,000 | 188 m² | 87 | https://realhunt.co/deal/it-torrita-di-siena-detached-house-garden-views-89k
-- Furnished traditional detached house with garden and views in Drosopigi, Laconia | Greece | €90,000 | 63 m² | 87 | https://realhunt.co/deal/gr-drosopigi-furnished-traditional-house-garden-90k
 - Two-storey 1900 house with original woodwork and hardwood floors in Hornell | United States | €65,303 | 177 m² | 87 | https://realhunt.co/deal/us-hornell-house-65k-gyxa
+- Furnished traditional detached house with garden and views in Drosopigi, Laconia | Greece | €90,000 | 63 m² | 87 | https://realhunt.co/deal/gr-drosopigi-furnished-traditional-house-garden-90k
 - Modern 3-bedroom villa with panoramic terraces and garden in Civitaquana, Abruzzo | Italy | €155,000 | 198 m² | 87 | https://realhunt.co/deal/it-civitaquana-modern-villa-panoramic-views-garden-155k
 - Corner three-bed condo with three balconies in Downtown Hollywood | United States | €259,800 | 141 m² | 87 | https://realhunt.co/deal/us-hollywood-140-501-290k
 - Single-storey house with a 63 m² guest cottage and three barns on 4,110 m² near Chantelle | France | €97,000 | 202 m² | 87 | https://realhunt.co/deal/fr-chantelle-house-97k-2pgp
@@ -14086,6 +14046,7 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Well-kept 4-bedroom house with garden and fireplace in Breum, West Jutland | Denmark | €117,200 | 176 m² | 87 | https://realhunt.co/deal/dk-breum-single-storey-house-garden-117k
 - Renovated 5-bedroom house with garden in Skelund, North Jutland | Denmark | €113,200 | 182 m² | 87 | https://realhunt.co/deal/dk-skelund-renovated-townhouse-garden-113k
 - Renovated 3-bedroom house with open plan kitchen and land in Saint-Fabien, Quebec | Canada | €127,654 | 163 m² | 87 | https://realhunt.co/deal/ca-saint-fabien-renovated-bright-house-heat-pump-128k
+- Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province | Argentina | €112,428 | 106 m² | 87 | https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k
 - Move-in ready 3-bedroom semi-detached villa with pool and views in Alanya, Antalya | Turkey | €179,000 | 150 m² | 87 | https://realhunt.co/deal/tr-alanya-furnished-villa-pool-views-179k
 - Four-bedroom house with garden and terrace in Montluçon, Allier | France | €76,500 | 115 m² | 87 | https://realhunt.co/deal/fr-montlucon-house-fireplace-terrace-garage-garden-76k
 - 3-bedroom villa with private pool, garden and terrace in Warang, Petite Côte, Thiès | Senegal | €205,200 | 277 m² | 87 | https://realhunt.co/deal/sn-warang-villa-private-pool-garden-205k
@@ -14162,6 +14123,7 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Two-storey corner-lot house with a newer roof and tall ceilings minutes from downtown Elmira | United States | €60,632 | 156 m² | 87 | https://realhunt.co/deal/us-elmira-house-61k-it6m
 - Large brick ranch with a big enclosed den, a stone fireplace and a fenced yard on two thirds of an acre in Sulphur | United States | €224,122 | 275 m² | 87 | https://realhunt.co/deal/us-sulphur-house-224k-blht
 - Updated six-bedroom house with a marble staircase, two main suites and an island kitchen on a dead-end street south of Lake Charles | United States | €268,124 | 326 m² | 87 | https://realhunt.co/deal/us-lake-charles-house-268k-wrhw
+- Bright House with Skylit Kitchen and Open Field Views near Skive | Denmark | €79,592 | 129 m² | 87 | https://realhunt.co/deal/dk-hvidbjerg-villa-80k-ln7b
 - Well-Kept Single-Storey Villa with a Garage and Garden in Rakkeby | Denmark | €79,759 | 170 m² | 87 | https://realhunt.co/deal/dk-rakkeby-villa-80k-ra6170
 - Big Brick Family House with a Fenced Garden in Breum | Denmark | €99,866 | 242 m² | 87 | https://realhunt.co/deal/dk-breum-villa-100k-sy8242
 - Stone-built 1932 house in good condition with oak floors in Dimitsana | Greece | €120,000 | 172 m² | 86 | https://realhunt.co/deal/gr-dimitsana-house-120k-0rew
@@ -14481,11 +14443,11 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Versatile four-bath house with three living rooms, a wraparound balcony and a new kitchen in Tifton | United States | €184,978 | 264 m² | 85 | https://realhunt.co/deal/us-tifton-house-185k-ml9n
 - Recently updated traditional brick house with a new 2026 roof and a fireplace in Newport, Arkansas | United States | €117,246 | 172 m² | 85 | https://realhunt.co/deal/us-newport-house-117k-vf4y
 - Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit | Thailand | €15,065 | 100 m² | 85 | https://realhunt.co/deal/th-laplae-house-15k-pnrp
+- Restored stone home with two panoramic terraces near a lake in Abruzzo | Italy | €59,000 | size n/a | 85 | https://realhunt.co/deal/DdOGB56ABXI
 - Three-bedroom house with a granite kitchen and a lower-level family room in Danville | United States | €79,410 | 139 m² | 85 | https://realhunt.co/deal/us-danville-house-79k-a6qm
 - Three-level stone house with lake views and fireplace in Vicalvi, Frosinone, Lazio | Italy | €120,000 | 210 m² | 85 | https://realhunt.co/deal/it-vicalvi-stone-house-views-fireplace-120k
 - Updated brick ranch with a sunroom, a shop, RV parking and a creek along the back on half an acre in Arkadelphia | United States | €224,215 | 215 m² | 85 | https://realhunt.co/deal/us-arkadelphia-house-224k-vzse
 - Detached house with a 350 m2 garden and garage in San Lorenzo in Campo, Marche | Italy | €120,000 | 130 m² | 85 | https://realhunt.co/deal/it-marche-san-lorenzo-in-campo-house-garden-garage-120k
-- Restored stone home with two panoramic terraces near a lake in Abruzzo | Italy | €59,000 | size n/a | 85 | https://realhunt.co/deal/DdOGB56ABXI
 - Brick ranch with a finished walk-out basement, a two-car garage and a new pool in Covington, Virginia | United States | €157,885 | 206 m² | 85 | https://realhunt.co/deal/us-covington-house-158k-iwos
 - 2-bedroom stone house with garden and sea views in Chamezi, Lasithi | Greece | €128,000 | 100 m² | 85 | https://realhunt.co/deal/gr-chamezi-stone-house-sea-views-garden-128k
 - Vintage 1915 bungalow with oak woodwork, leaded windows and a wildlife garden in Wellsville | United States | €98,001 | 171 m² | 85 | https://realhunt.co/deal/us-wellsville-house-98k-0zyj
@@ -14738,6 +14700,10 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Three-bedroom house with an en-suite main bedroom on a half-acre lot in Malone | United States | €126,116 | 223 m² | 85 | https://realhunt.co/deal/us-malone-house-126k-p78o
 - Two-storey house with a deep screened porch, an upstairs suite and lovely gardens on a corner in the Garden District, Alexandria | United States | €227,485 | 249 m² | 85 | https://realhunt.co/deal/us-alexandria-house-227k-eicg
 - Character stone house with a 30 m² terrace and a garden view near Villeneuve and Figeac | France | €65,000 | 104 m² | 85 | https://realhunt.co/deal/fr-villeneuve-house-65k-8ax5
+- Modernised Brick House with Large White Kitchen in Stenum | Denmark | €106,346 | 161 m² | 85 | https://realhunt.co/deal/dk-stenum-villa-106k-lk348
+- Move-In Ready Village House with Long Dining Room and Terrace in Balling | Denmark | €66,215 | 113 m² | 85 | https://realhunt.co/deal/dk-balling-villa-66k-ng25
+- Hillside House with Pond, Balcony and Double Garage in Rose Blanche | Canada | €126,986 | 253 m² | 85 | https://realhunt.co/deal/ca-rose-blanche-house-127k-rb140
+- Move-In Ready House Renovated in 2019 with Decks in Bay Roberts | Canada | €162,738 | 197 m² | 85 | https://realhunt.co/deal/ca-bay-roberts-house-163k-br591
 - Charming Town House with Conservatory, Wood Stove and Terrace in Brovst | Denmark | €100,325 | 133 m² | 85 | https://realhunt.co/deal/dk-brovst-villa-100k-cj7
 - Renovated Post-War House with a Flowering Garden and Guest Room in Kemi | Finland | €105,000 | 188 m² | 85 | https://realhunt.co/deal/fi-kemi-house-105k-hk1957
 - Spacious Four-Bedroom Villa with Fireplace in Hovmantorp | Sweden | €108,386 | 188 m² | 85 | https://realhunt.co/deal/se-hovmantorp-villa-108k-e7tk
@@ -15107,8 +15073,8 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Two-bedroom apartment with two balconies in a historic village | Italy | €16,000 | 40 m² | 83 | https://realhunt.co/deal/Dcsm9sZoDMp
 - Duplex in Acquedolci, Messina | Italy | €49,000 | 81 m² | 83 | https://realhunt.co/deal/acquedolci-49000
 - Country house restored from top to bottom with a new kitchen, new baths, a new roof and a new septic system near Leesville | United States | €147,608 | 208 m² | 83 | https://realhunt.co/deal/us-leesville-house-148k-1teh
-- Renovated stone house with a fireplace in the Monte Amiata woods at Selva, Santa Fiora | Italy | €99,000 | 120 m² | 83 | https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
 - Furnished two-storey village house with view verandas and air conditioning in Latsida, Crete | Greece | €150,000 | 120 m² | 83 | https://realhunt.co/deal/gr-latsida-house-150k-8512
+- Renovated stone house with a fireplace in the Monte Amiata woods at Selva, Santa Fiora | Italy | €99,000 | 120 m² | 83 | https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
 - Stone house with a terrace and mountain views | Italy | €59,000 | 119 m² | 83 | https://realhunt.co/deal/Dc_kLRrDKqS
 - Newly renovated single-storey house in Baan Kritsada Nakhon 10, Bang Bua Thong | Thailand | €50,950 | 140 m² | 83 | https://realhunt.co/deal/th-bang-bua-thong-house-51k-0bip
 - Four-bedroom house with a new roof, new floors and a two-car garage in Lawton | United States | €114,443 | 130 m² | 83 | https://realhunt.co/deal/us-lawton-house-114k-r71h
@@ -15430,6 +15396,7 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Perfectly remodelled house with new windows, new heating and air and a huge fenced yard on half an acre in Leesville | United States | €139,667 | 158 m² | 82 | https://realhunt.co/deal/us-leesville-house-140k-6os3
 - Village cottage with a private garden and a hill-view balcony in Loazzolo, Piedmont | Italy | €68,000 | 87 m² | 82 | https://realhunt.co/deal/it-loazzolo-village-cottage-garden-hill-view-68k
 - Renovated 1790 townhouse with garden and hill views in Ruota, near Lucca | Italy | €130,000 | 95 m² | 82 | https://realhunt.co/deal/it-tuscany-capannori-ruota-townhouse-garden-130k
+- Restored stone courtyard house with a sea-view roof terrace in Gytheio | Greece | €195,000 | 85 m² | 82 | https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
 - Renovated period flat with vaulted ceilings in central Acqui Terme, Piedmont | Italy | €140,000 | 120 m² | 82 | https://realhunt.co/deal/it-piedmont-acqui-terme-vaulted-period-flat-140k
 - 1881 house in the historic district with a main-floor bedroom, a finished attic and a three-car garage with loft on 0.43 acres, Marshfield | United States | €210,108 | 195 m² | 82 | https://realhunt.co/deal/us-marshfield-house-210k-jvls
 - 3-bedroom house with lake views in Saint-Ambroise, Quebec | Canada | €179,330 | 134 m² | 82 | https://realhunt.co/deal/ca-saint-ambroise-lakefront-house-large-plot-179k
@@ -15439,10 +15406,9 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - Brick split-level with a 2026 roof, an open kitchen, a fireplace, a pool and a hot tub behind a privacy fence in Bartlesville | United States | €231,222 | 201 m² | 82 | https://realhunt.co/deal/us-bartlesville-house-231k-d4ug
 - Renovated traditional 2-bedroom house with garden and village views in Pitsidia, Crete | Greece | €189,000 | 73 m² | 82 | https://realhunt.co/deal/gr-pitsidia-renovated-traditional-house-village-views-189k
 - Move-in-ready 3-bedroom apartment with garden and panoramic views in Cascio, Tuscany | Italy | €210,000 | 145 m² | 82 | https://realhunt.co/deal/it-cascio-medieval-walls-garden-panoramic-views-210k
-- Renovated house with private courtyard and fireplace in Collebaldo, Umbria | Italy | €82,000 | 76 m² | 82 | https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k
 - Five-bedroom village house with a fireplace, a barbecue terrace and a two-car garage in La Garapacha, Fortuna | Spain | €119,000 | 128 m² | 82 | https://realhunt.co/deal/es-fortuna-house-119k-idwr
+- Renovated house with private courtyard and fireplace in Collebaldo, Umbria | Italy | €82,000 | 76 m² | 82 | https://realhunt.co/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k
 - Renovated stone house inside the walls of Gaglietole Castle, Umbria | Italy | €118,000 | 125 m² | 82 | https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k
-- Restored stone courtyard house with a sea-view roof terrace in Gytheio | Greece | €195,000 | 85 m² | 82 | https://realhunt.co/deal/gr-peloponnese-gytheio-stone-house-sea-view-terrace-195k
 - Four-bedroom 1917 house with hardwood floors and a two-car garage a few steps from Read Park, Freeport | United States | €116,779 | 144 m² | 82 | https://realhunt.co/deal/us-freeport-house-117k-gx2a
 - Southern-style house with a stately front porch, high ceilings, hardwood floors and a fenced patio garden in Eunice | United States | €223,281 | 229 m² | 82 | https://realhunt.co/deal/us-eunice-house-223k-9ndf
 - Large one-owner brick ranch with a screened porch and a brick-surround kitchen beside Richland Elementary in West Memphis | United States | €224,122 | 240 m² | 82 | https://realhunt.co/deal/us-west-memphis-house-224k-bgww
@@ -16224,7 +16190,7 @@ The 25 homes in Bulgaria on RealHunt start at €20,450, each checked by a perso
 - 78 m² apartment with balcony in central Hellerup, Copenhagen | Denmark | €775,386 | 78 m² | 77 | https://realhunt.co/deal/dk-copenhagen-hellerup-rebekkavej-8-5795k
 - 3-bedroom house with river views in La Malbaie, Quebec | Canada | €185,758 | 104 m² | 77 | https://realhunt.co/deal/ca-la-malbaie-river-view-garage-house-186k
 - 4-bedroom modern house with a 1,000 m² plot in Kołdowo, Pomeranian Voivodeship | Poland | €221,492 | 139 m² | 77 | https://realhunt.co/deal/pl-kodowo-modern-house-terrace-plot-221k
-- 1-bedroom house with pool and spacious patio in Rivera, Rivera | Uruguay | €129,016 | 65 m² | 77 | https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k
+- 1-bedroom house with pool and spacious patio in Rivera, Rivera | Uruguay | €135,796 | 65 m² | 77 | https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k
 - 2-bedroom house with garden and pool in São José, Búzios | Brazil | €183,354 | 100 m² | 77 | https://realhunt.co/deal/br-sao-jose-buzios-house-garden-pool-buzios-178k
 - 3-bedroom single-storey house with pool and garden in Armação dos Búzios, Rio de Janeiro | Brazil | €183,354 | 120 m² | 77 | https://realhunt.co/deal/br-armacao-dos-buzios-single-storey-house-pool-garden-178k
 - 6-room farmhouse with pond views and 8.5 acres in Kirikuküla, Tõrva vald | Estonia | €190,000 | 137 m² | 77 | https://realhunt.co/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k

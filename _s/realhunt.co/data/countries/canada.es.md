@@ -1,24 +1,24 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 76 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 76 casas es de 127.100 € (903 € por m², calculado con las 76 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 24 de diciembre de 2026, RealHunt publica 84 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 84 casas es de 127.100 € (860 € por m², calculado con las 84 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 76 |
+| Casas en RealHunt | 84 |
 | Precio de salida mediano | 127.100 € |
-| Precio mediano por m² | 903 € (76 casas de superficie conocida) |
-| Superficie mediana | 140 m² |
+| Precio mediano por m² | 860 € (84 casas de superficie conocida) |
+| Superficie mediana | 146 m² |
 | La más barata y la más cara | 54.029 € · 224.324 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Mayormente no por ahora: una prohibición federal impide que no canadienses compren viviendas en ciudades y pueblos grandes hasta el 1 de enero de 2027, con excepciones como titulares de permiso de trabajo y cónyuges de ciudadanos o residentes permanentes. La prohibición no cubre áreas rurales y pueblos pequeños, y el gobierno ha dicho que no tiene previsto simplemente extenderla, pero se está estudiando un sustituto. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad lo fija cada ciudad como un porcentaje del valor tasado, desde alrededor del 0,3% en Vancouver hasta el 2,12% en Saint John en 2026. |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 76 casas, de mejor a peor nota
+## Las 84 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -101,6 +101,14 @@ Esta casa de ladrillo tiene 4 dormitorios espaciosos y vistas al lago Saint-Jean
 
 https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k
 
+### Casa reformada y amueblada con vistas al mar en Point Leamington
+
+116.567 € · Point Leamington, Newfoundland · 195 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-12-24
+
+Casa reformada de dos dormitorios que se vende amueblada, con 195 m² contando el sótano, en una parcela alargada de unos 22 por 99 metros. La cocina tiene armarios negros, encimeras de madera y rincón de café, y el salón, chimenea eléctrica y un ventanal hacia el agua. La terraza trasera invita a comer fuera. Hoy funciona como alquiler de corta estancia. La calefacción es eléctrica. Precio: 179.000 C$ (unos 116.600 €).
+
+https://realhunt.co/es/deal/ca-point-leamington-bungalow-117k-pl862
+
 ### Casa actualizada de cinco dormitorios con cuarto de baño para cada dormitorio en Twillingate, Terranova
 
 123.400 € · Twillingate, Newfoundland · 203 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-11-20
@@ -124,6 +132,22 @@ https://realhunt.co/es/deal/ca-metis-sur-mer-house-162k-j5n7
 Una casa de una sola planta de aproximadamente 98 m² con cuatro dormitorios y un baño cerca de Ripon en la región de Outaouais de Quebec, en una parcela mayormente plana de aproximadamente 2.350 m² bordeada por el río Saint-Sixte y bosque. En el interior hay una cocina abierta renovada con una isla, suelos de laminado y un sótano sin terminar. La carretera 50 está a unos 15 minutos de distancia, con servicios y carreteras principales cerca. Se pide C$110.000 (aproximadamente 71.184 €), alrededor de 726 €/m².
 
 https://realhunt.co/es/deal/ca-ripon-house-71k-c3uu
+
+### Casa actualizada con vistas al mar y cocina blanca en Garnish
+
+113.897 € · Garnish, Burin Peninsula, Newfoundland · 187 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-24
+
+Casa de tres dormitorios y 187 m² con sótano incluido, en el pueblo costero de Garnish. La cocina blanca tiene electrodomésticos negros e isla con encimera de madera, y se abre al salón por un vano con marco de madera. El baño está reformado, la bomba de calor y la cubierta son de 2024, y la terraza trasera mira al mar. Abajo hay sala de juegos, un cuarto extra (su ventana no cumple la norma de evacuación) y un sótano en parte sin terminar con taller. Precio: 174.900 C$ (unos 113.900 €).
+
+https://realhunt.co/es/deal/ca-garnish-house-114k-gn441
+
+### Casa estilo Cape Cod con cocina a medida junto a la playa de Salmon Cove
+
+182.274 € · Carbonear, near Salmon Cove Sands, Newfoundland · 284 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-24
+
+Casa amarilla de estilo Cape Cod, de 284 m², en una parcela de unos 3.100 m² con árboles maduros, a un paso de la playa de arena de Salmon Cove. La cocina a medida combina madera clara y armarios blancos con una gran isla y se abre a un rincón de comedor. Tiene comedor aparte, galería acristalada con estufa de propano, suelos nuevos, iluminación renovada y algunas ventanas nuevas. Cuatro dormitorios, garaje adosado con altillo y sótano terminado en parte. Los baños son más antiguos y el anuncio dice que faltan algunos remates. Precio: 279.900 C$ (unos 182.300 €).
+
+https://realhunt.co/es/deal/ca-carbonear-house-182k-cb139
 
 ### Casa de 2 dormitorios actualizada en Bulyea, Saskatchewan
 
@@ -149,6 +173,14 @@ https://realhunt.co/es/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
 
 https://realhunt.co/es/deal/avonlea-68327
 
+### Casa con carácter, cocina renovada y gran terraza en Point Leamington
+
+113.311 € · Point Leamington, Newfoundland · 203 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-24
+
+Casa roja de dos plantas y 203 m² que conserva su escalera y detalles originales. La cocina, renovada hace poco, tiene armarios blancos, electrodomésticos de acero, despensa y azulejo tipo metro, junto a una amplia zona de comedor. El salón tiene embocadura de chimenea blanca y puertas acristaladas. Arriba hay tres dormitorios, uno con baño, y un rincón de estar con vistas al mar. Detrás, una gran terraza privada con zona de hoguera. Precio: 174.000 C$ (unos 113.300 €).
+
+https://realhunt.co/es/deal/ca-point-leamington-house-113k-pl437
+
 ### Casa de tres dormitorios recién pintada con vistas al océano en Hillsburn, Nueva Escocia
 
 124.000 € · Hillsburn, Nova Scotia · 106 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-20
@@ -156,6 +188,22 @@ https://realhunt.co/es/deal/avonlea-68327
 Se pide C$194.900 (aproximadamente 124.000 euros) por una casa de tres dormitorios de aproximadamente 106 m² en una parcela en una colina en Hillsburn, un pueblo de la costa en la Bahía de Fundy a unos 10 minutos de Annapolis Royal. Las fotos aéreas muestran el mar justo abajo. Está lista para entrar, con exterior recién pintado y ventanas nuevas. La planta principal tiene una gran cocina campestre con isla, un comedor, un salón con estufa de pellets y vista al mar, y un cuarto de baño grande con bañera de remojo y ducha de obra. Arriba hay tres dormitorios y una habitación de almacenamiento. Fuera hay jardineras elevadas, un cobertizo, una terraza y una plataforma de observación.
 
 https://realhunt.co/es/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k
+
+### Casa luminosa junto al parque nacional Gros Morne y Woody Point
+
+139.945 € · Bonne Bay, near Woody Point, Newfoundland · 219 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-24
+
+Casa de 1995 bien cuidada, de 219 m² con sótano incluido, a pocos minutos de Woody Point y del parque nacional Gros Morne. La cocina blanca con isla verde está renovada, el comedor sale al patio y el dormitorio principal tiene terraza propia y vestidor. Desde 2024 tiene bombas de calor nuevas en las dos plantas, pintura reciente, dos puertas exteriores y terraza nuevas, bajo cubierta metálica. El sótano con salida al jardín tiene baño completo, pero falta terminarlo para usarlo como vivienda. Garaje adosado. Precio: 214.900 C$ (unos 139.900 €).
+
+https://realhunt.co/es/deal/ca-bonne-bay-house-140k-bb718
+
+### Casa con vistas a la bahía, salón abovedado y dos garajes en Winterbrook
+
+143.201 € · Winterbrook, Bonavista Bay, Newfoundland · 209 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-12-24
+
+Casa de 1995 bien cuidada, de 209 m², con amplias vistas a la bahía. El salón tiene techo abovedado de madera, chimenea eléctrica y una pared de ventanales que da a una gran terraza. Arriba hay un dormitorio muy amplio con baño y vestidor; el segundo dormitorio, otro baño y una sala de juegos están en el sótano. Fuera hay dos grandes garajes independientes, un granero con altillo y entrada asfaltada. La cubierta es de 2018 y las bombas de calor de 2020. La rampa pública para barcos está a pocos minutos. Precio: 219.900 C$ (unos 143.200 €).
+
+https://realhunt.co/es/deal/ca-winterbrook-house-143k-wb665
 
 ### Casa renovada de 3 dormitorios con cocina abierta y terreno en Saint-Fabien, Quebec
 
@@ -277,6 +325,14 @@ Una casa espaciosa en 184 Rue Principale en el corazón de Les Méchins, en la c
 
 https://realhunt.co/es/deal/ca-les-mechins-house-122k-ldm9
 
+### Casa en la colina con estanque, balcón y garaje doble en Rose Blanche
+
+126.986 € · Rose Blanche, Newfoundland · 253 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-24
+
+Casa de 1995 de buena construcción, de 253 m², sobre una colina y con un gran estanque unido a la propiedad. La planta principal tiene pasos en arco, cocina color crema con electrodomésticos de acero y un salón comedor abierto con chimenea y puertas correderas al balcón. Tres dormitorios y dos baños completos, con un dormitorio principal con baño y dos armarios. Abajo están el garaje doble, un taller y una estufa de leña. Rose Blanche es un pueblo costero apartado, en el extremo suroeste de Terranova. Precio: 195.000 C$ (unos 127.000 €).
+
+https://realhunt.co/es/deal/ca-rose-blanche-house-127k-rb140
+
 ### Casa de carácter actualizada con estufa de leña y taller en Liverpool, Nueva Escocia
 
 140.000 € · Liverpool, Nova Scotia · 155 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-20
@@ -284,6 +340,14 @@ https://realhunt.co/es/deal/ca-les-mechins-house-122k-ldm9
 Se pide C$220,000 (aproximadamente €140,000) por una casa de 1935 de aproximadamente 155 m², a pocos minutos del centro de Liverpool, un pueblo portuario en la costa sur de Nueva Escocia a unos 90 minutos de Halifax. La mayor parte del trabajo está hecho: suelos de madera original restaurados, cocina renovada con armarios personalizados, encimeras de madera y fregadero tipo granja de hierro fundido, paredes replasadas y pintadas, instalación eléctrica y tuberías actualizadas, canaletas nuevas y estufa de leña certificada en la sala de estar recientemente aislada. Hay un cuarto de baño con ducha en la planta baja, un nuevo medio baño arriba y un flexible diseño de dos dormitorios más uno. En el exterior hay un taller grande y una leñera bien surtida.
 
 https://realhunt.co/es/deal/ca-liverpool-ns-updated-character-house-workshop-220k
+
+### Casa lista para entrar, reformada en 2019, con terrazas en Bay Roberts
+
+162.738 € · Bay Roberts, Newfoundland · 197 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-24
+
+Casa a distintos niveles, de 197 m², reformada casi por completo en 2019 y lista para entrar. La cocina con mesa tiene armarios de madera cálida y electrodomésticos de acero, y se abre a un gran salón con suelo oscuro y paredes decoradas con madera. En la planta principal hay dos dormitorios, baño reformado y lavadero; abajo, una sala de ocio muy amplia, dos cuartos más y otro baño completo. Fuera hay terrazas de madera y césped. La chimenea de propano necesita un depósito nuevo. Muebles opcionales. Precio: 249.900 C$ (unos 162.700 €).
+
+https://realhunt.co/es/deal/ca-bay-roberts-house-163k-br591
 
 ### Amplia casa multigeneracional con solarium y construcciones anexas en 2.100 m² en Pontiac
 

@@ -1,24 +1,24 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 494 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 494 casas es de 86.400 € (507 € por m², calculado con las 492 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 24 de diciembre de 2026, RealHunt publica 497 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 497 casas es de 86.400 € (508 € por m², calculado con las 495 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 494 |
+| Casas en RealHunt | 497 |
 | Precio de salida mediano | 86.400 € |
-| Precio mediano por m² | 507 € (492 casas de superficie conocida) |
-| Superficie mediana | 155 m² |
+| Precio mediano por m² | 508 € (495 casas de superficie conocida) |
+| Superficie mediana | 154 m² |
 | La más barata y la más cara | 17.158 € · 2.742.952 € |
 | Nota RealHunt mediana (de 70 a 98) | 89 |
 | Impuestos y gastos de compra | 1,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan el impuesto sobre el valor de la vivienda (ejendomsværdiskat) del 0,51% sobre el 80% de la valoración oficial (1,4% por encima de 9,2 millones de DKK) más el impuesto municipal sobre el suelo (grundskyld) al tipo que fija cada municipio, con un máximo del 30 por mil del valor del suelo. |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 494 casas, de mejor a peor nota
+## Las 497 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -2757,6 +2757,14 @@ Una casa de 1880 en una gran parcela privada enmarcada por árboles altos en el 
 
 https://realhunt.co/es/deal/dk-o-torslev-house-77k-7155
 
+### Casa luminosa con cocina bajo lucernarios y vistas al campo cerca de Skive
+
+79.592 € · Hvidbjerg, Spøttrup, Jutland · 129 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-24
+
+Casa luminosa y lista para entrar, de 129 m², en un pequeño camino de grava a las afueras del pueblo de Hvidbjerg, con vistas a campos abiertos desde la terraza y el jardín. Lo mejor es la cocina blanca, abierta al salón bajo un techo inclinado con grandes lucernarios. Cuatro dormitorios, baño con ducha, vestidor y cuarto de servicio, en una parcela de 859 m². Hay senderos, un lago y bosque cerca, y Skive queda a poca distancia en coche. Precio: 595.000 DKK (unos 79.600 €). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-hvidbjerg-villa-80k-ln7b
+
 ### Casa de campo de 1850 con techo de paja y estufa de leña cerca de Gudme, Fionia
 
 79.732 € · Gudme, Funen · 182 m² · nota RealHunt 87 · añadida el 2026-12-14
@@ -3341,6 +3349,14 @@ Una casa de 109 m² de 1907 cerca de Snedsted en Thy, con vistas sobre un lago y
 
 https://realhunt.co/es/deal/dk-snedsted-house-46k-0425
 
+### Casa de pueblo lista para entrar, con gran comedor y terraza en Balling
+
+66.215 € · Balling, Spøttrup, Jutland · 113 m² · nota RealHunt 85 · añadida el 2026-12-24
+
+Casa de 113 m² de 1900 en el centro de Balling, frente al parque y cerca del colegio y las tiendas. Se ha ido modernizando con los años y está lista para entrar: cocina blanca con encimeras de madera, suelos de tablón, un comedor donde cabe una mesa muy larga y un salón con una pared verde oscuro. Fuera hay una gran terraza, varias más pequeñas, jardín y un garaje amplio con taller. Skive está a unos 10 minutos en coche. Precio: 495.000 DKK (unos 66.200 €). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-balling-villa-66k-ng25
+
 ### Casa de pueblo de ladrillo de 1860 en una parcela de 2.746 m² cerca de la playa de Hesnæs, Falster
 
 66.332 € · Bregninge, Falster · 149 m² · nota RealHunt 85 · añadida el 2026-12-14
@@ -3420,6 +3436,14 @@ https://realhunt.co/es/deal/dk-dybvad-99k-f51461
 Casa de 1923 bien cuidada, de 133 m², en una calle tranquila a un paseo del centro de Brovst. Cocina blanca de 2006 abierta al comedor y al salón con estufa de leña, galería acristalada de 14 m² (1989), baño más reciente con suelo radiante, despacho o dormitorio en la planta baja y dormitorio grande con vigas vistas y vestidor arriba. La parcela de 583 m², fácil de mantener, tiene jardín acogedor y terraza de madera, además de garaje y trastero de 40 m². Precio: 750.000 DKK (unos 100.325 €, 754 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
 
 https://realhunt.co/es/deal/dk-brovst-villa-100k-cj7
+
+### Casa de ladrillo modernizada con gran cocina blanca en Stenum
+
+106.346 € · Stenum, Brønderslev, Jutland · 161 m² · nota RealHunt 85 · añadida el 2026-12-24
+
+Casa de ladrillo de 161 m², reconstruida y modernizada en 2013 con suelos nuevos y suelo radiante en toda la planta baja, cocina, baño y tejado nuevos y fachada rejuntada. La cocina blanca tiene isla con taburetes y dos hornos empotrados. Calefacción con bomba de calor aire-agua de 2021 y estufa de leña. Jardín fácil de cuidar y anexo con garaje y taller. La casa está pegada a la carretera que cruza el pueblo. Precio: 795.000 DKK (unos 106.300 €). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; los demás necesitan permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-stenum-villa-106k-lk348
 
 ### Casa de 2 dormitorios cuidada y actualizada con bomba de calor en Stouby, Jutlandia Oriental
 

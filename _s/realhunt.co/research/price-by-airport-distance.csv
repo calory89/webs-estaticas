@@ -1,8 +1,8 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,1160,124597,849,1137,85,,
-band,30 to 60 km,30,60,1206,99950,760,1182,85,,
-band,60 to 100 km,60,100,737,99900,757,725,84,,
-band,100 km or more,100,,134,85423,680,131,83,,
+band,under 30 km,0,30,1161,123000,849,1138,85,,
+band,30 to 60 km,30,60,1211,99950,759,1187,85,,
+band,60 to 100 km,60,100,742,100430,757,730,84,,
+band,100 km or more,100,,135,85423,680,132,83,,
 country,Bolivia,,,20,,,,,7,95
 country,Ecuador,,,18,,,,,8,94
 country,Argentina,,,7,,,,,14,86
@@ -20,7 +20,7 @@ country,United States,,,884,,,,,28,81
 country,Slovenia,,,15,,,,,30,100
 country,Greece,,,138,,,,,33,90
 country,Japan,,,51,,,,,34,90
-country,Denmark,,,491,,,,,35,85
+country,Denmark,,,494,,,,,35,85
 country,Cyprus,,,5,,,,,36,100
 country,Uruguay,,,17,,,,,37,65
 country,South Africa,,,59,,,,,39,58
@@ -30,14 +30,14 @@ country,Brazil,,,28,,,,,53,61
 country,Sweden,,,207,,,,,53,62
 country,Estonia,,,17,,,,,55,76
 country,France,,,412,,,,,59,52
-country,Canada,,,76,,,,,61,46
+country,Canada,,,84,,,,,62,45
 country,Poland,,,75,,,,,62,47
 country,Portugal,,,51,,,,,63,47
 country,Germany,,,21,,,,,66,33
 country,Latvia,,,9,,,,,67,33
 country,Serbia,,,8,,,,,68,50
 country,Chile,,,7,,,,,69,29
-country,Norway,,,6,,,,,70,17
+country,Norway,,,7,,,,,70,14
 country,Finland,,,22,,,,,71,50
 country,Switzerland,,,10,,,,,71,30
 country,Bulgaria,,,24,,,,,81,25

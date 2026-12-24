@@ -1,24 +1,24 @@
 # Cheap homes in Norway: key facts and every home on RealHunt
 
-On 23 December 2026, RealHunt lists 6 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 6 homes is €98,973 (€647 per m², from the 5 homes with a known size); the cheapest costs €65,431 and the most expensive €121,595. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026). With 6 homes this is a small sample, so the median for Norway is a rough guide.
+On 24 December 2026, RealHunt lists 7 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 7 homes is €98,973 (€647 per m², from the 6 homes with a known size); the cheapest costs €65,431 and the most expensive €149,647. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026). With 7 homes this is a small sample, so the median for Norway is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/norway · Updated 23 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/norway · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
+| Homes on RealHunt | 7 (small sample) |
 | Median asking price | €98,973 |
-| Median price per m² | €647 (5 homes with a known size) |
-| Median size | 162 m² |
-| Cheapest and most expensive | €65,431 · €121,595 |
+| Median price per m² | €647 (6 homes with a known size) |
+| Median size | 188 m² |
+| Cheapest and most expensive | €65,431 · €149,647 |
 | Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 2.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there. |
 | Yearly property tax | Some municipalities charge property tax (eiendomsskatt), at most 4 per mille of the value after a reduction of at least 30%, and some also give a basic deduction; many charge nothing. |
-| Date of these figures | 23 December 2026 |
+| Date of these figures | 24 December 2026 |
 
 ## Costs and taxes
 
@@ -50,7 +50,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/norway
 
-## The 6 homes, best score first
+## The 7 homes, best score first
 
 ### 1916 White Villa with Modern Interiors and Fjord Views in Høyanger
 
@@ -59,6 +59,14 @@ Full guide: https://realhunt.co/guide/norway
 The last original house of Høyanger's old villa quarter, built in 1916 and listed in the national register of old buildings, with interiors renovated around 2020. 197 m² over two floors with four bedrooms: living and dining room with wood stove and French doors to a small terrace, white kitchen, large tiled bathroom with laundry, plus a lounge and second bathroom upstairs. Full cellar with eight storerooms and a 445 m² plot with garden. Views of the town, the Høyanger fjord and the mountains, 15 minutes on foot from the centre. The town's aluminium works is close by. Asking NOK 1,050,000 (about €98,973, €502/m²); buying costs add 2.5% stamp duty.
 
 https://realhunt.co/deal/no-hoyanger-villa-99k-sh3
+
+### Stylish Five-Bedroom House with Fjord-View Terraces in Malm
+
+€149,647 · Malm, Steinkjer, Trøndelag · 275 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-24
+
+A well-kept 1953 house of 275 m² on a hillside in Malm, with terraces and a pergola lounge looking over the fjord. Black kitchen from about 2015 with breakfast counter, a recently redecorated living room with wood stove, a dining room with heat pump, and a large tiled bathroom with underfloor heating. Five bedrooms, a loft lounge, a full cellar, a carport and a shed. The present owner replaced windows and cladding. Shops, nursery and school are within walking distance. The municipality holds no completion certificate for the house or the 2018 carport, the plot lies in a mapped landslide caution zone and the shed stands slightly over the boundary, so ask the agent about these. Asking NOK 1,590,000 (about €149,650); buying costs add 2.5% stamp duty.
+
+https://realhunt.co/deal/no-malm-house-150k-gm718
 
 ### Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal
 

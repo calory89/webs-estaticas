@@ -1,10 +1,10 @@
 # Las regiones con mejor nota para comprar una casa barata (2026)
 
-Entre las 136 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
+Entre las 137 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 23 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 24 de diciembre de 2026.
 
-Actualizado el 23 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 24 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -27,6 +27,7 @@ Actualizado el 23 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Gauteng | Sudáfrica | 26 | 89 | 92 | 59.049 € | 293 € |
 | Funen | Dinamarca | 19 | 89 | 94 | 93.100 € | 717 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
+| Newfoundland | Canadá | 11 | 88 | 90 | 123.400 € | 639 € |
 | Vidin | Bulgaria | 9 | 88 | 91 | 45.000 € | 253 € |
 | La Chorrera | Panamá | 5 | 88 | 90 | 80.098 € | 353 € |
 | Crete | Grecia | 51 | 87 | 93 | 110.000 € | 994 € |
@@ -152,7 +153,7 @@ Actualizado el 23 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.256 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.268 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

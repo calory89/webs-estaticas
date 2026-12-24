@@ -1,8 +1,8 @@
 {
  "noindex_copies": 11,
  "written_by_hand": {
-  "pages": 3372,
-  "words": 6301593,
+  "pages": 3384,
+  "words": 6325548,
   "english": 38,
   "failed": [
    {
@@ -164,7 +164,7 @@
    {
     "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
     "english": 1,
-    "words": 1923,
+    "words": 1926,
     "hits": [
      "Price"
     ]
@@ -285,35 +285,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2442,
+ "twins": 2444,
  "groups": {
   "homes": {
-   "pages": 3256,
-   "twins": 3256,
+   "pages": 3268,
+   "twins": 3268,
    "words": 0,
    "english": 0,
-   "by_hand": 3256,
+   "by_hand": 3268,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1772,
-   "twins": 1772,
-   "words": 1816504,
+   "pages": 1773,
+   "twins": 1773,
+   "words": 1820529,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3937,
+   "words": 3851,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 86.44
+   "spanish_pct": 86.13
   },
   "content": {
-   "pages": 712,
-   "twins": 710,
-   "words": 590370,
+   "pages": 713,
+   "twins": 711,
+   "words": 590951,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.99

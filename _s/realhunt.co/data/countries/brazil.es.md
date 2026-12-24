@@ -1,8 +1,8 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 23 de diciembre de 2026, RealHunt publica 28 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 28 casas es de 63.182 € (347 € por m², calculado con las 27 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 24 de diciembre de 2026, RealHunt publica 28 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 28 casas es de 63.182 € (347 € por m², calculado con las 27 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 23 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
-| Fecha de estas cifras | 23 de diciembre de 2026 |
+| Fecha de estas cifras | 24 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -75,14 +75,6 @@ Esta casa rural de una sola planta ofrece 280 m² construidos en una parcela de 
 
 https://realhunt.co/es/deal/br-atibaia-rural-house-pool-garden-121k
 
-### Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, Goiânia
-
-27.628 € · Madre Germana 2, Goiânia, Goiás · 125 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-12-03
-
-Una casa de 125 m² en una parcela de 250 m² en Madre Germana 2, a pocos metros de tiendas y la carretera GO-040. 2 dormitorios (uno en suite con mampara de ducha de vidrio), una sala de estar conectada al comedor, una cocina con armarios, un baño familiar exterior, una veranda trasera con zona de utilidad, un trastero y aparcamiento cubierto para 2 coches. Suelos de porcelana. Se pide €27.628, aproximadamente €221/m².
-
-https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo
-
 ### Casa de dos plantas con 4 dormitorios, balcón y patio en Rio Claro
 
 40.360 € · Recanto Paraíso, Rio Claro · 220 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -90,6 +82,14 @@ https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo
 Una casa de dos plantas de 220 m² en una parcela de 207 m² en el barrio Recanto Paraíso de Rio Claro, São Paulo, con 4 dormitorios, 2 baños, 2 salas de estar, 2 cocinas, una sala de lavandería, una plaza de aparcamiento cubierta, un balcón, un patio con un árbol y 2 habitaciones en construcción. Las fotos muestran la fachada de una casa de color verde y rojo y una terraza cubierta. Se piden €38.179, aproximadamente €174/m².
 
 https://realhunt.co/es/deal/br-recanto-paraiso-house-38k-tuao
+
+### Casa de 2 dormitorios con baño en suite y aparcamiento cubierto en Madre Germana 2, Goiânia
+
+29.593 € · Madre Germana 2, Goiânia, Goiás · 125 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-12-03
+
+Una casa de 125 m² en una parcela de 250 m² en Madre Germana 2, a pocos metros de tiendas y la carretera GO-040. 2 dormitorios (uno en suite con mampara de ducha de vidrio), una sala de estar conectada al comedor, una cocina con armarios, un baño familiar exterior, una veranda trasera con zona de utilidad, un trastero y aparcamiento cubierto para 2 coches. Suelos de porcelana. Se pide €27.628, aproximadamente €221/m².
+
+https://realhunt.co/es/deal/br-madre-germana-2-house-28k-gjjo
 
 ### Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro
 

@@ -1,8 +1,8 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 23 December 2026, RealHunt lists 17 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 17 homes is €107,436 (€547 per m², from the 17 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 24 December 2026, RealHunt lists 17 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 17 homes is €107,436 (€547 per m², from the 17 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 23 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
 
 ## Key facts
@@ -17,7 +17,7 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 | Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
-| Date of these figures | 23 December 2026 |
+| Date of these figures | 24 December 2026 |
 
 ## Costs and taxes
 
@@ -161,7 +161,7 @@ https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k
 
 ### 1-bedroom house with pool and spacious patio in Rivera, Rivera
 
-€129,016 · Rivera · 65 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
+€135,796 · Rivera · 65 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
 
 The house has one bedroom, a kitchen with a barbecue grill, and a living room with a wood-burning stove. The listing says a large room could allow for two more bedrooms to be built inside. Outside, there is a swimming pool with a waterfall, a spacious patio, two barbecue areas, and a pantry. Asking €133,264, about €2,050/m².
 

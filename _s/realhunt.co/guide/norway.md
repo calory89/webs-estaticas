@@ -29,14 +29,14 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 
 ### Best homes in Norway
 
+- [€149,647 · Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · score 89 · 275 m² · 5 bed
 - [€98,973 · 1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · score 89 · 197 m² · 4 bed
 - [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
 - [€103,591 · Stylish Black Timber House with Sauna by the Barents Sea in Berlevåg](https://realhunt.co/deal/no-berlevag-house-104k-lg7) · Berlevåg, Finnmark · score 86 · 121 m² · 2 bed
 - [€93,317 · Updated Home with Big Fjord-View Terrace and Garage in Malm](https://realhunt.co/deal/no-malm-house-93k-em15) · Malm, Steinkjer, Trøndelag · score 86 · 129 m² · 3 bed
-- [€65,431 · Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4) · Bøgrend, Telemark, Norway · score 81
 
-[All 6 homes in Norway](https://realhunt.co/homes/norway)
+[All 7 homes in Norway](https://realhunt.co/homes/norway)
 
 [Costs, taxes and sources for Norway](https://realhunt.co/costs/norway) · [Buying-cost calculator for Norway](https://realhunt.co/buying-costs/norway) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -66,4 +66,4 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/norway (RealHunt, 2026-12-23)
+Source: https://realhunt.co/guide/norway (RealHunt, 2026-12-24)
