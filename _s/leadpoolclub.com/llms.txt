@@ -16,6 +16,7 @@ Key facts:
 - [Pricing](https://leadpoolclub.com/pricing/)
 - [Buyers by country](https://leadpoolclub.com/buyers/)
 - [About the data: where buyers come from and how consent works](https://leadpoolclub.com/about-the-data/)
+- [Panel tour: what My leads looks like inside, with example data](https://leadpoolclub.com/panel-tour/)
 - [Free tools for developers (20 tools)](https://leadpoolclub.com/tools/)
 - [Welcome kit for companies](https://leadpoolclub.com/welcome-kit/)
 - [Project dossier template for foreign buyers](https://leadpoolclub.com/dossier-template/)
