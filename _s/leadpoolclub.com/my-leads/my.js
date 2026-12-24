@@ -25,9 +25,12 @@ function tabs() {
   $('#tabs').onkeydown = (e) => { if (e.key !== 'Enter' && e.key !== ' ') return; const x = e.target.closest('.tab'); if (!x) return; e.preventDefault(); S.tab = x.dataset.k; tabs(); show(); };
 }
 async function guard(fn) {
-  body.innerHTML = `<p class="mut">${t('Loading…', 'Cargando…')}</p>`;
+  body.innerHTML = `<p class="mut" id="lpx-ld" role="status">${t('Loading…', 'Cargando…')}</p>`;
   const t0 = performance.now();
-  try { await fn(); if (window.LPT) window.LPT.view(S.tab, performance.now() - t0); } catch (e) {
+  // tanda 204: if loading takes long (slow or no connection), say so instead of a silent "Loading…"
+  const slowT = setTimeout(() => { const l = document.getElementById('lpx-ld'); if (l) l.textContent = t('Still loading. This is taking longer than usual: check your connection, or wait a few more seconds.', 'Sigue cargando. Est\u00e1 tardando m\u00e1s de lo normal: revisa tu conexi\u00f3n o espera unos segundos m\u00e1s.'); }, 4000);
+  try { await fn(); clearTimeout(slowT); if (window.LPT) window.LPT.view(S.tab, performance.now() - t0); } catch (e) {
+    clearTimeout(slowT);
     const netErr = /fetch|network|abort|load failed/i.test(e.message || '');
     if (window.LPT) window.LPT.log('view', (S && S.tab ? S.tab + ': ' : '') + (e.message || e));
     body.innerHTML = `<div class="card"><p class="errmsg">${esc(/not allowed/.test(e.message) ? t('Your account is not linked to an approved company yet.', 'Tu cuenta aún no está vinculada a una empresa aprobada.') : netErr ? t('Could not reach the server. Check your connection and try again.', 'No se pudo conectar con el servidor. Revisa la conexión y vuelve a intentarlo.') : t('Something went wrong on our side. Try again in a minute; if it keeps happening, open Diagnostics and send us the report.', 'Algo ha fallado por nuestra parte. Vuelve a intentarlo en un minuto; si sigue pasando, abre Diagn\u00f3stico y env\u00edanos el informe.'))}</p>${!netErr && !/not allowed/.test(e.message) ? `<p class="mut" style="font-size:12.5px">${t('Technical detail', 'Detalle t\u00e9cnico')}: ${esc(e.message || '')}</p>` : ''}<p class="row"><button class="btn" type="button" id="gretry">${t('Try again', 'Reintentar')}</button><a class="btn" href="/dashboard">${t('Go to my dashboard', 'Ir a mi panel')}</a><button class="btn" type="button" id="gdiag">${t('Diagnostics', 'Diagnóstico')}</button></p></div>`;
