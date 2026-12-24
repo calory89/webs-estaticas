@@ -6,6 +6,15 @@ const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice
 const t = (en, es) => (ES ? es : en);
 // tanda 196b: dates and numbers in the panel language
 const LOC = ES ? 'es-ES' : undefined;
+// tanda 205: errors after an action show in a banner that does not block the page (was a browser alert)
+const toastErr = (err) => {
+  const net = /fetch|network|abort|load failed/i.test((err && err.message) || '');
+  let el = document.getElementById('lpx-etoast');
+  if (!el) { el = document.createElement('div'); el.id = 'lpx-etoast'; el.setAttribute('role', 'alert'); el.style.cssText = 'position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9999;max-width:min(560px,calc(100vw - 24px));background:#fff;color:#7a1610;border:1px solid #f1b8b2;border-left:4px solid #b42318;border-radius:10px;padding:10px 40px 10px 14px;box-shadow:0 6px 24px rgba(11,27,51,.18);font-size:14px'; document.body.appendChild(el); }
+  el.innerHTML = `<b>${t('Not saved.', 'No guardado.')}</b> ${net ? t('No connection. Check it and try again.', 'Sin conexi\u00f3n. Rev\u00edsala y vuelve a intentarlo.') : t('Try again in a minute.', 'Vuelve a intentarlo en un minuto.')}<br><small style="color:#5b6b80">${esc((err && err.message) || '')}</small><button type="button" aria-label="${t('Close', 'Cerrar')}" style="position:absolute;top:6px;right:6px;border:0;background:none;font-size:18px;cursor:pointer;min-width:32px;min-height:32px;color:#5b6b80">\u00d7</button>`;
+  el.querySelector('button').onclick = () => el.remove();
+  clearTimeout(el._t); el._t = setTimeout(() => { if (el.isConnected) el.remove(); }, 10000);
+};
 window.LP_LABELS = ES
   ? { wanted: 'pedidos', signals_14d: 'señales 14 días', last_signal: 'última señal', sent_30d: 'enviado 30 días', since: 'desde', missing: 'le falta', fmt: 'formato', rows: 'filas', vs_prev_month: 'frente al mes anterior', sold: 'vendida', days: 'días', age: 'antigüedad', company: 'empresa', suggested: 'sugerida', why: 'por qué', bounces: 'rebotes', complaints: 'quejas', unsubs: 'bajas', state: 'situación', comment: 'comentario', by: 'quién', action: 'acción', target: 'sobre', detail: 'detalle', month: 'mes', currency: 'moneda', network_sales: 'ventas de la red', volume: 'volumen', commission: 'comisión', shared_2pct: '2 % a quien compartió', health: 'salud', tags: 'etiquetas', card: 'ficha', companies: 'empresas', sends: 'envíos', lead: 'lead', name: 'empresa', status: 'estado', zones: 'zonas', delivered: 'entregados', used: 'trabajados', positive: 'positivos', sales: 'ventas', reply_rate: 'tasa de respuesta', webhook: 'webhook', org: 'empresa', at: 'fecha', n: 'leads', batch_id: 'tanda', kind: 'señal', weight: 'peso', leads: 'leads', pct_replied_after: '% responde después', pct_bought_after: '% compra después', metric: 'dato', value: 'valor', item: 'concepto', step: 'paso', full_name: 'nombre', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', email: 'email', phone: 'teléfono' }
   : { card: 'card', companies: 'companies', sends: 'sends', org: 'company', at: 'date', n: 'leads', batch_id: 'batch', pct_replied_after: '% replied after', pct_bought_after: '% bought after', full_name: 'name', ready: 'ready to buy' };
@@ -189,11 +198,11 @@ function orgCard(i) {
   d.querySelector('form').addEventListener('submit', async (e) => {
     e.preventDefault(); const note = d.querySelector('[name=n]').value.trim(), tags = d.querySelector('[name=g]').value.split(',').map((x) => x.trim()).filter(Boolean).slice(0, 10);
     try { await rpc('lp_admin_set_org_note', { p_org: o.id, p_note: note, p_tags: tags.length ? tags : null }); audit('company_note', o.name, { tags }); S.notes[o.id] = { note, tags, at: new Date().toISOString() }; d.close(); show(); }
-    catch (err) { alert(err.message); }
+    catch (err) { toastErr(err); }
   });
   d.showModal ? d.showModal() : d.setAttribute('open', '');
 }
-body.addEventListener('change', async (e) => { const z = e.target.closest('[data-zr]'); if (!z) return; try { await rpc('lp_admin_zone_request_status', { p_id: Number(z.dataset.zr), p_status: z.value }); audit('zone_request_status', z.dataset.zr, { status: z.value }); z.style.outline = '2px solid #13805a'; } catch (err) { alert(err.message); } });
+body.addEventListener('change', async (e) => { const z = e.target.closest('[data-zr]'); if (!z) return; try { await rpc('lp_admin_zone_request_status', { p_id: Number(z.dataset.zr), p_status: z.value }); audit('zone_request_status', z.dataset.zr, { status: z.value }); z.style.outline = '2px solid #13805a'; } catch (err) { toastErr(err); } });
 body.addEventListener('click', (e) => { const c = e.target.closest('[data-card]'); if (c && S.b) orgCard(+c.dataset.card); if (e.target.closest('#cmpo')) compareOrgs(); });
 body.addEventListener('click', async (e) => {
   const c = e.target.closest('[data-copy]');
@@ -202,7 +211,7 @@ body.addEventListener('click', async (e) => {
   if (x) {
     x.disabled = true;
     try { const rows = await rpc('lp_admin_batch_export', { p_batch: x.dataset.exp }); audit('export_batch', x.dataset.exp, { rows: rows.length }); csv(rows.map((r) => ({ ...r, interests: JSON.stringify(r.interests) })), 'leadpool-batch-' + x.dataset.exp.slice(0, 8) + '.csv'); }
-    catch (err) { alert(err.message); }
+    catch (err) { toastErr(err); }
     x.disabled = false;
   }
 });
@@ -714,7 +723,7 @@ function editGoals(st) {
   d.innerHTML = `<form method="dialog"><h3>${t('Goals this month', 'Objetivos de este mes')}</h3>${GK.map(([k, l]) => `<label class="f">${esc(l)}<input type="number" min="0" name="${k}" value="${Number(g[k]) || ''}"></label>`).join('')}<div class="lpx-df"><button type="button" class="btn" data-x="1">${t('Cancel', 'Cancelar')}</button><button type="submit" class="btn blue">${t('Save', 'Guardar')}</button></div></form>`;
   document.body.appendChild(d); d.querySelector('[data-x]').onclick = () => d.close(); d.addEventListener('close', () => d.remove());
   d.querySelector('form').addEventListener('submit', async (e) => { e.preventDefault(); const v = {}; GK.forEach(([k]) => { const n = Number(d.querySelector(`[name=${k}]`).value); if (n > 0) v[k] = n; });
-    try { await rpc('lp_admin_set_setting', { p_key: 'goals_month', p_value: JSON.stringify(v) }); audit('set_goals', 'goals_month', v); d.close(); show(); } catch (err) { alert(err.message); } });
+    try { await rpc('lp_admin_set_setting', { p_key: 'goals_month', p_value: JSON.stringify(v) }); audit('set_goals', 'goals_month', v); d.close(); show(); } catch (err) { toastErr(err); } });
   d.showModal ? d.showModal() : d.setAttribute('open', '');
 }
 async function tasks() {
@@ -726,8 +735,8 @@ async function tasks() {
     <ul class="ops-tks">${open.map(row).join('') || `<li class="mut">${t('Nothing pending.', 'Nada pendiente.')}</li>`}</ul>
     ${done.length ? `<details><summary class="mut">${t('Done in the last 30 days', 'Hechas en los últimos 30 días')} (${done.length})</summary><ul class="ops-tks">${done.map(row).join('')}</ul></details>` : ''}
     <p class="mut">${t('Tasks are closed, never deleted.', 'Las tareas se cierran, nunca se borran.')}</p></div>`;
-  $('#tkf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_admin_task_add', { p_title: f.ti.value.trim(), p_owner: f.ow.value.trim() || null, p_due: f.du.value || null, p_org: f.or.value || null }); audit('task_add', f.ti.value.trim().slice(0, 80)); show(); } catch (err) { alert(err.message); } };
-  body.onchange = async (e) => { const c = e.target.closest('[data-tk]'); if (!c) return; try { await rpc('lp_admin_task_done', { p_id: Number(c.dataset.tk), p_done: c.checked }); audit(c.checked ? 'task_done' : 'task_reopen', c.dataset.tk); show(); } catch (err) { alert(err.message); } };
+  $('#tkf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_admin_task_add', { p_title: f.ti.value.trim(), p_owner: f.ow.value.trim() || null, p_due: f.du.value || null, p_org: f.or.value || null }); audit('task_add', f.ti.value.trim().slice(0, 80)); show(); } catch (err) { toastErr(err); } };
+  body.onchange = async (e) => { const c = e.target.closest('[data-tk]'); if (!c) return; try { await rpc('lp_admin_task_done', { p_id: Number(c.dataset.tk), p_done: c.checked }); audit(c.checked ? 'task_done' : 'task_reopen', c.dataset.tk); show(); } catch (err) { toastErr(err); } };
 }
 function compareOrgs() {
   const O = (S.b && S.b.orgs) || []; if (O.length < 2) return;

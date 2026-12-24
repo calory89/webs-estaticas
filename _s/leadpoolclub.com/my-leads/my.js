@@ -6,6 +6,15 @@ const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice
 const t = (en, es) => (ES ? es : en);
 // tanda 196b: dates and numbers in the panel language
 const LOC = ES ? 'es-ES' : undefined;
+// tanda 205: errors after an action show in a banner that does not block the page (was a browser alert)
+const toastErr = (err) => {
+  const net = /fetch|network|abort|load failed/i.test((err && err.message) || '');
+  let el = document.getElementById('lpx-etoast');
+  if (!el) { el = document.createElement('div'); el.id = 'lpx-etoast'; el.setAttribute('role', 'alert'); el.style.cssText = 'position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:9999;max-width:min(560px,calc(100vw - 24px));background:#fff;color:#7a1610;border:1px solid #f1b8b2;border-left:4px solid #b42318;border-radius:10px;padding:10px 40px 10px 14px;box-shadow:0 6px 24px rgba(11,27,51,.18);font-size:14px'; document.body.appendChild(el); }
+  el.innerHTML = `<b>${t('Not saved.', 'No guardado.')}</b> ${net ? t('No connection. Check it and try again.', 'Sin conexi\u00f3n. Rev\u00edsala y vuelve a intentarlo.') : t('Try again in a minute.', 'Vuelve a intentarlo en un minuto.')}<br><small style="color:#5b6b80">${esc((err && err.message) || '')}</small><button type="button" aria-label="${t('Close', 'Cerrar')}" style="position:absolute;top:6px;right:6px;border:0;background:none;font-size:18px;cursor:pointer;min-width:32px;min-height:32px;color:#5b6b80">\u00d7</button>`;
+  el.querySelector('button').onclick = () => el.remove();
+  clearTimeout(el._t); el._t = setTimeout(() => { if (el.isConnected) el.remove(); }, 10000);
+};
 window.LP_LABELS = ES
   ? { wanted: 'pedidos', sent_on: 'fecha', channel: 'canal', subject: 'asunto', by: 'quién', rows: 'filas', fmt: 'formato', full_name: 'nombre', email: 'email', phone: 'teléfono', country: 'país', language: 'idioma', score: 'nota', ready: 'a punto de comprar', zone: 'zona', status: 'estado', at: 'fecha', n: 'leads', used: 'trabajados', positive: 'positivos', open: 'abrir', what: 'qué hizo', kind: 'señal' }
   : { full_name: 'name', ready: 'ready to buy', at: 'date', n: 'leads', what: 'what they did' };
@@ -179,8 +188,17 @@ function insights(rows) {
 body.addEventListener('change', async (e) => {
   const s = e.target.closest('select[data-tok]'); if (!s) return;
   s.disabled = true;
-  try { await rpc('lp_set_delivery_status', { p_token: s.dataset.tok, p_status: s.value }); const r = S.rows.find((x) => x.token === s.dataset.tok); if (r) r.status = s.value; s.style.outline = '2px solid #13805a'; }
-  catch (err) { alert(err.message); }
+  // tanda 205: on failure, put back the saved status and say so next to the field (no blocking alert)
+  const r = S.rows.find((x) => x.token === s.dataset.tok), prev = r ? r.status : null;
+  const old = s.parentNode && s.parentNode.querySelector('.lpx-serr'); if (old) old.remove();
+  try { await rpc('lp_set_delivery_status', { p_token: s.dataset.tok, p_status: s.value }); if (r) r.status = s.value; s.style.outline = '2px solid #13805a'; }
+  catch (err) {
+    if (prev != null) s.value = prev;
+    s.style.outline = '2px solid #b42318';
+    const m = document.createElement('small'); m.className = 'lpx-serr'; m.setAttribute('role', 'alert'); m.style.cssText = 'display:block;color:#b42318;font-size:12.5px;margin-top:4px';
+    m.textContent = (/fetch|network|abort|load failed/i.test(err.message || '') ? t('Not saved: no connection. Try again.', 'No guardado: sin conexi\u00f3n. Vuelve a intentarlo.') : t('Not saved. Try again in a minute.', 'No guardado. Vuelve a intentarlo en un minuto.'));
+    s.insertAdjacentElement('afterend', m);
+  }
   s.disabled = false;
 });
 body.addEventListener('click', async (e) => {
@@ -195,7 +213,7 @@ body.addEventListener('click', async (e) => {
         return { name: r.full_name, email: r.email, phone: r.phone, country: r.country, language: r.language, score: r.score, ready_to_buy: r.ready,
           top_zone: z ? z[0] : '', budget_min: r.budget_min, status: r.status, ...links(r.token, z ? z[0] : '') };
       }), 'leadpool-' + c.dataset.csv.slice(0, 8) + '.csv'); if (window.lpLogExport) window.lpLogExport('batch ' + c.dataset.csv.slice(0, 8), rows.length, 'csv');
-    } catch (err) { alert(err.message); }
+    } catch (err) { toastErr(err); }
     c.disabled = false; return;
   }
   const cr = e.target.closest('[data-crm]');
@@ -210,7 +228,7 @@ body.addEventListener('click', async (e) => {
           : { 'Name': r.full_name || '', 'Email': r.email || '', 'Phone': r.phone || '', 'Country': r.country || '', 'Label': r.score >= 80 ? 'Hot' : r.score >= 65 ? 'Warm' : 'Cold', ...common }; });
       csv(out, 'leadpool-' + cr.dataset.crm + '-' + cr.dataset.b.slice(0, 8) + '.csv');
       if (window.lpLogExport) window.lpLogExport(cr.dataset.crm + ' ' + cr.dataset.b.slice(0, 8), out.length, 'csv');
-    } catch (err) { alert(err.message); }
+    } catch (err) { toastErr(err); }
     cr.disabled = false; return;
   }
   const cp = e.target.closest('[data-copy]'); if (cp) { navigator.clipboard.writeText(cp.dataset.copy); cp.textContent = t('Copied', 'Copiado'); }
@@ -365,7 +383,7 @@ async function campaigns(batchId) {
     ${L.length ? table(L.map((c) => ({ sent_on: c.sent_on, channel: (CH.find((x) => x[0] === c.channel) || [0, c.channel || '-'])[1], subject: c.subject || '-', note: c.note || '' })), ['sent_on', 'channel', 'subject', 'note']) : ''}
     <form id="cpf" class="row" style="flex-wrap:wrap;align-items:flex-end;gap:8px;margin-top:10px"><label class="f">${t('Date', 'Fecha')}<input type="date" name="d" value="${new Date().toISOString().slice(0, 10)}"></label><label class="f">${t('Channel', 'Canal')}<select name="c">${CH.map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select></label><label class="f" style="flex:2;min-width:220px">${t('Subject or message', 'Asunto o mensaje')}<input name="s" maxlength="200" required></label><label class="f" style="flex:1;min-width:160px">${t('Note (optional)', 'Nota (opcional)')}<input name="n" maxlength="300"></label><button class="btn blue" type="submit">${t('Save send', 'Guardar envío')}</button></form>`;
   $('#rows').insertBefore(el, $('#rows').firstChild.nextSibling);
-  el.querySelector('#cpf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_add_campaign', { p_batch: batchId, p_sent: f.d.value || null, p_subject: f.s.value.trim(), p_channel: f.c.value, p_note: f.n.value.trim() || null }); el.remove(); campaigns(batchId); } catch (err) { alert(err.message); } };
+  el.querySelector('#cpf').onsubmit = async (e) => { e.preventDefault(); const f = e.target; try { await rpc('lp_add_campaign', { p_batch: batchId, p_sent: f.d.value || null, p_subject: f.s.value.trim(), p_channel: f.c.value, p_note: f.n.value.trim() || null }); el.remove(); campaigns(batchId); } catch (err) { toastErr(err); } };
 }
 // tanda 33: my week against last week, and leads that clicked twice in 24 hours
 async function week() {
@@ -417,7 +435,7 @@ async function survey(b) {
     <input id="svc" maxlength="1000" placeholder="${t('Anything to tell us? (optional)', '¿Algo que contarnos? (opcional)')}" style="margin-top:10px"></div>`;
   $('#srv').onclick = async (e) => { const v = e.target.closest('[data-sv]'); if (!v) return;
     try { await rpc('lp_batch_survey_add', { p_batch: x.batch_id, p_score: Number(v.dataset.sv), p_comment: $('#svc').value.trim() || null }); $('#srv').innerHTML = `<div class="card"><p class="okmsg">${t('Thank you. We use it to choose your next batch.', 'Gracias. Lo usamos para elegir tu próxima tanda.')}</p></div>`; }
-    catch (err) { alert(err.message); } };
+    catch (err) { toastErr(err); } };
 }
 const GUIDE30 = [
   [t('Minutes 0-5', 'Minutos 0-5'), t('Open the envelope in the top bar: reminders due, leads waiting for your answer and forgotten leads. Answer those first.', 'Abre el sobre de la barra de arriba: recordatorios del día, leads que esperan tu respuesta y olvidados. Atiende eso primero.')],
