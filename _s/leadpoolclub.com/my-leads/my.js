@@ -6,6 +6,9 @@ const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice
 const t = (en, es) => (ES ? es : en);
 // tanda 196b: dates and numbers in the panel language
 const LOC = ES ? 'es-ES' : undefined;
+// tanda 212: tolerate answers with missing parts (a new company, a partial reply) instead of breaking the view
+const arr = (x) => (Array.isArray(x) ? x : []);
+const nb = (b) => { b = b && typeof b === 'object' && !Array.isArray(b) ? b : {}; b.batches = arr(b.batches); b.perf = b.perf || {}; b.next = b.next || {}; b.zones = arr(b.zones); return b; };
 // tanda 205: errors after an action show in a banner that does not block the page (was a browser alert)
 const toastErr = (err, kind) => {
   const net = /fetch|network|abort|load failed/i.test((err && err.message) || '');
@@ -74,7 +77,7 @@ async function batches() {
   let b;
   // tanda 97: ask for the rows of the batch that will open (same request as openBatch, so it is shared)
   try { const lb = S.batch || localStorage.getItem('lpx-firstb'); if (lb && lb !== 'all') rpc('lp_my_batch_rows', { p_batch: lb }).catch(() => null); } catch (e) { /* ignore */ }
-  try { b = await rpc('lp_my_batches'); } catch (err) { const off = offGet(); if (off && !navigator.onLine) { body.innerHTML = `<div id="rows"></div>`; return openBatch(off.id); } throw err; }
+  try { b = await rpc('lp_my_batches').then(nb); } catch (err) { const off = offGet(); if (off && !navigator.onLine) { body.innerHTML = `<div id="rows"></div>`; return openBatch(off.id); } throw err; }
   const p = b.perf || {}, nx = b.next || {};
   const nextTxt = !b.batches.length ? t('Your first batch is being prepared after approval.', 'Tu primera tanda se prepara tras la aprobación.')
     : t(`Next batch: about ${nf(nx.size)} leads, from ${dt(nx.after)} or as soon as you have worked ${nf(nx.or_when_used)} leads of the last one.`,
@@ -245,7 +248,7 @@ body.addEventListener('click', async (e) => {
 });
 
 async function alerts() {
-  const [r0, acts, mb] = await Promise.all([rpc('lp_my_alerts', { p_days: 14 }), rpc('lp_my_activity', { p_token: null }).catch(() => []), rpc('lp_my_batches').catch(() => null)]); const r = r0 || [];
+  const [r0, acts, mb] = await Promise.all([rpc('lp_my_alerts', { p_days: 14 }), rpc('lp_my_activity', { p_token: null }).catch(() => []), rpc('lp_my_batches').then(nb).catch(() => null)]); const r = r0 || [];
   const noLeads = !!(mb && Array.isArray(mb.batches) && !mb.batches.length); // tanda 130: a new company with no batch yet
   const td0 = new Date(); td0.setHours(0, 0, 0, 0); const LASTACT = {}; (acts || []).forEach((a) => { const x = Date.parse(a.at); if (!LASTACT[a.token] || x > LASTACT[a.token]) LASTACT[a.token] = x; });
   const late = (c) => c.token && Date.now() - Date.parse(c.at) > 24 * 3600e3 && !(LASTACT[c.token] >= Date.parse(c.at));
@@ -287,7 +290,7 @@ const TPL = {
 async function send() {
   // tanda 98: start the template studio and its leads together with the batch list
   const pStudio = window.lpLoadTpl(); try { const fb = localStorage.getItem('lpx-firstb'); if (fb) rpc('lp_my_batch_rows', { p_batch: fb }).catch(() => null); } catch (e) { /* ignore */ }
-  const [b, hook, hs] = await Promise.all([rpc('lp_my_batches'), rpc('lp_my_hook').catch(() => null), rpc('lp_my_hook_status').catch(() => null)]);
+  const [b, hook, hs] = await Promise.all([rpc('lp_my_batches').then(nb), rpc('lp_my_hook').catch(() => null), rpc('lp_my_hook_status').catch(() => null)]);
   body.innerHTML = `<p class="lpx-sum">${t('How to write to your leads: what works, how to connect Brevo, and templates in each buyer\'s language with their own unsubscribe link.', 'Cómo escribir a tus leads: lo que funciona, cómo conectar Brevo y plantillas en el idioma de cada comprador con su propio enlace de baja.')}</p><div class="card"><h2>${t('What works', 'Lo que funciona')}</h2><ol>
      <li>${t('Email first, never a cold WhatsApp. Offer WhatsApp or a call inside the email.', 'Primero email, nunca un WhatsApp en frío. Ofrece WhatsApp o llamada dentro del email.')}</li>
      <li>${t('Two differences of your project and two ways to act: book a call or visit in person.', 'Dos diferencias de tu proyecto y dos formas de actuar: reservar llamada o visitar en persona.')}</li>
@@ -310,6 +313,7 @@ async function myWeek() {
   const c = document.createElement('div'); c.className = 'card'; c.id = 'mywk'; c.innerHTML = `<h2>${t('My week', 'Mi semana')}</h2><p class="mut">${t('Loading…', 'Cargando…')}</p>`; anchor.parentNode.insertBefore(c, anchor);
   let A = [], hasMine = false; try { A = (await rpc('lp_my_activity_mine', { p_days: 14 })) || []; hasMine = A.some((a) => a.mine === true) && A.some((a) => a.mine === false); } catch (e) { try { A = (await rpc('lp_my_activity', { p_token: null })) || []; } catch (e2) { A = []; } }
   let onlyMe = false; try { onlyMe = hasMine && localStorage.getItem('lp-wk-me') === '1'; } catch (e) { /* private mode */ }
+  A = arr(A);
   if (onlyMe) A = A.filter((a) => a.mine);
   const key = (d) => { const x = new Date(d); return x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0') + '-' + String(x.getDate()).padStart(2, '0'); };
   const days = []; for (let i = 6; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); days.push(key(d)); }
@@ -360,7 +364,7 @@ async function data() {
   // tanda 148: one file with everything the company has in My leads except the buyer rows (those stay in each batch CSV) (plan 389)
   { const c0 = document.createElement('div'); c0.className = 'card'; c0.innerHTML = `<h2>${t('Your company data', 'Los datos de tu empresa')}</h2><p class="mut">${t('One file with your batches, team, activity log, zone requests, downloads and the do-not-email list. The buyers of each batch are in that batch\'s CSV.', 'Un archivo con tus tandas, equipo, registro de actividad, peticiones de zona, descargas y la lista de no escribir. Los compradores de cada tanda están en el CSV de esa tanda.')}</p><button class="btn" type="button" id="dlall">${t('Download my company data (JSON)', 'Descargar los datos de mi empresa (JSON)')}</button> <span class="mut" id="dlallm" role="status"></span>`; body.appendChild(c0);
     c0.querySelector('#dlall').onclick = async () => { const m = c0.querySelector('#dlallm'); m.textContent = t('Preparing…', 'Preparando…');
-      try { const [bt, tm, ac, zr, exs] = await Promise.all([rpc('lp_my_batches').catch(() => null), rpc('lp_my_team').catch(() => null), rpc('lp_my_activity_mine', { p_days: 365 }).catch(() => null), rpc('lp_my_zone_requests').catch(() => null), rpc('lp_my_exports').catch(() => null)]);
+      try { const [bt, tm, ac, zr, exs] = await Promise.all([rpc('lp_my_batches').then(nb).catch(() => null), rpc('lp_my_team').catch(() => null), rpc('lp_my_activity_mine', { p_days: 365 }).catch(() => null), rpc('lp_my_zone_requests').catch(() => null), rpc('lp_my_exports').catch(() => null)]);
         const out = { exported_at: new Date().toISOString(), batches: bt, team: tm, activity: ac, zone_requests: zr, downloads: exs, do_not_email: sup };
         const a2 = document.createElement('a'); a2.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' })); a2.download = 'leadpool-company-data-' + new Date().toISOString().slice(0, 10) + '.json'; document.body.appendChild(a2); a2.click(); a2.remove();
         if (window.lpLogExport) window.lpLogExport('company data', 1, 'json'); m.textContent = t('Downloaded.', 'Descargado.'); } catch (e) { m.textContent = e.message; } }; }

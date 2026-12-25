@@ -6,6 +6,9 @@ const ES = (localStorage.getItem('lp-lang') || navigator.language || 'en').slice
 const t = (en, es) => (ES ? es : en);
 // tanda 196b: dates and numbers in the panel language
 const LOC = ES ? 'es-ES' : undefined;
+// tanda 212: tolerate answers with missing parts instead of breaking the view
+const arr = (x) => (Array.isArray(x) ? x : []);
+const nab = (b) => { b = b && typeof b === 'object' && !Array.isArray(b) ? b : {}; b.batches = arr(b.batches); b.orgs = arr(b.orgs); b.settings = b.settings && typeof b.settings === 'object' ? b.settings : {}; return b; };
 // tanda 205: errors after an action show in a banner that does not block the page (was a browser alert)
 const toastErr = (err, kind) => {
   const net = /fetch|network|abort|load failed/i.test((err && err.message) || '');
@@ -57,7 +60,7 @@ function bars(rows, title) {
 async function network() {
   const pPool = sb.rpc('lp_pool_stats').then((x) => x); // tanda 97b: in parallel with the rest
   const pEq = rpc('lp_admin_score_equity').catch(() => null), pSq = rpc('lp_admin_source_quality').catch(() => null); // tanda 107
-  const [b, z, funnel, stats, sgc, sgd, sgz] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_zone_stats'), rpc('lp_admin_funnel', { p_days: 30 }).catch(() => null), rpc('lp_admin_stats').catch(() => null), rpc('lp_admin_signal_counts').catch(() => null), rpc('lp_admin_signal_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_signal_zones', { p_days: 7 }).catch(() => null)]);
+  const [b, z, funnel, stats, sgc, sgd, sgz] = await Promise.all([rpc('lp_admin_batches').then(nab), rpc('lp_zone_stats'), rpc('lp_admin_funnel', { p_days: 30 }).catch(() => null), rpc('lp_admin_stats').catch(() => null), rpc('lp_admin_signal_counts').catch(() => null), rpc('lp_admin_signal_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_signal_zones', { p_days: 7 }).catch(() => null)]);
   const pool = await pPool;
   const delivered = b.batches.reduce((s, x) => s + x.n, 0), used = b.batches.reduce((s, x) => s + x.used, 0);
   const zones = Object.entries((z && z.zones) || {}).sort((a, b) => b[1] - a[1]);
@@ -82,7 +85,7 @@ async function network() {
 async function companies() {
   // tanda 97: start the later reads together with the first ones
   const pSR = Promise.all([rpc('lp_admin_stuck_all', { p_days: 14 }).catch(() => []), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => [])]), pTM = rpc('lp_admin_teams_all').catch(() => []);
-  const [b, NOTES, AL, ACTV, PEND, ZR] = await Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({})), rpc('lp_admin_pending_orgs').catch(() => []), rpc('lp_admin_zone_requests').catch(() => [])]);
+  const [b, NOTES, AL, ACTV, PEND, ZR] = await Promise.all([rpc('lp_admin_batches').then(nab), rpc('lp_admin_org_notes').catch(() => ({})), rpc('lp_admin_alerts').catch(() => []), rpc('lp_admin_org_activity', { p_days: 30 }).catch(() => ({})), rpc('lp_admin_pending_orgs').catch(() => []), rpc('lp_admin_zone_requests').catch(() => [])]);
   rpc('lp_admin_avoid_counts').then((x) => { S.avoid = x || {}; }).catch(() => { S.avoid = {}; });
   // tanda 151: has each company's webhook ever sent a signal? (plan 591). Counts only.
   rpc('lp_admin_org_signals').then((L) => { const el = $('#osig'); if (!el || !L) return; const none = L.filter((x) => !x.total).length;
@@ -261,7 +264,7 @@ async function money() {
   $('#mcsv').onclick = () => { const m = byMonth(arr(sales)); if (!m.length) return; csv(m, 'leadpool-commissions-by-month-' + new Date().toISOString().slice(0, 10) + '.csv'); audit('export_commissions', 'by_month', { months: m.length }); };
 }
 async function leadNotes(r) {
-  const [N, b] = await Promise.all([rpc('lp_admin_lead_notes_get', { p_ids: r.map((p) => p.id) }).catch(() => null), S.b ? Promise.resolve(S.b) : rpc('lp_admin_batches').catch(() => null)]);
+  const [N, b] = await Promise.all([rpc('lp_admin_lead_notes_get', { p_ids: r.map((p) => p.id) }).catch(() => null), S.b ? Promise.resolve(S.b) : rpc('lp_admin_batches').then(nab).catch(() => null)]);
   if (b) S.b = b; const orgs = (b && b.orgs) || [];
   document.querySelectorAll('.ops-ln').forEach((el) => {
     const id = el.dataset.id, n = (N || {})[id] || {}, av = n.avoid || [];
@@ -409,7 +412,7 @@ async function signals() {
 }
 
 async function alerts() {
-  const [r, bb, EX, RX, ST] = await Promise.all([rpc('lp_admin_alerts'), rpc('lp_admin_batches').catch(() => ({ settings: {} })), rpc('lp_admin_exports', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 2 }).catch(() => null), rpc('lp_admin_stuck_all', { p_days: 14 }).catch(() => null)]);
+  const [r, bb, EX, RX, ST] = await Promise.all([rpc('lp_admin_alerts'), rpc('lp_admin_batches').then(nab).catch(() => ({ settings: {} })), rpc('lp_admin_exports', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 2 }).catch(() => null), rpc('lp_admin_stuck_all', { p_days: 14 }).catch(() => null)]);
   const stuck = (ST || []).filter((x) => x.stuck >= 10);
   const slow = (RX || []).filter((x) => x.hot - x.reacted >= 5);
   const th = thresholds(bb.settings || {});
@@ -429,7 +432,7 @@ function overLimit(x, th) { const d = Number(x.delivered_14d || 0); if (!d) retu
 
 async function settings() {
   const pAu = rpc('lp_admin_audit_list', { p_limit: 300 }).catch(() => null); // tanda 102: history of setting changes
-  const b = await rpc('lp_admin_batches');
+  const b = await rpc('lp_admin_batches').then(nab);
   const keys = ['initial_batch', 'max_sends_per_lead_30d', 'rest_days_no_response', 'zone_week_cap', 'min_usage_before_next_batch', 'min_days_between_batches', 'top_reserved_score'];
   const LAB = ES ? {
     initial_batch: ['Tamaño de la primera tanda', 'Leads que recibe una empresa en su primera tanda.'], max_sends_per_lead_30d: ['Empresas por lead cada 30 días', 'Cuántas empresas pueden recibir al mismo comprador en 30 días.'], rest_days_no_response: ['Días de descanso sin reacción', 'Días que descansa un comprador tras dos entregas sin ninguna reacción.'], zone_week_cap: ['Proyectos de una zona por semana', 'Cuántos proyectos de la misma zona pueden llegar a un comprador en una semana.'], min_usage_before_next_batch: ['Parte de la última tanda que hay que trabajar', 'De 0 a 1. Con 0.3 la siguiente tanda se abre al trabajar el 30 %.'], min_days_between_batches: ['Días entre tandas', 'O la siguiente tanda se abre pasados estos días.'], top_reserved_score: ['Nota reservada a empresas con resultados', 'Los compradores con esta nota o más van solo a empresas que trabajan sus leads.'],
@@ -480,7 +483,7 @@ async function settings() {
 async function today() {
   // tanda 97: every read starts at once (was 7 round trips in a row)
   const dom = new Date().getUTCDate();
-  const P1 = Promise.all([rpc('lp_admin_batches'), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
+  const P1 = Promise.all([rpc('lp_admin_batches').then(nab), rpc('lp_admin_funnel', { p_days: 7 }).catch(() => null), rpc('lp_admin_funnel', { p_days: 14 }).catch(() => null),
     rpc('lp_zone_stats').catch(() => null), rpc('lp_admin_saturation', { p_days: 30 }).catch(() => null), rpc('lp_billing_queue').catch(() => []), rpc('lp_admin_alerts').catch(() => [])]);
   const pFr = rpc('lp_admin_freshness').catch(() => null), pEx = rpc('lp_admin_exports', { p_days: 2 }).catch(() => null), pZr = rpc('lp_admin_zone_requests').catch(() => []), pDq = rpc('lp_admin_data_quality').catch(() => null), pFm = rpc('lp_admin_funnel', { p_days: dom }).catch(() => null);
   const P2 = Promise.all([rpc('lp_admin_growth', { p_weeks: 12 }).catch(() => null), rpc('lp_admin_surveys').catch(() => null), rpc('lp_admin_weekly_deliveries', { p_weeks: 12 }).catch(() => []), rpc('lp_admin_stale_by_org', { p_days: 14 }).catch(() => null), rpc('lp_admin_activity_daily', { p_days: 14 }).catch(() => null), rpc('lp_admin_call_outcomes', { p_days: 14 }).catch(() => null), rpc('lp_admin_calls_rank', { p_days: 7 }).catch(() => null), rpc('lp_admin_msg_counts', { p_days: 14 }).catch(() => null), rpc('lp_admin_reaction_all', { p_days: 7 }).catch(() => null), rpc('lp_admin_audit_list', { p_limit: 10 }).catch(() => null), rpc('lp_admin_teams_all').catch(() => null), rpc('lp_admin_member_activity', { p_days: 7 }).catch(() => null), rpc('lp_admin_member_daily', { p_days: 14 }).catch(() => null)]);
@@ -727,7 +730,7 @@ function editGoals(st) {
   d.showModal ? d.showModal() : d.setAttribute('open', '');
 }
 async function tasks() {
-  const [L, b] = await Promise.all([rpc('lp_admin_tasks_list'), rpc('lp_admin_batches').catch(() => ({ orgs: [] }))]);
+  const [L, b] = await Promise.all([rpc('lp_admin_tasks_list'), rpc('lp_admin_batches').then(nab).catch(() => ({ orgs: [] }))]);
   const today = new Date().toISOString().slice(0, 10), open = (L || []).filter((x) => !x.done), done = (L || []).filter((x) => x.done);
   const row = (x) => `<li class="ops-tk${x.done ? ' dn' : ''}"><label><input type="checkbox" data-tk="${x.id}"${x.done ? ' checked' : ''}> <span>${esc(x.title)}</span></label><small>${[x.owner ? esc(x.owner) : '', x.org ? esc(x.org) : '', x.due ? `<span class="${!x.done && x.due < today ? 'errmsg' : ''}">${dt(x.due)}</span>` : ''].filter(Boolean).join(' · ')}</small></li>`;
   body.innerHTML = `<div class="card"><h2>${t('Team tasks', 'Tareas del equipo')}</h2>
