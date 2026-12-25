@@ -1,8 +1,8 @@
 # Cheap homes in Argentina: key facts and every home on RealHunt
 
-On 24 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €112,428 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
+On 25 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €112,428 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/argentina · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/argentina · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 | Median size | 120 m² |
 | Cheapest and most expensive | €71,063 · €186,896 |
 | Median RealHunt score (70 to 98) | 84 |
-| Date of these figures | 24 December 2026 |
+| Date of these figures | 25 December 2026 |
 
 ## The 7 homes, best score first
 
@@ -61,7 +61,7 @@ https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00
 
 ### House in very good condition with a pool, garden and barbecue area in Almirante Brown
 
-€130,792 · Almirante Brown, Buenos Aires · 120 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+€124,597 · Almirante Brown, Buenos Aires · 120 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
 
 A house in very good condition in Almirante Brown, south of Buenos Aires (Argentina), on a 364 m² plot with a driveway behind a sliding gate. A spacious living room, a main bedroom with a built-in wardrobe, two smaller bedrooms, a full bathroom, a kitchen-diner and a patio, and at the back an open garden with a swimming pool and a barbecue area with its own bathroom. Asking US$140,000 (about €130,792), about €1,090/m².
 

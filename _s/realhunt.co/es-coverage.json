@@ -1,8 +1,8 @@
 {
  "noindex_copies": 11,
  "written_by_hand": {
-  "pages": 3384,
-  "words": 6325548,
+  "pages": 3397,
+  "words": 6351515,
   "english": 38,
   "failed": [
    {
@@ -153,20 +153,20 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
+    "english": 1,
+    "words": 1932,
+    "hits": [
+     "Price"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
     "words": 2002,
     "hits": [
      "up",
      "up"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
-    "english": 1,
-    "words": 1926,
-    "hits": [
-     "Price"
     ]
    },
    {
@@ -285,35 +285,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2444,
+ "twins": 2452,
  "groups": {
   "homes": {
-   "pages": 3268,
-   "twins": 3268,
+   "pages": 3281,
+   "twins": 3281,
    "words": 0,
    "english": 0,
-   "by_hand": 3268,
+   "by_hand": 3281,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1773,
-   "twins": 1773,
-   "words": 1820529,
+   "pages": 1781,
+   "twins": 1781,
+   "words": 1824926,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3851,
+   "words": 3760,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 86.13
+   "spanish_pct": 85.8
   },
   "content": {
    "pages": 713,
    "twins": 711,
-   "words": 590951,
+   "words": 591856,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.99

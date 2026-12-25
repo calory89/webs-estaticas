@@ -9,7 +9,7 @@ Francia,0,50000,22,21,110,416,3,https://realhunt.co/deal/fr-bussiere-poitevine-3
 Polonia,0,50000,17,17,170,231,3,https://realhunt.co/deal/pl-wilkow-house-27k-asfc,27127,93
 Japón,0,50000,16,8,70,272,2,https://realhunt.co/deal/jp-saku-forest-villa-16k-837899,15930,94
 Bulgaria,0,50000,13,13,150,190,4,https://realhunt.co/deal/bg-uglen-house-20k-h3qe,20450,93
-Finlandia,0,50000,12,12,106,415,3,https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k,49000,92
+Finlandia,0,50000,13,13,106,415,3,https://realhunt.co/deal/fi-aavasaksa-detached-house-sauna-garage-49k,49000,92
 Brasil,0,50000,11,10,220,217,3,https://realhunt.co/deal/br-pipa-house-15k-wtbw,16139,94
 Grecia,0,50000,10,10,90,553,2,https://realhunt.co/deal/gr-charakopio-house-50k-zgpe,50000,91
 Alemania,0,50000,7,7,41,976,2,https://realhunt.co/deal/de-chemnitz-40k-931045,40000,87
@@ -28,7 +28,7 @@ Túnez,0,50000,1,1,,,3,https://realhunt.co/deal/tn-kelibia-house-25k-b1qc,25159,
 Ecuador,0,50000,1,1,,,5,https://realhunt.co/deal/ec-los-claveles-house-41k-2in2,41052,92
 Paraguay,0,50000,1,1,,,2,https://realhunt.co/deal/py-barrio-canadita-house-50k-4817,49618,86
 Croacia,0,50000,1,1,,,1,https://realhunt.co/deal/hr-cestica-house-25k-1m47,25000,90
-Dinamarca,50001,100000,258,257,163,428,4,https://realhunt.co/deal/dk-ranum-79k-6d9fbd,79800,98
+Dinamarca,50001,100000,259,258,163,432,4,https://realhunt.co/deal/dk-ranum-79k-6d9fbd,79800,98
 Suecia,50001,100000,147,131,114,634,3,https://realhunt.co/deal/se-skivarp-62k-1795989,62300,93
 Francia,50001,100000,142,140,103,730,3,https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k,95700,92
 Estados Unidos,50001,100000,133,133,154,510,3,https://realhunt.co/deal/chapmanville-82875,82875,95
@@ -38,7 +38,7 @@ Grecia,50001,100000,40,39,110,708,2,https://realhunt.co/deal/gr-sperchogeia-terr
 Italia,50001,100000,34,27,110,700,2,https://realhunt.co/deal/it-san-siro-95k-057133,95000,91
 Japón,50001,100000,31,24,214,349,4,https://realhunt.co/deal/jp-agano-house-53k-2zlo,50816,88
 Tailandia,50001,100000,27,27,196,340,3,https://realhunt.co/deal/th-saraphi-move-in-ready-furnished-house-66k,65664,94
-Canadá,50001,100000,25,25,109,760,3,https://realhunt.co/deal/glace-bay-86962,86962,94
+Canadá,50001,100000,26,26,113,771,3,https://realhunt.co/deal/glace-bay-86962,86962,94
 Sudáfrica,50001,100000,21,21,270,211,3,https://realhunt.co/deal/za-brakpan-house-58k-hqb2,58148,92
 Panamá,50001,100000,18,15,194,392,3,https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k,90139,95
 Ecuador,50001,100000,16,16,140,542,3,https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d,66040,93
@@ -47,9 +47,9 @@ Reino Unido,50001,100000,13,13,84,1031,2,https://realhunt.co/deal/gb-shildon-hou
 Portugal,50001,100000,12,12,134,806,3,https://realhunt.co/deal/pt-povoa-de-midoes-house-67k-gjbu,67000,91
 Alemania,50001,100000,12,12,57,1053,1,https://realhunt.co/deal/de-chemnitz-55k-462680,55000,84
 Bulgaria,50001,100000,11,11,99,690,2,https://realhunt.co/deal/bg-kavarna-66k-89698,66000,94
+Finlandia,50001,100000,8,8,120,509,3,https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k,59000,91
 Suiza,50001,100000,8,8,34,2372,1,https://realhunt.co/deal/ch-salgesch-49k-76547,52800,85
 Rumanía,50001,100000,8,8,165,527,3,https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k,72000,94
-Finlandia,50001,100000,7,7,120,509,3,https://realhunt.co/deal/fi-pello-hillside-house-river-views-59k,59000,91
 México,50001,100000,7,7,65,1108,2,https://realhunt.co/deal/san-pedro-tlaquepaque-50575,50575,93
 Estonia,50001,100000,7,7,183,460,2,https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds,54000,93
 Brasil,50001,100000,6,6,170,353,4,https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k,62683,88
@@ -68,32 +68,32 @@ Bélgica,50001,100000,1,1,,,4,https://realhunt.co/deal/be-herstal-house-99k-wi6v
 Croacia,50001,100000,1,1,,,2,https://realhunt.co/deal/hr-vuksici-family-house-konoba-outbuildings-95k,95000,88
 Estados Unidos,100001,200000,378,378,179,835,3,https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k,150535,95
 Francia,100001,200000,242,242,125,1048,3,https://realhunt.co/deal/fr-la-courtine-149k-115059,149000,89
-Dinamarca,100001,200000,118,118,152,789,4,https://realhunt.co/deal/dk-roslev-brick-house-garden-114k,113900,93
+Dinamarca,100001,200000,120,120,154,789,4,https://realhunt.co/deal/dk-roslev-brick-house-garden-114k,113900,93
 España,100001,200000,106,106,135,1193,3,https://realhunt.co/deal/es-nechite-145k-256936,145000,91
 Grecia,100001,200000,74,74,100,1381,2,https://realhunt.co/deal/gr-messinia-vasilitsi-sea-view-109k,109000,93
 Canadá,100001,200000,57,57,163,903,3,https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k,185115,91
 Italia,100001,200000,53,53,110,1345,2,https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k,105000,89
 Portugal,100001,200000,32,32,120,1286,3,https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k,112500,93
-Suecia,100001,200000,27,27,159,732,4,https://realhunt.co/deal/se-morlunda-villa-104k-3653,103726,86
+Suecia,100001,200000,27,27,159,732,4,https://realhunt.co/deal/se-svenstavik-house-133k-8426,132943,86
 Panamá,100001,200000,16,16,230,574,3,https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k,143859,91
 Sudáfrica,100001,200000,12,12,288,483,3,https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k,142166,91
 Uruguay,100001,200000,9,9,115,1503,3,https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k,164607,88
 Brasil,100001,200000,8,8,166,1504,3,https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k,100733,94
 Eslovenia,100001,200000,7,7,129,1040,1,https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k,140000,91
 Reino Unido,100001,200000,7,7,85,1806,2,https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k,198400,83
+Noruega,100001,200000,7,7,237,759,4,https://realhunt.co/deal/no-syvde-house-196k-hb045,195986,90
 Túnez,100001,200000,6,6,250,604,3,https://realhunt.co/deal/tn-djerba-villa-103k-hz2p,102734,92
 Japón,100001,200000,5,5,333,362,3,https://realhunt.co/deal/jp-agano-house-124k-ioen,118372,82
 Senegal,100001,200000,5,5,240,767,4,https://realhunt.co/deal/sn-somone-villa-152k-eoaz,152000,93
+Finlandia,100001,200000,4,4,215,595,5,https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k,128000,93
 México,100001,200000,4,4,146,1704,3,https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m,195300,88
 Turquía,100001,200000,4,4,210,881,3,https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k,160000,90
-Argentina,100001,200000,4,4,180,1061,3,https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k,112428,87
+Argentina,100001,200000,4,4,180,1038,3,https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k,112428,87
 Chipre,100001,200000,3,3,74,1857,2,https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k,130000,90
-Finlandia,100001,200000,3,3,188,595,5,https://realhunt.co/deal/fi-keminmaa-renovated-house-garage-128k,128000,93
 Polonia,100001,200000,3,3,148,997,4,https://realhunt.co/deal/pl-stary-sacz-renovated-house-garden-148k,147509,88
-Austria,100001,200000,3,3,150,993,2,https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k,149000,85
 Estonia,100001,200000,3,3,120,1387,2,https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k,119000,80
+Austria,100001,200000,3,3,150,993,2,https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k,149000,85
 República Checa,100001,200000,3,3,109,1464,1,https://realhunt.co/deal/cz-lomnicka-plesna-brick-house-heat-pump-131k,130900,85
-Noruega,100001,200000,3,3,188,647,3,https://realhunt.co/deal/no-malm-house-150k-gm718,149647,89
 República Dominicana,100001,200000,2,2,,,2,https://realhunt.co/deal/dr-juan-dolio-188k-425359,187800,89
 Rumanía,100001,200000,2,2,,,5,https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k,133000,89
 Colombia,100001,200000,2,2,,,3,https://realhunt.co/deal/co-santa-fe-de-antioquia-house-mountain-view-pool-650m,176300,86
@@ -106,5 +106,5 @@ Alemania,100001,200000,1,1,,,2,https://realhunt.co/deal/de-wassersleben-flensbur
 Tailandia,100001,200000,1,1,,,2,https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k,139500,84
 Irlanda,100001,200000,1,1,,,1,https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k,170000,83
 Nicaragua,100001,200000,1,1,,,4,https://realhunt.co/deal/ni-managua-house-131k-uem4,128325,82
-Ecuador,100001,200000,1,1,,,3,https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k,132023,89
 Bélgica,100001,200000,1,1,,,3,https://realhunt.co/deal/be-herstal-house-199k-3vmd,199000,83
+Ecuador,100001,200000,1,1,,,3,https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k,132023,89

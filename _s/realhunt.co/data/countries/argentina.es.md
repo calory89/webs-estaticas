@@ -1,8 +1,8 @@
 # Casas baratas en Argentina: datos clave y todas las casas de RealHunt
 
-A 24 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 112.428 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
+A 25 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 112.428 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: http
 | Superficie mediana | 120 m² |
 | La más barata y la más cara | 71.063 € · 186.896 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
-| Fecha de estas cifras | 24 de diciembre de 2026 |
+| Fecha de estas cifras | 25 de diciembre de 2026 |
 
 ## Las 7 casas, de mejor a peor nota
 
@@ -61,7 +61,7 @@ https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00
 
 ### Casa en muy buen estado con piscina, jardín y zona de barbacoa en Almirante Brown
 
-130.792 € · Almirante Brown, Buenos Aires · 120 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+124.597 € · Almirante Brown, Buenos Aires · 120 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
 
 Una casa en muy buen estado en Almirante Brown, al sur de Buenos Aires (Argentina), en una parcela de 364 m² con entrada privada detrás de una puerta corrediza. Un amplio salón, un dormitorio principal con armario empotrado, dos dormitorios más pequeños, un baño completo, una cocina comedor y un patio, y al fondo un jardín abierto con piscina y zona de barbacoa con su propio baño. Se pide US$140.000 (unos €130.792), unos €1.090/m².
 

@@ -1,8 +1,8 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 24 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €98,094 (€504 per m², from the 31 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 25 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €98,094 (€504 per m², from the 31 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/panama · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/panama · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
 | Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%. |
-| Date of these figures | 24 December 2026 |
+| Date of these figures | 25 December 2026 |
 
 ## Costs and taxes
 
@@ -181,7 +181,7 @@ https://realhunt.co/deal/pa-los-santos-house-149k-qte0
 
 ### Mountain-view house with a guest room on a 612 m² flat lot near the park in Sora, Chame
 
-€147,608 · Sora, Chame · 308 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
+€140,617 · Sora, Chame · 308 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
 
 A house with 308 m² built on a flat 612 m² lot about 150 m from the town park of Sora (Chame, Panama), in cooler hills with mountain views, 20 minutes from the Inter-American Highway and 30 from Coronado. The main house, a guest room, a terrace, a laundry, a two-car carport and a pump room, with a garden of lemon and banana trees. Asking US$158,000 (about €147,608), about €479/m².
 
@@ -203,6 +203,14 @@ A welcoming house of about 200 m² in Las Tablas (Los Santos, Panama), sold with
 
 https://realhunt.co/deal/pa-las-tablas-house-117k-uajg
 
+### Three-bedroom house with mountain views in a gated community in Ciudad del Lago, Las Cumbres
+
+€119,700 · Las Cumbres, Panama · 225 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A house with 225 m² built on a 250 m² lot in the gated PH Colina del Lago in Ciudad del Lago, Las Cumbres (north Panama City), with a 24-hour security gate, a playground, gardens and mountain views. Three bedrooms, two bathrooms, a living and dining room, a kitchen, an enclosed laundry, a fenced back yard and a covered parking space; schools are close by. Asking US$130,000 (about €121,450), about €540/m².
+
+https://realhunt.co/deal/pa-las-cumbres-house-121k-zoeu
+
 ### Fenced house with a covered terrace near the Cerro Viento metro station in San Miguelito
 
 €121,450 · San Miguelito, Panama · 230 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
@@ -210,14 +218,6 @@ https://realhunt.co/deal/pa-las-tablas-house-117k-uajg
 A fenced house on a 230 m² lot in Altos de Cerro Viento (San Miguelito, Panama City), a quiet area with easy access to the José Domingo Díaz and Juan Díaz roads and close to Cerro Viento metro station, Los Pueblos and Metromall. Three bedrooms, three bathrooms, a living room, a dining room, a kitchen, a storeroom, a covered laundry, a fully covered terrace, a garden patio and two covered parking spaces. Asking US$130,000 (about €121,450), about €528/m².
 
 https://realhunt.co/deal/pa-san-miguelito-house-121k-6zn4
-
-### Three-bedroom house with mountain views in a gated community in Ciudad del Lago, Las Cumbres
-
-€121,450 · Las Cumbres, Panama · 225 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
-
-A house with 225 m² built on a 250 m² lot in the gated PH Colina del Lago in Ciudad del Lago, Las Cumbres (north Panama City), with a 24-hour security gate, a playground, gardens and mountain views. Three bedrooms, two bathrooms, a living and dining room, a kitchen, an enclosed laundry, a fenced back yard and a covered parking space; schools are close by. Asking US$130,000 (about €121,450), about €540/m².
-
-https://realhunt.co/deal/pa-las-cumbres-house-121k-zoeu
 
 ### Two-bedroom house with a terrace in a gated community with a pool in La Chorrera, Panama
 
@@ -269,7 +269,7 @@ https://realhunt.co/deal/pa-altos-de-cerro-azul-house-80k-2rh7
 
 ### Three-bedroom house with a two-car garage and a rear terrace in Las Quintas de Pilón, Colón
 
-€84,081 · Puerto Pilón, Colón · 122 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+€80,098 · Puerto Pilón, Colón · 122 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
 
 A house of 122 m² on a 300 m² lot (10 by 30 m) in Las Quintas de Pilón, Puerto Pilón (Colón, Panama), in good condition and free of liens. A living and dining room, a kitchen, three bedrooms, two bathrooms, a two-car garage, a laundry, a rear terrace and a front porch, close to San Isidro and Costa de Oro with public transport nearby. Asking US$90,000 (about €84,081), about €689/m².
 
@@ -293,7 +293,7 @@ https://realhunt.co/deal/pa-arraijan-house-59k-bnqz
 
 ### Three-bedroom house with a study and garden in a secure community with a pool in La Chorrera
 
-€130,325 · La Chorrera, Panama · 183 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
+€127,053 · La Chorrera, Panama · 183 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
 
 A house with 183 m² built on a 250 m² lot in Altos del Campo, La Chorrera (Panamá Oeste), in a quiet community with a swimming pool, sports courts, play areas and 24-hour security. Three bedrooms, two bathrooms, a family room, a kitchen, a study, a laundry, a terrace, a garden and two parking spaces behind an electric gate; supermarkets, restaurants and schools are minutes away. Asking US$139,500 (about €130,325), about €712/m².
 
@@ -301,7 +301,7 @@ https://realhunt.co/deal/pa-la-chorrera-house-130k-7gi5
 
 ### Three-bedroom house with three bathrooms, a bar and fruit trees in Mirador del Bosque, Guararé
 
-€130,792 · Guararé, Los Santos · 190 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
+€124,597 · Guararé, Los Santos · 190 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-20
 
 A house of 190 m² on a 375 m² lot in Residencial Mirador del Bosque, Guararé (Los Santos, Panama). Three bright bedrooms, three full bathrooms, an open living room, dining room and kitchen, an enclosed laundry, a rear terrace for hammocks, an indoor bar, a water reserve tank and parking for two cars, with lemon, papaya, soursop and banana trees. The development has social areas and a sports court. Asking US$140,000 (about €130,792), about €688/m².
 

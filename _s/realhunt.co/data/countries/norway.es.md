@@ -1,24 +1,24 @@
 # Casas baratas en Noruega: datos clave y todas las casas de RealHunt
 
-A 24 de diciembre de 2026, RealHunt publica 7 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 7 casas es de 98.973 € (647 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 149.647 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Noruega es solo orientativa.
+A 25 de diciembre de 2026, RealHunt publica 13 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 13 casas es de 149.647 € (649 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 214.741 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 7 (muestra pequeña) |
-| Precio de salida mediano | 98.973 € |
-| Precio mediano por m² | 647 € (6 casas de superficie conocida) |
-| Superficie mediana | 188 m² |
-| La más barata y la más cara | 65.431 € · 149.647 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Casas en RealHunt | 13 |
+| Precio de salida mediano | 149.647 € |
+| Precio mediano por m² | 649 € (12 casas de superficie conocida) |
+| Superficie mediana | 237 m² |
+| La más barata y la más cara | 65.431 € · 214.741 € |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 2,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Cualquiera con los fondos puede comprar una propiedad en Noruega, y una parcela construida de hasta 2 decáreas normalmente no necesita concesión (konsesjon) ni autodeclaración; ser propietario de una propiedad no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Algunos municipios cobran impuesto sobre la propiedad (eiendomsskatt), como máximo el 4 por mil del valor tras una reducción de al menos el 30%, y algunos aplican además una deducción básica; muchos no cobran nada. |
-| Fecha de estas cifras | 24 de diciembre de 2026 |
+| Fecha de estas cifras | 25 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -50,7 +50,15 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/norway
 
-## Las 7 casas, de mejor a peor nota
+## Las 13 casas, de mejor a peor nota
+
+### Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde
+
+195.986 € · Syvde, Vanylven, Norway · 314 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-25
+
+Casa bien cuidada de 314 m², planta baja incluida, en su propia parcela bajo las montañas y cerca del fiordo, en Syvde. La cocina es de 2021, con una gran isla, pared de azulejo verde y amplias vistas al valle. El salón tiene chimenea de piedra y ventanales, hay cinco dormitorios y una sala de jardín acristalada se abre al césped y las flores. La planta inferior es más sencilla y de estilo antiguo. Garaje y parcela propia de 1.091 m². Precio: 2.090.000 NOK (unos 196.000 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-syvde-house-196k-hb045
 
 ### Villa blanca de 1916 con interiores modernos y vistas al fiordo en Høyanger
 
@@ -84,6 +92,22 @@ Casa de 1960 bien cuidada, de 188 m², cerca de la orilla del fiordo Beitstad, e
 
 https://realhunt.co/es/deal/no-malm-house-122k-jv6
 
+### Casa renovada junto al fiordo con muelle propio en Valsøyfjord
+
+186.609 € · Valsøybotn, Heim, Norway · 237 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-25
+
+Casa de cuatro dormitorios y 237 m² justo a la orilla del Valsøyfjord, con muelle de hormigón y frente de agua propios. La cocina, el baño y las ventanas se renovaron en 2018-2019, el salón mira directamente al fiordo y una terraza de unos 35 m², en parte cubierta, da al agua. Tiene balcón en la planta alta, estufa de leña, bombas de calor y garaje con cargador para coche eléctrico, en una parcela propia de 1.036 m². Precio: 1.990.000 NOK (unos 186.600 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-valsoybotn-house-187k-vf105
+
+### Villa del director de 1906, de estilo suizo, con vistas al fiordo en Stongfjorden
+
+210.990 € · Stongfjorden, Askvoll, Norway · 354 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-25
+
+La antigua residencia del director de la primera fábrica de aluminio de Escandinavia, construida en 1906 en estilo chalé suizo, sobre una loma privada con vistas al fiordo. Dentro hay techos altos, grandes vestíbulos, la escalera original, tres salones, cinco dormitorios y dos baños: 354 m² en total, con una bodega de 93 m². Una veranda mira al oeste, hacia la puesta de sol, y el jardín casi llano de más de 2.000 m² tiene árboles maduros. No hay obligación de residencia, así que también sirve como casa de vacaciones. Precio: 2.250.000 NOK (unos 211.000 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-stongfjorden-villa-211k-sb008
+
 ### Casa actualizada con gran terraza con vistas al fiordo y garaje en Malm
 
 93.317 € · Malm, Steinkjer, Trøndelag · 129 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-23
@@ -99,6 +123,30 @@ https://realhunt.co/es/deal/no-malm-house-93k-em15
 Casa de 1951 en el pueblo pesquero ártico de Berlevåg, muy actualizada por su dueño y con vistas al mar. 121 m² en dos plantas más un sótano completo: salón abierto con cocina negra, dormitorio en la planta principal, sala de estar en la buhardilla y otro dormitorio arriba. El sótano tiene una sala grande, lavadero, segundo baño y sauna. Fuera, terraza de unos 40 m² en una parcela de 600 m². Un lugar de auroras boreales en invierno y sol de medianoche en verano, vendido directamente por el propietario. Precio: 1.099.000 NOK (unos 103.591 €, 856 €/m²); los gastos de compra suman un 2,5 % de impuesto.
 
 https://realhunt.co/es/deal/no-berlevag-house-104k-lg7
+
+### Casa con encanto, jardín de frutales y vistas a las montañas en Måndalen
+
+187.547 € · Måndalen, Rauma, Norway · 247 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-25
+
+Casa luminosa y tranquila de 247 m² en cuatro niveles, con sótano y desván incluidos, en el pueblo de Måndalen, cerca del Romsdalsfjord. El salón tiene ventanales y estufa de leña, el comedor queda entre este y la cocina blanca, y hay cuatro dormitorios y un segundo salón arriba. El jardín, llano y soleado, da ciruelas y grosellas, un balcón de 10 m² mira a las montañas y hay una playa de arena a 1 km. Precio: 2.000.000 NOK (unos 187.500 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-mandalen-house-188k-bv101
+
+### Casa de campo modernizada con granero y 7 hectáreas cerca del fiordo en Lyngstad
+
+214.741 € · Lyngstad, Hustadvika, Norway · 331 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-25
+
+Pequeña finca de unos 71.000 m² junto al pueblo de Lyngstad, a orillas del fiordo, con una casa principal de 331 m² cuya parte más antigua es de hacia 1890. Se ha ampliado y modernizado en los últimos 20 años: amplia cocina gris con encimeras de madera, salones abiertos con vigas, una segunda cocina blanca arriba, cuatro dormitorios y dos baños. El tejado se cambió en 2014. Hay un gran granero, cochera, tierra de cultivo y unas 3,5 hectáreas de bosque. Al ser finca agrícola, la compra puede requerir una concesión del municipio. Precio: 2.290.000 NOK (unos 214.700 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-lyngstad-farmhouse-215k-ly116
+
+### Casa de campo con gran jardín y vistas al fiordo en la isla de Ytterøya
+
+186.609 € · Ytterøya, Levanger, Norway · 222 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-25
+
+Casa amplia de 222 m², sótano incluido, en la isla de Ytterøya, en el Trondheimsfjord. Los salones se unen en torno a una estufa de leña y grandes ventanas, la cocina es de un azul suave con vistas a los campos y al fiordo, y arriba hay tres dormitorios y una salita, con ventanas de 2020. Fuera hay una terraza de 32 m², garaje independiente con taller y una parcela de 5.067 m² con ciruelos y manzanos. El ferri a tierra firme está a 7,5 km. Precio: 1.990.000 NOK (unos 186.600 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-ytteroya-house-187k-mb025
 
 ### Casa de troncos de 1941 tallada a mano en pleno Telemark
 

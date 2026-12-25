@@ -1,10 +1,10 @@
 ﻿month,country,homes_added,cheapest_eur,median_price_eur,best_home_url,best_home_score
 2026-12,United States,818,30090,172739,https://realhunt.co/deal/us-johnstown-house-63k-pfez,94
-2026-12,Denmark,270,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
+2026-12,Denmark,273,17158,66354,https://realhunt.co/deal/dk-pandrup-house-53k-9416,96
 2026-12,Sweden,174,17283,71610,https://realhunt.co/deal/se-hassela-house-37k-5261,95
 2026-12,France,105,28000,81700,https://realhunt.co/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6,91
 2026-12,Greece,72,38000,105000,https://realhunt.co/deal/gr-spartilas-house-69k-zfaa,93
-2026-12,Canada,65,55501,129425,https://realhunt.co/deal/ca-temiscaming-house-56k-f2ai,91
+2026-12,Canada,66,55501,129425,https://realhunt.co/deal/ca-temiscaming-house-56k-f2ai,91
 2026-12,South Africa,60,21997,53008,https://realhunt.co/deal/za-kingsview-house-42k-kmtg,95
 2026-12,Thailand,53,15065,48062,https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2,94
 2026-12,Poland,40,26722,56583,https://realhunt.co/deal/pl-wilkow-house-27k-asfc,93
@@ -13,12 +13,13 @@
 2026-12,Brazil,25,16139,56600,https://realhunt.co/deal/br-pipa-house-15k-wtbw,94
 2026-12,Japan,22,50816,74847,https://realhunt.co/deal/jp-agano-house-53k-2zlo,88
 2026-12,Bolivia,20,39811,61309,https://realhunt.co/deal/bo-condominio-amaranto-house-78k-8884,94
-2026-12,Ecuador,17,41052,67732,https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d,93
+2026-12,Ecuador,17,41052,66040,https://realhunt.co/deal/ec-la-prosperina-house-66k-0h5d,93
 2026-12,Estonia,17,29000,75000,https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds,93
 2026-12,Italy,17,33000,100000,https://realhunt.co/deal/it-castel-di-ieri-house-70k-ne83,87
+2026-12,Finland,16,25000,49000,https://realhunt.co/deal/fi-tornio-house-25k-qi45,90
 2026-12,Bulgaria,14,20450,32000,https://realhunt.co/deal/bg-uglen-house-20k-h3qe,93
 2026-12,Portugal,14,41000,79000,https://realhunt.co/deal/pt-povoa-de-midoes-house-67k-gjbu,91
-2026-12,Finland,13,25000,49000,https://realhunt.co/deal/fi-tornio-house-25k-qi45,90
+2026-12,Norway,12,93317,186609,https://realhunt.co/deal/no-syvde-house-196k-hb045,90
 2026-12,Tunisia,12,25159,96460,https://realhunt.co/deal/tn-cite-sprols-house-71k-gp2p,93
 2026-12,United Kingdom,12,53797,75502,https://realhunt.co/deal/gb-shildon-house-61k-5beg,91
 2026-12,Uruguay,11,23489,71660,https://realhunt.co/deal/uy-rivera-house-71k-6bcp,91
@@ -27,10 +28,9 @@
 2026-12,Romania,9,32000,75000,https://realhunt.co/deal/ro-terebesti-house-46k-im5s,95
 2026-12,Senegal,9,115000,230200,https://realhunt.co/deal/sn-somone-villa-152k-eoaz,93
 2026-12,Serbia,7,64000,86000,https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51,92
-2026-12,Argentina,6,71063,130792,https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu,85
+2026-12,Argentina,6,71063,124597,https://realhunt.co/deal/ar-almirante-brown-chalet-79k-ltbu,85
 2026-12,Chile,6,63980,94292,https://realhunt.co/deal/cl-valle-quepilcho-house-64k-ho61,92
 2026-12,Colombia,6,37421,72291,https://realhunt.co/deal/co-narino-house-52k-6599,95
-2026-12,Norway,6,93317,103591,https://realhunt.co/deal/no-malm-house-150k-gm718,89
 2026-12,Belgium,3,99000,199000,https://realhunt.co/deal/be-herstal-house-99k-wi6v,91
 2026-12,Croatia,3,25000,110000,https://realhunt.co/deal/hr-cestica-house-25k-1m47,90
 2026-12,Germany,3,87000,89000,https://realhunt.co/deal/de-ruhla-house-89k-wi1a,81
@@ -38,7 +38,7 @@
 2026-12,Paraguay,3,49618,80264,https://realhunt.co/deal/py-aregua-house-80k-0978,93
 2026-12,Cape Verde,2,220000,223000,https://realhunt.co/deal/cv-povoacao-velha-house-220k-ncw0,85
 2026-12,Costa Rica,2,177930,215400,https://realhunt.co/deal/cr-tamarindo-house-167k-gtxt,83
-2026-12,Peru,2,52511,79410,https://realhunt.co/deal/pe-urb-la-planicie-ii-house-53k-3551,91
+2026-12,Peru,2,52511,75505,https://realhunt.co/deal/pe-urb-la-planicie-ii-house-53k-3551,91
 2026-12,Austria,1,139000,139000,https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5,84
 2026-12,Dominican Republic,1,470400,470400,https://realhunt.co/deal/live-supercasas-um525l,81
 2026-12,Georgia,1,40290,40290,https://realhunt.co/deal/ge-ruispiri-house-40k-0759,95

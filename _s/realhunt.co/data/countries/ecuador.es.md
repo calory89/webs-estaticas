@@ -1,8 +1,8 @@
 # Casas baratas en Ecuador: datos clave y todas las casas de RealHunt
 
-A 24 de diciembre de 2026, RealHunt publica 18 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 18 casas es de 68.380 € (542 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €.
+A 25 de diciembre de 2026, RealHunt publica 18 casas en venta en Ecuador, revisadas una a una por una persona. En Ecuador, el precio de salida mediano de esas 18 casas es de 68.380 € (542 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 41.052 € y la más cara, 132.023 €.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/ecuador · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/ecuador · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.es.pdf
 
 ## Datos clave
@@ -14,8 +14,8 @@ También en JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https:
 | Precio mediano por m² | 542 € (18 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 41.052 € · 132.023 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
-| Fecha de estas cifras | 24 de diciembre de 2026 |
+| Nota RealHunt mediana (de 70 a 98) | 84 |
+| Fecha de estas cifras | 25 de diciembre de 2026 |
 
 ## Las 18 casas, de mejor a peor nota
 
@@ -69,7 +69,7 @@ https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k
 
 ### Casa de dos plantas con tres dormitorios, estudio y balcón en La Fragata, Guayaquil
 
-55.120 € · Guayaquil, Ecuador · 139 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+52.653 € · Guayaquil, Ecuador · 139 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
 
 Una casa de dos plantas de 139 m² en una parcela de 78 m² en la avenida principal de La Fragata en Guayaquil (Ecuador), frente a Esteros. En la planta baja un área cerrada que podría ser un garaje, una amplia sala de estar, un comedor, una cocina, un baño completo y un patio trasero; en la planta alta tres dormitorios, un estudio, un segundo baño y un balcón. Se pide US$59.000 (aproximadamente 55.120 euros), aproximadamente 397 euros/m².
 
@@ -85,7 +85,7 @@ https://realhunt.co/es/deal/ec-guayaquil-flat-56k-hqq6
 
 ### Casa de una planta amueblada con área de barbacoa y pequeña unidad comercial en Manta
 
-88.752 € · Manta, Ecuador · 225 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
+84.548 € · Manta, Ecuador · 225 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
 
 Una casa de una planta amueblada de 225 m² en el barrio Elegole de Manta, en la costa del Pacífico de Ecuador, cerca de la escuela León de Judá, con una unidad comercial de 25 m² al frente. Tres recámaras, tres baños, salón, estudio, cocina equipada, área de barbacoa, dos almacenes y dos espacios de estacionamiento, dos aire acondicionados, dos bombas de cisterna y cámaras de seguridad; hay espacio para un apartamento de planta baja de 100 m². Pidiendo US$95,000 (aproximadamente €88,752), aproximadamente €394/m².
 
@@ -93,7 +93,7 @@ https://realhunt.co/es/deal/ec-manta-house-89k-hijn
 
 ### Casa de tres dormitorios con tres plazas de aparcamiento en un complejo vigilado con piscina en Quito
 
-67.732 € · Quito, Ecuador · 144 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+64.523 € · Quito, Ecuador · 144 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
 
 Una casa de 144 m² en Quito con tres dormitorios, tres baños, tres plazas de aparcamiento y una trastero, en un complejo con piscina, zona de barbacoa, pista deportiva, personal de seguridad y cámaras. Se pide US$72.500 (unos €67.732), unos €470/m².
 

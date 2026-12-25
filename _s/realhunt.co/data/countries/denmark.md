@@ -1,24 +1,24 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 24 December 2026, RealHunt lists 497 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 497 homes is €86,400 (€508 per m², from the 495 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 25 December 2026, RealHunt lists 500 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 500 homes is €86,400 (€517 per m², from the 498 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/denmark · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/denmark · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 497 |
+| Homes on RealHunt | 500 |
 | Median asking price | €86,400 |
-| Median price per m² | €508 (495 homes with a known size) |
-| Median size | 154 m² |
+| Median price per m² | €517 (498 homes with a known size) |
+| Median size | 155 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
 | Median RealHunt score (70 to 98) | 89 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
 | Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value. |
-| Date of these figures | 24 December 2026 |
+| Date of these figures | 25 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 497 homes, best score first
+## The 500 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -3325,6 +3325,14 @@ This single-storey villa was built in 1976, has been modernised and maintained o
 
 https://realhunt.co/deal/dk-brovst-modernised-house-garden-130k
 
+### Modernised Six-Bedroom Villa with Open Field Views near Thy National Park
+
+€133,114 · Vestervig, Thy, Jutland · 243 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-25
+
+A very well-kept red-brick villa of 243 m², 2 km outside Vestervig, with up to six bedrooms and two bathrooms. The kitchen and family room are in a modern country style, the living room is large and full of daylight, and a glazed garden room looks over open fields. The garden is big, on a plot of 1,319 m². The Limfjord is close and the North Sea at Agger, an 18-hole golf course and Thy National Park are a short drive away. Asking DKK 995,000 (about €133,100). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-vestervig-villa-133k-pg010
+
 ### Well-maintained 4-bedroom house with garden in Dalbyover, East Jutland
 
 €133,300 · Dalbyover, East Jutland · 159 m² · 4 bedrooms · RealHunt score 86 · added 2026-11-30
@@ -3356,6 +3364,14 @@ https://realhunt.co/deal/dk-snedsted-house-46k-0425
 A 113 m² house from 1900 in the middle of Balling, opposite the town park and close to the school and shops. It has been updated over the years and is ready to move into: white kitchen with wood worktops, plank floors, a dining room big enough for a very long table and a living room with a dark green wall. Outside there is a large terrace, several smaller ones, a garden and a big garage with workshop. Skive is about 10 minutes away by car. Asking DKK 495,000 (about €66,200). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-balling-villa-66k-ng25
+
+### Red-Brick House with Large White Kitchen and Garden in Hørby near Sæby
+
+€66,223 · Hørby, Sæby, North Jutland · 113 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-25
+
+A red-brick house of 113 m² plus a 60 m² basement in the village of Hørby. The heart of it is the big, light kitchen and living room, with white HTH cabinets, glass-fronted cupboards and a breakfast bar. The bathroom has a shower and heated floor, there are two rooms upstairs, and the windows have been replaced over the years. A raised terrace looks to the garden, and there is a 47 m² carport with a shed on the 787 m² plot. Asking DKK 495,000 (about €66,200). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-hoerby-villa-66k-hy009
 
 ### 1860 brick village house on a 2,746 m² plot near Hesnæs beach, Falster
 
@@ -3580,6 +3596,14 @@ https://realhunt.co/deal/dk-errindlev-renovated-house-garden-133k
 This well maintained villa was built in 1973 and has an energy label C, with windows from 2005 and district heating installed. It sits in a quiet area a short distance from Randers Fjord. The 873 m2 plot has a large tiled area with room for a caravan, a trailer and several cars, plus a lawn and a covered terrace. Inside there are three rooms including a bedroom, a bathroom with shower, bathtub and underfloor heating, and a kitchen with dining space. The angled living room has oak parquet floors, a wood-burning stove and access to the covered terrace. A brick garage and a tool shed complete the property, and the shop and schools are about 6.7 km away. Asking DKK 998,000 (about €133,700), about €1,114/m².
 
 https://realhunt.co/deal/dk-mellerup-well-maintained-house-fjord-134k
+
+### 1910 White Villa with Original Details and Courtyard Garden on Als Island
+
+€146,492 · Oksbøl, Nordborg, Als · 180 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-25
+
+A white villa of 180 m² from 1910, modernised over the years with its original character kept: high ceilings, two bright living rooms in a row with a wood stove, and large windows. There is a roomy kitchen, three bedrooms, a big landing that can serve as an office, and two bathrooms, one with a bathtub. The paved terrace and garden have several sunny corners, and there is a garage and a cellar room. The plot is 603 m², in the village of Oksbøl on the island of Als. Asking DKK 1,095,000 (about €146,500). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-nordborg-villa-146k-oo007
 
 ### Neat modernised house backing onto green fields in Stoholm
 

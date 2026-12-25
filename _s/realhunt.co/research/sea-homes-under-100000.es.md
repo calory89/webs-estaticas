@@ -2,9 +2,9 @@
 
 RealHunt publica 104 casas junto al mar de 100.000 € o menos, en 19 países. La mayoría están en Dinamarca (18), España (16) y Japón (15). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 16.139 €.
 
-Casas revisadas por una persona, a su precio de salida a 24 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
+Casas revisadas por una persona, a su precio de salida a 25 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
 
-Actualizado el 24 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
+Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
 
 ## La tabla
 
@@ -22,9 +22,9 @@ Actualizado el 24 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Uruguay | 3 | 71.660 € | 71.660 € | 210 m² | Canelones (2), Montevideo (1) |
 | Brasil | 2 | 16.139 € | 24.216 € | s. d. | Tibau do Sul (2) |
 | Panamá | 2 | 66.767 € | 80.098 € | s. d. | Arraiján (1), Coclé (1) |
+| Ecuador | 2 | 60.685 € | 84.548 € | s. d. | Manta (1), Playas (1) |
 | Sudáfrica | 2 | 57.738 € | 85.423 € | s. d. | Colchester (1), Western Cape (1) |
 | Túnez | 2 | 75.786 € | 85.830 € | s. d. | Djerba (1), Nabeul (1) |
-| Ecuador | 2 | 60.685 € | 88.752 € | s. d. | Manta (1), Playas (1) |
 | Estados Unidos | 2 | 88.800 € | 95.089 € | s. d. | South Carolina (1), Texas (1) |
 | Letonia | 1 | 62.000 € | 62.000 € | s. d. | Krāslava (1) |
 | Guatemala | 1 | 84.781 € | 84.781 € | s. d. | Escuintla (1) |
@@ -32,7 +32,7 @@ Actualizado el 24 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.268 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.281 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Junto al mar: a 5 km o menos de la costa cuando se conoce la distancia; si no, casas que una persona clasificó como playa y costa.
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

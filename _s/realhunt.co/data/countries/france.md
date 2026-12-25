@@ -1,8 +1,8 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 24 December 2026, RealHunt lists 412 homes for sale in France, each one checked by a person. In France, the median asking price of those 412 homes is €115,000 (€962 per m², from the 409 homes with a known size); the cheapest costs €28,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 25 December 2026, RealHunt lists 412 homes for sale in France, each one checked by a person. In France, the median asking price of those 412 homes is €115,000 (€962 per m², from the 409 homes with a known size); the cheapest costs €28,000 and the most expensive €227,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/france · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/france · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
 | Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%. |
-| Date of these figures | 24 December 2026 |
+| Date of these figures | 25 December 2026 |
 
 ## Costs and taxes
 
@@ -521,14 +521,6 @@ A stone house of 135.5 m² on the banks of the Lot in Livinhac-le-Haut (Aveyron)
 
 https://realhunt.co/deal/fr-livinhac-le-haut-house-80k-xx35
 
-### 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne
-
-€82,000 · Le Vigeant, Vienne · 83 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-28
-
-This house in good condition is habitable as is. It has 2 bedrooms, a separate fitted kitchen, a living room with a fireplace, a bathroom, a toilet and an attic bedroom. The property has a south-facing terrace, a garden side, 2,600 m² of land, a spring and a shed on adjoining land. Heating is electric, and the home is quiet and not overlooked, with 2 parking spaces. Asking €82,000, about €988/m².
-
-https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
-
 ### House and separate apartment with six bedrooms in all in a village near Saint-Girons
 
 €82,000 · Lescure, Ariège · 241 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -536,6 +528,14 @@ https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 A property of 241 m² in a small village 10 minutes from Saint-Girons (Ariège), split into two homes with their own front doors: a house with generous rooms downstairs and three bedrooms upstairs, and an apartment with a pleasant living room and three bedrooms upstairs. Two bathrooms, an open-plan kitchen, wood heating, a terrace facing east and south, a garage and a parking space. Some refreshing is needed. Asking €82,000, about €340/m².
 
 https://realhunt.co/deal/fr-lescure-house-82k-kkg2
+
+### 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne
+
+€82,000 · Le Vigeant, Vienne · 83 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-28
+
+This house in good condition is habitable as is. It has 2 bedrooms, a separate fitted kitchen, a living room with a fireplace, a bathroom, a toilet and an attic bedroom. The property has a south-facing terrace, a garden side, 2,600 m² of land, a spring and a shed on adjoining land. Heating is electric, and the home is quiet and not overlooked, with 2 parking spaces. Asking €82,000, about €988/m².
+
+https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 
 ### Period 3-bedroom village house with terraces and rooftop views in Caunes-Minervois, Languedoc
 

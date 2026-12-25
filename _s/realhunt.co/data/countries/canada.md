@@ -1,24 +1,24 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 24 December 2026, RealHunt lists 84 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 84 homes is €127,100 (€860 per m², from the 84 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 25 December 2026, RealHunt lists 85 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 85 homes is €126,986 (€857 per m², from the 85 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/canada · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/canada · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 84 |
-| Median asking price | €127,100 |
-| Median price per m² | €860 (84 homes with a known size) |
-| Median size | 146 m² |
+| Homes on RealHunt | 85 |
+| Median asking price | €126,986 |
+| Median price per m² | €857 (85 homes with a known size) |
+| Median size | 145 m² |
 | Cheapest and most expensive | €54,029 · €224,324 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
-| Date of these figures | 24 December 2026 |
+| Date of these figures | 25 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 84 homes, best score first
+## The 85 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -205,6 +205,14 @@ A well-maintained 1995 house of 209 m² with wide views of the bay. The living r
 
 https://realhunt.co/deal/ca-winterbrook-house-143k-wb665
 
+### Renovated Bungalow with River Views and Big Garage in Bishop's Falls
+
+€97,578 · Bishop's Falls, Newfoundland · 121 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-25
+
+A three-bedroom home of about 121 m² on a quiet dead-end street, with wide views over the Exploits River. It was extensively renovated in 2023: new shingles, siding, doors and windows, and a completely new bathroom with a separate shower and tub. The kitchen has dark cabinets and an island, a wood stove warms the living room, and the front deck faces the river. The detached garage measures 16 by 28 feet with 11-foot ceilings. Asking C$149,900 (about €97,600).
+
+https://realhunt.co/deal/ca-bishops-falls-house-98k-al013
+
 ### Renovated 3-bedroom house with open plan kitchen and land in Saint-Fabien, Quebec
 
 €127,654 · Saint-Fabien, Quebec · 163 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
@@ -231,7 +239,7 @@ https://realhunt.co/deal/ca-nouvelle-house-165k-ossc
 
 ### Large two-household house with an elevated view and a private yard in Port-Cartier
 
-€174,723 · Port-Cartier, Quebec · 368 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-20
+€171,515 · Port-Cartier, Quebec · 368 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-20
 
 A large house of about 368 m² at 49 Boisvert Avenue in Port-Cartier (Côte-Nord, Quebec), laid out for two households under one roof: two independent entrances and a shared inner staircase between the floors. Four bedrooms, two bathrooms, a kitchen island, a private yard and a fine elevated view over the town, close to schools, a shopping centre and a recreation centre. Asking C$270,000 (about €174,723), about €475/m².
 
@@ -349,14 +357,6 @@ A split-level home of 197 m², almost completely renovated in 2019 and ready to 
 
 https://realhunt.co/deal/ca-bay-roberts-house-163k-br591
 
-### Spacious multi-generation house with a sunroom and outbuildings on 2,100 m² in Pontiac
-
-€171,488 · Pontiac, Quebec · 254 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
-
-A spacious house of about 254 m² on a 2,099 m² lot in Pontiac (Outaouais, Quebec), suited to several generations: three bedrooms, two bathrooms, large living areas, a bright sunroom, several flexible rooms, plenty of storage, outbuildings and a big driveway. Close to the Quyon speedway and recreational trails. Asking C$265,000 (about €171,488), about €675/m².
-
-https://realhunt.co/deal/ca-pontiac-house-171k-4y7u
-
 ### Farmhouse on 1.38 acres with deeded lake access near Carter's Beach in Port Mouton
 
 €80,055 · Central Port Mouton, Queens County, Nova Scotia · 136 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-18
@@ -429,14 +429,6 @@ A two-storey house at 15 Rue du Parc in Clermont (Charlevoix, Quebec), renovated
 
 https://realhunt.co/deal/ca-clermont-house-142k-369f
 
-### Ancestral village house with board walls, high ceilings and five bedrooms in Saint-Bruno-de-Kamouraska
-
-€142,173 · Saint-Bruno-de-Kamouraska, Quebec · 284 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-20
-
-A large ancestral house of more than 3,000 sq ft (284 m²) on several floors in the heart of Saint-Bruno-de-Kamouraska (Quebec), once the village bar, keeping its character: narrow-board walls, high ceilings and woodwork. Five spacious bedrooms, a bathroom and a powder room; an easy lot and the school and park within walking distance. Available now; a wood furnace and the dishwasher are included. Asking C$219,700 (about €142,173), about €501/m².
-
-https://realhunt.co/deal/ca-saint-bruno-de-kamouraska-house-142k-vmjy
-
 ### Five-bedroom family house with a basement, close to schools and a walk from the bay in Gaspé
 
 €152,074 · Gaspé, Quebec · 146 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-20
@@ -444,6 +436,14 @@ https://realhunt.co/deal/ca-saint-bruno-de-kamouraska-house-142k-vmjy
 A well-maintained family house in Gaspé (Quebec), close to schools and services and a 15-minute walk from the water. A bright ground floor with a kitchen with plenty of storage, a dining room and a rustic living room; five bedrooms, two full bathrooms and a shower room with the laundry, a large basement and good storage, on an 874 m² lot with a terrace and garden. Asking C$235,000 (about €152,074), about €1,042/m².
 
 https://realhunt.co/deal/ca-gaspe-house-152k-s91f
+
+### Well-kept four-bedroom house with sea views and a detached garage in Rivière-au-Renard
+
+€156,240 · Rivière-au-Renard, Gaspé, Quebec · 123 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-20
+
+A well-kept two-storey house in Rivière-au-Renard (Gaspé, Quebec) with views of the sea and the village from the front patio and a private back patio. Four bedrooms, a bathroom and a large family room in the basement; a new foundation in 2008 and fully updated plumbing. A detached garage and guest parking. Asking C$249,700 (about €161,587), about €1,314/m².
+
+https://realhunt.co/deal/ca-riviere-au-renard-house-162k-mqa7
 
 ### Six-bedroom family house with a new kitchen and a heat pump near the school in L'Islet
 
@@ -453,13 +453,13 @@ A family house of about 236 m² on 25 Chemin des Pionniers Est in L'Islet, on th
 
 https://realhunt.co/deal/ca-l-islet-house-161k-4u4g
 
-### Well-kept four-bedroom house with sea views and a detached garage in Rivière-au-Renard
+### Spacious multi-generation house with a sunroom and outbuildings on 2,100 m² in Pontiac
 
-€161,587 · Rivière-au-Renard, Gaspé, Quebec · 123 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-20
+€166,597 · Pontiac, Quebec · 254 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
 
-A well-kept two-storey house in Rivière-au-Renard (Gaspé, Quebec) with views of the sea and the village from the front patio and a private back patio. Four bedrooms, a bathroom and a large family room in the basement; a new foundation in 2008 and fully updated plumbing. A detached garage and guest parking. Asking C$249,700 (about €161,587), about €1,314/m².
+A spacious house of about 254 m² on a 2,099 m² lot in Pontiac (Outaouais, Quebec), suited to several generations: three bedrooms, two bathrooms, large living areas, a bright sunroom, several flexible rooms, plenty of storage, outbuildings and a big driveway. Close to the Quyon speedway and recreational trails. Asking C$265,000 (about €171,488), about €675/m².
 
-https://realhunt.co/deal/ca-riviere-au-renard-house-162k-mqa7
+https://realhunt.co/deal/ca-pontiac-house-171k-4y7u
 
 ### Three-bedroom house with a 26 by 40 foot garage and a greenhouse on 3,160 m² in Laforce
 
@@ -501,6 +501,14 @@ A five-bedroom family house at 212 Rue Principale in Weedon (Eastern Townships, 
 
 https://realhunt.co/deal/ca-weedon-house-129k-xr0y
 
+### Ancestral village house with board walls, high ceilings and five bedrooms in Saint-Bruno-de-Kamouraska
+
+€138,565 · Saint-Bruno-de-Kamouraska, Quebec · 284 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A large ancestral house of more than 3,000 sq ft (284 m²) on several floors in the heart of Saint-Bruno-de-Kamouraska (Quebec), once the village bar, keeping its character: narrow-board walls, high ceilings and woodwork. Five spacious bedrooms, a bathroom and a powder room; an easy lot and the school and park within walking distance. Available now; a wood furnace and the dishwasher are included. Asking C$219,700 (about €142,173), about €501/m².
+
+https://realhunt.co/deal/ca-saint-bruno-de-kamouraska-house-142k-vmjy
+
 ### Single-storey house with a propane stove on a level south-facing lot near Gatineau Park in La Pêche
 
 €142,302 · La Pêche, Quebec · 132 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
@@ -511,7 +519,7 @@ https://realhunt.co/deal/ca-la-peche-house-142k-cl77
 
 ### Vacant two-storey house with ten bedrooms close to everything in Dolbeau-Mistassini
 
-€154,663 · Dolbeau-Mistassini, Quebec · 241 m² · 10 bedrooms · RealHunt score 83 · added 2026-12-20
+€151,823 · Dolbeau-Mistassini, Quebec · 241 m² · 10 bedrooms · RealHunt score 83 · added 2026-12-20
 
 A two-storey house of about 241 m² at 1701 Rue des Érables in Dolbeau-Mistassini, in the Lac-Saint-Jean region of Quebec, within walking distance of grocery stores, pharmacies and shops. Twenty-one rooms with ten bedrooms and three bathrooms on a 581 m² lot. It is now empty and needs updating. Included: light fixtures, blinds and curtains, a cooktop, a built-in oven, a central vacuum and five beds with bedroom furniture upstairs. Asking C$239,000 (about €154,663), about €642/m².
 
@@ -589,6 +597,14 @@ A single-storey house at 551 Rue du Piedmont in La Durantaye (Bellechasse, Quebe
 
 https://realhunt.co/deal/ca-la-durantaye-house-142k-m7in
 
+### Bright, well-kept house with a large attached garage and no neighbours behind in Angliers
+
+€149,431 · Angliers, Quebec · 147 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A bright, well-maintained house in Angliers (Témiscamingue, Quebec), with two bedrooms and room for a third, a bathroom and a wood stove, by the sound of the nearby dam. A large attached garage and a private back yard with no neighbours behind. Sold with all the furniture and appliances and the remaining firewood. Asking C$235,000 (about €152,074), about €1,035/m².
+
+https://realhunt.co/deal/ca-angliers-house-152k-88ol
+
 ### Bright four-bedroom house with a heat pump, double garage and gazebo in Saint-Joseph-de-Coleraine
 
 €152,073 · Saint-Joseph-de-Coleraine, Quebec · 198 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -596,22 +612,6 @@ https://realhunt.co/deal/ca-la-durantaye-house-142k-m7in
 A bright two-storey house of about 198 m² at 50 Roy Avenue in Saint-Joseph-de-Coleraine (Quebec), on a 2,320 m² lot with no neighbours behind. Four bedrooms, three of them upstairs and one on the ground floor that could be an office, wood details, a bathroom and a heat pump with air conditioning. Municipal water, a double garage, a storage shed and a gazebo; the hiking trails of the 3 Monts are nearby. Asking C$234,999 (about €152,073), about €768/m².
 
 https://realhunt.co/deal/ca-saint-joseph-de-coleraine-house-152k-o2ty
-
-### Bright, well-kept house with a large attached garage and no neighbours behind in Angliers
-
-€152,074 · Angliers, Quebec · 147 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
-
-A bright, well-maintained house in Angliers (Témiscamingue, Quebec), with two bedrooms and room for a third, a bathroom and a wood stove, by the sound of the nearby dam. A large attached garage and a private back yard with no neighbours behind. Sold with all the furniture and appliances and the remaining firewood. Asking C$235,000 (about €152,074), about €1,035/m².
-
-https://realhunt.co/deal/ca-angliers-house-152k-88ol
-
-### Bright country house on a 7,250 m² landscaped lot with a greenhouse near Lake Matapédia
-
-€172,782 · Val-Brillant, Quebec · 150 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
-
-A warm, bright house at 425 1er Rang in Val-Brillant (Matapédia valley, Quebec), on a 7,253 m² lot planted with about a hundred kinds of perennials, mature and fruit trees, a greenhouse and a large vegetable garden. Three bedrooms, a bathroom, heat pumps, a garage and a large outbuilding, with several renovations done. Lake Matapédia and hunting grounds are nearby. Asking C$267,000 (about €172,782), about €1,152/m².
-
-https://realhunt.co/deal/ca-val-brillant-house-173k-n4ma
 
 ### 3-bedroom house with lake views in Saint-Ambroise, Quebec
 
@@ -671,7 +671,7 @@ https://realhunt.co/deal/ca-port-cartier-house-90k-g3bn
 
 ### Stone and brick house with river views and a 41 ft garage on Isle-aux-Coudres
 
-€154,663 · Isle-aux-Coudres, Quebec · 144 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+€151,823 · Isle-aux-Coudres, Quebec · 144 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
 
 A single-storey house with stone and brick on all four sides at 341 Chemin de La Baleine in Saint-Bernard-sur-Mer, on Isle-aux-Coudres in the St Lawrence (Quebec), with views of the river and the south shore from most rooms. Same owner since 2008 with several renovations: a bathroom with a large tiled shower, hardwood and mosaic tile on the ground floor, a bathtub in the main bedroom, three bedrooms, two bathrooms and a basement with 9 ft ceilings. A large 41 by 20 ft garage with a wood stove on a 2,512 m² lot. The listing says the price is more than C$100,000 under the municipal assessment. Asking C$239,000 (about €154,663), about €1,074/m².
 
@@ -679,15 +679,23 @@ https://realhunt.co/deal/ca-isle-aux-coudres-house-155k-dwbv
 
 ### Nearly century-old four-bedroom house with a big private yard in Price
 
-€167,281 · Price, Quebec · 164 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
+€164,210 · Price, Quebec · 164 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
 
 A spacious house nearly a hundred years old at 30 Rue Sainte-Angèle in Price, near Mont-Joli (Quebec), with the charm of older homes and generous living space: four bedrooms, a bathroom and a large private yard at the back on a 1,537 m² lot. Asking C$258,500 (about €167,281), about €1,020/m².
 
 https://realhunt.co/deal/ca-price-house-167k-sls5
 
+### Bright country house on a 7,250 m² landscaped lot with a greenhouse near Lake Matapédia
+
+€169,610 · Val-Brillant, Quebec · 150 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+
+A warm, bright house at 425 1er Rang in Val-Brillant (Matapédia valley, Quebec), on a 7,253 m² lot planted with about a hundred kinds of perennials, mature and fruit trees, a greenhouse and a large vegetable garden. Three bedrooms, a bathroom, heat pumps, a garage and a large outbuilding, with several renovations done. Lake Matapédia and hunting grounds are nearby. Asking C$267,000 (about €172,782), about €1,152/m².
+
+https://realhunt.co/deal/ca-val-brillant-house-173k-n4ma
+
 ### Furnished four-season house with a veranda and lake access an hour from Montreal in Gore
 
-€177,959 · Gore, Quebec · 139 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
+€174,692 · Gore, Quebec · 139 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
 
 A furnished four-season house at 49 Tamarac Road in Gore (Laurentides, Quebec), on a 1,810 m² lot, about an hour from Montreal. Three bedrooms, a bathroom, a veranda, a workshop in the half-basement, sheds and parking for a motorhome. Recent roof and septic system, and the seller has had part of the front foundation rebuilt in concrete with a French drain. Notarised access to Lake Solar, with its beach a walk away. Asking C$275,000 (about €177,959), about €1,280/m².
 

@@ -1,10 +1,10 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 137 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
+Among the 138 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 24 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 25 December 2026.
 
-Updated 24 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -22,12 +22,12 @@ Updated 24 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Roslev | Denmark | 8 | 90 | 94 | €60,322 | €314 |
 | Djerba | Tunisia | 6 | 90 | 93 | €135,438 | €542 |
 | Puy-de-Dôme | France | 6 | 90 | 91 | €67,840 | €429 |
-| North Jutland | Denmark | 88 | 89 | 98 | €99,900 | €647 |
+| North Jutland | Denmark | 89 | 89 | 98 | €99,900 | €635 |
 | West Jutland | Denmark | 62 | 89 | 96 | €105,200 | €723 |
 | Gauteng | South Africa | 26 | 89 | 92 | €59,049 | €293 |
 | Funen | Denmark | 19 | 89 | 94 | €93,100 | €717 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
-| Newfoundland | Canada | 11 | 88 | 90 | €123,400 | €639 |
+| Newfoundland | Canada | 12 | 88 | 90 | €123,400 | €642 |
 | Vidin | Bulgaria | 9 | 88 | 91 | €45,000 | €253 |
 | La Chorrera | Panama | 5 | 88 | 90 | €80,098 | €353 |
 | Crete | Greece | 51 | 87 | 93 | €110,000 | €994 |
@@ -57,8 +57,9 @@ Updated 24 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | North Dakota | United States | 8 | 86 | 90 | €213,939 | €899 |
 | Achaea | Greece | 6 | 86 | 87 | €180,000 | €1,553 |
 | Jämtland | Sweden | 6 | 86 | 87 | €65,100 | €620 |
-| Los Santos | Panama | 6 | 86 | 90 | €130,792 | €574 |
+| Los Santos | Panama | 6 | 86 | 90 | €124,597 | €574 |
 | Pathum Thani | Thailand | 5 | 86 | 87 | €44,287 | €287 |
+| South Savo | Finland | 5 | 86 | 88 | €49,000 | €414 |
 | New York | United States | 91 | 85 | 91 | €130,792 | €792 |
 | Pennsylvania | United States | 86 | 85 | 94 | €104,634 | €699 |
 | Michigan | United States | 38 | 85 | 93 | €163,397 | €907 |
@@ -153,7 +154,7 @@ Updated 24 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,268 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,281 chosen listings (47% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

@@ -1,8 +1,8 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 24 de diciembre de 2026, RealHunt publica 34 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 34 casas es de 98.094 € (504 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
+A 25 de diciembre de 2026, RealHunt publica 34 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 34 casas es de 98.094 € (504 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
 | Impuesto anual sobre la vivienda | Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente. |
-| Fecha de estas cifras | 24 de diciembre de 2026 |
+| Fecha de estas cifras | 25 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -181,7 +181,7 @@ https://realhunt.co/es/deal/pa-los-santos-house-149k-qte0
 
 ### Casa con vistas a la montaña y habitación de huéspedes en una parcela plana de 612 m² cerca del parque en Sora, Chame
 
-147.608 € · Sora, Chame · 308 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
+140.617 € · Sora, Chame · 308 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
 
 Una casa con 308 m² construidos en una parcela plana de 612 m² aproximadamente a 150 m del parque del pueblo de Sora (Chame, Panamá), en colinas más frescas con vistas a la montaña, a 20 minutos de la Carretera Panamericana y a 30 de Coronado. La casa principal, una habitación de huéspedes, una terraza, un lavadero, un cobertizo para dos autos y una sala de bombas, con un jardín de limoneros y plataneros. Pidiendo US$158.000 (aproximadamente €147.608), aproximadamente €479/m².
 
@@ -203,6 +203,14 @@ Una casa acogedora de aproximadamente 200 m² en Las Tablas (Los Santos, Panamá
 
 https://realhunt.co/es/deal/pa-las-tablas-house-117k-uajg
 
+### Casa de tres recámaras con vistas a la montaña en una comunidad cerrada en Ciudad del Lago, Las Cumbres
+
+119.700 € · Las Cumbres, Panama · 225 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una casa con 225 m² construidos en un lote de 250 m² en el PH Colina del Lago en Ciudad del Lago, Las Cumbres (norte de la Ciudad de Panamá), con portón de seguridad 24 horas, zona de juegos, jardines y vistas a la montaña. Tres recámaras, dos baños, sala y comedor, cocina, lavandería cerrada, patio trasero vallado y espacio de estacionamiento cubierto; las escuelas están cerca. Pidiendo US$130,000 (aproximadamente €121,450), aproximadamente €540/m².
+
+https://realhunt.co/es/deal/pa-las-cumbres-house-121k-zoeu
+
 ### Casa vallada con terraza cubierta cerca de la estación de metro Cerro Viento en San Miguelito
 
 121.450 € · San Miguelito, Panama · 230 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
@@ -210,14 +218,6 @@ https://realhunt.co/es/deal/pa-las-tablas-house-117k-uajg
 Una casa vallada en un lote de 230 m² en Altos de Cerro Viento (San Miguelito, Ciudad de Panamá), una zona tranquila con fácil acceso a las avenidas José Domingo Díaz y Juan Díaz y cerca de la estación de metro Cerro Viento, Los Pueblos y Metromall. Tres recámaras, tres baños, sala, comedor, cocina, almacén, lavandería cubierta, terraza totalmente cubierta, patio jardín y dos espacios de estacionamiento cubiertos. Pidiendo US$130,000 (aproximadamente €121,450), aproximadamente €528/m².
 
 https://realhunt.co/es/deal/pa-san-miguelito-house-121k-6zn4
-
-### Casa de tres recámaras con vistas a la montaña en una comunidad cerrada en Ciudad del Lago, Las Cumbres
-
-121.450 € · Las Cumbres, Panama · 225 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
-
-Una casa con 225 m² construidos en un lote de 250 m² en el PH Colina del Lago en Ciudad del Lago, Las Cumbres (norte de la Ciudad de Panamá), con portón de seguridad 24 horas, zona de juegos, jardines y vistas a la montaña. Tres recámaras, dos baños, sala y comedor, cocina, lavandería cerrada, patio trasero vallado y espacio de estacionamiento cubierto; las escuelas están cerca. Pidiendo US$130,000 (aproximadamente €121,450), aproximadamente €540/m².
-
-https://realhunt.co/es/deal/pa-las-cumbres-house-121k-zoeu
 
 ### Casa de dos dormitorios con terraza en una comunidad cerrada con piscina en La Chorrera, Panamá
 
@@ -269,7 +269,7 @@ https://realhunt.co/es/deal/pa-altos-de-cerro-azul-house-80k-2rh7
 
 ### Casa de tres dormitorios con garaje de dos plazas y terraza trasera en Las Quintas de Pilón, Colón
 
-84.081 € · Puerto Pilón, Colón · 122 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+80.098 € · Puerto Pilón, Colón · 122 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
 
 Una casa de 122 m² en un lote de 300 m² (10 por 30 m) en Las Quintas de Pilón, Puerto Pilón (Colón, Panamá), en buen estado y sin gravámenes. Una sala de estar y comedor, cocina, tres dormitorios, dos baños, garaje de dos plazas, lavandería, terraza trasera y porche delantero, cerca de San Isidro y Costa de Oro con transporte público cercano. Precio solicitado US$90,000 (aproximadamente €84,081), aproximadamente €689/m².
 
@@ -293,7 +293,7 @@ https://realhunt.co/es/deal/pa-arraijan-house-59k-bnqz
 
 ### Casa de tres recámaras con estudio y jardín en una comunidad segura con piscina en La Chorrera
 
-130.325 € · La Chorrera, Panama · 183 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
+127.053 € · La Chorrera, Panama · 183 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
 
 Una casa con 183 m² construidos en un lote de 250 m² en Altos del Campo, La Chorrera (Panamá Oeste), en una comunidad tranquila con piscina, canchas deportivas, áreas de juego y seguridad 24 horas. Tres recámaras, dos baños, sala familiar, cocina, estudio, lavandería, terraza, jardín y dos espacios de estacionamiento tras portón eléctrico; supermercados, restaurantes y escuelas están a minutos. Pidiendo US$139,500 (aproximadamente €130,325), aproximadamente €712/m².
 
@@ -301,7 +301,7 @@ https://realhunt.co/es/deal/pa-la-chorrera-house-130k-7gi5
 
 ### Casa con tres dormitorios y tres cuartos de baño, bar y árboles frutales en Mirador del Bosque, Guararé
 
-130.792 € · Guararé, Los Santos · 190 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
+124.597 € · Guararé, Los Santos · 190 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-20
 
 Una casa de 190 m² en una parcela de 375 m² en Residencial Mirador del Bosque, Guararé (Los Santos, Panamá). Tres dormitorios luminosos, tres cuartos de baño completos, una sala de estar abierta, comedor y cocina, un lavadero cerrado, una terraza trasera para hamacas, un bar interior, un tanque de reserva de agua y estacionamiento para dos autos, con limoneros, papayas, guanábanas y plataneros. El desarrollo tiene áreas sociales y una cancha de deportes. Pidiendo US$140.000 (aproximadamente €130.792), aproximadamente €688/m².
 

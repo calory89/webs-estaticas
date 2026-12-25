@@ -1,8 +1,8 @@
 # Cheap homes in Ecuador: key facts and every home on RealHunt
 
-On 24 December 2026, RealHunt lists 18 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 18 homes is €68,380 (€542 per m², from the 18 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023.
+On 25 December 2026, RealHunt lists 18 homes for sale in Ecuador, each one checked by a person. In Ecuador, the median asking price of those 18 homes is €68,380 (€542 per m², from the 18 homes with a known size); the cheapest costs €41,052 and the most expensive €132,023.
 
-Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 24 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/ecuador · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://realhunt.co/data/countries/ecuador.pdf
 
 ## Key facts
@@ -14,8 +14,8 @@ Also as JSON: https://realhunt.co/data/countries/ecuador.json · PDF: https://re
 | Median price per m² | €542 (18 homes with a known size) |
 | Median size | 140 m² |
 | Cheapest and most expensive | €41,052 · €132,023 |
-| Median RealHunt score (70 to 98) | 85 |
-| Date of these figures | 24 December 2026 |
+| Median RealHunt score (70 to 98) | 84 |
+| Date of these figures | 25 December 2026 |
 
 ## The 18 homes, best score first
 
@@ -69,7 +69,7 @@ https://realhunt.co/deal/ec-guayaquil-move-ready-villa-pool-office-132k
 
 ### Two-storey three-bedroom house with a study and balcony in La Fragata, Guayaquil
 
-€55,120 · Guayaquil, Ecuador · 139 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+€52,653 · Guayaquil, Ecuador · 139 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
 
 A two-storey house of 139 m² on a 78 m² plot on the main avenue of La Fragata in Guayaquil (Ecuador), opposite Esteros. Downstairs an enclosed area that could be a garage, a large living room, a dining room, a kitchen, a full bathroom and a back patio; upstairs three bedrooms, a study, a second bathroom and a balcony. Asking US$59,000 (about €55,120), about €397/m².
 
@@ -85,7 +85,7 @@ https://realhunt.co/deal/ec-guayaquil-flat-56k-hqq6
 
 ### Furnished single-storey house with a barbecue area and a small shop unit in Manta
 
-€88,752 · Manta, Ecuador · 225 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
+€84,548 · Manta, Ecuador · 225 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
 
 A furnished single-storey house of 225 m² in the Elegole neighbourhood of Manta, on the Pacific coast of Ecuador, near León de Judá school, with a 25 m² shop unit at the front. Three bedrooms, three bathrooms, a lounge, a study, a fitted kitchen, a barbecue area, two storerooms and two parking spaces, two air conditioners, two cistern pumps and security cameras; there is room for a 100 m² ground-floor flat. Asking US$95,000 (about €88,752), about €394/m².
 
@@ -93,7 +93,7 @@ https://realhunt.co/deal/ec-manta-house-89k-hijn
 
 ### Three-bedroom house with three parking spaces in a guarded complex with a pool in Quito
 
-€67,732 · Quito, Ecuador · 144 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+€64,523 · Quito, Ecuador · 144 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
 
 A house of 144 m² in Quito with three bedrooms, three bathrooms, three parking spaces and a storeroom, in a complex with a swimming pool, a barbecue area, a sports court, security staff and cameras. Asking US$72,500 (about €67,732), about €470/m².
 

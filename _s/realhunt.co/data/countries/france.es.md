@@ -1,8 +1,8 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 24 de diciembre de 2026, RealHunt publica 412 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 412 casas es de 115.000 € (962 € por m², calculado con las 409 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 25 de diciembre de 2026, RealHunt publica 412 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 412 casas es de 115.000 € (962 € por m², calculado con las 409 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 227.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 24 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto anual sobre bienes inmuebles (taxe foncière) que fijan las administraciones locales, y los propietarios de una segunda vivienda amueblada pagan además el impuesto de habitación (taxe d'habitation), que algunos municipios incrementan con un recargo del 5% al 60%. |
-| Fecha de estas cifras | 24 de diciembre de 2026 |
+| Fecha de estas cifras | 25 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -521,14 +521,6 @@ Una casa de piedra de 135,5 m² en las orillas del Lot en Livinhac-le-Haut (Avey
 
 https://realhunt.co/es/deal/fr-livinhac-le-haut-house-80k-xx35
 
-### Casa de 2 dormitorios en buen estado con chimenea y terreno en Le Vigeant, Vienne
-
-82.000 € · Le Vigeant, Vienne · 83 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
-
-Esta casa en buen estado puede habitarse tal cual. Tiene 2 dormitorios, cocina independiente equipada, salón con chimenea, baño, aseo y un dormitorio en el desván. La propiedad cuenta con terraza orientada al sur, jardín, 2.600 m² de terreno, un manantial y un cobertizo en el terreno contiguo. La calefacción es eléctrica, la casa es tranquila y no tiene vistas a vecinos, y dispone de 2 plazas de aparcamiento. Precio 82.000 €, unos 988 €/m².
-
-https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
-
 ### Casa y apartamento separado con seis dormitorios en total en un pueblo cerca de Saint-Girons
 
 82.000 € · Lescure, Ariège · 241 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -536,6 +528,14 @@ https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82
 Una propiedad de 241 m² en un pequeño pueblo a 10 minutos de Saint-Girons (Ariège), dividida en dos viviendas con sus propias puertas de entrada: una casa con habitaciones generosas en la planta baja y tres dormitorios en la planta superior, y un apartamento con una agradable sala de estar y tres dormitorios en la planta superior. Dos cuartos de baño, una cocina de planta abierta, calefacción de leña, una terraza orientada al este y al sur, un garaje y una plaza de aparcamiento. Necesita cierto refresco. Pidiendo 82.000 €, aproximadamente 340 €/m².
 
 https://realhunt.co/es/deal/fr-lescure-house-82k-kkg2
+
+### Casa de 2 dormitorios en buen estado con chimenea y terreno en Le Vigeant, Vienne
+
+82.000 € · Le Vigeant, Vienne · 83 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
+
+Esta casa en buen estado puede habitarse tal cual. Tiene 2 dormitorios, cocina independiente equipada, salón con chimenea, baño, aseo y un dormitorio en el desván. La propiedad cuenta con terraza orientada al sur, jardín, 2.600 m² de terreno, un manantial y un cobertizo en el terreno contiguo. La calefacción es eléctrica, la casa es tranquila y no tiene vistas a vecinos, y dispone de 2 plazas de aparcamiento. Precio 82.000 €, unos 988 €/m².
+
+https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 
 ### Casa de pueblo de 3 dormitorios con terrazas y vistas a los tejados en Caunes-Minervois, Languedoc
 
