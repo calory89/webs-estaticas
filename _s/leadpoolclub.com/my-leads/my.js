@@ -208,7 +208,8 @@ body.addEventListener('change', async (e) => {
   catch (err) {
     if (prev != null) s.value = prev;
     s.style.outline = '2px solid #b42318';
-    const m = document.createElement('small'); m.className = 'lpx-serr'; m.setAttribute('role', 'alert'); m.style.cssText = 'display:block;color:#b42318;font-size:12.5px;margin-top:4px';
+    const m = document.createElement('small'); m.className = 'lpx-serr'; m.setAttribute('role', 'alert'); m.style.cssText = 'display:block;font-size:12.5px;margin-top:4px';
+    if (!document.getElementById('lpx-serr-css')) { const st = document.createElement('style'); st.id = 'lpx-serr-css'; st.textContent = '.lpx-serr{color:#b42318}html.lpx-d .lpx-serr{color:#ffb4a8}'; document.head.appendChild(st); }
     m.textContent = (/fetch|network|abort|load failed/i.test(err.message || '') ? t('Not saved: no connection. Try again.', 'No guardado: sin conexi\u00f3n. Vuelve a intentarlo.') : t('Not saved. Try again in a minute.', 'No guardado. Vuelve a intentarlo en un minuto.'));
     s.insertAdjacentElement('afterend', m);
   }
