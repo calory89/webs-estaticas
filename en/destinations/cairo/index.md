@@ -152,10 +152,6 @@ For the main plateau, you can manage alone. For Saqqara, Dahshur or deeper conte
 
 4 days are enough to see the essentials of Cairo without rushing. The route in this guide is organised day by day.
 
-### How much is a cheap flight to Cairo?
-
-Today the cheapest deal we have to Cairo is €214 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
-
 ### What to see in Cairo in one day?
 
 If you only have one day, follow day 1 of this itinerary: Giza plateau at opening time, then the Grand Egyptian Museum in the afternoon.

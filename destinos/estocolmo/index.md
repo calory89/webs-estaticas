@@ -120,10 +120,6 @@ Es una de las capitales más tranquilas de Europa. Aun así, cuida el móvil y l
 
 Con 3 días ves lo esencial de Estocolmo sin prisas. La ruta de esta guía está organizada día a día.
 
-### ¿Cuánto cuesta un vuelo barato a Estocolmo?
-
-Hoy el chollo más barato que tenemos a Estocolmo cuesta 65 € ida y vuelta desde Palma de Mallorca. Los precios cambian cada hora: compruébalo en la página del chollo.
-
 ### ¿Qué ver en Estocolmo en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Gamla Stan por la mañana, almuerzo en la zona, tarde en Stadshuset y paseo por Södermalm hasta Monteliusvägen al atardecer.

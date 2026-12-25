@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 110 €
 - **Ahorro:** 59 %
-- **Comprobado:** 2026-12-24
+- **Comprobado:** 2026-12-25
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Valencia a Bruselas?
 
-45 € ida y vuelta con Ryanair, saliendo el 19 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 24 dic 2026.
+45 € ida y vuelta con Ryanair, saliendo el 19 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 25 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

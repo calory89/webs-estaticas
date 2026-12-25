@@ -137,10 +137,6 @@ It is cheaper than much of Western Europe, especially for food and local transpo
 
 5 days are enough to see the essentials of Malta without rushing. The route in this guide is organised day by day.
 
-### How much is a cheap flight to Malta?
-
-Today the cheapest deal we have to Malta is €37 return from Madrid. Fares change by the hour: check the live price on the deal page.
-
 ### Is Malta worth visiting?
 
 For the traveller who wrote this guide, yes: Malta packs seven thousand years of history into an island you can drive across in about 45 minutes. 5 days are enough for the essentials. Budget: Budget: about €60 to €80, with a hostel, bus travel and cheap local food.

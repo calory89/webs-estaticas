@@ -123,7 +123,7 @@ Con 3 días ves lo esencial de Edimburgo sin prisas. La ruta de esta guía está
 
 ### ¿Cuánto cuesta un vuelo barato a Edimburgo?
 
-Hoy el chollo más barato que tenemos a Edimburgo cuesta 41 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Edimburgo cuesta 47 € ida y vuelta desde Gran Canaria. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Qué ver en Edimburgo en 1 día?
 

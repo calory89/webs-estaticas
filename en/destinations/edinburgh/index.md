@@ -151,7 +151,7 @@ St Andrews is the favourite for a coast and old-town feel. Stirling is a good pi
 
 ### How much is a cheap flight to Edinburgh?
 
-Today the cheapest deal we have to Edinburgh is €41 return from Barcelona. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Edinburgh is €47 return from Gran Canaria. Fares change by the hour: check the live price on the deal page.
 
 ### Is Edinburgh worth visiting?
 

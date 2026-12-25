@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €70
 - **Saving:** 47 %
-- **Checked:** 2026-12-23
+- **Checked:** 2026-12-24
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Bologna?
 
-€37 return with Ryanair, leaving 18 Feb 2027 and coming back 25 Feb 2027. Price last checked on 23 Dec 2026.
+€37 return with Ryanair, leaving 18 Feb 2027 and coming back 25 Feb 2027. Price last checked on 24 Dec 2026.
 
 ### How much do I save?
 

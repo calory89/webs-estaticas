@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €160
 - **Saving:** 69 %
-- **Checked:** 2026-12-24
+- **Checked:** 2026-12-25
 
 ## FAQ
 
 ### How much is the flight from Zaragoza to Marrakesh?
 
-€49 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 24 Dec 2026.
+€49 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 25 Dec 2026.
 
 ### How much do I save?
 

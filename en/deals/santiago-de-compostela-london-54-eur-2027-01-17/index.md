@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €110
 - **Saving:** 51 %
-- **Checked:** 2026-12-24
+- **Checked:** 2026-12-25
 
 ## FAQ
 
 ### How much is the flight from Santiago de Compostela to London?
 
-€54 return with Ryanair, leaving 17 Jan 2027 and coming back 22 Jan 2027. Price last checked on 24 Dec 2026.
+€54 return with Ryanair, leaving 17 Jan 2027 and coming back 22 Jan 2027. Price last checked on 25 Dec 2026.
 
 ### How much do I save?
 

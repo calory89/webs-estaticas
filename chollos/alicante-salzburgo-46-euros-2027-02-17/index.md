@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 120 €
 - **Ahorro:** 62 %
-- **Comprobado:** 2026-12-23
+- **Comprobado:** 2026-12-24
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Alicante a Salzburgo?
 
-46 € ida y vuelta con Ryanair, saliendo el 17 feb 2027 y volviendo el 24 feb 2027. Precio comprobado por última vez el 23 dic 2026.
+46 € ida y vuelta con Ryanair, saliendo el 17 feb 2027 y volviendo el 24 feb 2027. Precio comprobado por última vez el 24 dic 2026.
 
 ### ¿Cuánto se ahorra?
 
