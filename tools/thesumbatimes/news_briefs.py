@@ -3,6 +3,223 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'travel',
+ 'slug': 'waingapu-port-forkopimda-inspection-ferry-christmas-new-year-2026',
+ 'slugs': {'es': 'puerto-waingapu-inspeccion-forkopimda-ferri-navidad-ano-nuevo-2026',
+           'id': 'forkopimda-sumba-timur-sidak-pelabuhan-waingapu-kapal-nataru-2026'},
+ 'date': '2026-12-26',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'img_key': 'waingapu-port-drug-checks-ferry-passengers',
+ 'image': {'ai': False,
+           'credit': 'Herry Wibowo81',
+           'license': 'CC BY-SA 3.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/3.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Waingapu_Port.jpg',
+           'w': 1280,
+           'h': 960,
+           'caption': {'en': 'File photo: Waingapu port, East Sumba. It does not show the inspection or the '
+                             'ship. Photo: Herry Wibowo81, CC BY-SA 3.0.',
+                       'es': 'Foto de archivo: el puerto de Waingapu, en Sumba Oriental. No muestra la '
+                             'inspección ni el barco. Foto: Herry Wibowo81, CC BY-SA 3.0.',
+                       'id': 'Foto arsip: Pelabuhan Waingapu, Sumba Timur. Foto ini tidak menunjukkan '
+                             'peninjauan maupun kapalnya. Foto: Herry Wibowo81, CC BY-SA 3.0.'}},
+ 'keywords': {'en': ['Waingapu port',
+                     'Sumba ferry Christmas 2026',
+                     'KM Dharma Kartika V',
+                     'KSOP Waingapu',
+                     'Lembar Waingapu Kupang ferry'],
+              'es': ['puerto de Waingapu',
+                     'ferri Sumba Navidad 2026',
+                     'KM Dharma Kartika V',
+                     'KSOP Waingapu',
+                     'ferri Lembar Waingapu Kupang'],
+              'id': ['Pelabuhan Waingapu',
+                     'angkutan Nataru 2026 Sumba',
+                     'KM Dharma Kartika V',
+                     'KSOP Waingapu',
+                     'kapal Lembar Waingapu Kupang']},
+ 'en': {'title': 'Officials inspect Waingapu port and a ferry before Christmas',
+        'dek': 'East Sumba leaders and the harbour authority checked the Nataru post and KM Dharma Kartika '
+               'V, Waingapu.Com reports.',
+        'answer': 'East Sumba officials and the harbour authority (KSOP Class IV Waingapu) inspected '
+                  'Waingapu port and the ferry KM Dharma Kartika V on Tuesday 22 December 2026, ahead of the '
+                  'Christmas and New Year rush, Waingapu.Com reported on 23 December. The ship serves the '
+                  'Lembar, Waingapu and Kupang route.',
+        'keys': ['Forkopimda East Sumba and KSOP Class IV Waingapu inspected the Nataru transport post and '
+                 'KM Dharma Kartika V (PT DLU) on Tuesday 22 December 2026, according to Waingapu.Com.',
+                 'The ship check covered technical condition, safety equipment, passenger facilities, '
+                 'vehicle and cargo arrangement and boarding readiness.',
+                 'The report says services for that ship ran smoothly and under control on the day.',
+                 'KSOP head Fadly Afand Djafar said it is stepping up checks on seaworthiness, crew '
+                 'readiness and safety equipment.',
+                 'No extra sailings, fares or timetable changes were reported.'],
+        'visitors': 'If you cross by sea in late December or early January, book early, confirm the '
+                    'departure time with the operator the day before and keep a spare day if you have a '
+                    'flight to catch. Expect a busier port.',
+        'faq': [['Which ship was inspected at Waingapu port?',
+                 'KM Dharma Kartika V, operated by PT Dharma Lautan Utama (DLU) on the Lembar, Waingapu and '
+                 'Kupang route, according to Waingapu.Com on 23 December 2026.'],
+                ['Did the inspection announce extra ferry sailings?',
+                 'No. The report describes safety and readiness checks only. Confirm departure times with '
+                 'the operator or the port the day before you travel.']],
+        'body': '<p>East Sumba officials inspected Waingapu port on Tuesday 22 December 2026 to check that '
+                'sea transport is ready for the Christmas and New Year rush, Waingapu.Com reported on 23 '
+                'December. The East Sumba regional leadership forum (Forkopimda) visited with the harbour '
+                'authority, KSOP Class IV Waingapu. In Indonesia this holiday period is known as Nataru, '
+                'short for Natal and Tahun Baru. Times are WITA (UTC+8).</p><h2>What the inspection '
+                'covered</h2><p>The group started at the Nataru transport post, where it checked staffing, '
+                'coordination between agencies and the facilities that support services and supervision in '
+                'the port area. It then boarded KM Dharma Kartika V, a ship of PT Dharma Lautan Utama (DLU) '
+                "on the Lembar, Waingapu and Kupang route. The check covered the ship's technical condition, "
+                'safety equipment, passenger facilities, the arrangement of vehicles and cargo, and how '
+                'ready the boarding and disembarking process was. The report says passenger and vehicle '
+                'services for that ship ran smoothly and under control on the day.</p><h2>Who said '
+                'what</h2><p>The group included East Sumba police chief AKBP Nanang Wahyudi, district '
+                'prosecutor Ariyanto Novindra, the military district commander Lt Col Adwi Prasetya, the '
+                'KSOP head Fadly Afand Djafar, the BMKG weather station head Carles Alexander Tari and the '
+                'Pelindo port manager Imam Haromain. The police chief said holiday security needs all '
+                'agencies working together, with joint supervision of order in the port area. Djafar said '
+                'shipping safety is the first priority and that KSOP is stepping up checks on ship '
+                'seaworthiness, crew readiness and safety equipment before ships leave. He added that '
+                'coordination with operators, BMKG and Pelindo is being strengthened to prepare for '
+                'disruption, including changes in weather at sea. Our <a '
+                'href="/en/news/waingapu-ksop-christmas-new-year-sea-safety-campaign-2026/">earlier report '
+                'on the KSOP safety campaign</a> gives the wider picture.</p><h2>What it means for '
+                'travellers, residents and investors</h2><p>The report describes an inspection of one ship '
+                'and the port post. It does not announce extra sailings, fares, a passenger forecast or a '
+                'timetable change, and we do not infer any. For visitors, the practical steps are to book '
+                'early, confirm the departure time with the operator the day before and keep a spare day if '
+                'you have a flight to catch. Residents shipping vehicles or goods should expect a busier '
+                'port in late December and early January. For investors, the item shows the authorities '
+                'treating the sea link to Lembar and Kupang as a safety priority, which matters for anyone '
+                'who relies on ferries to move equipment or stock.</p>'},
+ 'es': {'title': 'Autoridades inspeccionan el puerto de Waingapu y un ferri en Navidad',
+        'dek': 'Dirigentes de Sumba Oriental y la autoridad portuaria revisaron el puesto de Nataru y el KM '
+               'Dharma Kartika V, según Waingapu.Com.',
+        'answer': 'Autoridades de Sumba Oriental y la autoridad portuaria (KSOP Clase IV Waingapu) '
+                  'inspeccionaron el puerto de Waingapu y el ferri KM Dharma Kartika V el martes 22 de '
+                  'diciembre de 2026, antes de la avalancha de Navidad y Año Nuevo, informó Waingapu.Com el '
+                  '23 de diciembre. El barco cubre la ruta Lembar, Waingapu y Kupang.',
+        'keys': ['El Forkopimda de Sumba Oriental y la KSOP Clase IV Waingapu inspeccionaron el puesto de '
+                 'transporte de Nataru y el KM Dharma Kartika V (PT DLU) el martes 22 de diciembre de 2026, '
+                 'según Waingapu.Com.',
+                 'La revisión del barco cubrió el estado técnico, el equipo de seguridad, las instalaciones '
+                 'para pasajeros, la colocación de vehículos y carga y la preparación del embarque.',
+                 'La información dice que el servicio de ese barco funcionó sin problemas y bajo control ese '
+                 'día.',
+                 'El jefe de la KSOP, Fadly Afand Djafar, dijo que refuerza los controles de navegabilidad, '
+                 'tripulación y equipo de seguridad.',
+                 'No se informó de salidas extra, tarifas ni cambios de horario.'],
+        'visitors': 'Si vas a cruzar por mar a finales de diciembre o principios de enero, reserva con '
+                    'tiempo, confirma la hora de salida con el operador el día antes y deja un día de margen '
+                    'si tienes un vuelo. Espera un puerto más concurrido.',
+        'faq': [['¿Qué barco se inspeccionó en el puerto de Waingapu?',
+                 'El KM Dharma Kartika V, de PT Dharma Lautan Utama (DLU), en la ruta Lembar, Waingapu y '
+                 'Kupang, según Waingapu.Com el 23 de diciembre de 2026.'],
+                ['¿Anunció la inspección salidas extra de ferri?',
+                 'No. La información describe solo controles de seguridad y preparación. Confirma los '
+                 'horarios con el operador o el puerto el día antes de viajar.']],
+        'body': '<p>Las autoridades de Sumba Oriental inspeccionaron el puerto de Waingapu el martes 22 de '
+                'diciembre de 2026 para comprobar que el transporte marítimo está listo para la avalancha de '
+                'Navidad y Año Nuevo, informó Waingapu.Com el 23 de diciembre. El foro de dirigentes '
+                'regionales de Sumba Oriental (Forkopimda) fue junto con la autoridad portuaria, KSOP Clase '
+                'IV Waingapu. En Indonesia este periodo de fiestas se conoce como Nataru, abreviatura de '
+                'Natal y Tahun Baru. Las horas son WITA (UTC+8).</p><h2>Qué se revisó en la '
+                'inspección</h2><p>El grupo empezó en el puesto de transporte de Nataru, donde comprobó el '
+                'personal, la coordinación entre organismos y las instalaciones que apoyan los servicios y '
+                'la vigilancia en la zona del puerto. Después subió al KM Dharma Kartika V, un barco de PT '
+                'Dharma Lautan Utama (DLU) que cubre la ruta Lembar, Waingapu y Kupang. Se revisaron el '
+                'estado técnico del barco, el equipo de seguridad, las instalaciones para pasajeros, la '
+                'colocación de vehículos y carga, y la preparación del embarque y el desembarque. Según la '
+                'información, el servicio de pasajeros y vehículos de ese barco funcionó sin problemas y '
+                'bajo control ese día.</p><h2>Quién dijo qué</h2><p>Participaron el jefe de policía de Sumba '
+                'Oriental, AKBP Nanang Wahyudi, el fiscal del distrito, Ariyanto Novindra, el jefe militar '
+                'del distrito, teniente coronel Adwi Prasetya, el jefe de la KSOP, Fadly Afand Djafar, el '
+                'jefe de la estación meteorológica de BMKG, Carles Alexander Tari, y el director del puerto '
+                'de Pelindo, Imam Haromain. El jefe de policía dijo que la seguridad en las fiestas exige la '
+                'cooperación de todos los organismos, con una vigilancia conjunta del orden en el puerto. '
+                'Djafar dijo que la seguridad de la navegación es la primera prioridad y que la KSOP '
+                'refuerza los controles de navegabilidad, preparación de la tripulación y equipo de '
+                'seguridad antes de que zarpen los barcos. Añadió que se refuerza la coordinación con los '
+                'operadores, BMKG y Pelindo para prever incidencias, incluidos cambios del tiempo en el mar. '
+                'Nuestro <a '
+                'href="/es/news/ksop-waingapu-campana-seguridad-maritima-navidad-ano-nuevo-2026/">informe '
+                'anterior sobre la campaña de seguridad de la KSOP</a> da más contexto.</p><h2>Qué significa '
+                'para viajeros, residentes e inversores</h2><p>La información describe la inspección de un '
+                'barco y del puesto del puerto. No anuncia salidas extra, tarifas, una previsión de '
+                'pasajeros ni cambios de horario, y no los damos por supuestos. Para los visitantes, lo '
+                'práctico es reservar con tiempo, confirmar la hora de salida con el operador el día antes y '
+                'dejar un día de margen si hay que tomar un vuelo. Los residentes que envíen vehículos o '
+                'mercancías deben esperar más actividad en el puerto a finales de diciembre y principios de '
+                'enero. Para los inversores, el caso muestra que las autoridades tratan el enlace marítimo '
+                'con Lembar y Kupang como una prioridad de seguridad, algo que importa a quien dependa de '
+                'los ferris para mover equipos o existencias.</p>'},
+ 'id': {'title': 'Pejabat tinjau Pelabuhan Waingapu dan kapal jelang Natal',
+        'dek': 'Forkopimda Sumba Timur dan KSOP memeriksa posko Nataru dan KM Dharma Kartika V, lapor '
+               'Waingapu.Com.',
+        'answer': 'Forkopimda Sumba Timur bersama KSOP Kelas IV Waingapu meninjau Pelabuhan Waingapu dan KM '
+                  'Dharma Kartika V pada Selasa 22 Desember 2026, menjelang arus Natal dan Tahun Baru, lapor '
+                  'Waingapu.Com pada 23 Desember. Kapal itu melayani rute Lembar, Waingapu, dan Kupang.',
+        'keys': ['Forkopimda Sumba Timur dan KSOP Kelas IV Waingapu memeriksa Posko Angkutan Nataru dan KM '
+                 'Dharma Kartika V (PT DLU) pada Selasa 22 Desember 2026, menurut Waingapu.Com.',
+                 'Pemeriksaan kapal meliputi kondisi teknis, peralatan keselamatan, fasilitas penumpang, '
+                 'pengaturan kendaraan dan muatan, serta kesiapan naik turun penumpang.',
+                 'Laporan menyebut pelayanan kapal itu berjalan lancar dan terkendali pada hari tersebut.',
+                 'Kepala KSOP Fadly Afand Djafar menyebut pengawasan kelaiklautan, kesiapan awak, dan '
+                 'peralatan keselamatan ditingkatkan.',
+                 'Tidak ada pelayaran tambahan, tarif, atau perubahan jadwal yang dilaporkan.'],
+        'visitors': 'Jika Anda menyeberang lewat laut pada akhir Desember atau awal Januari, pesan tiket '
+                    'lebih awal, pastikan jam keberangkatan ke operator sehari sebelumnya, dan sisakan satu '
+                    'hari cadangan bila mengejar penerbangan. Bersiaplah menghadapi pelabuhan yang lebih '
+                    'ramai.',
+        'faq': [['Kapal apa yang diperiksa di Pelabuhan Waingapu?',
+                 'KM Dharma Kartika V milik PT Dharma Lautan Utama (DLU) di rute Lembar, Waingapu, dan '
+                 'Kupang, menurut Waingapu.Com pada 23 Desember 2026.'],
+                ['Apakah peninjauan ini mengumumkan pelayaran tambahan?',
+                 'Tidak. Laporan hanya menggambarkan pemeriksaan keselamatan dan kesiapan. Pastikan jadwal '
+                 'ke operator atau pelabuhan sehari sebelum berangkat.']],
+        'body': '<p>Jajaran Forkopimda Sumba Timur meninjau Pelabuhan Waingapu pada Selasa 22 Desember 2026 '
+                'untuk memastikan angkutan laut siap menghadapi arus Natal dan Tahun Baru, lapor '
+                'Waingapu.Com pada 23 Desember. Peninjauan dilakukan bersama Kantor Kesyahbandaran dan '
+                'Otoritas Pelabuhan (KSOP) Kelas IV Waingapu. Periode libur ini di Indonesia disebut Nataru, '
+                'singkatan dari Natal dan Tahun Baru. Waktu dalam WITA (UTC+8).</p><h2>Apa saja yang '
+                'diperiksa</h2><p>Rombongan memulai dari Posko Angkutan Nataru, memeriksa kesiapan personel, '
+                'koordinasi lintas instansi, dan fasilitas pendukung pelayanan serta pengawasan di kawasan '
+                'pelabuhan. Setelah itu mereka memeriksa langsung KM Dharma Kartika V milik PT Dharma Lautan '
+                'Utama (DLU) yang melayani rute Lembar, Waingapu, dan Kupang. Pemeriksaan meliputi kondisi '
+                'teknis kapal, kelengkapan peralatan keselamatan, fasilitas penumpang, pengaturan kendaraan '
+                'dan muatan, serta kesiapan proses naik dan turun penumpang. Menurut laporan itu, pelayanan '
+                'penumpang dan kendaraan kapal tersebut pada hari itu berjalan lancar, aman, dan '
+                'terkendali.</p><h2>Siapa menyampaikan apa</h2><p>Hadir antara lain Kapolres Sumba Timur '
+                'AKBP Nanang Wahyudi, Kepala Kejaksaan Negeri Ariyanto Novindra, Dandim 1601 Letkol Arm Adwi '
+                'Prasetya, Kepala KSOP Fadly Afand Djafar, Kepala Stasiun Meteorologi BMKG Carles Alexander '
+                'Tari, dan General Manager Pelindo Cabang Waingapu Imam Haromain. Kapolres mengatakan '
+                'pengamanan Nataru membutuhkan kerja sama semua unsur, dengan pengawasan terpadu untuk '
+                'menjaga ketertiban di kawasan pelabuhan. Fadly Afand Djafar menegaskan keselamatan '
+                'pelayaran menjadi prioritas utama dan KSOP meningkatkan pengawasan kelaiklautan kapal, '
+                'kesiapan awak, serta peralatan keselamatan sebelum kapal berangkat. Koordinasi dengan '
+                'operator kapal, BMKG, dan Pelindo juga diperkuat untuk mengantisipasi gangguan, termasuk '
+                'perubahan cuaca di perairan. <a '
+                'href="/id/news/ksop-waingapu-kampanye-keselamatan-pelayaran-nataru-2026/">Laporan kami '
+                'sebelumnya tentang kampanye keselamatan KSOP</a> memberi gambaran lebih luas.</p><h2>Apa '
+                'artinya bagi wisatawan, warga, dan investor</h2><p>Laporan ini menggambarkan peninjauan '
+                'satu kapal dan posko pelabuhan. Laporan tidak mengumumkan pelayaran tambahan, tarif, '
+                'prakiraan penumpang, atau perubahan jadwal, dan kami tidak menyimpulkannya. Bagi wisatawan, '
+                'langkah praktisnya: pesan tiket lebih awal, pastikan jam keberangkatan ke operator sehari '
+                'sebelumnya, dan sisakan satu hari cadangan bila Anda mengejar penerbangan. Warga yang '
+                'mengirim kendaraan atau barang sebaiknya bersiap menghadapi pelabuhan yang lebih ramai pada '
+                'akhir Desember dan awal Januari. Bagi investor, berita ini menunjukkan otoritas '
+                'memperlakukan jalur laut ke Lembar dan Kupang sebagai prioritas keselamatan, hal yang '
+                'penting bagi pihak yang mengandalkan kapal untuk memindahkan peralatan atau stok.</p>'},
+ 'sources': [['Waingapu.Com: Forkopimda Sumba Timur Sidak Pelabuhan Waingapu, Keselamatan Penumpang Jadi '
+              'Prioritas Nataru 2026 (23 Dec 2026)',
+              'https://www.waingapu.com/forkopimda-sumba-timur-sidak-pelabuhan-waingapu-keselamatan-penumpang-jadi-prioritas-nataru-2026/'],
+             ['Waingapu.Com: Jelang Nataru 2026/2027, KSOP Waingapu Gandeng TNI AL dan Polri Perketat '
+              'Keselamatan Pelayaran (6 Dec 2026)',
+              'https://www.waingapu.com/jelang-nataru-2026-2027-ksop-waingapu-gandeng-tni-al-dan-polri-perketat-keselamatan-pelayaran/']]},
 {'section': 'business',
  'slug': 'kambata-bundung-arabica-coffee-east-sumba-farmers-2026',
  'slugs': {'es': 'cafe-arabica-kambata-bundung-sumba-oriental-agricultores-2026',
@@ -11,7 +228,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'KAMBATA BUNDUNG',
  'kind': 'brief',
- 'top': True,
+ 
  'keywords': {'en': ['East Sumba coffee',
                      'Kambata Bundung coffee',
                      'Sumba arabica',
