@@ -1,7 +1,7 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
 tramo,menos de 30 km,0,30,1167,124597,849,1144,85,,
 tramo,de 30 a 60 km,30,60,1223,99950,756,1199,85,,
-tramo,de 60 a 100 km,60,100,748,100000,756,736,84,,
+tramo,de 60 a 100 km,60,100,748,100000,753,736,84,,
 tramo,100 km o más,100,,135,85423,680,132,83,,
 pais,Bolivia,,,20,,,,,7,95
 pais,Ecuador,,,18,,,,,8,94

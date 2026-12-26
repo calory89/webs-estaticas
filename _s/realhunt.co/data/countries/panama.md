@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 26 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €98,094 (€504 per m², from the 31 homes with a known size); the cheapest costs €59,464 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 26 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €95,603 (€504 per m², from the 31 homes with a known size); the cheapest costs €56,647 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 26 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -10,10 +10,10 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 | Fact | Value |
 | --- | --- |
 | Homes on RealHunt | 34 |
-| Median asking price | €98,094 |
+| Median asking price | €95,603 |
 | Median price per m² | €504 (31 homes with a known size) |
 | Median size | 210 m² |
-| Cheapest and most expensive | €59,464 · €155,322 |
+| Cheapest and most expensive | €56,647 · €155,322 |
 | Median RealHunt score (70 to 98) | 85 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
@@ -123,14 +123,6 @@ A house of 280 m² built on a 1,000 m² lot in Barrio Colón, La Chorrera (Panam
 
 https://realhunt.co/deal/pa-la-chorrera-house-102k-rs05
 
-### Move-in ready tropical house with teak finishes on a 1,052 m² lot in Mata Palo, San Carlos
-
-€98,094 · San Carlos, Panama Oeste · 250 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
-
-A move-in ready tropical house with 250 m² built on a 1,052 m² lot in Mata Palo, San Carlos (Panamá Oeste), a few minutes from El Nance and a short drive from the Pacific beaches. The main bedroom with its own bathroom is on the ground floor and two more bedrooms are upstairs; teak wood finishes, air conditioning and an equipped kitchen, with a large garden. Asking US$105,000 (about €98,094), about €392/m².
-
-https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj
-
 ### Single-storey 3-bedroom house with a gazebo in La Chorrera
 
 €80,098 · Alto de Limón, La Chorrera · 240 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-14
@@ -138,6 +130,14 @@ https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj
 A fully fenced single-storey house with three bedrooms, two bathrooms, living and dining room, kitchen, terrace and gazebo in Alto de Limón, La Chorrera, near Costa Verde and its shops. Photos show a garden with palm trees and a wide covered porch. Asking €80,098, about €334/m².
 
 https://realhunt.co/deal/pa-alto-de-limon-house-80k-nq2m
+
+### Move-in ready tropical house with teak finishes on a 1,052 m² lot in Mata Palo, San Carlos
+
+€95,603 · San Carlos, Panama Oeste · 250 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A move-in ready tropical house with 250 m² built on a 1,052 m² lot in Mata Palo, San Carlos (Panamá Oeste), a few minutes from El Nance and a short drive from the Pacific beaches. The main bedroom with its own bathroom is on the ground floor and two more bedrooms are upstairs; teak wood finishes, air conditioning and an equipped kitchen, with a large garden. Asking US$105,000 (about €98,094), about €392/m².
+
+https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj
 
 ### Furnished two-storey beach villa with a sea-view balcony 100 m from El Rompío beach
 
@@ -155,6 +155,14 @@ A spacious house of 250 m² on a fully fenced, tree-lined 736 m² lot in Gorgona
 
 https://realhunt.co/deal/pa-gorgona-house-124k-shj0
 
+### Two-storey duplex villa with ocean views a few metres from El Rompío beach
+
+€141,507 · El Rompío, Los Santos · 259 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-20
+
+A two-storey duplex villa of 259 m² in a gated complex with a pool, a few metres from the beach of El Rompío (Los Santos, Panama) with its fishermen and local restaurants. Ground floor: a hall, a large living and dining room opening to the garden, a fitted kitchen, a WC, a big covered terrace with a dining area and views, a laundry, a small patio with a barbecue and a staff room with its own bathroom; three bedrooms upstairs and a balcony. Asking US$159,000 (about €148,543), about €574/m².
+
+https://realhunt.co/deal/pa-los-santos-house-149k-qte0
+
 ### 3-bedroom house in Villa Marina, Playa Dorada
 
 €80,098 · Playa Dorada, Arraiján · 168 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
@@ -170,14 +178,6 @@ https://realhunt.co/deal/pa-playa-dorada-house-80k-q33g
 A fully fenced corner house on a 239 m² lot in Praderas de San Lorenzo, a residential complex in the growing Panamá Norte area with parks, play areas and sports courts, near private schools, clinics and supermarkets. Two bedrooms, a bathroom, a living and dining room, a kitchen, an enclosed laundry, a large covered terrace and a covered parking space, plus an annex with two small flats, each with a bedroom, a living room, a kitchen and a bathroom. Asking US$100,000 (about €93,423), about €391/m².
 
 https://realhunt.co/deal/pa-panama-norte-house-93k-li9r
-
-### Two-storey duplex villa with ocean views a few metres from El Rompío beach
-
-€148,543 · El Rompío, Los Santos · 259 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-20
-
-A two-storey duplex villa of 259 m² in a gated complex with a pool, a few metres from the beach of El Rompío (Los Santos, Panama) with its fishermen and local restaurants. Ground floor: a hall, a large living and dining room opening to the garden, a fitted kitchen, a WC, a big covered terrace with a dining area and views, a laundry, a small patio with a barbecue and a staff room with its own bathroom; three bedrooms upstairs and a balcony. Asking US$159,000 (about €148,543), about €574/m².
-
-https://realhunt.co/deal/pa-los-santos-house-149k-qte0
 
 ### Mountain-view house with a guest room on a 612 m² flat lot near the park in Sora, Chame
 
@@ -277,7 +277,7 @@ https://realhunt.co/deal/pa-puerto-pilon-house-84k-aexh
 
 ### Furnished two-bedroom beach house with air conditioning on the beach of Las Guías, Coclé
 
-€116,779 · Las Guías, Antón, Coclé · 150 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
+€112,002 · Las Guías, Antón, Coclé · 150 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
 
 A furnished detached beach house of 150 m² on a 250 m² plot at Las Guías (Antón, Coclé, Panama), ready to move into. Two bedrooms and two bathrooms (the main one en suite with built-in wardrobes), air conditioning, a fitted kitchen, a laundry and extra closets; pets are welcome. Asking US$125,000 (about €116,779), about €779/m².
 
@@ -285,7 +285,7 @@ https://realhunt.co/deal/pa-las-guias-house-117k-v7ai
 
 ### Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján
 
-€59,464 · Nuevo Arraiján, Panama · 92 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
+€56,647 · Nuevo Arraiján, Panama · 92 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
 
 A house of 92 m² on a 171 m² lot in Nuevo Arraiján (Panamá Oeste), in a popular residential area near public transport, main roads, supermarkets, schools and health centres. Three bedrooms, two bathrooms, a living room, a dining room, a kitchen and a laundry. Asking US$63,650 (about €59,464), about €646/m².
 

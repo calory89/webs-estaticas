@@ -55,14 +55,6 @@ Una espaciosa casa de 150 m² en una parcela de 302 m² en Lagos del Norte, Rive
 
 https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l
 
-### Casa con estufa de leña, zona de barbacoa y garaje en el centro de Rivera
-
-71.403 € · Rivera, Uruguay · 231 m² · 1 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Una casa de aproximadamente 231 m² en una parcela de 309 m² en la calle Gral. Fructuoso Rivera en Rivera, con una sala de estar con estufa de leña, un dormitorio, un cuarto de baño, una cocina-comedor, una zona de barbacoa con parrilla, un patio y un garaje. Las fotos muestran una larga sala de estar luminosa, suelos de madera y un patio cubierto. Precio solicitado €71.403, aproximadamente €309/m².
-
-https://realhunt.co/es/deal/uy-rivera-house-71k-6bcp
-
 ### Tres viviendas en una parcela de 1.050 m² en Pando
 
 62.902 € · Pando, Canelones · 196 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -78,6 +70,14 @@ https://realhunt.co/es/deal/uy-pando-house-63k-1623
 Una propiedad de esquina en dos parcelas con 1.225 m² de terreno a solo una manzana de la playa de Pajas Blancas, con 250 m² construidos: una casa grande con 5 habitaciones, 3 salones, 3 baños y una cocina grande con una estufa de hierro. Las fotos aéreas muestran la costa y el entorno verde. Se pide US$ 77.400 (aproximadamente €71.660), aproximadamente €287/m².
 
 https://realhunt.co/es/deal/uy-pajas-blancas-house-72k-6481
+
+### Casa con estufa de leña, zona de barbacoa y garaje en el centro de Rivera
+
+74.987 € · Rivera, Uruguay · 231 m² · 1 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa de aproximadamente 231 m² en una parcela de 309 m² en la calle Gral. Fructuoso Rivera en Rivera, con una sala de estar con estufa de leña, un dormitorio, un cuarto de baño, una cocina-comedor, una zona de barbacoa con parrilla, un patio y un garaje. Las fotos muestran una larga sala de estar luminosa, suelos de madera y un patio cubierto. Precio solicitado €71.403, aproximadamente €309/m².
+
+https://realhunt.co/es/deal/uy-rivera-house-71k-6bcp
 
 ### Casa grande con estufa de leña en 867 m² en Rosario
 

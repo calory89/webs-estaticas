@@ -296,14 +296,6 @@ Esta tradicional casa de dos plantas está a unos 3 km del mar, en Tourloti, en 
 
 https://realhunt.co/es/deal/gr-tourloti-traditional-storey-house-sea-views-87k
 
-### Casa reformada de 2 dormitorios de dos plantas con jardín y entradas independientes en Akoumia, Creta
-
-105.000 € · Akoumia, Crete · 117 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-11-28
-
-Esta casa de dos plantas reformada en el pueblo de Akoumia tiene dos entradas independientes, con acceso propio para cada planta. La planta baja tiene un dormitorio, un baño y una cocina, mientras que la primera planta tiene dos dormitorios, una cocina y un baño. Un jardín privado y un balcón añaden espacio exterior para comer y relajarse. El pueblo está a 39 km de Rethymno. Se encuentra cerca de la plaza central del pueblo. Precio 105.000 €, unos 897 €/m².
-
-https://realhunt.co/es/deal/gr-akoumia-renovated-two-level-house-garden-105k
-
 ### Casa de dos plantas con dos apartamentos, una azotea de terraza con pérgola y vistas al mar en Stavrochori
 
 105.000 € · Stavrochori, Makry Gialos, Crete · 160 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-12-20
@@ -311,6 +303,14 @@ https://realhunt.co/es/deal/gr-akoumia-renovated-two-level-house-garden-105k
 Una casa de dos plantas en Stavrochori (Makry Gialos, sureste de Creta), cada planta un apartamento de unos 80 m², con una sala de estar, una cocina, dos dormitorios y dos cuartos de baño en total. Un patio, un balcón, calefacción solar de agua, aire acondicionado, una zona de aparcamiento y una azotea con pérgola accesible por una escalera exterior, con vistas al mar y las montañas. Pidiendo 105.000 €, unos 656 €/m².
 
 https://realhunt.co/es/deal/gr-stavrochori-house-105k-esa9
+
+### Casa reformada de 2 dormitorios de dos plantas con jardín y entradas independientes en Akoumia, Creta
+
+105.000 € · Akoumia, Crete · 117 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-11-28
+
+Esta casa de dos plantas reformada en el pueblo de Akoumia tiene dos entradas independientes, con acceso propio para cada planta. La planta baja tiene un dormitorio, un baño y una cocina, mientras que la primera planta tiene dos dormitorios, una cocina y un baño. Un jardín privado y un balcón añaden espacio exterior para comer y relajarse. El pueblo está a 39 km de Rethymno. Se encuentra cerca de la plaza central del pueblo. Precio 105.000 €, unos 897 €/m².
+
+https://realhunt.co/es/deal/gr-akoumia-renovated-two-level-house-garden-105k
 
 ### Casa amueblada lista para entrar a vivir con terraza y chimenea en Komnina, Phthiotis, Grecia Central
 

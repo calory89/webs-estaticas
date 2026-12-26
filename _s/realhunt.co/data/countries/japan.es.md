@@ -171,14 +171,6 @@ https://realhunt.co/es/deal/DdWPFmBkdhr
 
 https://realhunt.co/es/deal/DcjKIfMDIaB
 
-### Kominka en la ladera con vistas al mar sobre la costa de Kyoto
-
-54.280 € · Maizuru, Kyoto, Japan · nota RealHunt 86 · añadida el 2026-09-23
-
-Imagina tomarte tu café matutino en el engawa (veranda de madera), el mar de Japón extendido a tus pies en una auténtica kominka antigua por menos de $60k. Esta está situada en lo alto de una ladera en Maizuru, en la costa de Kyoto, a un par de horas de la ciudad de Kyoto.
-
-https://realhunt.co/es/deal/Da7vZIFDIuo
-
 ### Cabaña de troncos blanca con una gran terraza de madera en una urbanización junto a un lago
 
 54.280 € · Himeji, Hyogo, Japan · nota RealHunt 86 · añadida el 2026-09-23
@@ -186,6 +178,14 @@ https://realhunt.co/es/deal/Da7vZIFDIuo
 Una cabaña de troncos blanca escondida en un pueblo turístico arbolado de Hyogo, con una gran terraza de madera que ya tiene un fregadero instalado para hacer barbacoas. Está en una tranquila urbanización junto a un lago, en las colinas sobre Himeji, a unas dos horas de Osaka en coche. A su alrededor hay árboles y una ladera de terreno forestal, con sitio al lado para dos coches y un jardín.
 
 https://realhunt.co/es/deal/Dbk8HHgCAHX
+
+### Kominka en la ladera con vistas al mar sobre la costa de Kyoto
+
+54.280 € · Maizuru, Kyoto, Japan · nota RealHunt 86 · añadida el 2026-09-23
+
+Imagina tomarte tu café matutino en el engawa (veranda de madera), el mar de Japón extendido a tus pies en una auténtica kominka antigua por menos de $60k. Esta está situada en lo alto de una ladera en Maizuru, en la costa de Kyoto, a un par de horas de la ciudad de Kyoto.
+
+https://realhunt.co/es/deal/Da7vZIFDIuo
 
 ### Casa de cinco dormitorios recién reformada con vistas al mar
 
@@ -195,14 +195,6 @@ Vistas al mar, cinco dormitorios y una cocina instalada el mes pasado, todo por 
 
 https://realhunt.co/es/deal/DcTSbXtj9qu
 
-### Casa reformada en lo alto de una colina con vistas panorámicas al mar
-
-57.040 € · Bizen, Okayama, Japan · nota RealHunt 86 · añadida el 2026-09-23
-
-Esta casa de 2 plantas en lo alto de una colina, con vistas panorámicas al mar, está en Bizen, Okayama, por 62.000 $ (USD). Aunque se construyó a principios de los 90, hace unos años se reformó por dentro y por fuera con suelos nuevos, tatamis, inodoro, lavabo y más, así que ahora mismo está para entrar a vivir.
-
-https://realhunt.co/es/deal/Dc07Tz9DoUf
-
 ### Casa reformada en una isla con una de las mejores vistas al mar de Japón
 
 57.040 € · Kojima, Okayama, Japan · 2 dormitorios · nota RealHunt 86 · añadida el 2026-09-23
@@ -210,6 +202,14 @@ https://realhunt.co/es/deal/Dc07Tz9DoUf
 En lo alto de una colina en la isla de Kojima, en Okayama, este refugio de 2 dormitorios preciosamente reformado se construyó en 1993 y ofrece 91㎡ de espacio luminoso rodeado de vistas infinitas al mar interior de Seto.
 
 https://realhunt.co/es/deal/Db59YYrjN5h
+
+### Casa reformada en lo alto de una colina con vistas panorámicas al mar
+
+57.040 € · Bizen, Okayama, Japan · nota RealHunt 86 · añadida el 2026-09-23
+
+Esta casa de 2 plantas en lo alto de una colina, con vistas panorámicas al mar, está en Bizen, Okayama, por 62.000 $ (USD). Aunque se construyó a principios de los 90, hace unos años se reformó por dentro y por fuera con suelos nuevos, tatamis, inodoro, lavabo y más, así que ahora mismo está para entrar a vivir.
+
+https://realhunt.co/es/deal/Dc07Tz9DoUf
 
 ### Casa de granja de 67 años con almacén, tierras de cultivo y arrozales en Teradomari
 

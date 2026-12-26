@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 26 de diciembre de 2026, RealHunt publica 34 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 34 casas es de 98.094 € (504 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 59.464 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
+A 26 de diciembre de 2026, RealHunt publica 34 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 34 casas es de 95.603 € (504 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 56.647 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 26 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -10,10 +10,10 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 34 |
-| Precio de salida mediano | 98.094 € |
+| Precio de salida mediano | 95.603 € |
 | Precio mediano por m² | 504 € (31 casas de superficie conocida) |
 | Superficie mediana | 210 m² |
-| La más barata y la más cara | 59.464 € · 155.322 € |
+| La más barata y la más cara | 56.647 € · 155.322 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
@@ -123,14 +123,6 @@ Una casa de 280 m² construida en un lote de 1.000 m² en Barrio Colón, La Chor
 
 https://realhunt.co/es/deal/pa-la-chorrera-house-102k-rs05
 
-### Casa tropical lista para entrar a vivir con acabados de teca en una parcela de 1.052 m² en Mata Palo, San Carlos
-
-98.094 € · San Carlos, Panama Oeste · 250 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
-
-Una casa tropical lista para entrar a vivir con 250 m² construidos en una parcela de 1.052 m² en Mata Palo, San Carlos (Panamá Oeste), a pocos minutos de El Nance y a corta distancia en coche de las playas del Pacífico. El dormitorio principal con su propio cuarto de baño está en la planta baja y dos dormitorios más están en el piso superior; acabados en madera de teca, aire acondicionado y cocina equipada, con un jardín grande. Pidiendo US$105.000 (aproximadamente €98.094), aproximadamente €392/m².
-
-https://realhunt.co/es/deal/pa-san-carlos-house-98k-wtjj
-
 ### Casa de un piso con 3 dormitorios y glorieta en La Chorrera
 
 80.098 € · Alto de Limón, La Chorrera · 240 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-14
@@ -138,6 +130,14 @@ https://realhunt.co/es/deal/pa-san-carlos-house-98k-wtjj
 Una casa de un piso completamente cercada con tres dormitorios, dos cuartos de baño, salón y comedor, cocina, terraza y glorieta en Alto de Limón, La Chorrera, cerca de Costa Verde y sus tiendas. Las fotos muestran un jardín con palmeras y un porche cubierto amplio. Precio solicitado €80.098, aproximadamente €334/m².
 
 https://realhunt.co/es/deal/pa-alto-de-limon-house-80k-nq2m
+
+### Casa tropical lista para entrar a vivir con acabados de teca en una parcela de 1.052 m² en Mata Palo, San Carlos
+
+95.603 € · San Carlos, Panama Oeste · 250 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una casa tropical lista para entrar a vivir con 250 m² construidos en una parcela de 1.052 m² en Mata Palo, San Carlos (Panamá Oeste), a pocos minutos de El Nance y a corta distancia en coche de las playas del Pacífico. El dormitorio principal con su propio cuarto de baño está en la planta baja y dos dormitorios más están en el piso superior; acabados en madera de teca, aire acondicionado y cocina equipada, con un jardín grande. Pidiendo US$105.000 (aproximadamente €98.094), aproximadamente €392/m².
+
+https://realhunt.co/es/deal/pa-san-carlos-house-98k-wtjj
 
 ### Villa de playa amueblada de dos plantas con balcón con vista al mar a 100 m de la playa El Rompío
 
@@ -155,6 +155,14 @@ Una casa espaciosa de 250 m² en un lote totalmente vallado y arbolado de 736 m�
 
 https://realhunt.co/es/deal/pa-gorgona-house-124k-shj0
 
+### Villa dúplex de dos pisos con vistas al océano a pocos metros de la playa El Rompío
+
+141.507 € · El Rompío, Los Santos · 259 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
+
+Una villa dúplex de dos pisos de 259 m² en un complejo cerrado con piscina, a pocos metros de la playa de El Rompío (Los Santos, Panamá) con sus pescadores y restaurantes locales. Planta baja: un vestíbulo, una sala de estar y comedor grande que se abre al jardín, una cocina equipada, un WC, una gran terraza cubierta con área de comedor y vistas, un lavadero, un pequeño patio con barbacoa y una habitación de personal con su propio cuarto de baño; tres dormitorios en el piso superior y un balcón. Pidiendo US$159.000 (aproximadamente €148.543), aproximadamente €574/m².
+
+https://realhunt.co/es/deal/pa-los-santos-house-149k-qte0
+
 ### Casa de 3 dormitorios en Villa Marina, Playa Dorada
 
 80.098 € · Playa Dorada, Arraiján · 168 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
@@ -170,14 +178,6 @@ https://realhunt.co/es/deal/pa-playa-dorada-house-80k-q33g
 Una casa esquinera totalmente vallada en un lote de 239 m² en Praderas de San Lorenzo, un complejo residencial en la creciente zona de Panamá Norte con parques, áreas de juego y canchas deportivas, cerca de escuelas privadas, clínicas y supermercados. Dos recámaras, un baño, sala y comedor, cocina, lavandería cerrada, una amplia terraza cubierta y un espacio de estacionamiento cubierto, además un anexo con dos pequeños apartamentos, cada uno con recámara, sala, cocina y baño. Pidiendo US$100,000 (aproximadamente €93,423), aproximadamente €391/m².
 
 https://realhunt.co/es/deal/pa-panama-norte-house-93k-li9r
-
-### Villa dúplex de dos pisos con vistas al océano a pocos metros de la playa El Rompío
-
-148.543 € · El Rompío, Los Santos · 259 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
-
-Una villa dúplex de dos pisos de 259 m² en un complejo cerrado con piscina, a pocos metros de la playa de El Rompío (Los Santos, Panamá) con sus pescadores y restaurantes locales. Planta baja: un vestíbulo, una sala de estar y comedor grande que se abre al jardín, una cocina equipada, un WC, una gran terraza cubierta con área de comedor y vistas, un lavadero, un pequeño patio con barbacoa y una habitación de personal con su propio cuarto de baño; tres dormitorios en el piso superior y un balcón. Pidiendo US$159.000 (aproximadamente €148.543), aproximadamente €574/m².
-
-https://realhunt.co/es/deal/pa-los-santos-house-149k-qte0
 
 ### Casa con vistas a la montaña y habitación de huéspedes en una parcela plana de 612 m² cerca del parque en Sora, Chame
 
@@ -277,7 +277,7 @@ https://realhunt.co/es/deal/pa-puerto-pilon-house-84k-aexh
 
 ### Casa de playa amueblada de dos dormitorios con aire acondicionado en la playa de Las Guías, Coclé
 
-116.779 € · Las Guías, Antón, Coclé · 150 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+112.002 € · Las Guías, Antón, Coclé · 150 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
 
 Una casa de playa desapegada amueblada de 150 m² en un terreno de 250 m² en Las Guías (Antón, Coclé, Panamá), lista para mudarse. Dos dormitorios y dos baños (el principal en suite con armarios empotrados), aire acondicionado, cocina equipada, lavandería y armarios adicionales; se aceptan mascotas. Pidiendo US$125.000 (aproximadamente €116.779), aproximadamente €779/m².
 
@@ -285,7 +285,7 @@ https://realhunt.co/es/deal/pa-las-guias-house-117k-v7ai
 
 ### Casa con tres dormitorios y dos cuartos de baño en una zona solicitada de Nuevo Arraiján
 
-59.464 € · Nuevo Arraiján, Panama · 92 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
+56.647 € · Nuevo Arraiján, Panama · 92 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
 
 Una casa de 92 m² en una parcela de 171 m² en Nuevo Arraiján (Panamá Oeste), en una zona residencial popular cerca del transporte público, carreteras principales, supermercados, escuelas y centros de salud. Tres dormitorios, dos cuartos de baño, una sala de estar, un comedor, una cocina y un lavadero. Pidiendo US$63.650 (aproximadamente €59.464), aproximadamente €646/m².
 

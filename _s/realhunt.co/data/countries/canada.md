@@ -119,7 +119,7 @@ https://realhunt.co/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-194k
 
 ### Single-storey house with river views and a double garage near the beach in Métis-sur-Mer
 
-€161,716 · Métis-sur-Mer, Quebec · 318 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-20
+€157,612 · Métis-sur-Mer, Quebec · 318 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-20
 
 A single-storey house on a large 2,858 m² lot in the Les Boules area of Métis-sur-Mer, halfway between Matane and Mont-Joli on the St Lawrence, with a fine view of the river and public beach access a few steps away. Three bedrooms, one of them on the ground floor, and a finished basement with two more bedrooms and a family room. A two-door double garage heated by a wood stove, with an earth-floored store beneath it. The church, skating rink, an inn, a café and a petrol station with a shop are close by. Asking C$249,900 (about €161,716), about €509/m².
 
@@ -533,14 +533,6 @@ A two-storey house of about 241 m² at 1701 Rue des Érables in Dolbeau-Mistassi
 
 https://realhunt.co/deal/ca-dolbeau-mistassini-house-155k-por0
 
-### Riverside house with a vaulted living room and an upstairs view patio in Les Méchins
-
-€177,959 · Les Méchins, Quebec · 182 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
-
-A riverside single-storey house at 459 Route Bellevue Est in Les Méchins (Gaspésie, Quebec), on a 1,748 m² lot by the St Lawrence, improved over the years. A living room with a vaulted ceiling and wood floors, three bedrooms and two bathrooms, and an upstairs patio looking over the water. The washer and dryer are included. Asking C$275,000 (about €177,959), about €978/m².
-
-https://realhunt.co/deal/ca-les-mechins-house-178k-g6b5
-
 ### 3-bedroom single-storey house with mountain-backed yard in Port-Cartier, Quebec
 
 €189,936 · Port-Cartier, Quebec · 153 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-10
@@ -605,6 +597,14 @@ A single-storey house at 551 Rue du Piedmont in La Durantaye (Bellechasse, Quebe
 
 https://realhunt.co/deal/ca-la-durantaye-house-142k-m7in
 
+### Bright four-bedroom house with a heat pump, double garage and gazebo in Saint-Joseph-de-Coleraine
+
+€149,281 · Saint-Joseph-de-Coleraine, Quebec · 198 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A bright two-storey house of about 198 m² at 50 Roy Avenue in Saint-Joseph-de-Coleraine (Quebec), on a 2,320 m² lot with no neighbours behind. Four bedrooms, three of them upstairs and one on the ground floor that could be an office, wood details, a bathroom and a heat pump with air conditioning. Municipal water, a double garage, a storage shed and a gazebo; the hiking trails of the 3 Monts are nearby. Asking C$234,999 (about €152,073), about €768/m².
+
+https://realhunt.co/deal/ca-saint-joseph-de-coleraine-house-152k-o2ty
+
 ### Bright, well-kept house with a large attached garage and no neighbours behind in Angliers
 
 €149,431 · Angliers, Quebec · 147 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -613,13 +613,13 @@ A bright, well-maintained house in Angliers (Témiscamingue, Quebec), with two b
 
 https://realhunt.co/deal/ca-angliers-house-152k-88ol
 
-### Bright four-bedroom house with a heat pump, double garage and gazebo in Saint-Joseph-de-Coleraine
+### Riverside house with a vaulted living room and an upstairs view patio in Les Méchins
 
-€152,073 · Saint-Joseph-de-Coleraine, Quebec · 198 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
+€174,692 · Les Méchins, Quebec · 182 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
 
-A bright two-storey house of about 198 m² at 50 Roy Avenue in Saint-Joseph-de-Coleraine (Quebec), on a 2,320 m² lot with no neighbours behind. Four bedrooms, three of them upstairs and one on the ground floor that could be an office, wood details, a bathroom and a heat pump with air conditioning. Municipal water, a double garage, a storage shed and a gazebo; the hiking trails of the 3 Monts are nearby. Asking C$234,999 (about €152,073), about €768/m².
+A riverside single-storey house at 459 Route Bellevue Est in Les Méchins (Gaspésie, Quebec), on a 1,748 m² lot by the St Lawrence, improved over the years. A living room with a vaulted ceiling and wood floors, three bedrooms and two bathrooms, and an upstairs patio looking over the water. The washer and dryer are included. Asking C$275,000 (about €177,959), about €978/m².
 
-https://realhunt.co/deal/ca-saint-joseph-de-coleraine-house-152k-o2ty
+https://realhunt.co/deal/ca-les-mechins-house-178k-g6b5
 
 ### 3-bedroom house with lake views in Saint-Ambroise, Quebec
 

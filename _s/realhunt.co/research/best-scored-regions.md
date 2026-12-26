@@ -56,7 +56,7 @@ Updated 26 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | North Dakota | United States | 8 | 86 | 90 | €213,939 | €899 |
 | Achaea | Greece | 6 | 86 | 87 | €180,000 | €1,553 |
 | Jämtland | Sweden | 6 | 86 | 87 | €65,100 | €620 |
-| Los Santos | Panama | 6 | 86 | 90 | €124,597 | €574 |
+| Los Santos | Panama | 6 | 86 | 90 | €124,597 | €546 |
 | Pathum Thani | Thailand | 5 | 86 | 87 | €44,287 | €287 |
 | South Savo | Finland | 5 | 86 | 88 | €49,000 | €414 |
 | New York | United States | 91 | 85 | 91 | €130,792 | €792 |

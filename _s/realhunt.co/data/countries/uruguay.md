@@ -55,14 +55,6 @@ A spacious 150 m² house on a 302 m² plot in Lagos del Norte, Rivera, with a la
 
 https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l
 
-### House with a wood stove, barbecue area and garage in central Rivera
-
-€71,403 · Rivera, Uruguay · 231 m² · 1 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A house of about 231 m² on a 309 m² plot on Gral. Fructuoso Rivera street in Rivera, with a living room with a wood-burning stove, a bedroom, a bathroom, a kitchen-diner, a barbecue area with a grill, a patio and a garage. Photos show a long bright living room, wooden floors and a covered patio. Asking €71,403, about €309/m².
-
-https://realhunt.co/deal/uy-rivera-house-71k-6bcp
-
 ### Three houses on one 1,050 m² plot in Pando
 
 €62,902 · Pando, Canelones · 196 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -78,6 +70,14 @@ https://realhunt.co/deal/uy-pando-house-63k-1623
 A corner property on two plots with 1,225 m² of land just one block from the beach at Pajas Blancas, with 250 m² built: a large house with 5 rooms, 3 living rooms, 3 bathrooms and a big kitchen with an iron stove. Photos from the air show the coast and green surroundings. Asking US$77,400 (about €71,660), about €287/m².
 
 https://realhunt.co/deal/uy-pajas-blancas-house-72k-6481
+
+### House with a wood stove, barbecue area and garage in central Rivera
+
+€74,987 · Rivera, Uruguay · 231 m² · 1 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A house of about 231 m² on a 309 m² plot on Gral. Fructuoso Rivera street in Rivera, with a living room with a wood-burning stove, a bedroom, a bathroom, a kitchen-diner, a barbecue area with a grill, a patio and a garage. Photos show a long bright living room, wooden floors and a covered patio. Asking €71,403, about €309/m².
+
+https://realhunt.co/deal/uy-rivera-house-71k-6bcp
 
 ### Large house with a wood stove on 867 m² in Rosario
 

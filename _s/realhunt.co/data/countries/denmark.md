@@ -405,14 +405,6 @@ Built in 1837 and modernized over time, this 1½-storey house is move-in ready a
 
 https://realhunt.co/deal/dk-ramsing-renovated-house-garden-garage-53k
 
-### Well-maintained 4-bedroom house with garden and terraces in Strandby, North Jutland
-
-€52,900 · Strandby, North Jutland · 110 m² · 4 bedrooms · RealHunt score 93 · added 2026-11-30
-
-This villa was built in 1937 and is well maintained, so a buyer can move in without major preparation. The house offers 110 square metres of living space and 4 bedrooms. The plot measures 735 square metres and includes a garden and several terraces. The property lies near the Limfjord. The energy label is D. Asking DKK 395,000 (about €52,900), about €481/m².
-
-https://realhunt.co/deal/dk-strandby-villa-garden-terraces-53k
-
 ### Well-maintained 5-bedroom house with garden and sauna in Tødsø, North Jutland
 
 €52,900 · Tødsø, North Jutland · 105 m² · 5 bedrooms · RealHunt score 93 · added 2026-11-30
@@ -420,6 +412,14 @@ https://realhunt.co/deal/dk-strandby-villa-garden-terraces-53k
 This red brick villa was built in 1955 and extended and rebuilt in 1984, and it is ready to move into, with the option to take over the furniture. The house has 105 m2 of living space plus 72 m2 in the basement, with two living rooms and a bedroom on the ground floor and three rooms on the first floor. The basement holds a large utility room, a sauna, a bathroom, a boiler room and a storage room, and it gives access to the garage. The plot is 895 m2 and includes a carport of 26 m2, an outbuilding of 8 m2, a large lawn, flower beds, tall trees and several paved terraces. Many windows let in light, and several rooms have views over open fields. The village of Tødsø has an active community and a sports and play area, Bjørndrup beach is a few kilometres away, and Nykøbing is 5 kilometres away. Asking DKK 395,000 (about €52,900), about €504/m².
 
 https://realhunt.co/deal/dk-todso-red-brick-villa-garden-53k
+
+### Well-maintained 4-bedroom house with garden and terraces in Strandby, North Jutland
+
+€52,900 · Strandby, North Jutland · 110 m² · 4 bedrooms · RealHunt score 93 · added 2026-11-30
+
+This villa was built in 1937 and is well maintained, so a buyer can move in without major preparation. The house offers 110 square metres of living space and 4 bedrooms. The plot measures 735 square metres and includes a garden and several terraces. The property lies near the Limfjord. The energy label is D. Asking DKK 395,000 (about €52,900), about €481/m².
+
+https://realhunt.co/deal/dk-strandby-villa-garden-terraces-53k
 
 ### Well-kept 210 m² villa with a large enclosed garden in Solbjerg
 
@@ -477,6 +477,14 @@ A well-planned family villa of 229 m² on Bjergbakvej outside Brønderslev, with
 
 https://realhunt.co/deal/dk-bronderslev-house-66k-ddc1
 
+### 1857 house of 204 m² with a panoramic view over the water in Thissinghus
+
+€66,354 · Thissinghus, Redsted M · 204 m² · 7 bedrooms · RealHunt score 93 · added 2026-12-06
+
+A solid villa built in 1857 of white sand-lime brick in Thissinghus on Mors, on a 3,635 m² plot with a wide, open view over the water. The house is in good condition and keeps many old details; the agent notes it can also be used as a holiday home. It has 204 m² of living space. Photos show a terrace looking over the fjord, a large lawn and a white kitchen with a checkerboard floor. Asking DKK 495,000 (about €66,354), about €325/m².
+
+https://realhunt.co/deal/dk-thissinghus-house-66k-79c9
+
 ### Four-winged 1666 half-timbered farmhouse on almost a hectare on Helnæs
 
 €66,354 · Helnæs, Ebberup · 344 m² · 14 bedrooms · RealHunt score 93 · added 2026-12-06
@@ -492,14 +500,6 @@ https://realhunt.co/deal/dk-helnaes-farmhouse-66k-3fa6
 A large house of 234 m² in Søby, on the north of the island of Ærø, with woods and beach close by and the harbour, shops, transport and a restaurant a few hundred metres away. It has many rooms and two bathrooms, a garden with flowers, trees and terraces, outbuildings and a carport, on a 996 m² plot. Photos show a white house with a red roof, a bright dining room and a lush garden. Asking DKK 495,000 (about €66,354), about €284/m².
 
 https://realhunt.co/deal/dk-soby-house-66k-c2d0
-
-### 1857 house of 204 m² with a panoramic view over the water in Thissinghus
-
-€66,354 · Thissinghus, Redsted M · 204 m² · 7 bedrooms · RealHunt score 93 · added 2026-12-06
-
-A solid villa built in 1857 of white sand-lime brick in Thissinghus on Mors, on a 3,635 m² plot with a wide, open view over the water. The house is in good condition and keeps many old details; the agent notes it can also be used as a holiday home. It has 204 m² of living space. Photos show a terrace looking over the fjord, a large lawn and a white kitchen with a checkerboard floor. Asking DKK 495,000 (about €66,354), about €325/m².
-
-https://realhunt.co/deal/dk-thissinghus-house-66k-79c9
 
 ### Country property of 271 m² with an integrated garage on 3,669 m² near Bylderup-Bov
 
@@ -709,14 +709,6 @@ A well-kept house from 1907 in Bejstrup near Fjerritslev that was once the villa
 
 https://realhunt.co/deal/dk-bejstrup-house-37k-3817
 
-### 148 m² villa with a garage and new sewer connection in Vorning
-
-€39,544 · Vorning, Tjele · 148 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A villa of 148 m² with a good layout in Vorning near Tjele, recently given a separate sewer connection, with a garage and a garden; larger renovation work should be expected. Photos show a single-storey house in a green garden, a sunroom and a living room. Asking DKK 295,000 (about €39,544), about €267/m².
-
-https://realhunt.co/deal/dk-vorning-house-40k-68cf
-
 ### Country villa with field views on a 1,853 m² plot in Nørre Nærå
 
 €39,544 · Nr Nærå, Otterup · 130 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -724,6 +716,14 @@ https://realhunt.co/deal/dk-vorning-house-40k-68cf
 A country villa of 130 m² from 1912 in Nørre Nærå, north Funen, with peaceful surroundings and wide views over open fields, on a large 1,853 m² plot with room for a garden and hobbies. It needs a thorough renovation. Photos show a red-brick house with an outbuilding, a hedge and a wood stove in the living room. Asking DKK 295,000 (about €39,544), about €304/m².
 
 https://realhunt.co/deal/dk-nr-naeraa-house-40k-f5a6
+
+### 148 m² villa with a garage and new sewer connection in Vorning
+
+€39,544 · Vorning, Tjele · 148 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
+
+A villa of 148 m² with a good layout in Vorning near Tjele, recently given a separate sewer connection, with a garage and a garden; larger renovation work should be expected. Photos show a single-storey house in a green garden, a sunroom and a living room. Asking DKK 295,000 (about €39,544), about €267/m².
+
+https://realhunt.co/deal/dk-vorning-house-40k-68cf
 
 ### Secluded 257 m² property on 3,727 m² among fields outside Snedsted
 
@@ -1277,6 +1277,14 @@ Built in 1900, this 135 m2 house has been renovated over time. The ground floor 
 
 https://realhunt.co/deal/dk-hornum-renovated-house-plot-80k
 
+### Historic 203 m² house in the old town of Løgstør by the Limfjord
+
+€79,759 · Løgstør · 203 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-06
+
+A historic house of 203 m² on Købmagergade in the old quarter of Løgstør, close to the Limfjord, with a large entrance hall, a bedroom with its own big bathroom, a large living room and dining room, a guest toilet and a sunny courtyard terrace, on a 652 m² plot. Photos show a red house on a cobbled street, an aerial view over the town and fjord and a modern grey kitchen. Asking DKK 595,000 (about €79,759), about €393/m².
+
+https://realhunt.co/deal/dk-logstor-house-80k-12c5
+
 ### Renovated 195 m² single-storey farmhouse on 3,159 m² near Fjerritslev
 
 €79,759 · Bonderupvang, Fjerritslev · 195 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-06
@@ -1300,14 +1308,6 @@ https://realhunt.co/deal/dk-fasterholt-house-80k-aed4
 The former village school in Faster near Skjern, with 440 m² of living space on two floors on a 4,894 m² plot; the old teacher's home is now the main living area, with a large living room lit from both sides, and there is room for several generations or hobbies. Photos show a red-brick building with a conservatory and wide, bright rooms. Asking DKK 595,000 (about €79,759), about €181/m².
 
 https://realhunt.co/deal/dk-faster-house-80k-ceca
-
-### Historic 203 m² house in the old town of Løgstør by the Limfjord
-
-€79,759 · Løgstør · 203 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A historic house of 203 m² on Købmagergade in the old quarter of Løgstør, close to the Limfjord, with a large entrance hall, a bedroom with its own big bathroom, a large living room and dining room, a guest toilet and a sunny courtyard terrace, on a 652 m² plot. Photos show a red house on a cobbled street, an aerial view over the town and fjord and a modern grey kitchen. Asking DKK 595,000 (about €79,759), about €393/m².
-
-https://realhunt.co/deal/dk-logstor-house-80k-12c5
 
 ### Move-in ready 3-bedroom house with open views in Vindblæs, North Jutland
 
@@ -1509,6 +1509,14 @@ A light and airy 161 m² house from 1931 at the edge of the forest in Jerslev, N
 
 https://realhunt.co/deal/dk-jerslev-house-40k-0326
 
+### Country property with a horse stable on an 8,549 m² plot in Bøvling
+
+€39,544 · Bøvling, Bøvlingbjerg · 157 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A charming older country property of 157 m² on Lundvej in Bøvling near Lemvig, with a large 8,549 m² plot, a horse stable and roomy outbuildings, exposed beams and wooden ceilings inside. Photos show a white farmhouse with a red roof hidden among trees and a furnished living room. Asking DKK 295,000 (about €39,544), about €252/m².
+
+https://realhunt.co/deal/dk-bovling-farmhouse-40k-4ab5
+
 ### Older farm on 1.6 hectares with room for horses near Lunde
 
 €39,544 · Lunde, Nørre Nebel · 163 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -1532,14 +1540,6 @@ https://realhunt.co/deal/dk-skovsgaard-house-40k-77a3
 A charming older detached house of 125 m² from 1905 on Palægade in central Jerslev, close to shops, school and leisure activities, with four bedrooms, a bright living room with a bay window, a kitchen-diner, a small garden and a large 34 m² double carport. Photos show a white house and a living room with wooden ceilings. Asking DKK 295,000 (about €39,544), about €316/m².
 
 https://realhunt.co/deal/dk-jerslev-j-house-40k-f168
-
-### Country property with a horse stable on an 8,549 m² plot in Bøvling
-
-€39,544 · Bøvling, Bøvlingbjerg · 157 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A charming older country property of 157 m² on Lundvej in Bøvling near Lemvig, with a large 8,549 m² plot, a horse stable and roomy outbuildings, exposed beams and wooden ceilings inside. Photos show a white farmhouse with a red roof hidden among trees and a furnished living room. Asking DKK 295,000 (about €39,544), about €252/m².
-
-https://realhunt.co/deal/dk-bovling-farmhouse-40k-4ab5
 
 ### 1955 house of 130 m² with an 80 m² basement and south-facing garden in Gårde
 

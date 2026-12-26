@@ -1,4 +1,4 @@
-Title: Houses for sale in Panama (32, from €59,464) · RealHunt
+Title: Houses for sale in Panama (32, from €56,647) · RealHunt
 URL: https://realhunt.co/homes/panama
 Updated: 2026-12-26
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,24 +7,24 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 22 December 2026. Jump to the homes
 
-32 homes from €59,464 median €98,094
+32 homes from €56,647 median €95,603
 
 ### Three picks from this list
 
 - [Best score€70,3282-bedroom house with a big patio in a quiet community in Las Cumbres, Panama CityPradera de San Lorenzo, Panama City210 m² · 2 bed · €335/m² · 23 days on RealHunt](https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422)
-- [CheapestNew€59,464Three-bedroom house with two bathrooms in a sought-after part of Nuevo ArraijánNuevo Arraiján92 m² · 3 bed · €646/m² · 6 days on RealHunt](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz)
+- [CheapestPrice cut 5%€56,647Three-bedroom house with two bathrooms in a sought-after part of Nuevo ArraijánNuevo Arraiján92 m² · 3 bed · €616/m² · 6 days on RealHunt](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz)
 - [Most space for the money€151,6452-bedroom beach house with Pacific viewsLas Tablas, Los Santos570 m² · 2 bed · €266/m² · 16 days on RealHunt](https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k)
 
-RealHunt lists 32 houses for sale in Panama today, priced from €59,464 to €151,645. The cheapest costs €59,464: [Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz), in Nuevo Arraiján (92 m², 3 bedrooms). The median price is €98,094 (€500/m²), against €106,500 (€783/m²) for the 3292 homes on RealHunt in 46 countries.
+RealHunt lists 32 houses for sale in Panama today, priced from €56,647 to €151,645. The cheapest costs €56,647: [Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz), in Nuevo Arraiján (92 m², 3 bedrooms). The median price is €95,603 (€500/m²), against €106,500 (€783/m²) for the 3292 homes on RealHunt in 46 countries.
 
 Homes
 32
 
 From
-[€59,464](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz)
+[€56,647](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz)
 
 Median price
-€98,094
+€95,603
 
 Median per m²
 €500/m²
@@ -56,12 +56,12 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 89€145,680Renovated 3-bedroom house with terrace and garden in San Carlos, PanamaSan Carlos265 m² · 3 bed · €550/m² · 27 days on RealHuntThis detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023.](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k)
 - [Score 88New€102,377Three-bedroom house of 280 m² with a panoramic view on a 1,000 m² lotBarrio Colón, La Chorrera280 m² · 3 bed · €366/m² · 6 days on RealHuntA house of 280 m² built on a 1,000 m² lot in Barrio Colón, La Chorrera (Panamá Oeste), with a panoramic view, front and back yards and parking for…](https://realhunt.co/deal/pa-la-chorrera-house-102k-rs05)
 - [Score 88New€75,6483-bedroom corner duplex in a gated communityVista Alegre, Arraiján225 m² · 3 bed · €336/m² · 12 days on RealHuntA 223 m² corner duplex in Residencial Aragón, a gated community surrounded by nature in Vista Alegre, Arraiján, with 3 bedrooms.](https://realhunt.co/deal/pa-vista-alegre-house-76k-jsn2)
-- [Score 87New€98,094Move-in ready tropical house with teak finishes on a 1,052 m² lot in Mata Palo, San CarlosSan Carlos, Panama Oeste250 m² · 3 bed · €392/m² · 6 days on RealHuntA move-in ready tropical house with 250 m² built on a 1,052 m² lot in Mata Palo, San Carlos (Panamá Oeste), a few minutes from El Nance and a…](https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj)
+- [Score 86Price cut 5%€141,507Two-storey duplex villa with ocean views a few metres from El Rompío beachEl Rompío, Los Santos259 m² · 4 bed · €546/m² · 6 days on RealHuntA two-storey duplex villa of 259 m² in a gated complex with a pool, a few metres from the beach of El Rompío (Los Santos, Panama) with its…](https://realhunt.co/deal/pa-los-santos-house-149k-qte0)
+- [Score 86Price cut 3%€95,603Move-in ready tropical house with teak finishes on a 1,052 m² lot in Mata Palo, San CarlosSan Carlos, Panama Oeste250 m² · 3 bed · €382/m² · 6 days on RealHuntA move-in ready tropical house with 250 m² built on a 1,052 m² lot in Mata Palo, San Carlos (Panamá Oeste), a few minutes from El Nance and a…](https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj)
 - [Score 86New€124,367Four-bedroom house with a bohío on a fenced 736 m² lot in the beach area of GorgonaGorgona, Chame250 m² · 4 bed · €497/m² · 6 days on RealHuntA spacious house of 250 m² on a fully fenced, tree-lined 736 m² lot in Gorgona, on the Pacific beach coast west of Panama City.](https://realhunt.co/deal/pa-gorgona-house-124k-shj0)
 - [Score 86New€111,248Furnished two-storey beach villa with a sea-view balcony 100 m from El Rompío beachEl Rompío, Los Santos187 m² · 3 bed · €595/m² · 6 days on RealHuntA fully furnished three-bedroom villa of 187 m² on two floors in Los Jardines del Rompío, a small gated complex of about thirty houses with a big…](https://realhunt.co/deal/pa-los-santos-house-111k-oqu5)
 - [Score 86New€80,098Single-storey 3-bedroom house with a gazebo in La ChorreraAlto de Limón, La Chorrera240 m² · 3 bed · €334/m² · 12 days on RealHuntA fully fenced single-storey house with three bedrooms, two bathrooms, living and dining room, kitchen, terrace and gazebo in Alto de Limón, La…](https://realhunt.co/deal/pa-alto-de-limon-house-80k-nq2m)
 - [Score 85New€93,423Fenced corner house with a covered terrace and a two-flat annex in Praderas de San LorenzoPanamá Norte239 m² · 2 bed · €391/m² · 6 days on RealHuntA fully fenced corner house on a 239 m² lot in Praderas de San Lorenzo, a residential complex in the growing Panamá Norte area with parks, play…](https://realhunt.co/deal/pa-panama-norte-house-93k-li9r)
-- [Score 85New€148,543Two-storey duplex villa with ocean views a few metres from El Rompío beachEl Rompío, Los Santos259 m² · 4 bed · €574/m² · 6 days on RealHuntA two-storey duplex villa of 259 m² in a gated complex with a pool, a few metres from the beach of El Rompío (Los Santos, Panama) with its…](https://realhunt.co/deal/pa-los-santos-house-149k-qte0)
 - [Score 85New€80,0983-bedroom house in Villa Marina, Playa DoradaPlaya Dorada, Arraiján168 m² · 3 bed · €477/m² · 12 days on RealHuntA house in Villa Marina, Playa Dorada (Arraiján), with 3 spacious bedrooms, 2 full bathrooms, a covered terrace and a private patio, in one of the…](https://realhunt.co/deal/pa-playa-dorada-house-80k-q33g)
 - [Score 84Price cut 5%€140,617Mountain-view house with a guest room on a 612 m² flat lot near the parkSora, Chame308 m² · 3 bed · €457/m² · 6 days on RealHuntA house with 308 m² built on a flat 612 m² lot about 150 m from the town park of Sora (Chame, Panama), in cooler hills with mountain views, 20…](https://realhunt.co/deal/pa-sora-house-148k-8zre)
 - [Score 83New€116,779Furnished three-bedroom house with a garden 15 minutes from the beachesLas Tablas200 m² · 3 bed · €584/m² · 6 days on RealHuntA welcoming house of about 200 m² in Las Tablas (Los Santos, Panama), sold with its furniture and appliances, 15 minutes from the beaches and 900…](https://realhunt.co/deal/pa-las-tablas-house-117k-uajg)
@@ -73,9 +73,9 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 82New€80,1212-bedroom house with gazebo, BBQ area and terrace in Marimar, ChitréMarimar, Herrera2 bed · 12 days on RealHuntA spacious house of about 352 m² in Marimar, a quiet family neighbourhood a few minutes from Paseo Central mall in Chitré and 20 minutes from the…](https://realhunt.co/deal/pa-marimar-house-80k-fudn)
 - [Score 82New€79,2083-bedroom house among trees on a 563 m² lot in El Carate, Las TablasVía El Carate, Los Santos3 bed · 12 days on RealHuntA cosy house on the road to El Carate, 4 minutes from the centre of Las Tablas, in a peaceful, safe area surrounded by trees.](https://realhunt.co/deal/pa-via-el-carate-house-79k-q3x5)
 - [Score 81Price cut 5%€80,098Three-bedroom house with a two-car garage and a rear terrace in Las Quintas de Pilón, ColónPuerto Pilón, Colón122 m² · 3 bed · €657/m² · 6 days on RealHuntA house of 122 m² on a 300 m² lot (10 by 30 m) in Las Quintas de Pilón, Puerto Pilón (Colón, Panama), in good condition and free of liens.](https://realhunt.co/deal/pa-puerto-pilon-house-84k-aexh)
-- [Score 81New€116,779Furnished two-bedroom beach house with air conditioning on the beach of Las Guías, CocléLas Guías, Coclé150 m² · 2 bed · €779/m² · 6 days on RealHuntA furnished detached beach house of 150 m² on a 250 m² plot at Las Guías (Antón, Coclé, Panama), ready to move into.](https://realhunt.co/deal/pa-las-guias-house-117k-v7ai)
+- [Score 81Price cut 4%€112,002Furnished two-bedroom beach house with air conditioning on the beach of Las Guías, CocléLas Guías, Coclé150 m² · 2 bed · €747/m² · 6 days on RealHuntA furnished detached beach house of 150 m² on a 250 m² plot at Las Guías (Antón, Coclé, Panama), ready to move into.](https://realhunt.co/deal/pa-las-guias-house-117k-v7ai)
 - [Score 81New€80,0982-bedroom house with terrace on 1,361 m² of green landAltos de Cerro Azul, Panamá2 bed · 12 days on RealHuntA house in the cool hills of Altos de Cerro Azul, on 1,361 m² of green land.](https://realhunt.co/deal/pa-altos-de-cerro-azul-house-80k-2rh7)
-- [Score 80New€59,464Three-bedroom house with two bathrooms in a sought-after part of Nuevo ArraijánNuevo Arraiján92 m² · 3 bed · €646/m² · 6 days on RealHuntA house of 92 m² on a 171 m² lot in Nuevo Arraiján (Panamá Oeste), in a popular residential area near public transport, main roads, supermarkets…](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz)
+- [Score 80Price cut 5%€56,647Three-bedroom house with two bathrooms in a sought-after part of Nuevo ArraijánNuevo Arraiján92 m² · 3 bed · €616/m² · 6 days on RealHuntA house of 92 m² on a 171 m² lot in Nuevo Arraiján (Panamá Oeste), in a popular residential area near public transport, main roads, supermarkets…](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz)
 
 Showing the 30 best-scored of 32 homes. The table and the narrower searches below cover the rest.
 
@@ -84,7 +84,7 @@ Showing the 30 best-scored of 32 homes. The table and the narrower searches belo
 Median price per m² of this list: €500/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz) | Nuevo Arraiján | €59,464 | 92 m² | €646/m² | 3 | 80 | 20 Dec 2026
+[Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján](https://realhunt.co/deal/pa-arraijan-house-59k-bnqz) | Nuevo Arraiján | €56,647 | 92 m² | €616/m² | 3 | 80 | 20 Dec 2026
 [2-bedroom house with a bohío and fruit-tree garden in El Carate, Las Tablas](https://realhunt.co/deal/pa-el-carate-house-65k-giy8) | El Carate, Los Santos | €64,968 | 130 m² | €500/m² | 2 | 90 | 3 Dec 2026
 [2-bedroom house steps from the pool in Río Hato](https://realhunt.co/deal/pa-rio-hato-house-67k-1p1h) | Río Hato, Coclé | €66,767 | 118 m² | €566/m² | 2 | 83 | 14 Dec 2026
 [2-bedroom house in Quintas del Pacífico with a community pool](https://realhunt.co/deal/pa-puerto-caimito-house-69k-sxh3) | Puerto Caimito, La Chorrera | €68,528 | 194 m² | €353/m² | 2 | 90 | 6 Dec 2026
@@ -100,10 +100,10 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Three-bedroom house with a two-car garage and a rear terrace in Las Quintas de Pilón, Colón](https://realhunt.co/deal/pa-puerto-pilon-house-84k-aexh) | Puerto Pilón, Colón | €80,098 | 122 m² | €657/m² | 3 | 81 | 20 Dec 2026
 [2-bedroom house with gazebo, BBQ area and terrace in Marimar, Chitré](https://realhunt.co/deal/pa-marimar-house-80k-fudn) | Marimar, Herrera | €80,121 | · | · | 2 | 82 | 14 Dec 2026
 [Fenced corner house with a covered terrace and a two-flat annex in Praderas de San Lorenzo](https://realhunt.co/deal/pa-panama-norte-house-93k-li9r) | Panamá Norte | €93,423 | 239 m² | €391/m² | 2 | 85 | 20 Dec 2026
-[Move-in ready tropical house with teak finishes on a 1,052 m² lot in Mata Palo, San Carlos](https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj) | San Carlos, Panama Oeste | €98,094 | 250 m² | €392/m² | 3 | 87 | 20 Dec 2026
+[Move-in ready tropical house with teak finishes on a 1,052 m² lot in Mata Palo, San Carlos](https://realhunt.co/deal/pa-san-carlos-house-98k-wtjj) | San Carlos, Panama Oeste | €95,603 | 250 m² | €382/m² | 3 | 86 | 20 Dec 2026
 [Three-bedroom house of 280 m² with a panoramic view on a 1,000 m² lot in Barrio Colón, La Chorrera](https://realhunt.co/deal/pa-la-chorrera-house-102k-rs05) | Barrio Colón, La Chorrera | €102,377 | 280 m² | €366/m² | 3 | 88 | 20 Dec 2026
 [Furnished two-storey beach villa with a sea-view balcony 100 m from El Rompío beach](https://realhunt.co/deal/pa-los-santos-house-111k-oqu5) | El Rompío, Los Santos | €111,248 | 187 m² | €595/m² | 3 | 86 | 20 Dec 2026
-[Furnished two-bedroom beach house with air conditioning on the beach of Las Guías, Coclé](https://realhunt.co/deal/pa-las-guias-house-117k-v7ai) | Las Guías, Coclé | €116,779 | 150 m² | €779/m² | 2 | 81 | 20 Dec 2026
+[Furnished two-bedroom beach house with air conditioning on the beach of Las Guías, Coclé](https://realhunt.co/deal/pa-las-guias-house-117k-v7ai) | Las Guías, Coclé | €112,002 | 150 m² | €747/m² | 2 | 81 | 20 Dec 2026
 [Furnished three-bedroom house with a garden 15 minutes from the beaches in Las Tablas](https://realhunt.co/deal/pa-las-tablas-house-117k-uajg) | Las Tablas | €116,779 | 200 m² | €584/m² | 3 | 83 | 20 Dec 2026
 [Three-bedroom house with mountain views in a gated community in Ciudad del Lago, Las Cumbres](https://realhunt.co/deal/pa-las-cumbres-house-121k-zoeu) | Las Cumbres | €119,700 | 225 m² | €532/m² | 3 | 83 | 20 Dec 2026
 [Fenced house with a covered terrace near the Cerro Viento metro station in San Miguelito](https://realhunt.co/deal/pa-san-miguelito-house-121k-6zn4) | San Miguelito | €121,450 | 230 m² | €528/m² | 3 | 83 | 20 Dec 2026
@@ -112,9 +112,9 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Three-bedroom house with an office, a granite kitchen and a covered terrace in Las Cumbres, Panama City](https://realhunt.co/deal/pa-las-cumbres-house-125k-2ira) | Montserrat, Panama City | €124,597 | 164 m² | €760/m² | 3 | 82 | 22 Dec 2026
 [Three-bedroom house with a study and garden in a secure community with a pool in La Chorrera](https://realhunt.co/deal/pa-la-chorrera-house-130k-7gi5) | La Chorrera | €127,053 | 183 m² | €694/m² | 3 | 80 | 20 Dec 2026
 [Mountain-view house with a guest room on a 612 m² flat lot near the park in Sora, Chame](https://realhunt.co/deal/pa-sora-house-148k-8zre) | Sora, Chame | €140,617 | 308 m² | €457/m² | 3 | 84 | 20 Dec 2026
+[Two-storey duplex villa with ocean views a few metres from El Rompío beach](https://realhunt.co/deal/pa-los-santos-house-149k-qte0) | El Rompío, Los Santos | €141,507 | 259 m² | €546/m² | 4 | 86 | 20 Dec 2026
 [Move-in ready furnished 3-bedroom house with terrace and land in Sorá, Panamá Oeste](https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k) | Sorá, Panamá Oeste | €143,859 | 307 m² | €469/m² | 3 | 91 | 28 Nov 2026
 [Renovated 3-bedroom house with terrace and garden in San Carlos, Panama](https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k) | San Carlos | €145,680 | 265 m² | €550/m² | 3 | 89 | 29 Nov 2026
-[Two-storey duplex villa with ocean views a few metres from El Rompío beach](https://realhunt.co/deal/pa-los-santos-house-149k-qte0) | El Rompío, Los Santos | €148,543 | 259 m² | €574/m² | 4 | 85 | 20 Dec 2026
 [2-bedroom beach house with Pacific views in Las Tablas, Los Santos](https://realhunt.co/deal/pa-las-tablas-beach-house-pacific-views-152k) | Las Tablas, Los Santos | €151,645 | 570 m² | €266/m² | 2 | 90 | 10 Dec 2026
 
 ### The 32 homes in numbers
@@ -131,20 +131,20 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €59,464 to €80,098, 11 homes with a median of 194 m², most often 2 bedrooms; from €80,098 to €116,779, 10 homes with a median of 200 m², most often 3 bedrooms; from €119,700 to €151,645, 11 homes with a median of 250 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €56,647 to €80,098, 11 homes with a median of 194 m², most often 2 bedrooms; from €80,098 to €116,779, 10 homes with a median of 200 m², most often 3 bedrooms; from €119,700 to €151,645, 11 homes with a median of 250 m², most often 3 bedrooms.
 
 ### Median price by region in Panama
 
 Region | Homes | Median price
-Nuevo Arraiján | 1 | €59,464
+Nuevo Arraiján | 1 | €56,647
 [La Chorrera](https://realhunt.co/homes/panama/la-chorrera) | 5 | €80,098
 [Arraiján](https://realhunt.co/homes/panama/arraijan) | 3 | €80,098
 Colón | 1 | €80,098
 Panamá | 1 | €80,098
 Herrera | 1 | €80,121
 Panamá Norte | 1 | €93,423
-Panama Oeste | 1 | €98,094
-Coclé | 2 | €116,779
+Panama Oeste | 1 | €95,603
+Coclé | 2 | €112,002
 Las Tablas | 1 | €116,779
 Las Cumbres | 1 | €119,700
 San Miguelito | 1 | €121,450
@@ -161,7 +161,7 @@ Buying costs
 
 Can foreigners buy? Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas.
 
-Taxes and fees add about 2 to 4% to the price: Transfer tax (ITBI) of 2% of the higher of the price and the cadastral value, usually paid by the seller, who also makes a 3% advance payment on the capital gain; the buyer pays about 2% to 4% in legal fees, notary deed and Public Registry fees; new homes bought from a developer have their own progressive transfer tax. On the median home on this page (€98,094) that is €1,962 to €3,924, so €100,056 to €102,018 in all.
+Taxes and fees add about 2 to 4% to the price: Transfer tax (ITBI) of 2% of the higher of the price and the cadastral value, usually paid by the seller, who also makes a 3% advance payment on the capital gain; the buyer pays about 2% to 4% in legal fees, notary deed and Public Registry fees; new homes bought from a developer have their own progressive transfer tax. On the median home on this page (€95,603) that is €1,912 to €3,824, so €97,515 to €99,427 in all.
 
 At the same percentages: on €40,000, €800 to €1,600; on €80,000, €1,600 to €3,200; on €150,000, €3,000 to €6,000.
 
@@ -180,11 +180,11 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 #### How much does a house for sale in Panama cost?
 
-Asking prices run from €59,464 to €151,645 across 32 homes. The median is €98,094, or €500/m².
+Asking prices run from €56,647 to €151,645 across 32 homes. The median is €95,603, or €500/m².
 
 #### What is the cheapest house for sale in Panama?
 
-Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján in Nuevo Arraiján, listed at €59,464, 92 m², 3 bedrooms. Its RealHunt score is 80.
+Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján in Nuevo Arraiján, listed at €56,647, 92 m², 3 bedrooms. Its RealHunt score is 80.
 
 #### Can foreigners buy a house in Panama?
 
@@ -192,7 +192,7 @@ Yes. Panama's constitution gives foreigners almost the same right to own propert
 
 #### What are the buying costs in Panama?
 
-About 2 to 4% on top of the price: Transfer tax (ITBI) of 2% of the higher of the price and the cadastral value, usually paid by the seller, who also makes a 3% advance payment on the capital gain; the buyer pays about 2% to 4% in legal fees, notary deed and Public Registry fees; new homes bought from a developer have their own progressive transfer tax. On the median home on this page (€98,094) that is €1,962 to €3,924. General information, not tax advice.
+About 2 to 4% on top of the price: Transfer tax (ITBI) of 2% of the higher of the price and the cadastral value, usually paid by the seller, who also makes a 3% advance payment on the capital gain; the buyer pays about 2% to 4% in legal fees, notary deed and Public Registry fees; new homes bought from a developer have their own progressive transfer tax. On the median home on this page (€95,603) that is €1,912 to €3,824. General information, not tax advice.
 
 #### Which region is cheapest in Panama?
 
@@ -208,11 +208,11 @@ By bedrooms [2 bedrooms 11](https://realhunt.co/homes/panama/2-bedroom) [3 bedro
 
 By region [Los Santos 6](https://realhunt.co/homes/panama/los-santos) [La Chorrera 5](https://realhunt.co/homes/panama/la-chorrera) [Arraiján 3](https://realhunt.co/homes/panama/arraijan) [Panamá Oeste 3](https://realhunt.co/homes/panama/panama-oeste)
 
-By feature [With a garden 17](https://realhunt.co/cheap-houses/with-garden-in-panama) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-panama) [With a terrace 25](https://realhunt.co/cheap-houses/with-a-terrace-in-panama) [Move-in ready 4](https://realhunt.co/cheap-houses/turnkey-in-panama) [With a garage 18](https://realhunt.co/cheap-houses/with-garage-in-panama) [Olive trees or vines 3](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-panama) [Near an airport 21](https://realhunt.co/cheap-houses/near-an-airport-in-panama) [Under €500/m² 14](https://realhunt.co/cheap-houses/under-500-per-sqm-in-panama) [Score 90+ 6](https://realhunt.co/cheap-houses/score-90-plus-in-panama) [Price cuts 5](https://realhunt.co/cheap-houses/price-drops-in-panama) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-panama) [Over 120 m² 26](https://realhunt.co/cheap-houses/over-120-sqm-in-panama)
+By feature [With a garden 17](https://realhunt.co/cheap-houses/with-garden-in-panama) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-panama) [With a terrace 25](https://realhunt.co/cheap-houses/with-a-terrace-in-panama) [Move-in ready 4](https://realhunt.co/cheap-houses/turnkey-in-panama) [With a garage 18](https://realhunt.co/cheap-houses/with-garage-in-panama) [Olive trees or vines 3](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-panama) [Near an airport 21](https://realhunt.co/cheap-houses/near-an-airport-in-panama) [Under €500/m² 14](https://realhunt.co/cheap-houses/under-500-per-sqm-in-panama) [Score 90+ 6](https://realhunt.co/cheap-houses/score-90-plus-in-panama) [Price cuts 9](https://realhunt.co/cheap-houses/price-drops-in-panama) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-panama) [Over 120 m² 26](https://realhunt.co/cheap-houses/over-120-sqm-in-panama)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-panama) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-panama) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-panama)
 
-By country [United States 864](https://realhunt.co/homes/united-states) [Denmark 500](https://realhunt.co/homes/denmark) [France 355](https://realhunt.co/homes/france) [Sweden 219](https://realhunt.co/homes/sweden) [Spain 184](https://realhunt.co/homes/spain) [Greece 119](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 86](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Norway 15](https://realhunt.co/homes/norway) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 862](https://realhunt.co/homes/united-states) [Denmark 500](https://realhunt.co/homes/denmark) [France 354](https://realhunt.co/homes/france) [Sweden 219](https://realhunt.co/homes/sweden) [Spain 182](https://realhunt.co/homes/spain) [Greece 119](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 86](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Norway 15](https://realhunt.co/homes/norway) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 32 of these 32 homes were checked against the original listing in the last 30 days.
 

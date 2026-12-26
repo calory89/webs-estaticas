@@ -55,8 +55,8 @@
     "canada": 9,
     "finland": 2
    },
-   "homes": 3126,
-   "homes_with_title": 3082,
+   "homes": 3121,
+   "homes_with_title": 3077,
    "not_published": 980,
    "not_published_sample": [
     {
@@ -312,15 +312,15 @@
     "ccyBand": 18,
     "ptype": 13,
     "region": 55,
-    "regionBand": 72,
+    "regionBand": 73,
     "gband": 2,
-    "area": 11,
+    "area": 10,
     "town": 15
    },
    "by_country": {
     "united-states": 78,
-    "france": 31,
-    "spain": 38,
+    "france": 32,
+    "spain": 37,
     "greece": 21,
     "italy": 26,
     "poland": 10,
@@ -351,8 +351,8 @@
     "sweden": 15,
     "finland": 1
    },
-   "homes": 3126,
-   "homes_with_title": 3082,
+   "homes": 3121,
+   "homes_with_title": 3077,
    "not_published": 682,
    "not_published_sample": [
     {
@@ -556,6 +556,30 @@
      "why": "buying rules of bolivia not translated"
     },
     {
+     "path": "/homes/senegal",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/under-300000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/mbour",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/3-bedroom",
+     "why": "buying rules of senegal not translated"
+    },
+    {
+     "path": "/homes/senegal/mbour/under-200000",
+     "why": "buying rules of senegal not translated"
+    },
+    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -569,30 +593,6 @@
     },
     {
      "path": "/homes/tunisia/under-150000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/under-200000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/by-the-sea",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/village-houses",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/djerba",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/houses",
      "why": "buying rules of tunisia not translated"
     }
    ],
@@ -651,8 +651,8 @@
     "canada": 9,
     "finland": 2
    },
-   "homes": 3126,
-   "homes_with_title": 3082,
+   "homes": 3121,
+   "homes_with_title": 3077,
    "not_published": 980,
    "not_published_sample": [
     {
@@ -902,7 +902,7 @@
    "pages": 621,
    "by_kind": {
     "country": 27,
-    "band": 74,
+    "band": 75,
     "feature": 213,
     "beds": 31,
     "setting": 23,
@@ -914,19 +914,19 @@
     "combo": 44,
     "gband": 2,
     "near": 9,
-    "area": 11,
+    "area": 10,
     "town": 15
    },
    "by_country": {
     "united-states": 102,
     "france": 59,
-    "spain": 65,
+    "spain": 64,
     "greece": 48,
     "italy": 53,
     "poland": 29,
     "thailand": 19,
     "south-africa": 27,
-    "japan": 29,
+    "japan": 30,
     "portugal": 20,
     "panama": 14,
     "brazil": 12,
@@ -951,8 +951,8 @@
     "canada": 9,
     "finland": 2
    },
-   "homes": 3126,
-   "homes_with_title": 3082,
+   "homes": 3121,
+   "homes_with_title": 3077,
    "not_published": 1000,
    "not_published_sample": [
     {
@@ -1202,7 +1202,7 @@
    "pages": 621,
    "by_kind": {
     "country": 27,
-    "band": 74,
+    "band": 75,
     "feature": 213,
     "beds": 31,
     "setting": 23,
@@ -1214,19 +1214,19 @@
     "combo": 44,
     "gband": 2,
     "near": 9,
-    "area": 11,
+    "area": 10,
     "town": 15
    },
    "by_country": {
     "united-states": 102,
     "france": 59,
-    "spain": 65,
+    "spain": 64,
     "greece": 48,
     "italy": 53,
     "poland": 29,
     "thailand": 19,
     "south-africa": 27,
-    "japan": 29,
+    "japan": 30,
     "portugal": 20,
     "panama": 14,
     "brazil": 12,
@@ -1251,8 +1251,8 @@
     "canada": 9,
     "finland": 2
    },
-   "homes": 3126,
-   "homes_with_title": 3082,
+   "homes": 3121,
+   "homes_with_title": 3077,
    "not_published": 1000,
    "not_published_sample": [
     {
@@ -1503,6 +1503,6 @@
   "english_pages_linked": 641,
   "spanish_pages_linked": 641
  },
- "home_pages_linked": 4322,
+ "home_pages_linked": 4312,
  "failures": []
 }

@@ -56,7 +56,7 @@ Actualizado el 26 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | North Dakota | Estados Unidos | 8 | 86 | 90 | 213.939 € | 899 € |
 | Achaea | Grecia | 6 | 86 | 87 | 180.000 € | 1.553 € |
 | Jämtland | Suecia | 6 | 86 | 87 | 65.100 € | 620 € |
-| Los Santos | Panamá | 6 | 86 | 90 | 124.597 € | 574 € |
+| Los Santos | Panamá | 6 | 86 | 90 | 124.597 € | 546 € |
 | Pathum Thani | Tailandia | 5 | 86 | 87 | 44.287 € | 287 € |
 | South Savo | Finlandia | 5 | 86 | 88 | 49.000 € | 414 € |
 | New York | Estados Unidos | 91 | 85 | 91 | 130.792 € | 792 € |

@@ -171,14 +171,6 @@ An Amazing and Cheap Traditional Japanese House in Kyoto for Sale, with Ocean Vi
 
 https://realhunt.co/deal/DcjKIfMDIaB
 
-### Hillside kominka with sea views over the Kyoto coast
-
-€54,280 · Maizuru, Kyoto, Japan · RealHunt score 86 · added 2026-09-23
-
-Imagine sipping your morning coffee on the engawa (wooden veranda), the Sea of Japan spread out below you, in a proper old kominka for under $60k. This one sits high on a hillside in Maizuru, up on the Kyoto coast, a couple hours from Kyoto city itself.
-
-https://realhunt.co/deal/Da7vZIFDIuo
-
 ### White log cabin with a big deck in a lake community
 
 €54,280 · Himeji, Hyogo, Japan · RealHunt score 86 · added 2026-09-23
@@ -186,6 +178,14 @@ https://realhunt.co/deal/Da7vZIFDIuo
 A white log cabin tucked into a wooded resort town in Hyogo, with a big deck that already has a sink plumbed in for barbecues. It sits in a quiet lake community in the hills above Himeji, about two hours from Osaka by car. Around it are trees and a slope of forest land, with room beside it for two cars and a garden.
 
 https://realhunt.co/deal/Dbk8HHgCAHX
+
+### Hillside kominka with sea views over the Kyoto coast
+
+€54,280 · Maizuru, Kyoto, Japan · RealHunt score 86 · added 2026-09-23
+
+Imagine sipping your morning coffee on the engawa (wooden veranda), the Sea of Japan spread out below you, in a proper old kominka for under $60k. This one sits high on a hillside in Maizuru, up on the Kyoto coast, a couple hours from Kyoto city itself.
+
+https://realhunt.co/deal/Da7vZIFDIuo
 
 ### Freshly renovated five-bedroom house with an ocean view
 
@@ -195,14 +195,6 @@ An ocean view, five bedrooms and a kitchen installed last month, all for $61,000
 
 https://realhunt.co/deal/DcTSbXtj9qu
 
-### Renovated hilltop house with panoramic sea views
-
-€57,040 · Bizen, Okayama, Japan · RealHunt score 86 · added 2026-09-23
-
-This 2-story hilltop house with panoramic views of the sea can be found in Bizen, Okayama for $62,000 USD. Although this property was constructed in the early-1990s, it was renovated both inside and out a few years ago with new flooring, tatami mats, toilet, sink, and more, so it is currently in move-in condition.
-
-https://realhunt.co/deal/Dc07Tz9DoUf
-
 ### Renovated island house with one of Japan's best sea views
 
 €57,040 · Kojima, Okayama, Japan · 2 bedrooms · RealHunt score 86 · added 2026-09-23
@@ -210,6 +202,14 @@ https://realhunt.co/deal/Dc07Tz9DoUf
 Perched on a hilltop on Kojima Island in Okayama, this beautifully renovated 2-bedroom retreat was built in 1993 and offers 91㎡ of bright living space surrounded by endless views of the Seto Inland Sea.
 
 https://realhunt.co/deal/Db59YYrjN5h
+
+### Renovated hilltop house with panoramic sea views
+
+€57,040 · Bizen, Okayama, Japan · RealHunt score 86 · added 2026-09-23
+
+This 2-story hilltop house with panoramic views of the sea can be found in Bizen, Okayama for $62,000 USD. Although this property was constructed in the early-1990s, it was renovated both inside and out a few years ago with new flooring, tatami mats, toilet, sink, and more, so it is currently in move-in condition.
+
+https://realhunt.co/deal/Dc07Tz9DoUf
 
 ### 67-year-old farmhouse with a storehouse, farmland and rice paddies in Teradomari
 

@@ -43,14 +43,6 @@ A three-storey corner house of 202 m² on a 96 m² plot in southern Guayaquil, w
 
 https://realhunt.co/deal/ec-southern-guayaquil-house-61k-azyq
 
-### Modern 4-bedroom house with a sauna and BBQ terrace in Quito
-
-€82,768 · Quito, Pichincha · 215 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A modern 215 m² house on a 246 m² plot in Quito, with 4 bedrooms, 5 bathrooms, 2 parking spaces, a terrace with a BBQ area, a sauna, a Turkish bath, an alarm system and a security guard. Photos show bright open-plan living, a new fitted kitchen and a floating staircase. Asking €82,768, about €385/m².
-
-https://realhunt.co/deal/ec-quito-house-83k-6yxm
-
 ### 3-storey house with covered patio in a gated community in Pomasqui, Quito
 
 €53,414 · Pomasqui, Quito · 132 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-03
@@ -58,6 +50,14 @@ https://realhunt.co/deal/ec-quito-house-83k-6yxm
 A three-storey house of 132 m² in a gated community in Pomasqui, north of Quito. Living and dining area, a kitchen with fitted base and wall cabinets that opens to a covered interior patio with laundry, bedrooms on the upper floors and a parking space at the entrance. Asking €53,414, about €405/m².
 
 https://realhunt.co/deal/ec-pomasqui-house-53k-zuo1
+
+### Modern 4-bedroom house with a sauna and BBQ terrace in Quito
+
+€87,172 · Quito, Pichincha · 215 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
+
+A modern 215 m² house on a 246 m² plot in Quito, with 4 bedrooms, 5 bathrooms, 2 parking spaces, a terrace with a BBQ area, a sauna, a Turkish bath, an alarm system and a security guard. Photos show bright open-plan living, a new fitted kitchen and a floating staircase. Asking €82,768, about €385/m².
+
+https://realhunt.co/deal/ec-quito-house-83k-6yxm
 
 ### Move-in ready 3-bedroom villa with private pool and office in Guayaquil, Guayas
 

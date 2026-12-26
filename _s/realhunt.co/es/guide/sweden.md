@@ -33,8 +33,8 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 - [62.300 € · Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989) · Skivarp, Skurup, Skåne (a unos 60 min de Copenhague) · nota 93 · 102 m² · 3 dorm.
 - [25.960 € · Villa acogedora con sauna, a 100 m del río](https://realhunt.co/es/deal/DdPBLT2CLlb) · Norriån, Boden, Norrbotten · nota 93
 - [54.000 € · Casita en 6.148 m² de jardín y bosque cerca de dos lagos](https://realhunt.co/es/deal/DcNI1r5oM57) · Eringsboda, Blekinge, Suecia · nota 93 · 148 m² · 3 dorm.
-- [59.000 € · Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica](https://realhunt.co/es/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Suecia · nota 92 · 156 m² · 4 dorm.
 - [34.286 € · Casa adosada con chimenea, sauna y garaje doble en Malgovik](https://realhunt.co/es/deal/se-vilhelmina-house-34k-0272) · Malgovik, Vilhelmina, Västerbotten, Suecia · nota 92 · 108 m² · 3 dorm.
+- [59.000 € · Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica](https://realhunt.co/es/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Suecia · nota 92 · 156 m² · 4 dorm.
 
 [Las 219 casas en Suecia](https://realhunt.co/es/homes/sweden)
 

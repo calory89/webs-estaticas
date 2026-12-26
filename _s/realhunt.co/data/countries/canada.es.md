@@ -119,7 +119,7 @@ https://realhunt.co/es/deal/ca-twillingate-nl-five-bed-house-each-room-ensuite-1
 
 ### Casa de una planta con vistas al río y garaje doble cerca de la playa en Métis-sur-Mer
 
-161.716 € · Métis-sur-Mer, Quebec · 318 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-20
+157.612 € · Métis-sur-Mer, Quebec · 318 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-20
 
 Una casa de una planta en un terreno grande de 2.858 m² en el área de Les Boules de Métis-sur-Mer, a mitad de camino entre Matane y Mont-Joli en el San Lorenzo, con una buena vista del río y acceso a la playa pública a pocos pasos. Tres dormitorios, uno de ellos en la planta baja, y un sótano terminado con dos dormitorios más y una sala de estar. Un garaje doble de dos puertas calentado por una estufa de leña, con un almacén con piso de tierra debajo. La iglesia, la pista de patinaje, una posada, un café y una gasolinera con tienda están cerca. Pidiendo C$249.900 (aproximadamente 161.716 €), aproximadamente 509 €/m².
 
@@ -533,14 +533,6 @@ Una casa de dos plantas de aproximadamente 241 m² en 1701 Rue des Érables en D
 
 https://realhunt.co/es/deal/ca-dolbeau-mistassini-house-155k-por0
 
-### Casa junto al río con sala de estar abovedada y patio superior con vista en Les Méchins
-
-177.959 € · Les Méchins, Quebec · 182 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
-
-Una casa de una sola planta junto al río en la avenida Route Bellevue Est 459 en Les Méchins (Gaspésie, Quebec), en una parcela de 1.748 m² junto al San Lorenzo, mejorada a lo largo de los años. Una sala de estar con techo abovedado y suelos de madera, tres dormitorios y dos cuartos de baño, y un patio superior con vistas al agua. La lavadora y la secadora están incluidas. Precio solicitado C$275.000 (aproximadamente 177.959 €), aproximadamente 978 €/m².
-
-https://realhunt.co/es/deal/ca-les-mechins-house-178k-g6b5
-
 ### Casa de una planta con 3 dormitorios y patio junto a la montaña en Port-Cartier, Quebec
 
 189.936 € · Port-Cartier, Quebec · 153 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
@@ -605,6 +597,14 @@ Una casa de una planta en 551 Rue du Piedmont en La Durantaye (Bellechasse, Queb
 
 https://realhunt.co/es/deal/ca-la-durantaye-house-142k-m7in
 
+### Casa luminosa de cuatro dormitorios con bomba de calor, garaje doble y glorieta en Saint-Joseph-de-Coleraine
+
+149.281 € · Saint-Joseph-de-Coleraine, Quebec · 198 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa luminosa de dos plantas de aproximadamente 198 m² en 50 Roy Avenue en Saint-Joseph-de-Coleraine (Quebec), en un terreno de 2.320 m² sin vecinos detrás. Cuatro dormitorios, tres de ellos en la planta superior y uno en la planta baja que podría ser una oficina, detalles de madera, un cuarto de baño y una bomba de calor con aire acondicionado. Agua municipal, un garaje doble, un cobertizo de almacenamiento y una glorieta; los senderos de senderismo de los 3 Monts están cerca. Pidiendo C$234.999 (aproximadamente 152.073 €), aproximadamente 768 €/m².
+
+https://realhunt.co/es/deal/ca-saint-joseph-de-coleraine-house-152k-o2ty
+
 ### Casa luminosa y bien mantenida con un gran garaje adosado y sin vecinos detrás en Angliers
 
 149.431 € · Angliers, Quebec · 147 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -613,13 +613,13 @@ Una casa luminosa y bien mantenida en Angliers (Témiscamingue, Quebec), con dos
 
 https://realhunt.co/es/deal/ca-angliers-house-152k-88ol
 
-### Casa luminosa de cuatro dormitorios con bomba de calor, garaje doble y glorieta en Saint-Joseph-de-Coleraine
+### Casa junto al río con sala de estar abovedada y patio superior con vista en Les Méchins
 
-152.073 € · Saint-Joseph-de-Coleraine, Quebec · 198 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+174.692 € · Les Méchins, Quebec · 182 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
 
-Una casa luminosa de dos plantas de aproximadamente 198 m² en 50 Roy Avenue en Saint-Joseph-de-Coleraine (Quebec), en un terreno de 2.320 m² sin vecinos detrás. Cuatro dormitorios, tres de ellos en la planta superior y uno en la planta baja que podría ser una oficina, detalles de madera, un cuarto de baño y una bomba de calor con aire acondicionado. Agua municipal, un garaje doble, un cobertizo de almacenamiento y una glorieta; los senderos de senderismo de los 3 Monts están cerca. Pidiendo C$234.999 (aproximadamente 152.073 €), aproximadamente 768 €/m².
+Una casa de una sola planta junto al río en la avenida Route Bellevue Est 459 en Les Méchins (Gaspésie, Quebec), en una parcela de 1.748 m² junto al San Lorenzo, mejorada a lo largo de los años. Una sala de estar con techo abovedado y suelos de madera, tres dormitorios y dos cuartos de baño, y un patio superior con vistas al agua. La lavadora y la secadora están incluidas. Precio solicitado C$275.000 (aproximadamente 177.959 €), aproximadamente 978 €/m².
 
-https://realhunt.co/es/deal/ca-saint-joseph-de-coleraine-house-152k-o2ty
+https://realhunt.co/es/deal/ca-les-mechins-house-178k-g6b5
 
 ### Casa de 3 dormitorios con vistas al lago en Saint-Ambroise, Quebec
 

@@ -20,7 +20,7 @@ Actualizado el 26 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Tailandia | 53 | 15.065 € | 48.062 € |
 | Polonia | 40 | 26.722 € | 56.583 € |
 | España | 32 | 65.000 € | 129.000 € |
-| Panamá | 31 | 59.464 € | 93.423 € |
+| Panamá | 31 | 56.647 € | 93.423 € |
 | Brasil | 25 | 16.139 € | 56.600 € |
 | Japón | 22 | 50.816 € | 74.847 € |
 | Bolivia | 20 | 39.811 € | 61.309 € |

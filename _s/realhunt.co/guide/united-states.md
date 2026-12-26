@@ -34,7 +34,7 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [€78,426 · Updated 3-bed house in Huntington, West Virginia](https://realhunt.co/deal/huntington-78426) · Huntington, West Virginia · score 95 · 150 m² · 3 bed
 - [€62,957 · Well-kept 4-bedroom house with a granite kitchen, mountain views and 3-car garage](https://realhunt.co/deal/us-johnstown-house-63k-pfez) · Ebensburg Road, Johnstown, Pennsylvania · score 94 · 188 m² · 4 bed
 - [€46,292 · 3-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in Shreveport](https://realhunt.co/deal/us-shreveport-house-46k-f4n0) · Sunset Acres, Shreveport, Louisiana · score 94 · 198 m² · 3 bed
-- [€55,549 · 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown](https://realhunt.co/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pennsylvania · score 93 · 242 m² · 5 bed
+- [€41,200 · 1940 Craftsman bungalow with a garage apartment in Shreveport](https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd) · Highland Stoner Hill, Shreveport, Louisiana · score 93 · 189 m² · 3 bed
 
 [All 884 homes in the United States](https://realhunt.co/homes/united-states)
 

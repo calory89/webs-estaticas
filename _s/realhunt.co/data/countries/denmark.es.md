@@ -405,14 +405,6 @@ Construida en 1837 y modernizada con el tiempo, esta casa de 1½ plantas está l
 
 https://realhunt.co/es/deal/dk-ramsing-renovated-house-garden-garage-53k
 
-### Bien mantenida casa de 4 dormitorios con jardín y terrazas en Strandby, Jutlandia Septentrional
-
-52.900 € · Strandby, North Jutland · 110 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-11-30
-
-Esta villa fue construida en 1937 y está bien mantenida, por lo que el comprador puede mudarse sin grandes preparativos. La casa ofrece 110 metros cuadrados de superficie habitable y 4 dormitorios. La parcela mide 735 metros cuadrados e incluye un jardín y varias terrazas. La propiedad se encuentra cerca del Limfjord. La etiqueta energética es D. Precio 395.000 DKK (unos €52.900), unos €481/m².
-
-https://realhunt.co/es/deal/dk-strandby-villa-garden-terraces-53k
-
 ### Casa de 5 dormitorios bien cuidada con jardín y sauna en Tødsø, Jutlandia Septentrional
 
 52.900 € · Tødsø, North Jutland · 105 m² · 5 dormitorios · nota RealHunt 93 · añadida el 2026-11-30
@@ -420,6 +412,14 @@ https://realhunt.co/es/deal/dk-strandby-villa-garden-terraces-53k
 Esta villa de ladrillo rojo fue construida en 1955 y ampliada y reconstruida en 1984, y está lista para entrar a vivir, con la opción de adquirir el mobiliario. La casa tiene 105 m2 habitables más 72 m2 en el sótano, con dos salones y un dormitorio en la planta baja y tres habitaciones en la primera planta. El sótano incluye una amplia lavandería, una sauna, un baño, una sala de calderas y un trastero, y comunica con el garaje. La parcela mide 895 m2 e incluye un cobertizo para coche de 26 m2, un anexo de 8 m2, un gran césped, parterres, árboles grandes y varias terrazas embaldosadas. Hay muchas ventanas que dejan entrar la luz, y varias estancias tienen vistas a campos abiertos. El pueblo de Tødsø cuenta con una comunidad activa y un centro de deportes y zona de juegos, la playa de Bjørndrup está a pocos kilómetros y Nykøbing a 5 kilómetros. Precio 395.000 DKK (unos €52.900), unos €504/m².
 
 https://realhunt.co/es/deal/dk-todso-red-brick-villa-garden-53k
+
+### Bien mantenida casa de 4 dormitorios con jardín y terrazas en Strandby, Jutlandia Septentrional
+
+52.900 € · Strandby, North Jutland · 110 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-11-30
+
+Esta villa fue construida en 1937 y está bien mantenida, por lo que el comprador puede mudarse sin grandes preparativos. La casa ofrece 110 metros cuadrados de superficie habitable y 4 dormitorios. La parcela mide 735 metros cuadrados e incluye un jardín y varias terrazas. La propiedad se encuentra cerca del Limfjord. La etiqueta energética es D. Precio 395.000 DKK (unos €52.900), unos €481/m².
+
+https://realhunt.co/es/deal/dk-strandby-villa-garden-terraces-53k
 
 ### Villa bien conservada de 210 m² con un gran jardín cerrado en Solbjerg
 
@@ -477,6 +477,14 @@ Una villa familiar bien planificada de 229 m² en Bjergbakvej fuera de Brønders
 
 https://realhunt.co/es/deal/dk-bronderslev-house-66k-ddc1
 
+### Casa de 1857 de 204 m² con vista panorámica sobre el agua en Thissinghus
+
+66.354 € · Thissinghus, Redsted M · 204 m² · 7 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
+
+Una villa sólida construida en 1857 de ladrillo de cal y arena blanca en Thissinghus en Mors, en una parcela de 3.635 m² con una vista amplia y abierta sobre el agua. La casa está en buen estado y conserva muchos detalles antiguos; el agente señala que también puede utilizarse como casa de vacaciones. Tiene 204 m² de espacio habitable. Las fotos muestran una terraza con vistas al fiordo, un jardín grande y una cocina blanca con suelo de tablero de ajedrez. Precio: 495.000 coronas danesas (unos 66.354 €), unos 325 €/m².
+
+https://realhunt.co/es/deal/dk-thissinghus-house-66k-79c9
+
 ### Granja con entramado de madera de cuatro alas de 1666 en casi una hectárea en Helnæs
 
 66.354 € · Helnæs, Ebberup · 344 m² · 14 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
@@ -492,14 +500,6 @@ https://realhunt.co/es/deal/dk-helnaes-farmhouse-66k-3fa6
 Una casa grande de 234 m² en Søby, en el norte de la isla de Ærø, con bosques y playa cerca y el puerto, tiendas, transporte y un restaurante a pocos cientos de metros. Tiene muchas habitaciones y dos baños, un jardín con flores, árboles y terrazas, construcciones auxiliares y una cochera, en una parcela de 996 m². Las fotos muestran una casa blanca con tejado rojo, un comedor luminoso y un jardín exuberante. Precio: 495.000 coronas danesas (unos 66.354 €), unos 284 €/m².
 
 https://realhunt.co/es/deal/dk-soby-house-66k-c2d0
-
-### Casa de 1857 de 204 m² con vista panorámica sobre el agua en Thissinghus
-
-66.354 € · Thissinghus, Redsted M · 204 m² · 7 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
-
-Una villa sólida construida en 1857 de ladrillo de cal y arena blanca en Thissinghus en Mors, en una parcela de 3.635 m² con una vista amplia y abierta sobre el agua. La casa está en buen estado y conserva muchos detalles antiguos; el agente señala que también puede utilizarse como casa de vacaciones. Tiene 204 m² de espacio habitable. Las fotos muestran una terraza con vistas al fiordo, un jardín grande y una cocina blanca con suelo de tablero de ajedrez. Precio: 495.000 coronas danesas (unos 66.354 €), unos 325 €/m².
-
-https://realhunt.co/es/deal/dk-thissinghus-house-66k-79c9
 
 ### Propiedad de campo de 271 m² con garaje integrado en 3.669 m² cerca de Bylderup-Bov
 
@@ -709,14 +709,6 @@ Una casa bien cuidada de 1907 en Bejstrup cerca de Fjerritslev que fue una vez l
 
 https://realhunt.co/es/deal/dk-bejstrup-house-37k-3817
 
-### Villa de 148 m² con garaje y nueva conexión de alcantarillado en Vorning
-
-39.544 € · Vorning, Tjele · 148 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
-
-Una villa de 148 m² con buen distribución en Vorning cerca de Tjele, recientemente dotada de una conexión de alcantarillado separada, con garaje y jardín; se debe esperar obra de mayor renovación. Las fotos muestran una casa de una sola planta en un jardín verde, una galería y un salón. Precio: 295.000 coronas danesas (unos 39.544 €), unos 267 €/m².
-
-https://realhunt.co/es/deal/dk-vorning-house-40k-68cf
-
 ### Villa de campo con vistas a los campos en una parcela de 1.853 m² en Nørre Nærå
 
 39.544 € · Nr Nærå, Otterup · 130 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -724,6 +716,14 @@ https://realhunt.co/es/deal/dk-vorning-house-40k-68cf
 Una villa de campo de 130 m² de 1912 en Nørre Nærå, norte de Funen, con alrededores tranquilos y amplias vistas sobre campos abiertos, en una gran parcela de 1.853 m² con espacio para un jardín y pasatiempos. Necesita una renovación completa. Las fotos muestran una casa de ladrillo rojo con un edificio anexo, un seto y una estufa de leña en el salón. Precio: 295.000 coronas danesas (unos 39.544 €), unos 304 €/m².
 
 https://realhunt.co/es/deal/dk-nr-naeraa-house-40k-f5a6
+
+### Villa de 148 m² con garaje y nueva conexión de alcantarillado en Vorning
+
+39.544 € · Vorning, Tjele · 148 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
+
+Una villa de 148 m² con buen distribución en Vorning cerca de Tjele, recientemente dotada de una conexión de alcantarillado separada, con garaje y jardín; se debe esperar obra de mayor renovación. Las fotos muestran una casa de una sola planta en un jardín verde, una galería y un salón. Precio: 295.000 coronas danesas (unos 39.544 €), unos 267 €/m².
+
+https://realhunt.co/es/deal/dk-vorning-house-40k-68cf
 
 ### Propiedad aislada de 257 m² en 3.727 m² entre campos fuera de Snedsted
 
@@ -1277,6 +1277,14 @@ Construida en 1900, esta casa de 135 m2 ha sido renovada con el paso del tiempo.
 
 https://realhunt.co/es/deal/dk-hornum-renovated-house-plot-80k
 
+### Casa histórica de 203 m² en el casco antiguo de Løgstør junto al Limfjord
+
+79.759 € · Løgstør · 203 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
+
+Una casa histórica de 203 m² en Købmagergade en el barrio antiguo de Løgstør, cerca del Limfjord, con un vestíbulo de entrada grande, un dormitorio con su propio baño grande, un salón y comedor grande, un aseo de invitados y una terraza de patio soleada, en una parcela de 652 m². Las fotos muestran una casa roja en una calle adoquinada, una vista aérea de la ciudad y el fiordo y una cocina gris moderna. Precio: 595.000 coronas danesas (unos 79.759 €), unos 393 €/m².
+
+https://realhunt.co/es/deal/dk-logstor-house-80k-12c5
+
 ### Granja de 195 m² de una sola planta renovada en 3.159 m² cerca de Fjerritslev
 
 79.759 € · Bonderupvang, Fjerritslev · 195 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
@@ -1300,14 +1308,6 @@ https://realhunt.co/es/deal/dk-fasterholt-house-80k-aed4
 La antigua escuela del pueblo en Faster cerca de Skjern, con 440 m² de espacio habitable en dos pisos en una parcela de 4.894 m²; la antigua casa del maestro es ahora el área de vivienda principal, con una gran sala de estar iluminada desde ambos lados, y hay espacio para varias generaciones u hobbies. Las fotos muestran un edificio de ladrillo rojo con un invernadero y habitaciones amplias y luminosas. Precio: 595.000 coronas danesas (unos 79.759 €), unos 181 €/m².
 
 https://realhunt.co/es/deal/dk-faster-house-80k-ceca
-
-### Casa histórica de 203 m² en el casco antiguo de Løgstør junto al Limfjord
-
-79.759 € · Løgstør · 203 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Una casa histórica de 203 m² en Købmagergade en el barrio antiguo de Løgstør, cerca del Limfjord, con un vestíbulo de entrada grande, un dormitorio con su propio baño grande, un salón y comedor grande, un aseo de invitados y una terraza de patio soleada, en una parcela de 652 m². Las fotos muestran una casa roja en una calle adoquinada, una vista aérea de la ciudad y el fiordo y una cocina gris moderna. Precio: 595.000 coronas danesas (unos 79.759 €), unos 393 €/m².
-
-https://realhunt.co/es/deal/dk-logstor-house-80k-12c5
 
 ### Casa lista para entrar a vivir de 3 dormitorios con vistas abiertas en Vindblæs, Jutlandia Septentrional
 
@@ -1509,6 +1509,14 @@ Una casa luminosa y aireada de 161 m² de 1931 al borde del bosque en Jerslev, J
 
 https://realhunt.co/es/deal/dk-jerslev-house-40k-0326
 
+### Propiedad rural con establo de caballos en una parcela de 8.549 m² en Bøvling
+
+39.544 € · Bøvling, Bøvlingbjerg · 157 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una encantadora propiedad rural antigua de 157 m² en Lundvej en Bøvling cerca de Lemvig, con una gran parcela de 8.549 m², un establo de caballos y amplios edificios anexos, vigas vistas y techos de madera en el interior. Las fotos muestran una casa de granja blanca con tejado rojo escondida entre árboles y una sala de estar amueblada. Precio: 295.000 coronas danesas (unos 39.544 €), unos 252 €/m².
+
+https://realhunt.co/es/deal/dk-bovling-farmhouse-40k-4ab5
+
 ### Granja antigua en 1,6 hectáreas con espacio para caballos cerca de Lunde
 
 39.544 € · Lunde, Nørre Nebel · 163 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
@@ -1532,14 +1540,6 @@ https://realhunt.co/es/deal/dk-skovsgaard-house-40k-77a3
 Una encantadora casa unifamiliar de 1905 de 125 m² en Palægade en el centro de Jerslev, cerca de tiendas, escuela y actividades de ocio, con cuatro dormitorios, un luminoso salón con ventana salediza, cocina comedor, pequeño jardín y un gran garaje doble de 34 m². Las fotos muestran una casa blanca y un salón con techos de madera. Precio: 295.000 coronas danesas (unos 39.544 €), unos 316 €/m².
 
 https://realhunt.co/es/deal/dk-jerslev-j-house-40k-f168
-
-### Propiedad rural con establo de caballos en una parcela de 8.549 m² en Bøvling
-
-39.544 € · Bøvling, Bøvlingbjerg · 157 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
-
-Una encantadora propiedad rural antigua de 157 m² en Lundvej en Bøvling cerca de Lemvig, con una gran parcela de 8.549 m², un establo de caballos y amplios edificios anexos, vigas vistas y techos de madera en el interior. Las fotos muestran una casa de granja blanca con tejado rojo escondida entre árboles y una sala de estar amueblada. Precio: 295.000 coronas danesas (unos 39.544 €), unos 252 €/m².
-
-https://realhunt.co/es/deal/dk-bovling-farmhouse-40k-4ab5
 
 ### Casa de 1955 de 130 m² con sótano de 80 m² y jardín orientado al sur en Gårde
 

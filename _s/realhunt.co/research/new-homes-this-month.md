@@ -20,7 +20,7 @@ Updated 26 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 | Thailand | 53 | €15,065 | €48,062 |
 | Poland | 40 | €26,722 | €56,583 |
 | Spain | 32 | €65,000 | €129,000 |
-| Panama | 31 | €59,464 | €93,423 |
+| Panama | 31 | €56,647 | €93,423 |
 | Brazil | 25 | €16,139 | €56,600 |
 | Japan | 22 | €50,816 | €74,847 |
 | Bolivia | 20 | €39,811 | €61,309 |

@@ -43,14 +43,6 @@ Una casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur
 
 https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq
 
-### Casa moderna de 4 dormitorios con sauna y terraza de barbacoa en Quito
-
-82.768 € · Quito, Pichincha · 215 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
-
-Una casa moderna de 215 m² en una parcela de 246 m² en Quito, con 4 dormitorios, 5 cuartos de baño, 2 plazas de aparcamiento, una terraza con zona de barbacoa, una sauna, un baño turco, un sistema de alarma y un vigilante de seguridad. Las fotos muestran una sala luminosa de planta abierta, una cocina integrada nueva y una escalera flotante. Precio solicitado €82.768, aproximadamente €385/m².
-
-https://realhunt.co/es/deal/ec-quito-house-83k-6yxm
-
 ### Casa de 3 plantas con patio cubierto en una comunidad cerrada en Pomasqui, Quito
 
 53.414 € · Pomasqui, Quito · 132 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-12-03
@@ -58,6 +50,14 @@ https://realhunt.co/es/deal/ec-quito-house-83k-6yxm
 Una casa de tres plantas de 132 m² en una comunidad cerrada en Pomasqui, al norte de Quito. Sala y comedor, una cocina con armarios base y aéreos que se abre a un patio interior cubierto con lavandería, dormitorios en las plantas superiores y un espacio de aparcamiento en la entrada. Pidiendo €53.414, aproximadamente €405/m².
 
 https://realhunt.co/es/deal/ec-pomasqui-house-53k-zuo1
+
+### Casa moderna de 4 dormitorios con sauna y terraza de barbacoa en Quito
+
+87.172 € · Quito, Pichincha · 215 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-06
+
+Una casa moderna de 215 m² en una parcela de 246 m² en Quito, con 4 dormitorios, 5 cuartos de baño, 2 plazas de aparcamiento, una terraza con zona de barbacoa, una sauna, un baño turco, un sistema de alarma y un vigilante de seguridad. Las fotos muestran una sala luminosa de planta abierta, una cocina integrada nueva y una escalera flotante. Precio solicitado €82.768, aproximadamente €385/m².
+
+https://realhunt.co/es/deal/ec-quito-house-83k-6yxm
 
 ### Villa lista para entrar a vivir de 3 dormitorios con piscina privada y despacho en Guayaquil, Guayas
 

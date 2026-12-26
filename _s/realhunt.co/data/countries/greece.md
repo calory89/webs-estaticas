@@ -296,14 +296,6 @@ This traditional two-storey house stands about 3 km from the sea in Tourloti, Ea
 
 https://realhunt.co/deal/gr-tourloti-traditional-storey-house-sea-views-87k
 
-### Renovated 2-bedroom two-level house with garden and separate entrances in Akoumia, Crete
-
-€105,000 · Akoumia, Crete · 117 m² · 2 bedrooms · RealHunt score 89 · added 2026-11-28
-
-This renovated two-level house in the village of Akoumia has two separate entrances, giving each floor its own access. The ground floor has one bedroom, a bathroom and a kitchen, while the first floor has two bedrooms, a kitchen and a bathroom. A private garden and a balcony add outdoor space for dining and relaxing. The village is 39 km from Rethymno. It is located near the village central square. Asking €105,000, about €897/m².
-
-https://realhunt.co/deal/gr-akoumia-renovated-two-level-house-garden-105k
-
 ### Two-floor house of two apartments with a pergola roof terrace and sea views in Stavrochori
 
 €105,000 · Stavrochori, Makry Gialos, Crete · 160 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-20
@@ -311,6 +303,14 @@ https://realhunt.co/deal/gr-akoumia-renovated-two-level-house-garden-105k
 A house on two floors in Stavrochori (Makry Gialos, South East Crete), each floor an apartment of about 80 m², with a living room, a kitchen, two bedrooms and two bathrooms in all. A courtyard, a balcony, solar water heating, air conditioning, a parking area and a roof terrace with a pergola reached by an outside staircase, with views of the sea and the mountains. Asking €105,000, about €656/m².
 
 https://realhunt.co/deal/gr-stavrochori-house-105k-esa9
+
+### Renovated 2-bedroom two-level house with garden and separate entrances in Akoumia, Crete
+
+€105,000 · Akoumia, Crete · 117 m² · 2 bedrooms · RealHunt score 89 · added 2026-11-28
+
+This renovated two-level house in the village of Akoumia has two separate entrances, giving each floor its own access. The ground floor has one bedroom, a bathroom and a kitchen, while the first floor has two bedrooms, a kitchen and a bathroom. A private garden and a balcony add outdoor space for dining and relaxing. The village is 39 km from Rethymno. It is located near the village central square. Asking €105,000, about €897/m².
+
+https://realhunt.co/deal/gr-akoumia-renovated-two-level-house-garden-105k
 
 ### Move-in ready furnished house with terrace and fireplace in Komnina, Phthiotis, Central Greece
 
