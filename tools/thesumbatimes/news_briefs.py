@@ -4,6 +4,182 @@
 WA = "https://www.waingapu.com/"
 BRIEFS = [
 {'section': 'travel',
+ 'slug': 'waingapu-airport-police-drug-checks-crew-arrivals-umk-2026',
+ 'date': '2026-12-27',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'policia-test-drogas-tripulacion-pasajeros-aeropuerto-waingapu-umk-2026',
+           'id': 'polres-sumba-timur-tes-urine-awak-pesawat-penumpang-bandara-umk-2026'},
+ 'keywords': {'en': ['Waingapu airport',
+                     'Umbu Mehang Kunda airport',
+                     'Sumba airport security',
+                     'East Sumba police drug operation',
+                     'flying to Sumba New Year 2027'],
+              'es': ['aeropuerto de Waingapu',
+                     'aeropuerto Umbu Mehang Kunda',
+                     'seguridad aeropuerto Sumba',
+                     'operativo antidroga Sumba Oriental',
+                     'volar a Sumba Año Nuevo 2027'],
+              'id': ['Bandara UMK Waingapu',
+                     'Bandara Umbu Mehang Kunda',
+                     'keamanan bandara Sumba',
+                     'Operasi Sarang Narkoba Sumba Timur',
+                     'tes urine pilot pramugari']},
+ 'en': {'title': 'Police test Waingapu airport crew and arrivals for drugs',
+        'dek': 'East Sumba police urine-tested a pilot, co-pilot, two flight attendants and arriving passengers; all nine tests were '
+               'negative, Waingapu.Com reports.',
+        'answer': 'East Sumba police urine-tested four crew members and other arriving passengers, nine people in all, at Umbu Mehang '
+                  'Kunda airport in Waingapu on Saturday 26 December 2026. All results were negative and no drugs were found in baggage or '
+                  'cargo, Waingapu.Com reported.',
+        'keys': ['Police ran a drug operation at UMK airport, Waingapu, on Saturday 26 December 2026, with airport security, the air force '
+                 'and the airport police unit.',
+                 'A pilot, a co-pilot and two flight attendants were urine-tested after their aircraft landed safely.',
+                 'Arriving passengers were profiled and some were tested at random; nine people were tested in total, all negative.',
+                 'Baggage and the cargo warehouse were checked; no drugs were found, according to the report.',
+                 'Police say similar checks will be held without notice until the turn of the year, including at the port and nightlife '
+                 'venues.'],
+        'visitors': 'Expect spot checks at the airport and the port until the new year: allow extra time, keep your ID at hand and carry '
+                    'any prescribed medicine in its original packaging.',
+        'faq': [['Were any drugs found at Waingapu airport?',
+                 'No. Nine people took a urine test, all negative, and the checks of baggage and the cargo warehouse found no drugs, '
+                 'according to Waingapu.Com on 26 December 2026.'],
+                ['Will there be more checks?',
+                 'Police said similar checks will be held without notice until the turn of the year at places including the port, '
+                 'terminals, nightlife venues and boarding houses.']],
+        'body': '<p>East Sumba police tested the urine of an aircraft crew and of arriving passengers at Umbu Mehang Kunda (UMK) airport '
+                'in Waingapu on Saturday 26 December 2026, as part of a drug operation, Waingapu.Com reported the same day. Four crew '
+                'members, a pilot, a co-pilot and two flight attendants, were tested after their aircraft landed safely. Times are WITA '
+                '(UTC+8).</p><h2>What the operation covered</h2><p>The operation is called Operasi Sarang Narkoba (drug den operation). It '
+                'was led by the narcotics unit chief of the East Sumba police, Iptu I Gede Putu Parwata, with airport security staff '
+                '(Avsec) of the UMK airport unit, the air force and the airport police unit (KP3 Udara). Officers checked the arrivals '
+                "area, passengers' hand luggage and checked bags, and the cargo warehouse. Arriving passengers were profiled and some were "
+                'tested at random, with policewomen present for women. In total nine people, passengers and crew, took a urine test. All '
+                'were negative, and the baggage and cargo checks found no drugs, according to the report.</p><h2>What police '
+                'said</h2><p>Parwata said testing the crew is part of flight safety, because safety depends on the readiness of the people '
+                'who carry passengers as well as on the aircraft and its procedures. He thanked the airline for cooperating and said the '
+                'pilot and flight attendants took the test voluntarily. He added that similar checks will be held without notice until the '
+                'turn of the year at strategic places, including the port, terminals, nightlife venues and boarding houses. The report '
+                'does not name the airline or the flight. Our earlier reports on <a '
+                'href="/en/living/waingapu-port-drug-checks-ferry-passengers/">police checks on ferry passengers</a> and on the <a '
+                'href="/en/travel/waingapu-port-forkopimda-inspection-ferry-christmas-new-year-2026/">port inspection before Christmas</a> '
+                'cover the sea side.</p><h2>What it means for visitors, residents and investors</h2><p>This is one operation with a '
+                'negative result, not a new rule, and the report announces no change to flights, fares or airport procedures. For '
+                'visitors, the practical point is that spot checks are active at the airport and the port until the new year: allow extra '
+                'time, keep your ID at hand and carry any prescribed medicine in its original packaging. Residents should expect more '
+                'visible police presence at transport hubs, nightlife venues and boarding houses in the coming days. For investors, the '
+                "item shows police, airport staff and the airline working together on safety at the island's main airport, but it gives no "
+                'data on traffic or capacity.</p>'},
+ 'es': {'title': 'Policía hace test de drogas a tripulación y pasajeros en Waingapu',
+        'dek': 'La policía de Sumba Oriental hizo test de orina a un piloto, un copiloto, dos azafatas y pasajeros; los nueve resultados '
+               'fueron negativos.',
+        'answer': 'La policía de Sumba Oriental hizo test de orina a cuatro tripulantes y a otros pasajeros, nueve personas en total, en '
+                  'el aeropuerto Umbu Mehang Kunda de Waingapu el sábado 26 de diciembre de 2026. Todos los resultados fueron negativos y '
+                  'no se hallaron drogas en equipaje ni carga, informó Waingapu.Com.',
+        'keys': ['La policía hizo un operativo antidroga en el aeropuerto UMK de Waingapu el sábado 26 de diciembre de 2026, con seguridad '
+                 'aeroportuaria, la fuerza aérea y la unidad de policía aeroportuaria.',
+                 'Un piloto, un copiloto y dos azafatas se hicieron test de orina tras aterrizar su avión sin incidentes.',
+                 'A los pasajeros que llegaban se les hizo un perfilado y a algunos una prueba al azar; se hizo el test a nueve personas '
+                 'en total, todas con resultado negativo.',
+                 'Se revisaron equipajes y el almacén de carga; no se hallaron drogas, según la información.',
+                 'La policía dice que habrá controles similares sin aviso hasta el cambio de año, también en el puerto y en locales '
+                 'nocturnos.'],
+        'visitors': 'Habrá controles aleatorios en el aeropuerto y en el puerto hasta el año nuevo: deja margen de tiempo, lleva el '
+                    'documento de identidad a mano y los medicamentos recetados en su envase original.',
+        'faq': [['¿Se hallaron drogas en el aeropuerto de Waingapu?',
+                 'No. Nueve personas se hicieron un test de orina, todas con resultado negativo, y las revisiones de equipaje y del '
+                 'almacén de carga no hallaron drogas, según Waingapu.Com el 26 de diciembre de 2026.'],
+                ['¿Habrá más controles?',
+                 'La policía dijo que habrá controles similares sin aviso hasta el cambio de año en lugares como el puerto, las '
+                 'terminales, los locales nocturnos y las casas de huéspedes.']],
+        'body': '<p>La policía de Sumba Oriental hizo test de orina a una tripulación y a pasajeros que llegaban al aeropuerto Umbu Mehang '
+                'Kunda (UMK) de Waingapu el sábado 26 de diciembre de 2026, dentro de un operativo antidroga, informó Waingapu.Com el '
+                'mismo día. Cuatro tripulantes, un piloto, un copiloto y dos azafatas, se sometieron a la prueba tras aterrizar el avión '
+                'sin incidentes. Las horas son WITA (UTC+8).</p><h2>Qué abarcó el operativo</h2><p>Se llama Operasi Sarang Narkoba '
+                '(operación contra guaridas de droga). Lo dirigió el jefe de la unidad de narcóticos de la policía de Sumba Oriental, Iptu '
+                'I Gede Putu Parwata, junto con el personal de seguridad aeroportuaria (Avsec) de la unidad del aeropuerto UMK, la fuerza '
+                'aérea y la unidad de policía aeroportuaria (KP3 Udara). Los agentes revisaron la zona de llegadas, el equipaje de mano y '
+                'facturado de los pasajeros y el almacén de carga. A los pasajeros que llegaban se les hizo un perfilado y a algunos una '
+                'prueba de orina al azar, con policías mujeres presentes en el caso de las mujeres. En total nueve personas, entre '
+                'pasajeros y tripulación, se hicieron el test. Todos dieron negativo y las revisiones de equipaje y carga no hallaron '
+                'drogas, según la información.</p><h2>Qué dijo la policía</h2><p>Parwata explicó que el test a la tripulación forma parte '
+                'de la seguridad aérea, porque ésta depende de la preparación de quienes transportan a los pasajeros además del avión y '
+                'sus procedimientos. Agradeció la cooperación de la aerolínea y dijo que el piloto y las azafatas se hicieron la prueba de '
+                'forma voluntaria. Añadió que se harán controles similares sin aviso hasta el cambio de año en lugares estratégicos, entre '
+                'ellos el puerto, las terminales, los locales nocturnos y las casas de huéspedes. La información no nombra la aerolínea ni '
+                'el vuelo. Nuestras noticias anteriores sobre los <a '
+                'href="/es/living/waingapu-port-drug-checks-ferry-passengers/">controles policiales a pasajeros de ferri</a> y sobre la <a '
+                'href="/es/travel/puerto-waingapu-inspeccion-forkopimda-ferri-navidad-ano-nuevo-2026/">inspección del puerto antes de '
+                'Navidad</a> cubren el lado marítimo.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Es un operativo '
+                'con resultado negativo, no una norma nueva, y la información no anuncia cambios en vuelos, tarifas ni procedimientos del '
+                'aeropuerto. Para los visitantes, lo práctico es que hay controles aleatorios activos en el aeropuerto y en el puerto '
+                'hasta el año nuevo: conviene dejar margen de tiempo, llevar el documento de identidad a mano y viajar con cualquier '
+                'medicamento recetado en su envase original. Los residentes deben esperar más presencia policial visible en nodos de '
+                'transporte, locales nocturnos y casas de huéspedes en los próximos días. Para los inversores, la noticia muestra a la '
+                'policía, al personal del aeropuerto y a la aerolínea coordinándose en materia de seguridad en el principal aeropuerto de '
+                'la isla, pero no aporta datos de tráfico ni de capacidad.</p>'},
+ 'id': {'title': 'Polisi tes urine awak pesawat dan penumpang di Bandara Waingapu',
+        'dek': 'Polres Sumba Timur menguji urine pilot, kopilot, dua pramugari dan penumpang yang baru tiba di Bandara UMK; kesembilan '
+               'hasil negatif.',
+        'answer': 'Polres Sumba Timur menguji urine empat awak pesawat dan penumpang yang baru tiba, sembilan orang seluruhnya, di Bandara '
+                  'Umbu Mehang Kunda Waingapu pada Sabtu 26 Desember 2026. Semua hasil negatif dan tidak ada narkoba di bagasi maupun '
+                  'kargo, lapor Waingapu.Com.',
+        'keys': ['Polisi menggelar operasi narkoba di Bandara UMK Waingapu pada Sabtu 26 Desember 2026, bersama petugas Avsec, TNI AU, dan '
+                 'KP3 Udara.',
+                 'Satu pilot, satu kopilot, dan dua pramugari dites urine setelah pesawat mendarat dengan selamat.',
+                 'Penumpang yang tiba menjalani profiling dan sebagian dites acak; sembilan orang dites, semuanya negatif.',
+                 'Bagasi dan gudang kargo diperiksa; tidak ada narkoba ditemukan, menurut laporan itu.',
+                 'Polisi menyebut operasi serupa akan digelar mendadak sampai pergantian tahun, termasuk di pelabuhan dan tempat hiburan '
+                 'malam.'],
+        'visitors': 'Pemeriksaan mendadak berlangsung di bandara dan pelabuhan sampai tahun baru: sediakan waktu ekstra, siapkan kartu '
+                    'identitas, dan bawa obat resep dalam kemasan aslinya.',
+        'faq': [['Apakah ada narkoba ditemukan di Bandara Waingapu?',
+                 'Tidak. Sembilan orang menjalani tes urine dan semuanya negatif, serta pemeriksaan bagasi dan gudang kargo tidak '
+                 'menemukan narkoba, menurut Waingapu.Com pada 26 Desember 2026.'],
+                ['Apakah akan ada pemeriksaan lagi?',
+                 'Polisi menyebut operasi serupa akan digelar mendadak sampai pergantian tahun di sejumlah tempat, termasuk pelabuhan, '
+                 'terminal, tempat hiburan malam, dan rumah kos.']],
+        'body': '<p>Polres Sumba Timur menguji urine awak pesawat dan penumpang yang baru tiba di Bandara Umbu Mehang Kunda (UMK) Waingapu '
+                'pada Sabtu 26 Desember 2026, dalam rangka operasi narkoba, lapor Waingapu.Com pada hari yang sama. Empat awak pesawat, '
+                'yaitu satu pilot, satu kopilot, dan dua pramugari, menjalani tes setelah pesawat mendarat dengan selamat. Waktu dalam '
+                'WITA (UTC+8).</p><h2>Cakupan operasi</h2><p>Kegiatan ini bernama Operasi Sarang Narkoba. Operasi dipimpin Kasat '
+                'Resnarkoba Polres Sumba Timur, Iptu I Gede Putu Parwata, bersama petugas Avsec UPBU UMK, TNI AU, dan personel KP3 Udara. '
+                'Petugas memeriksa area kedatangan, barang bawaan dan bagasi penumpang, serta gudang kargo. Penumpang yang baru tiba '
+                'menjalani profiling dan sebagian dites urine secara acak, dengan pendampingan Polwan untuk penumpang perempuan. '
+                'Seluruhnya sembilan orang, penumpang dan awak pesawat, menjalani tes urine. Semuanya negatif, dan pemeriksaan bagasi '
+                'serta kargo tidak menemukan narkoba, menurut laporan itu.</p><h2>Keterangan polisi</h2><p>Parwata menjelaskan bahwa tes '
+                'terhadap awak pesawat adalah bagian dari keselamatan penerbangan, karena keselamatan bergantung pada kesiapan orang yang '
+                'membawa penumpang selain kondisi pesawat dan prosedurnya. Ia berterima kasih kepada maskapai yang kooperatif dan menyebut '
+                'pilot serta pramugari mengikuti tes secara sukarela. Ia menambahkan, operasi serupa akan digelar mendadak sampai '
+                'pergantian tahun di sejumlah lokasi strategis, termasuk pelabuhan, terminal, tempat hiburan malam, dan rumah kos. Laporan '
+                'tidak menyebut nama maskapai maupun penerbangannya. Berita kami sebelumnya tentang <a '
+                'href="/id/living/waingapu-port-drug-checks-ferry-passengers/">pemeriksaan penumpang kapal oleh polisi</a> dan <a '
+                'href="/id/travel/forkopimda-sumba-timur-sidak-pelabuhan-waingapu-kapal-nataru-2026/">sidak pelabuhan menjelang Natal</a> '
+                'mengulas sisi lautnya.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Ini satu operasi dengan hasil '
+                'negatif, bukan aturan baru, dan laporan tidak mengumumkan perubahan jadwal penerbangan, tarif, atau prosedur bandara. '
+                'Bagi pengunjung, hal praktisnya adalah pemeriksaan mendadak sedang berlangsung di bandara dan pelabuhan sampai tahun '
+                'baru: sediakan waktu ekstra, siapkan kartu identitas, dan bawa obat resep dalam kemasan aslinya. Warga dapat mengharapkan '
+                'kehadiran polisi yang lebih terlihat di simpul transportasi, tempat hiburan malam, dan rumah kos dalam beberapa hari ke '
+                'depan. Bagi investor, berita ini menunjukkan polisi, petugas bandara, dan maskapai bekerja sama soal keselamatan di '
+                'bandara utama pulau ini, tetapi tidak memberi data lalu lintas atau kapasitas.</p>'},
+ 'sources': [['Waingapu.Com: Bukan Hanya Penumpang, Pilot dan Pramugari di Bandara UMK Ikut Diperiksa Polisi (26 Dec 2026)',
+              'https://www.waingapu.com/bukan-hanya-penumpang-pilot-dan-pramugari-di-bandara-umk-ikut-diperiksa-polisi/']],
+ 'image': {'ai': False,
+           'credit': 'Indonesian Ministry of Transportation',
+           'license': 'Public domain',
+           'license_url': 'https://creativecommons.org/publicdomain/mark/1.0/',
+           'page': 'https://commons.wikimedia.org/wiki/File:WaingapuAirport4.jpg',
+           'w': 1280,
+           'h': 722,
+           'caption': {'en': 'File photo: the terminal of Umbu Mehang Kunda airport, Waingapu, East Sumba. It does not show the operation. '
+                             'Photo: Indonesian Ministry of Transportation, public domain.',
+                       'es': 'Foto de archivo: la terminal del aeropuerto Umbu Mehang Kunda, Waingapu, Sumba Oriental. No muestra el '
+                             'operativo. Foto: Ministerio de Transporte de Indonesia, dominio público.',
+                       'id': 'Foto arsip: terminal Bandara Umbu Mehang Kunda, Waingapu, Sumba Timur. Foto ini tidak menunjukkan '
+                             'operasinya. Foto: Kementerian Perhubungan RI, domain publik.'}}},
+
+{'section': 'travel',
  'slug': 'waingapu-port-forkopimda-inspection-ferry-christmas-new-year-2026',
  'slugs': {'es': 'puerto-waingapu-inspeccion-forkopimda-ferri-navidad-ano-nuevo-2026',
            'id': 'forkopimda-sumba-timur-sidak-pelabuhan-waingapu-kapal-nataru-2026'},
@@ -11,7 +187,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'img_key': 'waingapu-port-drug-checks-ferry-passengers',
  'image': {'ai': False,
            'credit': 'Herry Wibowo81',
