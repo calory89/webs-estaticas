@@ -1,24 +1,24 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 25 de diciembre de 2026, RealHunt publica 85 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 85 casas es de 126.986 € (857 € por m², calculado con las 85 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 224.324 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 26 de diciembre de 2026, RealHunt publica 86 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 86 casas es de 127.100 € (857 € por m², calculado con las 86 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 227.770 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 26 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 85 |
-| Precio de salida mediano | 126.986 € |
-| Precio mediano por m² | 857 € (85 casas de superficie conocida) |
-| Superficie mediana | 145 m² |
-| La más barata y la más cara | 54.029 € · 224.324 € |
+| Casas en RealHunt | 86 |
+| Precio de salida mediano | 127.100 € |
+| Precio mediano por m² | 857 € (86 casas de superficie conocida) |
+| Superficie mediana | 146 m² |
+| La más barata y la más cara | 54.029 € · 227.770 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 1,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Mayormente no por ahora: una prohibición federal impide que no canadienses compren viviendas en ciudades y pueblos grandes hasta el 1 de enero de 2027, con excepciones como titulares de permiso de trabajo y cónyuges de ciudadanos o residentes permanentes. La prohibición no cubre áreas rurales y pueblos pequeños, y el gobierno ha dicho que no tiene previsto simplemente extenderla, pero se está estudiando un sustituto. |
 | Impuesto anual sobre la vivienda | El impuesto sobre la propiedad lo fija cada ciudad como un porcentaje del valor tasado, desde alrededor del 0,3% en Vancouver hasta el 2,12% en Saint John en 2026. |
-| Fecha de estas cifras | 25 de diciembre de 2026 |
+| Fecha de estas cifras | 26 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 85 casas, de mejor a peor nota
+## Las 86 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -244,6 +244,14 @@ https://realhunt.co/es/deal/ca-nouvelle-house-165k-ossc
 Una casa grande de aproximadamente 368 m² en la avenida Boisvert 49 en Port-Cartier (Côte-Nord, Quebec), distribuida para dos hogares bajo un mismo techo: dos entradas independientes y una escalera interior compartida entre los pisos. Cuatro dormitorios, dos cuartos de baño, una cocina con isla, patio privado y una hermosa vista elevada sobre la ciudad, cerca de escuelas, un centro comercial y un centro de recreación. Precio solicitado C$270.000 (aproximadamente 174.723 €), aproximadamente 475 €/m².
 
 https://realhunt.co/es/deal/ca-port-cartier-house-175k-b24n
+
+### Casa familiar de cinco dormitorios con terraza y bañera de hidromasaje en Cape Broyle, Terranova
+
+227.770 € · Cape Broyle, Newfoundland, Canada · 348 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-26
+
+Casa de dos plantas y 348 m² en una parcela privada de unos 2.000 m² rodeada de árboles, en un pueblo costero al sur de St. John's. Tiene cinco dormitorios, dos baños completos y un aseo, cocina moderna de madera oscura con isla y sala familiar con chimenea de propano. La suite principal tiene techo abovedado, dos vestidores y baño propio. Fuera hay porche cubierto, una gran terraza trasera y bañera de hidromasaje privada, además de garaje integrado. En las fotos se ve bien cuidada y lista para entrar. El océano, los senderos y el parque provincial La Manche están cerca. Precio: 349.900 CAD (unos 227.800 €). Canadá limita la compra a no residentes en algunas zonas: conviene comprobarlo antes.
+
+https://realhunt.co/es/deal/ca-cape-broyle-house-228k-jo005
 
 ### Casa de tres dormitorios de los años 30 en el centro de Rivière-au-Tonnerre en la Côte-Nord
 

@@ -2,7 +2,7 @@
 
 Este es un directorio de 179 portales inmobiliarios de 54 países: los portales nacionales, las grandes webs de anuncios clasificados y los portales pensados para compradores extranjeros, cada uno con su dirección. Aparecen en el orden en que RealHunt los consulta cuando busca casas en ese país. Estar en la lista no es una recomendación ni una valoración.
 
-Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
+Actualizado el 26 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
 
 ## España
 
@@ -125,14 +125,14 @@ RealHunt: 500 casas revisadas, https://realhunt.co/es/homes/denmark
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 211 casas revisadas, https://realhunt.co/es/homes/sweden
+RealHunt: 219 casas revisadas, https://realhunt.co/es/homes/sweden
 
 ## Noruega
 
 1. [FINN](https://www.finn.no/)
 2. [Hjem.no](https://hjem.no/)
 
-RealHunt: 13 casas revisadas, https://realhunt.co/es/homes/norway
+RealHunt: 15 casas revisadas, https://realhunt.co/es/homes/norway
 
 ## Finlandia
 
@@ -240,7 +240,7 @@ RealHunt: 884 casas revisadas, https://realhunt.co/es/homes/united-states
 3. [RE/MAX CA](https://www.remax.ca/)
 4. [Point2](https://www.point2homes.com/)
 
-RealHunt: 85 casas revisadas, https://realhunt.co/es/homes/canada
+RealHunt: 86 casas revisadas, https://realhunt.co/es/homes/canada
 
 ## México
 

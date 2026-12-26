@@ -2,9 +2,9 @@
 
 Among the 31 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€262/m²), Bolivia (€314/m²), Thailand (€334/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Bulgaria (€48,500) and Finland (€49,000).
 
-Medians of 3,281 listings in 46 countries, each checked by a person, on 25 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 3,292 listings in 46 countries, each checked by a person, on 26 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
-Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
+Updated 26 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
 ## The table
 
@@ -29,15 +29,15 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Serbia (small sample) | 8 | €86,000 | €527 | 8 | 193 m² | €50,000 | €189,000 | 7 | 90 |
 | Ecuador | 18 | €68,380 | €542 | 18 | 140 m² | €41,052 | €132,023 | 6 | 84 |
 | Uruguay | 17 | €107,436 | €547 | 17 | 173 m² | €23,489 | €186,300 | 7 | 87 |
-| Sweden | 211 | €71,610 | €611 | 193 | 115 m² | €17,283 | €178,900 | 31 | 84 |
+| Sweden | 219 | €69,006 | €608 | 201 | 115 m² | €17,283 | €178,900 | 36 | 84 |
 | Chile (small sample) | 7 | €94,292 | €615 | 7 | 160 m² | €63,980 | €210,220 | 6 | 86 |
-| Norway | 13 | €149,647 | €649 | 12 | 237 m² | €65,431 | €214,741 | 11 | 87 |
+| Norway | 15 | €149,647 | €649 | 14 | 237 m² | €65,431 | €215,679 | 13 | 86 |
 | Argentina (small sample) | 7 | €112,428 | €760 | 7 | 120 m² | €71,063 | €186,896 | 4 | 84 |
 | Poland | 75 | €71,971 | €776 | 75 | 110 m² | €26,722 | €226,337 | 51 | 86 |
 | Slovenia | 15 | €105,000 | €787 | 15 | 143 m² | €29,000 | €229,000 | 15 | 87 |
 | Croatia (small sample) | 4 | €110,000 | €792 | 4 | 153 m² | €25,000 | €125,000 | 2 | 88 |
 | Senegal | 11 | €205,200 | €804 | 11 | 240 m² | €115,000 | €245,000 | 3 | 87 |
-| Canada | 85 | €126,986 | €857 | 85 | 145 m² | €54,029 | €224,324 | 12 | 84 |
+| Canada | 86 | €127,100 | €857 | 86 | 146 m² | €54,029 | €227,770 | 12 | 84 |
 | United States | 884 | €172,833 | €881 | 884 | 190 m² | €30,090 | €1,007,610 | 36 | 84 |
 | Turkey (small sample) | 4 | €179,000 | €881 | 4 | 210 m² | €160,000 | €185,000 | 1 | 90 |
 | France | 412 | €115,000 | €962 | 409 | 117 m² | €28,000 | €227,000 | 79 | 83 |
@@ -59,7 +59,7 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,281 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,292 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

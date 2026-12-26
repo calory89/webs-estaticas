@@ -36,7 +36,7 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 - [€76,721 · 3-bedroom house with an attached garage near Lake Schryer, Montpellier](https://realhunt.co/deal/ca-montpellier-house-77k-e76s) · Montpellier, Quebec · score 91 · 214 m² · 3 bed
 - [€185,115 · 4-bedroom brick house with a landscaped yard and lake views in Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · score 91 · 1258 m² · 4 bed
 
-[All 85 homes in Canada](https://realhunt.co/homes/canada)
+[All 86 homes in Canada](https://realhunt.co/homes/canada)
 
 [Costs, taxes and sources for Canada](https://realhunt.co/costs/canada) · [Buying-cost calculator for Canada](https://realhunt.co/buying-costs/canada) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -67,4 +67,4 @@ Tax on rental income: Non-residents have 25% of gross rent withheld, but they ca
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/canada (RealHunt, 2026-12-25)
+Source: https://realhunt.co/guide/canada (RealHunt, 2026-12-26)

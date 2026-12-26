@@ -1,24 +1,24 @@
 # Cheap homes in Canada: key facts and every home on RealHunt
 
-On 25 December 2026, RealHunt lists 85 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 85 homes is €126,986 (€857 per m², from the 85 homes with a known size); the cheapest costs €54,029 and the most expensive €224,324. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
+On 26 December 2026, RealHunt lists 86 homes for sale in Canada, each one checked by a person. In Canada, the median asking price of those 86 homes is €127,100 (€857 per m², from the 86 homes with a known size); the cheapest costs €54,029 and the most expensive €227,770. Taxes and fees add about 1.5–4% to the price of a home in Canada (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/canada · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/canada · Updated 26 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 85 |
-| Median asking price | €126,986 |
-| Median price per m² | €857 (85 homes with a known size) |
-| Median size | 145 m² |
-| Cheapest and most expensive | €54,029 · €224,324 |
+| Homes on RealHunt | 86 |
+| Median asking price | €127,100 |
+| Median price per m² | €857 (86 homes with a known size) |
+| Median size | 146 m² |
+| Cheapest and most expensive | €54,029 · €227,770 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Mostly not for now: a federal ban stops non-Canadians from buying homes in cities and larger towns until January 1, 2027, with exceptions such as work permit holders and spouses of citizens or permanent residents. The ban does not cover rural areas and small towns, and the government has said it does not plan simply to extend it, but a replacement is being studied. |
 | Yearly property tax | Property tax is set by each city as a share of assessed value, from about 0.3% in Vancouver to 2.12% in Saint John in 2026. |
-| Date of these figures | 25 December 2026 |
+| Date of these figures | 26 December 2026 |
 
 ## Costs and taxes
 
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/canada
 
-## The 85 homes, best score first
+## The 86 homes, best score first
 
 ### Updated 2-bed house in Glace Bay, Nova Scotia
 
@@ -244,6 +244,14 @@ https://realhunt.co/deal/ca-nouvelle-house-165k-ossc
 A large house of about 368 m² at 49 Boisvert Avenue in Port-Cartier (Côte-Nord, Quebec), laid out for two households under one roof: two independent entrances and a shared inner staircase between the floors. Four bedrooms, two bathrooms, a kitchen island, a private yard and a fine elevated view over the town, close to schools, a shopping centre and a recreation centre. Asking C$270,000 (about €174,723), about €475/m².
 
 https://realhunt.co/deal/ca-port-cartier-house-175k-b24n
+
+### Five-Bedroom Family Home with Deck and Hot Tub in Cape Broyle, Newfoundland
+
+€227,770 · Cape Broyle, Newfoundland, Canada · 348 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-26
+
+A two-storey home of 348 m² on a private half-acre lot ringed by trees, in a coastal village south of St. John's. It has five bedrooms, two full bathrooms and a toilet, a modern dark-wood kitchen with an island, and a family room with a propane fireplace. The main suite has a vaulted ceiling, two walk-in closets and its own bathroom. Outside there is a covered porch, a big rear deck and a private hot tub, plus a built-in garage. It looks well-kept and move-in ready in the photos. The ocean, trails and La Manche Provincial Park are close. Asking CAD 349,900 (about €227,800). Canada limits home purchases by non-residents in some areas, so check the rules first.
+
+https://realhunt.co/deal/ca-cape-broyle-house-228k-jo005
 
 ### 1930s three-bedroom house in the centre of Rivière-au-Tonnerre on the Côte-Nord
 

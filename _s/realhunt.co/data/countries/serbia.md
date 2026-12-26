@@ -1,8 +1,8 @@
 # Cheap homes in Serbia: key facts and every home on RealHunt
 
-On 25 December 2026, RealHunt lists 8 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 8 homes is €86,000 (€527 per m², from the 8 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 8 homes this is a small sample, so the median for Serbia is a rough guide.
+On 26 December 2026, RealHunt lists 8 homes for sale in Serbia, each one checked by a person. In Serbia, the median asking price of those 8 homes is €86,000 (€527 per m², from the 8 homes with a known size); the cheapest costs €50,000 and the most expensive €189,000. With 8 homes this is a small sample, so the median for Serbia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/serbia · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/serbia · Updated 26 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://realhunt.co/data/countries/serbia.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/serbia.json · PDF: https://rea
 | Median size | 193 m² |
 | Cheapest and most expensive | €50,000 · €189,000 |
 | Median RealHunt score (70 to 98) | 90 |
-| Date of these figures | 25 December 2026 |
+| Date of these figures | 26 December 2026 |
 
 ## The 8 homes, best score first
 

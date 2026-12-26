@@ -2,16 +2,16 @@
 
 The median home on RealHunt costs 1.5 years of average net pay in Germany and 8 in the Netherlands, among the 11 countries with at least 10 homes and Eurostat earnings data. In Germany that is a median asking price of €55,000 against net earnings of €36,535 a year.
 
-Prices: 1,781 homes on RealHunt, 25 December 2026. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
+Prices: 1,789 homes on RealHunt, 26 December 2026. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
 
-Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.csv
+Updated 26 December 2026. Source: RealHunt, https://realhunt.co/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.csv
 
 ## The table
 
 | Country | Years of net pay | Median asking price | Net earnings a year (2025) | Homes |
 | --- | --- | --- | --- | --- |
 | Germany | 1.5 | €55,000 | €36,535 | 21 |
-| Sweden | 1.8 | €71,610 | €38,950 | 211 |
+| Sweden | 1.8 | €69,006 | €38,950 | 219 |
 | Denmark | 1.9 | €86,400 | €45,430 | 500 |
 | Bulgaria | 3.4 | €48,500 | €14,450 | 25 |
 | Italy | 3.5 | €98,000 | €27,788 | 125 |
@@ -25,7 +25,7 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/years-o
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,281 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,292 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Years = median asking price ÷ annual net earnings. It ignores taxes and fees of the purchase, interest and living costs: it is a yardstick to compare countries, not the time needed to save for a home.
 - Earnings are national averages for 2025; homes are where RealHunt has found them, often in cheaper regions than the national average. Countries Eurostat does not publish for that year (Norway, Switzerland, the United Kingdom, the United States, Japan and others) are left out.

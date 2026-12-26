@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 - [121.595 € · Casa familiar bien cuidada con gran jardín y dos terrazas en Malm](https://realhunt.co/es/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · nota 88 · 188 m² · 3 dorm.
 - [210.990 € · Villa del director de 1906, de estilo suizo, con vistas al fiordo en Stongfjorden](https://realhunt.co/es/deal/no-stongfjorden-villa-211k-sb008) · Stongfjorden, Askvoll, Noruega · nota 87 · 354 m² · 5 dorm.
 
-[Las 13 casas en Noruega](https://realhunt.co/es/homes/norway)
+[Las 15 casas en Noruega](https://realhunt.co/es/homes/norway)
 
 [Gastos, impuestos y fuentes de Noruega](https://realhunt.co/es/costs/norway) · [Calculadora de gastos de compra para Noruega](https://realhunt.co/es/buying-costs/norway) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -66,4 +66,4 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/norway (RealHunt, 2026-12-25)
+Fuente: https://realhunt.co/es/guide/norway (RealHunt, 2026-12-26)

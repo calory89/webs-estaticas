@@ -1,24 +1,24 @@
 # Casas baratas en Noruega: datos clave y todas las casas de RealHunt
 
-A 25 de diciembre de 2026, RealHunt publica 13 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 13 casas es de 149.647 € (649 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 214.741 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
+A 26 de diciembre de 2026, RealHunt publica 15 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 15 casas es de 149.647 € (649 € por m², calculado con las 14 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 215.679 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 25 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 26 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.es.pdf
 
 ## Datos clave
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 13 |
+| Casas en RealHunt | 15 |
 | Precio de salida mediano | 149.647 € |
-| Precio mediano por m² | 649 € (12 casas de superficie conocida) |
+| Precio mediano por m² | 649 € (14 casas de superficie conocida) |
 | Superficie mediana | 237 m² |
-| La más barata y la más cara | 65.431 € · 214.741 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| La más barata y la más cara | 65.431 € · 215.679 € |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Cualquiera con los fondos puede comprar una propiedad en Noruega, y una parcela construida de hasta 2 decáreas normalmente no necesita concesión (konsesjon) ni autodeclaración; ser propietario de una propiedad no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Algunos municipios cobran impuesto sobre la propiedad (eiendomsskatt), como máximo el 4 por mil del valor tras una reducción de al menos el 30%, y algunos aplican además una deducción básica; muchos no cobran nada. |
-| Fecha de estas cifras | 25 de diciembre de 2026 |
+| Fecha de estas cifras | 26 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -50,7 +50,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/norway
 
-## Las 13 casas, de mejor a peor nota
+## Las 15 casas, de mejor a peor nota
 
 ### Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde
 
@@ -139,6 +139,22 @@ https://realhunt.co/es/deal/no-mandalen-house-188k-bv101
 Pequeña finca de unos 71.000 m² junto al pueblo de Lyngstad, a orillas del fiordo, con una casa principal de 331 m² cuya parte más antigua es de hacia 1890. Se ha ampliado y modernizado en los últimos 20 años: amplia cocina gris con encimeras de madera, salones abiertos con vigas, una segunda cocina blanca arriba, cuatro dormitorios y dos baños. El tejado se cambió en 2014. Hay un gran granero, cochera, tierra de cultivo y unas 3,5 hectáreas de bosque. Al ser finca agrícola, la compra puede requerir una concesión del municipio. Precio: 2.290.000 NOK (unos 214.700 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
 
 https://realhunt.co/es/deal/no-lyngstad-farmhouse-215k-ly116
+
+### Casa negra ampliada de 335 m² con gran terraza y vistas a las montañas en Surnadal
+
+215.679 € · Surnadal, Møre og Romsdal, Norway · 335 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-26
+
+Gran casa de madera negra de 1954, ampliada después hasta 335 m², con vistas abiertas a los campos y montañas de Surnadal. La cocina blanca y el enorme salón son de alrededor de 2010; hay cuatro dormitorios, baño alicatado, dos aseos y lavadero. Una terraza ancha recorre tres lados de la casa. La electricidad y la fontanería están en su mayoría renovadas, hay dos bombas de calor y se entra directamente al garaje doble, con altillo acondicionado. Parcela propia de 717 m². Precio: 2.300.000 NOK (unos 215.700 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-surnadal-house-216k-hv066
+
+### Casa amarilla con cocina de 2021 y vistas a las montañas en Ibestad, Noruega ártica
+
+121.906 € · Ibestad, Troms, Norway · 158 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-26
+
+Alegre casa amarilla de 1962, 158 m² en tres plantas, en el municipio insular de Ibestad, cerca de Harstad, con vistas a las montañas. La cocina nueva de 2021 tiene frentes grises y electrodomésticos modernos. El salón, alargado y con ventanales, sale a una terraza cubierta; hay cuatro dormitorios y una sala con chimenea en el sótano. Bomba de calor y garaje independiente con cuarto de aficiones y trastero. El baño, con bañera y ducha, es de estilo más antiguo. Parcela propia de 1.003 m². Precio: 1.300.000 NOK (unos 121.900 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
+
+https://realhunt.co/es/deal/no-hamnvik-house-122k-bv991
 
 ### Casa de campo con gran jardín y vistas al fiordo en la isla de Ytterøya
 

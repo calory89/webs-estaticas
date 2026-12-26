@@ -1,8 +1,8 @@
 {
  "noindex_copies": 11,
  "written_by_hand": {
-  "pages": 3397,
-  "words": 6351515,
+  "pages": 3408,
+  "words": 6371487,
   "english": 38,
   "failed": [
    {
@@ -38,17 +38,17 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
+    "url": "https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430",
     "english": 1,
-    "words": 1804,
+    "words": 1821,
     "hits": [
      "map"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430",
+    "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
     "english": 1,
-    "words": 1821,
+    "words": 1804,
     "hits": [
      "map"
     ]
@@ -285,35 +285,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2452,
+ "twins": 2455,
  "groups": {
   "homes": {
-   "pages": 3281,
-   "twins": 3281,
+   "pages": 3292,
+   "twins": 3292,
    "words": 0,
    "english": 0,
-   "by_hand": 3281,
+   "by_hand": 3292,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1781,
-   "twins": 1781,
-   "words": 1824926,
+   "pages": 1784,
+   "twins": 1784,
+   "words": 1828714,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3760,
+   "words": 3711,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.8
+   "spanish_pct": 85.61
   },
   "content": {
    "pages": 713,
    "twins": 711,
-   "words": 591856,
+   "words": 591980,
    "english": 88,
    "by_hand": 46,
    "spanish_pct": 99.99

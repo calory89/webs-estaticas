@@ -1,10 +1,10 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 270 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 18 countries, most of them in Denmark (71), Sweden (37), Italy (34).
+Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 270 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 18 countries, most of them in Denmark (71), Sweden (40), Italy (34).
 
-From 3,281 listings checked by a person, 25 December 2026. A home counts in one price band only.
+From 3,292 listings checked by a person, 26 December 2026. A home counts in one price band only.
 
-Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
+Updated 26 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
 ## The table
 
@@ -14,7 +14,7 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Country | Homes in band | Median size | Median €/m² | Bedrooms (median) | Best-scored home |
 | --- | --- | --- | --- | --- | --- |
 | Denmark | 71 | 150 m² | €263 | 4 | [220 m² farmhouse on a 9,200 m² plot outside Fjerritslev](https://realhunt.co/deal/dk-aalegaardsmark-farmhouse-46k-9769), €46,247, score 95 |
-| Sweden | 37 | 98 m² | €399 | 3 | [Former village shop turned 250 m² house with lake views in Hassela](https://realhunt.co/deal/se-hassela-house-37k-5261), €36,890, score 95 |
+| Sweden | 40 | 98 m² | €399 | 3 | [Former village shop turned 250 m² house with lake views in Hassela](https://realhunt.co/deal/se-hassela-house-37k-5261), €36,890, score 95 |
 | Italy | 34 | 55 m² | €549 | 1 | [Four-level village house with sea and mountain views in Sangineto, Calabria](https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976), €22,000, score 93 |
 | Thailand | 29 | 120 m² | €314 | 2 | [2-storey house in Na Yai Am, Chanthaburi](https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2), €26,431, score 94 |
 | United States | 26 | 167 m² | €246 | 3 | [3-bedroom house on nearly 1.5 acres with a greenhouse and two-car garage in Shreveport](https://realhunt.co/deal/us-shreveport-house-46k-f4n0), €46,292, score 94 |
@@ -48,7 +48,7 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Country | Homes in band | Median size | Median €/m² | Bedrooms (median) | Best-scored home |
 | --- | --- | --- | --- | --- | --- |
 | Denmark | 259 | 163 m² | €432 | 4 | [198 m² family villa near the Limfjord for under €80k](https://realhunt.co/deal/dk-ranum-79k-6d9fbd), €79,800, score 98 |
-| Sweden | 147 | 114 m² | €634 | 3 | [Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989), €62,300, score 93 |
+| Sweden | 152 | 114 m² | €628 | 3 | [Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989), €62,300, score 93 |
 | France | 142 | 103 m² | €730 | 3 | [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), €95,700, score 92 |
 | United States | 133 | 154 m² | €510 | 3 | [Move-in ready 2-bed house in Chapmanville, West Virginia](https://realhunt.co/deal/chapmanville-82875), €82,875, score 95 |
 | Spain | 80 | 86 m² | €938 | 2 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718), €69,000, score 95 |
@@ -103,9 +103,9 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | South Africa | 12 | 288 m² | €483 | 3 | [5-bedroom house with garden and pool in Brakpan, Gauteng](https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k), €142,166, score 91 |
 | Uruguay | 9 | 115 m² | €1,503 | 3 | [House in good condition with wood stove and beach nearby in Cerros de los Rochas, Rocha](https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k), €164,607, score 88 |
 | Brazil | 8 | 166 m² | €1,504 | 3 | [Country house with panoramic views and pool in Itatiba, São Paulo State](https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k), €100,733, score 94 |
+| Norway | 8 | 237 m² | €772 | 4 | [Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045), €195,986, score 90 |
 | Slovenia | 7 | 129 m² | €1,040 | 1 | [Well maintained detached house with garden and fireplace in Spodnji Ivanjci, Pomurje](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k), €140,000, score 91 |
 | United Kingdom | 7 | 85 m² | €1,806 | 2 | [Refurbished period townhouse with a double garage in Lack village, County Fermanagh](https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k), €198,400, score 83 |
-| Norway | 7 | 237 m² | €759 | 4 | [Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045), €195,986, score 90 |
 | Tunisia | 6 | 250 m² | €604 | 3 | [New single-storey 3-bedroom villa with garden and garage in Djerba](https://realhunt.co/deal/tn-djerba-villa-103k-hz2p), €102,734, score 92 |
 | Japan | 5 | 333 m² | €362 | 3 | [Single-storey 337 m² house with a Taisho-era storehouse on a 1,545 m² corner plot in Agano](https://realhunt.co/deal/jp-agano-house-124k-ioen), €118,372, score 82 |
 | Senegal | 5 | 240 m² | €767 | 4 | [4-bedroom villa that can be two homes, in Somone](https://realhunt.co/deal/sn-somone-villa-152k-eoaz), €152,000, score 93 |
@@ -135,7 +135,7 @@ Updated 25 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,281 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,292 chosen listings (47% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

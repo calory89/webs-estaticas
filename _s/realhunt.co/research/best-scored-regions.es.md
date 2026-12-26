@@ -2,9 +2,9 @@
 
 Entre las 138 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Løkken, Dinamarca (93, precio mediano de 46.917 €); Silesia, Polonia (93, precio mediano de 60.547 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 25 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 26 de diciembre de 2026.
 
-Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 26 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -27,12 +27,11 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Gauteng | Sudáfrica | 26 | 89 | 92 | 59.049 € | 293 € |
 | Funen | Dinamarca | 19 | 89 | 94 | 93.100 € | 717 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
-| Newfoundland | Canadá | 12 | 88 | 90 | 123.400 € | 642 € |
+| Newfoundland | Canadá | 13 | 88 | 90 | 123.400 € | 642 € |
 | Vidin | Bulgaria | 9 | 88 | 91 | 45.000 € | 253 € |
 | La Chorrera | Panamá | 5 | 88 | 90 | 80.098 € | 353 € |
 | Crete | Grecia | 51 | 87 | 93 | 110.000 € | 994 € |
 | East Jutland | Dinamarca | 19 | 87 | 94 | 119.900 € | 729 € |
-| Västerbotten | Suecia | 12 | 87 | 92 | 59.000 € | 437 € |
 | West and South Zealand | Dinamarca | 10 | 87 | 91 | 113.200 € | 810 € |
 | Laconia | Grecia | 9 | 87 | 91 | 93.000 € | 808 € |
 | Santa Cruz | Bolivia | 9 | 87 | 91 | 59.717 € | 279 € |
@@ -68,6 +67,7 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Lot-et-Garonne | Francia | 16 | 85 | 91 | 128.400 € | 901 € |
 | Kalmar County | Suecia | 15 | 85 | 88 | 69.006 € | 596 € |
 | Haute-Vienne | Francia | 14 | 85 | 92 | 98.975 € | 667 € |
+| Västerbotten | Suecia | 14 | 85 | 92 | 56.420 € | 476 € |
 | Kronoberg | Suecia | 12 | 85 | 88 | 78.120 € | 576 € |
 | Ohio | Estados Unidos | 12 | 85 | 95 | 163.490 € | 997 € |
 | Maine | Estados Unidos | 10 | 85 | 87 | 219.544 € | 980 € |
@@ -154,7 +154,7 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.281 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.292 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

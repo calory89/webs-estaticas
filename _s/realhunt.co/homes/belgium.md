@@ -1,6 +1,6 @@
 Title: Houses for sale in Belgium (4, from €99,000) · RealHunt
 URL: https://realhunt.co/homes/belgium
-Updated: 2026-12-25
+Updated: 2026-12-26
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Belgium
@@ -11,11 +11,11 @@ List last changed 20 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 22 days on RealHunt](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
-- [CheapestNew€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 5 days on RealHunt](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
-- [Most space for the moneyNew€249,0005-bedroom detached house on 1,836 m²Blaton, Hainaut327 m² · 5 bed · €761/m² · 11 days on RealHunt](https://realhunt.co/deal/be-blaton-house-249k-5ri0)
+- [Best score€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 23 days on RealHunt](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
+- [CheapestNew€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 6 days on RealHunt](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
+- [Most space for the moneyNew€249,0005-bedroom detached house on 1,836 m²Blaton, Hainaut327 m² · 5 bed · €761/m² · 12 days on RealHunt](https://realhunt.co/deal/be-blaton-house-249k-5ri0)
 
-RealHunt lists 4 houses for sale in Belgium today, priced from €99,000 to €249,900. The cheapest costs €99,000: [4-bedroom house with annex in a 2,773 m² private park in Herstal, Liège](https://realhunt.co/deal/be-herstal-house-99k-wi6v), in Herstal (199 m², 4 bedrooms). The median price is €249,000 (€1,131/m²), against €106,500 (€787/m²) for the 3281 homes on RealHunt in 46 countries.
+RealHunt lists 4 houses for sale in Belgium today, priced from €99,000 to €249,900. The cheapest costs €99,000: [4-bedroom house with annex in a 2,773 m² private park in Herstal, Liège](https://realhunt.co/deal/be-herstal-house-99k-wi6v), in Herstal (199 m², 4 bedrooms). The median price is €249,000 (€1,131/m²), against €106,500 (€783/m²) for the 3292 homes on RealHunt in 46 countries.
 
 Homes
 4
@@ -35,16 +35,16 @@ Median size
 Top score
 91
 
-Data of 25 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 26 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Belgium)
 
-- [Score 91€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 22 days on RealHuntA house set in a landscaped 2,773 m² park with mature trees and no overlooking neighbours, with several sunny terraces.](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
-- [Score 85New€249,0005-bedroom detached house on 1,836 m²Blaton, Hainaut327 m² · 5 bed · €761/m² · 11 days on RealHuntA spacious three-sided house with 230 m² of living space, 5 bedrooms, 130 m² of outbuildings and a terrace on a 1,836 m² plot in Blaton, partly…](https://realhunt.co/deal/be-blaton-house-249k-5ri0)
-- [Score 83New€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 5 days on RealHuntA spacious house of 176 m² on a 225 m² plot very close to the centre of Herstal, near Liège.](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
-- [Score 78€249,900Renovated 112 m² town-centre flat with energy rating AMarche-en-Famenne, Luxembourg province112 m² · 1 bed · €2,231/m² · 35 days on RealHuntCommunity fee not statedA large flat of about 112 m² in the heart of Marche-en-Famenne, renovated in 2017 and described as ready to move into.](https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
+- [Score 91€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 23 days on RealHuntA house set in a landscaped 2,773 m² park with mature trees and no overlooking neighbours, with several sunny terraces.](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
+- [Score 85New€249,0005-bedroom detached house on 1,836 m²Blaton, Hainaut327 m² · 5 bed · €761/m² · 12 days on RealHuntA spacious three-sided house with 230 m² of living space, 5 bedrooms, 130 m² of outbuildings and a terrace on a 1,836 m² plot in Blaton, partly…](https://realhunt.co/deal/be-blaton-house-249k-5ri0)
+- [Score 83New€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 6 days on RealHuntA spacious house of 176 m² on a 225 m² plot very close to the centre of Herstal, near Liège.](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
+- [Score 78€249,900Renovated 112 m² town-centre flat with energy rating AMarche-en-Famenne, Luxembourg province112 m² · 1 bed · €2,231/m² · 36 days on RealHuntCommunity fee not statedA large flat of about 112 m² in the heart of Marche-en-Famenne, renovated in 2017 and described as ready to move into.](https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
 
 ### Compare the 4 homes, cheapest first
 
@@ -97,7 +97,7 @@ By feature [With a terrace 3](https://realhunt.co/cheap-houses/with-a-terrace-in
 
 Neighbouring countries [Netherlands 18](https://realhunt.co/homes/netherlands) [Germany 20](https://realhunt.co/homes/germany) [France 355](https://realhunt.co/homes/france)
 
-By country [United States 864](https://realhunt.co/homes/united-states) [Denmark 500](https://realhunt.co/homes/denmark) [France 355](https://realhunt.co/homes/france) [Sweden 211](https://realhunt.co/homes/sweden) [Spain 184](https://realhunt.co/homes/spain) [Greece 120](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 85](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Norway 13](https://realhunt.co/homes/norway) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 864](https://realhunt.co/homes/united-states) [Denmark 500](https://realhunt.co/homes/denmark) [France 355](https://realhunt.co/homes/france) [Sweden 219](https://realhunt.co/homes/sweden) [Spain 184](https://realhunt.co/homes/spain) [Greece 119](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 86](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Norway 15](https://realhunt.co/homes/norway) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
 
 How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 4 of these 4 homes were checked against the original listing in the last 30 days.
 
@@ -108,4 +108,4 @@ These listings come from green-acres.fr (3), green-acres.be (1). RealHunt is not
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Belgium](https://realhunt.co/sitemap/belgium)
 
 ---
-Source: https://realhunt.co/homes/belgium (RealHunt, 2026-12-25). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/belgium (RealHunt, 2026-12-26). Licence CC BY 4.0: quote it with a link to the page.

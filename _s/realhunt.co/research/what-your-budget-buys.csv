@@ -1,6 +1,6 @@
 ﻿country,band_from_eur,band_to_eur,homes,homes_with_size,median_size_sqm,median_eur_per_sqm,median_bedrooms,best_home_url,best_home_price_eur,best_home_score
 Denmark,0,50000,71,70,150,263,4,https://realhunt.co/deal/dk-aalegaardsmark-farmhouse-46k-9769,46247,95
-Sweden,0,50000,37,35,98,399,3,https://realhunt.co/deal/se-hassela-house-37k-5261,36890,95
+Sweden,0,50000,40,38,98,399,3,https://realhunt.co/deal/se-hassela-house-37k-5261,36890,95
 Italy,0,50000,34,23,55,549,1,https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976,22000,93
 Thailand,0,50000,29,29,120,314,2,https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2,26431,94
 United States,0,50000,26,26,167,246,3,https://realhunt.co/deal/us-shreveport-house-46k-f4n0,46292,94
@@ -29,7 +29,7 @@ Ecuador,0,50000,1,1,,,5,https://realhunt.co/deal/ec-los-claveles-house-41k-2in2,
 Paraguay,0,50000,1,1,,,2,https://realhunt.co/deal/py-barrio-canadita-house-50k-4817,49618,86
 Croatia,0,50000,1,1,,,1,https://realhunt.co/deal/hr-cestica-house-25k-1m47,25000,90
 Denmark,50001,100000,259,258,163,432,4,https://realhunt.co/deal/dk-ranum-79k-6d9fbd,79800,98
-Sweden,50001,100000,147,131,114,634,3,https://realhunt.co/deal/se-skivarp-62k-1795989,62300,93
+Sweden,50001,100000,152,136,114,628,3,https://realhunt.co/deal/se-skivarp-62k-1795989,62300,93
 France,50001,100000,142,140,103,730,3,https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k,95700,92
 United States,50001,100000,133,133,154,510,3,https://realhunt.co/deal/chapmanville-82875,82875,95
 Spain,50001,100000,80,77,86,938,2,https://realhunt.co/deal/es-lijar-69k-658718,69000,95
@@ -79,9 +79,9 @@ Panama,100001,200000,16,16,230,574,3,https://realhunt.co/deal/pa-sora-furnished-
 South Africa,100001,200000,12,12,288,483,3,https://realhunt.co/deal/za-brakpan-five-bedroom-house-garden-pool-142k,142166,91
 Uruguay,100001,200000,9,9,115,1503,3,https://realhunt.co/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k,164607,88
 Brazil,100001,200000,8,8,166,1504,3,https://realhunt.co/deal/br-itatiba-country-house-panoramic-views-pool-101k,100733,94
+Norway,100001,200000,8,8,237,772,4,https://realhunt.co/deal/no-syvde-house-196k-hb045,195986,90
 Slovenia,100001,200000,7,7,129,1040,1,https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k,140000,91
 United Kingdom,100001,200000,7,7,85,1806,2,https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k,198400,83
-Norway,100001,200000,7,7,237,759,4,https://realhunt.co/deal/no-syvde-house-196k-hb045,195986,90
 Tunisia,100001,200000,6,6,250,604,3,https://realhunt.co/deal/tn-djerba-villa-103k-hz2p,102734,92
 Japan,100001,200000,5,5,333,362,3,https://realhunt.co/deal/jp-agano-house-124k-ioen,118372,82
 Senegal,100001,200000,5,5,240,767,4,https://realhunt.co/deal/sn-somone-villa-152k-eoaz,152000,93

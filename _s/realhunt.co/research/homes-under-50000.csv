@@ -1,6 +1,6 @@
 ﻿level,country,region,homes_at_or_under_50000,share_of_country_pct,homes_at_or_under_30000,cheapest_eur,median_price_eur,page
 country,Denmark,,71,14,12,17158,,https://realhunt.co/homes/denmark/under-50000
-country,Sweden,,37,18,7,17283,,https://realhunt.co/homes/sweden/under-50000
+country,Sweden,,40,18,7,17283,,https://realhunt.co/homes/sweden/under-50000
 country,Italy,,34,27,13,12000,,https://realhunt.co/homes/italy/under-50000
 country,Thailand,,29,51,7,15065,,https://realhunt.co/homes/thailand/under-50000
 country,United States,,26,3,0,30090,,https://realhunt.co/homes/united-states/under-50000
@@ -26,11 +26,11 @@ region,Thailand,Nonthaburi,7,,,,42651,https://realhunt.co/homes/thailand/nonthab
 region,Greece,Crete,7,,,,45000,https://realhunt.co/homes/greece/crete
 region,Finland,Lapland,7,,,,46000,https://realhunt.co/homes/finland/lapland
 region,Italy,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
+region,Sweden,Västerbotten,6,,,,34286,https://realhunt.co/homes/sweden/vasterbotten
 region,Bulgaria,Vidin,6,,,,42000,https://realhunt.co/homes/bulgaria/vidin
 region,Germany,Chemnitz,6,,,,50000,https://realhunt.co/homes/germany/chemnitz
 region,Denmark,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
 region,South Africa,North West,5,,,,33947,https://realhunt.co/homes/south-africa/north-west
-region,Sweden,Västerbotten,5,,,,34286,https://realhunt.co/homes/sweden/vasterbotten
 region,Italy,Lazio,4,,,,16000,https://realhunt.co/homes/italy/lazio
 region,Denmark,Hjørring,4,,,,33499,https://realhunt.co/homes/denmark/hjorring
 region,Japan,Wakayama,4,,,,34960,https://realhunt.co/homes/japan/wakayama

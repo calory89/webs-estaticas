@@ -36,7 +36,7 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
 - [€210,990 · 1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008) · Stongfjorden, Askvoll, Norway · score 87 · 354 m² · 5 bed
 
-[All 13 homes in Norway](https://realhunt.co/homes/norway)
+[All 15 homes in Norway](https://realhunt.co/homes/norway)
 
 [Costs, taxes and sources for Norway](https://realhunt.co/costs/norway) · [Buying-cost calculator for Norway](https://realhunt.co/buying-costs/norway) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -66,4 +66,4 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/norway (RealHunt, 2026-12-25)
+Source: https://realhunt.co/guide/norway (RealHunt, 2026-12-26)

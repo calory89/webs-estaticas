@@ -1,10 +1,10 @@
 # Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)
 
-Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 270 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (71), Suecia (37) e Italia (34).
+Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 270 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (71), Suecia (40) e Italia (34).
 
-A partir de 3.281 anuncios revisados por una persona, a 25 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 3.292 anuncios revisados por una persona, a 26 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 26 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -14,7 +14,7 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
 | Dinamarca | 71 | 150 m² | 263 € | 4 | [Granja de 220 m² en una parcela de 9.200 m² fuera de Fjerritslev](https://realhunt.co/es/deal/dk-aalegaardsmark-farmhouse-46k-9769), 46.247 €, nota 95 |
-| Suecia | 37 | 98 m² | 399 € | 3 | [Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela](https://realhunt.co/es/deal/se-hassela-house-37k-5261), 36.890 €, nota 95 |
+| Suecia | 40 | 98 m² | 399 € | 3 | [Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela](https://realhunt.co/es/deal/se-hassela-house-37k-5261), 36.890 €, nota 95 |
 | Italia | 34 | 55 m² | 549 € | 1 | [Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976), 22.000 €, nota 93 |
 | Tailandia | 29 | 120 m² | 314 € | 2 | [Casa de 2 plantas en Na Yai Am, Chanthaburi](https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2), 26.431 €, nota 94 |
 | Estados Unidos | 26 | 167 m² | 246 € | 3 | [Casa de 3 dormitorios en casi 1,5 acres con invernadero y garaje para dos coches en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-f4n0), 46.292 €, nota 94 |
@@ -48,7 +48,7 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
 | Dinamarca | 259 | 163 m² | 432 € | 4 | [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd), 79.800 €, nota 98 |
-| Suecia | 147 | 114 m² | 634 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
+| Suecia | 152 | 114 m² | 628 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
 | Francia | 142 | 103 m² | 730 € | 3 | [Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), 95.700 €, nota 92 |
 | Estados Unidos | 133 | 154 m² | 510 € | 3 | [Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia Occidental](https://realhunt.co/es/deal/chapmanville-82875), 82.875 €, nota 95 |
 | España | 80 | 86 m² | 938 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
@@ -103,9 +103,9 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Sudáfrica | 12 | 288 m² | 483 € | 3 | [Casa de 5 dormitorios con jardín y piscina en Brakpan, Gauteng](https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k), 142.166 €, nota 91 |
 | Uruguay | 9 | 115 m² | 1.503 € | 3 | [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k), 164.607 €, nota 88 |
 | Brasil | 8 | 166 m² | 1.504 € | 3 | [Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo](https://realhunt.co/es/deal/br-itatiba-country-house-panoramic-views-pool-101k), 100.733 €, nota 94 |
+| Noruega | 8 | 237 m² | 772 € | 4 | [Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde](https://realhunt.co/es/deal/no-syvde-house-196k-hb045), 195.986 €, nota 90 |
 | Eslovenia | 7 | 129 m² | 1.040 € | 1 | [Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, Pomurje](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k), 140.000 €, nota 91 |
 | Reino Unido | 7 | 85 m² | 1.806 € | 2 | [Casa adosada de época renovada con garaje doble en el pueblo de Lack, County Fermanagh](https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k), 198.400 €, nota 83 |
-| Noruega | 7 | 237 m² | 759 € | 4 | [Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde](https://realhunt.co/es/deal/no-syvde-house-196k-hb045), 195.986 €, nota 90 |
 | Túnez | 6 | 250 m² | 604 € | 3 | [Villa nueva de una planta con 3 dormitorios, jardín y garaje en Djerba](https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p), 102.734 €, nota 92 |
 | Japón | 5 | 333 m² | 362 € | 3 | [Casa de una planta de 337 m² con almacén de la era Taisho en una parcela esquinera de 1,545 m² en Agano](https://realhunt.co/es/deal/jp-agano-house-124k-ioen), 118.372 €, nota 82 |
 | Senegal | 5 | 240 m² | 767 € | 4 | [Villa de 4 dormitorios que puede ser dos viviendas, en Somone](https://realhunt.co/es/deal/sn-somone-villa-152k-eoaz), 152.000 €, nota 93 |
@@ -135,7 +135,7 @@ Actualizado el 25 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.281 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.292 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

@@ -1,24 +1,24 @@
 # Cheap homes in Norway: key facts and every home on RealHunt
 
-On 25 December 2026, RealHunt lists 13 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 13 homes is €149,647 (€649 per m², from the 12 homes with a known size); the cheapest costs €65,431 and the most expensive €214,741. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
+On 26 December 2026, RealHunt lists 15 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 15 homes is €149,647 (€649 per m², from the 14 homes with a known size); the cheapest costs €65,431 and the most expensive €215,679. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/norway · Updated 25 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/norway · Updated 26 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 13 |
+| Homes on RealHunt | 15 |
 | Median asking price | €149,647 |
-| Median price per m² | €649 (12 homes with a known size) |
+| Median price per m² | €649 (14 homes with a known size) |
 | Median size | 237 m² |
-| Cheapest and most expensive | €65,431 · €214,741 |
-| Median RealHunt score (70 to 98) | 87 |
+| Cheapest and most expensive | €65,431 · €215,679 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there. |
 | Yearly property tax | Some municipalities charge property tax (eiendomsskatt), at most 4 per mille of the value after a reduction of at least 30%, and some also give a basic deduction; many charge nothing. |
-| Date of these figures | 25 December 2026 |
+| Date of these figures | 26 December 2026 |
 
 ## Costs and taxes
 
@@ -50,7 +50,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/norway
 
-## The 13 homes, best score first
+## The 15 homes, best score first
 
 ### Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde
 
@@ -139,6 +139,22 @@ https://realhunt.co/deal/no-mandalen-house-188k-bv101
 A smallholding of about 71,000 m² by the fjord village of Lyngstad, with a 331 m² main house whose oldest part dates from around 1890. The house has been extended and modernised over the last 20 years: a wide grey kitchen with wooden worktops, open living rooms with beamed ceilings, a second white kitchen upstairs, four bedrooms and two bathrooms. The roof was replaced in 2014. There is a large barn, a carport, farmland and about 3.5 hectares of forest. As a farm property, a purchase may need a concession from the municipality. Asking NOK 2,290,000 (about €214,700). The agent's condition report was not checked here, so read it before bidding. Buying costs add 2.5% stamp duty.
 
 https://realhunt.co/deal/no-lyngstad-farmhouse-215k-ly116
+
+### Extended 335 m² Black House with Wraparound Veranda and Mountain Views in Surnadal
+
+€215,679 · Surnadal, Møre og Romsdal, Norway · 335 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-26
+
+A large black-painted wooden house from 1954, later extended to 335 m², with open views over the fields and mountains of Surnadal. The white kitchen and the very large living room date from around 2010, there are four bedrooms, a tiled bathroom, two toilets and a laundry. A wide terrace runs along three sides of the house. The wiring and plumbing are mostly updated, there are two heat pumps, and a door leads straight into the double garage with a finished loft above. Owned plot of 717 m². Asking NOK 2,300,000 (about €215,700). The agent's condition report was not checked here, so read it before bidding. Buying costs add 2.5% stamp duty.
+
+https://realhunt.co/deal/no-surnadal-house-216k-hv066
+
+### Yellow House with 2021 Kitchen and Mountain Views in Ibestad, Arctic Norway
+
+€121,906 · Ibestad, Troms, Norway · 158 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-26
+
+A cheerful yellow house from 1962, 158 m² over three floors, in the island municipality of Ibestad near Harstad, with mountain views. The new kitchen from 2021 has grey panelled fronts and modern appliances. The long living room has big windows and opens to a covered terrace, and there are four bedrooms and a basement sitting room with a fireplace. Heat pump, and a separate garage with a hobby room and storage. The bathroom, with bath and shower, is older in style. Owned plot of 1,003 m². Asking NOK 1,300,000 (about €121,900). The agent's condition report was not checked here, so read it before bidding. Buying costs add 2.5% stamp duty.
+
+https://realhunt.co/deal/no-hamnvik-house-122k-bv991
 
 ### Country House with Large Garden and Fjord Views on Ytterøya Island
 
