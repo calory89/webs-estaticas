@@ -137,6 +137,10 @@ Layers, always. A light jacket or windbreaker will serve you well even in summer
 
 ## FAQs
 
+### How much is a cheap flight to San Francisco?
+
+Today the cheapest deal we have to San Francisco is €418 return from Málaga. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in San Francisco in one day?
 
 If you only have one day, follow day 1 of this itinerary: Morning at the Ferry Building, then Chinatown and North Beach on foot, Coit Tower, and a cable car down to the waterfront.

@@ -140,6 +140,10 @@ From Arlanda, the airport coach or the commuter train. From Skavsta or Västerå
 
 Very rarely. The city has too much light, and the aurora is much more likely in Swedish Lapland, far to the north.
 
+### How much is a cheap flight to Stockholm?
+
+Today the cheapest deal we have to Stockholm is €45 return from Palma de Mallorca. Fares change by the hour: check the live price on the deal page.
+
 ### Is Stockholm worth visiting?
 
 For the traveller who wrote this guide, yes: Stockholm is spread across 14 islands where Lake Mälaren meets the Baltic, so you are rarely more than a few minutes from water. 3 days are enough for the essentials. Budget: Budget: about 70 to 100 € a day.

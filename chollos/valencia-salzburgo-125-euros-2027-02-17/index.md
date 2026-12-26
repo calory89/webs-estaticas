@@ -9,13 +9,13 @@
 - **Escalas:** 2
 - **Precio habitual de la ruta:** 230 €
 - **Ahorro:** 46 %
-- **Comprobado:** 2026-12-25
+- **Comprobado:** 2026-12-26
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Valencia a Salzburgo?
 
-125 € ida y vuelta con Wizz Air Malta, saliendo el 17 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 25 dic 2026.
+125 € ida y vuelta con Wizz Air Malta, saliendo el 17 feb 2027 y volviendo el 27 feb 2027. Precio comprobado por última vez el 26 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

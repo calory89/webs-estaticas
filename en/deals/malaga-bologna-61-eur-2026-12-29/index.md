@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €130
 - **Saving:** 53 %
-- **Checked:** 2026-12-24
+- **Checked:** 2026-12-25
 
 ## FAQ
 
 ### How much is the flight from Málaga to Bologna?
 
-€61 return with Ryanair, leaving 29 Dec 2026 and coming back 8 Jan 2027. Price last checked on 24 Dec 2026.
+€61 return with Ryanair, leaving 29 Dec 2026 and coming back 8 Jan 2027. Price last checked on 25 Dec 2026.
 
 ### How much do I save?
 

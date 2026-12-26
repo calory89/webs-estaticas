@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €100
 - **Saving:** 48 %
-- **Checked:** 2026-12-25
+- **Checked:** 2026-12-26
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Brussels?
 
-€52 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 25 Dec 2026.
+€52 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 26 Dec 2026.
 
 ### How much do I save?
 

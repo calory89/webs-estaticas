@@ -15,7 +15,7 @@
 
 ### ¿Cuánto cuesta el vuelo de Málaga a Nápoles?
 
-59 € ida y vuelta con Ryanair, saliendo el 15 ene 2027 y volviendo el 21 ene 2027. Precio comprobado por última vez el 25 dic 2026.
+59 € ida y vuelta con Ryanair, saliendo el 15 ene 2027 y volviendo el 21 ene 2027. Precio comprobado por última vez el 26 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

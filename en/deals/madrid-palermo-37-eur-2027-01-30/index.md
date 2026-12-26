@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €70
 - **Saving:** 47 %
-- **Checked:** 2026-12-24
+- **Checked:** 2026-12-25
 
 ## FAQ
 
 ### How much is the flight from Madrid to Palermo?
 
-€37 return with Ryanair, leaving 30 Jan 2027 and coming back 6 Feb 2027. Price last checked on 24 Dec 2026.
+€37 return with Ryanair, leaving 30 Jan 2027 and coming back 6 Feb 2027. Price last checked on 25 Dec 2026.
 
 ### How much do I save?
 

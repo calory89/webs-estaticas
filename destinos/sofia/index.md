@@ -117,6 +117,10 @@ Sí, si te gusta el frío. Hay menos turistas, precios bajos, nieve en el Vitosh
 
 Con 3 días ves lo esencial de Sofía sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Sofía?
+
+Hoy el chollo más barato que tenemos a Sofía cuesta 39 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Qué ver en Sofía en 1 día?
 
 Si solo tienes un día, haz el día 1 de esta ruta: Free tour, Alejandro Nevski, Santa Sofía, calle Vitosha y cena en el centro.
