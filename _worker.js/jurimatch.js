@@ -20,7 +20,7 @@ const OSM = 'osm_2026_12';
 const NON_FIRM = /\b(court|courts|poder judicial|tribunal|ministry|ministerio|government|gobierno|university|universidad|ombudsman|bar association|lawyers'? association|colegio de abogados|law society|association|federation|council|asociaci[oó]n|agrupaci[oó]n|federaci[oó]n|associa[cç][aã]o|sindicato|ayuntamiento|juzgado|stowarzyszenie|verband|verein)\b/i; // mejora 024: Spanish, Portuguese, Polish and German names of associations and public bodies
 const isNonFirm = (n) => NON_FIRM.test(n) && !/\b(chambers|partners|funding|llp)\b/i.test(n);
 const OG_IMAGE = ORIGIN + '/og-image.png';
-const MANIFEST_TTL = 10 * 60 * 1000;
+const MANIFEST_TTL = 24 * 3600e3; // 27-dic-2026: the 8 MB manifest is part of the deployment (a new one starts new isolates), so it is parsed once per isolate
 let manifest = null;
 let manifestAt = 0;
 
@@ -478,7 +478,7 @@ let firmIxAt = 0;
 // Mejora 098: one build of the index at a time per isolate (concurrent cold requests share it).
 let firmIxInflight = null;
 function firmIndex(ctx) {
-  if (firmIx && Date.now() - firmIxAt < 600e3) return Promise.resolve(firmIx);
+  if (firmIx && Date.now() - firmIxAt < 3600e3) return Promise.resolve(firmIx);
   return firmIxInflight || (firmIxInflight = buildFirmIndex(ctx).finally(() => { firmIxInflight = null; }));
 }
 async function buildFirmIndex(ctx) {

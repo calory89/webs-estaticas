@@ -137,15 +137,19 @@ async function wtxRoute(req, u, env, ctx) {
   if (u.pathname.startsWith('/admin/') || u.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
   return null;
 }
+// 27-dic-2026 (coste Workers): las paginas ya hechas de top3hotels se guardan 6 h (antes 30 min) y ya no se tiran en cada deploy de otra web.
+// La clave lleva el dia UTC (fechas de busqueda) y T3_BUNDLE: al publicar un bundle nuevo en _worker.js/top3 hay que cambiar T3_BUNDLE.
+const T3_BUNDLE = 'e81d0a354';
 async function viaTop3(req, env, ctx) {
   const u = new URL(req.url);
   const cacheable = req.method === 'GET' && !u.pathname.startsWith('/api/geo') && !u.pathname.startsWith('/api/alerts');
+  const t3Page = !/^\/(?:api|_serverFn|internal[^/]*)(?:\/|$)|\.[a-z0-9]{2,11}$/i.test(u.pathname);
   const cache = caches.default;
-  const ck = new Request(u.origin + u.pathname + u.search + (u.search ? '&' : '?') + '__v=' + ((env && env.CF_PAGES_COMMIT_SHA) || 'x'), { method: 'GET', headers: req.headers });
+  const ck = new Request(u.origin + u.pathname + u.search + (u.search ? '&' : '?') + '__v=' + (t3Page ? T3_BUNDLE + new Date().toISOString().slice(0, 10) : ((env && env.CF_PAGES_COMMIT_SHA) || 'x')), { method: 'GET', headers: req.headers });
   if (cacheable) { const hit = await cache.match(ck); if (hit) { const hh = new Headers(hit.headers); hh.set('cache-control', 'public, max-age=0, must-revalidate'); return new Response(hit.body, { status: hit.status, headers: hh }); } }
   if (!top3) top3 = (await import('./top3/index.js')).default;
   const r = await top3.fetch(req, env, ctx);
-  if (cacheable && r.status === 200) { const c = r.clone(); const h = new Headers(c.headers); h.set('cache-control', 'public, max-age=1800'); ctx.waitUntil(cache.put(ck, new Response(c.body, { status: 200, headers: h }))); }
+  if (cacheable && r.status === 200) { const c = r.clone(); const h = new Headers(c.headers); h.set('cache-control', 'public, max-age=' + (t3Page && /text\/html/.test(h.get('content-type') || '') ? 21600 : 1800)); ctx.waitUntil(cache.put(ck, new Response(c.body, { status: 200, headers: h }))); }
   return r;
 }
 // kolaboro.com: browser security headers (no framing of private pages, camera and location only for our own pages)
@@ -547,7 +551,10 @@ async function kbDayGet(req, u, env, ctx, self) {
 // cuando se acaba el presupuesto, lo que no esta guardado recibe un aviso corto 503 (Retry-After) en vez de construirse.
 // Contador global en KV (binding KB_BUDGET, clave b:AAAA-MM-DD = "total,bots"); cada isolate lo relee cada 30 s. Sin binding: sin limite.
 // Los bots verificados (Google, OpenAI...) pueden usar como mucho 800 de las 1.000; las otras 200 quedan para personas.
-const KBB_MAX = 100, KBB_BOT = 80;   // 20-dic-2026: kolaboro congelado (sin clientes): 100 paginas nuevas al dia let KBB = { day: '', n: 0, nb: 0, at: 0 };
+// 27-dic-2026: `let KBB` habia quedado dentro del comentario de esta linea, asi que kbbGate fallaba siempre y no limitaba nada desde el 20-dic.
+// Maximo 1.000 paginas construidas al dia (200 para bots); las portadas nunca se cortan (KBB_FREE).
+const KBB_MAX = 1000, KBB_BOT = 200, KBB_FREE = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?$/;
+let KBB = { day: '', n: 0, nb: 0, at: 0 };
 const kbbSkip = p => /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
 async function kbbState(env) {
   const d = new Date().toISOString().slice(0, 10); if (KBB.day !== d) KBB = { day: d, n: 0, nb: 0, at: 0 };
@@ -566,7 +573,7 @@ function kbbBusy(req, u) {
   return new Response(req.method === 'HEAD' ? null : body, { status: 503, headers: { ...h, 'content-type': 'text/html; charset=utf-8' } });
 }
 async function kbbGate(req, u, env, ctx) {
-  if (!env || !env.KB_BUDGET || kbbSkip(u.pathname)) return null;   // las reconstrucciones internas (x-kb-ot, x-kb-day) tambien cuentan
+  if (!env || !env.KB_BUDGET || kbbSkip(u.pathname) || KBB_FREE.test(u.pathname) || (req.method !== 'GET' && req.method !== 'HEAD') || u.pathname.startsWith('/api/kb/')) return null;   // formularios y cuentas: nunca   // las reconstrucciones internas (x-kb-ot, x-kb-day) tambien cuentan
   const ua = req.headers.get('user-agent') || '', bot = KB_BOT_UA.test(ua) || KB_UAB.test(ua);
   const B = await kbbState(env);
   if (B.n >= KBB_MAX || (bot && B.nb >= KBB_BOT) || (!bot && B.n - B.nb >= KBB_MAX - KBB_BOT && B.n >= KBB_MAX)) return kbbBusy(req, u);
