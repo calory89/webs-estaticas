@@ -1,6 +1,6 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 246 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 246 casas es de 73.780 € (637 € por m², calculado con las 228 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 231.530 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 260 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 260 casas es de 75.633 € (624 € por m², calculado con las 242 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 231.530 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 246 |
-| Precio de salida mediano | 73.780 € |
-| Precio mediano por m² | 637 € (228 casas de superficie conocida) |
-| Superficie mediana | 114 m² |
+| Casas en RealHunt | 260 |
+| Precio de salida mediano | 75.633 € |
+| Precio mediano por m² | 624 € (242 casas de superficie conocida) |
+| Superficie mediana | 116 m² |
 | La más barata y la más cara | 17.283 € · 231.530 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/sweden
 
-## Las 246 casas, de mejor a peor nota
+## Las 260 casas, de mejor a peor nota
 
 ### Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela
 
@@ -97,6 +97,14 @@ Una casa flexible de 156 m² que puede ser una sola vivienda amplia o mantener s
 
 https://realhunt.co/es/deal/Dc-RMNwIPpv
 
+### Villa luminosa de 214 m² con cocina de 2025, terraza acristalada y sauna en Väja
+
+77.858 € · Väja, Kramfors, Sweden · 214 m² · 5 dormitorios · nota RealHunt 92 · añadida el 2026-12-27
+
+Villa de ladrillo de 1964 con 214 m² más planta baja semienterrada, en parcela ajardinada de esquina de 2.031 m² en Väja, cerca de Kramfors. La cocina se reformó en 2013 y se abrió al comedor en 2025, y el salón tiene chimenea. Hay cuatro o cinco dormitorios y baños alicatados, uno con ducha y sauna abajo. Ventanas cambiadas en 2017-2020 y calefacción geotérmica. Fuera: terraza acristalada, tarima con bañera nórdica incluida, casita de invitados y garaje. Precio: 875.000 SEK (unos 77.900 €).
+
+https://realhunt.co/es/deal/se-vaja-villa-78k-pv031
+
 ### Villa de 1930 con piso de alquiler independiente y garaje doble en Vittangi
 
 47.740 € · Vittangi, Kiruna, Norrbotten, Sweden · 210 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-14
@@ -112,6 +120,22 @@ https://realhunt.co/es/deal/se-vittangi-villa-48k-3167
 Villa amarilla de 1929 bien mantenida en el centro de Husum, cerca del río. Tiene ocho dormitorios en 155 m² y una cocina en cada planta, una blanca y otra gris: sirve para una familia grande, dos hogares o alquiler de habitaciones. Calefacción geotérmica, triple acristalamiento en toda la casa y un tejado que el agente describe en buen estado. Los muebles están incluidos, lista para entrar. Balcón, 81 m² de espacios secundarios y gran jardín en parcela propia de 2.408 m². Precio: 595.000 SEK (unos 52.900 €).
 
 https://realhunt.co/es/deal/se-husum-villa-53k-bv012
+
+### Villa de 1909 muy cuidada con galería y vistas al prado en Gullspång
+
+64.510 € · Gullspång, Sweden · 180 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-27
+
+Villa de 1909 de 180 m² en parcela verde y vallada de 1.655 m² en el centro de Gullspång, con vistas a un prado abierto. La cocina, alargada, tiene sitio para una mesa; el salón comedor sale a una terraza resguardada al sur y una galería acristalada alarga el verano. Tres o cuatro dormitorios, uno con balcón a poniente, baño con ducha arriba y otro aseo con lavadero abajo. Actualizada por etapas: ventanas (2016-2018), bomba de calor aire-agua y caldera de leña (2017), lavavajillas (2022), campana (2024). Garaje con taller. Precio: 725.000 SEK (unos 64.500 €).
+
+https://realhunt.co/es/deal/se-gullspang-villa-65k-vg020
+
+### Villa amplia de 1978 con cocina abierta, estufa de esteatita y sauna en Haparanda
+
+71.184 € · Marielund, Haparanda, Sweden · 176 m² · 5 dormitorios · nota RealHunt 91 · añadida el 2026-12-27
+
+Villa de 176 m² y siete habitaciones en parcela de esquina de 732 m² en Haparanda, junto a la frontera finlandesa. Cocina, comedor y salón forman un solo espacio con una gran isla y una estufa de esteatita; la cocina se reformó hacia 2009 y tiene electrodomésticos de acero y vinoteca. El baño alicatado da a una sauna. Dos dormitorios en planta baja y el resto arriba, en torno a una gran sala. Triple acristalamiento, bomba de calor de aire, terraza, jardín y garaje. Precio: 800.000 SEK (unos 71.200 €).
+
+https://realhunt.co/es/deal/se-haparanda-villa-71k-mv015
 
 ### Casa de madera con encanto en el bosque cerca de un lago
 
@@ -169,6 +193,14 @@ Se piden 750,000 SEK (aproximadamente €68,000) por una casa de madera de dos p
 
 https://realhunt.co/es/deal/se-fransta-romback-red-wooden-villa-valley-view-750k-sek
 
+### Villa de 1923 llena de color, junto al lago y con la planta alta recién reformada, en Ingatorp
+
+75.633 € · Ingatorp, Eksjö, Sweden · 200 m² · 5 dormitorios · nota RealHunt 90 · añadida el 2026-12-27
+
+Villa de 1923 muy cuidada, de unos 200 m², en parcela ajardinada de 1.778 m² a un paso del lago y su zona de baño en Ingatorp, Småland. La planta alta tiene casi todos los acabados nuevos de 2025-2026: salón con parqué y balcón, comedor con suelo en espiga, dos dormitorios, cocina en dos tonos y baño de ducha con azulejo verde. La planta baja es una segunda vivienda de tres habitaciones, con cocina y baño más antiguos pero en buen estado, útil para familia o alquiler. Un anexo rojo alargado reúne garaje, taller y terraza. Calefacción urbana. Precio: 850.000 SEK (unos 75.600 €).
+
+https://realhunt.co/es/deal/se-ingatorp-villa-76k-kg001
+
 ### Villa sueca con porche acristalado y gran jardín en Gnarp
 
 82.000 € · Gnarp, Nordanstig, Gävleborg · 117 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-10-30
@@ -192,6 +224,14 @@ https://realhunt.co/es/deal/se-malung-farmhouse-33k-0377
 Una villa de 1944 de 108 m² más 52 m² de sótano en una parcela bien ubicada de 1.059 m² en una zona familiar de Bureå, aproximadamente 20 km al sur de Skellefteå junto al río Bureälven. La casa necesita renovación extensiva: calefacción, cocina, baño y fachada necesitan trabajo. Un garaje, un pequeño cobertizo de jardín y una terraza. Bureå tiene escuelas, una piscina cubierta, una pista de hielo, tiendas y una biblioteca. Se pide 400.000 kr (aproximadamente €34.720), aproximadamente €321/m².
 
 https://realhunt.co/es/deal/se-burea-villa-35k-6229
+
+### Villa azul de 1927 con piscina y gran terraza cubierta en Hällefors
+
+57.837 € · Hällefors, Sweden · 125 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-27
+
+Villa azul claro de 1927 con 125 m² más sótano, en parcela ajardinada de esquina de 1.622 m² en el centro de Hällefors. En 2025 se hizo mucho: suelos nuevos en casi todas las habitaciones, aseo de arriba reformado, puerta de terraza nueva y piscina con solárium. La cocina tiene una mesa larga y se abre a un salón blanco, y el baño se reformó hace siete u ocho años. Cuatro dormitorios, balcón, gran terraza parcialmente cubierta al suroeste, frutales y caseta. Calefacción urbana. Precio: 650.000 SEK (unos 57.800 €).
+
+https://realhunt.co/es/deal/se-hallefors-villa-58k-gv027
 
 ### Villa de 1939 con sauna y garaje en Bjästa
 
@@ -329,6 +369,22 @@ Una villa unifamiliar construida en 1976 con 162 m² de espacio habitable más 1
 
 https://realhunt.co/es/deal/se-indal-villa-86k-9138
 
+### Villa de ladrillo de 200 m² con dos cocinas reformadas en Bodafors
+
+88.535 € · Bodafors, Nässjö, Sweden · 200 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-27
+
+Villa sólida de ladrillo de 200 m² más sótano en Bodafors, Småland, distribuida como dos viviendas y fácil de volver a unir. Abajo: cocina gris con mucha encimera, zona de estar, dormitorio con vestidor y baño de ducha con azulejo blanco. Arriba, el propietario actual añadió una cocina negra de líneas limpias y reformó el baño con piezas grandes oscuras; hay un salón amplio, un dormitorio y una sala en el ático. Calefacción geotérmica, jardín y garaje independiente en parcela de 870 m². Precio: 995.000 SEK (unos 88.500 €).
+
+https://realhunt.co/es/deal/se-bodafors-villa-89k-sg020
+
+### Villa con carácter de 218 m², bar propio, tres baños y jacuzzi en Escania
+
+104.552 € · Skånes Fagerhult, Örkelljunga, Sweden · 218 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-12-27
+
+Villa de 1939 con dos plantas completas, 218 m² más sótano, en parcela ajardinada de 1.726 m² en Skånes Fagerhult. Se ha reformado poco a poco, con una cocina de estilo rústico actualizada en torno a una isla y abierta al comedor y al salón. Tiene un bar hecho a medida, tres baños alicatados, uno con ducha verde y bañera con patas, cuatro dormitorios y vestidor. En el jardín, un cenador acristalado y terraza con jacuzzi eléctrico. Caldera de pellets, bomba de calor de aire en cada planta y garaje doble. Precio: 1.175.000 SEK (unos 104.600 €).
+
+https://realhunt.co/es/deal/se-skanes-fagerhult-villa-105k-kv028
+
 ### Casa de desnivel de 1959 con garaje integrado cerca del río Vindel en Gargnäs
 
 17.283 € · Gargnäs, Sorsele, Västerbotten · 91 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-18
@@ -441,6 +497,22 @@ Una casa de 1,5 plantas de 1960 en Båtsmansgatan 3 en Storebro (municipio de Vi
 
 https://realhunt.co/es/deal/se-storebro-house-66k-5589
 
+### Casa azul pizarra de 1937 con terraza acristalada y vistas en Kramfors
+
+66.735 € · Kramfors, Sweden · 120 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Casa de 1937 con 120 m² más sótano, en alto sobre una parcela ajardinada de 1.453 m² en el centro de Kramfors, con vistas al valle. Cocina blanca con isla, comedor y salón de ventanales amplios y terraza acristalada en el lado sur. Arriba, tres dormitorios, uno con balcón, y baño con suelo hexagonal estampado. El sótano suma habitación de invitados, sauna, ducha y lavadero. Calefacción geotérmica. Precio: 750.000 SEK (unos 66.700 €).
+
+https://realhunt.co/es/deal/se-kramfors-villa-67k-vk019
+
+### Villa amarilla de 1935 con cocina de campo y porche acristalado en Överum
+
+70.739 € · Överum, Västervik, Sweden · 155 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Villa amarilla de 1935 con 155 m² más sótano, en parcela ajardinada de esquina de 1.380 m² a las afueras de Överum. Cocina blanca de campo con un amplio rincón de comedor, dos salones y baño de ducha alicatado en la planta de entrada; tres dormitorios, balcón y segundo baño arriba. Un porche acristalado da al césped. Calefacción geotérmica, lavadero y trasteros en el sótano y un pequeño garaje o cobertizo aparte. La casa está inspeccionada y la agencia facilita el informe. Precio: 795.000 SEK (unos 70.700 €).
+
+https://realhunt.co/es/deal/se-overum-villa-71k-rv040
+
 ### Villa de 4 dormitorios con sauna y garaje doble en Södra Vi
 
 73.780 € · Södra Vi, Kalmar County, Sweden · 154 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-14
@@ -472,6 +544,22 @@ https://realhunt.co/es/deal/se-vansbro-1920s-villa-geothermal-850k-sek
 Una villa unifamiliar construida en 1929 con 150 m² de espacio habitable más 110 m² de espacio secundario en una parcela de 875 m² en Grimslöv, Kronoberg. 4 habitaciones, 3 de ellas dormitorios. El anuncio menciona una sauna, un garaje, un balcón, una veranda y fibra óptica. Calefacción: bomba de calor aire-aire y radiadores eléctricos. Cerca: una tienda de alimentos, una escuela y una zona de baño. Los costes de funcionamiento rondan los 36.255 kr al año según el vendedor. Precio solicitado 900.000 kr (aproximadamente €78.120), aproximadamente €521/m².
 
 https://realhunt.co/es/deal/se-grimslov-villa-78k-4030
+
+### Villa de ladrillo muy cuidada en una parcela de 4.486 m² en Ramsberg
+
+79.637 € · Ramsberg, Lindesberg, Sweden · 148 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Villa de ladrillo de 1964 muy cuidada, con 148 m² más sótano, en una parcela ajardinada de 4.486 m² que parece un parque, en Ramsberg. Tejado nuevo en 2025 y ventanas de triple vidrio en 2022. La gran cocina blanca se abre al comedor, el salón tiene chimenea y hay cuatro o cinco dormitorios, baño de ducha alicatado y sala en el ático. En el sótano: habitación con entrada propia, sauna, lavadero y garaje. Porche cubierto y terraza acristalada al jardín. Calefacción con caldera de leña y apoyo eléctrico. Precio: 895.000 SEK (unos 79.600 €).
+
+https://realhunt.co/es/deal/se-ramsberg-villa-80k-hv002
+
+### Villa familiar de ladrillo con cocina blanca, chimenea y terraza cubierta en Hova
+
+79.637 € · Hova, Gullspång, Sweden · 150 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Villa de ladrillo de 1954 con 150 m² más sótano, en parcela ajardinada de 1.302 m² en Hova. Cocina blanca con frigorífico de acero y rincón de comedor, salón luminoso con estufa de leña revestida de piedra instalada en 2019 y recibidor de gres con suelo radiante de 2020. Tres o cuatro dormitorios y balcón arriba. Parte de las ventanas se renovó en 2023 y varias habitaciones se empapelaron en 2024 y 2026. Calefacción geotérmica, terraza parcialmente acristalada, frutales, casita de juegos y caseta. Precio: 895.000 SEK (unos 79.600 €).
+
+https://realhunt.co/es/deal/se-hova-villa-80k-lv001
 
 ### Adosado familiar con jardín y galería acristalada en Eslöv
 
@@ -624,6 +712,14 @@ https://realhunt.co/es/deal/se-storfors-villa-78k-8013
 Una villa unifamiliar construida en 1928 con 144 m² de espacio habitable en una parcela de 2.379 m² en Dalskog, Västra Götaland. 6 habitaciones, 3 de ellas dormitorios. El anuncio menciona una estufa de azulejos, una cocina de leña, un garaje, una dependencia, un balcón y árboles frutales. Calefacción: una bomba de calor aire-agua y una bomba de calor aerotérmica. Cerca: una parada de autobús. Costes de funcionamiento aproximadamente 59.170 kr anuales según el vendedor. Precio solicitado 895.000 kr (aproximadamente 77.686 €), aproximadamente 539 €/m².
 
 https://realhunt.co/es/deal/se-dalskog-villa-78k-0341
+
+### Villa acogedora junto al Círculo Polar con cocina verde salvia y sauna en Övertorneå
+
+79.637 € · Turovaara, Övertorneå, Sweden · 143 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Villa de 1982 con 143 m² cerca del Círculo Polar Ártico, en Övertorneå, en parcela ajardinada de 840 m². Cocina verde salvia con sitio para una mesa grande, salón con parqué de 2021 y estufa de leña de hacia 2022, y una larga terraza cubierta. El baño de ducha con sauna se reformó en 2021 y el aseo de arriba en 2024. Dos dormitorios abajo y uno arriba junto a una gran sala. Calefacción urbana, vidrios renovados en 2025, garaje anexo con calefacción y cabaña taller de 20 m² con estufa propia. Precio: 895.000 SEK (unos 79.600 €).
+
+https://realhunt.co/es/deal/se-overtornea-villa-80k-av003
 
 ### Villa de 1800 con chimenea abierta y cocina de leña en Vimmerby
 
@@ -801,6 +897,14 @@ Una cabaña sueca de 1917 en Småland llamada Skogshyttan, la Cabaña Forestal, 
 
 https://realhunt.co/es/deal/DbQ_FfViI4l
 
+### Villa roja con una cocina blanca espectacular y terraza envolvente en Gnarp
+
+79.637 € · Gnarp, Nordanstig, Sweden · 134 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Villa roja de 1975 con 134 m² en parcela ajardinada de 1.060 m² en una zona tranquila de Gnarp. La planta baja, abierta, gira en torno a una cocina blanca reformada en 2017, con isla, vinoteca y dos hornos, que se une a un largo salón comedor. Baño de ducha de 2017 con azulejo y suelo radiante, un dormitorio abajo y tres arriba con sala y aseo. Una terraza parcialmente cubierta rodea dos lados de la casa, y hay garaje y cabaña de invitados. Bomba de calor de aire y radiadores de 2021. El tejado principal es de fibrocemento (eternit). Precio: 895.000 SEK (unos 79.600 €).
+
+https://realhunt.co/es/deal/se-gnarp-villa-80k-vr003
+
 ### Villa de 1909 con cocina de leña y cochera en Björbo
 
 82.460 € · Björbo, Dalarna, Sweden · 130 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
@@ -840,6 +944,14 @@ https://realhunt.co/es/deal/DdAqg70oDDj
 En la popular localidad de Hovmantorp, esta villa de 188 m² ofrece amplio espacio para la vida familiar en una parcela de 840 m². La vivienda cuenta con siete habitaciones, incluidos cuatro dormitorios y la posibilidad de crear un quinto, además de una cocina abierta renovada con isla, un salón con chimenea y una amplia sala de estar en la planta superior con vigas vistas. También dispone de un baño alicatado, lavadero y patio exterior. Precio solicitado: aproximadamente 108.386 € y unos 577 €/m².
 
 https://realhunt.co/es/deal/se-hovmantorp-villa-108k-e7tk
+
+### Villa con estilo de 198 m² con casa de invitados, sauna y garaje de tres puertas en Skeppshult
+
+117.898 € · Skeppshult, Gislaved, Sweden · 198 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Villa de ladrillo de 1923 con 198 m² en parcela ajardinada de 1.320 m² en Skeppshult, Småland, con otra casita en el jardín. Cocina negra con encimeras de madera, gran salón comedor con parqué en espiga y estufa de esteatita, y biblioteca o sala de música. Arriba, tres o cuatro dormitorios, sala con chimenea y baño con azulejo rojo; hay además sauna con ducha. La casa de invitados tiene dormitorio y cocina, y el garaje de 90 m² tiene tres puertas y foso. Terraza parcialmente cubierta, triple acristalamiento y calefacción geotérmica. Precio: 1.325.000 SEK (unos 117.900 €).
+
+https://realhunt.co/es/deal/se-skeppshult-villa-118k-st080
 
 ### Villa de 1909 con estufa de leña y estufa de azulejos en Örbyhus
 

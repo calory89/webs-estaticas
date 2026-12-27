@@ -1,6 +1,6 @@
 # Cheap homes in Sweden: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 246 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 246 homes is €73,780 (€637 per m², from the 228 homes with a known size); the cheapest costs €17,283 and the most expensive €231,530. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
+On 27 December 2026, RealHunt lists 260 homes for sale in Sweden, each one checked by a person. In Sweden, the median asking price of those 260 homes is €75,633 (€624 per m², from the 242 homes with a known size); the cheapest costs €17,283 and the most expensive €231,530. Taxes and fees add about 1.5–3.5% to the price of a home in Sweden (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/sweden · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 246 |
-| Median asking price | €73,780 |
-| Median price per m² | €637 (228 homes with a known size) |
-| Median size | 114 m² |
+| Homes on RealHunt | 260 |
+| Median asking price | €75,633 |
+| Median price per m² | €624 (242 homes with a known size) |
+| Median size | 116 m² |
 | Cheapest and most expensive | €17,283 · €231,530 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 1.5–3.5% of the price (as of 2026) |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/sweden
 
-## The 246 homes, best score first
+## The 260 homes, best score first
 
 ### Former village shop turned 250 m² house with lake views in Hassela
 
@@ -97,6 +97,14 @@ A flexible 156 m² house that can be one generous home or keep its current setup
 
 https://realhunt.co/deal/Dc-RMNwIPpv
 
+### Bright 214 m² Villa with 2025 Kitchen, Glazed Terrace and Sauna in Väja
+
+€77,858 · Väja, Kramfors, Sweden · 214 m² · 5 bedrooms · RealHunt score 92 · added 2026-12-27
+
+A 1964 brick villa of 214 m² plus a lower level, on a corner garden plot of 2,031 m² in Väja, near Kramfors. The kitchen was renovated in 2013 and opened up to the dining room in 2025, and the living room has a fireplace. There are four to five bedrooms and tiled bathrooms, one with a shower and sauna on the lower level. Windows were replaced in 2017-2020 and heating is by ground-source heat pump. Outside: a glazed terrace, a deck with a hot tub that is included, a small guest house and a garage. Asking SEK 875,000 (about €77,900).
+
+https://realhunt.co/deal/se-vaja-villa-78k-pv031
+
 ### 1930 villa with a separate rental flat and a double garage in Vittangi
 
 €47,740 · Vittangi, Kiruna, Norrbotten, Sweden · 210 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-14
@@ -112,6 +120,22 @@ https://realhunt.co/deal/se-vittangi-villa-48k-3167
 A well-maintained yellow villa from 1929 in the centre of Husum, close to the river. It has eight bedrooms in 155 m² and a kitchen on each floor, one white and one grey, so it suits a big family, two households or room letting. Geothermal heating, triple-glazed windows throughout and a roof the agent describes as in good condition. The furniture is included, so it is ready to move into. Balcony, 81 m² of extra secondary space and a large garden on an owned plot of 2,408 m². Asking SEK 595,000 (about €52,900).
 
 https://realhunt.co/deal/se-husum-villa-53k-bv012
+
+### Cared-for 1909 Villa with Garden Room and Meadow Views in Gullspång
+
+€64,510 · Gullspång, Sweden · 180 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-27
+
+A 180 m² villa from 1909 on a fenced, green garden plot of 1,655 m² in central Gullspång, with views over open meadow. The long kitchen has room for a table, the living and dining room opens onto a sheltered south terrace, and a glazed garden room stretches the summer. Three to four bedrooms, one with a west-facing balcony, a shower room upstairs and a second WC with laundry below. Recently updated in stages: windows (2016-2018), air-to-water heat pump and wood boiler (2017), dishwasher (2022), cooker hood (2024). Garage with workshop. Asking SEK 725,000 (about €64,500).
+
+https://realhunt.co/deal/se-gullspang-villa-65k-vg020
+
+### Roomy 1978 Villa with Open Kitchen, Soapstone Stove and Sauna in Haparanda
+
+€71,184 · Marielund, Haparanda, Sweden · 176 m² · 5 bedrooms · RealHunt score 91 · added 2026-12-27
+
+A 176 m² villa of seven rooms on a corner plot of 732 m² in Haparanda, by the Finnish border. Kitchen, dining area and living room are one open space around a large island and a soapstone stove; the kitchen was renovated around 2009 and has stainless appliances and a wine fridge. The tiled bathroom adjoins a sauna. Two bedrooms are on the ground floor, the others upstairs around a big family room. Triple glazing, air heat pump, terrace, garden and garage. Asking SEK 800,000 (about €71,200).
+
+https://realhunt.co/deal/se-haparanda-villa-71k-mv015
 
 ### Charming wooden house in the forest near a lake
 
@@ -169,6 +193,14 @@ Asking 750,000 SEK (about €68,000) for a 116 m² two-storey wooden house from 
 
 https://realhunt.co/deal/se-fransta-romback-red-wooden-villa-valley-view-750k-sek
 
+### Colourful 1923 Villa by the Lake with a Freshly Renovated Upper Floor in Ingatorp
+
+€75,633 · Ingatorp, Eksjö, Sweden · 200 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-27
+
+A well-kept 1923 villa of about 200 m² on a 1,778 m² garden plot, a stone's throw from the lake and its bathing spot in Ingatorp, Småland. The upper floor has mostly new surfaces from 2025-2026: living room with parquet and balcony, dining room with herringbone floor, two bedrooms, a two-tone kitchen and a green-tiled shower room. The ground floor is a second home of three rooms with an older but fresh kitchen and bathroom, good for family or letting. A long red outbuilding holds the garage, a workshop and a terrace. District heating. Asking SEK 850,000 (about €75,600).
+
+https://realhunt.co/deal/se-ingatorp-villa-76k-kg001
+
 ### Swedish villa with a glazed porch and big garden in Gnarp
 
 €82,000 · Gnarp, Nordanstig, Gävleborg · 117 m² · 4 bedrooms · RealHunt score 90 · added 2026-10-30
@@ -192,6 +224,14 @@ https://realhunt.co/deal/se-malung-farmhouse-33k-0377
 A 1944 villa of 108 m² plus 52 m² of basement on a well-placed 1,059 m² plot in a family area of Bureå, about 20 km south of Skellefteå by the Bureälven river. The house needs extensive renovation: heating, kitchen, bathroom and facade all need work. A garage, a small garden shed and a terrace. Bureå has schools, a swimming hall, an ice rink, shops and a library. Asking 400,000 kr (about €34,720), about €321/m².
 
 https://realhunt.co/deal/se-burea-villa-35k-6229
+
+### Blue 1927 Villa with Pool Deck and Big Covered Terrace in Hällefors
+
+€57,837 · Hällefors, Sweden · 125 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-27
+
+A light blue 1927 villa of 125 m² plus basement on a corner garden plot of 1,622 m² in central Hällefors. Much was done in 2025: new floors in most rooms, a renovated upstairs WC, a new terrace door, and a pool with sun deck. The kitchen has a long dining table and opens to a white living room, and the bathroom was renovated seven to eight years ago. Four bedrooms, a balcony, a large partly covered terrace facing south-west, fruit trees and a shed. District heating. Asking SEK 650,000 (about €57,800).
+
+https://realhunt.co/deal/se-hallefors-villa-58k-gv027
 
 ### 1939 villa with a sauna and a garage in Bjästa
 
@@ -329,6 +369,22 @@ A detached villa built in 1976 with 162 m² of living space plus 14 m² of secon
 
 https://realhunt.co/deal/se-indal-villa-86k-9138
 
+### Brick Villa of 200 m² with Two Renovated Kitchens in Bodafors
+
+€88,535 · Bodafors, Nässjö, Sweden · 200 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-27
+
+A solid brick villa of 200 m² plus basement in Bodafors, Småland, laid out as two homes and easy to turn back into one. Downstairs: a grey kitchen with plenty of worktop, a sitting area, a bedroom with walk-in closet and a white-tiled shower room. Upstairs, the current owner added a sleek black kitchen and renovated the bathroom with large dark tiles; there is a generous living room, a bedroom and an attic family room. Ground-source heating, garden and a detached garage on an 870 m² plot. Asking SEK 995,000 (about €88,500).
+
+https://realhunt.co/deal/se-bodafors-villa-89k-sg020
+
+### Characterful 218 m² Villa with Home Bar, Three Bathrooms and Jacuzzi in Skåne
+
+€104,552 · Skånes Fagerhult, Örkelljunga, Sweden · 218 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-27
+
+A 1939 villa with two full floors, 218 m² plus basement, on a 1,726 m² garden plot in Skånes Fagerhult. It has been renovated step by step, with an updated country-style kitchen around an island, open to the dining and living rooms. There is a built-in home bar, three tiled bathrooms, one with a green-tiled shower and clawfoot tub, four bedrooms and a walk-in closet. In the garden, a glazed summer room and terrace with an electric jacuzzi. Pellet boiler plus an air heat pump on each floor, and a double garage. Asking SEK 1,175,000 (about €104,600).
+
+https://realhunt.co/deal/se-skanes-fagerhult-villa-105k-kv028
+
 ### Split-level 1959 house with a built-in garage near the Vindel river in Gargnäs
 
 €17,283 · Gargnäs, Sorsele, Västerbotten · 91 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-18
@@ -441,6 +497,22 @@ A 1.5-storey house from 1960 at Båtsmansgatan 3 in Storebro (Vimmerby municipal
 
 https://realhunt.co/deal/se-storebro-house-66k-5589
 
+### Slate-Blue 1937 House with Glazed Terrace and Hill Views in Kramfors
+
+€66,735 · Kramfors, Sweden · 120 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-27
+
+A 1937 house of 120 m² plus basement, set high on a 1,453 m² garden plot in central Kramfors with views over the valley. White kitchen with island, a dining room and living room with wide windows, and a glazed terrace along the south side. Upstairs, three bedrooms, one with a balcony, and a bathroom with patterned hexagon floor. The basement adds a guest room, sauna, shower and laundry. Ground-source heating. Asking SEK 750,000 (about €66,700).
+
+https://realhunt.co/deal/se-kramfors-villa-67k-vk019
+
+### Yellow 1935 Villa with Country Kitchen and Glazed Porch in Överum
+
+€70,739 · Överum, Västervik, Sweden · 155 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-27
+
+A yellow 1935 villa of 155 m² plus basement on a corner garden plot of 1,380 m² at the edge of Överum. White country kitchen with a big dining corner, two living rooms, and a tiled shower room on the entrance floor; three bedrooms, a balcony and a second bathroom upstairs. A glazed porch looks onto the lawn. Ground-source heating, laundry and storage in the basement, and a small detached garage or shed. The house has been surveyed and the report is available from the agent. Asking SEK 795,000 (about €70,700).
+
+https://realhunt.co/deal/se-overum-villa-71k-rv040
+
 ### 4-bedroom villa with a sauna and a double garage in Södra Vi
 
 €73,780 · Södra Vi, Kalmar County, Sweden · 154 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-14
@@ -472,6 +544,22 @@ https://realhunt.co/deal/se-vansbro-1920s-villa-geothermal-850k-sek
 A detached villa built in 1929 with 150 m² of living space plus 110 m² of secondary space on a 875 m² plot in Grimslöv, Kronoberg. 4 rooms, 3 of them bedrooms. The listing mentions a sauna, a garage, a balcony, a veranda and fibre broadband. Heating: an air heat pump and electric heaters. Nearby: a food shop, a school and a swimming spot. Running costs about 36,255 kr a year according to the seller. Asking 900,000 kr (about €78,120), about €521/m².
 
 https://realhunt.co/deal/se-grimslov-villa-78k-4030
+
+### Well-Kept Brick Villa on a Park-Like 4,486 m² Plot in Ramsberg
+
+€79,637 · Ramsberg, Lindesberg, Sweden · 148 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-27
+
+A well-kept 1964 brick villa of 148 m² plus basement on a park-like garden plot of 4,486 m² in Ramsberg. New roof in 2025 and triple-glazed windows in 2022. The large white kitchen opens to a dining area, the living room has an open fireplace, and there are four to five bedrooms, a tiled shower room and an attic family room. In the basement: a room with its own entrance, sauna, laundry and garage. A covered front porch and a glazed terrace face the garden. Heating by wood boiler with electric back-up. Asking SEK 895,000 (about €79,600).
+
+https://realhunt.co/deal/se-ramsberg-villa-80k-hv002
+
+### Brick Family Villa with White Kitchen, Fireplace and Covered Terrace in Hova
+
+€79,637 · Hova, Gullspång, Sweden · 150 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-27
+
+A 1954 brick villa of 150 m² plus basement on a 1,302 m² garden plot in Hova. White kitchen with steel fridge and a dining corner, a bright living room with a stone-clad wood stove fitted in 2019, and a tiled entrance hall with underfloor heating from 2020. Three to four bedrooms and a balcony upstairs. Some windows were renewed in 2023 and rooms were newly papered in 2024 and 2026. Ground-source heating, a partly glazed terrace, fruit trees, a playhouse and a shed. Asking SEK 895,000 (about €79,600).
+
+https://realhunt.co/deal/se-hova-villa-80k-lv001
 
 ### Family townhouse with a garden and a glass room in Eslöv
 
@@ -624,6 +712,14 @@ https://realhunt.co/deal/se-storfors-villa-78k-8013
 A detached villa built in 1928 with 144 m² of living space on a 2,379 m² plot in Dalskog, Västra Götaland. 6 rooms, 3 of them bedrooms. The listing mentions a tiled stove, a wood-fired kitchen range, a garage, an outbuilding, a balcony and fruit trees. Heating: an air-to-water heat pump and an air heat pump. Nearby: a bus stop. Running costs about 59,170 kr a year according to the seller. Asking 895,000 kr (about €77,686), about €539/m².
 
 https://realhunt.co/deal/se-dalskog-villa-78k-0341
+
+### Cosy Arctic Circle Villa with Sage-Green Kitchen and Sauna in Övertorneå
+
+€79,637 · Turovaara, Övertorneå, Sweden · 143 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-27
+
+A 1982 villa of 143 m² near the Arctic Circle in Övertorneå, on an 840 m² garden plot. Sage-green kitchen with room for the whole table, living room with parquet from 2021 and a wood stove from about 2022, and a long covered terrace. The shower room with sauna was renovated in 2021 and the upstairs WC in 2024. Two bedrooms downstairs, one upstairs next to a large family room. District heating, window panes renewed in 2025, attached heated garage and a 20 m² workshop cabin with its own stove. Asking SEK 895,000 (about €79,600).
+
+https://realhunt.co/deal/se-overtornea-villa-80k-av003
 
 ### 1800 villa with an open fireplace and a wood-fired range in Vimmerby
 
@@ -801,6 +897,14 @@ A 1917 Swedish cottage in Småland called Skogshyttan, the Forest Cottage, with 
 
 https://realhunt.co/deal/DbQ_FfViI4l
 
+### Red Villa with a Showpiece White Kitchen and Wraparound Deck in Gnarp
+
+€79,637 · Gnarp, Nordanstig, Sweden · 134 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-27
+
+A red 1975 villa of 134 m² on a 1,060 m² garden plot in a quiet part of Gnarp. The open ground floor centres on a white kitchen renovated in 2017, with island, wine fridge and double ovens, flowing into a long living and dining room. Shower room from 2017 with tiles and underfloor heating, one bedroom downstairs and three upstairs with a family room and WC. A partly covered deck wraps two sides of the house, and there is a garage and a guest cabin. Air heat pump, radiators from 2021. The main roof is fibre cement (eternit). Asking SEK 895,000 (about €79,600).
+
+https://realhunt.co/deal/se-gnarp-villa-80k-vr003
+
 ### 1909 villa with a wood-fired range and a carport in Björbo
 
 €82,460 · Björbo, Dalarna, Sweden · 130 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-14
@@ -840,6 +944,14 @@ https://realhunt.co/deal/DdAqg70oDDj
 In popular Hovmantorp, this 188 m² villa offers generous space for family life on an 840 m² plot. The home has seven rooms, including four bedrooms and the possibility of a fifth, plus an open renovated kitchen with an island, a living room with a fireplace, and a large upstairs family room with exposed roof beams. A tiled bathroom, laundry room and outdoor patio add to the appeal. Asking price about €108,386 and about €577/m².
 
 https://realhunt.co/deal/se-hovmantorp-villa-108k-e7tk
+
+### Stylish 198 m² Villa with Guest House, Sauna and Three-Door Garage in Skeppshult
+
+€117,898 · Skeppshult, Gislaved, Sweden · 198 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-27
+
+A 1923 brick villa of 198 m² on a 1,320 m² garden plot in Skeppshult, Småland, with a second small house in the garden. Black kitchen with wood worktops, a large living and dining room with herringbone parquet and a soapstone stove, and a library or music room. Upstairs, three to four bedrooms, a family room with fireplace and a red-tiled bathroom; there is also a sauna with shower. The guest house has a bedroom and kitchen, and a 90 m² garage has three doors and an inspection pit. Part-covered terrace, triple glazing and ground-source heating. Asking SEK 1,325,000 (about €117,900).
+
+https://realhunt.co/deal/se-skeppshult-villa-118k-st080
 
 ### 1909 villa with a wood stove and a tiled stove in Örbyhus
 

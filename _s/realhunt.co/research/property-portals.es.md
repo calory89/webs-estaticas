@@ -125,7 +125,7 @@ RealHunt: 486 casas revisadas, https://realhunt.co/es/homes/denmark
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 246 casas revisadas, https://realhunt.co/es/homes/sweden
+RealHunt: 260 casas revisadas, https://realhunt.co/es/homes/sweden
 
 ## Noruega
 

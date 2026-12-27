@@ -1,7 +1,7 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,1118,129858,856,1093,85,,
-tramo,de 30 a 60 km,30,60,1187,106500,785,1160,85,,
-tramo,de 60 a 100 km,60,100,738,108000,774,725,83,,
+tramo,menos de 30 km,0,30,1121,129300,856,1096,85,,
+tramo,de 30 a 60 km,30,60,1192,106500,779,1165,85,,
+tramo,de 60 a 100 km,60,100,744,107000,769,731,83,,
 tramo,100 km o más,100,,157,121086,810,154,82,,
 pais,Bolivia,,,18,,,,,7,94
 pais,Ecuador,,,18,,,,,8,94
@@ -28,7 +28,7 @@ pais,Italia,,,132,,,,,45,70
 pais,Irlanda,,,5,,,,,50,60
 pais,Estonia,,,17,,,,,53,82
 pais,Finlandia,,,34,,,,,53,56
-pais,Suecia,,,242,,,,,53,64
+pais,Suecia,,,256,,,,,53,63
 pais,Brasil,,,38,,,,,56,55
 pais,Francia,,,365,,,,,59,52
 pais,Canadá,,,75,,,,,62,45

@@ -1,4 +1,4 @@
-Title: Houses for sale in Sweden (246, from €17,283) · RealHunt
+Title: Houses for sale in Sweden (260, from €17,283) · RealHunt
 URL: https://realhunt.co/homes/sweden
 Updated: 2026-12-27
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 27 December 2026. Jump to the homes
 
-246 homes from €17,283 median €73,780
+260 homes from €17,283 median €75,633
 
 ### Three picks from this list
 
@@ -15,22 +15,22 @@ List last changed 27 December 2026. Jump to the homes
 - [CheapestNew€17,283Split-level 1959 house with a built-in garage near the Vindel riverGargnäs, Västerbotten91 m² · 4 bed · €190/m² · 9 days on RealHunt](https://realhunt.co/deal/se-gargnas-house-17k-9921)
 - [Most space for the money€99,0001926 character home with a full home spa, sauna and geothermal heatingBjurholm, Västerbotten680 m² · 5 bed · €146/m² · 95 days on RealHunt](https://realhunt.co/deal/DdAqg70oDDj)
 
-RealHunt lists 246 houses for sale in Sweden today, priced from €17,283 to €231,530. The cheapest costs €17,283: [Split-level 1959 house with a built-in garage near the Vindel river in Gargnäs](https://realhunt.co/deal/se-gargnas-house-17k-9921), in Gargnäs (91 m², 4 bedrooms). The median price is €73,780 (€637/m²), against €113,000 (€809/m²) for the 3218 homes on RealHunt in 45 countries.
+RealHunt lists 260 houses for sale in Sweden today, priced from €17,283 to €231,530. The cheapest costs €17,283: [Split-level 1959 house with a built-in garage near the Vindel river in Gargnäs](https://realhunt.co/deal/se-gargnas-house-17k-9921), in Gargnäs (91 m², 4 bedrooms). The median price is €75,633 (€624/m²), against €112,406 (€808/m²) for the 3232 homes on RealHunt in 45 countries.
 
 Homes
-246
+260
 
 From
 [€17,283](https://realhunt.co/deal/se-gargnas-house-17k-9921)
 
 Median price
-€73,780
+€75,633
 
 Median per m²
-€637/m²
+€624/m²
 
 Median size
-114 m²
+116 m²
 
 Top score
 95
@@ -45,24 +45,29 @@ Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 246, by score
+### The 30 best of 260, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/sweden/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Sweden)
 
 - [Score 95New€36,890Former village shop turned 250 m² house with lake viewsHassela, Gävleborg250 m² · 3 bed · €148/m² · 13 days on RealHuntA 1909 house of 250 m² plus a 100 m² basement, high on a 1,938 m² plot with views over Hasselasjön lake.](https://realhunt.co/deal/se-hassela-house-37k-5261)
 - [Score 92New€34,286Semi-detached house with a fireplace, sauna and double garageMalgovik, Västerbotten108 m² · 3 bed · €317/m² · 13 days on RealHuntA large 1953 semi-detached house of 108 m² plus 51 m² of basement in Malgovik, Vilhelmina, with a path down to the lake just below.](https://realhunt.co/deal/se-vilhelmina-house-34k-0272)
+- [Score 92New€77,858Bright 214 m² Villa with 2025 Kitchen, Glazed Terrace and SaunaVäja, Kramfors214 m² · 5 bed · €364/m² · Added todayA 1964 brick villa of 214 m² plus a lower level, on a corner garden plot of 2,031 m² in Väja, near Kramfors.](https://realhunt.co/deal/se-vaja-villa-78k-pv031)
 - [Score 91New€47,7401930 villa with a separate rental flat and a double garageVittangi, Norrbotten210 m² · 3 bed · €227/m² · 13 days on RealHuntA detached 1930 villa of 210 m² plus 50 m² of extra space in Vittangi village, near the lake, school, bus station and food shop.](https://realhunt.co/deal/se-vittangi-villa-48k-3167)
+- [Score 91New€71,184Roomy 1978 Villa with Open Kitchen, Soapstone Stove and Sauna in HaparandaMarielund, Haparanda176 m² · 5 bed · €404/m² · Added todayA 176 m² villa of seven rooms on a corner plot of 732 m² in Haparanda, by the Finnish border.](https://realhunt.co/deal/se-haparanda-villa-71k-mv015)
+- [Score 91New€64,510Cared-for 1909 Villa with Garden Room and Meadow ViewsGullspång180 m² · 4 bed · €358/m² · Added todayA 180 m² villa from 1909 on a fenced, green garden plot of 1,655 m² in central Gullspång, with views over open meadow.](https://realhunt.co/deal/se-gullspang-villa-65k-vg020)
 - [Score 91New€52,946Well-Maintained Eight-Bedroom Villa by the RiverHusum, Örnsköldsvik155 m² · 8 bed · €342/m² · 1 day on RealHuntA well-maintained yellow villa from 1929 in the centre of Husum, close to the river.](https://realhunt.co/deal/se-husum-villa-53k-bv012)
 - [Score 90€82,000Swedish villa with a glazed porch and big gardenGnarp, Gävleborg117 m² · 4 bed · €701/m² · 58 days on RealHuntA well-kept six-room villa with four bedrooms, a glazed porch, a living-room stove and a wood-burning kitchen range, on a 1,050 m² plot.](https://realhunt.co/deal/se-gnarp-villa-glazed-porch-82k)
 - [Score 90New€44,047Renovated Red House with Fireplace and Mountain ViewsHammarstrand, Ragunda120 m² · 4 bed · €367/m² · 1 day on RealHuntA red wooden house from 1946, described by the agent as well-kept and renovated, at the edge of Hammarstrand with open views of the hills.](https://realhunt.co/deal/se-hammarstrand-villa-44k-cg069)
 - [Score 90New€45,570Six-bedroom 1948 villa with a ground-source heat pumpVirserum, Kalmar154 m² · 6 bed · €296/m² · 13 days on RealHuntA 1948 villa of 154 m² plus 100 m² of basement on the edge of Virserum, on an 842 m² plot.](https://realhunt.co/deal/se-virserum-villa-46k-4221)
 - [Score 90New€42,098Five-bedroom 1974 villa with a carport and a sheltered garden in SäffleVärmlandsbro, Värmland140 m² · 5 bed · €301/m² · 13 days on RealHuntA 1974 villa of 140 m² on a 503 m² plot in a family area of Säffle next to a nature walking area.](https://realhunt.co/deal/se-saffle-villa-42k-7318)
 - [Score 90New€34,2861959 log house with a pellet stove on a 2,310 m² plotPauträsk, Västerbotten142 m² · 3 bed · €241/m² · 13 days on RealHuntA 1959 log house of 142 m² plus an 80 m² basement in Pauträsk, a small lakeside village in Storuman municipality surrounded by forest and lakes.](https://realhunt.co/deal/se-pautrask-house-34k-9230)
+- [Score 90New€75,633Colourful 1923 Villa by the Lake with a Freshly Renovated Upper FloorIngatorp, Eksjö200 m² · 5 bed · €378/m² · Added todayA well-kept 1923 villa of about 200 m² on a 1,778 m² garden plot, a stone's throw from the lake and its bathing spot in Ingatorp, Småland.](https://realhunt.co/deal/se-ingatorp-villa-76k-kg001)
 - [Score 90€68,000Renovated red wooden villa with wide valley views near Fränsta, VästernorrlandRombäck, Västernorrland116 m² · 2 bed · €586/m² · 37 days on RealHuntAsking 750,000 SEK (about €68,000) for a 116 m² two-storey wooden house from 1915 on a 2,820 m² plot, under €600 per m².](https://realhunt.co/deal/se-fransta-romback-red-wooden-villa-valley-view-750k-sek)
 - [Score 89New€34,7201944 villa to renovate with a garage on a 1,059 m² plotBureå, Västerbotten108 m² · 3 bed · €321/m² · 13 days on RealHuntA 1944 villa of 108 m² plus 52 m² of basement on a well-placed 1,059 m² plot in a family area of Bureå, about 20 km south of Skellefteå by the…](https://realhunt.co/deal/se-burea-villa-35k-6229)
 - [Score 89New€33,236Farm property with a 1921 farmhouse, outbuildings and 1.2 hectares in Eggen near MalungEggen, Dalarna118 m² · €282/m² · 9 days on RealHuntA farm property in the village of Eggen in Yttermalung, about 15 km from the centre of Malung in Dalarna, with several parcels of land totalling…](https://realhunt.co/deal/se-malung-farmhouse-33k-0377)
 - [Score 89New€77,6861939 villa with a sauna and a garageBjästa, Västernorrland181 m² · €429/m² · 13 days on RealHuntA detached villa built in 1939 with 181 m² of living space plus 62 m² of secondary space on a 1,275 m² plot in Bjästa, Västernorrland.](https://realhunt.co/deal/se-bjasta-villa-78k-0124)
 - [Score 89New€95,0461936 villa with a pool and a glazed verandaSikfors, Norrbotten218 m² · €436/m² · 13 days on RealHuntA detached villa built in 1936 with 218 m² of living space on a 849 m² plot in Sikfors, Norrbotten.](https://realhunt.co/deal/se-sikfors-villa-95k-5638)
+- [Score 89New€57,837Blue 1927 Villa with Pool Deck and Big Covered TerraceHällefors125 m² · 4 bed · €463/m² · Added todayA light blue 1927 villa of 125 m² plus basement on a corner garden plot of 1,622 m² in central Hällefors.](https://realhunt.co/deal/se-hallefors-villa-58k-gv027)
 - [Score 88New€25,6061960 villa with a balcony and a verandaTorsby, Värmland60 m² · €427/m² · 13 days on RealHuntA detached villa built in 1960 with 60 m² of living space on a 2,616 m² plot in Torsby, Värmland.](https://realhunt.co/deal/se-torsby-villa-26k-4866)
 - [Score 88New€25,9531927 villa with a garage and a guest cottageGrängesberg, Dalarna75 m² · 2 bed · €346/m² · 13 days on RealHuntA detached villa built in 1927 with 75 m² of living space plus 48 m² of secondary space on a 1,812 m² plot in Grängesberg, Dalarna.](https://realhunt.co/deal/se-grangesberg-villa-26k-6005)
 - [Score 88New€56,4201968 villa with a sauna and a garageAlstermo, Kronoberg101 m² · 3 bed · €559/m² · 13 days on RealHuntA detached villa built in 1968 with 101 m² of living space plus 101 m² of secondary space on a 852 m² plot in Alstermo, Kronoberg.](https://realhunt.co/deal/se-alstermo-villa-56k-0753)
@@ -73,18 +78,13 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 88New€41,2301959 villa with a double garage and a guest cottageLos, Gävleborg132 m² · 4 bed · €312/m² · 13 days on RealHuntA detached villa built in 1959 with 132 m² of living space on a 1,108 m² plot in Los, Gävleborg.](https://realhunt.co/deal/se-los-villa-41k-5149)
 - [Score 88New€56,4201972 villa with a garage and a balconyDegerfors, Örebro County115 m² · 3 bed · €491/m² · 13 days on RealHuntA detached villa built in 1972 with 115 m² of living space plus 34 m² of secondary space on a 876 m² plot in Degerfors, Örebro County.](https://realhunt.co/deal/se-degerfors-villa-56k-7672)
 - [Score 88New€47,7401938 villa with a balcony and ground-source heatingMalung, Dalarna127 m² · €376/m² · 13 days on RealHuntA detached villa built in 1938 with 127 m² of living space plus 52 m² of secondary space on a 795 m² plot in Malung, Dalarna.](https://realhunt.co/deal/se-malung-villa-48k-1350)
-- [Score 88New€61,844Well-Kept Yellow Villa with Geothermal Heating near a LakeNorrhult, Uppvidinge123 m² · 4 bed · €503/m² · 1 day on RealHuntA well-kept 1962 villa on one floor, with four bedrooms in 123 m² and a full basement of the same size below.](https://realhunt.co/deal/se-norrhult-villa-62k-sv016)
-- [Score 88New€66,738Stylish 1925 Villa with Open Kitchen, Stove and Garden RoomGarpenberg, Hedemora130 m² · 4 bed · €513/m² · 1 day on RealHuntA 1925 villa of 130 m² in the old mining village of Garpenberg.](https://realhunt.co/deal/se-garpenberg-villa-67k-ov006)
-- [Score 88New€44,492Black Timber House with Large Glazed Sunroom and Guest Cottage near ÅngeHallsta, Ånge112 m² · 2 bed · €397/m² · 1 day on RealHuntA black 1940 timber house of 112 m² with white window frames, 6 km from Ånge.](https://realhunt.co/deal/se-ange-villa-44k-hs367)
-- [Score 88New€43,400Well-kept 1909 villa with a renovated bathroom and a garageBerga, Kalmar115 m² · 3 bed · €377/m² · 13 days on RealHuntA well-kept 1909 villa of 115 m² plus 64 m² of basement on a quiet street in Berga, walking distance to the food shop and the train and bus…](https://realhunt.co/deal/se-berga-villa-43k-4373)
-- [Score 87New€17,283Split-level 1959 house with a built-in garage near the Vindel riverGargnäs, Västerbotten91 m² · 4 bed · €190/m² · 9 days on RealHuntA split-level wooden house from 1959 at Byvägen 62 in Gargnäs, a village in Sorsele municipality in inland Västerbotten near the Vindel river…](https://realhunt.co/deal/se-gargnas-house-17k-9921)
-- [Score 87New€25,172Holiday house of 100 m²Sälen, Dalarna100 m² · €252/m² · 13 days on RealHuntA holiday house with 100 m² of living space in Sälen, Dalarna.](https://realhunt.co/deal/se-salen-house-25k-7849)
+- [Score 88New€104,552Characterful 218 m² Villa with Home Bar, Three Bathrooms and Jacuzzi in SkåneSkånes Fagerhult, Örkelljunga218 m² · 4 bed · €480/m² · Added todayA 1939 villa with two full floors, 218 m² plus basement, on a 1,726 m² garden plot in Skånes Fagerhult.](https://realhunt.co/deal/se-skanes-fagerhult-villa-105k-kv028)
 
-Showing the 30 best-scored of 246 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 260 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 246
+### Compare the 30 cheapest of 260
 
-Median price per m² of this list: €637/m².
+Median price per m² of this list: €624/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Split-level 1959 house with a built-in garage near the Vindel river in Gargnäs](https://realhunt.co/deal/se-gargnas-house-17k-9921) | Gargnäs, Västerbotten | €17,283 | 91 m² | €190/m² | 4 | 87 | 18 Dec 2026
@@ -118,21 +118,21 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Black Timber House with Large Glazed Sunroom and Guest Cottage near Ånge](https://realhunt.co/deal/se-ange-villa-44k-hs367) | Hallsta, Ånge | €44,492 | 112 m² | €397/m² | 2 | 88 | 26 Dec 2026
 [Six-bedroom 1948 villa with a ground-source heat pump in Virserum](https://realhunt.co/deal/se-virserum-villa-46k-4221) | Virserum, Kalmar | €45,570 | 154 m² | €296/m² | 6 | 90 | 14 Dec 2026
 
-### The 246 homes in numbers
+### The 260 homes in numbers
 
-- Size: half of them have 114 m² or more. The largest has 680 m²: [1926 character home with a full home spa, sauna and geothermal heating](https://realhunt.co/deal/DdAqg70oDDj).
-- Bedrooms: 7 with 1 bedroom, 48 with 2, 88 with 3, 71 with 4 or more; 32 listings do not say.
-- Type: 7 apartments and 232 houses.
-- Setting: 7 by the sea, 218 in villages, 15 in towns.
+- Size: half of them have 116 m² or more. The largest has 680 m²: [1926 character home with a full home spa, sauna and geothermal heating](https://realhunt.co/deal/DdAqg70oDDj).
+- Bedrooms: 7 with 1 bedroom, 48 with 2, 88 with 3, 85 with 4 or more; 32 listings do not say.
+- Type: 7 apartments and 246 houses.
+- Setting: 7 by the sea, 232 in villages, 15 in towns.
 - Where: Västra Götaland (44), Dalarna (25), Värmland (21), Kalmar County (18), Gävleborg (15), Kronoberg (14).
 - Lowest median price: Norrbotten, €51,646 across 7 homes. Highest: Halland, €159,845 across 3.
-- Extras named in the listings: 61 with a garden, 159 with a terrace, 151 with a garage, 7 with a pool, 65 with a fireplace, 43 with a sauna.
+- Extras named in the listings: 75 with a garden, 172 with a terrace, 162 with a garage, 8 with a pool, 70 with a fireplace, 49 with a sauna.
 - Scores: 76 to 95 out of 98. The best rated: [Former village shop turned 250 m² house with lake views in Hassela](https://realhunt.co/deal/se-hassela-house-37k-5261).
-- Newest, added 27 December 2026: [Villa with a Second House, Garages and Woodland Nearby in Los](https://realhunt.co/deal/se-los-villa-40k-473125). 209 of these homes were added in the last 30 days.
+- Newest, added 27 December 2026: [Bright 214 m² Villa with 2025 Kitchen, Glazed Terrace and Sauna in Väja](https://realhunt.co/deal/se-vaja-villa-78k-pv031). 223 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €17,283 to €61,844, 82 homes with a median of 100 m², most often 2 bedrooms; from €61,844 to €86,366, 82 homes with a median of 114 m², most often 3 bedrooms; from €86,366 to €231,530, 82 homes with a median of 138 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €17,283 to €64,000, 87 homes with a median of 101 m², most often 2 bedrooms; from €64,000 to €86,366, 86 homes with a median of 116 m², most often 3 bedrooms; from €86,366 to €231,530, 87 homes with a median of 138 m², most often 3 bedrooms.
 
 ### Median price by region in Sweden
 
@@ -145,6 +145,7 @@ Ragunda | 1 | €44,047
 Northern Sweden | 1 | €54,000
 Ljusnarsberg | 1 | €56,120
 [Västerbotten](https://realhunt.co/homes/sweden/vasterbotten) | 14 | €56,420
+Hällefors | 1 | €57,837
 [Kalmar](https://realhunt.co/homes/sweden/kalmar) | 8 | €60,326
 [Örebro County](https://realhunt.co/homes/sweden/orebro-county) | 5 | €60,326
 Blekinge | 2 | €60,326
@@ -157,16 +158,27 @@ Hedemora | 2 | €66,738
 Malmö | 1 | €67,200
 [Västernorrland](https://realhunt.co/homes/sweden/vasternorrland) | 7 | €68,000
 [Gävleborg](https://realhunt.co/homes/sweden/gavleborg) | 15 | €69,006
+Västervik | 1 | €70,739
+Haparanda | 1 | €71,184
 Jönköping | 1 | €73,000
 [Kalmar County](https://realhunt.co/homes/sweden/kalmar-county) | 18 | €73,780
+Eksjö | 1 | €75,633
 [Dalarna](https://realhunt.co/homes/sweden/dalarna) | 25 | €77,000
+Kramfors | 2 | €77,858
 [Kronoberg](https://realhunt.co/homes/sweden/kronoberg) | 14 | €78,120
+Gullspång | 2 | €79,637
+Lindesberg | 1 | €79,637
+Nordanstig | 1 | €79,637
+Övertorneå | 1 | €79,637
 Dalsland | 2 | €85,000
 [Jönköping County](https://realhunt.co/homes/sweden/jonkoping-county) | 11 | €86,366
 [Västra Götaland](https://realhunt.co/homes/sweden/vastra-gotaland) | 44 | €86,800
+Nässjö | 1 | €88,535
 [Skåne](https://realhunt.co/homes/sweden/skane) | 11 | €94,100
 [Västmanland](https://realhunt.co/homes/sweden/vastmanland) | 3 | €101,990
+Örkelljunga | 1 | €104,552
 [Södermanland](https://realhunt.co/homes/sweden/sodermanland) | 3 | €108,500
+Gislaved | 1 | €117,898
 Uppsala County | 1 | €121,086
 [Östergötland](https://realhunt.co/homes/sweden/ostergotland) | 12 | €129,122
 [Halland](https://realhunt.co/homes/sweden/halland) | 3 | €159,845
@@ -181,7 +193,7 @@ Can buy freely
 
 Can foreigners buy? Yes. There are no citizenship or residence rules for buying a home in Sweden, but you need a Swedish personal identity number or coordination number (samordningsnummer) to register ownership.
 
-Taxes and fees add about 1.5 to 3.5% to the price: Stamp duty on the title (lagfart) of 1.5% of the price or tax value, whichever is higher, plus a SEK 825 fee; if you borrow and need new mortgage deeds (pantbrev), 2% of their amount plus a SEK 375 fee; optional legal advice; the seller normally pays the agent, and a cooperative flat (bostadsrätt) has no lagfart. On the median home on this page (€73,780) that is €1,107 to €2,582, so €74,887 to €76,362 in all.
+Taxes and fees add about 1.5 to 3.5% to the price: Stamp duty on the title (lagfart) of 1.5% of the price or tax value, whichever is higher, plus a SEK 825 fee; if you borrow and need new mortgage deeds (pantbrev), 2% of their amount plus a SEK 375 fee; optional legal advice; the seller normally pays the agent, and a cooperative flat (bostadsrätt) has no lagfart. On the median home on this page (€75,633) that is €1,134 to €2,647, so €76,767 to €78,280 in all.
 
 At the same percentages: on €40,000, €600 to €1,400; on €80,000, €1,200 to €2,800; on €150,000, €2,250 to €5,250.
 
@@ -201,19 +213,19 @@ Source: [Fastighetsmäklarinspektionen (Swedish Estate Agents Inspectorate), Bud
 
 ### What to watch out for
 
-- 18 of the 246 listings give no floor area, so their price per m² cannot be compared.
+- 18 of the 260 listings give no floor area, so their price per m² cannot be compared.
 - 4 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 1 of 246 sits where our rough flood check reads medium or high. Each home page links the official flood map.
-- 9 of 246 are close to a motorway, a railway or an airport (high on our noise check).
-- 32 of 246 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 13 of 246 show an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on space (42/100 on average) and highest on buying costs (84/100).
+- 1 of 260 sits where our rough flood check reads medium or high. Each home page links the official flood map.
+- 9 of 260 are close to a motorway, a railway or an airport (high on our noise check).
+- 32 of 260 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 13 of 260 show an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on space (43/100 on average) and highest on buying costs (84/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Sweden cost?
 
-Asking prices run from €17,283 to €231,530 across 246 homes. The median is €73,780, or €637/m².
+Asking prices run from €17,283 to €231,530 across 260 homes. The median is €75,633, or €624/m².
 
 #### What is the cheapest house for sale in Sweden?
 
@@ -225,7 +237,7 @@ Yes. There are no citizenship or residence rules for buying a home in Sweden, bu
 
 #### What are the buying costs in Sweden?
 
-About 1.5 to 3.5% on top of the price: Stamp duty on the title (lagfart) of 1.5% of the price or tax value, whichever is higher, plus a SEK 825 fee; if you borrow and need new mortgage deeds (pantbrev), 2% of their amount plus a SEK 375 fee; optional legal advice; the seller normally pays the agent, and a cooperative flat (bostadsrätt) has no lagfart. On the median home on this page (€73,780) that is €1,107 to €2,582. General information, not tax advice.
+About 1.5 to 3.5% on top of the price: Stamp duty on the title (lagfart) of 1.5% of the price or tax value, whichever is higher, plus a SEK 825 fee; if you borrow and need new mortgage deeds (pantbrev), 2% of their amount plus a SEK 375 fee; optional legal advice; the seller normally pays the agent, and a cooperative flat (bostadsrätt) has no lagfart. On the median home on this page (€75,633) that is €1,134 to €2,647. General information, not tax advice.
 
 #### Which region is cheapest in Sweden?
 
@@ -233,35 +245,35 @@ Among regions with at least 3 homes on RealHunt, Norrbotten has the lowest media
 
 ### More searches in Sweden
 
-By budget [Under €30,000 7](https://realhunt.co/homes/sweden/under-30000) [Under €40,000 17](https://realhunt.co/homes/sweden/under-40000) [Under €50,000 38](https://realhunt.co/homes/sweden/under-50000) [Under €60,000 70](https://realhunt.co/homes/sweden/under-60000) [Under €80,000 139](https://realhunt.co/homes/sweden/under-80000) [Under €100,000 190](https://realhunt.co/homes/sweden/under-100000)
+By budget [Under €30,000 7](https://realhunt.co/homes/sweden/under-30000) [Under €40,000 17](https://realhunt.co/homes/sweden/under-40000) [Under €50,000 38](https://realhunt.co/homes/sweden/under-50000) [Under €60,000 71](https://realhunt.co/homes/sweden/under-60000) [Under €80,000 150](https://realhunt.co/homes/sweden/under-80000) [Under €100,000 202](https://realhunt.co/homes/sweden/under-100000)
 
-By setting [By the sea 7](https://realhunt.co/homes/sweden/by-the-sea) [Village houses 218](https://realhunt.co/homes/sweden/village-houses) [In town 15](https://realhunt.co/homes/sweden/in-town)
+By setting [By the sea 7](https://realhunt.co/homes/sweden/by-the-sea) [Village houses 232](https://realhunt.co/homes/sweden/village-houses) [In town 15](https://realhunt.co/homes/sweden/in-town)
 
 By type [Apartments 7](https://realhunt.co/homes/sweden/apartments)
 
-By bedrooms [1 bedroom 7](https://realhunt.co/homes/sweden/1-bedroom) [2 bedrooms 48](https://realhunt.co/homes/sweden/2-bedroom) [3 bedrooms 88](https://realhunt.co/homes/sweden/3-bedroom) [4+ bedrooms 71](https://realhunt.co/homes/sweden/4-bedroom)
+By bedrooms [1 bedroom 7](https://realhunt.co/homes/sweden/1-bedroom) [2 bedrooms 48](https://realhunt.co/homes/sweden/2-bedroom) [3 bedrooms 88](https://realhunt.co/homes/sweden/3-bedroom) [4+ bedrooms 85](https://realhunt.co/homes/sweden/4-bedroom)
 
 By region [Västra Götaland 44](https://realhunt.co/homes/sweden/vastra-gotaland) [Dalarna 25](https://realhunt.co/homes/sweden/dalarna) [Värmland 21](https://realhunt.co/homes/sweden/varmland) [Kalmar County 18](https://realhunt.co/homes/sweden/kalmar-county) [Gävleborg 15](https://realhunt.co/homes/sweden/gavleborg) [Kronoberg 14](https://realhunt.co/homes/sweden/kronoberg) [Västerbotten 14](https://realhunt.co/homes/sweden/vasterbotten) [Östergötland 12](https://realhunt.co/homes/sweden/ostergotland) [Jönköping County 11](https://realhunt.co/homes/sweden/jonkoping-county) [Skåne 11](https://realhunt.co/homes/sweden/skane) [Kalmar 8](https://realhunt.co/homes/sweden/kalmar) [Norrbotten 7](https://realhunt.co/homes/sweden/norrbotten) [Västernorrland 7](https://realhunt.co/homes/sweden/vasternorrland) [Jämtland 5](https://realhunt.co/homes/sweden/jamtland) [Örebro County 5](https://realhunt.co/homes/sweden/orebro-county) [Halland 3](https://realhunt.co/homes/sweden/halland) [Småland 3](https://realhunt.co/homes/sweden/smaland) [Södermanland 3](https://realhunt.co/homes/sweden/sodermanland) [Västmanland 3](https://realhunt.co/homes/sweden/vastmanland)
 
 By area [Norrland 50](https://realhunt.co/homes/sweden/norrland)
 
-By feature [Near a lake 15](https://realhunt.co/cheap-houses/near-a-lake-in-sweden) [With a garden 61](https://realhunt.co/cheap-houses/with-garden-in-sweden) [With a pool 7](https://realhunt.co/cheap-houses/with-pool-in-sweden) [With a sauna 43](https://realhunt.co/cheap-houses/with-sauna-in-sweden) [Stone houses 6](https://realhunt.co/cheap-houses/stone-houses-in-sweden) [Cabins and cottages 24](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [With a terrace 165](https://realhunt.co/cheap-houses/with-a-terrace-in-sweden) [Move-in ready 12](https://realhunt.co/cheap-houses/turnkey-in-sweden) [To renovate 16](https://realhunt.co/cheap-houses/to-renovate-in-sweden) [With land 139](https://realhunt.co/cheap-houses/with-land-in-sweden) [With a fireplace 65](https://realhunt.co/cheap-houses/with-fireplace-in-sweden) [With a garage 151](https://realhunt.co/cheap-houses/with-garage-in-sweden) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-sweden) [Olive trees or vines 13](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-sweden) [Near an airport 38](https://realhunt.co/cheap-houses/near-an-airport-in-sweden) [Under €500/m² 55](https://realhunt.co/cheap-houses/under-500-per-sqm-in-sweden) [Over 100 m² under €50,000 18](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-sweden) [Score 90+ 16](https://realhunt.co/cheap-houses/score-90-plus-in-sweden) [New this month 209](https://realhunt.co/cheap-houses/new-this-month-in-sweden) [New this week 47](https://realhunt.co/cheap-houses/new-this-week-in-sweden) [Single-storey 9](https://realhunt.co/cheap-houses/single-storey-in-sweden) [Period features 6](https://realhunt.co/cheap-houses/with-period-features-in-sweden) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-sweden) [Fibre internet 69](https://realhunt.co/cheap-houses/with-fibre-internet-in-sweden) [Over 80 m² 200](https://realhunt.co/cheap-houses/over-80-sqm-in-sweden) [Over 120 m² 93](https://realhunt.co/cheap-houses/over-120-sqm-in-sweden)
+By feature [Near a lake 16](https://realhunt.co/cheap-houses/near-a-lake-in-sweden) [With a garden 75](https://realhunt.co/cheap-houses/with-garden-in-sweden) [With a pool 8](https://realhunt.co/cheap-houses/with-pool-in-sweden) [With a sauna 49](https://realhunt.co/cheap-houses/with-sauna-in-sweden) [Stone houses 8](https://realhunt.co/cheap-houses/stone-houses-in-sweden) [Cabins and cottages 26](https://realhunt.co/cheap-houses/cabins-and-cottages-in-sweden) [With a terrace 178](https://realhunt.co/cheap-houses/with-a-terrace-in-sweden) [Move-in ready 15](https://realhunt.co/cheap-houses/turnkey-in-sweden) [To renovate 16](https://realhunt.co/cheap-houses/to-renovate-in-sweden) [With land 150](https://realhunt.co/cheap-houses/with-land-in-sweden) [With a fireplace 70](https://realhunt.co/cheap-houses/with-fireplace-in-sweden) [With a garage 162](https://realhunt.co/cheap-houses/with-garage-in-sweden) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-sweden) [Olive trees or vines 15](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-sweden) [Near an airport 41](https://realhunt.co/cheap-houses/near-an-airport-in-sweden) [Under €500/m² 63](https://realhunt.co/cheap-houses/under-500-per-sqm-in-sweden) [Over 100 m² under €50,000 18](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-sweden) [Score 90+ 20](https://realhunt.co/cheap-houses/score-90-plus-in-sweden) [New this month 223](https://realhunt.co/cheap-houses/new-this-month-in-sweden) [New this week 61](https://realhunt.co/cheap-houses/new-this-week-in-sweden) [Single-storey 9](https://realhunt.co/cheap-houses/single-storey-in-sweden) [Period features 6](https://realhunt.co/cheap-houses/with-period-features-in-sweden) [Quiet location 15](https://realhunt.co/cheap-houses/quiet-location-in-sweden) [Fibre internet 69](https://realhunt.co/cheap-houses/with-fibre-internet-in-sweden) [Over 80 m² 214](https://realhunt.co/cheap-houses/over-80-sqm-in-sweden) [Over 120 m² 106](https://realhunt.co/cheap-houses/over-120-sqm-in-sweden)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-sweden) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-sweden) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-sweden)
 
-By feature and budget [With a garden under €100,000 42](https://realhunt.co/cheap-houses/with-garden-under-100000-in-sweden) [With a garden under €50,000 9](https://realhunt.co/cheap-houses/with-garden-under-50000-in-sweden)
+By feature and budget [With a garden under €100,000 54](https://realhunt.co/cheap-houses/with-garden-under-100000-in-sweden) [Move-in ready under €100,000 10](https://realhunt.co/cheap-houses/turnkey-under-100000-in-sweden) [With a garden under €50,000 9](https://realhunt.co/cheap-houses/with-garden-under-50000-in-sweden)
 
 In pounds and dollars [Under $50,000 30](https://realhunt.co/cheap-houses/under-50000-dollars-in-sweden)
 
-Near a city [Near Copenhagen 64](https://realhunt.co/cheap-houses/near-copenhagen) [Near Gothenburg 22](https://realhunt.co/cheap-houses/near-gothenburg)
+Near a city [Near Copenhagen 65](https://realhunt.co/cheap-houses/near-copenhagen) [Near Gothenburg 22](https://realhunt.co/cheap-houses/near-gothenburg)
 
 Neighbouring countries [Norway 90](https://realhunt.co/homes/norway) [Finland 34](https://realhunt.co/homes/finland) [Denmark 486](https://realhunt.co/homes/denmark)
 
 By country [United States 798](https://realhunt.co/homes/united-states) [Denmark 486](https://realhunt.co/homes/denmark) [France 364](https://realhunt.co/homes/france) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Norway 90](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [Poland 64](https://realhunt.co/homes/poland) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Slovenia 18](https://realhunt.co/homes/slovenia) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 190 of these 246 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 190 of these 260 homes were checked against the original listing in the last 30 days.
 
-These listings come from svenskfast.se (213), hemnet.se (20), instagram.com (8), booli.se (1), fastighetsbyran.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from svenskfast.se (213), hemnet.se (20), fastighetsbyran.com (15), instagram.com (8), booli.se (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Sweden](https://realhunt.co/alerts?country=Sweden)[Filter and sort these homes](https://realhunt.co/?country=Sweden#filters)[See these homes on the map](https://realhunt.co/map?country=Sweden)
 

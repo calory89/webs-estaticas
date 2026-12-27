@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 12677,
-  "indexable": 11802,
+  "pages": 12707,
+  "indexable": 11832,
   "noindex": 875,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 11778,
+  "pages_with_hreflang": 11808,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 11098,
-  "redirects": 3828,
-  "moved_stubs": 721
+  "with_lastmod": 11128,
+  "redirects": 3830,
+  "moved_stubs": 723
  },
  "failures": [],
  "groups": {
@@ -139,7 +139,7 @@
    "pages": 664,
    "indexable": 664,
    "noindex": 0,
-   "median_words": 2209,
+   "median_words": 2210,
    "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -199,10 +199,10 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 3218,
-   "indexable": 3218,
+   "pages": 3232,
+   "indexable": 3232,
    "noindex": 0,
-   "median_words": 1620,
+   "median_words": 1619,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,7 +355,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 5422,
+   "median_words": 5423,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -364,7 +364,7 @@
    "pages": 664,
    "indexable": 664,
    "noindex": 0,
-   "median_words": 2518,
+   "median_words": 2524,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -424,10 +424,10 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 3218,
-   "indexable": 3218,
+   "pages": 3232,
+   "indexable": 3232,
    "noindex": 0,
-   "median_words": 1596,
+   "median_words": 1594,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -517,7 +517,7 @@
    "pages": 1126,
    "indexable": 1126,
    "noindex": 0,
-   "median_words": 1923,
+   "median_words": 1924,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1273,
+   "median_words": 1309,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -661,16 +661,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 467,
+   "median_words": 468,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/sources/*": {
-   "pages": 49,
-   "indexable": 49,
+   "pages": 50,
+   "indexable": 50,
    "noindex": 0,
-   "median_words": 474,
+   "median_words": 476,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -823,7 +823,7 @@
    "pages": 1126,
    "indexable": 1126,
    "noindex": 0,
-   "median_words": 1703,
+   "median_words": 1702,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1128,
+   "median_words": 1166,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1030,16 +1030,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 465,
+   "median_words": 466,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/sources/*": {
-   "pages": 49,
-   "indexable": 49,
+   "pages": 50,
+   "indexable": 50,
    "noindex": 0,
-   "median_words": 429,
+   "median_words": 430,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1193,7 +1193,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 11800,
+   "pages with JSON-LD changed": 11830,
    "RealEstateListing: availability left out (advert not confirmed)": 848,
    "Article: image added from the share card": 52
   },
@@ -1240,35 +1240,35 @@
   ]
  },
  "spanish": {
-  "twins": 2505,
+  "twins": 2506,
   "groups": {
    "homes": {
-    "pages": 3218,
-    "twins": 3218,
+    "pages": 3232,
+    "twins": 3232,
     "words": 0,
     "english": 0,
-    "by_hand": 3218,
+    "by_hand": 3232,
     "spanish_pct": 0
    },
    "places": {
     "pages": 1838,
     "twins": 1838,
-    "words": 1874521,
+    "words": 1876026,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3625,
+    "words": 3646,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.27
+    "spanish_pct": 85.35
    },
    "content": {
-    "pages": 714,
-    "twins": 707,
-    "words": 593995,
+    "pages": 715,
+    "twins": 708,
+    "words": 594636,
     "english": 241,
     "by_hand": 46,
     "spanish_pct": 99.96
@@ -1284,8 +1284,8 @@
  },
  "tech": {
   "summary": {
-   "checked": 12677,
-   "indexable": 11802,
+   "checked": 12707,
+   "indexable": 11832,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 340,
@@ -1294,7 +1294,7 @@
    "no_text_without_javascript": 1,
    "keyword_stuffing": 17,
    "html_over_300kb": 2,
-   "near_identical_pages": 639,
+   "near_identical_pages": 643,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1344,8 +1344,8 @@
     "... 3486 more"
    ],
    "year_in_title": [
-    "/cheap-houses/over-120-sqm: Houses over 120 m² (2052, from €16,139) · RealHunt",
-    "/es/cheap-houses/over-120-sqm: Casas de más de 120 m² en venta (2052, desde 16.139 €)",
+    "/cheap-houses/over-120-sqm: Houses over 120 m² (2065, from €16,139) · RealHunt",
+    "/es/cheap-houses/over-120-sqm: Casas de más de 120 m² en venta (2065, desde 16.139 €)",
     "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
     "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
    ],
@@ -1372,8 +1372,8 @@
     "/tools/residency-by-buying-a-home: \"home gives\" 19 times, 6% of the words"
    ],
    "html_over_300kb": [
-    "/sitemap/homes (483 KB)",
-    "/es/sitemap/homes (522 KB)"
+    "/sitemap/homes (485 KB)",
+    "/es/sitemap/homes (524 KB)"
    ],
    "near_identical_pages": [
     "/can-i-buy/british-in-canada ~ /can-i-buy/dutch-in-canada (94%)",
@@ -1416,14 +1416,14 @@
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/french-in-estonia (98%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/german-in-estonia (97%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/irish-in-estonia (95%)",
-    "... 599 more"
+    "... 603 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 202,
-   "2": 7484,
-   "3": 4114
+   "2": 7490,
+   "3": 4138
   },
   "noindex": {
    "set by its template": 425,
@@ -1460,8 +1460,8 @@
     },
     "deal": {
      "path": "/deal/DZ-9LczExWp",
-     "html_kb": 14.2,
-     "html_raw_kb": 46.3,
+     "html_kb": 14.1,
+     "html_raw_kb": 45.9,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1518,16 +1518,16 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 2548,
+     "pages": 2550,
      "over": 17,
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 534.8
+       "kb": 536.9
       },
       {
        "path": "/sitemap/homes",
-       "kb": 493.5
+       "kb": 495.5
       },
       {
        "path": "/es/sitemap/united-states",
@@ -1545,8 +1545,8 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 4415,
-     "over": 1183,
+     "pages": 4417,
+     "over": 1192,
      "biggest": [
       {
        "path": "/es/cheap-houses",
@@ -1573,23 +1573,23 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 1004,
+     "over": 821,
      "biggest": [
       {
        "path": "/ru/homes/france",
-       "kb": 132.2
+       "kb": 132.1
       },
       {
        "path": "/ru/homes/denmark",
-       "kb": 131.2
+       "kb": 131.1
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 128.2
+       "kb": 128.1
       },
       {
        "path": "/ru/homes/canada",
-       "kb": 127.2
+       "kb": 127.1
       },
       {
        "path": "/ru/cheap-houses/under-100000-pounds-in-france",
@@ -1599,7 +1599,7 @@
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 6436,
+     "pages": 6464,
      "over": 0,
      "biggest": [
       {
@@ -1694,7 +1694,7 @@
   "sitemap-homes-slovenia.xml": 18,
   "sitemap-homes-south-africa.xml": 58,
   "sitemap-homes-spain.xml": 214,
-  "sitemap-homes-sweden.xml": 246,
+  "sitemap-homes-sweden.xml": 260,
   "sitemap-homes-switzerland.xml": 10,
   "sitemap-homes-thailand.xml": 51,
   "sitemap-homes-tunisia.xml": 14,
@@ -1703,7 +1703,7 @@
   "sitemap-homes-united-states.xml": 798,
   "sitemap-homes-uruguay.xml": 12,
   "sitemap-new-builds.xml": 8,
-  "sitemap-more.xml": 120,
+  "sitemap-more.xml": 121,
   "sitemap-es-main.xml": 21,
   "sitemap-es-countries.xml": 1012,
   "sitemap-es-prices.xml": 160,
@@ -1760,7 +1760,7 @@
   "sitemap-es-homes-slovenia.xml": 18,
   "sitemap-es-homes-south-africa.xml": 58,
   "sitemap-es-homes-spain.xml": 214,
-  "sitemap-es-homes-sweden.xml": 246,
+  "sitemap-es-homes-sweden.xml": 260,
   "sitemap-es-homes-switzerland.xml": 10,
   "sitemap-es-homes-thailand.xml": 51,
   "sitemap-es-homes-tunisia.xml": 14,
@@ -1768,19 +1768,19 @@
   "sitemap-es-homes-united-kingdom.xml": 19,
   "sitemap-es-homes-united-states.xml": 798,
   "sitemap-es-homes-uruguay.xml": 12,
-  "sitemap-es-more.xml": 114
+  "sitemap-es-more.xml": 115
  },
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 3218,
-   "es": 3218
+   "en": 3232,
+   "es": 3232
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 6436,
+  "in_sitemaps": 6464,
   "in_sitemaps_not_served": []
  }
 }

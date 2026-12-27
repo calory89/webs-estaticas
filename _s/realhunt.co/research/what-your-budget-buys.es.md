@@ -2,7 +2,7 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 279 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (62), Suecia (38) e Italia (33).
 
-A partir de 3.218 anuncios revisados por una persona, a 27 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 3.232 anuncios revisados por una persona, a 27 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
 Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
@@ -47,7 +47,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | País | Casas en el tramo | Superficie mediana | Mediana €/m² | Dormitorios (mediana) | Casa con mejor nota |
 | --- | --- | --- | --- | --- | --- |
 | Dinamarca | 238 | 162 m² | 428 € | 4 | [Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €](https://realhunt.co/es/deal/dk-ranum-79k-6d9fbd), 79.800 €, nota 98 |
-| Suecia | 152 | 113 m² | 634 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
+| Suecia | 164 | 115 m² | 620 € | 3 | [Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989), 62.300 €, nota 93 |
 | Francia | 121 | 104 m² | 702 € | 3 | [Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), 95.700 €, nota 92 |
 | Estados Unidos | 119 | 154 m² | 517 € | 3 | [Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia Occidental](https://realhunt.co/es/deal/chapmanville-82875), 82.875 €, nota 95 |
 | España | 72 | 86 m² | 938 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
@@ -96,7 +96,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Italia | 63 | 110 m² | 1.345 € | 2 | [Casa en buen estado con jardín y vistas en San Benedetto Belbo, Piamonte](https://realhunt.co/es/deal/it-san-benedetto-belbo-village-house-garden-views-145k), 145.000 €, nota 88 |
 | Noruega | 52 | 66 m² | 2.524 € | 3 | [Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde](https://realhunt.co/es/deal/no-syvde-house-196k-hb045), 195.986 €, nota 90 |
 | Canadá | 49 | 168 m² | 838 € | 3 | [Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k), 185.115 €, nota 91 |
-| Suecia | 44 | 138 m² | 897 € | 3 | [Casa de dos apartamentos de 1904 en 15,700 m² con el río Svenstaån atravesándola, en Svenstavik](https://realhunt.co/es/deal/se-svenstavik-house-133k-8426), 132.943 €, nota 86 |
+| Suecia | 46 | 140 m² | 822 € | 4 | [Villa con carácter de 218 m², bar propio, tres baños y jacuzzi en Escania](https://realhunt.co/es/deal/se-skanes-fagerhult-villa-105k-kv028), 104.552 €, nota 88 |
 | Portugal | 26 | 123 m² | 1.292 € | 3 | [Casa de piedra totalmente reformada con terraza y anexo en Tabuaço, Douro](https://realhunt.co/es/deal/pt-tabuaco-renovated-stone-house-outbuilding-140k), 140.000 €, nota 92 |
 | Panamá | 18 | 230 m² | 550 € | 3 | [Casa amueblada lista para entrar a vivir de 3 dormitorios con terraza y terreno en Sorá, Panamá Oeste](https://realhunt.co/es/deal/pa-sora-furnished-rural-home-terrace-144k), 143.859 €, nota 91 |
 | Sudáfrica | 16 | 240 m² | 643 € | 3 | [Casa de 5 dormitorios con jardín y piscina en Brakpan, Gauteng](https://realhunt.co/es/deal/za-brakpan-five-bedroom-house-garden-pool-142k), 142.166 €, nota 91 |
@@ -131,7 +131,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.218 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.232 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

@@ -1,6 +1,6 @@
 # New homes on RealHunt in December 2026, by country
 
-2,168 homes were added to RealHunt in December 2026 up to 27 December 2026, in 45 countries. Most are in the United States (754), Denmark (281), Sweden (209). The cheapest is Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit in Laplae, Uttaradit (€15,065) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
+2,182 homes were added to RealHunt in December 2026 up to 27 December 2026, in 45 countries. Most are in the United States (754), Denmark (281), Sweden (223). The cheapest is Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit in Laplae, Uttaradit (€15,065) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 
@@ -12,7 +12,7 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 | --- | --- | --- | --- |
 | United States | 754 | €30,090 | €168,161 |
 | Denmark | 281 | €17,158 | €66,354 |
-| Sweden | 209 | €17,283 | €77,686 |
+| Sweden | 223 | €17,283 | €77,686 |
 | France | 122 | €28,000 | €95,400 |
 | Norway | 89 | €92,912 | €183,008 |
 | Greece | 76 | €38,000 | €110,000 |
@@ -58,14 +58,14 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 
 | Month | Homes added | Countries | Median price |
 | --- | --- | --- | --- |
-| December 2026 | 2168 | 45 | €116,685 |
+| December 2026 | 2182 | 45 | €115,845 |
 | November 2026 | 692 | 42 | €125,000 |
 | October 2026 | 252 | 17 | €88,400 |
 | September 2026 | 106 | 10 | €59,000 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,218 chosen listings (44% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,232 chosen listings (44% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A home counts in the month it went up on RealHunt. A home that has since left the site is not counted, so the months before can only go down when homes leave.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
