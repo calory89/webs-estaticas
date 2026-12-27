@@ -36,7 +36,7 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [€49,707 · Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · score 93 · 100 m²
 - [€68,316 · Five-room flat in a 1904 building next to the medical university in Zabrze](https://realhunt.co/deal/pl-zabrze-68k-033339) · Centrum, Zabrze · score 92 · 77 m² · 4 bed
 
-[All 59 homes in Poland](https://realhunt.co/homes/poland)
+[All 69 homes in Poland](https://realhunt.co/homes/poland)
 
 [Costs, taxes and sources for Poland](https://realhunt.co/costs/poland) · [Buying-cost calculator for Poland](https://realhunt.co/buying-costs/poland) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -45,11 +45,11 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [Poland vs United States](https://realhunt.co/countries/poland-vs-united-states)
 - [Poland vs Denmark](https://realhunt.co/countries/denmark-vs-poland)
 - [Poland vs France](https://realhunt.co/countries/france-vs-poland)
-- [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
 - [Poland vs Spain](https://realhunt.co/countries/poland-vs-spain)
+- [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
 - [Poland vs Greece](https://realhunt.co/countries/greece-vs-poland)
 - [Poland vs Italy](https://realhunt.co/countries/italy-vs-poland)
-- [Poland vs Norway](https://realhunt.co/countries/norway-vs-poland)
+- [Poland vs South Africa](https://realhunt.co/countries/poland-vs-south-africa)
 
 ### Sources
 

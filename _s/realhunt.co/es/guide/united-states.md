@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [46.199 € · Casa de 4 dormitorios con chimenea en Oak Forest, Jackson](https://realhunt.co/es/deal/us-jackson-house-46k-13hg) · Oak Forest, Jackson, Mississippi · nota 93 · 167 m² · 4 dorm.
 - [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
 
-[Las 791 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
+[Las 996 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
 [Gastos, impuestos y fuentes de Estados Unidos](https://realhunt.co/es/costs/united-states) · [Calculadora de gastos de compra para Estados Unidos](https://realhunt.co/es/buying-costs/united-states) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 
 - [Estados Unidos vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-united-states)
 - [Estados Unidos vs Francia](https://realhunt.co/es/countries/france-vs-united-states)
-- [Estados Unidos vs Suecia](https://realhunt.co/es/countries/sweden-vs-united-states)
 - [Estados Unidos vs España](https://realhunt.co/es/countries/spain-vs-united-states)
+- [Estados Unidos vs Suecia](https://realhunt.co/es/countries/sweden-vs-united-states)
 - [Estados Unidos vs Grecia](https://realhunt.co/es/countries/greece-vs-united-states)
 - [Estados Unidos vs Italia](https://realhunt.co/es/countries/italy-vs-united-states)
+- [Estados Unidos vs Sudáfrica](https://realhunt.co/es/countries/south-africa-vs-united-states)
 - [Estados Unidos vs Noruega](https://realhunt.co/es/countries/norway-vs-united-states)
-- [Estados Unidos vs Canadá](https://realhunt.co/es/countries/canada-vs-united-states)
 
 ### Fuentes
 

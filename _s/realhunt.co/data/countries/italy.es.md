@@ -1,6 +1,6 @@
 # Casas baratas en Italia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 135 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 135 casas es de 130.000 € (1.160 € por m², calculado con las 123 casas de superficie conocida); la más barata cuesta 16.000 € y la más cara, 290.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 219 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 219 casas es de 179.000 € (1.386 € por m², calculado con las 206 casas de superficie conocida); la más barata cuesta 16.000 € y la más cara, 345.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 135 |
-| Precio de salida mediano | 130.000 € |
-| Precio mediano por m² | 1.160 € (123 casas de superficie conocida) |
-| Superficie mediana | 104 m² |
-| La más barata y la más cara | 16.000 € · 290.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 81 |
+| Casas en RealHunt | 219 |
+| Precio de salida mediano | 179.000 € |
+| Precio mediano por m² | 1.386 € (206 casas de superficie conocida) |
+| Superficie mediana | 119 m² |
+| La más barata y la más cara | 16.000 € · 345.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 80 |
 | Impuestos y gastos de compra | 4–15% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para ciudadanos de la UE; los compradores no comunitarios necesitan reciprocidad (EE.UU., Reino Unido, Canadá, Australia califican). |
 | Impuesto anual sobre la vivienda | IMU 0,4-1,06% en segundas viviendas (sobre el valor catastral). |
@@ -43,7 +43,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/italy
 
-## Las 135 casas, de mejor a peor nota
+## Las 219 casas, de mejor a peor nota
 
 ### Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria
 
@@ -277,6 +277,22 @@ Casa unifamiliar libre por tres lados en Roccastrada, en las colinas de Grosseto
 
 https://realhunt.co/es/deal/it-tuscany-roccastrada-stone-loft-158k
 
+### Villa bien conservada con jardín de castaños y terraza panorámica en Marliana
+
+245.000 € · Marliana, Tuscany, Italy · 266 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Construida en la década de 1970, esta vivienda tiene unos 266 m², tres dormitorios y un baño en la planta superior, además de estancias de bodega y garaje abajo. Está bien conservada y dispone de calefacción central de gasóleo, jardín vallado de unos 1.540 m² y terraza y balcón de 26 m²; Pescia y Montecatini Terme están a unos 20 minutos. Piden 245.000 € (unos 921 €/m²).
+
+https://realhunt.co/es/deal/it-marliana-villa-245k-xj2hat
+
+### Casa rural renovada con jardín y vistas al lago Trasimeno en Castiglione del Lago
+
+260.000 € · Castiglione del Lago, Umbria, Italy · 258 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Reformada en 2010 y en excelente estado, esta vivienda de 258 m² cuenta con tres dormitorios, cuatro baños y varias estancias adicionales versátiles. Las vigas vistas, los suelos de terracota y la chimenea aportan carácter tradicional; las parcelas ajardinadas incluyen una pérgola y un anexo, con vistas hacia el lago Trasimeno. Piden 260.000 € (unos 1.008 €/m²).
+
+https://realhunt.co/es/deal/it-castiglione-del-lago-farmhouse-260k-kk9d3y
+
 ### Casa de 1 dormitorio a 11 minutos del lago de Como
 
 38.000 € · Lake Como, Italy · 1 dormitorios · nota RealHunt 84 · añadida el 2026-09-23
@@ -316,6 +332,22 @@ https://realhunt.co/es/deal/it-rigomagno-house-100k-scb5
 Una casa grande aproximadamente 2 km del balneario de Acqui Terme, libre en tres lados y ampliamente renovada según el anuncio. Aproximadamente 200 m² en dos plantas: hall de entrada, salón, cocina con una puerta francesa al jardín privado y un comedor bajo una bóveda de ladrillo en la planta baja, con dormitorios, un baño, una lavandería y un balcón con vistas abiertas en la planta superior. Las fotos muestran una terraza de jardín pavimentada y viñedos detrás. Calefacción central de gas independiente, una chimenea y espacio de aparcamiento. Alrededor de 900 euros por m² para una casa lista para entrar en las colinas del vino de Monferrato.
 
 https://realhunt.co/es/deal/it-piedmont-acqui-terme-country-house-garden-180k
+
+### Casa de campo reformada con vistas a la montaña y anexos en Sant'Angelo in Pontano
+
+245.000 € · Sant'Angelo in Pontano, Marche, Italy · 220 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Reformada recientemente conforme a las normas antisísmicas y de eficiencia energética, esta casa de campo de 220 m² tiene cuatro dormitorios y dos baños repartidos en dos plantas, además de un ático parcialmente utilizable. Incluye unos 8.000 m² de terreno, garaje, bodega y una antigua cuadra; cuenta con calefacción de GLP, estufa de pellets y chimenea de leña. Piden 245.000 € (unos 1.114 €/m²).
+
+https://realhunt.co/es/deal/it-sant-angelo-in-pontano-farmhouse-245k-xb6qzd
+
+### Casa renovada de cuatro dormitorios con terraza panorámica en Bargagli
+
+275.000 € · Bargagli, Liguria, Italy · 222 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+La casa independiente, recientemente renovada, cuenta con unos 222 m² interiores, cuatro dormitorios y dos baños. La cocina y el comedor tienen vigas vistas y una chimenea de leña; además, dispone de terraza panorámica, terreno privado alrededor, garaje y estancias de bodega. Piden 275.000 € (unos 1.239 €/m²).
+
+https://realhunt.co/es/deal/it-bargagli-house-275k-5tjsdq
 
 ### Piso de dos dormitorios con dos balcones en un pueblo histórico
 
@@ -405,6 +437,22 @@ Casa independiente renovada con esmero en 2010, con 150 m² habitables, tres dor
 
 https://realhunt.co/es/deal/it-monte-castello-di-vibio-renovated-house-hill-views-garden-179k
 
+### Casa de cuatro dormitorios con amplio jardín y chimenea en Torpè
+
+250.000 € · Torpè, Sassari, Italy · 170 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa independiente de 170 m² está en buen estado y ofrece cuatro dormitorios, dos baños, un amplio salón y una cocina-comedor independiente. La parcela de 720 m² cuenta con jardín, verandas cubiertas y aparcamiento; Budoni y las playas cercanas están a poca distancia en coche. Piden 250.000 € (unos 1.471 €/m²).
+
+https://realhunt.co/es/deal/it-torpe-house-250k-qbxeqa
+
+### Villa reformada con tres dormitorios con baño en Tresigallo
+
+255.000 € · Tresigallo, Emilia-Romagna, Italy · 277 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda independiente reformada cuenta con 277 m², tres dormitorios con baño privado y cocina equipada de concepto abierto. El patio vallado mide unos 1.500 m² e incluye una terraza reformada de 45 m² y un almacén de 60 m². Dispone de instalaciones actualizadas, paneles solares, aire acondicionado y dos sistemas de calefacción. Piden 255.000 € (unos 921 €/m²).
+
+https://realhunt.co/es/deal/it-tresigallo-villa-255k-257i7m
+
 ### Villa de cinco dormitorios con jardín en Avigliana
 
 275.000 € · Avigliana, Torino, Italy · 301 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
@@ -412,6 +460,14 @@ https://realhunt.co/es/deal/it-monte-castello-di-vibio-renovated-house-hill-view
 Esta villa independiente tiene cinco dormitorios, tres baños y zonas de estar en dos plantas. Cuenta con dos chimeneas, garaje, jardín privado, terrazas y balcón, y está a poca distancia a pie del lago de Avigliana. Piden 275.000 € (unos 914 €/m²).
 
 https://realhunt.co/es/deal/it-avigliana-villa-275k-718602
+
+### Villa renovada con detalles originales y vistas a los Alpes Apuanos en Livignano
+
+320.000 € · Livignano, Lucca, Italy · 350 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa, renovada recientemente, tiene 350 m², cinco dormitorios, dos baños, una cocina amplia y salas de estar y comedor con chimeneas. También cuenta con un jardín con árboles frutales, una terraza cubierta, otra terraza panorámica con vistas a los Alpes Apuanos y un edificio independiente usado como garaje. Piden 320.000 € (unos 914 €/m²).
+
+https://realhunt.co/es/deal/it-livignano-villa-320k-166528
 
 ### Piso de dos dormitorios con terraza en un pueblo histórico toscano
 
@@ -436,6 +492,14 @@ https://realhunt.co/es/deal/it-loazzolo-village-cottage-garden-hill-view-68k
 La casa se reformó en 2008, con tejado nuevo y marcos de ventana sustituidos. Tiene dos dormitorios, un baño, una sala de estar con zona de cocina y un ático. Un pequeño patio privado vallado con entrada peatonal ofrece espacio exterior. La calefacción es de caldera de gas, y el suministro de agua está conectado a la red municipal. Los servicios principales están a unos 1 km, y Perugia se alcanza en unos 20 minutos en coche. Precio 82.000 €, unos 1.079 €/m².
 
 https://realhunt.co/es/deal/it-collebaldo-renovated-house-private-courtyard-fireplace-82k
+
+### Casa adosada restaurada con chimenea y vistas a la plaza en Montalto delle Marche
+
+85.000 € · Montalto delle Marche, Ascoli Piceno, Italy · 100 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta vivienda amueblada y restaurada está en excelente estado y ofrece unos 100 m² distribuidos en cuatro plantas. Cuenta con salón con chimenea, cocina, dos dormitorios, baño y lavadero, además de una pequeña logia exterior con vistas al pueblo; también incluye un taller independiente en la planta baja y un trastero con acceso desde el exterior. Piden 85.000 € (unos 850 €/m²).
+
+https://realhunt.co/es/deal/it-montalto-delle-marche-townhouse-85k-69huik
 
 ### Casa aislada con dos pisos y vistas panorámicas del Gran Sasso en Castelli
 
@@ -509,6 +573,46 @@ Renovado en los años ochenta y en excelente estado, este piso en la primera pla
 
 https://realhunt.co/es/deal/it-cascio-medieval-walls-garden-panoramic-views-210k
 
+### Casa adosada de granito reformada en el centro histórico de Tempio Pausania
+
+210.000 € · Tempio Pausania, Gallura, Italy · 158 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Reformada recientemente y amueblada, esta vivienda de 158 m² cuenta con salón con estufa de pellets, cocina comedor independiente, tres dormitorios y dos baños distribuidos en dos plantas. También incluye una bodega semisótano; la localidad dispone de comercios y servicios todo el año, y las playas del norte de Cerdeña quedan a unos 30–40 minutos en coche. Piden 210.000 € (unos 1.329 €/m²).
+
+https://realhunt.co/es/deal/it-tempio-pausania-townhouse-210k-0mkpnm
+
+### Casa rural reformada con vistas panorámicas y patio de 90 m² en Piazze
+
+245.000 € · Piazze, Tuscany, Italy · 175 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Reformada por completo en 2020, esta vivienda amueblada ofrece 175 m², tres dormitorios y dos baños. Cuenta con chimenea, terraza, balcón y garaje; además, un patio de 90 m² ofrece espacio exterior y su ubicación resguardada permite contemplar el paisaje de los alrededores. Piden 245.000 € (unos 1.400 €/m²).
+
+https://realhunt.co/es/deal/it-piazze-farmhouse-245k-noh03y
+
+### Casa familiar luminosa con jardín de cerezos y buhardilla en Cortona
+
+270.000 € · Cortona, Tuscany, Italy · 200 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa bien conservada, distribuida en dos plantas, tiene 200 m², tres dormitorios, dos baños, cocina-comedor independiente y una buhardilla terminada. El espacio exterior privado de 220 m² incluye jardín, cerezo, logia, cenador y barbacoa, además de aparcamiento cerrado; una chimenea calienta los radiadores y los paneles solares proporcionan agua caliente en verano. Piden 270.000 € (unos 1.350 €/m²).
+
+https://realhunt.co/es/deal/it-cortona-house-270k-4j7ct3
+
+### Casa de campo espaciosa con dependencias y vistas a las colinas en Urbisaglia
+
+280.000 € · Urbisaglia, Marche, Italy · 285 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+La vivienda habitable ocupa 285 m² en tres plantas, con cocina, salón, cinco dormitorios, dos baños y buhardilla. El patio privado incluye varias dependencias que actualmente se utilizan como almacenes, y desde las ventanas se contemplan las colinas de los alrededores y el pueblo histórico de Urbisaglia. Piden 280.000 € (unos 982 €/m²).
+
+https://realhunt.co/es/deal/it-urbisaglia-house-280k-1ukh43
+
+### Casa de época con torre panorámica y parque en Jolanda di Savoia
+
+289.000 € · Jolanda di Savoia, Emilia-Romagna, Italy · 368 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa de época de 368 m² cuenta con 13 estancias, cinco dormitorios y tres baños, además de suelos de parqué, techos altos y una escalera central. Una estancia en la torre ofrece vistas al campo; la propiedad también incluye un parque privado de 4.535 m², garaje, construcciones auxiliares y un ático grande, y está descrita en buen estado. Piden 289.000 € (unos 785 €/m²).
+
+https://realhunt.co/es/deal/it-jolanda-di-savoia-house-289k-u45nxw
+
 ### Villa de época con dos apartamentos y jardín en Barga
 
 290.000 € · Barga, Lucca, Italy · 250 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
@@ -516,6 +620,22 @@ https://realhunt.co/es/deal/it-cascio-medieval-walls-garden-panoramic-views-210k
 Esta villa de principios del siglo XX ha sido renovada recientemente y está dividida en dos apartamentos independientes. Cuenta con un gran jardín, un edificio auxiliar de almacenamiento y una piscina temporal, además de detalles de época y vistas amplias. Piden 290.000 € (unos 1.160 €/m²).
 
 https://realhunt.co/es/deal/it-barga-villa-290k-581643
+
+### Villa moderna cerca del lago con jardín privado en Ispra
+
+300.000 € · Ispra, Varese, Italy · 162 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta vivienda de 162 m², lista para entrar a vivir, cuenta con dos dormitorios, dos baños, cocina abierta al salón y un altillo. Dispone de jardín privado, balcón, terraza en la azotea y garaje, además de calefacción por suelo radiante; la residencia también ofrece piscina comunitaria y está a unos 400 metros del lago Maggiore. Piden 300.000 € (unos 1.852 €/m²).
+
+https://realhunt.co/es/deal/it-ispra-villa-300k-800502
+
+### Casa de campo con dos viviendas, viñedos y vistas al valle en Bucchianico
+
+315.000 € · Bucchianico, Abruzzo, Italy · 390 m² · 6 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+La propiedad incluye una vivienda principal de 240 m² construida en 1998 y un edificio independiente de 150 m² distribuido en dos viviendas. Sus 15.000 m² de terreno incluyen un viñedo, unos 100 olivos y árboles frutales. La calefacción funciona con calderas de biomasa y GLP; también dispone de una instalación solar de 30 kW, baterías y pozo privado. Piden 315.000 € (unos 808 €/m²).
+
+https://realhunt.co/es/deal/it-bucchianico-house-315k-jj0nav
 
 ### 'La Casa Felice': casa de 2 dormitorios en un pueblo de colina de Umbría por 48.000 €
 
@@ -589,6 +709,14 @@ Esta villa de 160 m² tiene seis habitaciones y dos dormitorios, y se encuentra 
 
 https://realhunt.co/es/deal/it-montefortino-villa-140k-2013
 
+### Casa de campo toscana reformada con vigas y chimenea en Capolona
+
+149.000 € · Capolona, Tuscany, Italy · 135 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de campo reformada ofrece 135 m², dos entradas independientes, dos dormitorios y un baño con ducha de hidromasaje. Las vigas de madera vistas y la chimenea de piedra aportan carácter a los interiores, y la cocina incluye muebles casi nuevos. La propiedad también cuenta con una bodega y una parcela de terreno separada. Piden 149.000 € (unos 1.104 €/m²).
+
+https://realhunt.co/es/deal/it-capolona-farmhouse-149k-qpj9qm
+
 ### Casa luminosa de tres plantas con terrazas frente al lago Omodeo en Soddì, Cerdeña
 
 150.000 € · Soddì, Oristano, Sardinia · 150 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-11-18
@@ -613,6 +741,14 @@ Casa de 90 m² en tres plantas, reformada con gusto, en la pequeña aldea de Val
 
 https://realhunt.co/es/deal/it-umbria-citta-della-pieve-orchard-160k
 
+### Casa de piedra restaurada con patio privado en Arpino
+
+170.000 € · Arpino, Lazio, Italy · 149 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de piedra restaurada ofrece 170 m² interiores distribuidos en tres plantas, con dos dormitorios, un baño, cocina equipada y chimenea original de piedra. Un patio privado, un porche de madera y un pequeño jardín suman 60 m² de espacio exterior, y la antigua cisterna se ha convertido en bodega. Piden 170.000 € (unos 1.141 €/m²).
+
+https://realhunt.co/es/deal/it-arpino-house-170k-ki0cvk
+
 ### Casa de campo renovada con porche panorámico y olival cerca de Arpino, Lazio
 
 180.000 € · Arpino, Frosinone, Lazio · 147 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-20
@@ -629,6 +765,22 @@ Esta casa rural independiente cuenta con 300 m² de superficie interior, cinco d
 
 https://realhunt.co/es/deal/it-sant-angelo-in-pontano-farmhouse-200k-2015
 
+### Casa rural de montaña restaurada con bosque y horno de leña en Badia Tedalda
+
+249.000 € · Badia Tedalda, Tuscany, Italy · 184 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda restaurada tiene unos 184 m² distribuidos en varias plantas, con salón y chimenea, cocina con estufa de leña, tres dormitorios y dos baños. La parcela de unos 2.010 m² incluye árboles frutales, avellanos y bosque; la zona exterior para comer cuenta con horno de leña y barbacoa, y hay dos bodegas. Piden 249.000 € (unos 1.353 €/m²).
+
+https://realhunt.co/es/deal/it-badia-tedalda-farmhouse-249k-wrpy8s
+
+### Casa de piedra de 1879 con piscina y bañera de hidromasaje en Villa Basilica
+
+249.000 € · Villa Basilica, Lucca, Italy · 140 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de piedra de 1879, reformada en 2009, tiene 140 m², dos dormitorios y tres baños, además de suelos de terracota y vigas vistas de castaño. El jardín de 800 m² incluye una piscina privada, y la vivienda también cuenta con terraza, chimenea y bañera de hidromasaje interior, cerca de un río. Piden 249.000 € (unos 1.779 €/m²).
+
+https://realhunt.co/es/deal/it-villa-basilica-farmhouse-249k-003mab
+
 ### Villa con vistas a las colinas y azotea en Ostuni
 
 255.000 € · Ostuni, Brindisi, Italy · 260 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
@@ -636,6 +788,62 @@ https://realhunt.co/es/deal/it-sant-angelo-in-pontano-farmhouse-200k-2015
 La vivienda de la primera planta tiene tres dormitorios, chimenea y cocina abierta. Un amplio balcón panorámico y una azotea transitable ofrecen vistas a las colinas, y la propiedad incluye una parcela de unos 4.000 metros cuadrados. Piden 255.000 € (unos 981 €/m²).
 
 https://realhunt.co/es/deal/it-ostuni-villa-255k-118412
+
+### Casa adosada reformada con cuatro apartamentos amueblados en el centro de Noto
+
+270.000 € · Noto, Sicily, Italy · 240 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa adosada reformada de 240 m² contiene cuatro apartamentos amueblados e independientes, diseñados para ofrecer privacidad y comodidad. Reformada en 2022 y descrita en estado impecable, está a pocos minutos a pie de Corso Vittorio Emanuele; incluye un garaje privado, aunque está sin terminar. Piden 270.000 € (unos 1.125 €/m²).
+
+https://realhunt.co/es/deal/it-noto-townhouse-270k-9lfalh
+
+### Dos zonas de vivienda independientes en una villa con jardín en Masio
+
+287.000 € · Masio, Piedmont, Italy · 362 m² · 6 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta villa de 362 m² se distribuye en dos plantas y cuenta con seis dormitorios y cuatro baños. Sus dos entradas independientes dan acceso a zonas de vivienda diferenciadas, una de ellas con estilo rústico. La propiedad ocupa casi seis hectáreas e incluye jardín cuidado, pinos, veranda, garaje doble y aparcamiento adicional en el patio. Piden 287.000 € (unos 793 €/m²).
+
+https://realhunt.co/es/deal/it-masio-villa-287k-8ojjyo
+
+### Amplia villa con chimenea, terraza y garaje en Sorradile
+
+300.000 € · Sorradile, Sardinia, Italy · 300 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta villa de 300 m² está en excelente estado y ofrece cinco estancias, dos dormitorios, cocina independiente y un baño. Cuenta con jardín, terraza, chimenea y garaje, además de calefacción individual; el anuncio no indica la superficie de la parcela ni las distancias a los servicios cercanos. Piden 300.000 € (unos 1.000 €/m²).
+
+https://realhunt.co/es/deal/it-sorradile-villa-300k-skv3k1
+
+### Amplia villa con parque privado y zona de vivienda independiente en Massa Fiscaglia
+
+309.000 € · Massa Fiscaglia, Emilia-Romagna, Italy · 476 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa independiente de 476 m² ofrece cinco dormitorios, cuatro baños y un parque privado de unos 5.300 m². En la planta baja hay un salón con chimenea, cocina, lavadero y una zona de vivienda independiente con cocina, baño y dormitorio propios. Arriba hay cuatro dormitorios, un despacho y dos balcones. Piden 309.000 € (unos 649 €/m²).
+
+https://realhunt.co/es/deal/it-massa-fiscaglia-villa-309k-m7ppip
+
+### Vivienda en una colina con vistas a viñedos y terraza cubierta villa en Canelli
+
+310.000 € · Canelli, Piedmont, Italy · 192 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda independiente cuenta con tres dormitorios, tres baños y varias zonas de estar, entre ellas un salón con chimenea y un espacio de ocio con cocina. Se describe en buen estado y dispone de calefacción central de gas, jardín, porche cubierto, balcones, garaje y terreno; el centro de Canelli queda a pocos minutos. Piden 310.000 € (unos 1.615 €/m²).
+
+https://realhunt.co/es/deal/it-canelli-villa-310k-8su0ok
+
+### Casa adosada de pueblo reformada con jardín y piscina infinita en Gallicano
+
+325.000 € · Gallicano, Lucca, Italy · 190 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Completamente reformada, esta vivienda de 190 m² en Verni se distribuye en tres plantas y cuenta con tres dormitorios, dos baños y dos salones, uno con chimenea. Conserva detalles originales como suelos de terrazo decorado y vigas vistas. La terraza ajardinada en dos niveles ofrece espacio para comer al aire libre y vistas, además de una piscina infinita. Piden 325.000 € (unos 1.711 €/m²).
+
+https://realhunt.co/es/deal/it-gallicano-townhouse-325k-199125
+
+### Casa de campo reformada junto al lago con terraza panorámica en Bortigiadas
+
+340.000 € · Bortigiadas, Sassari, Italy · 163 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Reformada recientemente y amueblada, esta vivienda de dos plantas tiene 163 m², dos dormitorios, cocina equipada y dos baños. Su terraza de 100 m² mira al lago Coghinas y la parcela de 4.000 m² incluye un jardín; también cuenta con chimenea, aire acondicionado, paneles fotovoltaicos y zona de barbacoa exterior. Piden 340.000 € (unos 2.086 €/m²).
+
+https://realhunt.co/es/deal/it-bortigiadas-farmhouse-340k-735873
 
 ### Piso colorido de un dormitorio con buhardilla y balcón
 
@@ -701,6 +909,14 @@ Casa adosada de dos plantas en la tranquila aldea de Ludduì, en una colina de B
 
 https://realhunt.co/es/deal/it-sardinia-budoni-sea-view-158k
 
+### Villa panorámica con olivar, terrazas y más de media hectárea en Fontechiari
+
+160.000 € · Fontechiari, Frosinone, Italy · 130 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta parte independiente de una villa tiene cocina, baño y un amplio salón en la planta baja, dormitorios en la primera planta y dos habitaciones adicionales en el ático. La parcela de 5.220 m² incluye un jardín cuidado con olivos y unos 2.600 m² de terreno edificable; cuenta con dos terrazas panorámicas, garaje y bodega. Piden 160.000 € (unos 1.231 €/m²).
+
+https://realhunt.co/es/deal/it-fontechiari-villa-160k-3h5bk5
+
 ### Villa adosada de esquina con jardín y garaje doble en Montefollonico, Toscana
 
 178.000 € · Montefollonico, Tuscany · 110 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-11-27
@@ -717,6 +933,30 @@ Esta vivienda de dos plantas cuenta con tres dormitorios, un baño con bañera y
 
 https://realhunt.co/es/deal/it-invorio-house-219k-872757
 
+### Casa independiente de cuatro dormitorios con jardín y terraza en Guardea
+
+227.000 € · Guardea, Umbria, Italy · 155 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente de 155 m² está en buen estado y cuenta con cuatro dormitorios, dos baños y una cocina pequeña. Entre sus espacios exteriores hay jardín, balcón y terraza; la propiedad también incluye garaje y calefacción individual. Piden 227.000 € (unos 1.465 €/m²).
+
+https://realhunt.co/es/deal/it-guardea-house-227k-vrddbr
+
+### Casa de campo reconstruida con tejado aislado y jardín privado en San Ginesio
+
+230.000 € · San Ginesio, Macerata, Italy · 164 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Reconstruida en 2023, esta vivienda de 164 m² cuenta con tres dormitorios, dos baños, cocina totalmente equipada y espacios interiores luminosos. Está lista para entrar a vivir y dispone de calefacción por suelo radiante, ventanas de doble acristalamiento y tejado ventilado y aislado; incluye un jardín vallado de 600 m², terreno agrícola cercano, bodega y almacén. Piden 230.000 € (unos 1.402 €/m²).
+
+https://realhunt.co/es/deal/it-san-ginesio-farmhouse-230k-h2wn4b
+
+### Villa de tres dormitorios con suelo radiante y jardín en Castiglione del Lago
+
+249.000 € · Castiglione del Lago, Umbria, Italy · 175 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda pareada de 175 m² cuenta con tres dormitorios, tres baños, salón con chimenea y una amplia cocina. Incluye un jardín privado de 250 m², terrazas, un balcón y un garaje de 140 m² con zona de lavandería; dispone de suelo radiante y aire acondicionado. Piden 249.000 € (unos 1.423 €/m²).
+
+https://realhunt.co/es/deal/it-castiglione-del-lago-villa-249k-vv9q3f
+
 ### Casa de dos apartamentos con vistas al valle cerca de Bagnone
 
 250.000 € · Bagnone, Massa and Carrara, Italy · 220 m² · 5 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
@@ -724,6 +964,54 @@ https://realhunt.co/es/deal/it-invorio-house-219k-872757
 Esta casa independiente de 220 m² está dividida en dos apartamentos y tiene cinco dormitorios, dos baños y chimenea. La propiedad incluye jardín, terraza, balcón, bodega y garaje, y se encuentra a unos 3 km de un pueblo medieval con servicios. Piden 250.000 € (unos 1.136 €/m²).
 
 https://realhunt.co/es/deal/it-bagnone-house-250k-158373
+
+### Casa de tres plantas a cinco minutos a pie del mar en Anzio
+
+255.000 € · Anzio, Lazio, Italy · 160 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa pareada en buen estado ofrece unos 160 m² distribuidos en tres plantas, con salón, cocina, tres dormitorios y dos baños. La sala polivalente semisótano añade espacio interior flexible, y la propiedad cuenta con zona exterior y balcón. El mar está a unos 450 metros, y hay tiendas, colegios y paradas de autobús cerca. Piden 255.000 € (unos 1.594 €/m²).
+
+https://realhunt.co/es/deal/it-anzio-house-255k-obme30
+
+### Casa adosada moderna con jardín y garaje en Montepulciano
+
+279.000 € · Montepulciano, Tuscany, Italy · 202 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda de 202 m² tiene dos dormitorios, tres baños, salón y cocina, además de bodega, lavandería y un amplio garaje. Construida en la década de 2000 y descrita en excelente estado, cuenta con un jardín de 70 m², terraza, chimenea y calefacción mediante termochimenea, estufa de pellets y gas GPL. Piden 279.000 € (unos 1.381 €/m²).
+
+https://realhunt.co/es/deal/it-montepulciano-townhouse-279k-c1q4xs
+
+### Casa adosada de piedra renovada con jardín y vistas a las colinas en Montecatini Val di Cecina
+
+290.000 € · Montecatini Val di Cecina, Pisa, Italy · 180 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de piedra, cuidadosamente renovada y distribuida en tres plantas, ofrece unos 180 m², cuatro dormitorios y tres baños. Conserva vigas vistas, suelos de terracota y techos abovedados, y dispone de un jardín privado cerrado de unos 90 m² y una terraza panorámica con vistas a las colinas. Piden 290.000 € (unos 1.611 €/m²).
+
+https://realhunt.co/es/deal/it-montecatini-val-di-cecina-townhouse-290k-fb0k8l
+
+### Casa de estilo Liberty con detalles de época y jardín privado en Barga
+
+295.000 € · Barga, Tuscany, Italy · 220 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de tres dormitorios y dos baños ofrece unos 220 m² de superficie habitable y un ático habitable. Los suelos de época, los techos altos y la chimenea de mármol y madera aportan carácter, y la calefacción central de gas permite disfrutarla todo el año. El jardín vallado, de unos 70 m², cuenta con patio pavimentado y césped. Piden 295.000 € (unos 1.341 €/m²).
+
+https://realhunt.co/es/deal/it-barga-house-295k-344641
+
+### Casa de piedra con huerto y chimenea en Chitignano
+
+299.000 € · Chitignano, Tuscany, Italy · 269 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Construida en 1921 y reforzada contra terremotos hacia el año 2000, esta casa de piedra cuenta con cuatro dormitorios, dos baños, cocina-comedor y salón con chimenea. El sótano incluye dos habitaciones con ventana y el edificio auxiliar dispone de chimenea, cocina y horno; el jardín tiene una avenida de tilos y un huerto, y los servicios del pueblo están a unos 300 m. Piden 299.000 € (unos 1.112 €/m²).
+
+https://realhunt.co/es/deal/it-chitignano-house-299k-tpcn5x
+
+### Casa de campo de piedra reformada con pinar en Cortona
+
+300.000 € · Cortona, Tuscany, Italy · 170 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Completamente reformada, esta casa de campo de 170 m² cuenta con tres dormitorios, dos baños y varias zonas de estar distribuidas en dos plantas. Tiene piedra vista, vigas de madera y una chimenea original, además de una terraza pavimentada de 25 m² con vistas al jardín, al pinar y al bosque. Piden 300.000 € (unos 1.765 €/m²).
+
+https://realhunt.co/es/deal/it-cortona-farmhouse-300k-x6dhr1
 
 ### Casa trullo restaurada de 1 dormitorio con patio en Ostuni, Brindisi
 
@@ -765,6 +1053,22 @@ Una sólida casa de piedra de unos 145 m² en tres plantas, listada en buen esta
 
 https://realhunt.co/es/deal/it-chiusi-della-verna-stone-country-house-garden-165k
 
+### Casa rural de piedra restaurada con jardín privado y piscina compartida en Piegaro
+
+170.000 € · Piegaro, Umbria, Italy · 94 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de piedra restaurada y distribuida en dos plantas ofrece 94 m², dos dormitorios y dos baños, uno de ellos en suite. La cocina equipada, la chimenea, las vigas vistas y los suelos de terracota conservan el carácter tradicional; dispone de jardín privado, piscina compartida y lavandería comunitaria. Piden 170.000 € (unos 1.809 €/m²).
+
+https://realhunt.co/es/deal/it-piegaro-farmhouse-170k-458655
+
+### Casa de campo restaurada con vistas al valle en Cortona
+
+210.000 € · Cortona, Tuscany, Italy · 80 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de una sola planta cuenta con salón con chimenea y comedor, cocina equipada con espacio para comer, un dormitorio doble y un baño con ventana. En buen estado, se encuentra en una finca de unos 90.000 m² con jardín, olivar y bosque, y vistas al valle y al lago Trasimeno; los servicios están a pocos kilómetros. Piden 210.000 € (unos 2.625 €/m²).
+
+https://realhunt.co/es/deal/it-cortona-farmhouse-210k-u0k8wu
+
 ### Casa de piedra de 2 dormitorios con jardín y vistas a las colinas en Montegabbione, Terni
 
 220.000 € · Montegabbione, Terni, Umbria · 117 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-10
@@ -772,6 +1076,46 @@ https://realhunt.co/es/deal/it-chiusi-della-verna-stone-country-house-garden-165
 Esta casa de piedra cuenta con una planta habitable de 117 m² con dos dormitorios, un baño, salón-comedor y cocina. También tiene terraza, porche acristalado, jardín privado, un pequeño olivar y una parcela de bosque independiente, en aproximadamente 1,9 hectáreas de terreno. La propiedad está en buen estado y ofrece vistas panorámicas a las colinas de Umbría. Desde allí se puede llegar a Orvieto, al lago Trasimeno y al Val d’Orcia. Precio 220.000 €, unos 1.880 €/m².
 
 https://realhunt.co/es/deal/it-montegabbione-stone-farmhouse-olive-grove-hills-220k
+
+### Villa mediterránea con vistas al mar y jardín en terrazas en Altavilla Milicia
+
+245.000 € · Altavilla Milicia, Palermo, Italy · 90 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de una sola planta tiene salón-comedor, cocina, dos dormitorios y baño con ducha, y se describe en buen estado. La propiedad incluye un jardín en terrazas de unos 1.000 m², terraza cubierta, vistas al mar, bodega, dos almacenes para herramientas, zona de barbacoa y espacio para aparcar hasta seis coches. Piden 245.000 € (unos 2.722 €/m²).
+
+https://realhunt.co/es/deal/it-altavilla-milicia-villa-245k-f0jcj9
+
+### Villa entre olivares con cuatro dormitorios y vistas al valle en Piazza Armerina
+
+265.000 € · Piazza Armerina, Sicily, Italy · 140 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta villa de 140 m² cuenta con cuatro dormitorios, cuatro baños, cocina independiente y dos salones, y se describe en buen estado. La parcela de 4.310 m² incluye olivos, mientras que un patio cubierto, una terraza y una chimenea ofrecen varios espacios para descansar. Piden 265.000 € (unos 1.893 €/m²).
+
+https://realhunt.co/es/deal/it-piazza-armerina-villa-265k-a1knqu
+
+### Casa amplia con vistas a las colinas Euganeas y almacén anexo en Rovolon
+
+280.000 € · Rovolon, Padova, Italy · 215 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa independiente de 215 m² cuenta con cuatro dormitorios dobles, tres baños, cocina equipada con comedor y un salón separado. La parcela de 5.377 m² incluye un almacén independiente de 352 m², garaje y acceso para vehículos mediante una puerta eléctrica; en 2019 se realizaron trabajos de mantenimiento y en las instalaciones. Piden 280.000 € (unos 1.302 €/m²).
+
+https://realhunt.co/es/deal/it-rovolon-house-280k-ze93mg
+
+### Casa reformada en lo alto con piscina y vistas en Terricciola
+
+290.000 € · Terricciola, Tuscany, Italy · 140 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas, reformada recientemente, ofrece 140 m², dos dormitorios dobles y dos baños. La zona de estar incluye una cocina con chimenea, y la terraza panorámica, el patio y el jardín con piscina elevada ofrecen espacio exterior y vistas a las colinas toscanas. Piden 290.000 € (unos 2.071 €/m²).
+
+https://realhunt.co/es/deal/it-terricciola-house-290k-4bui5r
+
+### Casa bioconstruida con pérgolas y jardín en Villafranca in Lunigiana
+
+298.000 € · Villafranca in Lunigiana, Tuscany, Italy · 212 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda bioconstruida de 212 m² tiene tres dormitorios, tres baños, salón, cocina, despensa y despacho distribuidos en dos plantas. Descrita en buen estado, incluye un ático aprovechable, dos pérgolas y una parcela de 1.330 m²; la calefacción central funciona con gasóleo. Piden 298.000 € (unos 1.406 €/m²).
+
+https://realhunt.co/es/deal/it-villafranca-in-lunigiana-house-298k-oo2bid
 
 ### Jardín, veranda y chimenea en casa rural de Grondona
 
@@ -813,6 +1157,22 @@ Construida en 1940 y completamente reformada, esta casa independiente de dos niv
 
 https://realhunt.co/es/deal/it-ostuni-renovated-terrace-views-house-170k
 
+### Casa de tres plantas con jardín privado cerca de Sarnano
+
+180.000 € · Sarnano, Marche, Italy · 122 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de 122 m² se distribuye en tres plantas y cuenta con una zona abierta de salón y cocina, chimenea, tres dormitorios y dos baños con ducha. Dispone de un jardín privado de unos 200 m², balcón y un amplio garaje en el sótano que actualmente se utiliza como cocina; tiene calefacción de gas y conexión a los servicios públicos. Piden 180.000 € (unos 1.475 €/m²).
+
+https://realhunt.co/es/deal/it-sarnano-house-180k-wq051k
+
+### Casa adosada con veranda con vistas al mar y jardines privados en San Teodoro
+
+190.000 € · San Teodoro, Sassari, Italy · 45 m² · 1 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de 45 m² tiene salón con cocina, un dormitorio doble, baño y altillo, distribuidos en una planta principal. Está en buen estado y cuenta con aire acondicionado, jardines delantero y trasero y una veranda cubierta con vistas al mar; la playa está a 900 metros y el centro de San Teodoro, a 3 km. Piden 190.000 € (unos 4.222 €/m²).
+
+https://realhunt.co/es/deal/it-san-teodoro-townhouse-190k-sgn3h6
+
 ### Casa adosada amueblada de 2 dormitorios con jardín y piscina en Trinità d'Agultu e Vignola, Cerdeña
 
 199.000 € · Trinità d'Agultu e Vignola, Sardinia · 85 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-11-27
@@ -820,6 +1180,38 @@ https://realhunt.co/es/deal/it-ostuni-renovated-terrace-views-house-170k
 Esta casa adosada en esquina, totalmente amueblada, tiene dos dormitorios, uno con baño en suite, y dos baños en total. El salón incluye zona de cocina y da a una galería que ofrece vistas al jardín y a las rocas de granito de Gallura. Ambos dormitorios tienen acceso directo al patio trasero. La propiedad incluye una plaza de aparcamiento privada y el uso de una piscina comunitaria. Está situada en Costa Paradiso, en la costa norte de Gallura. Precio 199.000 €, unos 2.341 €/m².
 
 https://realhunt.co/es/deal/it-trinita-d-agultu-e-vignola-furnished-terraced-garden-pool-199k
+
+### Villa de una planta con jardín vallado en Marliana
+
+205.000 € · Marliana, Tuscany, Italy · 112 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de 112 m² cuenta con salón con chimenea, cocina pequeña, dos dormitorios dobles, uno individual y un baño. Está lista para entrar a vivir y dispone de calefacción de GLP, agua municipal y un jardín vallado de unos 950 m². Piden 205.000 € (unos 1.830 €/m²).
+
+https://realhunt.co/es/deal/it-marliana-villa-205k-1wb0qd
+
+### Casa de campo restaurada con olivar y vistas a la montaña en Servigliano
+
+210.000 € · Servigliano, Marche, Italy · 90 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de campo de 90 m² cuenta con dos dormitorios, dos baños, dos cocinas y un patio con pérgola, además de un anexo y un olivar en unos 3.000 m² de terreno. La vivienda está en buen estado y dispone de calefacción de GLP, estufa de leña y chimeneas; la planta superior tiene un balcón con vistas al campo y a la montaña. Piden 210.000 € (unos 2.333 €/m²).
+
+https://realhunt.co/es/deal/it-servigliano-farmhouse-210k-zy0wkc
+
+### Casa cuidada de una sola planta con piscina y jardín en Montecchio
+
+234.000 € · Montecchio, Umbria, Italy · 135 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Construida en 1993, esta vivienda de 135 m² en una sola planta tiene dos dormitorios, un baño y una zona de estar abierta conectada con la cocina. El jardín vallado mide unos 1.000 m² e incluye una piscina de 6 por 3 metros y tres porches; dispone de suministros activos, aire acondicionado y calefacción con estufa de pellets. Piden 234.000 € (unos 1.733 €/m²).
+
+https://realhunt.co/es/deal/it-montecchio-house-234k-b6qhfb
+
+### Casa rural del siglo XVIII restaurada con olivar en Castelnuovo di Val di Cecina
+
+250.000 € · Castelnuovo di Val di Cecina, Tuscany, Italy · 150 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa rural de 150 m², construida en 1750, fue restaurada con materiales originales y cuenta con salón, cocina con chimenea, dos dormitorios dobles, baño y lavadero. La finca incluye una hectárea de terreno con olivar; su ubicación en lo alto de una colina ofrece vistas panorámicas y dispone de calefacción urbana. Piden 250.000 € (unos 1.667 €/m²).
+
+https://realhunt.co/es/deal/it-castelnuovo-di-val-di-cecina-farmhouse-250k-eyvevl
 
 ### Casa de cinco dormitorios con jardín, garaje y ático
 
@@ -836,6 +1228,30 @@ https://realhunt.co/es/deal/it-massanzago-house-250k-754000
 Esta casa adosada reformada y lista para entrar a vivir tiene dos dormitorios, tres baños y una sala de unos 50 m² con entrada propia. La terraza, de unos 100 m², ofrece vistas panorámicas hacia el mar, y la propiedad también cuenta con jardín privado. Piden 255.000 € (unos 1.962 €/m²).
 
 https://realhunt.co/es/deal/it-guardistallo-townhouse-255k-202243
+
+### Casa adosada de tres plantas con jardín y garaje doble en Montepulciano
+
+259.000 € · Montepulciano, Tuscany, Italy · 176 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Construida en 2000, esta casa adosada de 176 m², situada en un extremo, tiene tres dormitorios y tres baños distribuidos en tres plantas, con salón y estufa de leña y dormitorio principal con baño en suite. Dispone de jardín en tres lados, porche, terraza, bodega y garaje doble, además de calefacción de GLP y estufa de pellets. Piden 259.000 € (unos 1.472 €/m²).
+
+https://realhunt.co/es/deal/it-montepulciano-townhouse-259k-fdtrgw
+
+### Casa adosada bien conservada con jardín y garaje en Ponsacco
+
+289.000 € · Ponsacco, Tuscany, Italy · 148 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de 148 m², bien conservada, cuenta con tres dormitorios dobles, dos baños, cocina equipada y un luminoso salón en las plantas superiores. La planta baja incluye un garaje y una sala multiusos; un patio privado, jardín y varias terrazas ofrecen espacio exterior. El anuncio indica que está lista para entrar a vivir sin obras. Piden 289.000 € (unos 1.953 €/m²).
+
+https://realhunt.co/es/deal/it-ponsacco-townhouse-289k-0ptfrl
+
+### Casa de piedra restaurada con vistas al lago y terraza panorámica en Stresa
+
+290.000 € · Stresa, Piedmont, Italy · 110 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de piedra completamente restaurada, en la pedanía de Someraro, ofrece unos 110 m² distribuidos en tres plantas. Tiene dos zonas de estar, cocina abierta, dos dormitorios y dos baños, además de una terraza panorámica y un balcón en el dormitorio con vistas al lago Maggiore y a las islas Borromeas; incluye calefacción independiente de gas y aparcamiento exterior. Piden 290.000 € (unos 2.636 €/m²).
+
+https://realhunt.co/es/deal/it-stresa-cottage-290k-9ozfpw
 
 ### Casa en Ventimiglia di Sicilia, Palermo
 
@@ -909,6 +1325,118 @@ Un piso de dos dormitorios de aproximadamente 76 m² en un pequeño edificio a 3
 
 https://realhunt.co/es/deal/it-liguria-castellaro-renovated-sea-view-flat-no-fees-197k
 
+### Villa esquinera eficiente con jardín y piscina comunitaria en Sassetta
+
+210.000 € · Sassetta, Livorno, Italy · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de dos dormitorios cuenta con dos baños y se distribuye en dos plantas más un altillo versátil. En el interior destacan las vigas vistas, los suelos de terracota y una chimenea de mármol; las puertas francesas dan a un jardín privado y una terraza, y los residentes también tienen acceso a una piscina comunitaria. Piden 210.000 €.
+
+https://realhunt.co/es/deal/it-sassetta-villa-210k-v46by7
+
+### Casa independiente de campo con olivos en Castiglion Fiorentino
+
+225.000 € · Castiglion Fiorentino, Tuscany, Italy · 115 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda independiente cuenta con dos dormitorios, cocina-comedor, salón y baño con ventana, además de bodega y dependencias auxiliares en la planta baja. Se describe en buen estado y dispone de calefacción de gasóleo, pozo privado, garaje, balcón y terreno plantado con unos 35 olivos. Piden 225.000 € (unos 1.957 €/m²).
+
+https://realhunt.co/es/deal/it-castiglion-fiorentino-house-225k-jrbmt1
+
+### Villa con vistas al mar y dos porches cubiertos en Olbia
+
+225.000 € · Olbia, Gallura, Italy · 58 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda adosada en un extremo cuenta con salón con cocina americana, dos baños, una zona de dormitorio en altillo y dos porches cubiertos. Tiene jardín privado, chimenea y acceso a la piscina, el bar, el restaurante y la pista de tenis de la residencia; el aeropuerto de Olbia está a unos 20 minutos. Piden 225.000 € (unos 3.879 €/m²).
+
+https://realhunt.co/es/deal/it-olbia-villa-225k-enykdo
+
+### Casa adosada amueblada con jardín a 150 metros de la playa en Budoni
+
+249.000 € · Budoni, Sardinia, Italy · 85 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa adosada de 85 m², lista para entrar a vivir, tiene dos dormitorios, un baño y cocina amueblada, además de aire acondicionado y mosquiteras. Su jardín privado, doble veranda y aparcamiento cubierto para dos coches están a unos 150 metros de la playa. Piden 249.000 € (unos 2.929 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-townhouse-249k-rpgy50
+
+### Villa independiente con gran jardín y garaje doble en Comacchio
+
+259.000 € · Comacchio, Ferrara, Italy · 167 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda independiente de 167 m² dispone de tres dormitorios, dos baños y cocina equipada, distribuidos en dos plantas. El jardín de 1.400 m² incluye una dependencia de 70 m² con garaje doble y trastero; la casa también cuenta con calefacción de gas, paneles solares, aire acondicionado y estufas de leña. Piden 259.000 € (unos 1.551 €/m²).
+
+https://realhunt.co/es/deal/it-comacchio-villa-259k-3lvgi5
+
+### Casa adosada moderna con jardín y garaje en Tuoro sul Trasimeno
+
+269.000 € · Tuoro sul Trasimeno, Umbria, Italy · 140 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Construida en 2008, esta vivienda de 140 m² cuenta con tres dormitorios, tres baños, cocina y salón con chimenea, distribuidos en dos plantas. El jardín de 300 m² incluye un porche con acceso desde el salón y un dormitorio. La propiedad dispone además de garaje de 37 m², aire acondicionado, paneles solares para agua caliente y calefacción autónoma. Piden 269.000 € (unos 1.921 €/m²).
+
+https://realhunt.co/es/deal/it-tuoro-sul-trasimeno-townhouse-269k-qcdv7q
+
+### Villa con vistas al mar y jardín privado cerca de Pula
+
+280.000 € · Pula, Sardinia, Italy · 90 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda bien conservada en el complejo residencial Is Molas cuenta con 90 m², cocina y salón diáfanos, un dormitorio doble y un baño. Tanto el salón como el dormitorio dan acceso a un jardín privado panorámico con vistas al mar; también incluye una plaza de aparcamiento y está a unos 4 km de Pula y de las playas. Piden 280.000 € (unos 3.111 €/m²).
+
+https://realhunt.co/es/deal/it-pula-villa-280k-u7d16c
+
+### Casa lista para entrar con terraza a 250 metros de la playa en Budoni
+
+280.000 € · Budoni, Sardinia, Italy · 70 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 70 m² está en excelente estado y lista para entrar a vivir; cuenta con salón y cocina abierta, dos dormitorios y dos baños distribuidos en dos plantas. Tiene un patio privado de entrada, terraza o veranda y una plaza de aparcamiento descubierta dentro del complejo cerrado, a unos 250 metros de la playa de Porto Ottiolu. Piden 280.000 € (unos 4.000 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-cottage-280k-a1qnho
+
+### Casa adosada con vistas al mar y terraza panorámica en San Teodoro
+
+285.000 € · San Teodoro, Sardinia, Italy · 85 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de 85 m² tiene un dormitorio, dos baños, cocina abierta y una veranda cubierta que se utiliza como gimnasio. En buen estado, cuenta con patio privado, ducha exterior y terraza panorámica con vistas al mar, además de calefacción mediante aire acondicionado; el anuncio la sitúa a poca distancia en coche de San Teodoro y de varias playas. Piden 285.000 € (unos 3.353 €/m²).
+
+https://realhunt.co/es/deal/it-san-teodoro-townhouse-285k-xb1un2
+
+### Casa independiente con gran jardín, chimenea y placas solares en Taglio di Po
+
+295.000 € · Taglio di Po, Veneto, Italy · 179 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+La casa independiente de 179 m² cuenta con tres dormitorios, dos baños, cocina independiente y un amplio salón con arco de ladrillo. Su jardín privado tiene árboles y zonas pavimentadas; la propiedad también dispone de garaje de 26 m², buhardilla, aire acondicionado, chimenea y placas fotovoltaicas. Piden 295.000 € (unos 1.648 €/m²).
+
+https://realhunt.co/es/deal/it-taglio-di-po-house-295k-dagcfk
+
+### Casa de piedra restaurada con jardín y jacuzzi en Vallo di Nera
+
+295.000 € · Vallo di Nera, Umbria, Italy · 139 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de piedra restaurada tiene 139 m² distribuidos en dos plantas y una entreplanta, con dos dormitorios, dos baños, cocina equipada y salón. El jardín ajardinado de 280 m² cuenta con árboles frutales y jacuzzi, y la terraza ofrece vistas al pueblo medieval; dispone de calefacción central de gas y doble acristalamiento. Piden 295.000 € (unos 2.122 €/m²).
+
+https://realhunt.co/es/deal/it-vallo-di-nera-house-295k-0l4nux
+
+### Casa pareada con cuatro dormitorios y jardín privado en Anzio
+
+299.000 € · Anzio, Lazio, Italy · 165 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa pareada de 165 m² se distribuye en dos plantas y cuenta con cuatro dormitorios, dos baños, salón y cocina-comedor. Las amplias terrazas y verandas prolongan las zonas de estar, y el jardín privado dispone de un pozo; la calefacción combina una chimenea térmica y paneles solares térmicos. Piden 299.000 € (unos 1.812 €/m²).
+
+https://realhunt.co/es/deal/it-anzio-house-299k-ett8dg
+
+### Casa de piedra reformada con vistas al valle en Corciano
+
+310.000 € · Corciano, Umbria, Italy · 160 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Reformada en 2015, esta propiedad de 160 m² cuenta con tres apartamentos independientes distribuidos en tres plantas, con cuatro dormitorios y tres baños en total. Un invernadero solar y un espacio exterior pavimentado ofrecen vistas al valle, mientras que la piedra vista, las vigas de madera y los suelos tradicionales conservan su carácter histórico. Piden 310.000 € (unos 1.938 €/m²).
+
+https://realhunt.co/es/deal/it-corciano-house-310k-vbr2wz
+
+### Casa adosada junto a la playa con jardín privado y piscina compartida en Budoni
+
+310.000 € · Budoni, Gallura, Italy · 65 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa amueblada de 65 m², situada al final de una hilera, tiene dos dormitorios, un baño y una cocina americana, y se describe en buen estado. Una veranda cubierta da al jardín privado de 340 m², con barbacoa y ducha exterior; la playa está a unos 500 metros y hay piscina comunitaria. Piden 310.000 € (unos 4.769 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-townhouse-310k-mp13cy
+
 ### Casa de campo de un dormitorio con jardín a 1 km del mar en Budoni
 
 139.000 € · Budoni, Sassari, Italy · 45 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
@@ -973,6 +1501,46 @@ Esta casa adosada de cuatro plantas ofrece 110 m2 habitables, con tres dormitori
 
 https://realhunt.co/es/deal/it-gavorrano-renovated-townhouse-fireplace-terrace-215k
 
+### Casa adosada amueblada con piscina compartida y vistas a las colinas en Budoni
+
+215.000 € · Budoni, Sardinia, Italy · 45 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda amueblada de dos plantas cuenta con salón con cocina abierta, dos dormitorios y dos baños. La veranda cubierta y el jardín delantero ofrecen espacio exterior, y los residentes pueden usar la piscina compartida; el aire acondicionado proporciona frío y calor, y las playas están a poca distancia. Piden 215.000 € (unos 4.778 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-townhouse-215k-1f2wuy
+
+### Casa adosada con vistas al mar, jardín y ducha exterior en Budoni
+
+230.000 € · Budoni, Gallura, Italy · 65 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa adosada de 65 m² dispone de salón con cocina americana, un dormitorio doble y un baño. El patio pavimentado, el porche y el jardín trasero incluyen una barbacoa y una ducha exterior; desde su posición elevada se ve el golfo de Budoni, y Porto Ottiolu y el centro están cerca. Piden 230.000 € (unos 3.538 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-townhouse-230k-800l4o
+
+### Adosado de nueva construcción con jardín privado y veranda cubierta en Budoni
+
+239.000 € · Budoni, Sardinia, Italy · 70 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda en planta baja, situada en San Lorenzo, ofrece 70 m² con un salón luminoso con cocina americana, dos dormitorios dobles y un baño con ventana. Una veranda cubierta y un jardín privado de unos 153 m² amplían el espacio al aire libre; Budoni y la costa están a poca distancia en coche. Piden 239.000 € (unos 3.414 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-townhouse-239k-wzq60j
+
+### Casa adosada en esquina con jardín mediterráneo cerca de La Cinta en San Teodoro
+
+239.000 € · San Teodoro, Sardinia, Italy · 65 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa en esquina de una sola planta tiene 65 m², salón con cocina americana, dos dormitorios y un baño. El interior amueblado dispone de aire acondicionado, y el jardín privado rodea tres lados de la vivienda, con una veranda para comer al aire libre; la playa de La Cinta está a unos dos minutos en coche. Piden 239.000 € (unos 3.677 €/m²).
+
+https://realhunt.co/es/deal/it-san-teodoro-townhouse-239k-1kxz5q
+
+### Casa de campo renovada con tres unidades y amplio terreno en Ostuni
+
+250.000 € · Ostuni, Brindisi, Italy · 105 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+La vivienda renovada de 105 m² está distribuida en tres unidades, con seis estancias, tres dormitorios, tres baños y cocina equipada. Cuenta con aire acondicionado y se encuentra en una parcela de unos 7.000 m²; el anuncio también incluye una piscina entre sus características y describe la casa como lista para usar. Piden 250.000 € (unos 2.381 €/m²).
+
+https://realhunt.co/es/deal/it-ostuni-house-250k-3uimlq
+
 ### Trulli y casa de piedra con piscina y vistas al valle
 
 250.000 € · Ostuni, Brindisi, Italy · 130 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
@@ -980,6 +1548,30 @@ https://realhunt.co/es/deal/it-gavorrano-renovated-townhouse-fireplace-terrace-2
 Esta propiedad rural combina tres conos de trullo con una ampliación de piedra, y cuenta con dos dormitorios, dos baños y un salón con chimenea. La parcela de 10.000 m² incluye piscina y un patio cubierto en varios niveles con vistas al valle; también se mencionan paneles solares y calefacción de GLP o pellets. Piden 250.000 € (unos 1.923 €/m²).
 
 https://realhunt.co/es/deal/it-ostuni-farmhouse-250k-211980
+
+### Casa adosada amueblada con dos espacios exteriores cerca de las playas de San Teodoro
+
+269.000 € · San Teodoro, Sardinia, Italy · 74 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 74 m² en planta baja tiene salón con cocina americana, dos dormitorios, un baño y una plaza de aparcamiento privada. Dispone de jardín y veranda en la entrada, además de una segunda veranda con zona verde en la parte trasera; las playas cercanas quedan a pocos minutos en coche. Piden 269.000 € (unos 3.635 €/m²).
+
+https://realhunt.co/es/deal/it-san-teodoro-townhouse-269k-qi4t9a
+
+### Villa de una planta con jardín y cerca de la playa en San Teodoro
+
+295.000 € · San Teodoro, Sardinia, Italy · 82 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 82 m² tiene cocina y salón diáfanos, dos dormitorios y un baño en la planta principal. Una zona de estar independiente en el nivel inferior añade un tercer dormitorio y un segundo baño; el jardín y la terraza con barbacoa están cerca de la playa de Lu Impostu. Piden 295.000 € (unos 3.598 €/m²).
+
+https://realhunt.co/es/deal/it-san-teodoro-villa-295k-4plbke
+
+### Casa renovada con olivar y veranda en Ostuni
+
+295.000 € · Ostuni, Brindisi, Italy · 110 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Renovada y en buen estado, la casa cuenta con tres dormitorios, un baño, cocina y salón diáfanos y un cuarto de lavandería independiente. La veranda cubierta de 30 m² da a una parcela de 2.000 m² con olivos y frutales; dispone también de chimenea, horno de piedra y cisterna de agua, a pocos minutos del centro de Ostuni. Piden 295.000 € (unos 2.682 €/m²).
+
+https://realhunt.co/es/deal/it-ostuni-house-295k-0pmtzl
 
 ### Casa de piedra abovedada con terraza en el casco antiguo de Cisternino
 
@@ -1029,6 +1621,46 @@ Esta casa adosada bien cuidada cuenta con dos dormitorios dobles, un baño y un 
 
 https://realhunt.co/es/deal/it-trinita-d-agultu-e-vignola-townhouse-200k-6087
 
+### Villa reformada y eficiente con piscina en Città della Pieve
+
+275.000 € · Città della Pieve, Umbria, Italy · 97 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Reformada en 2020, esta vivienda de 97 m² tiene dos dormitorios, dos baños y una zona de estar diáfana con estufa de pellets. El jardín de 290 m² incluye una piscina y una cubierta de madera para dos coches con punto de recarga para vehículos eléctricos; cuenta con bomba de calor, paneles solares y clasificación energética A4. Piden 275.000 € (unos 2.835 €/m²).
+
+https://realhunt.co/es/deal/it-citta-della-pieve-villa-275k-c7eo8o
+
+### Casa adosada de tres plantas con jardín en esquina en Roma
+
+279.000 € · Rome, Lazio, Italy · 80 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta vivienda de tres plantas, situada en un complejo privado y tranquilo, cuenta con salón con cocina americana, dos dormitorios, dos baños y un ático que puede usarse como estudio o habitación de invitados. Está en buen estado e incluye aire acondicionado y un jardín en esquina. Piden 279.000 € (unos 3.488 €/m²).
+
+https://realhunt.co/es/deal/it-rome-house-279k-98124
+
+### Casa con vistas al mar, jardín privado y veranda cubierta en Budoni
+
+290.000 € · Budoni, Sardinia, Italy · 90 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa pareada de 90 m² tiene dos dormitorios, dos baños y un salón luminoso con cocina americana. Incluye un jardín privado con barbacoa y una veranda cubierta con vistas al mar; las playas de Porto Ottiolu y el centro de Budoni están a poca distancia en coche. Piden 290.000 € (unos 3.222 €/m²).
+
+https://realhunt.co/es/deal/it-budoni-house-290k-3wn33t
+
+### Casa adosada amueblada con piscina privada cerca de la costa en Santa Maria del Cedro
+
+299.000 € · Santa Maria del Cedro, Cosenza, Italy · 100 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 100 m², lista para entrar a vivir, se distribuye en dos plantas y cuenta con salón con cocina integrada, dos dormitorios y dos baños. Está en buen estado y dispone de piscina privada, jardín y espacios exteriores; una bomba de calor proporciona calefacción y refrigeración. Piden 299.000 € (unos 2.990 €/m²).
+
+https://realhunt.co/es/deal/it-santa-maria-del-cedro-townhouse-299k-499827
+
+### Casa de campo de piedra con piscina privada y detalles históricos en Cisternino
+
+345.000 € · Cisternino, Brindisi, Italy · 130 m² · 4 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta propiedad de piedra cerca de Cisternino cuenta con salón, comedor, tres dormitorios y un dormitorio en un altillo, además de una dependencia independiente acondicionada como dormitorio con baño. Junto a la entrada hay una piscina de 4 por 10 metros; un pozo artesiano abastece la vivienda y la piscina. El mar está a 20 km. Piden 345.000 € (unos 2.654 €/m²).
+
+https://realhunt.co/es/deal/it-cisternino-farmhouse-345k-876093
+
 ### Casa con jardín en Borgorose, Rieti
 
 49.000 € · Borgorose, Rieti, Italy · 71 m² · nota RealHunt 74 · añadida el 2026-09-22
@@ -1068,6 +1700,38 @@ https://realhunt.co/es/deal/it-sassetta-end-terrace-garden-communal-pool-179k
 Esta casa adosada de 77 m² tiene dos dormitorios y se distribuye en dos plantas en Straulas, una zona residencial de San Teodoro. Hay tiendas, bares, restaurantes y otros servicios cotidianos cerca, y el centro de San Teodoro está a poca distancia en coche. También se llega en pocos minutos a varias playas, como La Cinta y Cala Brandinchi. Piden 220.000 € (unos 2.857 €/m²).
 
 https://realhunt.co/es/deal/it-san-teodoro-townhouse-220k-08471
+
+### Casa de dos plantas con pérgola, jardín privado y piscina compartida en Cortona
+
+245.000 € · Cortona, Tuscany, Italy · 78 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta vivienda pareada de 78 m² tiene dos dormitorios y dos baños distribuidos en dos plantas, además de aire acondicionado y cocina equipada. El jardín privado mide unos 250 m² e incluye una pérgola de 25 m²; también dispone de piscina compartida y dos plazas de aparcamiento asignadas. Piden 245.000 € (unos 3.141 €/m²).
+
+https://realhunt.co/es/deal/it-cortona-house-245k-1dm8j2
+
+### Villa independiente con viñedo y vistas al campo en Torpè
+
+260.000 € · Torpè, Sardinia, Italy · 95 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta villa independiente de dos plantas ofrece 95 m², dos dormitorios y dos baños, además de cocina independiente, estufa de pellets y aire acondicionado. La parcela cuenta con viñedo, olivos y frutales, horno de leña, barbacoa y zona para comer al aire libre, con vistas al campo y al castillo de Posada. Piden 260.000 € (unos 2.737 €/m²).
+
+https://realhunt.co/es/deal/it-torpe-villa-260k-xqmdag
+
+### Villa con aire acondicionado, piscina y jardín en Palau
+
+269.000 € · Palau, Sassari, Italy · 90 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta vivienda de 90 m² tiene dos dormitorios, un baño, entrada independiente, elementos de accesibilidad y aire acondicionado. La parcela de 50 m² incluye un jardín, y la propiedad cuenta con piscina; en Palau hay tiendas y restaurantes. Piden 269.000 € (unos 2.989 €/m²).
+
+https://realhunt.co/es/deal/it-palau-villa-269k-nlvnz4
+
+### Casa rural de piedra con olivar y terraza panorámica en Castiglione del Lago
+
+295.000 € · Castiglione del Lago, Umbria, Italy · 70 m² · 1 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Construida en 2020, esta casa de piedra bien cuidada ofrece unos 70 m² habitables en una sola planta, con cocina-comedor, dormitorio, sala de estar y baño. Una terraza panorámica da a unas dos hectáreas de terreno privado con olivar; la propiedad también dispone de pozo, agua municipal y garaje. Piden 295.000 € (unos 4.214 €/m²).
+
+https://realhunt.co/es/deal/it-castiglione-del-lago-farmhouse-295k-9dxo3b
 
 ### Pequeña casa de labranza de piedra con terraza en un pueblo de Umbría
 
@@ -1116,6 +1780,14 @@ https://realhunt.co/es/deal/it-san-teodoro-townhouse-199k-2004
 Esta casa independiente de piedra restaurada cuenta con tres dormitorios, dos baños y un patio con jardín. Tiene vistas panorámicas a los Alpes Apuanos y está a unos 4 km de una localidad medieval con servicios. Piden 215.000 € (unos 2.389 €/m²).
 
 https://realhunt.co/es/deal/it-fivizzano-house-215k-639539
+
+### Casa adosada renovada con terraza privada y bañera de hidromasaje en Noto
+
+300.000 € · Noto, Siracusa, Italy · 107 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta vivienda recién renovada de 107 m² cuenta con dos dormitorios y tres baños distribuidos en dos plantas independientes, con entradas separadas. El salón de la planta superior tiene cocina abierta y comunica con una terraza privada con bañera de hidromasaje; el centro histórico de Noto queda a pocos minutos a pie. Piden 300.000 € (unos 2.804 €/m²).
+
+https://realhunt.co/es/deal/it-noto-townhouse-300k-dp7t5l
 
 ### Casa de trullos reformados con dos dormitorios y 7.500 m² de terreno en Martina Franca
 

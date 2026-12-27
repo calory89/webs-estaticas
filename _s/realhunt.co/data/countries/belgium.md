@@ -1,6 +1,6 @@
 # Cheap homes in Belgium: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 3 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 3 homes is €199,000 (€1,131 per m², from the 3 homes with a known size); the cheapest costs €99,000 and the most expensive €249,900. With 3 homes this is a small sample, so the median for Belgium is a rough guide.
+On 27 December 2026, RealHunt lists 4 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 4 homes is €249,900 (€2,231 per m², from the 4 homes with a known size); the cheapest costs €99,000 and the most expensive €259,000. With 4 homes this is a small sample, so the median for Belgium is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/belgium · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://realhunt.co/data/countries/belgium.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
-| Median asking price | €199,000 |
-| Median price per m² | €1,131 (3 homes with a known size) |
+| Homes on RealHunt | 4 (small sample) |
+| Median asking price | €249,900 |
+| Median price per m² | €2,231 (4 homes with a known size) |
 | Median size | 176 m² |
-| Cheapest and most expensive | €99,000 · €249,900 |
+| Cheapest and most expensive | €99,000 · €259,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Date of these figures | 27 December 2026 |
 
-## The 3 homes, best score first
+## The 4 homes, best score first
 
 ### 4-bedroom house with annex in a 2,773 m² private park in Herstal, Liège
 
@@ -42,3 +42,11 @@ https://realhunt.co/deal/be-herstal-house-199k-3vmd
 A large flat of about 112 m² in the heart of Marche-en-Famenne, renovated in 2017 and described as ready to move into. It has an entrance hall with separate WC, a living room, a dining room, a fully equipped kitchen, a shower room, one bedroom and an office or dressing room that could serve as a second bedroom. Energy rating A, compliant electrics, oil-fired underfloor heating and a heat-recovery ventilation system. Photos show a modern grey kitchen, a walk-in shower and big windows. Building charges are not stated.
 
 https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k
+
+### South-facing terrace and open views in a chalet in Heure
+
+€259,000 · Heure, Namur, Belgium · 80 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This chalet offers about 80 m² of living space, with a living and kitchen area, one ground-floor bedroom, a bathroom and an open mezzanine providing additional space. It is in very good overall condition and has a landscaped 624 m² garden, a garden shed and a south-facing terrace with open views. Asking €259,000 (about €3,238/m²).
+
+https://realhunt.co/deal/be-heure-chalet-259k-vyasxf

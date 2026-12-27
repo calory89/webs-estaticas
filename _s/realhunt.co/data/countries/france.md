@@ -1,6 +1,6 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 398 homes for sale in France, each one checked by a person. In France, the median asking price of those 398 homes is €123,000 (€1,008 per m², from the 395 homes with a known size); the cheapest costs €28,000 and the most expensive €290,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 27 December 2026, RealHunt lists 481 homes for sale in France, each one checked by a person. In France, the median asking price of those 481 homes is €130,800 (€1,106 per m², from the 476 homes with a known size); the cheapest costs €28,000 and the most expensive €315,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/france · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 398 |
-| Median asking price | €123,000 |
-| Median price per m² | €1,008 (395 homes with a known size) |
-| Median size | 118 m² |
-| Cheapest and most expensive | €28,000 · €290,000 |
-| Median RealHunt score (70 to 98) | 82 |
+| Homes on RealHunt | 481 |
+| Median asking price | €130,800 |
+| Median price per m² | €1,106 (476 homes with a known size) |
+| Median size | 120 m² |
+| Cheapest and most expensive | €28,000 · €315,000 |
+| Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
 | Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%. |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/france
 
-## The 398 homes, best score first
+## The 481 homes, best score first
 
 ### Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne
 
@@ -528,6 +528,14 @@ https://realhunt.co/deal/fr-brigueil-le-chantre-renovated-country-house-wood-bur
 A 233 m² townhouse in the centre of Orsennes (Indre), close to Lake Éguzon and its water sports. Ground floor: a bright dual-aspect 30 m² living room, a 26.5 m² bedroom with a dressing room, a toilet, a shower room and a kitchen opening onto the garden; upstairs three bedrooms, a study and a bathroom; at the top a 62 m² loft-style attic with its own shower room and toilet. A secluded garden, part of a barn and a cellar. PVC double glazing and oil central heating; the property tax is about €668 a year. Asking €115,000, about €494/m².
 
 https://realhunt.co/deal/fr-orsennes-townhouse-115k-3cj5
+
+### South-facing house with a garden and two fireplaces in Romagne
+
+€115,500 · Romagne, Vienne, France · 150 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This move-in-ready 150 m² home has two bedrooms, two shower rooms, a kitchen and living room, plus an office and pantry. A south-facing terrace and garden sit at the front, while the property also has a large garage, cellar, solar panels and a pellet stove. Asking €115,500 (about €770/m²).
+
+https://realhunt.co/deal/fr-romagne-house-116k-n27x66
 
 ### Two-dwelling stone house with barn and garden in Villars, Dordogne
 
@@ -1449,6 +1457,22 @@ This 19th-century manor house has 386 m² of living space, six bedrooms and seve
 
 https://realhunt.co/deal/fr-tonneins-house-265k-681708
 
+### Riverside setting and countryside views in a manor house in Pessac-sur-Dordogne
+
+€296,800 · Pessac-sur-Dordogne, Gironde, France · 295 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 295 m² home has spacious living areas, a large kitchen, separate sitting room and salon, office, and four bedrooms. The garden overlooks the countryside, with two outbuildings and a garage; the Dordogne River and its beaches are within walking distance, and village amenities are five minutes away. Asking €296,800 (about €1,006/m²).
+
+https://realhunt.co/deal/fr-pessac-sur-dordogne-house-297k-970505
+
+### A renovated stone house with five bedrooms and a pool in Gensac
+
+€307,000 · Gensac, Gironde, France · 272 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-27
+
+Fully renovated, this 272 m² stone home has five bedrooms, a spacious kitchen and dining area, a 36 m² living room and two shower rooms. Two wood-burning stoves provide heat, while the fenced garden includes a terrace and pool area; a workshop and carport with space for two vehicles are also included. Asking €307,000 (about €1,129/m²).
+
+https://realhunt.co/deal/fr-gensac-house-307k-646159
+
 ### Pair of adjoining two-bedroom houses with two garages in Andelot-Blancheville
 
 €41,000 · Andelot-Blancheville, Haute-Marne · 140 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -1809,6 +1833,14 @@ Fully renovated in 2023, this house offers 130 m2 of living space and a fitted, 
 
 https://realhunt.co/deal/fr-montlucon-renovated-garden-house-garage-171k
 
+### Stone house with vineyard views and a pool in Montcaret
+
+€289,000 · Montcaret, Dordogne, France · 246 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 246 m² stone house has three bedrooms, two bathrooms and a ground-floor living area with an open-plan kitchen, fireplace and wood stove. French doors open onto a covered terrace overlooking the garden and pool, while exposed beams and stone walls retain its original character. Asking €289,000 (about €1,175/m²).
+
+https://realhunt.co/deal/fr-montcaret-house-289k-ji50u6
+
 ### Furnished studio with a balcony near the Palais des Congrès, Perpignan
 
 €57,000 · Les Platanes, Perpignan · 35 m² · RealHunt score 81 · added 2026-10-13
@@ -1952,6 +1984,14 @@ https://realhunt.co/deal/fr-mareuil-sur-lay-dissais-house-107k-dasp
 This house in Montluçon, Allier, was built in the 1930s and sits in a quiet location close to shops. It has a double living room that opens onto a terrace, a fitted kitchen and 4 bedrooms, with 105 m2 of living space. The enclosed garden, cellar, basement with boiler room and garage complete the home. The plot covers 6,308 sq ft of land. The energy rating is F, with estimated annual energy costs between €1,986 and €2,456. Asking €107,000, about €1,019/m².
 
 https://realhunt.co/deal/fr-montlucon-enclosed-garden-terrace-garage-house-107k
+
+### Renovated villa with valley views, barn and generous grounds in Payroux
+
+€107,000 · Payroux, Vienne, France · 75 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This tastefully renovated 75 m² home has two bedrooms, an open-plan living room and kitchen, a bathroom and a separate toilet. Its 4,882 m² grounds include a garden and terrace overlooking a valley, while a barn with stables, garage, shed and roofed area provide useful additional space. Asking €107,000 (about €1,427/m²).
+
+https://realhunt.co/deal/fr-payroux-villa-107k-6mnige
 
 ### Stone farmhouse with over 500 m² of barns and a vaulted cellar on 6,400 m² in Betaucourt
 
@@ -2217,6 +2257,22 @@ This character farmhouse offers 288 m² of habitable space, four bedrooms and tw
 
 https://realhunt.co/deal/fr-duras-farmhouse-265k-661309
 
+### Bourgeois house with a heated pool in Montluçon
+
+€300,000 · Montluçon, Allier, France · 330 m² · 6 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 330 m² residence has six bedrooms, including a 33 m² principal suite, two reception rooms, a fitted kitchen and a conservatory. A tree-filled park surrounds the house, with a terrace, heated 9 x 5-metre pool and a tiled basement containing a double garage, laundry room and cellar. Asking €300,000 (about €909/m²).
+
+https://realhunt.co/deal/fr-montlucon-house-300k-shmyhu
+
+### Renovated stone farmhouse with pool near the Petite Creuse in Bonnat
+
+€310,000 · Bonnat, Creuse, France · 217 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This renovated stone home offers 217 m² with four bedrooms, including an attic sleeping area and a master suite with dressing room and private bathroom. Its 5,850 m² plot has a swimming pool, terrace and summer kitchen, with countryside views and a walk to the nearby Petite Creuse river. Asking €310,000 (about €1,429/m²).
+
+https://realhunt.co/deal/fr-bonnat-farmhouse-310k-86e2y5
+
 ### Studio with a view over the port of Marseille, gated residence
 
 €54,000 · La Cabucelle, Marseille · 28 m² · RealHunt score 80 · added 2026-10-13
@@ -2305,6 +2361,14 @@ Renovated village house with two bedrooms and a wood burner, ready to move into.
 
 https://realhunt.co/deal/fr-saint-vincent-de-connezac-renovated-village-house-courtyard-garden-115k
 
+### Stone house with a vaulted living room and terrace in Saint-Vincent-d'Olargues
+
+€115,000 · Saint-Vincent-d'Olargues, Hérault, France · 105 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Set in a hamlet in the Haut Languedoc, this 105 m² stone home has three bedrooms arranged over two main levels. A vaulted living and dining room opens onto a separate bedroom, while a terrace connects with the kitchen. The ground floor includes a garage-workshop; heating comes from a wood stove and fireplace insert. Asking €115,000 (about €1,095/m²).
+
+https://realhunt.co/deal/fr-saint-vincent-d-olargues-house-115k-qb6ynq
+
 ### 3-bedroom house with garden, terrace and outbuildings in Saint-Denis-de-Jouhet, Indre
 
 €116,600 · Saint-Denis-de-Jouhet, Indre · 105 m² · 3 bedrooms · RealHunt score 80 · added 2026-11-28
@@ -2336,6 +2400,14 @@ https://realhunt.co/deal/fr-tournon-d-agenais-fireplace-stone-house-balcony-119k
 A traditionally built detached house of 117 m² in a quiet, sought-after part of Ancerville (Meuse), on a 931 m² enclosed garden. An entrance hall, a fitted kitchen, a large dining room, a living room with French doors to a terrace and a WC on the main level; three bedrooms, a room of over 20 m² to finish as a fourth and a bathroom upstairs; a full basement with two garages and a boiler room. Ready to move into. Asking €120,000, about €1,026/m².
 
 https://realhunt.co/deal/fr-ancerville-house-120k-bl5d
+
+### Stone house with enclosed garden and outbuildings in Saint-Dizier
+
+€120,000 · Saint-Dizier, Haute-Marne, France · 94 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This detached stone home has 94 m² of living space, with a fitted kitchen, living and dining room, three bedrooms and a recently renovated shower room. Double glazing, central heating and a reversible heat pump are installed; outside, the enclosed 832 m² garden includes terraces, a garage and outbuildings. Asking €120,000 (about €1,277/m²).
+
+https://realhunt.co/deal/fr-saint-dizier-house-120k-1rqw6w
 
 ### 19th-century stone village house with wisteria courtyard and terrace in Frayssinet, Lot
 
@@ -2465,6 +2537,14 @@ This fully renovated village house has three bedrooms and one bathroom, plus a s
 
 https://realhunt.co/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplace-149k
 
+### Renovated stone house with a large fireplace and garden in Savennes
+
+€149,000 · Savennes, Creuse, France · 134 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This renovated 134 m² stone home has three bedrooms, a dressing room, a well-equipped kitchen and a spacious living room centred on a stone fireplace. It also has a terrace and a small garden, with hiking trails nearby and Guéret within reach; wood heating is listed among the features. Asking €149,000 (about €1,112/m²).
+
+https://realhunt.co/deal/fr-savennes-house-149k-dczlpu
+
 ### Renovated Charentaise Home with Gardens and Outbuilding
 
 €149,000 · Brettes, Charente, France · 155 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -2488,6 +2568,46 @@ https://realhunt.co/deal/fr-simorre-fully-renovated-adjoining-houses-garden-150k
 The renovated farmhouse has 200 m² of living space, three bedrooms and two shower rooms. Outside, a fenced garden includes an 11-by-5-metre pool, a terrace, a summer kitchen and mountain views. Asking €250,000 (about €1,250/m²).
 
 https://realhunt.co/deal/fr-trie-sur-baise-farmhouse-250k-661222
+
+### Renovated Charentaise house with pergola terrace in Chenac-Saint-Seurin-d'Uzet
+
+€268,000 · Chenac-Saint-Seurin-d'Uzet, Charente-Maritime, France · 153 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This renovated 153 m² home has three bedrooms, including a ground-floor suite, plus a fitted open-plan kitchen and two shower rooms. The enclosed, tree-lined 593 m² plot includes a timber terrace with pergola and a garden shed; beaches at Meschers-sur-Gironde are about 10 minutes away. Asking €268,000 (about €1,752/m²).
+
+https://realhunt.co/deal/fr-chenac-saint-seurin-d-uzet-house-268k-0tfxfk
+
+### House with two independent living spaces and a renovated pool in Saint-Martin-de-Valgalgues
+
+€295,000 · Saint-Martin-de-Valgalgues, Gard, France · 176 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 176 m² two-level home has four bedrooms, including a separate 53 m² ground-floor living unit, and an equipped upstairs kitchen opening onto the dining and living areas. A pellet stove provides heating upstairs; outside, there is an elevated terrace, a renovated 5 × 10 m pool, a covered summer kitchen area, carport and garden shed. Asking €295,000 (about €1,676/m²).
+
+https://realhunt.co/deal/fr-saint-martin-de-valgalgues-house-295k-38w451
+
+### Renovated three-level house with a glazed patio in Bergerac
+
+€299,000 · Bergerac, Dordogne, France · 180 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This fully renovated, detached 180 m² home has four bedrooms, two bathrooms, an equipped kitchen and a bright living-dining room with a fireplace. It also offers a glazed covered patio, a 33 m² rear terrace and a secure garden with fruit trees and vines; Bergerac town centre is a short drive away. Asking €299,000 (about €1,661/m²).
+
+https://realhunt.co/deal/fr-bergerac-house-299k-348045
+
+### Riverfront family house with private pontoon in Moulis
+
+€299,000 · Moulis, Tarn-et-Garonne, France · 175 m² · 6 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 175 m² family home has six bedrooms, a kitchen, two reception rooms and gas central heating, with a fireplace in the living room. Its 2,427 m² garden reaches the Tarn and includes a private pontoon, swimming pool, terrace, garage and cellar; shops are five minutes away and Montauban is about 15 minutes by car. Asking €299,000 (about €1,709/m²).
+
+https://realhunt.co/deal/fr-moulis-house-299k-661270
+
+### Mezzanine suite and countryside views in a house in Saint-Vincent-de-Connezac
+
+€300,000 · Saint-Vincent-de-Connezac, Dordogne, France · 200 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 200 m² home has four bedrooms, including a first-floor master suite with dressing room, bathroom and private terrace, plus an open-plan living area with a wood-burning stove. The 3,106 m² garden includes a large terrace, hot tub and above-ground pool; four garages sit in an outbuilding. Asking €300,000 (about €1,500/m²).
+
+https://realhunt.co/deal/fr-saint-vincent-de-connezac-house-300k-348727
 
 ### 2-bed country cottage in a lovely hamlet
 
@@ -2625,6 +2745,30 @@ A stone village house with direct access to the towpath of the Canal du Nivernai
 
 https://realhunt.co/deal/fr-burgundy-champvert-canal-stone-house-188k
 
+### Rural house with an accessible holiday cottage in Saint-Hernin
+
+€246,000 · Saint-Hernin, Finistère, France · 207 m² · 5 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 207 m² countryside property combines a main home with an adjoining accessible holiday cottage, providing eight rooms and five bedrooms in total. The main house has a fitted kitchen and pellet-burning insert; the grounds include a tree-lined 6,720 m² garden, greenhouse, shed and double garage, with pellet heating and solar panels. Asking €246,000 (about €1,188/m²).
+
+https://realhunt.co/deal/fr-saint-hernin-house-246k-dprzwa
+
+### Spacious family house with orchard and triple garage in Elbeuf-en-Bray
+
+€249,900 · Elbeuf-en-Bray, Seine-Maritime, France · 174 m² · 5 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 174 m² home offers 11 rooms, including five bedrooms, and has double glazing, electric roller shutters and high-speed internet. Its enclosed landscaped grounds include an orchard, while a triple garage, oil-fired central heating, water softener and video entry system add practical features; the listing describes it as being in good condition. Asking €249,900 (about €1,436/m²).
+
+https://realhunt.co/deal/fr-elbeuf-en-bray-house-250k-h4ijbk
+
+### Mountain-view house with heated saltwater pool in Aiguefonde
+
+€265,000 · Aiguefonde, Tarn, France · 140 m² · 4 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This bright 140 m² home has four bedrooms, generous rooms and views of the Montagne Noire. Its garden includes a heated saltwater pool, barbecue area, wooden deck and covered terrace; the house also features underfloor heating, reversible air conditioning, a fully equipped basement, a carport and private parking. Asking €265,000 (about €1,893/m²).
+
+https://realhunt.co/deal/fr-aiguefonde-house-265k-xb03c6
+
 ### 3-bedroom house with garden and wood stove in Guémené-sur-Scorff, Morbihan
 
 €125,080 · Guémené-sur-Scorff, Morbihan · 116 m² · 3 bedrooms · RealHunt score 78 · added 2026-11-28
@@ -2632,6 +2776,14 @@ https://realhunt.co/deal/fr-burgundy-champvert-canal-stone-house-188k
 This house in the centre of Guémené-sur-Scorff has 3 bedrooms and 116 m2 of living space. The ground floor offers an entrance hall, a fitted kitchen, a living room and a dining room with a wood-burning stove. Upstairs there are two bedrooms and a large bathroom, and the second floor holds a master suite with an en-suite shower room. It has a small garden, 1,087 sq ft of land and wood heating. Asking €125,080, about €1,078/m².
 
 https://realhunt.co/deal/fr-guemene-sur-scorff-house-garden-wood-stove-parquet-125k
+
+### Single-level townhouse by the river in Siorac-en-Périgord
+
+€128,400 · Siorac-en-Périgord, Dordogne, France · 48 m² · 1 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 48 m² home in very good condition has an open-plan fitted kitchen, a bright living room, one bedroom and a shower room, plus a separate WC. A basement garage and laundry room, small garden and terrace add practical space, with the Dordogne River at the end of the road. Asking €128,400 (about €2,675/m²).
+
+https://realhunt.co/deal/fr-siorac-en-perigord-townhouse-128k-yv5xut
 
 ### Move-in ready 4-bedroom townhouse with garden and basement in Rostrenen, Brittany
 
@@ -2656,6 +2808,14 @@ https://realhunt.co/deal/fr-bergerac-stone-house-terrace-garage-148k
 This south-facing house is built on ecological and bioclimatic principles and offers 125 m2 of living space. The ground floor has a living room with a wood-burning stove, an open-plan fitted kitchen, a shower room and a toilet. Upstairs there is an office area and three bedrooms. The 1,055 sqm plot is fully enclosed, has a chestnut tree and offers views of countryside and forest, and a large bungalow suited as a studio or guest house stands on it. The village lies between Saint Florentin and Troyes. Asking €149,000, about €1,192/m².
 
 https://realhunt.co/deal/fr-vosnon-countryside-house-views-guest-bungalow-149k
+
+### Stone house with a large garage and well in Monclar
+
+€149,900 · Monclar, Lot-et-Garonne, France · 132 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This stone house offers about 132 m² of living space, with a veranda, kitchen and living area of around 50 m² downstairs, plus two large bedrooms upstairs. The landscaped plot measures about 3,092 m² and includes a well. There is also an attached garage of approximately 95 m², gas heating and reversible air conditioning in the living room. Asking €149,900 (about €1,136/m²).
+
+https://realhunt.co/deal/fr-monclar-house-150k-5zwiqg
 
 ### Village house with roof terrace and patio garden in Tressan, Hérault
 
@@ -2689,6 +2849,14 @@ The house has a living room with a fireplace opening onto a terrace, plus a fitt
 
 https://realhunt.co/deal/fr-glomel-house-216k-6221
 
+### A renovated stone house with a garden and dovecote in Élincourt-Sainte-Marguerite
+
+€245,000 · Élincourt-Sainte-Marguerite, Oise, France · 129 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-27
+
+The renovated main house has a fireplace, equipped kitchen, two bedrooms and a bathroom with bath and shower; the separate outbuilding adds two more bedrooms and a shower room. The property also includes a garage, vaulted cellars, dovecote, workshop and secluded garden, with renewed roofs. Asking €245,000 (about €1,899/m²).
+
+https://realhunt.co/deal/fr-elincourt-sainte-marguerite-house-245k-pvt3v6
+
 ### 19th-Century Townhouse with Five Bedrooms and Two Garages in Mansle
 
 €251,450 · Mansle, Charente, France · 185 m² · 5 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -2712,6 +2880,22 @@ https://realhunt.co/deal/fr-duras-townhouse-276k-516392
 This 17th-century manor has 240 m² of living space across three floors, with four bedrooms and three bathrooms. The rooms include oak features and granite fireplaces, and the gardens have fruit trees. The village has a bar, restaurant and weekly produce market. Asking €290,000 (about €1,208/m²).
 
 https://realhunt.co/deal/fr-saint-ouen-la-rouerie-house-290k-853380
+
+### Five-bedroom house with Pyrenees views and pool in Lavelanet
+
+€299,000 · Lavelanet, Ariège, France · 160 m² · 5 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 160 m² house has five bedrooms, two kitchens and two bathrooms across two floors. The south-facing 2,500 m² plot includes a 32 m² swimming pool, vegetable garden, balcony and garden room, with a garage and small barn; the property overlooks the Pyrenees and is a short distance from town and shops. Asking €299,000 (about €1,869/m²).
+
+https://realhunt.co/deal/fr-lavelanet-house-299k-log8f8
+
+### Spacious six-bedroom house with an independent suite in Lafare
+
+€300,000 · Lafare, Vaucluse, France · 192 m² · 6 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 192 m² village home has six bedrooms across a main residence and a separate section with its own entrance, living room and shower room. It includes a kitchen, a bathroom, two additional shower rooms, a cellar and a spacious terrace, with oil-fired central heating and views. Asking €300,000 (about €1,562/m²).
+
+https://realhunt.co/deal/fr-lafare-house-300k-sug4ki
 
 ### Stone 3-bedroom house with fireplace and outbuilding in Quistinic, Morbihan, Brittany
 
@@ -2744,6 +2928,14 @@ https://realhunt.co/deal/fr-outarville-stone-house-land-open-plan-130k
 This three-level house in the center of the village has 101 m2 of living space. The ground floor has an entrance, a living room with electric shutters, and a kitchen and dining room of 32 m2. Upstairs there are three bedrooms and a bathroom with shower, sink and toilet. The house has a cellar of 14.25 m2, PVC double glazing and a new water heater. It has electric heating and no garden, with Meschers beaches 18.30 km away and Gémozac supermarkets 13.70 km away. Asking €138,000, about €1,366/m².
 
 https://realhunt.co/deal/fr-mortagne-sur-gironde-village-house-cellar-double-glazing-138k
+
+### Valley-view villa with terrace and cellar in Chatain
+
+€140,000 · Chatain, Vienne, France · 93 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This three-bedroom home is in excellent condition and needs no work, with a bright living room and kitchen, a ground-floor bedroom, and two further bedrooms upstairs. A large terrace overlooks the valley, while the garden, detached garage and 70 m² cellar add useful space; heating and air conditioning are provided by heat pumps. Asking €140,000 (about €1,505/m²).
+
+https://realhunt.co/deal/fr-chatain-villa-140k-erxasv
 
 ### Two-Bedroom Villa with Mezzanine, Garden and Terrace in Homps
 
@@ -2809,6 +3001,22 @@ This approximately 126 m² house has three bedrooms, a living room with exposed 
 
 https://realhunt.co/deal/fr-bosc-hyons-house-209k-6211
 
+### 2014-built family house with a pergola terrace in Vaux
+
+€224,000 · Vaux, Allier, France · 134 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 134 m² detached house, built in 2014, has three bedrooms, a bright living room and an equipped open-plan kitchen. It is in good condition, with gas central heating, a bathroom with a walk-in shower, a garden, a pergola-covered terrace and a garage; a school and public transport are nearby. Asking €224,000 (about €1,672/m²).
+
+https://realhunt.co/deal/fr-vaux-house-224k-86snns
+
+### Four-bedroom house with buildable grounds in Saint-André-de-Cubzac
+
+€238,000 · Saint-André-de-Cubzac, Gironde, France · 149 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 149 m², two-storey home has four bedrooms, a fitted kitchen opening onto a terrace, a living room with a pellet stove and two washrooms. The enclosed, tree-lined 3,595 m² grounds include a buildable section, while a 54 m² garage-workshop and carport provide useful extra space. Asking €238,000 (about €1,597/m²).
+
+https://realhunt.co/deal/fr-saint-andre-de-cubzac-house-238k-xs3cse
+
 ### Restored Farmhouse with Heated Pool and Hill Views in Seyches
 
 €239,999 · Seyches, Lot-et-Garonne, France · 127 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -2816,6 +3024,38 @@ https://realhunt.co/deal/fr-bosc-hyons-house-209k-6211
 This restored farmhouse has three bedrooms, an office and an open-plan kitchen, dining and living area with exposed beams. The garden includes fruit trees, lawns and an 8 by 4 metre heated pool, while a vine-covered veranda overlooks the surrounding hills and valleys. Asking €239,999 (about €1,890/m²).
 
 https://realhunt.co/deal/fr-seyches-farmhouse-240k-348420
+
+### Enclosed garden and balcony with a family house in Lure
+
+€245,000 · Lure, Haute-Saône, France · 143 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 2004, this 143 m² home has four bedrooms, a separate kitchen, a bright living room with a pellet stove and a mezzanine opening onto a large balcony. The enclosed 976 m² plot includes a terrace, attached garage and storage shed; gas central heating serves the house. Asking €245,000 (about €1,713/m²).
+
+https://realhunt.co/deal/fr-lure-house-245k-r4u15e
+
+### Four-bedroom house with private garden near Rocher Beach in Longeville-sur-Mer
+
+€248,900 · Longeville-sur-Mer, Vendée, France · 95 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 1975, this 95 m² detached home has four bedrooms, including one upstairs, and an open-plan living, dining and kitchen area of over 40 m². The 630 m² plot includes a private terrace, garden and garage; Rocher Beach is four minutes away and the town centre is five minutes away by car. Asking €248,900 (about €2,620/m²).
+
+https://realhunt.co/deal/fr-longeville-sur-mer-house-249k-466855
+
+### Well-kept house with pool and open countryside views in Sérignac
+
+€259,000 · Sérignac, Lot, France · 100 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 1987 and described as being in good condition, this 100 m² home offers two bedrooms, a fully equipped kitchen and a living-dining room with a wood-burning stove. Its 3,191 m² plot has a garden, terrace, swimming pool, garage and carport, with shops and supermarkets within a short drive. Asking €259,000 (about €2,590/m²).
+
+https://realhunt.co/deal/fr-serignac-house-259k-l5h4bs
+
+### Stone house with covered terraces and woodland in Domme
+
+€267,500 · Domme, Dordogne, France · 135 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This stone home offers 135 m², two bedrooms with exposed beams, and two bathrooms. The fitted kitchen has a fireplace and wood stove, while the lounge opens onto covered terraces; the 8,429 m² plot is partly wooded, and the property also includes a full basement, cellar and 36 m² garage, about five minutes from Domme. Asking €267,500 (about €1,981/m²).
+
+https://realhunt.co/deal/fr-domme-house-268k-347764
 
 ### 1960s House with Pyrenees Views and Balcony in Clarac
 
@@ -2833,6 +3073,22 @@ This single-storey home has a conservatory, a fireplace and several terraces ope
 
 https://realhunt.co/deal/fr-eymet-house-276k-035554
 
+### Single-storey house with heated pool and countryside views in Tombebœuf
+
+€278,200 · Tombebœuf, Lot-et-Garonne, France · 114 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 114 m² single-storey home has three bedrooms, a fitted kitchen, a large living area and a basement garage. Reversible air conditioning, a heat pump and a pellet stove provide comfort; outside, a terrace overlooks the countryside, and an 11-by-4.5-metre pool sits on the 2,000 m² plot. Asking €278,200 (about €2,440/m²).
+
+https://realhunt.co/deal/fr-tombebuf-house-278k-obdni5
+
+### Five-bedroom house with an A energy rating in Forges-les-Eaux
+
+€279,900 · Forges-les-Eaux, Seine-Maritime, France · 129 m² · 5 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 129 m² house offers seven rooms, including five bedrooms, with an open-plan living room and kitchen. It has a garden on a plot of about 1,200 m² and an A energy rating. A supermarket is a five-minute walk away, and the advert gives driving times of about 45 minutes to the sea and Beauvais. Asking €279,900 (about €2,170/m²).
+
+https://realhunt.co/deal/fr-forges-les-eaux-house-280k-7gbf4f
+
 ### Stone Farmhouse with Pool and Pyrenees Views in Eauze
 
 €280,000 · Eauze, Gers, France · 157 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -2849,6 +3105,86 @@ This stone house is set among vineyards and has views over Gensac and the surrou
 
 https://realhunt.co/deal/fr-juillac-house-286k-607002
 
+### Modern single-storey house with barn and garden in Eymet
+
+€294,250 · Eymet, Dordogne, France · 112 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This well-maintained 112 m² home has four bedrooms, an open-plan fitted kitchen and living room with a wood-burning insert, plus air conditioning in the living room and two bedrooms. Its enclosed garden is approximately 2,000 m², with a terrace, pond, well, double garage and barn; the house was built in 2007. Asking €294,250 (about €2,627/m²).
+
+https://realhunt.co/deal/fr-eymet-house-294k-tf7ekc
+
+### Renovated stone house with pool in Calès
+
+€295,000 · Calès, Lot, France · 120 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This renovated stone home offers 120 m² of living space, six rooms and four bedrooms, including one on the ground floor. It has an equipped open-plan kitchen, a terrace and a saltwater pool on a 550 m² plot, with amenities available a few minutes away in Payrac. Asking €295,000 (about €2,458/m²).
+
+https://realhunt.co/deal/fr-cales-house-295k-zhy9a2
+
+### Single-storey house with panoramic valley views in Connac
+
+€296,000 · Connac, Aveyron, France · 144 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 1977, this 144 m² single-storey home has four bedrooms, two shower rooms and a bright 45 m² living area. It sits on two plots totalling 7,355 m², with an 81 m² terrace overlooking the Tarn Valley, a tree-lined garden, a spring, garage and partial basement. Asking €296,000 (about €2,056/m²).
+
+https://realhunt.co/deal/fr-connac-house-296k-b5swyr
+
+### Contemporary design and a swimming pool in a house in Pineuilh
+
+€296,800 · Pineuilh, Gironde, France · 121 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This contemporary home offers 121 m² of living space, with three bedrooms and a bright living area opening onto a terrace and swimming pool. Its elevated position brings open countryside views, while a large basement and spacious garage provide storage and workshop space. Shops, schools and the train station are nearby. Asking €296,800 (about €2,453/m²).
+
+https://realhunt.co/deal/fr-pineuilh-house-297k-041133
+
+### Single-storey living with countryside views in a house in Rochy-Condé
+
+€297,000 · Rochy-Condé, Oise, France · 133 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 1984, this 133 m² home has three bedrooms, a study, a fitted kitchen and a living room opening onto a terrace. The 1,770 m² enclosed plot includes a 70 m² garage, while the full basement provides a cellar, laundry room and workshop; a retractable veranda extends the living space. Asking €297,000 (about €2,233/m²).
+
+https://realhunt.co/deal/fr-rochy-conde-house-297k-6hk7w0
+
+### Stone details and spacious rooms in a house in Branne
+
+€299,000 · Branne, Gironde, France · 200 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This two-storey stone home offers 200 m², with a large living room, fitted family kitchen and four bedrooms, including one on the ground floor. Three shower rooms, a stone fireplace, office and two substantial outbuildings with storage and garage space add to the practical layout. Asking €299,000 (about €1,495/m²).
+
+https://realhunt.co/deal/fr-branne-house-299k-exr4zb
+
+### Family villa with a private pool and garden in Bassens
+
+€299,000 · Bassens, Gironde, France · 132 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This detached 132 m² home has four bedrooms, a fitted separate kitchen and a bright living area with a wood-burning insert and reversible air conditioning. The enclosed garden includes a swimming pool, terrace, garage and shed, while schools, local shops and Tram Line A are nearby. Asking €299,000 (about €2,265/m²).
+
+https://realhunt.co/deal/fr-bassens-villa-299k-hcm67k
+
+### Modernised house with garden and summerhouse in Eymet
+
+€299,950 · Eymet, Dordogne, France · 115 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This modernised 1950s home has 115 m² of living space, with an open-plan kitchen and living area, three bedrooms and two shower rooms. The garden opens onto a terrace and a wooden summerhouse with a covered terrace; a separate utility room, garden shed and generous parking area are also included. Asking €299,950 (about €2,608/m²).
+
+https://realhunt.co/deal/fr-eymet-house-300k-pctd1e
+
+### Contemporary house with pool, spa and hill views in Arabaux
+
+€299,999 · Arabaux, Ariège, France · 169 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 169 m² contemporary house has three bedrooms and an open-plan living area with a fully equipped kitchen. Double glazing and electric shutters add comfort, while the fenced 1,603 m² plot features a large wooden terrace, elevated swimming pool, outdoor spa and views towards the hills. Asking €299,999 (about €1,775/m²).
+
+https://realhunt.co/deal/fr-arabaux-house-300k-d6k8w6
+
+### Renovated stone house with a garden and garage in Condom
+
+€310,000 · Condom, Gers, France · 175 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This renovated 175 m² stone home has a 68 m² living area with fitted kitchen and fireplace, three bedrooms, and a bathroom plus two shower rooms. The fenced 1,620 m² garden includes a terrace, and a detached 48 m² garage and cellar provide useful extra space; the town centre is seven minutes away. Asking €310,000 (about €1,771/m²).
+
+https://realhunt.co/deal/fr-condom-house-310k-fo2slc
+
 ### One-bedroom flat four minutes' walk from Grenoble station
 
 €59,000 · Berriat, Grenoble · 33 m² · 1 bedrooms · RealHunt score 76 · added 2026-10-13
@@ -2864,6 +3200,14 @@ https://realhunt.co/deal/fr-grenoble-59k-973013
 The cottage has 87 m² of living space, three bedrooms and a fireplace. Its 2,354 m² plot includes a barn divided into two sections, a terrace and a cellar. Asking €130,800 (about €1,503/m²).
 
 https://realhunt.co/deal/fr-la-chatre-langlin-cottage-131k-661255
+
+### A two-level mountain chalet with terrace and garden in Jausiers
+
+€134,000 · Jausiers, Alpes-de-Haute-Provence, France · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This semi-detached chalet is arranged over two levels, with a living and dining area, open kitchen, separate WC and shower room downstairs, plus an attic bedroom upstairs. A terrace and garden provide outdoor space, and the home has air conditioning and aerothermal heating in the Ubaye Valley. Asking €134,000.
+
+https://realhunt.co/deal/fr-jausiers-chalet-134k-wdge5w
 
 ### Village house with 2 bedrooms, fireplace and garage in Peyruis, Alpes-de-Haute-Provence
 
@@ -2897,6 +3241,14 @@ Stone house in one of the most beautiful villages in Charente, with exposed beam
 
 https://realhunt.co/deal/fr-nanteuil-en-vallee-stone-house-exposed-beams-fireplace-142k
 
+### Renovated stone house with a garden and working fireplace in Mouthiers-sur-Boëme
+
+€219,000 · Mouthiers-sur-Boëme, Charente, France · 133 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This carefully renovated 133 m² stone home offers two bedrooms, a fitted open-plan kitchen, a 27 m² living room and a working fireplace. A further 19 m² room could serve as an office or bedroom. The 240 m² garden is easy to maintain, and improvements include a heat pump, roof and windows. Asking €219,000 (about €1,647/m²).
+
+https://realhunt.co/deal/fr-mouthiers-sur-boeme-house-219k-8aqe9g
+
 ### Renovated Four-Bedroom Home with Pool and Double Garage
 
 €221,000 · Maisonnais, Cher, France · 175 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
@@ -2912,6 +3264,22 @@ https://realhunt.co/deal/fr-maisonnais-house-221k-519157
 This traditional farmhouse has 127 m² of habitable space, three bedrooms and two bathrooms, with a study and an open-plan living, dining and kitchen area. It sits on over an acre of land and has an 8 by 4 metre heated pool, a covered 32 m² terrace and an outbuilding; shops are about 12 minutes away. Asking €239,999 (about €1,890/m²).
 
 https://realhunt.co/deal/fr-saint-barthelemy-d-agenais-farmhouse-240k-902378
+
+### Modern single-storey house with a large garden in Saint-Antoine-sur-l'Isle
+
+€255,000 · Saint-Antoine-sur-l'Isle, Gironde, France · 125 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+Built in 2022, this single-storey home has 125 m² of living space, with a nearly 70 m² living area, a semi-open kitchen and three bedrooms, including a suite. It is in impeccable, move-in-ready condition and has ducted heating, air conditioning, two shower rooms, a double garage and a 1,200 m² garden. Asking €255,000 (about €2,040/m²).
+
+https://realhunt.co/deal/fr-saint-antoine-sur-l-isle-house-255k-lw9oqf
+
+### Mountain views and a south-facing garden with a house in Foix
+
+€259,000 · Foix, Ariège, France · 136 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 136 m² family home has four bedrooms, including one measuring 19 m², a 27 m² living room, kitchen and utility room. Its enclosed 498 m² garden faces south and offers mountain views, a terrace and barbecue area; a 20 m² garage, carport and gas heating are also included. Asking €259,000 (about €1,904/m²).
+
+https://realhunt.co/deal/fr-foix-house-259k-iodltr
 
 ### Villa with Four Bedrooms and Pool in Magalas
 
@@ -2961,6 +3329,62 @@ This stone house, dating from around 1847, has 107 m² of living space and a 1,7
 
 https://realhunt.co/deal/fr-tremolat-house-278k-348304
 
+### Single-storey villa with two garages in Livron-sur-Drôme
+
+€279,900 · Livron-sur-Drôme, Drôme, France · 125 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 125 m² single-storey home has a 44 m² living room, a recently fitted kitchen and three bedrooms, plus an attic with three rooms and a separate toilet. The fenced 640 m² garden has a terrace, and the property includes two garages, air conditioning and gas central heating; shops, schools and public transport are within walking distance. Asking €279,900 (about €2,239/m²).
+
+https://realhunt.co/deal/fr-livron-sur-drome-villa-280k-z01mv1
+
+### Well-kept family house with a full basement in Mâcon
+
+€289,000 · Mâcon, Saône-et-Loire, France · 108 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+Built in 1990, this well-kept 108 m² house has four bedrooms, a fitted kitchen opening onto the terrace and a living-dining room with an inset fireplace. The basement adds a shower room, garage-workshop, wine cellar and utility space, while the enclosed 796 m² plot includes a garden and carport. Asking €289,000 (about €2,676/m²).
+
+https://realhunt.co/deal/fr-macon-house-289k-e7m6bd
+
+### South-facing countryside villa with a terrace in Plouyé
+
+€294,000 · Plouyé, Finistère, France · 142 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 142 m² home is in excellent condition and has three bedrooms, a fitted kitchen and a living and dining room with a dry-stone fireplace. The 2,455 m² enclosed plot includes a terrace, garden and garage; Huelgoat town centre is less than 2 km away. Asking €294,000 (about €2,070/m²).
+
+https://realhunt.co/deal/fr-plouye-villa-294k-q52tzd
+
+### Single-storey villa with pool, four bedrooms and hill views near Lamalou-les-Bains
+
+€299,000 · Lamalou-les-Bains, Hérault, France · 119 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 119 m² single-storey villa has four bedrooms, a 49 m² living area with an equipped open-plan kitchen, a wood stove and reversible air conditioning. Set on 1,000 m², it includes a swimming pool, partly covered terrace and hill views; the home also has solar panels and outdoor parking. Asking €299,000 (about €2,513/m²).
+
+https://realhunt.co/deal/fr-lamalou-les-bains-villa-299k-vpuy00
+
+### Elevated villa with wooded grounds and open views in Correns
+
+€312,000 · Correns, Var, France · 154 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+Set in a peaceful elevated position, this 154 m² home offers three bedrooms, two shower rooms and open views across more than 7,500 m² of mature grounds. The living area has a wood-burning fireplace and opens to a terrace; a heated conservatory, study area, workshop, reversible air conditioning and borehole add useful features. Asking €312,000 (about €2,026/m²).
+
+https://realhunt.co/deal/fr-correns-villa-312k-cfaoos
+
+### A contemporary single-storey house with pool in Le Vigan-en-Quercy
+
+€315,000 · Le Vigan-en-Quercy, Lot, France · 140 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This good-condition, single-storey home offers 140 m², with three bedrooms, an open-plan equipped kitchen and a living room with dual exposure. Set on 5,022 m², it has terraces, a 7-by-3.5-metre pool, an adjoining woodland, an outbuilding and a double garage; underfloor heating and double glazing add comfort. Asking €315,000 (about €2,250/m²).
+
+https://realhunt.co/deal/fr-le-vigan-en-quercy-house-315k-wdx02l
+
+### Single-storey bungalow with enclosed garden near Miramont-de-Guyenne centre
+
+€145,800 · Miramont-de-Guyenne, Lot-et-Garonne, France · 81 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This semi-detached 81 m² bungalow has two bedrooms, an additional room suitable for an office, and an open-plan lounge, dining area and equipped kitchen. It also offers a shower room, separate WC, enclosed garden, electric entrance gate and attached garage, with shops and services close to the town centre. Asking €145,800 (about €1,800/m²).
+
+https://realhunt.co/deal/fr-miramont-de-guyenne-bungalow-146k-1xno01
+
 ### Stone House with 6,000 m² of Land in Piégut-Pluviers
 
 €149,950 · Piégut-Pluviers, Dordogne, France · 110 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -2985,6 +3409,14 @@ This 96 m² house has three bedrooms, a living area with a modern kitchen, one b
 
 https://realhunt.co/deal/fr-eymet-house-166k-2358
 
+### Leisure chalet with hill views and two pools in Bormes-les-Mimosas
+
+€170,000 · Bormes-les-Mimosas, Var, France · 36 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 36 m² leisure home has a living room with kitchenette, two bedrooms and a shower room with toilet. It sits on a 286 m² plot with an outdoor dining area and private parking, within a well-maintained estate that has two swimming pools and views of the surrounding hills. Asking €170,000 (about €4,722/m²).
+
+https://realhunt.co/deal/fr-bormes-les-mimosas-chalet-170k-hkutbd
+
 ### Renovated Charentaise cottage with garden and countryside views
 
 €184,500 · Brossac, Charente, France · 92 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -2992,6 +3424,14 @@ https://realhunt.co/deal/fr-eymet-house-166k-2358
 This renovated cottage has 92 m² of living space, three bedrooms and two wood-burners. The garden extends to 1,556 m², with a terrace, outbuildings and a separate 1,300 m² woodland plot. Asking €184,500 (about €2,005/m²).
 
 https://realhunt.co/deal/fr-brossac-farmhouse-184k-661350
+
+### Compact home with a west-facing terrace in Bormes-les-Mimosas
+
+€185,000 · Bormes-les-Mimosas, Var, France · 37 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 37 m² single-storey home has an open-plan fitted kitchen and living room, two bedrooms and a bathroom with toilet. Its 300 m² plot includes a west-facing terrace with hill views, and residents can use the estate’s swimming pool; two private parking spaces are included. Asking €185,000 (about €5,000/m²).
+
+https://realhunt.co/deal/fr-bormes-les-mimosas-house-185k-podhut
 
 ### Renovated townhouse in Salies-de-Béarn
 
@@ -3041,6 +3481,46 @@ This 120 m² stone townhouse has up to five bedrooms, a living room, a fitted an
 
 https://realhunt.co/deal/fr-rebenacq-stone-townhouse-garden-rebenacq-227k
 
+### Renovated family house with garden in Cahors
+
+€239,900 · Cahors, Lot, France · 105 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This fully renovated 105 m² home has three bedrooms and two shower rooms, including an attic bedroom with its own shower room and toilet. The ground-floor living area opens onto a heated 50 m² veranda, and the fenced 470 m² garden is landscaped; the house is a few minutes from Cahors city centre. Asking €239,900 (about €2,285/m²).
+
+https://realhunt.co/deal/fr-cahors-house-240k-qcbmqy
+
+### South-facing villa with large outbuilding in Berrien
+
+€249,900 · Berrien, Finistère, France · 117 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in the 2000s, this 117 m² home has four bedrooms, a double living room with a wood-burning stove, an open fitted kitchen and two bathrooms. A south-facing conservatory and terrace look onto the garden and extensive adjoining grounds, with a 150 m² outbuilding, storage sheds, double glazing and photovoltaic panels. Asking €249,900 (about €2,136/m²).
+
+https://realhunt.co/deal/fr-berrien-villa-250k-qcma5p
+
+### Single-storey villa with Cévennes views in Barjac
+
+€255,000 · Barjac, Gard, France · 97 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2007, this single-storey villa offers 97 m² with three bedrooms, a 34 m² living room and a 10 m² kitchen. Its enclosed, tree-planted 680 m² plot has a terrace and an attached garage, while the garden and living room look towards the Cévennes; shops and the village centre are a five-minute walk away. Asking €255,000 (about €2,629/m²).
+
+https://realhunt.co/deal/fr-barjac-villa-255k-hpxixf
+
+### Single-storey family house with a large garage in Talencieux
+
+€259,000 · Talencieux, Ardèche, France · 103 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 103 m² single-storey house has three bedrooms, a fitted kitchen installed in 2021 and a shower room. A reversible heat pump and a wood-burning stove provide heating, while the enclosed 739 m² plot offers a terrace, pergola and garden shed, alongside a 60 m² garage. Asking €259,000 (about €2,515/m²).
+
+https://realhunt.co/deal/fr-talencieux-house-259k-vehr7p
+
+### Newly built house near Landes beaches in Vielle-Saint-Girons
+
+€269,000 · Vielle-Saint-Girons, Landes, France · 100 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2025 to RE2020 standards, this 100 m² house has three bedrooms, including one with an en-suite shower room, plus a second shower room and an open-plan living area with fitted kitchen. The partly enclosed 550 m² plot can be landscaped, and the advert notes nearby beaches and direct access to the forest. Asking €269,000 (about €2,690/m²).
+
+https://realhunt.co/deal/fr-vielle-saint-girons-house-269k-bxzcgt
+
 ### Three-Bedroom House with Pool and Veranda in Servian
 
 €270,000 · Servian, Hérault, France · 120 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -3049,6 +3529,62 @@ This 120 m² home has three bedrooms and a 380 m² enclosed plot with a saltwate
 
 https://realhunt.co/deal/fr-servian-house-270k-492547
 
+### Contemporary house with covered terrace and heat-pump heating in Laruscade
+
+€275,000 · Laruscade, Gironde, France · 123 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 123 m² contemporary home has two bedrooms, two shower rooms and a fitted, equipped kitchen opening onto a bright living room. It also offers a back kitchen, laundry and storage room, covered terrace and carport, set within an enclosed garden with a shed; heating is by heat pump. Asking €275,000 (about €2,236/m²).
+
+https://realhunt.co/deal/fr-laruscade-house-275k-k6qnzw
+
+### Well-kept villa with a private pool and pergola in Le Muy
+
+€275,000 · Le Muy, Var, France · 60 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2017, this 60 m² home has a fitted kitchen, a living area of about 30 m², two bedrooms and a bathroom. The enclosed garden includes a 20 m² pergola-covered terrace, a saltwater pool and two sheds; reversible air conditioning and two private parking spaces are included. Asking €275,000 (about €4,583/m²).
+
+https://realhunt.co/deal/fr-le-muy-villa-275k-zdkvb1
+
+### Woodland house with saltwater pool and outbuildings in Saint-Félix-de-Villadeix
+
+€277,940 · Saint-Félix-de-Villadeix, Dordogne, France · 78 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This single-storey 78 m² home has two bedrooms, a bathroom with a bath and shower, and a living room with a wood-burning insert. The fenced 3,600 m² grounds include a saltwater pool, covered patio with summer kitchen, garage, workshop shed and a 15 m² cabin. Asking €277,940 (about €3,563/m²).
+
+https://realhunt.co/deal/fr-saint-felix-de-villadeix-house-278k-3nj4vu
+
+### Accessible single-storey villa with pool and countryside views in Espondeilhan
+
+€279,000 · Espondeilhan, Hérault, France · 73 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This single-storey 73 m² home has two bedrooms, an equipped kitchen and a shower room, with step-free French doors for easier access. The garden is about 1,000 m² and includes a swimming pool, covered terrace and barbecue area; the house also has reversible air conditioning and an insert fireplace. Asking €279,000 (about €3,822/m²).
+
+https://realhunt.co/deal/fr-espondeilhan-villa-279k-ytiypn
+
+### Single-storey house with a glazed pergola and garden in Semussac
+
+€285,000 · Semussac, Charente-Maritime, France · 108 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 108 m², single-storey home is in very good condition and has three bedrooms, a shower room and an open-plan kitchen and living room. The former garage is now a laundry room, second kitchen and storage area, while a large glazed pergola overlooks the garden; shops and services are within walking distance. Asking €285,000 (about €2,639/m²).
+
+https://realhunt.co/deal/fr-semussac-house-285k-2g2dqh
+
+### Stone house with five bedrooms, terraces and generous garden in Saint-Chabrais
+
+€285,000 · Saint-Chabrais, Creuse, France · 154 m² · 5 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This stone home offers 154 m² of living space, five bedrooms and two bathrooms plus a shower room. Its ground floor has a living room with a wood-burning insert and a kitchen-diner with a pellet stove; outside are terraces and a garden, with an adjoining double garage and a separate garage. Asking €285,000 (about €1,851/m²).
+
+https://realhunt.co/deal/fr-saint-chabrais-house-285k-vm3plo
+
+### Luberon house with garden and shared pool in Cabrières-d'Avignon
+
+€290,000 · Cabrières-d'Avignon, Vaucluse, France · 1 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This compact home offers 35.5 m² of Carrez living space, with an open-plan kitchen and living area downstairs and a bedroom with shower room and WC upstairs. The ground floor opens onto a garden, and residents share a swimming pool; shops and restaurants are nearby, with Avignon TGV station about 35 minutes away. Asking €290,000.
+
+https://realhunt.co/deal/fr-cabrieres-d-avignon-house-290k-rkxedt
+
 ### Renovated Cottage with Guest Apartment and 9,200 m² Grounds in Plœuc-sur-Lié
 
 €290,000 · Plœuc-sur-Lié, Côtes-d'Armor, France · 161 m² · 5 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -3056,6 +3592,46 @@ https://realhunt.co/deal/fr-servian-house-270k-492547
 The renovated home includes a four-bedroom main house and a self-contained one-bedroom apartment. Its 9,200 m² grounds include mature trees, gardens and two garages. Asking €290,000 (about €1,801/m²).
 
 https://realhunt.co/deal/fr-pluc-sur-lie-cottage-290k-372405
+
+### Bright four-bedroom house with a terrace in Gourdon
+
+€292,000 · Gourdon, Lot, France · 120 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2000, this 120 m² house has four bedrooms, two bathrooms and a bright dual-aspect living room with a fireplace. The open-plan kitchen opens outdoors, and the property also has a terrace, garden, basement garage and storage; the advert notes air conditioning throughout and a new heat pump. Asking €292,000 (about €2,433/m²).
+
+https://realhunt.co/deal/fr-gourdon-house-292k-npq2kw
+
+### Bright four-bedroom villa with a pool in Vitry-en-Charollais
+
+€295,000 · Vitry-en-Charollais, Saône-et-Loire, France · 158 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 158 m² home has four bedrooms, a large living room, an equipped kitchen and a conservatory with reversible air conditioning. The 1,559 m² landscaped plot includes a terrace and a 10 by 4 metre saltwater pool; central oil heating and a double garage add practical comforts. Asking €295,000 (about €1,867/m²).
+
+https://realhunt.co/deal/fr-vitry-en-charollais-villa-295k-zkeaks
+
+### Single-storey villa with a covered terrace and pool near Foix
+
+€295,000 · Foix, Ariège, France · 140 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This single-storey home has 140 m², five rooms and four bedrooms, including a master suite. The open-plan equipped kitchen connects with the living and dining area, while a covered terrace and an 8-by-4-metre pool with pool house sit on a 1,282 m² plot; Foix town centre is ten minutes away. Asking €295,000 (about €2,107/m²).
+
+https://realhunt.co/deal/fr-foix-villa-295k-4s11gu
+
+### Villa with olive groves, pool and countryside views in Saint-Brès
+
+€299,000 · Saint-Brès, Gard, France · 115 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 115 m² villa has a living room, dining room, equipped kitchen, bedroom, office and a separate second bedroom, plus a bathroom. Reversible air conditioning and a wood-burning stove provide comfort, while the 4,362 m² garden includes olive trees, an 8-by-4-metre pool, pool house and outbuildings. Asking €299,000 (about €2,600/m²).
+
+https://realhunt.co/deal/fr-saint-bres-villa-299k-qbl4vn
+
+### Single-storey home with a south-facing terrace in Caumont-sur-Durance
+
+€307,400 · Caumont-sur-Durance, Vaucluse, France · 93 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 93 m² single-storey home has three bedrooms, an air-conditioned living room with an insert fireplace, and a fitted kitchen. Its 624 m² plot has a south-facing terrace and garden, plus a garage with mezzanine; shops are a three-minute walk away. Asking €307,400 (about €3,305/m²).
+
+https://realhunt.co/deal/fr-caumont-sur-durance-house-307k-le22tv
 
 ### Three-Bedroom Home with Large Garden and Shared Pool
 
@@ -3121,6 +3697,14 @@ The house has three bedrooms, including one on the ground floor, and two bathroo
 
 https://realhunt.co/deal/fr-saint-front-house-215k-348731
 
+### A Charentaise stone house with generous outbuildings in Gémozac
+
+€231,000 · Gémozac, Charente-Maritime, France · 108 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This furnished stone home offers about 108 m², with two upstairs bedrooms, a fitted kitchen, a living and dining room with fireplace, and a bathroom with bath and shower. The enclosed 1,704 m² garden includes a well, while more than 110 m² of outbuildings provide garages, a covered area, utility room and cellar. Asking €231,000 (about €2,139/m²).
+
+https://realhunt.co/deal/fr-gemozac-house-231k-4u8om7
+
 ### Stone House with Covered Patio and 4,000 m² Plot
 
 €246,000 · Gensac, Gironde, France · 124 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
@@ -3128,6 +3712,30 @@ https://realhunt.co/deal/fr-saint-front-house-215k-348731
 This 124 m² stone house is described as being in perfect condition and has three upstairs bedrooms. Its fitted kitchen opens onto a covered patio, and the plot includes a hangar for parking and storage. Asking €246,000 (about €1,984/m²).
 
 https://realhunt.co/deal/fr-gensac-house-246k-551473
+
+### Hillside views and two pools with this chalet in Bormes-les-Mimosas
+
+€249,000 · Bormes-les-Mimosas, Var, France · 72 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 72 m² chalet-style home in a private, secure estate has three bedrooms and a bright living area extended by a veranda. Its approximately 200 m² plot includes a Bormes-stone terrace with panoramic hill views, and residents can use the estate’s two swimming pools. Asking €249,000 (about €3,458/m²).
+
+https://realhunt.co/deal/fr-bormes-les-mimosas-chalet-249k-pbv64r
+
+### Well-kept house with a south-facing terrace and truffle oaks in Bollène
+
+€265,000 · Bollène, Vaucluse, France · 71 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+Built in 2017, this well-kept 71 m² home has two bedrooms, an open living area and kitchen, and a walk-in shower room. The south-facing terrace opens from the living space; the fenced, landscaped grounds include truffle oaks, a garage, a two-car shelter, a lockable shed and an old rainwater well. Asking €265,000 (about €3,732/m²).
+
+https://realhunt.co/deal/fr-bollene-house-265k-gvhjlc
+
+### Secure-estate chalet with two pools and a private garden in Bormes-les-Mimosas
+
+€265,000 · Bormes-les-Mimosas, Var, France · 65 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 65 m² chalet-style home has two bedrooms, including a main suite, and two bathrooms. Its approximately 200 m² plot includes a garden and terrace, with two private parking spaces, a storage shed and laundry room. Residents of the secure estate can use two swimming pools. Asking €265,000 (about €4,077/m²).
+
+https://realhunt.co/deal/fr-bormes-les-mimosas-chalet-265k-10cron
 
 ### Five-Bedroom House with Garage and Attic in Pommeuse
 
@@ -3137,6 +3745,22 @@ The 102 m² house has five bedrooms, including one on the ground floor, and a do
 
 https://realhunt.co/deal/fr-pommeuse-house-270k-809568
 
+### Recent energy-efficient single-storey villa with garden in Villars-en-Pons
+
+€273,700 · Villars-en-Pons, Charente-Maritime, France · 136 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+Built in 2024, this 136 m² single-storey home has a 73 m² living area with an open-plan kitchen, three bedrooms and a bathroom with both a shower and a bathtub. A pellet stove heats the living space; the 1,222 m² plot includes a garden, while the 53 m² garage provides ample parking or storage. Asking €273,700 (about €2,012/m²).
+
+https://realhunt.co/deal/fr-villars-en-pons-villa-274k-5qy8aa
+
+### Furnished Provençal villa with pool in Vidauban
+
+€278,000 · Vidauban, Var, France · 75 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This furnished 75 m² villa has three bedrooms, two shower rooms, two toilets and a recent kitchen, with reversible air conditioning. The 248 m² landscaped plot includes a terrace and garden, and residents have access to the estate’s swimming pool, water park and sports facilities. Asking €278,000 (about €3,707/m²).
+
+https://realhunt.co/deal/fr-vidauban-villa-278k-bplmn8
+
 ### 4-Bedroom House with Double Garage and Garden in Falleron
 
 €278,900 · Falleron, Vendée, France · 106 m² · 4 bedrooms · RealHunt score 74 · added 2026-12-27
@@ -3144,6 +3768,30 @@ https://realhunt.co/deal/fr-pommeuse-house-270k-809568
 The house has four bedrooms, two shower rooms and a fitted kitchen opening onto the dining and living areas. Its enclosed plot of over 2,000 m² includes a garden, an outbuilding, a pétanque court and a double garage. Asking €278,900 (about €2,631/m²).
 
 https://realhunt.co/deal/fr-falleron-house-279k-699539
+
+### Renovated town-centre house with a terrace in Gourdon
+
+€282,500 · Gourdon, Lot, France · 100 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This renovated 100 m² house has three bedrooms, including a ground-floor master suite, and two bathrooms. Its fitted open-plan kitchen comes with new appliances, while double glazing and reversible air conditioning add comfort; a 40 m² terrace and 30 m² garage complete the property. Asking €282,500 (about €2,825/m²).
+
+https://realhunt.co/deal/fr-gourdon-house-282k-7qkpig
+
+### Single-storey villa with a landscaped garden in Lespignan
+
+€309,000 · Lespignan, Hérault, France · 106 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 106 m² single-storey home offers three bedrooms and a 54 m² living area, with a fitted kitchen and reversible air conditioning. The enclosed, landscaped 600 m² garden has a terrace, while the garage and large driveway provide parking for several vehicles or a motorhome. Asking €309,000 (about €2,915/m²).
+
+https://realhunt.co/deal/fr-lespignan-villa-309k-8fme1h
+
+### Single-storey living and a pool in a four-bedroom villa in Annonay
+
+€315,000 · Annonay, Ardèche, France · 117 m² · 4 bedrooms · RealHunt score 74 · added 2026-12-27
+
+Built in 2006, this 117 m² single-storey home has four bedrooms, including a principal suite, and two shower rooms. The fitted kitchen opens onto the living and dining area; electric underfloor heating, reversible air conditioning and solar panels are complemented by a terrace, pool, enclosed 695 m² plot and 35 m² garage. Asking €315,000 (about €2,692/m²).
+
+https://realhunt.co/deal/fr-annonay-villa-315k-tfxz32
 
 ### Stone House with Cellar in Lauzerte
 
@@ -3216,6 +3864,22 @@ https://realhunt.co/deal/fr-wail-farmhouse-229k-495274
 This former farmhouse has a kitchen, living room with wood burner and two shower rooms. Part of the ground floor is used as guest accommodation, and the property is next to a small stream. Asking €259,000 (about €1,962/m²).
 
 https://realhunt.co/deal/fr-salies-de-bearn-farmhouse-259k-386603
+
+### An energy-efficient wooden home with a self-sufficient garden house in Chandolas
+
+€235,000 · Chandolas, Ardèche, France · 82 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+This 82 m² wooden house has a 39 m² open-plan living area, two bedrooms with en-suite shower rooms, and reversible air conditioning alongside a wood-burning stove. Its planted 1,507 m² garden includes fruit trees, a greenhouse and chicken coop, while a 37.5 m² terrace, jacuzzi and several outbuildings add outdoor space. Asking €235,000 (about €2,866/m²).
+
+https://realhunt.co/deal/fr-chandolas-house-235k-76x1ki
+
+### South-east-facing house with garage in Château-Arnoux-Saint-Auban
+
+€249,900 · Château-Arnoux-Saint-Auban, Alpes-de-Haute-Provence, France · 84 m² · 3 bedrooms · RealHunt score 72 · added 2026-12-27
+
+Built in 1992, this detached 84 m² house has three bedrooms, a separate fitted kitchen and a living room facing south-east. Pellet stoves, reversible air conditioning and electric radiators provide heating; outside, the enclosed 440 m² plot has a terrace, olive trees, parking and an attached garage. Asking €249,900 (about €2,975/m²).
+
+https://realhunt.co/deal/fr-chateau-arnoux-saint-auban-house-250k-qtzdjs
 
 ### House with 3 Bedrooms and 3,000 m² Plot in Commequiers
 

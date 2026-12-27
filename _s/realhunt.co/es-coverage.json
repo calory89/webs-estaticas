@@ -1,9 +1,9 @@
 {
- "noindex_copies": 9,
+ "noindex_copies": 7,
  "written_by_hand": {
-  "pages": 3468,
-  "words": 6418672,
-  "english": 32,
+  "pages": 4567,
+  "words": 8391485,
+  "english": 34,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
@@ -32,7 +32,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-akagi-villa-28k-082879",
     "english": 1,
-    "words": 1518,
+    "words": 1517,
     "hits": [
      "map"
     ]
@@ -64,7 +64,7 @@
    {
     "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
     "english": 2,
-    "words": 2229,
+    "words": 2180,
     "hits": [
      "under",
      "under"
@@ -81,7 +81,7 @@
    {
     "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
     "english": 2,
-    "words": 1932,
+    "words": 1928,
     "hits": [
      "in",
      "in"
@@ -195,7 +195,7 @@
    {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
-    "words": 1998,
+    "words": 1974,
     "hits": [
      "up",
      "up"
@@ -232,40 +232,49 @@
     "hits": [
      "map"
     ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/us-hinton-house-196k-800000",
+    "english": 2,
+    "words": 1890,
+    "hits": [
+     "New",
+     "New"
+    ]
    }
   ]
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2565,
+ "twins": 2976,
  "groups": {
   "homes": {
-   "pages": 3352,
-   "twins": 3352,
+   "pages": 4451,
+   "twins": 4451,
    "words": 0,
    "english": 0,
-   "by_hand": 3352,
+   "by_hand": 4451,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1895,
-   "twins": 1895,
-   "words": 1940017,
+   "pages": 2297,
+   "twins": 2297,
+   "words": 2392419,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3688,
+   "words": 3772,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.52
+   "spanish_pct": 85.84
   },
   "content": {
-   "pages": 717,
-   "twins": 710,
-   "words": 596236,
+   "pages": 726,
+   "twins": 719,
+   "words": 607976,
    "english": 256,
    "by_hand": 46,
    "spanish_pct": 99.96

@@ -1,6 +1,6 @@
 # Casas baratas en Uruguay: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 12 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 12 casas es de 107.436 € (547 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 40.039 € y la más cara, 180.300 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 15 casas en venta en Uruguay, revisadas una a una por una persona. En Uruguay, el precio de salida mediano de esas 15 casas es de 130.848 € (659 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 40.039 € y la más cara, 297.146 €. Los impuestos y gastos de compra suman alrededor del 5–8% del precio de una casa en Uruguay (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/uruguay · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 12 |
-| Precio de salida mediano | 107.436 € |
-| Precio mediano por m² | 547 € (12 casas de superficie conocida) |
-| Superficie mediana | 183 m² |
-| La más barata y la más cara | 40.039 € · 180.300 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Casas en RealHunt | 15 |
+| Precio de salida mediano | 130.848 € |
+| Precio mediano por m² | 659 € (15 casas de superficie conocida) |
+| Superficie mediana | 166 m² |
+| La más barata y la más cara | 40.039 € · 297.146 € |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 5–8% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos. |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
@@ -29,7 +29,7 @@ Fuentes:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## Las 12 casas, de mejor a peor nota
+## Las 15 casas, de mejor a peor nota
 
 ### Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones
 
@@ -119,6 +119,14 @@ La casa cuenta con salón-comedor con estufa de leña, cocina independiente y tr
 
 https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k
 
+### Casa independiente con jardín, garaje y barbacoa en Ciudad de la Costa
+
+297.146 € · Ciudad de la Costa, Canelones, Uruguay · 166 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente de 166 m² tiene tres dormitorios, tres baños y una cocina semiabierta; uno de los dormitorios se usa actualmente como comedor. Construida en 1990, cuenta con estufa de leña, jardín con árboles frutales, cobertizo y garaje con barbacoa; la Rambla está a pocas manzanas. Piden 318.000 USD, unos 297.146 € (unos 1.790 €/m²).
+
+https://realhunt.co/es/deal/uy-ciudad-de-la-costa-house-297k-h9dyv8
+
 ### Casa de 1 dormitorio con piscina y amplio patio en Rivera, Rivera
 
 135.796 € · Rivera · 65 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
@@ -126,3 +134,19 @@ https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-17
 La casa tiene un dormitorio, una cocina con parrilla y un salón con estufa de leña. Según el anuncio, una habitación grande permitiría construir dos dormitorios más en el interior. En el exterior hay una piscina con cascada, un patio amplio, dos zonas de barbacoa y una despensa. Precio 133.264 €, unos 2.050 €/m².
 
 https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k
+
+### Casa dúplex con tres dormitorios, balcón y barbacoa en Punta Ballena
+
+271.653 € · Punta Ballena, Maldonado, Uruguay · 117 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa dúplex de 117 m² tiene tres dormitorios, uno de ellos en suite en la planta baja, y tres baños. El salón cuenta con estufa de leña y la planta superior dispone de balcón y terraza; en el exterior hay una zona de barbacoa, lavadero y aparcamiento cubierto. Piden 271.653 € (unos 2.322 €/m²).
+
+https://realhunt.co/es/deal/uy-punta-ballena-house-272k-1cm4rg
+
+### Casa con estufa de leña y piscina a dos manzanas de la playa en Barra de Maldonado
+
+289.670 € · Barra de Maldonado, Maldonado, Uruguay · 100 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de 100 m² cuenta con tres dormitorios, dos baños, cocina y salón con estufa de leña. En el exterior ofrece una zona cubierta de barbacoa y una piscina en una parcela de 637 m², con la playa a dos manzanas. Piden 310.000 USD, unos 289.670 € (unos 2.897 €/m²).
+
+https://realhunt.co/es/deal/uy-barra-de-maldonado-house-290k-fc88sl

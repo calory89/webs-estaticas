@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 59 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 59 casas es de 72.885 € (724 € por m², calculado con las 59 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 69 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 69 casas es de 75.398 € (819 € por m², calculado con las 69 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 317.520 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 59 |
-| Precio de salida mediano | 72.885 € |
-| Precio mediano por m² | 724 € (59 casas de superficie conocida) |
+| Casas en RealHunt | 69 |
+| Precio de salida mediano | 75.398 € |
+| Precio mediano por m² | 819 € (69 casas de superficie conocida) |
 | Superficie mediana | 120 m² |
-| La más barata y la más cara | 26.722 € · 226.337 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| La más barata y la más cara | 26.722 € · 317.520 € |
+| Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE, EEE e Islandia compran en los mismos términos que los polacos. Otros extranjeros pueden comprar un apartamento sin permiso, pero normalmente necesitan un permiso del Ministerio del Interior (MSWiA) para comprar una casa o terreno. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto local sobre bienes inmuebles (podatek od nieruchomości) que fija el municipio, con un máximo en 2026 de 1,25 PLN por m² de superficie útil en pisos y casas. |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 59 casas, de mejor a peor nota
+## Las 69 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -447,6 +447,14 @@ La casa cuenta con cuatro dormitorios independientes, un salón con cocina abier
 
 https://realhunt.co/es/deal/pl-liski-lake-view-sauna-house-liski-175k
 
+### Casa independiente con sauna y jardín ajardinado en Kobiór
+
+303.408 € · Kobiór, Śląskie, Poland · 211 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa independiente de 2004 tiene cinco estancias, dos baños y 211 m² de superficie habitable indicada, además de cocina equipada, chimenea y sauna. Se encuentra en una parcela ajardinada de 1.220 m² con terraza cubierta orientada al sur, garaje y sótano, e incluye aire acondicionado. Piden 1.290.000 PLN, unos 303.408 € (unos 1.438 €/m²).
+
+https://realhunt.co/es/deal/pl-kobior-house-303k-1j4ry9
+
 ### Casa bifamiliar con grandes construcciones anexas en una parcela de 2.141 m² en Lubków
 
 79.618 € · Lubków, Lower Silesia · 110 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
@@ -471,6 +479,22 @@ https://realhunt.co/es/deal/pl-suwalki-80k-028116
 
 https://realhunt.co/es/deal/pl-kolo-80k-024273
 
+### Chalet de madera bien cuidado con vistas a la montaña en Kasinka Mała
+
+136.416 € · Kasinka Mała, Małopolskie, Poland · 100 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda de 100 m², bien cuidada, dispone de salón con acceso a la terraza, cocina, baño y dos dormitorios en el ático. La parcela ajardinada de 500 m² linda con prados; la casa tiene chimenea, suelos de madera y vistas al monte Szczebel, con rutas forestales cerca. Piden 580.000 PLN, unos 136.416 € (unos 1.364 €/m²).
+
+https://realhunt.co/es/deal/pl-kasinka-mala-chalet-136k-6xrokf
+
+### Casa eficiente energéticamente con jardín cuidado en Kleszczewo
+
+317.520 € · Kleszczewo, Pomorskie, Poland · 200 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda de cuatro estancias cuenta con un salón de 52 m², dos dormitorios, un despacho y dos baños, con 200 m² de superficie útil incluido el garaje. La bomba de calor y los paneles fotovoltaicos ofrecen calefacción eficiente; el jardín cuidado incluye una terraza, dos casitas de verano y espacio previsto para una piscina. Piden 1.350.000 PLN, unos 317.520 € (unos 1.588 €/m²).
+
+https://realhunt.co/es/deal/pl-kleszczewo-house-318k-2pqyuy
+
 ### Piso de cuatro estancias con cocina abierta y vistas en Wałbrzych
 
 79.740 € · Wałbrzych, Lower Silesia · 57 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-10-13
@@ -486,6 +510,54 @@ https://realhunt.co/es/deal/pl-walbrzych-80k-970297
 Un soleado apartamento de planta baja de 71 m² en una parte tranquila de Szklarska Poręba, una estación de montaña en Karkonosze, en un edificio modernizado térmicamente hace algunos años. Dos habitaciones, cocina y baño, con jardín y terraza, un gran balcón de madera en el dormitorio, un garaje, una bodega y un trastero. Calefactado por chimenea y calefacción eléctrica. El anuncio dice que puede vivirse tal cual o mejorarse. Propiedad separada con su propia entrada en el registro de la tierra. Pidiendo 399.000 zł (aproximadamente 90.600 €). Cuota de la asociación de propietarios: 600 zł al mes (aproximadamente 136 €).
 
 https://realhunt.co/es/deal/pl-szklarska-poreba-garden-flat-91k-543867
+
+### Casa reformada para todo el año junto a la playa del lago en Bożkowice
+
+103.140 € · Bożkowice, Dolnośląskie, Poland · 71 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Reformada por completo en 2021, esta casa de ladrillo de 71 m² cuenta con cocina equipada, baño con bañera y dos habitaciones en la planta superior. La terraza cerrada añade unos 30 m² y la playa del lago Leśniańskie está a 200 metros; dispone de aire acondicionado con función de calefacción y radiadores eléctricos. Piden 103.140 € (unos 1.453 €/m²).
+
+https://realhunt.co/es/deal/pl-bozkowice-house-103k-cpz947
+
+### Casa con dos zonas de estar independientes y jardín en Gąski
+
+159.936 € · Gąski, Warmińsko-Mazurskie, Poland · 162 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Construida en 2005, esta casa independiente de 162 m² cuenta con dos viviendas separadas, cada una con cocina y baño. La parcela ajardinada de 1.275 m² incluye garaje, edificio auxiliar, cobertizo, ahumadero, árboles frutales y huerto; tiene calefacción de pellets, agua municipal y alcantarillado. Piden 680.000 PLN, unos 159.936 € (unos 987 €/m²).
+
+https://realhunt.co/es/deal/pl-gaski-house-160k-qsgm53
+
+### Jardín ajardinado y cuatro dormitorios en una casa adosada en Sadków
+
+248.213 € · Sadków, Dolnośląskie, Poland · 117 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda bien cuidada, construida en 2015 y con 116,5 m², dispone de cuatro dormitorios, dos baños y cocina equipada. Tiene suelo radiante en las dos plantas y una estufa de leña en el salón; en la parcela de 450 m² hay una terraza, un jardín ajardinado y un cobertizo para herramientas. Piden 248.213 € (unos 2.121 €/m²).
+
+https://realhunt.co/es/deal/pl-sadkow-townhouse-248k-ebdv3c
+
+### Casa amplia con merendero con ahumadero y gran jardín en Olchowa
+
+305.760 € · Olchowa, Podkarpackie, Poland · 173 m² · 6 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+La casa ofrece seis estancias, dos baños y 173,27 m² de superficie residencial útil, además de sótano y un garaje independiente para dos coches. Está en una parcela ajardinada de 1.772 m² y cuenta también con un merendero con ahumadero; la vivienda está aislada, tiene ventanas de PVC y se calienta con una estufa de combustible sólido. Piden 1.300.000 PLN, unos 305.760 € (unos 1.767 €/m²).
+
+https://realhunt.co/es/deal/pl-olchowa-house-306k-lh5cfn
+
+### Casa rústica con vigas vistas, chimenea y una playa junto al lago cerca en Gołubie
+
+152.880 € · Gołubie, Pomorskie, Poland · 60 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa habitable todo el año de 60 m² tiene salón, cocina semiabierta, dos habitaciones independientes en la planta superior y dos baños con ducha. Las vigas de roble y la chimenea con serpentín de agua aportan carácter; el jardín ajardinado y vallado de 1.064 m² incluye terraza y edificio auxiliar, y el lago y la playa están a unos 10 minutos a pie. Piden 650.000 PLN, unos 152.880 € (unos 2.548 €/m²).
+
+https://realhunt.co/es/deal/pl-golubie-house-153k-eqoafu
+
+### Casa con vistas a la montaña, sauna y espacio independiente para invitados en Wisła
+
+246.960 € · Wisła, Śląskie, Poland · 148 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+La vivienda principal de 148 m² cuenta con salón, cocina, dos dormitorios y un apartamento independiente; en la parcela de 1.730 m² hay además un edificio para invitados de 51 m². Dispone de cinco baños, sauna, bañera de hidromasaje, terraza y vistas a la montaña, y se ofrece amueblada. Piden 1.050.000 PLN, unos 246.960 € (unos 1.669 €/m²).
+
+https://realhunt.co/es/deal/pl-wisla-house-247k-jx5wa2
 
 ### Piso de cuatro estancias amueblado con dos logias en Łobez
 
@@ -510,6 +582,14 @@ https://realhunt.co/es/deal/pl-krasnopol-wooden-house-private-plot-220k
 Esta casa independiente de una sola planta tiene 4 dormitorios y un amplio salón, con 139 m² de superficie útil. La parcela de 1.000 m² incluye una terraza, a la que da acceso directo el salón. La casa cuenta con un baño con bañera y ducha, además de gas, electricidad, agua corriente y alcantarillado. Precio 221.492 €, unos 1.288 €/m².
 
 https://realhunt.co/es/deal/pl-kodowo-modern-house-terrace-plot-221k
+
+### Casa independiente con piscina privada y amplia parcela en Renice
+
+258.720 € · Renice, Zachodniopomorskie, Poland · 102 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa independiente de 102 m² cuenta con tres dormitorios, cocina y comedor diáfanos, salón con salida a la terraza y un baño. Se encuentra en una parcela vallada de 3.175 m² e incluye un edificio independiente con piscina, garaje, bomba de calor y paneles fotovoltaicos. Piden 1.100.000 PLN, unos 258.720 € (unos 2.536 €/m²).
+
+https://realhunt.co/es/deal/pl-renice-house-259k-7tvd8l
 
 ### Casa para todo el año con parcela de 480 m² en Regiel, región de Masuria
 

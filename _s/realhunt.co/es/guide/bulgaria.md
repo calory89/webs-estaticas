@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [66.000 € · Piso de dos dormitorios listo para entrar con terraza con vistas al mar en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (mar Negro) · nota 92 · 87 m² · 2 dorm.
 - [32.000 € · Casa de dos plantas con cinco dormitorios, terraza y huerto de frutales en Kula](https://realhunt.co/es/deal/bg-kula-house-32k-s9ax) · Kula, Vidin · nota 91 · 168 m² · 5 dorm.
 
-[Las 24 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
+[Las 32 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
 
 [Gastos, impuestos y fuentes de Bulgaria](https://realhunt.co/es/costs/bulgaria) · [Calculadora de gastos de compra para Bulgaria](https://realhunt.co/es/buying-costs/bulgaria) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -45,11 +45,11 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [Bulgaria vs Estados Unidos](https://realhunt.co/es/countries/bulgaria-vs-united-states)
 - [Bulgaria vs Dinamarca](https://realhunt.co/es/countries/bulgaria-vs-denmark)
 - [Bulgaria vs Francia](https://realhunt.co/es/countries/bulgaria-vs-france)
-- [Bulgaria vs Suecia](https://realhunt.co/es/countries/bulgaria-vs-sweden)
 - [Bulgaria vs España](https://realhunt.co/es/countries/bulgaria-vs-spain)
+- [Bulgaria vs Suecia](https://realhunt.co/es/countries/bulgaria-vs-sweden)
 - [Bulgaria vs Grecia](https://realhunt.co/es/countries/bulgaria-vs-greece)
 - [Bulgaria vs Italia](https://realhunt.co/es/countries/bulgaria-vs-italy)
-- [Bulgaria vs Noruega](https://realhunt.co/es/countries/bulgaria-vs-norway)
+- [Bulgaria vs Sudáfrica](https://realhunt.co/es/countries/bulgaria-vs-south-africa)
 
 ### Fuentes
 

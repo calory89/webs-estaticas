@@ -31,9 +31,12 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto sobre
 
 - [130.000 € · Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k) · Kaminária, Limassol · nota 90 · 163 m² · 3 dorm.
 - [470.000 € · Bajo frente al mar con terraza de 50 m² y piscina desbordante en Protaras](https://realhunt.co/es/deal/cy-protaras-470k-585375) · Protaras, Famagusta · nota 84 · 85 m² · 2 dorm.
+- [310.000 € · Vistas al mar y patio con sombra en una villa en Paralímni](https://realhunt.co/es/deal/cy-paralimni-villa-310k-tvmq3c) · Paralímni, Famagusta, Chipre · nota 83 · 3 dorm.
+- [225.000 € · Villa amueblada con piscina privada y jardín en Liopétri](https://realhunt.co/es/deal/cy-liopetri-villa-225k-mkxart) · Liopétri, Famagusta, Chipre · nota 82 · 2 dorm.
 - [187.000 € · Casa adosada de dos dormitorios completamente renovada con escritura de propiedad en Paralimni, Famagusta](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k) · Paralimni, Famagusta · nota 82 · 74 m² · 2 dorm.
+- [245.000 € · Vistas al mar y la montaña y piscina comunitaria en una casa en Goudi](https://realhunt.co/es/deal/cy-goudi-house-245k-sw9ffb) · Goudi, Paphos, Chipre · nota 80 · 88 m² · 2 dorm.
 
-[Las 3 casas en Chipre](https://realhunt.co/es/homes/cyprus)
+[Las 7 casas en Chipre](https://realhunt.co/es/homes/cyprus)
 
 [Gastos, impuestos y fuentes de Chipre](https://realhunt.co/es/costs/cyprus) · [Calculadora de gastos de compra para Chipre](https://realhunt.co/es/buying-costs/cyprus) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -42,11 +45,11 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto sobre
 - [Chipre vs Estados Unidos](https://realhunt.co/es/countries/cyprus-vs-united-states)
 - [Chipre vs Dinamarca](https://realhunt.co/es/countries/cyprus-vs-denmark)
 - [Chipre vs Francia](https://realhunt.co/es/countries/cyprus-vs-france)
-- [Chipre vs Suecia](https://realhunt.co/es/countries/cyprus-vs-sweden)
 - [Chipre vs España](https://realhunt.co/es/countries/cyprus-vs-spain)
+- [Chipre vs Suecia](https://realhunt.co/es/countries/cyprus-vs-sweden)
 - [Chipre vs Grecia](https://realhunt.co/es/countries/cyprus-vs-greece)
 - [Chipre vs Italia](https://realhunt.co/es/countries/cyprus-vs-italy)
-- [Chipre vs Noruega](https://realhunt.co/es/countries/cyprus-vs-norway)
+- [Chipre vs Sudáfrica](https://realhunt.co/es/countries/cyprus-vs-south-africa)
 
 ### Fuentes
 

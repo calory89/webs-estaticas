@@ -1,22 +1,22 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
-pais,Dinamarca,,61,12,9,17158,,https://realhunt.co/homes/denmark/under-50000
-pais,Suecia,,38,15,7,17283,,https://realhunt.co/homes/sweden/under-50000
-pais,Tailandia,,27,47,6,15065,,https://realhunt.co/homes/thailand/under-50000
-pais,Italia,,24,18,9,16000,,https://realhunt.co/homes/italy/under-50000
-pais,Sudáfrica,,19,29,2,21997,,https://realhunt.co/homes/south-africa/under-50000
+pais,Dinamarca,,61,9,9,17158,,https://realhunt.co/homes/denmark/under-50000
+pais,Suecia,,38,12,7,17283,,https://realhunt.co/homes/sweden/under-50000
+pais,Tailandia,,27,29,6,15065,,https://realhunt.co/homes/thailand/under-50000
+pais,Italia,,24,11,9,16000,,https://realhunt.co/homes/italy/under-50000
+pais,Sudáfrica,,19,14,2,21997,,https://realhunt.co/homes/south-africa/under-50000
 pais,Francia,,17,4,1,28000,,https://realhunt.co/homes/france/under-50000
 pais,Estados Unidos,,17,2,0,30090,,https://realhunt.co/homes/united-states/under-50000
-pais,Polonia,,14,24,2,26722,,https://realhunt.co/homes/poland/under-50000
+pais,Polonia,,14,20,2,26722,,https://realhunt.co/homes/poland/under-50000
 pais,Japón,,12,26,7,11380,,https://realhunt.co/homes/japan/under-50000
-pais,Brasil,,11,28,5,16139,,https://realhunt.co/homes/brazil/under-50000
-pais,Bulgaria,,11,46,6,26000,,https://realhunt.co/homes/bulgaria/under-50000
+pais,Brasil,,11,15,5,16139,,https://realhunt.co/homes/brazil/under-50000
+pais,Bulgaria,,11,34,6,26000,,https://realhunt.co/homes/bulgaria/under-50000
 pais,Finlandia,,10,24,2,25000,,https://realhunt.co/homes/finland/under-50000
-pais,Grecia,,10,7,0,38000,,https://realhunt.co/homes/greece/under-50000
-pais,Estonia,,6,35,2,29000,,https://realhunt.co/homes/estonia/under-50000
-pais,Alemania,,6,32,0,40000,,https://realhunt.co/homes/germany/under-50000
+pais,Grecia,,10,5,0,38000,,https://realhunt.co/homes/greece/under-50000
+pais,Estonia,,6,25,2,29000,,https://realhunt.co/homes/estonia/under-50000
+pais,Alemania,,6,22,0,40000,,https://realhunt.co/homes/germany/under-50000
 pais,Bolivia,,5,28,0,39811,,https://realhunt.co/homes/bolivia/under-50000
-pais,Portugal,,5,10,0,41000,,https://realhunt.co/homes/portugal/under-50000
-pais,Rumanía,,5,31,0,32000,,https://realhunt.co/homes/romania/under-50000
+pais,Portugal,,5,6,0,41000,,https://realhunt.co/homes/portugal/under-50000
+pais,Rumanía,,5,28,0,32000,,https://realhunt.co/homes/romania/under-50000
 region,Estados Unidos,Pennsylvania,8,,,,42040,https://realhunt.co/homes/united-states/pennsylvania
 region,Suecia,Dalarna,7,,,,31020,https://realhunt.co/homes/sweden/dalarna
 region,Suecia,Värmland,7,,,,39883,https://realhunt.co/homes/sweden/varmland

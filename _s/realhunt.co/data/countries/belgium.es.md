@@ -1,6 +1,6 @@
 # Casas baratas en Bélgica: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 3 casas en venta en Bélgica, revisadas una a una por una persona. En Bélgica, el precio de salida mediano de esas 3 casas es de 199.000 € (1.131 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 99.000 € y la más cara, 249.900 €. Con 3 casas la muestra es pequeña, así que la mediana de Bélgica es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 4 casas en venta en Bélgica, revisadas una a una por una persona. En Bélgica, el precio de salida mediano de esas 4 casas es de 249.900 € (2.231 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 99.000 € y la más cara, 259.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Bélgica es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/belgium · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://realhunt.co/data/countries/belgium.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
-| Precio de salida mediano | 199.000 € |
-| Precio mediano por m² | 1.131 € (3 casas de superficie conocida) |
+| Casas en RealHunt | 4 (muestra pequeña) |
+| Precio de salida mediano | 249.900 € |
+| Precio mediano por m² | 2.231 € (4 casas de superficie conocida) |
 | Superficie mediana | 176 m² |
-| La más barata y la más cara | 99.000 € · 249.900 € |
+| La más barata y la más cara | 99.000 € · 259.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
 
-## Las 3 casas, de mejor a peor nota
+## Las 4 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, Lieja
 
@@ -42,3 +42,11 @@ https://realhunt.co/es/deal/be-herstal-house-199k-3vmd
 Un piso grande de aproximadamente 112 m² en el corazón de Marche-en-Famenne, renovado en 2017 y descrito como listo para mudarse. Tiene un recibidor con WC separado, un salón, un comedor, una cocina totalmente equipada, un cuarto de baño con ducha, un dormitorio y una oficina o vestidor que podría servir como segundo dormitorio. Calificación energética A, instalación eléctrica conforme, calefacción radiante por suelo de gasóleo y sistema de recuperación de calor. Las fotos muestran una cocina gris moderna, una ducha a ras de suelo y grandes ventanas. No se indican gastos de comunidad.
 
 https://realhunt.co/es/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k
+
+### Terraza al sur y vistas despejadas en un chalet en Heure
+
+259.000 € · Heure, Namur, Belgium · 80 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Este chalet ofrece unos 80 m² de superficie habitable, con zona de estar y cocina, un dormitorio en la planta baja, un baño y un altillo abierto que aporta espacio adicional. Está en muy buen estado general y cuenta con un jardín acondicionado de 624 m², una caseta y una terraza orientada al sur con vistas despejadas. Piden 259.000 € (unos 3.238 €/m²).
+
+https://realhunt.co/es/deal/be-heure-chalet-259k-vyasxf

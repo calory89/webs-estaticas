@@ -35,7 +35,7 @@ Tax on rental income: Rental income is taxed at the flat income tax rate of 22% 
 - [€49,000 · 1930s log house with a sauna by Lake Peipus](https://realhunt.co/deal/ee-nina-house-49k-kq6p) · Nina, Peipsiääre · score 91 · 152 m²
 - [€35,000 · Characterful house with a 2,200 m² garden near the lake in Puka](https://realhunt.co/deal/ee-puka-house-35k-a8ow) · Puka, Otepää · score 90 · 134 m² · 1 bed
 
-[All 17 homes in Estonia](https://realhunt.co/homes/estonia)
+[All 24 homes in Estonia](https://realhunt.co/homes/estonia)
 
 [Costs, taxes and sources for Estonia](https://realhunt.co/costs/estonia) · [Buying-cost calculator for Estonia](https://realhunt.co/buying-costs/estonia) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,11 +44,11 @@ Tax on rental income: Rental income is taxed at the flat income tax rate of 22% 
 - [Estonia vs United States](https://realhunt.co/countries/estonia-vs-united-states)
 - [Estonia vs Denmark](https://realhunt.co/countries/denmark-vs-estonia)
 - [Estonia vs France](https://realhunt.co/countries/estonia-vs-france)
-- [Estonia vs Sweden](https://realhunt.co/countries/estonia-vs-sweden)
 - [Estonia vs Spain](https://realhunt.co/countries/estonia-vs-spain)
+- [Estonia vs Sweden](https://realhunt.co/countries/estonia-vs-sweden)
 - [Estonia vs Greece](https://realhunt.co/countries/estonia-vs-greece)
 - [Estonia vs Italy](https://realhunt.co/countries/estonia-vs-italy)
-- [Estonia vs Norway](https://realhunt.co/countries/estonia-vs-norway)
+- [Estonia vs South Africa](https://realhunt.co/countries/estonia-vs-south-africa)
 
 ### Sources
 

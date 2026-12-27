@@ -36,7 +36,7 @@ Tax on rental income: Non-residents: EU/EEA 19% on net income; non-EU 24% on gro
 - [€63,500 · 2-bedroom country house with terrace in Benizalón](https://realhunt.co/deal/es-benizalon-63k-44767) · Benizalón, Almería, Spain · score 92 · 114 m² · 2 bed
 - [€39,000 · 3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637) · Nacimiento, Almería, Spain · score 92 · 100 m² · 3 bed
 
-[All 243 homes in Spain](https://realhunt.co/homes/spain)
+[All 343 homes in Spain](https://realhunt.co/homes/spain)
 
 [Costs, taxes and sources for Spain](https://realhunt.co/costs/spain) · [Buying-cost calculator for Spain](https://realhunt.co/buying-costs/spain) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -48,8 +48,8 @@ Tax on rental income: Non-residents: EU/EEA 19% on net income; non-EU 24% on gro
 - [Spain vs Sweden](https://realhunt.co/countries/spain-vs-sweden)
 - [Spain vs Greece](https://realhunt.co/countries/greece-vs-spain)
 - [Spain vs Italy](https://realhunt.co/countries/italy-vs-spain)
+- [Spain vs South Africa](https://realhunt.co/countries/south-africa-vs-spain)
 - [Spain vs Norway](https://realhunt.co/countries/norway-vs-spain)
-- [Spain vs Canada](https://realhunt.co/countries/canada-vs-spain)
 
 ### Sources
 

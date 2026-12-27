@@ -31,12 +31,12 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler se suma a tu
 
 - [41.764 € · Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River](https://realhunt.co/es/deal/za-kingsview-house-42k-kmtg) · Kingsview, White River, Mpumalanga · nota 95 · 175 m² · 3 dorm.
 - [42.947 € · Moderna casa adosada de 2 dormitorios con patio y piscina comunitaria en Radiokop, Roodepoort](https://realhunt.co/es/deal/za-belvedere-complex-townhouse-43k-mps9) · Belvedere complex, Radiokop, Roodepoort · nota 94 · 126 m² · 2 dorm.
+- [100.871 € · Amplia casa familiar con patio cubierto para braai y piscina en Edenvale](https://realhunt.co/es/deal/za-edenvale-house-101k-4ar0ib) · Edenvale, Gauteng, Sudáfrica · nota 93 · 350 m² · 4 dorm.
 - [58.148 € · Casa de 3 dormitorios bien cuidada con jardín y piscina en Geluksdal, Brakpan](https://realhunt.co/es/deal/za-brakpan-house-58k-hqb2) · Geluksdal, Brakpan, Gauteng · nota 92 · 331 m² · 3 dorm.
 - [42.781 € · Casa de 2 dormitorios con chimenea, garaje doble y dependencias exteriores en Tsakane, Brakpan](https://realhunt.co/es/deal/za-tsakane-ext-5-house-43k-cgbr) · Tsakane Ext 5, Brakpan, Gauteng · nota 92 · 141 m² · 2 dorm.
 - [51.600 € · Casa de 3 dormitorios con piscina y zona de entretenimiento en Boksburg](https://realhunt.co/es/deal/za-boksburg-house-52k-7mhe) · Boksburg, Gauteng · nota 91 · 300 m² · 3 dorm.
-- [59.847 € · Casa de 4 dormitorios bien mantenida con patio cubierto y cuatro garajes en Struisbult, Springs](https://realhunt.co/es/deal/za-springs-house-60k-cco0) · Struisbult, Springs, Gauteng · nota 91 · 303 m² · 4 dorm.
 
-[Las 66 casas en Sudáfrica](https://realhunt.co/es/homes/south-africa)
+[Las 138 casas en Sudáfrica](https://realhunt.co/es/homes/south-africa)
 
 [Gastos, impuestos y fuentes de Sudáfrica](https://realhunt.co/es/costs/south-africa) · [Calculadora de gastos de compra para Sudáfrica](https://realhunt.co/es/buying-costs/south-africa) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -45,8 +45,8 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler se suma a tu
 - [Sudáfrica vs Estados Unidos](https://realhunt.co/es/countries/south-africa-vs-united-states)
 - [Sudáfrica vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-south-africa)
 - [Sudáfrica vs Francia](https://realhunt.co/es/countries/france-vs-south-africa)
-- [Sudáfrica vs Suecia](https://realhunt.co/es/countries/south-africa-vs-sweden)
 - [Sudáfrica vs España](https://realhunt.co/es/countries/south-africa-vs-spain)
+- [Sudáfrica vs Suecia](https://realhunt.co/es/countries/south-africa-vs-sweden)
 - [Sudáfrica vs Grecia](https://realhunt.co/es/countries/greece-vs-south-africa)
 - [Sudáfrica vs Italia](https://realhunt.co/es/countries/italy-vs-south-africa)
 - [Sudáfrica vs Noruega](https://realhunt.co/es/countries/norway-vs-south-africa)

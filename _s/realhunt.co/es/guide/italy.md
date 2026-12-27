@@ -35,7 +35,7 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 - [32.000 € · Casa con vistas al lago a seis minutos del lago](https://realhunt.co/es/deal/DdUZvbGkTvh) · Umbría, Italia · nota 88 · 1 dorm.
 - [30.000 € · Casa con vistas al mar a cinco minutos de la playa](https://realhunt.co/es/deal/Dcgta8yjCAR) · Calabria, Italia · nota 88 · 1 dorm.
 
-[Las 135 casas en Italia](https://realhunt.co/es/homes/italy)
+[Las 219 casas en Italia](https://realhunt.co/es/homes/italy)
 
 [Gastos, impuestos y fuentes de Italia](https://realhunt.co/es/costs/italy) · [Calculadora de gastos de compra para Italia](https://realhunt.co/es/buying-costs/italy) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,11 +44,11 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 - [Italia vs Estados Unidos](https://realhunt.co/es/countries/italy-vs-united-states)
 - [Italia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-italy)
 - [Italia vs Francia](https://realhunt.co/es/countries/france-vs-italy)
-- [Italia vs Suecia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Italia vs España](https://realhunt.co/es/countries/italy-vs-spain)
+- [Italia vs Suecia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Italia vs Grecia](https://realhunt.co/es/countries/greece-vs-italy)
+- [Italia vs Sudáfrica](https://realhunt.co/es/countries/italy-vs-south-africa)
 - [Italia vs Noruega](https://realhunt.co/es/countries/italy-vs-norway)
-- [Italia vs Canadá](https://realhunt.co/es/countries/canada-vs-italy)
 
 ### Fuentes
 

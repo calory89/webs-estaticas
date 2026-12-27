@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 51 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 51 homes is €154,000 (€1,274 per m², from the 51 homes with a known size); the cheapest costs €41,000 and the most expensive €285,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 27 December 2026, RealHunt lists 87 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 87 homes is €199,000 (€1,563 per m², from the 86 homes with a known size); the cheapest costs €41,000 and the most expensive €325,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 51 |
-| Median asking price | €154,000 |
-| Median price per m² | €1,274 (51 homes with a known size) |
+| Homes on RealHunt | 87 |
+| Median asking price | €199,000 |
+| Median price per m² | €1,563 (86 homes with a known size) |
 | Median size | 119 m² |
-| Cheapest and most expensive | €41,000 · €285,000 |
-| Median RealHunt score (70 to 98) | 82 |
+| Cheapest and most expensive | €41,000 · €325,000 |
+| Median RealHunt score (70 to 98) | 79 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
 | Yearly property tax | IMI 0.3-0.45% of taxable value (urban), set by municipality. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 51 homes, best score first
+## The 87 homes, best score first
 
 ### Fully renovated stone house with terrace and outbuilding in Tabuaço, Douro
 
@@ -118,6 +118,14 @@ This move-in ready house in Aldeias is ready to live in now. Downstairs is a kit
 
 https://realhunt.co/deal/pt-aldeias-move-in-ready-house-fireplace-92k
 
+### Renovated five-bedroom house with a garden in Amendoeira
+
+€239,000 · Amendoeira, Bragança, Portugal · 361 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-27
+
+This renovated home has five bedrooms, two bathrooms and 361 m² of living space across three floors. It includes an open-plan kitchen, central heating, reversible air conditioning and double-glazed windows, plus a garden, terrace with surrounding views, barbecue and an annex with parking for two cars. Asking €239,000 (about €662/m²).
+
+https://realhunt.co/deal/pt-amendoeira-house-239k-bpjhuo
+
 ### Restored single-storey Alentejo house with reed ceilings near Mértola
 
 €68,500 · Penilhos, Mértola, Beja · 75 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-14
@@ -158,6 +166,14 @@ Renovated two-storey house with quality finishes that keeps its original feature
 
 https://realhunt.co/deal/pt-candal-e-carvalhais-renovated-house-solar-panels-balcony-200k
 
+### Three-bedroom Algarve villa with roof terrace in Boliqueime
+
+€325,000 · Boliqueime, Faro, Portugal · 1611 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This two-storey home has three bedrooms, three bathrooms, a spacious kitchen and a large lounge. It is described as being in good condition and ready to move into, with a garden, roof terrace and wood burner; supermarkets and services are about five minutes away. Asking €325,000 (about €202/m²).
+
+https://realhunt.co/deal/pt-boliqueime-villa-325k-290838
+
 ### Two-bed village house with terrace in Portugal's Dão wine country
 
 €76,500 · Carregal do Sal, Viseu · 134 m² · 2 bedrooms · RealHunt score 85 · added 2026-10-05
@@ -182,6 +198,14 @@ This fully renovated stone house is move-in ready and split into two independent
 
 https://realhunt.co/deal/pt-cidadelhe-renovated-stone-house-courtyard-143k
 
+### Four-bedroom house with a saltwater pool in Penela
+
+€259,000 · Penela, Coimbra, Portugal · 322 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This 322 m² property has four bedrooms, four bathrooms and several independent-use areas, including an annex with a living space and kitchenette. The main house retains an original fireplace and bread oven, and the roughly 1,000 m² plot includes gardens, outdoor areas and a 9 by 4 metre saltwater pool. Asking €259,000 (about €804/m²).
+
+https://realhunt.co/deal/pt-penela-house-259k-a37avi
+
 ### Village house with a balcony, an annex and a 606 m² plot in Trás-os-Montes
 
 €47,000 · Paradinha de Besteiros, Macedo de Cavaleiros · 93 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
@@ -205,6 +229,14 @@ https://realhunt.co/deal/pt-mogadouro-48k-19109522
 The house has been renovated with quality finishes. It has two storeys, two bedrooms with built-in wardrobes, and two bathrooms, one of them a service bathroom on the ground floor. Features include a balcony, a fully equipped kitchen, air conditioning, a wood-burning stove, and solar panels for hot water and a water heater. Arouca is 18 km away and São Pedro do Sul is 23.5 km away, with access to national roads and the PR3 Rota da Cárcoda walking path. Asking €160,000, about €1,221/m².
 
 https://realhunt.co/deal/pt-candal-renovated-storey-house-wood-stove-160k
+
+### Restored schist house with spring water and orchard in Benfeita
+
+€263,000 · Benfeita, Coimbra, Portugal · 236 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+Recently revitalised, this three-bedroom home has 236 m² of living space, original schist walls and central heating. Its 2,641 m² plot includes four stone terraces, an orchard, greenhouse, pond, spring-water source and a patio with barbecue and pergola; solar panels provide electricity and water heating. Asking €263,000 (about €1,114/m²).
+
+https://realhunt.co/deal/pt-benfeita-house-263k-sk23tt
 
 ### Two-storey village house with extra land in Montes da Senhora
 
@@ -262,6 +294,38 @@ This recently rebuilt house has three en-suite bedrooms, including one with a wa
 
 https://realhunt.co/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k
 
+### Renovated house with garden and two outbuildings in Vila Chã de Ourique
+
+€250,000 · Vila Chã de Ourique, Santarém, Portugal · 160 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
+
+The renovated 160 m² home has two bedrooms, a bathroom, an equipped kitchen and two living rooms, one of which could serve as an office or an extra bedroom. Outside, a terrace and garden are complemented by two outbuildings, one arranged as a laundry room; the home is described as ready to move into. Asking €250,000 (about €1,562/m²).
+
+https://realhunt.co/deal/pt-vila-cha-de-ourique-house-250k-v7vczr
+
+### Bungalow with a generous garden, garage and fireplace in Cabanas de Viriato
+
+€260,000 · Cabanas de Viriato, Viseu, Portugal · 150 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This single-storey bungalow offers three bedrooms, two bathrooms, a kitchen and a living and dining room with a fireplace. The 879 m² plot provides outdoor space, and the property also has a garage and electric radiators; its location near the IC12 offers convenient road connections. Asking €260,000 (about €1,733/m²).
+
+https://realhunt.co/deal/pt-cabanas-de-viriato-bungalow-260k-7vc8pq
+
+### Renovated house with fruit garden and forest views in Carvalhal Benfeito
+
+€263,000 · Carvalhal Benfeito, Leiria District, Portugal · 126 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This renovated 126 m² home has two ground-floor bedrooms, an additional attic bedroom, an open-plan kitchen and one bathroom. Its 1,300 m² plot includes a fruit garden, patio with barbecue, terrace, well and support building, with the beaches of São Martinho do Porto and Foz do Arelho about 20 minutes away. Asking €263,000 (about €2,087/m²).
+
+https://realhunt.co/deal/pt-carvalhal-benfeito-house-263k-n4fjls
+
+### Renovated four-bedroom house with courtyard pool in Vimieiro
+
+€325,000 · Vimieiro, Évora District, Portugal · 232 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+The renovated 232 m² home has four bedrooms, four bathrooms, a kitchen opening onto the backyard and a first-floor terrace. The courtyard includes a pool, while an annex provides a toilet and large storage area; the house has air conditioning throughout and connections to public utilities. Asking €325,000 (about €1,401/m²).
+
+https://realhunt.co/deal/pt-vimieiro-house-325k-696021
+
 ### Detached house with guest studio and fireplace in Espírito Santo, Alentejo
 
 €155,000 · Espírito Santo, Alentejo · 120 m² · 3 bedrooms · RealHunt score 80 · added 2026-11-28
@@ -302,6 +366,22 @@ This 157 m² house has three rooms, including two bedrooms, and excellent natura
 
 https://realhunt.co/deal/pt-crato-fireplace-patio-garage-countryside-200k
 
+### Restored townhouse with a courtyard and closed garage in Veiros
+
+€220,000 · Veiros, Évora District, Portugal · 121 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Restored in 2018 and described as ready to move in, this single-storey home has two bedrooms, an equipped kitchen, living room and a guest bathroom. It offers two entrances, a courtyard for outdoor leisure and a closed garage of about 42 m² with attic space; Estremoz is 15 km away. Asking €220,000 (about €1,818/m²).
+
+https://realhunt.co/deal/pt-veiros-townhouse-220k-0536u5
+
+### Single-storey house with three suites and pool in Alandroal
+
+€275,000 · Alandroal, Évora District, Portugal · 187 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Built in 2020, this single-storey home has three suites, a social bathroom and an open-plan kitchen and living room with a fireplace. It includes a private patio, storage and solar panels, and sits in a condominium with a shared pool, 3 km from central Alandroal and 7 km from the Lucefécit Dam. Asking €275,000 (about €1,471/m²).
+
+https://realhunt.co/deal/pt-alandroal-house-275k-19n6b2
+
 ### Two-bedroom house with fenced garden and river views near Marvão, Alentejo
 
 €140,000 · Ponte Velha, Marvão, Portalegre · 70 m² · 2 bedrooms · RealHunt score 79 · added 2026-11-20
@@ -309,6 +389,62 @@ https://realhunt.co/deal/pt-crato-fireplace-patio-garage-countryside-200k
 A bright 70 m2 house in the quiet Ponte Velha area below Marvão, with river and mountain views, on a fully fenced 476 m2 plot with grapevines, olive trees and a persimmon tree. Two double bedrooms, a living room with a pellet stove, a kitchen with gas oven and a new water heater, and one bathroom, dated but clean. Two annexes could become a separate small unit. The advert puts the river pool and cafes of Portagem 5 minutes away, Marvão and Castelo de Vide 15 minutes, and says the licence and land registry papers are ready. The portal files it under Pernes; the text places it near Marvão.
 
 https://realhunt.co/deal/pt-alentejo-marvao-ponte-velha-house-river-view-140k
+
+### Renovated historic house with a sunny terrace in Aljezur
+
+€199,500 · Aljezur, Faro, Portugal · 38 m² · 1 bedrooms · RealHunt score 79 · added 2026-12-27
+
+Recently renovated, this 38 m² one-bedroom house has a modern kitchen, a renovated bathroom with shower and a small living area. Its south-facing terrace is nearly 5 m², with views over the village, Monchique Mountains and gardens; shops and cafés are within walking distance, and several beaches are about a 10-minute drive away. Asking €199,500 (about €5,250/m²).
+
+https://realhunt.co/deal/pt-aljezur-house-200k-8h90fr
+
+### Well-maintained house with fruit garden and terrace in Cerdeira e Moura da Serra
+
+€249,000 · Cerdeira e Moura da Serra, Coimbra, Portugal · 94 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This well-maintained, two-floor home has 94 m², three bedrooms and two bathrooms, with air conditioning in the main living areas and wood heating. Its 1,600 m² plot includes a fruit and nut tree garden, a shaded patio, a terrace with views and an annex; Coja is about a nine-minute drive away. Asking €249,000 (about €2,649/m²).
+
+https://realhunt.co/deal/pt-cerdeira-e-moura-da-serra-house-249k-5eqrh2
+
+### Three-bedroom house with garage near Óbidos and the beaches in Olho Marinho
+
+€250,000 · Olho Marinho, Leiria District, Portugal · 130 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 130 m² home has three bedrooms, including one with an en-suite bathroom, plus a kitchen, living room and second bathroom. It comes with a garage, fireplace and private outdoor area, and is within driving distance of Óbidos, Silver Coast beaches, golf courses and the A8 motorway. Asking €250,000 (about €1,923/m²).
+
+https://realhunt.co/deal/pt-olho-marinho-house-250k-yn33kf
+
+### Single-storey house with a guest annex and fruit garden in Almodôvar
+
+€260,000 · Almodôvar, Beja, Portugal · 133 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This single-storey home has three bedrooms, a bathroom with a bathtub and a kitchen with a fireplace. Its 353 m² plot includes front and rear gardens with fruit trees, a barbecue and a well, while the separate annex has a wood-fired oven and mezzanine; Almodôvar is about 10 minutes away. Asking €260,000 (about €1,955/m²).
+
+https://realhunt.co/deal/pt-almodovar-house-260k-5gb433
+
+### Four-bedroom house with olive trees, a well and barbecue in São João da Ribeira
+
+€285,000 · São João da Ribeira, Santarém, Portugal · 144 m² · 4 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This four-bedroom home has three bathrooms, two kitchens and a welcoming living room, with a garage and fireplace. The 1,200 m² plot includes olive trees, a well, a barbecue area and a traditional oven; it is about eight minutes from Rio Maior and 25 minutes from the beaches. Asking €285,000 (about €1,979/m²).
+
+https://realhunt.co/deal/pt-sao-joao-da-ribeira-house-285k-psjppa
+
+### Restored stone cottage with double-glazed windows in Vila de Rei
+
+€149,000 · Vila de Rei, Castelo Branco, Portugal · 77 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This fully renovated stone home offers 77 m² of living space, with a living room, equipped kitchen, two bedrooms and a bathroom with a double shower. It has double-glazed windows, shutters and mosquito screens, and sits close to the Zêzere River, with a river beach a 14-minute drive away. Asking €149,000 (about €1,935/m²).
+
+https://realhunt.co/deal/pt-vila-de-rei-cottage-149k-qkch7i
+
+### Countryside views and a quiet patio house in Santana de Cambas
+
+€150,000 · Santana de Cambas, Beja, Portugal · 35 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 35 m² home has two bedrooms, an open-plan kitchenette and living room, and one bathroom. Outside are a small terrace, a two-part patio, a garden and two storage outbuildings; the fluvial beach at Mina de São Domingos is a five-minute drive away. Asking €150,000 (about €4,286/m²).
+
+https://realhunt.co/deal/pt-santana-de-cambas-house-150k-0qqwfl
 
 ### Renovated furnished cottage on 860 m2 of land in Lajes do Pico, Azores
 
@@ -318,6 +454,14 @@ A fully renovated stone cottage in Silveira, 3 km from the old whaling town of L
 
 https://realhunt.co/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k
 
+### Move-in-ready bungalow with wells and a spacious plot in Pedreiras
+
+€199,000 · Pedreiras, Leiria District, Portugal · 104 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 104 m² single-storey home is ready to move into, with two bedrooms, a separate kitchen, living room and full bathroom. The 1,230 m² plot has two wells, and a 36 m² annex can serve as a garage, workshop or storage space; the advert notes sunshine on all four sides. Asking €199,000 (about €1,913/m²).
+
+https://realhunt.co/deal/pt-pedreiras-bungalow-199k-p696hg
+
 ### 2-bedroom stone house with garden and wine cellar in Figueira, Pedrógão Grande
 
 €204,500 · Figueira, Pedrógão Grande · 157 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-10
@@ -325,6 +469,30 @@ https://realhunt.co/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k
 The two-floor house has two bedrooms, a bathroom and a living room with a wood stove. The maintained terraced land includes fruit trees, a well, storage spaces and green areas. A stone wine cellar has wooden ceilings and a fireplace, and the property also has a barbecue, wood-fired oven and private parking. The listing describes the home as ready to live in. Asking €204,500, about €1,303/m².
 
 https://realhunt.co/deal/pt-figueira-stone-house-wine-cellar-garden-204k
+
+### Four-bedroom house with a fruit-tree garden and open views in Rendo
+
+€250,000 · Rendo, Guarda, Portugal · 100 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-27
+
+In good condition, this 100 m² house has four bedrooms and two bathrooms across two floors, plus a garage. The open-plan kitchen and living room have a fireplace, and the home also has air conditioning and double-glazed PVC windows; outside, a garden with fruit and chestnut trees sits on a 6,418 m² plot. Asking €250,000 (about €2,500/m²).
+
+https://realhunt.co/deal/pt-rendo-house-250k-d8l2og
+
+### Renovated two-bedroom villa with garden and valley views in Carvoeiro
+
+€269,000 · Carvoeiro, Viana do Castelo, Portugal · 90 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+Fully renovated and ready to enjoy, this 90 m² home has two bedrooms, including an en-suite, and two bathrooms. Its south-facing living room and equipped open-plan kitchen open onto a 338 m² plot with a garden, well, terrace and outbuilding, with pleasant valley views. Asking €269,000 (about €2,989/m²).
+
+https://realhunt.co/deal/pt-carvoeiro-villa-269k-fcyj77
+
+### Compact two-storey house with an open-plan layout in Chosendo
+
+€73,000 · Chosendo, Viseu, Portugal · 30 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This two-storey home has 30 m², with an open-plan kitchen and living area, one bedroom and one bathroom. It is in Chosendo, 12 km from Sernancelhe and 60 km from Viseu, with the Vilar Reservoir and the historic surroundings of Fonte Arcada nearby. Asking €73,000 (about €2,433/m²).
+
+https://realhunt.co/deal/pt-chosendo-house-73k-8jdbye
 
 ### Renovated two-bedroom whitewashed cottage in Alcaria Ruiva, near Mértola, Alentejo
 
@@ -374,6 +542,30 @@ This well-maintained two-storey villa has four bedrooms, two living rooms and a 
 
 https://realhunt.co/deal/pt-tomar-villa-285k-648577
 
+### Three-bedroom house with balconies and garage in Marinha Grande
+
+€299,000 · Marinha Grande, Leiria District, Portugal · 170 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 170 m² home has three bedrooms with built-in wardrobes, three bathrooms and a living room with a fireplace. It also offers central heating, double glazing, a closed garage, balconies and access to a communal garden, and is a two-minute walk from the city centre. Asking €299,000 (about €1,759/m²).
+
+https://realhunt.co/deal/pt-marinha-grande-house-299k-b1cbcn
+
+### Renovated energy-efficient house with a 1,250 m² plot in Olival
+
+€310,000 · Olival, Santarém, Portugal · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This renovated four-bedroom house has two bathrooms and a converted attic. Its 1,250 m² plot includes a well, storage and a covered 61 m² area for parking or outdoor dining; features include air conditioning, insulated walls and roof, solar thermal panels and an A energy rating. Asking €310,000.
+
+https://realhunt.co/deal/pt-olival-house-310k-az65n9
+
+### Renovated townhouse with pool and guest annex in Alferce
+
+€310,000 · Alferce, Faro, Portugal · 81 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This renovated 81 m² home combines a main house with a separate en-suite guest bedroom and has a modern equipped kitchen. A private garden and terrace include a plunge pool and shaded dining area, with mountain views; the village centre is a six-minute walk away. Asking €310,000 (about €3,827/m²).
+
+https://realhunt.co/deal/pt-alferce-townhouse-310k-dv451d
+
 ### Whitewashed Cottage with Fireplace in Roncão do Meio
 
 €99,000 · Roncão do Meio, Beja, Portugal · 49 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
@@ -406,6 +598,46 @@ Fully renovated traditional villa over two floors, with its original design resp
 
 https://realhunt.co/deal/pt-alcoutim-renovated-villa-river-views-garden-199k
 
+### Refurbished Algarve home with a garden house in Santa Catarina da Fonte do Bispo
+
+€229,000 · Santa Catarina da Fonte do Bispo, Faro, Portugal · 49 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This refurbished 49 m² home has one bedroom, a living room, a kitchen with dining area and one bathroom. It is in good condition and ready to move into, with air conditioning in the bedroom and kitchen, plus a garden with an outdoor dining area and barbecue. Asking €229,000 (about €4,673/m²).
+
+https://realhunt.co/deal/pt-santa-catarina-da-fonte-do-b-house-229k-ymrllx
+
+### Single-storey 1937 house with a generous plot in Alcanede
+
+€260,000 · Alcanede, Santarém, Portugal · 125 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+Built in 1937, this single-storey house has 125 m² of living space, three bedrooms, two bathrooms and a separate kitchen. The 1,360 m² plot provides outdoor space, while individual heating, a fireplace and an electric-car charger are among the stated features. Asking €260,000 (about €2,080/m²).
+
+https://realhunt.co/deal/pt-alcanede-house-260k-m7fs4p
+
+### Fully renovated house with a terrace in Odeleite
+
+€280,000 · Odeleite, Faro, Portugal · 119 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This completely renovated 119 m² home has two bedrooms and two bathrooms, with new electrical and plumbing installations. The renovation preserved the original building’s character while updating it for contemporary living, and the house has a terrace for outdoor use. Asking €280,000 (about €2,353/m²).
+
+https://realhunt.co/deal/pt-odeleite-house-280k-wtnojj
+
+### Renovated three-bedroom house with a garden in Azinhal
+
+€295,000 · Azinhal, Faro, Portugal · 84 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This fully renovated house has three bedrooms, one bathroom and a bright open-plan living room and modern kitchen. A small garden provides outdoor space, and the home is described as ready to move into; the advert notes that the area is close to beaches and the Spanish border. Asking €295,000 (about €3,512/m²).
+
+https://realhunt.co/deal/pt-azinhal-house-295k-uzk2ge
+
+### Recently built single-storey house with garden in Calvaria de Baixo
+
+€299,990 · Calvaria de Baixo, Leiria District, Portugal · 135 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This single-storey home, built in 2023, has 135 m² of living space, three bedrooms and two bathrooms. Its equipped kitchen, garden, veranda, terrace and five parking spaces add everyday practicality, while aerothermal heating and a pellet or wood heat-recovery system provide heating. Asking €299,990 (about €2,222/m²).
+
+https://realhunt.co/deal/pt-calvaria-de-baixo-house-300k-f7cxae
+
 ### Renovated Three-Bedroom House with Mountain Views
 
 €250,000 · Figueiró dos Vinhos, Leiria District, Portugal · 119 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -413,6 +645,14 @@ https://realhunt.co/deal/pt-alcoutim-renovated-villa-river-views-garden-199k
 Renovated in early 2025, the house has three bedrooms, two bathrooms and a terrace with mountain views. Its garden includes fruit trees, and the property also has a garage, external storage and reversible air conditioning. Asking €250,000 (about €2,101/m²).
 
 https://realhunt.co/deal/pt-figueiro-dos-vinhos-house-250k-547824
+
+### Modern house with a private garden and pool in Avintes
+
+€259,000 · Avintes, Porto, Portugal · 64 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2010, this two-bedroom home has an open-plan living room and equipped kitchen, a modern bathroom, double glazing and air conditioning. Outside are a private garden, swimming pool and barbecue area; supermarkets are within a four-minute walk, and central Gaia is an 11-minute drive away. Asking €259,000 (about €4,047/m²).
+
+https://realhunt.co/deal/pt-avintes-house-259k-059178
 
 ### 4-Bedroom House with Pool and Mountain Views in Murganheira
 
@@ -446,6 +686,30 @@ This single-storey village house has 88 m² of living space on a 200 m² plot, w
 
 https://realhunt.co/deal/pt-alcaria-dos-javazes-house-195k-2162
 
+### Fully renovated house with a private garden in Casével
+
+€275,000 · Casével, Beja, Portugal · 90 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This renovated two-bedroom house has a living room partly open to a modern equipped kitchen and a bathroom with a walk-in shower. The private garden looks over rolling countryside, and daily services are available in the village; Castro Verde is about a 10-minute drive away. Asking €275,000 (about €3,056/m²).
+
+https://realhunt.co/deal/pt-casevel-house-275k-6umhls
+
+### Fully renovated townhouse with a private courtyard in Lagos
+
+€299,000 · Lagos, Faro, Portugal · 54 m² · 1 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This renovated 54 m² single-storey home has one bedroom, a fitted kitchen, laundry room and bathroom, plus a 14 m² attic. The work included new plumbing and electrics, air conditioning and new windows; its private courtyard of about 16 m² has covered and open-air sections, and Meia Praia and the marina are nearby. Asking €299,000 (about €5,537/m²).
+
+https://realhunt.co/deal/pt-lagos-townhouse-299k-jg089w
+
+### South-facing house with handcrafted finishes and a private garden in Vila do Bispo
+
+€299,500 · Vila do Bispo, Faro, Portugal · 54 m² · 1 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 54 m², one-bedroom home is arranged over two floors and has a private 27 m² south-facing garden with an outdoor shower. Features include handcrafted terracotta floors, insulated walls and roof, a fitted kitchen and a bathroom; shops and services are within walking distance, while nearby beaches are a short drive away. Asking €299,500 (about €5,546/m²).
+
+https://realhunt.co/deal/pt-vila-do-bispo-house-300k-2ufejn
+
 ### Townhouse with Cellar and Land in Cachopo
 
 €220,000 · Cachopo, Faro, Portugal · 72 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
@@ -453,3 +717,27 @@ https://realhunt.co/deal/pt-alcaria-dos-javazes-house-195k-2162
 This semi-detached home in Cachopo has three bedrooms, one bathroom and a basement. It comes with surrounding land and is described as being in good condition. Asking €220,000 (about €3,056/m²).
 
 https://realhunt.co/deal/pt-cachopo-townhouse-220k-6269
+
+### Modern two-bedroom villa with a deep well in Vila de Punhe
+
+€297,000 · Vila de Punhe, Viana do Castelo, Portugal · 100 m² · 2 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This two-storey villa has 100 m², two bedrooms and two bathrooms, with an open-plan kitchen and living room. Features include a heat pump, pre-installation for air conditioning, thermally and acoustically broken window frames, and a well over 70 metres deep; the plot measures 916 m². Asking €297,000 (about €2,970/m²).
+
+https://realhunt.co/deal/pt-vila-de-punhe-villa-297k-885744
+
+### Architect-designed townhouse with a private garden in Vau
+
+€300,000 · Vau, Leiria District, Portugal · 70 m² · 1 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This furnished 70 m² duplex has an open-plan living room and kitchen, a mezzanine bedroom with walk-in wardrobe, and two bathrooms. It includes a covered terrace and private garden with access to communal gardens and a swimming pool; the home has reversible air conditioning and is equipped for immediate use. Asking €300,000 (about €4,286/m²).
+
+https://realhunt.co/deal/pt-vau-townhouse-300k-hujgbn
+
+### Two-bedroom home with a barbecue area house in Alhadas
+
+€287,000 · Alhadas, Coimbra, Portugal · 83 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+This 83 m² home has two bedrooms, including an en-suite, two bathrooms and an open-plan living room and kitchen. It also offers a garage, backyard, terrace and barbecue area, with Figueira da Foz nearby; the advert states an energy rating of B-. Asking €287,000 (about €3,458/m²).
+
+https://realhunt.co/deal/pt-alhadas-house-287k-mnzmat

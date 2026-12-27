@@ -1,6 +1,6 @@
 # Casas baratas en Bulgaria: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 24 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 24 casas es de 55.000 € (484 € por m², calculado con las 24 casas de superficie conocida); la más barata cuesta 26.000 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 32 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 32 casas es de 65.000 € (602 € por m², calculado con las 32 casas de superficie conocida); la más barata cuesta 26.000 € y la más cara, 305.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bulgaria · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 24 |
-| Precio de salida mediano | 55.000 € |
-| Precio mediano por m² | 484 € (24 casas de superficie conocida) |
-| Superficie mediana | 110 m² |
-| La más barata y la más cara | 26.000 € · 160.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| Casas en RealHunt | 32 |
+| Precio de salida mediano | 65.000 € |
+| Precio mediano por m² | 602 € (32 casas de superficie conocida) |
+| Superficie mediana | 120 m² |
+| La más barata y la más cara | 26.000 € · 305.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 3,2–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, edificios y apartamentos, con derechos similares a los locales; según GPG, los extranjeros no pueden ser propietarios de tierra directamente, por lo que una empresa búlgara es la ruta habitual. |
 | Impuesto anual sobre la vivienda | 0,01-0,45% del valor fiscal del inmueble más una tasa municipal de basuras. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/bulgaria
 
-## Las 24 casas, de mejor a peor nota
+## Las 32 casas, de mejor a peor nota
 
 ### Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna
 
@@ -214,6 +214,14 @@ Una casa de 100 m² con vistas a la montaña en la aldea de Granitovo, a 5 km de
 
 https://realhunt.co/es/deal/bg-granitovo-house-55k-rtev
 
+### Casa con piscina privada y jardín cuidado en Kableshkovo
+
+260.000 € · Kableshkovo, Burgas, Bulgaria · 179 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Construida en 2010, esta vivienda amueblada de 179 m² tiene tres dormitorios, tres baños, salón con chimenea y cocina equipada. Incluye un jardín cuidado de 500 m², piscina privada de 9 × 5 m, dos balcones y una amplia terraza; el mar está a unos 3 km. Piden 260.000 € (unos 1.453 €/m²).
+
+https://realhunt.co/es/deal/bg-kableshkovo-house-260k-n0apo6
+
 ### Casa de ladrillo bien mantenida amueblada con sótano de piedra, pozo y jardín de 1,500 m² en Pisarevo
 
 26.500 € · Pisarevo, Veliko Tarnovo · 90 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -221,6 +229,14 @@ https://realhunt.co/es/deal/bg-granitovo-house-55k-rtev
 Una casa de ladrillo de planta única bien mantenida y estructuralmente sólida de 90 m² en una calle tranquila cerca del centro de Pisarevo (Bulgaria), 4 km de Dolna Oryahovitsa y 22 km de Veliko Tarnovo, vendida con su mobiliario. Dos dormitorios, una sala de estar, una cocina grande con área de comedor, despensa, vestíbulo y un gran sótano de piedra. Un jardín llano cercado de 1,500 m² con pozo y bomba, un gran granero y una puerta lo bastante ancha para coches. Precio solicitado €26,500, aproximadamente €294/m².
 
 https://realhunt.co/es/deal/bg-pisarevo-house-26k-og5w
+
+### Casa renovada con piscina y jardín en Izvor
+
+86.999 € · Izvor, Burgas, Bulgaria · 80 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de 80 m² cuenta con un salón de 40 m² con zona de cocina, dos dormitorios, un baño, cocina de verano y bodega. Ha sido objeto de una reforma importante, con los acabados de paredes y suelos instalados y el baño terminado; también incluye un jardín de 531 m², aparcamiento, piscina y vistas panorámicas. Piden 86.999 € (unos 1.087 €/m²).
+
+https://realhunt.co/es/deal/bg-izvor-house-87k-dazjx2
 
 ### Casa de dos plantas amueblada con jardín de césped de 2.400 m² y garaje a 2 km del Danubio en Kovachitsa
 
@@ -230,6 +246,46 @@ Una casa de dos plantas amueblada con una superficie construida de 120 m² en Ko
 
 https://realhunt.co/es/deal/bg-kovachitsa-house-57k-cc18
 
+### Casa adosada con vistas al mar y al campo de golf en Balchik
+
+190.000 € · Balchik, Dobrich, Bulgaria · 142 m² · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 142 m² está en un complejo de golf en la costa del mar Negro y ofrece vistas al mar, al campo de golf y al lago. Tiene cocina equipada, zona de estar y comedor, aire acondicionado en los dormitorios, calefacción por convectores y dos o tres baños; algunas viviendas del complejo también tienen chimenea. Piden 190.000 € (unos 1.338 €/m²).
+
+https://realhunt.co/es/deal/bg-balchik-townhouse-190k-j9ppmg
+
+### Casa y alojamiento turístico amueblados con nueve dormitorios en Byala
+
+299.000 € · Byala, Varna, Bulgaria · 270 m² · 9 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+La propiedad reúne una vivienda principal de 140 m² en dos plantas y un alojamiento turístico de 130 m² en una sola planta, con 270 m² en total. Entre ambos suman nueve dormitorios y ocho baños, y se venden amueblados y equipados; el jardín ajardinado de 600 m² cuenta con cocina de verano. Los edificios tienen Act 16. Piden 299.000 € (unos 1.107 €/m²).
+
+https://realhunt.co/es/deal/bg-byala-house-299k-2g8yy9
+
+### Propiedad familiar de dos casas con jardín en Trilistnik
+
+300.000 € · Trilistnik, Plovdiv, Bulgaria · 205 m² · 5 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+La propiedad cuenta con dos viviendas independientes y un jardín compartido de 650 m², con cinco dormitorios y cuatro baños en total. La vivienda principal, amueblada, tiene una zona de estar de 60 m² y calefacción mediante chimenea de pellets con circuito de agua; también hay una bodega amplia, un comedor tradicional con cocina y aparcamiento cubierto para dos coches. Piden 300.000 € (unos 1.463 €/m²).
+
+https://realhunt.co/es/deal/bg-trilistnik-house-300k-slug33
+
+### Casa reformada y amueblada con jardín en Tsarevtsi
+
+154.900 € · Tsarevtsi, Varna, Bulgaria · 110 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Reformada recientemente y a la venta totalmente amueblada, esta vivienda de 110 m² tiene salón con cocina equipada, tres dormitorios y dos baños. El jardín llano de 650 m² está ajardinado e incluye varias construcciones auxiliares; la propiedad está a unos 30 minutos de Varna y se describe como apta para vivir todo el año. Piden 154.900 € (unos 1.408 €/m²).
+
+https://realhunt.co/es/deal/bg-tsarevtsi-house-155k-tgxctn
+
+### Casa amueblada de una planta con chimenea en Bliznatsi
+
+277.000 € · Bliznatsi, Varna, Bulgaria · 146 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de una planta y 146 m² tiene tres dormitorios, dos baños y una luminosa zona diáfana de salón y cocina. La parcela cuidada de 790 m² incluye una zona de barbacoa y una construcción auxiliar; dispone de chimenea de leña y está a ocho minutos en coche de la playa de Kamchia. Piden 277.000 € (unos 1.897 €/m²).
+
+https://realhunt.co/es/deal/bg-bliznatsi-house-277k-setziv
+
 ### Casa con vistas panorámicas a las colinas y jardín cerrado en Gradishte
 
 65.000 € · Gradishte, Gabrovo, Bulgaria · 108 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
@@ -237,3 +293,11 @@ https://realhunt.co/es/deal/bg-kovachitsa-house-57k-cc18
 Esta casa de pueblo de dos plantas tiene 108 m² construidos, tres dormitorios y cinco habitaciones. Su jardín de 1.600 m² es llano, soleado y está cerrado por muros de piedra; también cuenta con dependencias y vistas panorámicas a colinas verdes. El anuncio menciona además nuevas instalaciones de fontanería y electricidad, tejado renovado y canalones nuevos. Piden 65.000 € (unos 602 €/m²).
 
 https://realhunt.co/es/deal/bg-gradishte-house-65k-2485
+
+### Casa de una planta con veranda y barbacoa en Belchin
+
+305.000 € · Belchin, Sofia, Bulgaria · 88 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa de una planta y 88 m² dispone de una zona diáfana de salón, comedor y cocina, dos dormitorios y dos baños. La parcela de 346 m² incluye una veranda, zona de barbacoa y dos plazas de aparcamiento exterior; la calefacción es por convectores y el agua caliente, mediante calentadores. Piden 305.000 € (unos 3.466 €/m²).
+
+https://realhunt.co/es/deal/bg-belchin-house-305k-7y5t0d

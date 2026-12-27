@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 243 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 243 homes is €150,000 (€1,296 per m², from the 238 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 27 December 2026, RealHunt lists 343 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 343 homes is €175,000 (€1,587 per m², from the 338 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 243 |
-| Median asking price | €150,000 |
-| Median price per m² | €1,296 (238 homes with a known size) |
-| Median size | 104 m² |
+| Homes on RealHunt | 343 |
+| Median asking price | €175,000 |
+| Median price per m² | €1,587 (338 homes with a known size) |
+| Median size | 102 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
-| Median RealHunt score (70 to 98) | 83 |
+| Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
 | Can foreigners buy? | Yes, no restrictions at present; the government has proposed a 100% tax on (or ban for) non-EU non-resident buyers, not enacted. |
 | Yearly property tax | IBI 0.4-1.1% of cadastral value (municipal), plus imputed income tax on unlet homes. |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 243 homes, best score first
+## The 343 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -208,6 +208,14 @@ https://realhunt.co/deal/es-parres-90k-15042
 
 https://realhunt.co/deal/es-el-valle-93k-84294
 
+### Well-kept townhouse with courtyard and panoramic roof terrace in Luque
+
+€75,000 · Luque, Córdoba, Spain · 246 m² · 3 bedrooms · RealHunt score 89 · added 2026-12-27
+
+This well-maintained 246 m² home has three bedrooms, two bathrooms, a fitted kitchen, a large lounge, and a separate drawing room. It also offers a private internal patio, a solarium, a bedroom terrace, and a roof terrace with countryside views; a ground-floor commercial area has its own entrance. Asking €75,000 (about €305/m²).
+
+https://realhunt.co/deal/es-luque-townhouse-75k-194360
+
 ### 1-bedroom house with terrace in Gualchos
 
 €85,000 · Gualchos, Granada, Spain · 93 m² · 1 bedrooms · RealHunt score 89 · added 2026-10-01
@@ -215,6 +223,14 @@ https://realhunt.co/deal/es-el-valle-93k-84294
 €85,000 for 93 m² and 1 bedroom in Gualchos (Granada), about €914/m². About 4 km from the coast (straight line). With terrace and mountain views. Ready to move in: listed as almost new, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-gualchos-85k-92930
+
+### Well-kept character townhouse with a private patio in Cóbdar
+
+€99,950 · Cóbdar, Almería, Spain · 291 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-27
+
+This well-maintained village home is described as ready to move into and has two bedrooms, two bathrooms, a fitted kitchen and a living room with a fireplace. It offers a private patio, a terrace with views and a large storage room with its own street entrance; Albanchez’s daily amenities are five minutes away. Asking €99,950 (about €343/m²).
+
+https://realhunt.co/deal/es-cobdar-townhouse-100k-vkr4hz
 
 ### Furnished 200-year-old village house with seven bedrooms and a 180 m² patio in Rodriguillo
 
@@ -416,6 +432,14 @@ Detached single-storey house on its own fenced plot, 40 minutes from Madrid: fro
 
 https://realhunt.co/deal/es-estremera-180k-760516
 
+### Seven-bedroom farmhouse with olive groves and mountain views in Arboleas
+
+€199,950 · Arboleas, Almería, Spain · 300 m² · 7 bedrooms · RealHunt score 87 · added 2026-12-27
+
+This spacious semi-detached home offers seven bedrooms, a recently updated kitchen, a modern bathroom and a lounge with an open fireplace. Its 3,032 m² plot has olive and fruit trees, a garage, outbuildings, a front terrace and a roof terrace; Arboleas village is a five-minute drive away. Asking €199,950 (about €666/m²).
+
+https://realhunt.co/deal/es-arboleas-farmhouse-200k-375565
+
 ### 1850 village house ready to move into with five bedrooms and a terrace in El Pinell de Brai
 
 €65,000 · El Pinell de Brai, Tarragona · 138 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -503,6 +527,14 @@ https://realhunt.co/deal/es-tabernas-hunting-estate-country-house-pool-200k
 €60,000 for 96 m² and 2 bedrooms in Cieza (Murcia), about €625/m². With terrace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-cieza-60k-59837
+
+### Renovated three-storey townhouse with terrace and balconies in Alcalà de Xivert
+
+€64,700 · Alcalà de Xivert, Castellón, Spain · 102 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This largely renovated 102 m² townhouse is arranged over three floors, with two bedrooms, a bathroom and a separate kitchen. The living-dining room opens onto a terrace, and two balconies bring in natural light; the advert describes the home as ready to enjoy. Asking €64,700 (about €634/m²).
+
+https://realhunt.co/deal/es-alcala-de-xivert-townhouse-65k-2rj6ee
 
 ### Five-bedroom village house with a courtyard, wine cellar and large outbuildings near the Órbigo river
 
@@ -615,6 +647,14 @@ https://realhunt.co/deal/es-pinoso-townhouse-135k-vp24
 Two-storey townhouse in the white village of El Colmenar, with 158 m2 of living area. It has two bedrooms, two bathrooms, an open-plan kitchen and an open-plan living room with French terrace windows. Outdoors there is a covered terrace, a balcony, an internal patio and countryside views. The property sits on 807 sq ft of land. Double-glazed PVC windows and ceramic floor tiles run throughout. Asking €135,000, about €854/m².
 
 https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
+
+### Attic and mountain-view rooftop terrace house in Abarán
+
+€136,000 · Abarán, Murcia, Spain · 158 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-27
+
+Built in 2000 and described as ready to move into, this 158 m² home has four bedrooms, two bathrooms, a bright living room and a separate kitchen with pantry and laundry area. The upper floor includes an attic and an outdoor terrace with views of the Sierra del Oro; air conditioning also provides heating. Asking €136,000 (about €861/m²).
+
+https://realhunt.co/deal/es-abaran-house-136k-wr0wfy
 
 ### Spacious 6-bedroom house with garage and fireplace in Zurgena, Almería
 
@@ -888,6 +928,14 @@ A furnished ground-floor flat in the La Caleta complex, Parque Holandés: 2 bedr
 
 https://realhunt.co/deal/es-la-caleta-170k-006586
 
+### Move-in-ready villa with a vast garage and garden in Cantoria
+
+€199,000 · Cantoria, Almería, Spain · 223 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+Recently painted and ready to move into, this villa has three bedrooms, two bathrooms and 223 m² of living space. It features a fitted kitchen, fireplace, garden and a large underbuild garage of about 109 m²; Almanzora is nearby and Albox is around a 10-minute drive away. Asking €199,000 (about €892/m²).
+
+https://realhunt.co/deal/es-cantoria-villa-199k-s60p1k
+
 ### Sea-view flat by the marina with a corner terrace and heated pool
 
 €250,000 · Golf del Sur, Tenerife · 91 m² · 1 bedrooms · RealHunt score 84 · added 2026-10-11
@@ -903,6 +951,14 @@ https://realhunt.co/deal/es-golf-del-sur-250k-061726
 This renovated cortijo has a two-storey main house and two guest annexes, with four bedrooms and four bathrooms in total. The property includes a solar-heated pool, courtyard, two garages and a rural tourist licence. Asking €275,000 (about €799/m²).
 
 https://realhunt.co/deal/es-iznajar-farmhouse-275k-278858
+
+### Large villa with guesthouse, pools and gardens in Ricote
+
+€299,500 · Ricote, Murcia, Spain · 330 m² · 8 bedrooms · RealHunt score 84 · added 2026-12-27
+
+The 330 m² property includes a four-bedroom main home and a separate three-bedroom guesthouse, with three bathrooms in total. Its landscaped grounds include a 2,500 m² attached plot, a large pool with jacuzzi, a second small pool, outdoor kitchen, garage and roof terrace with views over the Ricote countryside. Asking €299,500 (about €908/m²).
+
+https://realhunt.co/deal/es-ricote-villa-300k-584264
 
 ### Fully restored town house with a plunge pool and castle views in the old town of Sax
 
@@ -960,6 +1016,14 @@ A traditional village house of about 120 m² in Arenas, in the Axarquía hills o
 
 https://realhunt.co/deal/es-arenas-townhouse-116k-0k3w
 
+### Move-in-ready villa with two terraces and garage in Las Herrerías
+
+€119,900 · Las Herrerías, Almería, Spain · 125 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 125 m² ground-floor home has three double bedrooms, two shower bathrooms and a separate toilet. The fitted kitchen opens to the living room, which leads to a rear terrace; there is also a front terrace and a private garage with room for two cars. Villaricos and its beaches are 5 km away. Asking €119,900 (about €959/m²).
+
+https://realhunt.co/deal/es-las-herrerias-villa-120k-453975
+
 ### Fully renovated 3-bedroom house with terrace and views in Algueña, Alicante
 
 €125,000 · Algueña, Alicante · 101 m² · 3 bedrooms · RealHunt score 83 · added 2026-11-28
@@ -975,6 +1039,14 @@ https://realhunt.co/deal/es-alguena-renovated-house-terrace-mountain-views-125k
 This fully renovated house spreads over two floors and has access from two streets. The ground floor offers a living-dining room, a separate kitchen with pantry, an en-suite bedroom and a full bathroom, plus a second independent residence with two bedrooms and a full bathroom. Outdoor features include a patio, a large upper-level terrace, a storage room and a 171 m² plot. The home has air conditioning and a living area of 198 m². Asking €139,900, about €707/m².
 
 https://realhunt.co/deal/es-alcaudete-de-la-jara-renovated-corner-house-terrace-patio-140k
+
+### Part-cave house with mountain views and a garden in Pinoso
+
+€159,950 · Pinoso, Spain · 129 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 129 m² home has four bedrooms, a bathroom, an equipped kitchen and a living room with a fireplace and traditional bread oven. The 792 m² plot includes a garden, parking and a garage; the home has mains water and electricity, and Alicante and Murcia airports and beaches are within an hour. Asking €159,950 (about €1,240/m²).
+
+https://realhunt.co/deal/es-pinoso-house-160k-jj7vf7
 
 ### Three-bedroom townhouse with two terraces in La Marina, Costa Blanca
 
@@ -1032,6 +1104,14 @@ A bright penthouse in Costa del Silencio, a few steps from Montaña Amarilla, fu
 
 https://realhunt.co/deal/es-costa-del-silencio-239k-481637
 
+### Rural farmhouse with a private pool and mountain views in Alhama de Murcia
+
+€239,000 · Alhama de Murcia, Murcia, Spain · 210 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 210 m² home has three bedrooms, two bathrooms, a separate kitchen and living and dining rooms with pellet burners. The 5,055 m² plot includes fruit trees, porches, terraces and a pool, while air conditioning, ceiling fans, mains water and electricity are available. Asking €239,000 (about €1,138/m²).
+
+https://realhunt.co/deal/es-alhama-de-murcia-farmhouse-239k-276843
+
 ### 3-bed duplex with a 227 m² private garden and pool, near Corralejo
 
 €245,000 · Majanicho, Corralejo, Fuerteventura · 76 m² · 3 bedrooms · RealHunt score 83 · added 2026-10-11
@@ -1039,6 +1119,22 @@ https://realhunt.co/deal/es-costa-del-silencio-239k-481637
 A 76 m² duplex in the Origomare estate in Majanicho, a quiet spot by the north coast minutes from Corralejo's beaches, shops and restaurants. Three bedrooms (two on the ground floor), two full bathrooms, a fitted kitchen and a bright living-dining room opening onto a wide terrace and a 227 m² private garden. Communal pool with sea views.
 
 https://realhunt.co/deal/es-majanicho-245k-645378
+
+### Beamed ceilings and a private pool farmhouse near Sedella
+
+€250,000 · Sedella, Málaga, Spain · 202 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 202 m² country home has two double bedrooms, two bathrooms and a bright living-dining room with a wood burner. A furnished, equipped kitchen opens off the living space, while terraces surround the house and include a pool area; the roof terrace has views towards the coast, villages and mountains. Asking €250,000 (about €1,238/m²).
+
+https://realhunt.co/deal/es-sedella-farmhouse-250k-57s3g5
+
+### Country house with a panoramic pool and sea views in Mazarrón
+
+€299,000 · Mazarrón, Murcia, Spain · 230 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 230 m² country home has three double bedrooms, two bathrooms and a 6,000 m² plot with a private pool. It is described as being in excellent condition, with mains water and electricity, parking and a terrace; the beach is about ten minutes away. Asking €299,000 (about €1,300/m²).
+
+https://realhunt.co/deal/es-mazarron-house-299k-645021
 
 ### Mountain country house with big outdoor space
 
@@ -1104,6 +1200,22 @@ A village house of 128 m² on two floors on a 319 m² plot in La Garapacha (Fort
 
 https://realhunt.co/deal/es-fortuna-house-119k-idwr
 
+### Furnished cave house with four bedrooms in Huéscar
+
+€124,950 · Huéscar, Granada, Spain · 160 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This fully furnished four-bedroom cave home has about 160 m² of living space on a 190 m² plot and is ready to move into. It includes an equipped kitchen, a bathroom, a wood-burning stove and outdoor seating space, and is in a town with shops, cafés, healthcare facilities and schools. Asking €124,950 (about €781/m²).
+
+https://realhunt.co/deal/es-huescar-house-125k-y1da6z
+
+### Traditional townhouse with two terraces and historic details in Olvera
+
+€125,000 · Olvera, Cádiz, Spain · 174 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This maintained 174 m² home has five bedrooms, two bathrooms, a fitted kitchen and a ground-floor lounge, with decorative plasterwork and a traditional tiled entrance. Upstairs are two spacious terraces, one partly covered, and the advert says no immediate work is needed and the house can be enjoyed straight away. Asking €125,000 (about €718/m²).
+
+https://realhunt.co/deal/es-olvera-townhouse-125k-424122
+
 ### Renovated house with beams and terrace in Hondón de los Frailes, Costa Blanca, Alicante
 
 €129,950 · Hondón de los Frailes, Costa Blanca, Alicante · 100 m² · 3 bedrooms · RealHunt score 82 · added 2026-11-27
@@ -1127,6 +1239,14 @@ https://realhunt.co/deal/es-golf-del-sur-158k-368775
 A bright, fully exterior first-floor flat of 134 m² a few metres from the Plaza Mayor of Chinchón, one of the prettiest towns near Madrid: living room with big windows, independent kitchen with pantry, a very large main bedroom with dressing area, a separate office and a full bathroom. Cross ventilation. Sold furnished.
 
 https://realhunt.co/deal/es-chinchon-165k-004043
+
+### Well-kept corner townhouse with a rooftop solarium in Dolores de Pacheco
+
+€169,000 · Dolores de Pacheco, Murcia, Spain · 100 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 100 m² corner home has three bedrooms, two bathrooms and a separate fitted kitchen, with one bedroom on the ground floor. It is described as being in perfect condition and ready to move into, and has a front terrace, rear outdoor area with parking space, communal pool and rooftop solarium with open views. Asking €169,000 (about €1,690/m²).
+
+https://realhunt.co/deal/es-dolores-de-pacheco-townhouse-169k-227925
 
 ### Refurbished Sucina Townhouse with Pool and Roof Terrace
 
@@ -1160,6 +1280,30 @@ An 85 m² flat in Cumbre del Sol, Benitachell, between Jávea and Moraira, with 
 
 https://realhunt.co/deal/es-cumbre-del-sol-190k-503985
 
+### Renovated rural home with a private garden house in Jumilla
+
+€197,000 · Jumilla, Murcia, Spain · 160 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+Recently renovated, this rural home has four bedrooms, two bathrooms, a kitchen and two living areas across about 160 m². A 130 m² garage is used as a bodega, and the property also has a private garden and barbecue terrace. Pinoso’s shops, supermarkets and restaurants are about a 10-minute drive away. Asking €197,000 (about €1,231/m²).
+
+https://realhunt.co/deal/es-jumilla-house-197k-hsd6rb
+
+### Bright golf-view townhouse with a private garden in Roda
+
+€219,950 · Roda, Murcia, Spain · 100 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This well-maintained 100 m² semi-detached home has two bedrooms, two bathrooms and large windows. It includes a private garden overlooking the golf course, parking for two cars, an underground storage room and access to a communal pool; Mar Menor beaches are about a 25-minute walk away. Asking €219,950 (about €2,200/m²).
+
+https://realhunt.co/deal/es-roda-townhouse-220k-167375
+
+### Renovated townhouse with sea views and garage in Corumbela
+
+€220,000 · Corumbela, Málaga, Spain · 136 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+Renovated to a high standard, this single-storey home has three double bedrooms, a fully equipped kitchen and a living-dining room opening onto a covered terrace. It also includes a garage with a kitchen, WC and fireplace, plus air conditioning, electric heating and mountain and sea views. Asking €220,000 (about €1,618/m²).
+
+https://realhunt.co/deal/es-corumbela-townhouse-220k-wvkcuv
+
 ### Townhouse with two-level roof terrace and sea and mountain views in Gualchos
 
 €225,000 · Gualchos, Granada, Spain · 194 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
@@ -1176,6 +1320,14 @@ The two-storey villa offers 266 m² of built area, four bedrooms and two living 
 
 https://realhunt.co/deal/es-ontinyent-villa-230k-245304
 
+### Fenced farmhouse with a pool and 32,000 m² of land in Purchena
+
+€239,000 · Purchena, Almería, Spain · 203 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+The 203 m² home has three double bedrooms and a single bedroom, a newly fitted kitchen-diner, a living room and a bright second lounge, with pellet burners in both sitting rooms. The fenced 32,000 m² plot includes olive, almond and fruit trees, a 10-by-4-metre pool, storage sheds and covered seating areas. Asking €239,000 (about €1,177/m²).
+
+https://realhunt.co/deal/es-purchena-farmhouse-239k-94tq59
+
 ### Renovated beachfront bungalow with a corner terrace and fireplace
 
 €249,000 · L'Almadrava, Els Poblets (Dénia) · 80 m² · 2 bedrooms · RealHunt score 82 · added 2026-10-11
@@ -1183,6 +1335,22 @@ https://realhunt.co/deal/es-ontinyent-villa-230k-245304
 A just-renovated corner bungalow on the front line of L'Almadrava beach in Els Poblets, next to Dénia: 80 m² over two floors, a big corner terrace partly covered with an awning, a fireplace, an open kitchen to the living-dining room, two double bedrooms (one with a balcony), two shower rooms and air conditioning upstairs and down. Communal pool and gardens, outdoor parking, sold furnished.
 
 https://realhunt.co/deal/es-denia-249k-235125
+
+### Character townhouse with a separate-entry basement in Rojales
+
+€250,000 · Rojales, Alicante, Spain · 190 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 190 m² home has two bedrooms, three bathrooms and a separate-entry basement arranged as an additional living area with a kitchen and bathroom. It is described as being in excellent condition and includes a fireplace, garden, patio, terraces and solarium, plus access to a communal pool. Asking €250,000 (about €1,316/m²).
+
+https://realhunt.co/deal/es-rojales-townhouse-250k-adwqfb
+
+### Well-kept farmhouse with pool and valley views in Vélez-Blanco
+
+€259,950 · Vélez-Blanco, Almería, Spain · 204 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This well-kept two-storey home has four bedrooms, two bathrooms, a fitted kitchen and oil-fired central heating. It sits on a fenced 6,814 m² plot with a pool, landscaped gardens, a garage, workshop and roof terrace, with the amenities of Vélez-Rubio less than a 10-minute drive away. Asking €259,950 (about €1,274/m²).
+
+https://realhunt.co/deal/es-velez-blanco-farmhouse-260k-897205
 
 ### Four-bedroom house with garden and covered patio in Chiclana de la Frontera
 
@@ -1320,6 +1488,22 @@ A cosy flat in San Fernando, one of the nicest parts of Puerto de la Cruz, next 
 
 https://realhunt.co/deal/es-puerto-de-la-cruz-173k-078511
 
+### Well-kept townhouse with communal pool in Ciudad Quesada
+
+€175,000 · Ciudad Quesada, Alicante, Spain · 80 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+Built in 2004, this 80 m² home has two double bedrooms, a family bathroom, a downstairs WC and a fitted kitchen with included appliances. It is furnished and in good condition, with front and rear terraces, a private balcony and access to communal gardens and a pool; the nearest beach is about a 15-minute drive away. Asking €175,000 (about €2,188/m²).
+
+https://realhunt.co/deal/es-ciudad-quesada-townhouse-175k-060689
+
+### Ground-floor villa with a fireplace near village services in Hondón de los Frailes
+
+€179,500 · Hondón de los Frailes, Alicante, Spain · 145 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 145 m² ground-floor villa has three bedrooms, two bathrooms, a fitted kitchen and a large living room with a fireplace. The fenced 312 m² plot includes a porch, barbecue area and laundry room, with oil-fired radiator heating; the village centre is less than 200 metres away. Asking €179,500 (about €1,238/m²).
+
+https://realhunt.co/deal/es-hondon-de-los-frailes-villa-180k-wcca22
+
 ### Designer-renovated flat with a big shaded terrace in Costa del Silencio
 
 €189,900 · Costa del Silencio, Tenerife · 56 m² · 1 bedrooms · RealHunt score 81 · added 2026-10-11
@@ -1368,6 +1552,22 @@ This move-in-ready villa has four bedrooms, three bathrooms and a private 8 x 4 
 
 https://realhunt.co/deal/es-torre-pacheco-villa-269k-485245
 
+### Rustic farmhouse with pool, glazed porch and 1,250 m² plot in Las Bayas
+
+€320,000 · Las Bayas, Alicante, Spain · 166 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This well-maintained rustic property has a 1,250 m² plot and a 166 m² home, with four bedrooms, three bathrooms and air conditioning throughout. The living-dining room has a fireplace and high ceilings, while a 30 m² glazed porch with outdoor kitchen, private pool, roof terrace and garage extend the outdoor living space. Asking €320,000 (about €1,928/m²).
+
+https://realhunt.co/deal/es-las-bayas-farmhouse-320k-680505
+
+### Central townhouse with a private rear patio in Fuente de Piedra
+
+€110,000 · Fuente de Piedra, Málaga, Spain · 104 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This two-storey 104 m² home has three bedrooms, two bathrooms, a living-dining room and a functional kitchen. A private rear patio provides outdoor space, and the property is on a quiet no-through road in the centre, within walking distance of local amenities. Asking €110,000 (about €1,058/m²).
+
+https://realhunt.co/deal/es-fuente-de-piedra-townhouse-110k-225115
+
 ### Townhouse with Pool and Garden in Torrevieja
 
 €150,000 · Torrevieja, Alicante, Spain · 85 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -1375,6 +1575,14 @@ https://realhunt.co/deal/es-torre-pacheco-villa-269k-485245
 This two-bedroom home has a living room, open-plan kitchen, terrace and private garden with a parking space. The residential development has a communal pool, and the basement offers flexible additional space. Asking €150,000 (about €1,765/m²).
 
 https://realhunt.co/deal/es-torrevieja-townhouse-150k-249850
+
+### Four-bedroom townhouse with roof terrace in Los Lobos
+
+€165,000 · Los Lobos, Almería, Spain · 123 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 123 m² home has four bedrooms, two bathrooms and a fitted kitchen, with living space arranged over two floors. Front, rear and roof terraces provide several outdoor areas, while a private garage offers space for two cars and storage; beaches are less than a 10-minute drive away. Asking €165,000 (about €1,341/m²).
+
+https://realhunt.co/deal/es-los-lobos-townhouse-165k-242797
 
 ### Furnished country villa with pool and fireplace in Caudete
 
@@ -1391,6 +1599,14 @@ https://realhunt.co/deal/es-caudete-villa-165k-895798
 A spotless duplex in a 2009 building in Robledondo, a mountain village of the Sierra Oeste de Madrid surrounded by nature: a bright living-dining room with large windows downstairs, and two bedrooms and two full bathrooms (one en suite) upstairs, with open views of the countryside. 96 m².
 
 https://realhunt.co/deal/es-robledondo-169k-614624
+
+### Furnished bungalow with a private garden and communal pool in Villamartín
+
+€169,990 · Villamartín - Las Filipinas, Alicante, Spain · 82 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This furnished 82 m² bungalow has two bedrooms, two bathrooms and a separate kitchen, with appliances included. Outdoor space comprises a 22 m² private garden and a 10 m² internal patio, and residents can use the communal swimming pool; supermarkets, restaurants, shopping centres and beaches are nearby. Asking €169,990 (about €2,073/m²).
+
+https://realhunt.co/deal/es-villamartin-las-filipinas-bungalow-170k-227601
 
 ### Two-bedroom corner duplex with mountain-view terrace in Alcalá de la Selva
 
@@ -1440,6 +1656,30 @@ A bright upper-floor flat in one of Corralejo's most wanted areas, in a quiet, w
 
 https://realhunt.co/deal/es-corralejo-200k-385108
 
+### Well-maintained townhouse with garage and terrace in Pinoso
+
+€199,999 · Pinoso, Spain · 126 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Built in 2005, this well-maintained home offers three bedrooms, two bathrooms and about 126 m² of built area. It has a garage, a covered front patio and a private terrace with views towards the Sierra del Carche; the town centre and everyday amenities are within walking distance. Asking €199,999 (about €1,587/m²).
+
+https://realhunt.co/deal/es-pinoso-townhouse-200k-b1tp1i
+
+### Furnished house with a private garage and communal pool in Guardamar del Segura
+
+€205,000 · Guardamar del Segura, Alicante, Spain · 110 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This furnished home has 110 m² across several floors, with two bedrooms, two bathrooms, an equipped separate kitchen and a living room opening onto a terrace. It also includes an east-facing garden terrace, a solarium, air conditioning and a private basement garage, while the urbanisation has a communal pool. Asking €205,000 (about €1,864/m²).
+
+https://realhunt.co/deal/es-guardamar-del-segura-house-205k-hidb9u
+
+### Renovated villa with sea views and roof terraces in Arenas
+
+€215,000 · Arenas, Málaga, Spain · 90 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This renovated 90 m² home has three bedrooms, two wet rooms and an open-plan kitchen, living and dining area. It includes two roof terraces, a garden with fruit trees, a plunge pool and a wood-burning stove; the south-facing terrace looks towards the Mediterranean. Asking €215,000 (about €2,389/m²).
+
+https://realhunt.co/deal/es-arenas-villa-215k-gr8965
+
 ### Renovated Country Home with Pool and 7,479 m² Plot
 
 €215,000 · Muro d’Alcoi, Alicante, Spain · 182 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -1448,6 +1688,22 @@ Renovated in 2022, this five-bedroom home has 182 m² of living space and a priv
 
 https://realhunt.co/deal/es-muro-dalcoi-farmhouse-215k-573911
 
+### Renovated three-bedroom villa with views in Rojales
+
+€249,000 · Rojales, Alicante, Spain · 164 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This completely renovated home has three bedrooms, one bathroom and 164 m² of living space. It includes an open-plan equipped kitchen and is described as being in a quiet area with beautiful views. Asking €249,000 (about €1,518/m²).
+
+https://realhunt.co/deal/es-rojales-villa-249k-oswegn
+
+### Wooden cabin with sea and mountain views and a covered pool in Jete
+
+€250,000 · Jete, Granada, Spain · 140 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This wooden home has two bedrooms, two bathrooms and an open-plan living-dining area with a kitchen and wood-burning stove. Terraces overlook the sea and mountains, while the fenced 3,000 m² plot has fruit trees and a large covered pool; Almuñécar and its beaches are about a 20-minute drive away. Asking €250,000 (about €1,786/m²).
+
+https://realhunt.co/deal/es-jete-cabin-250k-qw4sc3
+
 ### Farmhouse with Pool and Mountain Views in Cantoria
 
 €255,000 · Cantoria, Almería, Spain · 222 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -1455,6 +1711,22 @@ https://realhunt.co/deal/es-muro-dalcoi-farmhouse-215k-573911
 This reformed two-storey farmhouse has approximately 222 m² of living space, five bedrooms and a private pool. Terraces, mountain views, a pellet burner and parking are among its features. Asking €255,000 (about €1,149/m²).
 
 https://realhunt.co/deal/es-cantoria-farmhouse-255k-067248
+
+### Updated villa with private garage near Villamartin Plaza in Orihuela
+
+€299,950 · Orihuela, Alicante, Spain · 164 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 164 m² villa has three bedrooms, two bathrooms, an updated kitchen and improved bathrooms with walk-in showers. The home includes a fireplace, garden, balconies and a large private garage, and is about a 10-minute walk from Villamartin Plaza and the golf course. Asking €299,950 (about €1,829/m²).
+
+https://realhunt.co/deal/es-orihuela-villa-300k-2z7yzu
+
+### South-facing bungalow with a private terrace in Torrevieja
+
+€99,900 · Torrevieja, Alicante, Spain · 60 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This upper-floor home offers two bedrooms, a bathroom and a bright living room with an open-plan kitchen. It has air conditioning, a balcony and a private terrace with a storage room, while Torrevieja’s beaches are a short drive away. Asking €99,900 (about €1,665/m²).
+
+https://realhunt.co/deal/es-torrevieja-bungalow-100k-277117
 
 ### Townhouse with Patios, Terraces and Fireplace in El Palomar
 
@@ -1471,6 +1743,22 @@ https://realhunt.co/deal/es-el-palomar-townhouse-150k-274246
 A two-floor home of about 61 m2 in the Los Soles complex on the east coast of Fuerteventura, a few minutes from Caleta de Fuste and its beaches. Downstairs is a bright living room with an open modern kitchen and a guest toilet, upstairs two bedrooms and a full bathroom. The private rear terrace garden opens towards the communal pool, which the advert says was recently renovated and has showers and toilets. Described as in excellent condition and ready to move into. Community fees are not stated in the advert, so ask before making an offer.
 
 https://realhunt.co/deal/es-fuerteventura-costa-antigua-duplex-pool-180k
+
+### Well-kept townhouse with sunny terraces and communal pool in Rojales
+
+€185,000 · Rojales, Alicante, Spain · 80 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This furnished, 80 m² home is presented in very good condition and has two bedrooms, two bathrooms and a fitted kitchen. Its two-level layout includes a living-dining room, a front garden and sun terraces; residents also have access to a communal pool and gardens, with shops and services within walking distance. Asking €185,000 (about €2,312/m²).
+
+https://realhunt.co/deal/es-rojales-townhouse-185k-287563
+
+### Refurbished townhouse with gardens and pool access in Ciudad Quesada
+
+€186,500 · Ciudad Quesada, Alicante, Spain · 80 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This refurbished 80 m² home has two double bedrooms, a modernised kitchen and a family bathroom, with air conditioning. Front and rear gardens, a raised terrace with retractable glass curtains and a bedroom sun terrace provide several outdoor spaces; communal pools and landscaped gardens are directly accessible from the rear garden. Asking €186,500 (about €2,331/m²).
+
+https://realhunt.co/deal/es-ciudad-quesada-townhouse-186k-275726
 
 ### Move-in-ready 3-bedroom townhouse with terrace in Torrevieja, Costa Blanca, Alicante
 
@@ -1496,6 +1784,14 @@ This detached home has 182 m² of built area on a 523 m² plot and dates from 19
 
 https://realhunt.co/deal/es-loranca-de-tajuna-villa-205k-2281
 
+### Olive and carob farmhouse with a garage and fireplace in Álora
+
+€210,000 · Álora, Málaga, Spain · 130 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This semi-detached country home offers 130 m² of living space, three bedrooms and two bathrooms, with a living room, open kitchen and fireplace. A patio leads to the private garage, while the extensive plot has olive and carob trees; the property has mains water and electricity. Asking €210,000 (about €1,615/m²).
+
+https://realhunt.co/deal/es-alora-farmhouse-210k-egk0o2
+
 ### Chestnut-shaded terrace and pool farmhouse in Lanjarón
 
 €210,000 · Lanjarón, Granada, Spain · 165 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
@@ -1503,6 +1799,22 @@ https://realhunt.co/deal/es-loranca-de-tajuna-villa-205k-2281
 This 165 m² farmhouse has three bedrooms and one bathroom, with a 9,000 m² plot divided into two adjoining parcels. A mature chestnut tree shades the outdoor terrace, beside a swimming pool, and the land includes productive fruit trees. The advert describes solar energy, irrigation water and water-storage reservoirs; access is by a rural track and the setting offers mountain scenery. Asking €210,000 (about €1,273/m²).
 
 https://realhunt.co/deal/es-lanjaron-farmhouse-210k-250040
+
+### Renovated pool-view townhouse near La Zenia Beach in Orihuela
+
+€219,900 · Orihuela, Alicante, Spain · 70 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This renovated end townhouse has two double bedrooms, one modern bathroom and a bright open-plan living and dining area with a fully equipped kitchen. It offers a glazed entrance terrace, a private terrace overlooking the communal pool, air conditioning and off-road parking, with La Zenia Beach about 800 metres away. Asking €219,900 (about €3,141/m²).
+
+https://realhunt.co/deal/es-orihuela-townhouse-220k-bnunze
+
+### Townhouse with rooftop solarium and pool views in Pilar de la Horadada
+
+€239,900 · Pilar de la Horadada, Alicante, Spain · 96 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This well-presented 96 m² townhouse has two bedrooms, two bathrooms and air conditioning. Outdoor spaces include a front garden, a rear terrace overlooking the communal pool, a rooftop solarium and a shared terrace accessed from both bedrooms; the beach is about a 15-minute walk away. Asking €239,900 (about €2,499/m²).
+
+https://realhunt.co/deal/es-pilar-de-la-horadada-townhouse-240k-knzwrx
 
 ### Renovated Country Home with Heated Pool in Sax
 
@@ -1520,6 +1832,22 @@ This furnished villa has four bedrooms, a private pool and several terraces, inc
 
 https://realhunt.co/deal/es-oliva-villa-250k-783797
 
+### Ready-to-live-in house with a communal pool near beaches in Torrevieja
+
+€254,900 · Torrevieja, Alicante, Spain · 120 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This three-bedroom, two-bathroom home is described as ready to move into and has a functional layout with a terrace. Residents have access to a communal swimming pool, while sports facilities and everyday services are nearby; local beaches are less than two kilometres away. Asking €254,900 (about €2,124/m²).
+
+https://realhunt.co/deal/es-torrevieja-house-255k-epkgvg
+
+### Restored stone home with a leafy courtyard in Villaluenga del Rosario
+
+€260,000 · Villaluenga del Rosario, Cádiz, Spain · 165 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This restored three-storey traditional home has 165 m², three bedrooms, two bathrooms and a 120 m² paved courtyard with trees and flowers. Stone walls, clay floors, wooden ceilings and a wood-burning fireplace retain regional character, and the furnished property is in the village centre. Asking €260,000 (about €1,576/m²).
+
+https://realhunt.co/deal/es-villaluenga-del-rosario-house-260k-296455
+
 ### Traditional Villa with Roof Terrace and Sea Views in Orihuela Costa
 
 €289,000 · Orihuela Costa, Alicante, Spain · 2 bedrooms · RealHunt score 79 · added 2026-12-27
@@ -1528,6 +1856,30 @@ This modernised two-bedroom villa has an established garden, several terraces an
 
 https://realhunt.co/deal/es-orihuela-costa-villa-289k-295621
 
+### Reformed farmhouse with a guest annex and sea views in Mojácar
+
+€295,000 · Mojácar, Almería, Spain · 156 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This reformed 156 m² farmhouse combines a two-bedroom main home with a separate guest annex offering one or two bedrooms. There are three bathrooms in total, a covered terrace and roof solarium with sea and village views, plus air conditioning and parking outside. Asking €295,000 (about €1,891/m²).
+
+https://realhunt.co/deal/es-mojacar-farmhouse-295k-788368
+
+### Renovated lakeside house with a plunge pool in Iznájar
+
+€295,000 · Iznájar, Córdoba, Spain · 107 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This renovated, furnished two-storey home has 107 m², two bedrooms with en-suite bathrooms, an open-plan living and dining area, and a fitted kitchen. A covered outdoor lounge, sun terrace and private plunge pool overlook Lake Iznájar; air conditioning provides heating and cooling, and public parking is 30 metres away. Asking €295,000 (about €2,757/m²).
+
+https://realhunt.co/deal/es-iznajar-house-295k-533313
+
+### Detached villa with a 500 m² plot and garage in Ciudad Quesada
+
+€320,000 · Ciudad Quesada, Alicante, Spain · 141 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This detached home offers 141 m² over two floors, with three bedrooms, two bathrooms, a living-dining room and a kitchen. The upper-floor bedroom has its own bathroom and terrace; outside are a garden, roof terrace and garage, while the beach at Guardamar is about 10 km away and local shops and services are a few minutes away. Asking €320,000 (about €2,270/m²).
+
+https://realhunt.co/deal/es-ciudad-quesada-villa-320k-549941
+
 ### 1-bedroom country house in Biar
 
 €85,000 · Biar, Alicante, Spain · 63 m² · 1 bedrooms · RealHunt score 78 · added 2026-10-01
@@ -1535,6 +1887,22 @@ https://realhunt.co/deal/es-orihuela-costa-villa-289k-295621
 €85,000 for 63 m² and 1 bedroom in Biar (Alicante), about €1,349/m². Ready to move in: listed in good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-biar-85k-66151
+
+### Cave house with original rock walls and valley views in Zújar
+
+€134,950 · Zújar, Granada, Spain · 85 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 85 m² home, built in 1940, is ready to move into and has three bedrooms, a family bathroom and an equipped kitchen. Natural rock walls and a wood-burning stove add character, while the front terrace looks across the valley; the Negratín reservoir is a short drive away. Asking €134,950 (about €1,588/m²).
+
+https://realhunt.co/deal/es-zujar-house-135k-j2zfrk
+
+### Three-bedroom house with two outdoor spaces and wood burner in Canillas de Albaida
+
+€149,000 · Canillas de Albaida, Málaga, Spain · 90 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This two-level home has three bedrooms, a fitted kitchen and a living-dining room opening onto a terrace with an awning. Two bedrooms lead directly to the patio garden; the living area also has a wood burner, and village shops, restaurants and other facilities are within walking distance. Asking €149,000 (about €1,656/m²).
+
+https://realhunt.co/deal/es-canillas-de-albaida-house-149k-f0wiu3
 
 ### Townhouse with Three Bedrooms and Two Terraces in Sucina
 
@@ -1552,6 +1920,22 @@ This fully renovated, single-storey home in El Chaparral has 71 m², two bedroom
 
 https://realhunt.co/deal/es-torrevieja-bungalow-160k-2292
 
+### Renovated cave-style house with sunny terraces in Galera
+
+€169,500 · Galera, Granada, Spain · 120 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This renovated, furnished home offers 120 m² of living space, three bedrooms and two bathrooms. It has an equipped open-plan kitchen, a separate dining room and two sitting areas, one with a wood-burning stove; several terraces provide outdoor space, and the property is connected to mains water and electricity. Asking €169,500 (about €1,412/m²).
+
+https://realhunt.co/deal/es-galera-house-170k-ybfya4
+
+### Sea-view townhouse with a private rooftop solarium in Villamartín
+
+€169,995 · Villamartín, Alicante, Spain · 67 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 67 m² home has two bedrooms, a family bathroom and a comfortable living area, along with a separate storage room. A sunny front garden includes a private hot tub, while the rooftop solarium offers sea views; bars, restaurants, shops and a school are less than a ten-minute walk away. Asking €169,995 (about €2,537/m²).
+
+https://realhunt.co/deal/es-villamartin-townhouse-170k-234960
+
 ### 4-bedroom village house with patio and mountain views in Almáchar, Málaga
 
 €199,000 · Almáchar, Málaga · 120 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-10
@@ -1560,6 +1944,14 @@ This multi-level village house has four bedrooms, including a room currently use
 
 https://realhunt.co/deal/es-almachar-village-house-patio-mountain-views-199k
 
+### Three bedrooms and a solarium overlooking La Mata in a townhouse in Torrevieja
+
+€199,000 · Torrevieja, Alicante, Spain · 112 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This two-storey home offers 112 m², three bedrooms, two bathrooms and an equipped open-plan kitchen. A front terrace, an additional upstairs terrace and a rooftop solarium provide outdoor space, with views across La Mata Natural Park and the lagoons; shops, schools and restaurants are nearby. Asking €199,000 (about €1,777/m²).
+
+https://realhunt.co/deal/es-torrevieja-townhouse-199k-rhxwx9
+
 ### Three-Bedroom Townhouse with Solarium in Guardamar del Segura
 
 €205,000 · Guardamar del Segura, Alicante, Spain · 90 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -1567,6 +1959,22 @@ https://realhunt.co/deal/es-almachar-village-house-patio-mountain-views-199k
 The single-storey home has three bedrooms, two bathrooms, an equipped kitchen and a living room opening onto a 40 m² south-facing terrace. It also has a private 20 m² solarium, a parking space and access to a communal pool; the beaches are 500 metres away. Asking €205,000 (about €2,278/m²).
 
 https://realhunt.co/deal/es-guardamar-del-segura-townhouse-205k-6048
+
+### West-facing townhouse with two pools nearby in La Regia
+
+€220,000 · La Regia, Alicante, Spain · 64 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 64 m² townhouse is described as being in good condition and has two bedrooms, a full bathroom and a ground-floor guest toilet. Its 35 m² plot includes an outdoor terrace, while residents have access to two communal pools and gardens; shops, restaurants, sandy beaches and La Zenia Boulevard are within easy reach. Asking €220,000 (about €3,438/m²).
+
+https://realhunt.co/deal/es-la-regia-townhouse-220k-230324
+
+### Single-storey villa with private solarium and pool in Lo Crispín
+
+€220,000 · Lo Crispín, Alicante, Spain · 84 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This detached home has three double bedrooms, a fitted kitchen, a separate utility room and air conditioning in the living room and two bedrooms. The tiled garden includes off-road parking, while external stairs lead to a private solarium; bars and restaurants are a five-minute walk away, and beaches are 10 to 15 minutes by car. Asking €220,000 (about €2,619/m²).
+
+https://realhunt.co/deal/es-lo-crispin-villa-220k-144742
 
 ### Villa with Two Apartments, Shared Pool and Sea Views
 
@@ -1584,6 +1992,38 @@ This detached villa has 3 bedrooms, 2 bathrooms and approximately 95 m² of livi
 
 https://realhunt.co/deal/es-orihuela-villa-private-plot-sea-views-225k
 
+### Three-bedroom townhouse facing the pool in Rojales
+
+€229,000 · Rojales, Alicante, Spain · 106 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 106 m² home has a spacious living room, a separate kitchen, three bedrooms and two bathrooms. It has a porch and a balcony overlooking the communal swimming pool and landscaped gardens, and air conditioning is installed. Asking €229,000 (about €2,160/m²).
+
+https://realhunt.co/deal/es-rojales-townhouse-229k-ozqnrg
+
+### Sea-view townhouse with a private solarium in Orihuela
+
+€229,000 · Orihuela, Alicante, Spain · 82 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This furnished home has two bedrooms, a recently renovated bathroom, a guest toilet and an equipped separate kitchen. Front and rear terraces lead to a private solarium with sea views; the complex has two communal pools, and the golf course is 500 metres away. Asking €229,000 (about €2,793/m²).
+
+https://realhunt.co/deal/es-orihuela-townhouse-229k-ydxas0
+
+### Move-in-ready bungalow with two sunny terraces near the beach in San Pedro del Pinatar
+
+€229,000 · San Pedro del Pinatar, Murcia, Spain · 71 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 71 m² bungalow is in excellent condition and is offered furnished with appliances, air conditioning and a security door. It has two bedrooms, two bathrooms, an open-plan kitchen and living area, plus front and rear terraces; the beach is 800 metres away and residents can enjoy the communal pool. Asking €229,000 (about €3,225/m²).
+
+https://realhunt.co/deal/es-san-pedro-del-pinatar-bungalow-229k-sxza7e
+
+### Furnished townhouse with a rooftop terrace and sea views in Hospital de Pinoso
+
+€229,995 · Hospital de Pinoso, Pinoso, Spain · 90 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This furnished 90 m² home has two bedrooms, two bathrooms, a separate kitchen and a utility room. Its outdoor spaces include a covered front terrace, a bedroom balcony and a rooftop solarium with distant sea views; residents also have access to a communal pool, and the home has air conditioning. Asking €229,995 (about €2,556/m²).
+
+https://realhunt.co/deal/es-hospital-de-pinoso-townhouse-230k-o5tj33
+
 ### Walkable beach and garden villa in Playa Flamenca
 
 €249,950 · Playa Flamenca, Alicante, Spain · 83 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -1592,6 +2032,30 @@ This 83 m² detached villa has three bedrooms, two bathrooms and a 135 m² plot.
 
 https://realhunt.co/deal/es-playa-flamenca-villa-250k-167368
 
+### Traditional villa with a private pool in l'Ametlla de Mar
+
+€255,000 · l'Ametlla de Mar, Tarragona, Spain · 142 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 142 m² home has four bedrooms, two bathrooms, a separate kitchen and a living-dining room opening onto the terrace. The 465 m² plot includes a landscaped garden, barbecue and private pool; air conditioning is installed, and sandy coves are 2.5 km away. Asking €255,000 (about €1,796/m²).
+
+https://realhunt.co/deal/es-l-ametlla-de-mar-villa-255k-a93lhb
+
+### Farmhouse with sea and Teide views, private pool and avocado garden in Santa Úrsula
+
+€258,000 · Santa Úrsula, Santa Cruz de Tenerife, Spain · 89 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This approximately 89 m² home has two bedrooms, a bathroom and an open-plan living-dining room with kitchen. Its 1,507 m² plot includes garden, lawn and avocado trees, plus a covered terrace with barbecue, private pool, storage room and garage; the setting offers views of the sea and Mount Teide. Asking €258,000 (about €2,899/m²).
+
+https://realhunt.co/deal/es-santa-ursula-farmhouse-258k-hi0o1k
+
+### Villa with a private pool, covered jacuzzi and garage in Fortuna
+
+€259,000 · Fortuna, Murcia, Spain · 145 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 145 m² villa has three bedrooms, two bathrooms and an equipped kitchen opening onto the living room. A veranda overlooks the private pool and covered jacuzzi, while the 480 m² plot includes a garage with storage space; air conditioning provides heating and cooling. Asking €259,000 (about €1,786/m²).
+
+https://realhunt.co/deal/es-fortuna-villa-259k-pcu7ar
+
 ### Villa with Pool, Garage and 3 Bedrooms in Fortuna
 
 €259,000 · Fortuna, Murcia, Spain · 160 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -1599,6 +2063,14 @@ https://realhunt.co/deal/es-playa-flamenca-villa-250k-167368
 This 160 m² villa has three bedrooms, two bathrooms and a fitted kitchen opening onto the living room. The 480 m² plot includes a built-in pool, a veranda overlooking the pool and a garage that can also serve as storage. Asking €259,000 (about €1,619/m²).
 
 https://realhunt.co/deal/es-fortuna-villa-259k-256626
+
+### House with two gardens and a sea-view solarium in Orihuela
+
+€269,900 · Orihuela, Alicante, Spain · 107 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 107 m² home has two bedrooms, two bathrooms, an open-plan kitchen, a utility room and a living-dining room. Two gardens provide outdoor space, while an internal staircase leads to a solarium with a study and sea views; residents also have access to a communal pool. Asking €269,900 (about €2,522/m²).
+
+https://realhunt.co/deal/es-orihuela-house-270k-cen5lw
 
 ### Three-Bedroom Villa with Underbuild and Hot Tub in Villamartin
 
@@ -1624,6 +2096,14 @@ Built in 1997 and completely renovated, this 67 m² house has one bedroom, a kit
 
 https://realhunt.co/deal/es-la-pobla-del-duc-house-155k-2302
 
+### Ground-floor house with two terraces by the pool in Guardamar del Segura
+
+€159,900 · Guardamar del Segura, Alicante, Spain · 55 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 55 m² ground-floor home has two bedrooms, one bathroom and an equipped open-plan kitchen. Two tiled terraces include a private entrance-side space and another overlooking the communal pool, with landscaped grounds in the residential complex. Asking €159,900 (about €2,907/m²).
+
+https://realhunt.co/deal/es-guardamar-del-segura-house-160k-9dbxx8
+
 ### Flat renovated less than a year ago in central Aranjuez
 
 €160,000 · Aranjuez, Madrid · 60 m² · 2 bedrooms · RealHunt score 77 · added 2026-10-07
@@ -1639,6 +2119,14 @@ https://realhunt.co/deal/es-aranjuez-160k-937996
 The renovated rural house keeps its rustic character and has two bedrooms, one bathroom, a living room with a fireplace, a dining room and a kitchen across 60 m². It faces south, so it gets plenty of natural light, and has a private garden and sits on more than 13,000 m² of private land. A photovoltaic installation, alarms, video surveillance and a reinforced door are included. The village is about 30 minutes from Granada, and the house is sold with furniture. Asking €165,000, about €2,750/m².
 
 https://realhunt.co/deal/es-prado-negro-renovated-rural-house-private-land-165k
+
+### Light-filled one-bedroom bungalow with pool access in La Oliva
+
+€169,000 · La Oliva, Las Palmas, Spain · 42 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This compact 42 m² home has one bright bedroom and a full bathroom, with a layout designed to make efficient use of the space. It is in a residential community with landscaped gardens, pedestrian paths and swimming pools. The advert describes it as suitable for permanent residence, with beaches near El Cotillo and Corralejo a short drive away. Asking €169,000 (about €4,024/m²).
+
+https://realhunt.co/deal/es-la-oliva-bungalow-169k-u0bjbq
 
 ### New 2025 detached house on a 1,500 m² flat plot near the San Juan reservoir
 
@@ -1680,6 +2168,22 @@ A one-bedroom flat on the tenth and top floor of a seafront building in Mesa del
 
 https://realhunt.co/deal/es-tenerife-mesa-del-mar-penthouse-ocean-teide-view-186k
 
+### Renovated bungalow with two sunny terraces in Orihuela
+
+€199,000 · Orihuela, Alicante, Spain · 55 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This renovated ground-floor home has two bedrooms with built-in wardrobes, a modern bathroom and a new equipped kitchen. It offers a front porch and a spacious rear terrace, plus access to communal gardens; shops, restaurants, golf courses and the beaches of Orihuela Costa are nearby. Asking €199,000 (about €3,618/m²).
+
+https://realhunt.co/deal/es-orihuela-bungalow-199k-kmi29z
+
+### Ground-floor bungalow with a communal pool in Orihuela
+
+€210,000 · Orihuela, Alicante, Spain · 59 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 59 m² ground-floor home is in good condition and has two bedrooms, a full bathroom, and an integrated kitchen beside the living-dining room. A terrace, included parking space, double-glazed windows and access to a communal pool add practical features, with beaches and shops a short distance away. Asking €210,000 (about €3,559/m²).
+
+https://realhunt.co/deal/es-orihuela-bungalow-210k-nnutmk
+
 ### Two-Bedroom Townhouse with Corner Garden in Torrevieja
 
 €210,000 · Torrevieja, Alicante, Spain · 70 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -1704,6 +2208,30 @@ This 79 m² quad house has two double bedrooms, two bathrooms and a 123 m² plot
 
 https://realhunt.co/deal/es-cabo-roig-villa-220k-167011
 
+### Bungalow with a 34 m² terrace, private patio and pool access in Daya Nueva
+
+€229,900 · Daya Nueva, Alicante, Spain · 111 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This southeast-facing home has three bedrooms, a living-dining area with kitchen and a 34 m² first-floor terrace. A large private patio, parking for two cars and access to a communal pool add outdoor space; the fitted-out 53 m² basement includes a sitting area, sleeping area and gym. Asking €229,900 (about €2,071/m²).
+
+https://realhunt.co/deal/es-daya-nueva-bungalow-230k-3cluw4
+
+### Terraced townhouse with solar power near the beach in Dénia
+
+€235,000 · Dénia, Alicante, Spain · 85 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 85 m² home has two bedrooms, a bathroom, an equipped kitchen and several sunny terraces. It is about 300 metres from Les Molins beach and has electric heating and a 5.5 kW solar panel system; the residential complex also provides a communal pool, landscaped gardens and mountain views. Asking €235,000 (about €2,765/m²).
+
+https://realhunt.co/deal/es-denia-townhouse-235k-hfdlna
+
+### Private solarium and communal pool in a bungalow in Pilar de la Horadada
+
+€240,000 · Pilar de la Horadada, Alicante, Spain · 64 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 2019, this move-in-ready 64 m² home has two bedrooms, two bathrooms and an open-plan kitchen. The upper-floor layout includes a terrace and a private solarium overlooking the communal pool; air conditioning, double glazing and a private parking space are also included, with beaches about three kilometres away. Asking €240,000 (about €3,750/m²).
+
+https://realhunt.co/deal/es-pilar-de-la-horadada-bungalow-240k-i9dxiq
+
 ### Private pool and sea nearby villa in El Carmolí
 
 €249,900 · El Carmolí, Murcia, Spain · 90 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -1720,6 +2248,14 @@ This detached villa has three bedrooms, two bathrooms and a covered parking bay.
 
 https://realhunt.co/deal/es-fortuna-villa-250k-010238
 
+### Corner townhouse with a private garden and solarium in Torrevieja
+
+€255,000 · Torrevieja, Alicante, Spain · 90 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 90 m² corner home is arranged over two floors, with three bedrooms and two renovated bathrooms. The separate kitchen is renovated and equipped; outside, it has a tiled garden with vehicle access, a private terrace and solarium with open views, plus access to a communal pool. Asking €255,000 (about €2,833/m²).
+
+https://realhunt.co/deal/es-torrevieja-townhouse-255k-0w9uu2
+
 ### Villa with Garden, Private Parking and 3 Bedrooms in Los Montesinos
 
 €255,000 · Los Montesinos, Alicante, Spain · 97 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -1727,6 +2263,22 @@ https://realhunt.co/deal/es-fortuna-villa-250k-010238
 This furnished 97 m² villa has three bedrooms, two bathrooms and an open-plan kitchen and living area. Its 176 m² plot has a private garden, parking and terraces, with the Mediterranean beaches about 15 minutes away. Asking €255,000 (about €2,629/m²).
 
 https://realhunt.co/deal/es-los-montesinos-villa-255k-185336
+
+### Traditional farmhouse with a private pool and mountain views in Sax
+
+€259,000 · Sax, Alicante, Spain · 110 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 110 m² country home has four bedrooms, two bathrooms, a fitted kitchen and a lounge-dining room with a fireplace. It has gas central heating, double glazing and a 4,640 m² plot with an almond grove, private pool, sun terrace, gazebo and double carport. Asking €259,000 (about €2,355/m²).
+
+https://realhunt.co/deal/es-sax-farmhouse-259k-038936
+
+### Country farmhouse with a private pool and sea views in Torrox
+
+€259,000 · Torrox, Málaga, Spain · 90 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This single-level 90 m² country home has two bedrooms, two bathrooms and an open-plan kitchen. Its fenced 4,200 m² plot includes mango and avocado trees, a terrace, barbecue area and private pool, with views of the sea and mountains; the advert says Torrox village is about 15 minutes away by car. Asking €259,000 (about €2,878/m²).
+
+https://realhunt.co/deal/es-torrox-farmhouse-259k-023194
 
 ### 1-bedroom country house with fireplace in O Saviñao
 
@@ -1744,6 +2296,14 @@ The townhouse has 60 m2 of living space with two double bedrooms and one family 
 
 https://realhunt.co/deal/es-tolox-rooftop-solarium-jacuzzi-courtyard-149k
 
+### Traditional townhouse with village views and rooftop terrace in Cómpeta
+
+€165,000 · Cómpeta, Málaga, Spain · 73 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 73 m² townhouse has four bedrooms, one bathroom, a kitchen at street level, and a living room on the floor above. Two further double bedrooms and a small multipurpose room sit on the next level, which opens onto a terrace with views over the village. Asking €165,000 (about €2,260/m²).
+
+https://realhunt.co/deal/es-competa-townhouse-165k-076293
+
 ### Two-bedroom Camposol townhouse with pool and rooftop solarium
 
 €165,000 · Camposol, Mazarrón, Murcia, Spain · 60 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
@@ -1759,6 +2319,14 @@ https://realhunt.co/deal/es-camposol-townhouse-165k-911049
 This renovated bungalow has an open-plan living area, a fitted kitchen and outdoor spaces including a private patio, terrace and garden. Its rooftop solarium has a pergola, built-in storage and barbecue area, and shops, bars and restaurants are within walking distance. Asking €169,000 (about €2,600/m²).
 
 https://realhunt.co/deal/es-orihuela-costa-house-169k-175389
+
+### Move-in-ready townhouse with a tiled rooftop terrace in Canillas de Albaida
+
+€179,000 · Canillas de Albaida, Málaga, Spain · 60 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This move-in-ready 60 m² home is arranged over two floors, with an open-plan living and dining area, fitted kitchen and two double bedrooms. Its rooftop terrace has decorative tiles, a Jacuzzi and space for outdoor dining, with views over the village rooftops and surrounding mountains; mains water and electricity are connected. Asking €179,000 (about €2,983/m²).
+
+https://realhunt.co/deal/es-canillas-de-albaida-townhouse-179k-y8fph9
 
 ### Detached Four-Bedroom House with Two Bathrooms in Villaverde de Guadalimar
 
@@ -1776,6 +2344,14 @@ A single-storey house in the centre of Benijófar, a small town in the Vega Baja
 
 https://realhunt.co/deal/es-benijofar-renovated-village-house-private-pool-195k
 
+### Ground-floor bungalow with private garden and pool near Habaneras in Torrevieja
+
+€199,990 · Torrevieja, Alicante, Spain · 78 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 78 m² ground-floor home has three bedrooms, a bathroom, a separate kitchen and a bright living-dining room. Its outdoor space includes a private garden, glazed porch and terrace with barbecue and pergola; residents also have access to a communal pool, with Habaneras and Carrefour shopping centre nearby. Asking €199,990 (about €2,564/m²).
+
+https://realhunt.co/deal/es-torrevieja-bungalow-200k-iob8ol
+
 ### Townhouse with communal pools and private terrace in Cabo Roig, Costa Blanca, Alicante
 
 €209,995 · Cabo Roig, Costa Blanca, Alicante · 75 m² · 2 bedrooms · RealHunt score 76 · added 2026-11-27
@@ -1783,6 +2359,14 @@ https://realhunt.co/deal/es-benijofar-renovated-village-house-private-pool-195k
 This west-facing townhouse has two double bedrooms, a family bathroom with underfloor heating and a ground-floor guest toilet. The living room has a separate dining area, and the spacious kitchen includes a utility area. A glazed front terrace and a private outdoor terrace provide space for dining or relaxing. Residents have access to four communal swimming pools and well-maintained gardens within a private development on the outskirts of Cabo Roig. The living area is 75 m2 on a plot of 1,076 sq ft. Asking €209,995, about €2,800/m².
 
 https://realhunt.co/deal/es-cabo-roig-townhouse-communal-pools-private-terrace-209k
+
+### Country farmhouse with a pool and extensive grounds in Ontinyent
+
+€210,000 · Ontinyent, Valencia, Spain · 81 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This single-storey country home has 81 m² of living space, three bedrooms, a complete kitchen and a living room with a fireplace. A 27 m² porch, storage outbuildings, a PVC pool and a 2,000 m² plot provide plenty of outdoor space, a few minutes from Ontinyent. Asking €210,000 (about €2,593/m²).
+
+https://realhunt.co/deal/es-ontinyent-farmhouse-210k-oeaqo3
 
 ### South-facing corner home with a large terrace in Torrevieja
 
@@ -1800,6 +2384,14 @@ This detached villa has a 225 m² plot, two bathrooms and a rooftop solarium wit
 
 https://realhunt.co/deal/es-torrevieja-villa-218k-345012
 
+### Four-bedroom townhouse with a rooftop solarium in Rojales
+
+€234,995 · Rojales, Alicante, Spain · 104 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 104 m² townhouse has four bedrooms, two bathrooms, a living room opening onto the kitchen and a 120 m² plot with an outdoor patio. It also offers a rooftop solarium, a large basement, air conditioning and access to communal facilities that include two swimming pools and a gym. Asking €234,995 (about €2,260/m²).
+
+https://realhunt.co/deal/es-rojales-townhouse-235k-anlt8m
+
 ### Townhouse with private garden and rooftop solarium
 
 €239,900 · San Miguel de Salinas, Alicante, Spain · 124 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
@@ -1816,6 +2408,30 @@ This 81 m² country home has two bedrooms, a covered terrace, a private courtyar
 
 https://realhunt.co/deal/es-velez-malaga-farmhouse-259k-274193
 
+### Townhouse with rooftop sea views and plunge pool in Villamartín
+
+€259,995 · Villamartín, Alicante, Spain · 83 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This semi-detached home has three double bedrooms, two bathrooms, an open-plan fitted kitchen and gas central heating. Outdoor spaces include a private plunge pool, several terraces, off-road parking and a rooftop solarium with sea views; residents also have access to a communal pool, with shops and golf courses nearby. Asking €259,995 (about €3,132/m²).
+
+https://realhunt.co/deal/es-villamartin-townhouse-260k-279423
+
+### Renovated townhouse with a private solarium in Orihuela
+
+€260,000 · Orihuela, Alicante, Spain · 80 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This renovated home has 80 m² of living space, two bedrooms, a full bathroom and a separate shower room, plus a modernised kitchen and air conditioning. It sits on a 135 m² plot with a private terrace, solarium with open views and storage room; the residential complex also has a communal pool. Asking €260,000 (about €3,250/m²).
+
+https://realhunt.co/deal/es-orihuela-townhouse-260k-o9z6fv
+
+### Furnished villa with a private garden, garage and pool in Rojales
+
+€261,000 · Rojales, Alicante, Spain · 65 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This furnished, move-in-ready home has 65 m², two bedrooms, two bathrooms and a separate equipped kitchen. A pellet stove and two air-conditioning units provide comfort, while the 200 m² plot includes a private garden, terrace and solarium; there is also an enclosed private garage and access to a communal pool. Asking €261,000 (about €4,015/m²).
+
+https://realhunt.co/deal/es-rojales-villa-261k-zth8yt
+
 ### Three-Bedroom Villa with Heated Pool in La Torre Golf Resort
 
 €279,950 · La Torre Golf Resort, Murcia, Spain · 3 bedrooms · RealHunt score 76 · added 2026-12-27
@@ -1823,6 +2439,14 @@ https://realhunt.co/deal/es-velez-malaga-farmhouse-259k-274193
 This Villa Sabina has three bedrooms, two bathrooms and a heated private pool surrounded by a tiled terrace. The advert also notes air conditioning in every room, a wood-burning stove and an enclosed section of the rear terrace. Asking €279,950.
 
 https://realhunt.co/deal/es-la-torre-golf-resort-villa-280k-598811
+
+### Modern house with private pool and rooftop solarium in Formentera de Segura
+
+€284,990 · Formentera de Segura, Alicante, Spain · 84 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This furnished semi-detached home has 84 m² of living space, two bedrooms and two bathrooms on a 170 m² plot. It includes a private pool, garage, laundry area, storage room and a 22 m² solarium; the sea is 8.5 km away. Asking €284,990 (about €3,393/m²).
+
+https://realhunt.co/deal/es-formentera-de-segura-house-285k-21194
 
 ### Villa with Private Pool and 976 m² Plot in Chiclana de la Frontera
 
@@ -1832,6 +2456,22 @@ The villa has four bedrooms, two bathrooms, a private pool and enclosed gardens 
 
 https://realhunt.co/deal/es-chiclana-de-la-frontera-villa-285k-258548
 
+### Four-bedroom townhouse with two living areas and a sunny terrace in Torrox
+
+€289,000 · Torrox, Málaga, Spain · 150 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This four-bedroom home has two bathrooms, two living rooms and two kitchens, with two independent entrances connected internally. Its large sunny terrace has countryside and mountain views, while a separate patio provides another outdoor area; the house is described as being in immaculate decorative condition. Asking €289,000 (about €1,927/m²).
+
+https://realhunt.co/deal/es-torrox-townhouse-289k-8v0kvf
+
+### Townhouse with a private pool, garden and golf course access in Campo de Golf
+
+€298,000 · Campo de Golf, Murcia, Spain · 78 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 78 m² home has two bedrooms, two bathrooms and a fully equipped kitchen, with air conditioning and built-in wardrobes. A 260 m² plot includes a private garden, 30 m² terrace, solarium and swimming pool; the property also has a garage and private parking, with beaches about 17 km away. Asking €298,000 (about €3,821/m²).
+
+https://realhunt.co/deal/es-campo-de-golf-townhouse-298k-c59ftm
+
 ### Furnished townhouse with private solarium in San Javier
 
 €179,995 · San Javier, Murcia, Spain · 72 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -1840,6 +2480,14 @@ This 72 m² townhouse has two bedrooms, one bathroom, a bright living and dining
 
 https://realhunt.co/deal/es-san-javier-townhouse-180k-2319
 
+### Corner bungalow with a large private solarium in Orihuela
+
+€184,900 · Orihuela, Alicante, Spain · 72 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+The 71.69 m² home has two bedrooms, a bathroom with a walk-in shower, a fitted kitchen and a living-dining room. Its outdoor spaces include a private ground-floor terrace, an enclosed porch and a 44.06 m² solarium; the communal pool is 30 metres away. Asking €184,900 (about €2,568/m²).
+
+https://realhunt.co/deal/es-orihuela-bungalow-185k-jwi202
+
 ### Fruit Terraces and Private Pool Country Home in El Borge
 
 €190,000 · El Borge, Málaga, Spain · 89 m² · 1 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -1847,6 +2495,22 @@ https://realhunt.co/deal/es-san-javier-townhouse-180k-2319
 The 89 m² country home has one bedroom, one bathroom and an open-plan kitchen and living-dining room. Its 3,500 m² plot includes fruit trees, terraces, a barbecue area and a swimming pool, with a porch at the entrance. The house has mains electricity and well water; it is 2.5 km from El Borge and 25 km from Torre del Mar. Asking €190,000 (about €2,135/m²).
 
 https://realhunt.co/deal/es-el-borge-farmhouse-190k-173250
+
+### Detached house with solarium and shared pool in Torrevieja
+
+€194,250 · Torrevieja, Alicante, Spain · 74 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This detached home has 74 m² of built area, with a living-dining room, separate kitchen, three bedrooms and two bathrooms. Outside, it has a paved terrace and access to a solarium; the residential complex also offers a communal swimming pool and green areas, near the Pink Lagoon. Asking €194,250 (about €2,625/m²).
+
+https://realhunt.co/deal/es-torrevieja-house-194k-s16sz1
+
+### Two-bedroom townhouse close to the coast in Orihuela
+
+€225,000 · Orihuela, Alicante, Spain · 70 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This townhouse-style home in La Zenia has two bedrooms, one bathroom and 70 m² of living space. The advert also lists a 105 m² plot, and places the property in the Orihuela area of the Costa Blanca. Asking €225,000 (about €3,214/m²).
+
+https://realhunt.co/deal/es-orihuela-townhouse-225k-oo3muo
 
 ### Rural Home with Guest House and Private Well
 
@@ -1864,6 +2528,14 @@ This 102 m² duplex has two bedrooms, two bathrooms and a covered terrace overlo
 
 https://realhunt.co/deal/es-la-sella-apartment-228k-467677
 
+### South-facing corner townhouse with communal pool in Torrevieja
+
+€229,900 · Torrevieja, Alicante, Spain · 88 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This south-facing corner home offers 88 m² of built space, three double bedrooms and two bathrooms. Its private outdoor plot provides room for dining or relaxing, while residents also have access to a communal swimming pool set among green areas and fruit trees. Shops, schools and bus stops are close by. Asking €229,900 (about €2,612/m²).
+
+https://realhunt.co/deal/es-torrevieja-townhouse-230k-ozmh5c
+
 ### Modernised Camposol villa with private pool and 350 m² plot
 
 €229,995 · Camposol, Mazarrón, Murcia, Spain · 60 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -1871,6 +2543,30 @@ https://realhunt.co/deal/es-la-sella-apartment-228k-467677
 This detached villa has two bedrooms, a renovated bathroom and a private pool surrounded by tiled terraces. It also includes a rooftop solarium, off-road parking and a basement used for storage. Asking €229,995 (about €3,833/m²).
 
 https://realhunt.co/deal/es-camposol-villa-230k-185977
+
+### Three terraces and mountain views at this townhouse in Benimeli
+
+€245,000 · Benimeli, Alicante, Spain · 121 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2005, this two-floor, 121 m² home has three bedrooms, two bathrooms and a spacious kitchen. Three terraces offer open mountain views, while four new hot-and-cold air-conditioning units, fitted wardrobes and private parking add practical comforts. Asking €245,000 (about €2,025/m²).
+
+https://realhunt.co/deal/es-benimeli-townhouse-245k-571379
+
+### Two-bedroom villa with a private pool and generous plot in Guardamar del Segura
+
+€249,950 · Guardamar del Segura, Alicante, Spain · 92 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+The advert lists a 92 m² villa with two bedrooms and two bathrooms on a 200 m² plot. A private swimming pool is also specified. The description provides no further details about the home's layout, condition, heating or distance to local amenities. Asking €249,950 (about €2,717/m²).
+
+https://realhunt.co/deal/es-guardamar-del-segura-villa-250k-p38ulx
+
+### Move-in-ready bungalow with terrace and pool in Torrevieja
+
+€264,000 · Torrevieja, Alicante, Spain · 64 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This furnished, 64 m² home has two bedrooms, a bathroom and an open-plan kitchen and living area on a 97 m² plot. The private terrace includes a barbecue and outdoor kitchen; residents also have a communal pool, and the home includes parking and a storage room. Asking €264,000 (about €4,125/m²).
+
+https://realhunt.co/deal/es-torrevieja-bungalow-264k-o0o9p8
 
 ### Townhouse with Pool Views and Roof Solarium in Los Dolses
 
@@ -1888,6 +2584,14 @@ The villa offers 115 m² of built area on a 650 m² plot, with three double bedr
 
 https://realhunt.co/deal/es-chiclana-de-la-frontera-villa-275k-237191
 
+### Townhouse with communal pool and solarium in Turre
+
+€280,000 · Turre, Almería, Spain · 110 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This townhouse offers three bedrooms, two bathrooms, built-in wardrobes and air conditioning. A terrace, communal garden, shared pool and communal solarium provide outdoor space, while the description notes convenient access to local services in Turre. Asking €280,000 (about €2,545/m²).
+
+https://realhunt.co/deal/es-turre-townhouse-280k-3i3t0l
+
 ### Three-Bedroom Villa with Private Pool and Solarium in Torre Pacheco
 
 €285,000 · Torre Pacheco, Murcia, Spain · 85 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
@@ -1895,6 +2599,30 @@ https://realhunt.co/deal/es-chiclana-de-la-frontera-villa-275k-237191
 This move-in-ready villa has three bedrooms, two bathrooms and a private pool on a 151.71 m² plot. Its outdoor spaces include a garden, covered porch, terrace, solarium and outdoor kitchen. Asking €285,000 (about €3,353/m²).
 
 https://realhunt.co/deal/es-torre-pacheco-villa-285k-677982
+
+### Three-bedroom townhouse with two pools in Rojales
+
+€289,000 · Rojales, Alicante, Spain · 101 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 101 m² townhouse has three bedrooms, two bathrooms and is in good overall condition, ready to move into without major renovations. It has a 92 m² plot, a 25 m² private terrace, parking and access to communal swimming pools and landscaped grounds, with shops and schools nearby. Asking €289,000 (about €2,861/m²).
+
+https://realhunt.co/deal/es-rojales-townhouse-289k-ou3m6n
+
+### Single-storey townhouse with a private garden in Torroella de Montgrí
+
+€295,000 · Torroella de Montgrí, Girona, Spain · 67 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This single-storey home has 67 m² of living space, three bedrooms and two bathrooms, with a living-dining room and kitchen. It has a private garden, terrace and parking space, and residents can use a communal garden and swimming pool; the beach and centre of l’Estartit are about 3 km away. Asking €295,000 (about €4,403/m²).
+
+https://realhunt.co/deal/es-torroella-de-montgri-townhouse-295k-05yybj
+
+### Private barbecue terrace and communal pool townhouse in Calonge
+
+€315,000 · Calonge, Girona, Spain · 65 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 1986 duplex has two double bedrooms, two bathrooms, a fitted kitchen and a living-dining room, with 65 m² of usable interior space. Its private 41 m² terrace has a barbecue, while residents share a garden and swimming pool; Torre Valentina beach is 500 metres away. Asking €315,000 (about €4,846/m²).
+
+https://realhunt.co/deal/es-calonge-townhouse-315k-4rx317
 
 ### Bungalow with Garden and Solarium in Rojales
 
@@ -1928,6 +2656,14 @@ This 75 m² end-of-terrace home has three bedrooms and two bathrooms, arranged o
 
 https://realhunt.co/deal/es-orihuela-townhouse-219k-2320
 
+### Renovated townhouse with two bathrooms and a pool in Orihuela
+
+€229,800 · Orihuela, Alicante, Spain · 63 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This recently renovated 63 m² townhouse has two bedrooms and two bathrooms, and is described as ready to move into. A terrace and swimming pool add outdoor space, while bars, restaurants and supermarkets are nearby and La Zenia Boulevard shopping centre is a four-minute drive away. Asking €229,800 (about €3,648/m²).
+
+https://realhunt.co/deal/es-orihuela-townhouse-230k-p8ycjh
+
 ### Townhouse with private garden and sea-view roof terrace in Mojácar
 
 €250,000 · Mojácar, Almería, Spain · 68 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
@@ -1935,6 +2671,30 @@ https://realhunt.co/deal/es-orihuela-townhouse-219k-2320
 This 68 m² village house, built in 1965, has two bedrooms and one bathroom, with traditional wooden beams, ceramic floors and a fireplace. A private garden and roof terrace with built-in benches and tables offer outdoor space and views towards the Mediterranean Sea and surrounding mountains; the home is in the heart of Mojácar Pueblo. Asking €250,000 (about €3,676/m²).
 
 https://realhunt.co/deal/es-mojacar-townhouse-250k-004849
+
+### Two-bedroom villa with garden and views in La Oliva
+
+€260,000 · La Oliva, Las Palmas, Spain · 63 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 63 m² home has two bedrooms, two bathrooms, an equipped kitchen and a living-dining area. It also offers a private garden, two terraces and access to the established community’s pool, gardens and sports area. Asking €260,000 (about €4,127/m²).
+
+https://realhunt.co/deal/es-la-oliva-villa-260k-g7j22w
+
+### Resale villa with private solarium and pool in San Javier
+
+€295,000 · San Javier, Murcia, Spain · 71 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This resale home has two bedrooms, two bathrooms, a fitted kitchen and air conditioning. The 71 m² property includes a solarium and access to a swimming pool, with everyday amenities nearby and the sea about 2 km away. Asking €295,000 (about €4,155/m²).
+
+https://realhunt.co/deal/es-san-javier-villa-295k-6nulv2
+
+### Recently renovated townhouse with private garage in Nerja
+
+€315,000 · Nerja, Málaga, Spain · 96 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+Recently renovated and furnished, this three-level townhouse has 96 m², two bedrooms, a full bathroom and a guest toilet. The living-dining room opens onto a 10 m² terrace, while the lower level provides an enclosed private garage; double-glazed windows and air conditioning are among its listed features. Asking €315,000 (about €3,281/m²).
+
+https://realhunt.co/deal/es-nerja-townhouse-315k-380895
 
 ### Country house with mountain views and separate log cabin
 
@@ -1968,6 +2728,22 @@ This single-storey villa has 73 m² of built area, two bedrooms and a private 20
 
 https://realhunt.co/deal/es-la-florida-villa-240k-292720
 
+### Three-bedroom villa with pools and landscaped gardens in La Oliva
+
+€245,000 · La Oliva, Las Palmas, Spain · 82 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This 82 m² villa has three bedrooms, two bathrooms and open-plan living areas in a residential setting near Lajares. Residents have access to landscaped communal gardens, swimming pools and walkways, while El Cotillo and Corralejo are nearby for services and social life. Asking €245,000 (about €2,988/m²).
+
+https://realhunt.co/deal/es-la-oliva-villa-245k-bh66u2
+
+### West-facing villa with two terraces and a private garden in San Miguel
+
+€297,000 · San Miguel, Santa Cruz de Tenerife, Spain · 78 m² · 2 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This west-facing villa has two bedrooms and two bathrooms, with 78 m² of living space. Two terraces and a private garden provide outdoor areas, and the property is on a residential complex close to the communal pool. Asking €297,000 (about €3,808/m²).
+
+https://realhunt.co/deal/es-san-miguel-villa-297k-njw9l6
+
 ### Two-Bedroom Bungalow with Terrace and Pool in Beniarbeig
 
 €220,000 · Beniarbeig, Alicante, Spain · 75 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
@@ -1975,6 +2751,30 @@ https://realhunt.co/deal/es-la-florida-villa-240k-292720
 This 75 m² bungalow has two bedrooms, two bathrooms, air conditioning and a laundry area. It also features a terrace or porch and access to a communal pool and garden, in a residential complex within walking distance of Beniarbeig town centre. Asking €220,000 (about €2,933/m²).
 
 https://realhunt.co/deal/es-beniarbeig-bungalow-220k-6034
+
+### Two-bedroom townhouse with two bathrooms in Torrevieja
+
+€228,000 · Torrevieja, Alicante, Spain · 71 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+This townhouse in Los Altos has 71 m² of living space, with two bedrooms and two bathrooms. The advert provides no further details about the home's condition, outdoor space, heating or other facilities. Asking €228,000 (about €3,211/m²).
+
+https://realhunt.co/deal/es-torrevieja-townhouse-228k-rhlxot
+
+### South-facing house with a communal pool near Dénia
+
+€235,000 · Dénia, Alicante, Spain · 60 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+This ground-floor home has two bedrooms, a bathroom and an open-plan kitchen and living room with a fireplace, over approximately 60 m². It is south-facing, has a large entrance patio, solar panels and air conditioning with a heat pump; the communal pool is set in a lawned garden. Asking €235,000 (about €3,917/m²).
+
+https://realhunt.co/deal/es-denia-house-235k-gvdwiu
+
+### South-facing detached villa with a pergola driveway in Orihuela
+
+€240,000 · Orihuela, Alicante, Spain · 52 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+This furnished, single-storey villa has 52 m² of living space, two bedrooms and one bathroom on a 201 m² plot. It has air conditioning, a separate kitchen with dining area, an exterior storage room, a 10 m² terrace and a driveway with a pergola. Asking €240,000 (about €4,615/m²).
+
+https://realhunt.co/deal/es-orihuela-villa-240k-l5cj3g
 
 ### Bright duplex apartment with exposed brick in central Madrid
 

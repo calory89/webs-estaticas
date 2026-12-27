@@ -1,6 +1,6 @@
 # Cheap homes in Germany: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 19 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 19 homes is €55,000 (€1,053 per m², from the 19 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
+On 27 December 2026, RealHunt lists 27 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 27 homes is €60,000 (€1,220 per m², from the 27 homes with a known size); the cheapest costs €40,000 and the most expensive €285,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/germany · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/germany.json · PDF: https://realhunt.co/data/countries/germany.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/germany.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 19 |
-| Median asking price | €55,000 |
-| Median price per m² | €1,053 (19 homes with a known size) |
-| Median size | 56 m² |
-| Cheapest and most expensive | €40,000 · €219,000 |
-| Median RealHunt score (70 to 98) | 80 |
+| Homes on RealHunt | 27 |
+| Median asking price | €60,000 |
+| Median price per m² | €1,220 (27 homes with a known size) |
+| Median size | 57 m² |
+| Cheapest and most expensive | €40,000 · €285,000 |
+| Median RealHunt score (70 to 98) | 78 |
 | Taxes and fees to buy | 5–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no restrictions on foreigners buying property in Germany, though non-EU buyers usually need a bigger down payment to get a loan. |
 | Yearly property tax | Owners pay property tax (Grundsteuer), calculated since 2025 as assessed value x a tax rate x a municipal multiplier (Hebesatz) that each municipality sets. |
@@ -47,7 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/germany
 
-## The 19 homes, best score first
+## The 27 homes, best score first
 
 ### 65 m² attic flat with skylights and a balcony in Chemnitz-Gablenz
 
@@ -129,6 +129,14 @@ https://realhunt.co/deal/de-waidhaus-house-219k-8s2k
 
 https://realhunt.co/deal/de-chemnitz-40k-587336
 
+### Garden, covered terrace and tiled stove in a house in Großengottern
+
+€99,000 · Großengottern, Thüringen, Germany · 96 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+Built in 1938 and lovingly maintained, this 96 m² home has 4.5 rooms, three bedrooms, a shower bathroom and a converted attic. The 364 m² plot includes a landscaped garden, covered terrace, garage and carport; gas heating is supplemented by a tiled stove, and Bad Langensalza is less than a 15-minute drive away. Asking €99,000 (about €1,031/m²).
+
+https://realhunt.co/deal/de-groengottern-house-99k-qgh5bj
+
 ### Renovated studio with a big balcony and lift in Krefeld
 
 €50,000 · Inrath, Krefeld · 30 m² · RealHunt score 78 · added 2026-10-13
@@ -145,6 +153,14 @@ https://realhunt.co/deal/de-krefeld-50k-993543
 
 https://realhunt.co/deal/de-chemnitz-50k-826803
 
+### Well-maintained house with three bedrooms and a garden in Aurich
+
+€199,000 · Aurich, Niedersachsen, Germany · 130 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This regularly renovated house offers around 130 m², with three bedrooms, a living room, dining room, kitchen and full bathroom, plus a guest toilet. Its secluded 851 m² plot has a covered terrace, garden shed and garage, and the advert notes energy-efficiency work in 2011 and 2021. Asking €199,000 (about €1,531/m²).
+
+https://realhunt.co/deal/de-aurich-house-199k-3ltmvn
+
 ### Two-room flat in a red-brick period building in Chemnitz-Altendorf
 
 €55,000 · Altendorf, Chemnitz · 51 m² · 1 bedrooms · RealHunt score 77 · added 2026-10-13
@@ -152,6 +168,14 @@ https://realhunt.co/deal/de-chemnitz-50k-826803
 51.4 m² on the 1st floor of a well-kept period building: a living room and bedroom with laminate floors, a tiled kitchen and a bathroom with a bath, plus a cellar. Quiet street, free now; fixed buyer's commission €2,380. Asking €55,000, about €1,070/m².
 
 https://realhunt.co/deal/de-chemnitz-55k-074122
+
+### Well-kept brick house with a garden and garage in Stolzenau
+
+€185,000 · Stolzenau, Niedersachsen, Germany · 100 m² · RealHunt score 77 · added 2026-12-27
+
+This well-maintained brick house offers around 100 m² across five rooms, with a kitchen, two bathrooms and a balcony. The property includes a garden, garage, carport, garden shed and cellar, and is described as being in neat, lovingly preserved condition. Asking €185,000 (about €1,850/m²).
+
+https://realhunt.co/deal/de-stolzenau-house-185k-4lvg2p
 
 ### Garden-level flat with a south terrace steps from the beach on the Flensburg Fjord
 
@@ -177,6 +201,38 @@ https://realhunt.co/deal/de-chemnitz-60k-885916
 
 https://realhunt.co/deal/de-chemnitz-55k-536019
 
+### Garden and Veste views in a four-level house in Coburg
+
+€259,000 · Coburg, Bayern, Germany · 122 m² · 5 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This semi-detached home has approximately 122 m² of living space across four levels, with eight rooms and five bedrooms. It is described as being in good condition and has two bathrooms, a balcony, cellar, garage and secluded garden, with views of the Veste from the house and garden. Asking €259,000 (about €2,123/m²).
+
+https://realhunt.co/deal/de-coburg-house-259k-7tsruu
+
+### Two terraces and a garden beside a modern house in Emden
+
+€279,000 · Emden, Niedersachsen, Germany · 124 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Built in 2002, this five-room home offers about 124 m² of living space, with three upstairs rooms and an attic bedroom. The fitted kitchen dates from 2023, gas central heating was installed in 2023, and the 349 m² plot includes a garden, two terraces, a carport and two sheds. Asking €279,000 (about €2,250/m²).
+
+https://realhunt.co/deal/de-emden-house-279k-mdct05
+
+### Garden and covered terrace house in Emden
+
+€79,000 · Emden, Niedersachsen, Germany · 40 m² · 1 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 40 m² holiday home has one bedroom, an open-plan kitchen and living area, and a shower room. A spacious wooden terrace, covered seating area and garden extend the living space outdoors; the house has electric heating and sits on a leased plot near the Kleines Meer. Asking €79,000 (about €1,975/m²).
+
+https://realhunt.co/deal/de-emden-house-79k-4jm0mf
+
+### Stone-built character and a generous plot in a house in Kuchelmiß
+
+€249,000 · Kuchelmiß, Mecklenburg-Vorpommern, Germany · 131 m² · RealHunt score 74 · added 2026-12-27
+
+This stone house in Kuchelmiß is listed with four rooms and approximately 131 m² of living space. The property includes a plot of approximately 1,845 m²; the advert does not provide further details about the interior condition, bedrooms, bathrooms or outdoor amenities. Asking €249,000 (about €1,901/m²).
+
+https://realhunt.co/deal/de-kuchelmi-house-249k-dyrj59
+
 ### Designer-renovated furnished studio in Magdeburg, no commission
 
 €60,000 · Sudenburg, Magdeburg · 39 m² · RealHunt score 72 · added 2026-10-13
@@ -200,3 +256,11 @@ https://realhunt.co/deal/de-bremen-60k-206993
 30 m² on the ground floor, a short walk from the city centre: a fitted kitchen a few years old (hob, oven, fridge, washing machine), floors renewed about three years ago, a shower room and fresh paint. No buyer's commission; free from August 2026. Asking €60,000, about €2,000/m².
 
 https://realhunt.co/deal/de-gelsenkirchen-60k-424740
+
+### Furnished end-terrace townhouse in Fehmarn
+
+€285,000 · Fehmarn, Schleswig-Holstein, Germany · 65 m² · 2 bedrooms · RealHunt score 70 · added 2026-12-27
+
+This well-maintained 65 m² end-terrace home was built in 1973 and has two bedrooms, a bright bathroom with a bathtub and a kitchen-diner. The living room opens onto a renovated south-west-facing terrace, and the house is about 2 km from Burg, Fehmarn’s main town. Asking €285,000 (about €4,385/m²).
+
+https://realhunt.co/deal/de-fehmarn-townhouse-285k-r4exnq

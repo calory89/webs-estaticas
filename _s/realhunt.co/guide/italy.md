@@ -35,7 +35,7 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [€32,000 · Lake-view house six minutes from the lake](https://realhunt.co/deal/DdUZvbGkTvh) · Umbria, Italy · score 88 · 1 bed
 - [€30,000 · Sea-view house five minutes from the beach](https://realhunt.co/deal/Dcgta8yjCAR) · Calabria, Italy · score 88 · 1 bed
 
-[All 135 homes in Italy](https://realhunt.co/homes/italy)
+[All 219 homes in Italy](https://realhunt.co/homes/italy)
 
 [Costs, taxes and sources for Italy](https://realhunt.co/costs/italy) · [Buying-cost calculator for Italy](https://realhunt.co/buying-costs/italy) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,11 +44,11 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [Italy vs United States](https://realhunt.co/countries/italy-vs-united-states)
 - [Italy vs Denmark](https://realhunt.co/countries/denmark-vs-italy)
 - [Italy vs France](https://realhunt.co/countries/france-vs-italy)
-- [Italy vs Sweden](https://realhunt.co/countries/italy-vs-sweden)
 - [Italy vs Spain](https://realhunt.co/countries/italy-vs-spain)
+- [Italy vs Sweden](https://realhunt.co/countries/italy-vs-sweden)
 - [Italy vs Greece](https://realhunt.co/countries/greece-vs-italy)
+- [Italy vs South Africa](https://realhunt.co/countries/italy-vs-south-africa)
 - [Italy vs Norway](https://realhunt.co/countries/italy-vs-norway)
-- [Italy vs Canada](https://realhunt.co/countries/canada-vs-italy)
 
 ### Sources
 

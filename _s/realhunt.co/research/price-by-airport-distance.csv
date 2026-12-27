@@ -1,43 +1,46 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,1157,133300,867,1137,85,,
-band,30 to 60 km,30,60,1258,110600,807,1230,84,,
-band,60 to 100 km,60,100,760,112002,800,749,83,,
-band,100 km or more,100,,163,126986,820,159,82,,
+band,under 30 km,0,30,1518,161655,952,1480,84,,
+band,30 to 60 km,30,60,1694,133121,940,1649,83,,
+band,60 to 100 km,60,100,987,130512,914,966,82,,
+band,100 km or more,100,,238,150000,1067,219,81,,
 country,Bolivia,,,18,,,,,7,94
 country,Ecuador,,,18,,,,,8,94
 country,Argentina,,,7,,,,,14,86
 country,Netherlands,,,18,,,,,14,100
 country,Colombia,,,5,,,,,16,100
+country,Uruguay,,,15,,,,,19,80
 country,Mexico,,,9,,,,,20,100
+country,Thailand,,,93,,,,,21,95
 country,Tunisia,,,14,,,,,21,64
-country,Thailand,,,57,,,,,22,91
 country,Dominican Republic,,,6,,,,,25,100
-country,Romania,,,16,,,,,26,88
+country,Romania,,,18,,,,,26,89
 country,Senegal,,,10,,,,,26,100
-country,Panama,,,36,,,,,27,86
-country,United Kingdom,,,22,,,,,29,82
-country,Slovenia,,,20,,,,,31,100
-country,United States,,,791,,,,,31,80
-country,Greece,,,138,,,,,33,88
+country,Panama,,,49,,,,,29,90
+country,United Kingdom,,,43,,,,,29,86
+country,Slovenia,,,22,,,,,31,100
+country,Brazil,,,72,,,,,33,60
+country,Greece,,,222,,,,,33,84
 country,Japan,,,45,,,,,34,89
-country,South Africa,,,64,,,,,34,59
-country,Denmark,,,518,,,,,35,86
-country,Uruguay,,,12,,,,,35,75
-country,Spain,,,243,,,,,39,77
+country,South Africa,,,136,,,,,34,60
+country,Denmark,,,693,,,,,35,87
+country,Cyprus,,,7,,,,,36,100
+country,United States,,,996,,,,,36,72
+country,Spain,,,343,,,,,37,80
+country,Costa Rica,,,9,,,,,38,100
+country,Italy,,,215,,,,,44,76
 country,Finland,,,42,,,,,45,62
-country,Italy,,,131,,,,,45,73
-country,Ireland,,,5,,,,,50,60
-country,Brazil,,,39,,,,,53,56
-country,Estonia,,,17,,,,,53,82
-country,Sweden,,,248,,,,,53,63
-country,France,,,398,,,,,57,54
+country,Sweden,,,311,,,,,48,67
+country,Mauritius,,,5,,,,,49,100
+country,Ireland,,,6,,,,,50,67
+country,France,,,481,,,,,54,57
+country,Estonia,,,24,,,,,55,75
+country,Portugal,,,87,,,,,60,49
 country,Canada,,,75,,,,,62,45
-country,Norway,,,96,,,,,63,49
-country,Portugal,,,51,,,,,64,47
-country,Germany,,,19,,,,,66,32
-country,Poland,,,59,,,,,68,41
+country,Poland,,,69,,,,,62,46
+country,Germany,,,27,,,,,66,41
+country,Latvia,,,9,,,,,67,33
+country,Norway,,,126,,,,,67,46
 country,Serbia,,,8,,,,,68,50
 country,Chile,,,7,,,,,69,29
 country,Switzerland,,,8,,,,,71,25
-country,Latvia,,,8,,,,,75,25
-country,Bulgaria,,,24,,,,,81,25
+country,Bulgaria,,,32,,,,,76,44

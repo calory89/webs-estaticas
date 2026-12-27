@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 - [99.999 € · Casa renovada de 4 dormitorios con patio y granero en Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/es/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · nota 91 · 180 m² · 4 dorm.
 - [49.980 € · Casa reformada de tres plantas con certificado C en Decazeville, Aveyron](https://realhunt.co/es/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · nota 90 · 116 m² · 3 dorm.
 
-[Las 398 casas en Francia](https://realhunt.co/es/homes/france)
+[Las 481 casas en Francia](https://realhunt.co/es/homes/france)
 
 [Gastos, impuestos y fuentes de Francia](https://realhunt.co/es/costs/france) · [Calculadora de gastos de compra para Francia](https://realhunt.co/es/buying-costs/france) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -44,12 +44,12 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 
 - [Francia vs Estados Unidos](https://realhunt.co/es/countries/france-vs-united-states)
 - [Francia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-france)
-- [Francia vs Suecia](https://realhunt.co/es/countries/france-vs-sweden)
 - [Francia vs España](https://realhunt.co/es/countries/france-vs-spain)
+- [Francia vs Suecia](https://realhunt.co/es/countries/france-vs-sweden)
 - [Francia vs Grecia](https://realhunt.co/es/countries/france-vs-greece)
 - [Francia vs Italia](https://realhunt.co/es/countries/france-vs-italy)
+- [Francia vs Sudáfrica](https://realhunt.co/es/countries/france-vs-south-africa)
 - [Francia vs Noruega](https://realhunt.co/es/countries/france-vs-norway)
-- [Francia vs Canadá](https://realhunt.co/es/countries/canada-vs-france)
 
 ### Fuentes
 

@@ -1,6 +1,6 @@
 # Cheap homes in Latvia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 8 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 8 homes is €120,000 (€301 per m², from the 8 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 8 homes this is a small sample, so the median for Latvia is a rough guide.
+On 27 December 2026, RealHunt lists 9 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 9 homes is €120,000 (€301 per m², from the 9 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 9 homes this is a small sample, so the median for Latvia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/latvia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://realhunt.co/data/countries/latvia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 8 (small sample) |
+| Homes on RealHunt | 9 (small sample) |
 | Median asking price | €120,000 |
-| Median price per m² | €301 (8 homes with a known size) |
-| Median size | 246 m² |
+| Median price per m² | €301 (9 homes with a known size) |
+| Median size | 239 m² |
 | Cheapest and most expensive | €30,000 · €225,000 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median RealHunt score (70 to 98) | 86 |
 | Date of these figures | 27 December 2026 |
 
-## The 8 homes, best score first
+## The 9 homes, best score first
 
 ### 10-room brick house with 6,400 m² of land by the forest in Staicele
 
@@ -66,6 +66,14 @@ https://realhunt.co/deal/lv-ropazi-house-120k-bakz
 This renovated two-storey detached house has two separate rooms on each floor and a veranda. It has gas heating, a kitchen on each floor, and a bathroom with a shower, bathtub and underfloor heating. The property includes a pond, a fruit garden, a greenhouse, a 102 m² outbuilding and a 30 m² wood-fired sauna. Asking €225,000, about €941/m².
 
 https://realhunt.co/deal/lv-salaspils-renovated-house-garden-sauna-225k
+
+### Bright cottage with a garden and beach within walking distance in Saulkrasti
+
+€139,000 · Saulkrasti, Riga, Latvia · 99 m² · 1 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This nearly 100 m² home has a spacious living room with terrace access, one bedroom, a separate kitchen and a shower room. The tidy 622 m² plot includes a garden, paved paths and a barbecue area; the house has a fireplace, underfloor heating in the kitchen and bathroom, central water and biological wastewater treatment. Asking €139,000 (about €1,404/m²).
+
+https://realhunt.co/deal/lv-saulkrasti-cottage-139k-yjjrq7
 
 ### 3-bedroom house with an orchard and lake access in Kombuļi, Latgale
 

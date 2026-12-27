@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 20 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 20 homes is €139,000 (€1,040 per m², from the 20 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 27 December 2026, RealHunt lists 22 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 22 homes is €139,000 (€1,040 per m², from the 22 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 20 |
+| Homes on RealHunt | 22 |
 | Median asking price | €139,000 |
-| Median price per m² | €1,040 (20 homes with a known size) |
-| Median size | 139 m² |
+| Median price per m² | €1,040 (22 homes with a known size) |
+| Median size | 136 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 85 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 20 homes, best score first
+## The 22 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -105,6 +105,14 @@ https://realhunt.co/deal/si-col-townhouse-139k-6419
 A house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their own entrances, each with a kitchen, living room, three bedrooms and a bathroom. It has been renovated over the years with new wiring and plumbing, quality windows, a new tiled roof, an insulated facade, a heat pump, heat recovery ventilation, air conditioning and fibre internet; energy class B1. Below is a vaulted wine cellar with climate control, and outside a 73.5 m² outbuilding with a garage, an orchard, raised beds and about 200 white vines. Sold fully furnished, with building and use permits.
 
 https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k
+
+### Move-in-ready rural house with a wine cellar in Majšperk
+
+€63,000 · Majšperk, Styria, Slovenia · 105 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This move-in-ready home has a kitchen, living room with fireplace, bathroom and two attic bedrooms, with a balcony on both the ground floor and attic. The 1,428 m² landscaped plot has vines, and the cellar includes a wine cellar and tool storage; the advert says it can suit permanent residence. Asking €63,000 (about €600/m²).
+
+https://realhunt.co/deal/si-majsperk-house-63k-50019
 
 ### Wooden holiday house with a barn in the hills of Hotavlje
 
@@ -193,3 +201,11 @@ https://realhunt.co/deal/si-gornja-radgona-house-130k-2558
 This detached house is about a 10-minute drive from Maribor and sits on a fenced 748 m² plot beside a forest and stream. It has three bedrooms, a balcony and a covered terrace. Asking €209,900 (about €1,653/m²).
 
 https://realhunt.co/deal/si-hoce-house-210k-6427
+
+### Five-bedroom house with two garages and garden access in Dramlje
+
+€227,000 · Dramlje, Gorenjska, Slovenia · 114 m² · 5 bedrooms · RealHunt score 76 · added 2026-12-27
+
+The 114 m² of usable living space is arranged over two floors, with five bedrooms, two bathrooms and a kitchen with dining area. The property includes two garages and a 1,268 m² plot; it has oil-fired central heating, a renovated roof and a location in a cul-de-sac near the motorway. Asking €227,000 (about €1,991/m²).
+
+https://realhunt.co/deal/si-dramlje-house-227k-29srfd

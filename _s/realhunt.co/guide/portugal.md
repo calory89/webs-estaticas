@@ -35,7 +35,7 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [€49,500 · Three-floor village townhouse with a shop and 5 bedrooms in Vale de Azares](https://realhunt.co/deal/pt-vale-de-azares-townhouse-50k-ddmk) · Vale de Azares, Celorico da Beira · score 90 · 340 m² · 5 bed
 - [€78,500 · 4-bedroom house with an annex, land and mountain views in Nogueira do Cravo](https://realhunt.co/deal/pt-nogueira-do-cravo-house-78k-hzue) · Nogueira do Cravo, Oliveira do Hospital · score 90 · 350 m² · 4 bed
 
-[All 51 homes in Portugal](https://realhunt.co/homes/portugal)
+[All 87 homes in Portugal](https://realhunt.co/homes/portugal)
 
 [Costs, taxes and sources for Portugal](https://realhunt.co/costs/portugal) · [Buying-cost calculator for Portugal](https://realhunt.co/buying-costs/portugal) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,11 +44,11 @@ Tax on rental income: Long-term: 25% flat for non-residents; short-term (AL) und
 - [Portugal vs United States](https://realhunt.co/countries/portugal-vs-united-states)
 - [Portugal vs Denmark](https://realhunt.co/countries/denmark-vs-portugal)
 - [Portugal vs France](https://realhunt.co/countries/france-vs-portugal)
-- [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 - [Portugal vs Spain](https://realhunt.co/countries/portugal-vs-spain)
+- [Portugal vs Sweden](https://realhunt.co/countries/portugal-vs-sweden)
 - [Portugal vs Greece](https://realhunt.co/countries/greece-vs-portugal)
 - [Portugal vs Italy](https://realhunt.co/countries/italy-vs-portugal)
-- [Portugal vs Norway](https://realhunt.co/countries/norway-vs-portugal)
+- [Portugal vs South Africa](https://realhunt.co/countries/portugal-vs-south-africa)
 
 ### Sources
 

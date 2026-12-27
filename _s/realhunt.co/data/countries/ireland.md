@@ -1,6 +1,6 @@
 # Cheap homes in Ireland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 5 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 5 homes is €220,000 (€1,901 per m², from the 5 homes with a known size); the cheapest costs €170,000 and the most expensive €230,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 5 homes this is a small sample, so the median for Ireland is a rough guide.
+On 27 December 2026, RealHunt lists 6 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 6 homes is €230,000 (€1,901 per m², from the 5 homes with a known size); the cheapest costs €170,000 and the most expensive €275,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 6 homes this is a small sample, so the median for Ireland is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/ireland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ireland.json · PDF: https://realhunt.co/data/countries/ireland.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/ireland.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
-| Median asking price | €220,000 |
+| Homes on RealHunt | 6 (small sample) |
+| Median asking price | €230,000 |
 | Median price per m² | €1,901 (5 homes with a known size) |
 | Median size | 102 m² |
-| Cheapest and most expensive | €170,000 · €230,000 |
+| Cheapest and most expensive | €170,000 · €275,000 |
 | Median RealHunt score (70 to 98) | 80 |
 | Taxes and fees to buy | 2.5–3.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no restrictions on foreigners buying homes in Ireland, and owning a home does not give a right to live there. |
@@ -31,7 +31,7 @@ Sources:
 - https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx
 - https://www.globalpropertyguide.com/Europe/Ireland/buying-guide
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Renovated village house with an A3 energy rating near Killala harbour, Mayo
 
@@ -72,3 +72,11 @@ https://realhunt.co/deal/ie-cloongoonagh-cottage-175k-2747
 A ground-floor flat in the Pebble Beach development in Tramore, within walking distance of the beach and promenade, set among lawns with views of the bay from the estate. About 76 m²: a very large open-plan living, dining and kitchen room with a fireplace, two double bedrooms (the main one with an en suite shower room) and a second bathroom. Photos show it freshly painted, clean and ready to use, with patio doors onto the green. BER B. Waterford city is reached by regular buses. Management charge for 2026: €1,025 a year.
 
 https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k
+
+### Modern three-bedroom house with a covered patio in Castlerea
+
+€275,000 · Castlerea, Roscommon, Ireland · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This three-bedroom home has a bright living room, a modern equipped kitchen and a modern bathroom. It is described as being in excellent condition, with an office or playroom at the side and a covered rear patio with a hot tub. Asking €275,000.
+
+https://realhunt.co/deal/ie-castlerea-house-275k-5oyc63

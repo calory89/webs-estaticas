@@ -8,33 +8,33 @@ Numbers updated 27 December 2026 · Press contact: carlos@equinoxinvestmentgroup
 
 ### RealHunt in numbers
 
-- 3,352homes for sale on the site
-- 45countries with at least 3 homes
-- €119,000median asking price
+- 4,451homes for sale on the site
+- 48countries with at least 3 homes
+- €140,480median asking price
 - €11,380cheapest home today
-- 42%of homes cost €100,000 or less
+- 33%of homes cost €100,000 or less
 - 70–98range of scores today (scale 70 to 98)
-- 2,876homes added in the last 30 days
-- 82portals and agencies the homes come from
+- 3,975homes added in the last 30 days
+- 91portals and agencies the homes come from
 - 308answers to "can I buy there?" (14 nationalities, 22 countries)
 
 Computed from the homes on the site each time it is updated. Asking prices in euros.
 
 ### Data you can quote
 
-- [Median asking price of a cheap home, by country (2026)](https://realhunt.co/research/prices). Lowest median price per m²: South Africa, €295.
-- [What €50,000, €100,000 and €200,000 buy, country by country (2026)](https://realhunt.co/research/what-your-budget-buys). €50,001 to €100,000 buys a median 272 m² in South Africa and 34 m² in Switzerland.
+- [Median asking price of a cheap home, by country (2026)](https://realhunt.co/research/prices). Lowest median price per m²: Bolivia, €314.
+- [What €50,000, €100,000 and €200,000 buy, country by country (2026)](https://realhunt.co/research/what-your-budget-buys). €50,001 to €100,000 buys a median 269 m² in South Africa and 34 m² in Switzerland.
 - [Buying costs by country: taxes and fees on top of the price (2026)](https://realhunt.co/research/buying-costs-by-country). From 0.6–1.1% in Georgia to 12–22% in Northern Cyprus.
 - [Where foreigners can and cannot buy a home: the rules in 22 countries (2026)](https://realhunt.co/research/where-foreigners-can-buy). Free for any nationality in 14 of 22 countries; restricted in Canada, Denmark and Switzerland.
 - [Best-scored regions for a cheap home, ranked (2026)](https://realhunt.co/research/best-scored-regions). Highest median score: Hjørring, Denmark (94).
 - [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000). 312 homes at or under €50,000; most in Denmark (61).
-- [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary). 1.5 years of net pay in Germany, 8 in the Netherlands.
+- [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary). 1.6 years of net pay in Germany, 9.3 in Portugal.
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator). 8% of 460 homes are marked medium or high; 8 are marked high.
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €867/m² under 30 km from an airport, €807/m² between 30 and 60 km.
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €952/m² under 30 km from an airport, €940/m² between 30 and 60 km.
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices). From €1,366/m² in Batumi to €3,661/m² in Phuket.
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe). Lowest in Europe: €115/m² in Naudiši, Krāslava; lowest median: Latvia, €301/m².
-- [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 89 homes by the sea at or under €100,000; most in Japan (14).
-- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 2,328 homes added in December 2026; most in the United States (747).
+- [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 91 homes by the sea at or under €100,000; most in Japan (14).
+- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 3,427 homes added in December 2026; most in the United States (952).
 
 Each page has its chart, table, CSV, method and a ready citation. Need a different cut (one country, one price band, one month)? Ask at carlos@equinoxinvestmentgroup.com.
 

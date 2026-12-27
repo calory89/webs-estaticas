@@ -1,6 +1,6 @@
 # Casas baratas en Grecia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 138 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 138 casas es de 125.000 € (1.250 € por m², calculado con las 137 casas de superficie conocida); la más barata cuesta 38.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 222 casas en venta en Grecia, revisadas una a una por una persona. En Grecia, el precio de salida mediano de esas 222 casas es de 175.000 € (1.719 € por m², calculado con las 221 casas de superficie conocida); la más barata cuesta 38.000 € y la más cara, 315.000 €. Los impuestos y gastos de compra suman alrededor del 5,5–7% del precio de una casa en Grecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/greece · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https://realhunt.co/data/countries/greece.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/greece.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 138 |
-| Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.250 € (137 casas de superficie conocida) |
+| Casas en RealHunt | 222 |
+| Precio de salida mediano | 175.000 € |
+| Precio mediano por m² | 1.719 € (221 casas de superficie conocida) |
 | Superficie mediana | 96 m² |
-| La más barata y la más cara | 38.000 € · 230.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| La más barata y la más cara | 38.000 € · 315.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 5,5–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los compradores de fuera de la UE y EFTA necesitan un permiso para comprar en zonas fronterizas designadas (partes del norte de Grecia e islas del Egeo oriental como el Dodecaneso y Rodas). El gobierno ha anunciado un impuesto de transferencia del 15% para compradores no comunitarios de viviendas a partir del 1 de enero de 2027, aún no definitivo en septiembre de 2026. |
 | Impuesto anual sobre la vivienda | Quienes son propietarios a 1 de enero pagan el impuesto unificado sobre la propiedad (ENFIA), calculado por inmueble según su ubicación, superficie, antigüedad y valor oficial de la zona, con un recargo si el total de inmuebles en Grecia supera 500.000 €. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/greece
 
-## Las 138 casas, de mejor a peor nota
+## Las 222 casas, de mejor a peor nota
 
 ### Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia
 
@@ -496,6 +496,14 @@ Villa Dionysos: casa de 76 m² y dos dormitorios en dos plantas, totalmente amue
 
 https://realhunt.co/es/deal/gr-crete-drapanos-pool-158k
 
+### Casa familiar con vistas al mar y jardín en Amaliapoli
+
+190.000 € · Amaliapoli, Magnesia, Greece · 195 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Esta casa de 195 m² tiene cuatro dormitorios, dos baños, dos cocinas y un salón con chimenea, distribuidos en tres plantas. En excelente estado, se construyó en 2006 y cuenta con calefacción central de gasóleo, jardín y amplias terrazas con vistas al mar; la playa está a pocos metros. Piden 190.000 € (unos 974 €/m²).
+
+https://realhunt.co/es/deal/gr-amaliapoli-house-190k-1otj60
+
 ### Casa de piedra de 5 dormitorios con jardín y vistas al lago en Mouria, Arcadia
 
 200.000 € · Mouria, Arcadia · 215 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-10
@@ -520,6 +528,14 @@ Una casa de unos 70 m² en una parcela de 100 m² en Lithines (Makry Gialos, Sur
 
 https://realhunt.co/es/deal/gr-lithines-house-42k-lpce
 
+### Casa luminosa de dos plantas con vistas al pueblo y la montaña en Lavkos
+
+70.000 € · Lavkos, Magnesia, Greece · 97 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta luminosa vivienda de dos plantas y 97 m² tiene salón y cocina en la planta baja, y dos dormitorios con armarios en la planta superior. Cuenta con ventanas de madera y suelos de madera y baldosa; está cerca de la plaza del pueblo y de los comercios, a 7 km del mar, y se accede por una calle peatonal. Piden 70.000 € (unos 722 €/m²).
+
+https://realhunt.co/es/deal/gr-lavkos-house-70k-5cv3yv
+
 ### Casa antigua de dos niveles con dos cocinas y cuatro dormitorios en el centro de Aigio
 
 73.000 € · Aigio, Achaea · 145 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -543,6 +559,14 @@ https://realhunt.co/es/deal/gr-limnes-house-78k-wb9g
 Una casa tradicional de 92 m² en una parcela de 675 m² en Glossa, un pueblo tranquilo cerca de Kolymbari al oeste de Chania, con vistas al mar y las montañas. Dos dormitorios, baño, cocina y sala de estar abierta y un gran almacén, además de garaje y aparcamiento. Necesita renovación, lo cual se refleja en el precio; Kolymbari y la costa están a corta distancia en coche. Precio solicitado 78.000 euros, aproximadamente 848 euros/m².
 
 https://realhunt.co/es/deal/gr-glossa-house-78k-hwhp
+
+### Casa junto al mar con jardín y vistas abiertas al mar en Nea Agchialos
+
+85.000 € · Nea Agchialos, Magnesia, Greece · 50 m² · 1 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta casa independiente de 50 m² tiene un dormitorio, salón, cocina y baño, y se describe en buen estado. Construida en 1989, cuenta con calefacción de estufa, aire acondicionado, ventanas con doble acristalamiento, jardín y terraza en una parcela de 1.000 m²; el mar está a un minuto. Piden 85.000 € (unos 1.700 €/m²).
+
+https://realhunt.co/es/deal/gr-nea-agchialos-house-85k-cij0bz
 
 ### Casa de piedra con veranda con vistas al mar, jardín al otro lado del camino y terreno de 500 m² cerca de Gytheio
 
@@ -607,6 +631,30 @@ https://realhunt.co/es/deal/gr-afissos-renovated-furnished-two-storey-house-180k
 Esta casa independiente está en buen estado y se distribuye en dos plantas, planta baja y primera planta. Tiene 3 dormitorios, un amplio salón comedor con chimenea y 2 baños. Una parcela de 1.000 m² alberga un gran jardín con olivos y frutales, y amplias galerías ofrecen vistas panorámicas. Dispone de aparcamiento para 2 vehículos y calefacción central de gasóleo. La playa está a 5 minutos en coche y el transporte público queda cerca. Precio 197.000 €, unos 1.231 €/m².
 
 https://realhunt.co/es/deal/gr-archaio-limani-good-condition-house-garden-views-197k
+
+### Casa de cinco dormitorios con jardín y vistas a la montaña en Vasilika
+
+235.000 € · Vasilika, Greece · 203 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas y 203 m² cuenta con cinco dormitorios, dos baños, dos cocinas y un aseo independiente. Construida en 2003, dispone de calefacción individual de gasóleo, chimenea, trastero de 30 m², aparcamiento cerrado y jardín en una parcela de 1.000 m², con vistas a la montaña. Piden 235.000 € (unos 1.158 €/m²).
+
+https://realhunt.co/es/deal/gr-vasilika-house-235k-ew8uni
+
+### Casas de piedra restauradas con terraza y vistas al pueblo en Kissos
+
+297.000 € · Kissos, Rethymno, Greece · 255 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+La propiedad reúne dos casas de piedra completamente restauradas, con 255 m² de superficie habitable, tres dormitorios y tres baños. Ambas tienen cocina equipada y chimenea de leña; una de ellas calienta los radiadores. La parcela de 368 m² cuenta con un patio compartido y un almacén de 11 m², y las casas se venden amuebladas y equipadas. Piden 297.000 € (unos 1.165 €/m²).
+
+https://realhunt.co/es/deal/gr-kissos-house-297k-n32le7
+
+### Casa de dos plantas con vistas al mar y amplio garaje en Zakinthos
+
+300.000 € · Zakinthos, Zakynthos, Greece · 240 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Construida en 2003, esta casa independiente de 240 m² cuenta con tres dormitorios, dos baños, cocina independiente y salón con chimenea. La parcela de 530 m² incluye jardín, y el sótano ofrece garaje para dos coches y espacio para instalaciones; el mar y la ciudad están a 750 metros, y el aeropuerto a 1,5 km. Piden 300.000 € (unos 1.250 €/m²).
+
+https://realhunt.co/es/deal/gr-zakinthos-house-300k-phyfbx
 
 ### Casa de piedra de 1930 con jardín de 950 m² y vistas abiertas en Mavriki, Tegea
 
@@ -704,6 +752,38 @@ Esta casa independiente de 180 m² tiene 3 dormitorios, salón, cocina independi
 
 https://realhunt.co/es/deal/gr-sterna-house-garden-sea-views-220k
 
+### Casa amueblada de tres dormitorios con vistas al mar y la montaña en Kato Synoikia Trikalon
+
+220.000 € · Kato Synoikia Trikalon, Corinthia, Greece · 194 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta vivienda de tres plantas y 194 m² cuenta con tres dormitorios, dos baños, dos cocinas y dos salones, y está en buen estado. Construida en 1995, dispone de calefacción de gasóleo independiente en cada planta, jardín cuidado y vistas al mar y la montaña; el centro del pueblo está a aproximadamente 1 km. Piden 220.000 € (unos 1.134 €/m²).
+
+https://realhunt.co/es/deal/gr-kato-synoikia-trikalon-house-220k-micw6k
+
+### Dos viviendas independientes en una parcela ajardinada en esta casa en Salmoni
+
+233.000 € · Salmoni, Elis, Greece · 195 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Construida en 2011, esta casa de 195 m² se distribuye en dos viviendas independientes, con cuatro dormitorios, tres baños y dos cocinas. Cuenta con calefacción de gasóleo, aire acondicionado, chimeneas y terrazas, además de jardín en una parcela de 1.925 m²; Pyrgos está a 10 km y la playa más cercana, a 15 km. Piden 233.000 € (unos 1.195 €/m²).
+
+https://realhunt.co/es/deal/gr-salmoni-house-233k-hwe8hl
+
+### Casa de campo renovada con jardín sombreado y vistas al mar en Kanali
+
+290.000 € · Kanali, Preveza, Greece · 150 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Construida en 2000 y renovada en 2015, esta casa de campo amueblada de 150 m² tiene tres dormitorios y tres baños, incluida una suite independiente para invitados. Cuenta con aire acondicionado, chimenea y terraza cubierta con vistas al mar; el jardín maduro ofrece plátanos, una zona de comedor pavimentada en piedra y barbacoa, y la playa está a 200 metros. Piden 290.000 € (unos 1.933 €/m²).
+
+https://realhunt.co/es/deal/gr-kanali-cottage-290k-f8iv40
+
+### Amplia casa con vistas al mar y a la ciudad en Varypatades
+
+295.000 € · Varypatades, Corfu, Greece · 194 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta casa de dos plantas y 194 metros cuadrados está en muy buen estado y tiene cuatro dormitorios, dos baños, cocina y una zona diáfana de salón y comedor. Dispone de calefacción central de gasóleo, aire acondicionado, jardín, aparcamiento y un sótano de 62 metros cuadrados; las playas están a 4 kilómetros y la ciudad de Corfú, a 7. Piden 295.000 € (unos 1.521 €/m²).
+
+https://realhunt.co/es/deal/gr-varypatades-house-295k-fp24n1
+
 ### Casa de piedra tradicional con chimenea, altillo y vistas al pueblo en Armeni, Sitia
 
 74.000 € · Armeni, Sitia, Crete · 70 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
@@ -752,6 +832,14 @@ Construida en 1997 y en buen estado, esta casa independiente de planta baja tien
 
 https://realhunt.co/es/deal/gr-milies-ground-floor-detached-house-views-125k
 
+### Casa de piedra con balcón con vistas al mar y patio en Stavrochori
+
+145.000 € · Stavrochori, Makry Gialos, Greece · 100 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa de piedra de 100 m² tiene dos dormitorios, un baño y una zona diáfana de estar con cocina. Cuenta con patio y balcón con vistas al mar, y se encuentra en una parcela de 150 m²; tanto la costa como el núcleo turístico de Makry Gialos están a 7 km. Piden 145.000 € (unos 1.450 €/m²).
+
+https://realhunt.co/es/deal/gr-stavrochori-house-145k-2q6eey
+
 ### Casita nueva de 2025 con porche de pérgola a 400 m del mar en Calcídica
 
 159.990 € · Kallikrateia, Halkidiki · 72 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-16
@@ -767,6 +855,22 @@ https://realhunt.co/es/deal/gr-halkidiki-new-house-160k
 Esta casa amueblada de tres niveles está en muy buen estado y cuenta con tres dormitorios, un baño y un salón con cocina de concepto abierto. La parcela vallada de 5.128 m² incluye un jardín paisajístico con unos 70 olivos, y las verandas cubiertas ofrecen vistas al golfo de Corinto y al valle de Vocha. El centro de Vrachati está a 4 km, su playa principal a 5 km y la estación de tren suburbano a unos 5 minutos. Precio 195.000 €, unos 1.258 €/m².
 
 https://realhunt.co/es/deal/gr-vochaiko-house-garden-gulf-views-195k
+
+### Casa de piedra de dos plantas con vistas a Laconia en Alepohori
+
+250.000 € · Alepohori, Laconia, Greece · 206 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa de piedra de 206 m², recientemente terminada, tiene tres dormitorios y dos baños distribuidos en dos plantas. La planta principal incluye cocina abierta y salón-comedor con chimenea; en el exterior hay una terraza con barbacoa y pérgola y un amplio balcón, ambos con vistas al pueblo y al paisaje de Laconia. Piden 250.000 € (unos 1.214 €/m²).
+
+https://realhunt.co/es/deal/gr-alepohori-house-250k-o4zysj
+
+### Casa con vistas al pueblo, pozo y 3.500 m² de terreno en Argalasti
+
+305.000 € · Argalasti, Magnesia, Greece · 195 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa de dos plantas y 195 m² dispone de tres dormitorios, salón con chimenea, cocina, despacho y un baño. Se encuentra en una parcela de 3.500 m² y cuenta también con un amplio balcón cubierto con vistas al pueblo, pozo propio y dos trasteros; el anuncio indica que está en buen estado. Piden 305.000 € (unos 1.564 €/m²).
+
+https://realhunt.co/es/deal/gr-argalasti-house-305k-9990yl
 
 ### Casa independiente de 2 dormitorios con jardín y porches cubiertos en Kotronas, Mani, Peloponeso
 
@@ -784,6 +888,14 @@ Una casa independiente de 107 m² más un trastero de 13 m² en una parte tranqu
 
 https://realhunt.co/es/deal/gr-latsida-house-150k-8512
 
+### Casa de piedra con patio lleno de flores en Sitia
+
+172.000 € · Sitia, Lasithi, Greece · 114 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa de piedra de 114 m², parcialmente amueblada, cuenta con cocina, sala de estar, chimenea, dormitorio, baño y despacho, además de una habitación de invitados independiente con ducha propia. La parcela de 210 m² incluye un amplio patio con flores, árboles frutales, vides y zona de barbacoa, y desde la terraza de la azotea se ven las montañas. Piden 172.000 € (unos 1.509 €/m²).
+
+https://realhunt.co/es/deal/gr-sitia-house-172k-a195o8
+
 ### Casa de piedra de dos plantas con vista al mar de Libia en Koutsounari, sur de Creta
 
 195.000 € · Koutsounari, Ierapetra, Crete · 88 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-20
@@ -791,6 +903,70 @@ https://realhunt.co/es/deal/gr-latsida-house-150k-8512
 Una casa de piedra de dos plantas con vistas abiertas del mar de Libia, a 1,3 km de Long Beach en la costa sur de Creta. Un patio pavimentado de piedra bajo una pérgola mira al mar, y las escaleras interiores conducen a una gran terraza con vistas. El salón tiene vigas de madera y una chimenea, y hay una cocina tradicional independiente, dos dormitorios y dos cuartos de baño, todos alicatados. El agua caliente viene de un panel solar, y hay aparcamiento afuera. Las tiendas y tabernas abiertas todo el año están a 3 minutos en coche. Aproximadamente 88 m² por 195.000 euros.
 
 https://realhunt.co/es/deal/gr-crete-koutsounari-stone-house-libyan-sea-view-195k
+
+### Casa adosada nueva con vistas a la montaña y buhardilla en Vrachasi
+
+230.000 € · Vrachasi, Lasithi, Greece · 145 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa amueblada de 145 m² se construyó en 2025 y tiene dos dormitorios, cocina abierta al salón y un baño. Incluye buhardilla, trastero, dos plazas de aparcamiento, aire acondicionado, calefacción eléctrica, ventanas de triple acristalamiento y calentador solar de agua. Piden 230.000 € (unos 1.586 €/m²).
+
+https://realhunt.co/es/deal/gr-vrachasi-townhouse-230k-4etdir
+
+### Villa con techo de madera, veranda perimetral y jardín en Gousades
+
+249.000 € · Gousades, Corfu, Greece · 141 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Construida en 2006, esta vivienda de dos plantas y 141 m² cuenta con tres dormitorios, dos baños y una zona diáfana de salón, comedor y cocina. La parcela de 989 m² incluye una veranda embaldosada que rodea la casa, balcón, jardín, pérgola, aparcamiento privado y tres cobertizos; las playas de Arillas y Loggas están a 6,5 km y 6 km. Piden 249.000 € (unos 1.766 €/m²).
+
+https://realhunt.co/es/deal/gr-gousades-villa-249k-c33vc5
+
+### Casa tradicional de tres plantas con jardín y vistas al mar en Simi
+
+250.000 € · Simi, Dodecanese, Greece · 130 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa tradicional de 130 m² se distribuye en tres plantas y tiene tres dormitorios, un baño, cocina y sala de estar. Está descrita en muy buen estado e incluye aire acondicionado, jardín y patio interior; hay tiendas, cafeterías y restaurantes cerca. Piden 250.000 € (unos 1.923 €/m²).
+
+https://realhunt.co/es/deal/gr-simi-house-250k-60y2w6
+
+### Casa de nueva construcción con estudio cerca del mar en Agios Minas
+
+250.000 € · Agios Minas, Magnesia, Greece · 134 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Construida en 2024 y en excelente estado, esta casa de 134 m² tiene dos dormitorios, un baño, una cocina amplia y un salón-comedor con chimenea de bajo consumo. La propiedad incluye un estudio independiente de 25 m² con cocina y baño, un gran patio, tres almacenes y un pozo; el mar está a 400 metros. Piden 250.000 € (unos 1.866 €/m²).
+
+https://realhunt.co/es/deal/gr-agios-minas-house-250k-nmdxwd
+
+### Casa de huéspedes con tres unidades y balcón al mar en Platania
+
+260.000 € · Platania, Magnesia, Greece · 124 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa de huéspedes de 124 m² se construyó en 1992 y fue renovada parcialmente en 2024. Cuenta con tres unidades independientes, cada una con baño y cocina pequeña, además de un patio pavimentado y un largo balcón en la planta superior; la playa de Platania está a 280 metros. Piden 260.000 € (unos 2.097 €/m²).
+
+https://realhunt.co/es/deal/gr-platania-house-260k-kdxr3a
+
+### Cuatro dormitorios y patio tradicional en esta casa rural de Evangelismos
+
+270.000 € · Evangelismos, Messenia, Greece · 169 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa de dos plantas y 169 m² dispone de cuatro dormitorios, tres con baño en suite, además de otro baño, cocina diáfana y un estudio independiente. La parcela de 206 m² incluye un patio tradicional y una amplia veranda; la zona de estar tiene chimenea y las playas y Finikounda están a poca distancia en coche. Piden 270.000 € (unos 1.598 €/m²).
+
+https://realhunt.co/es/deal/gr-evangelismos-cottage-270k-6en3bw
+
+### Casa reformada de cinco dormitorios con vistas al mar en Amarinthos
+
+290.000 € · Amarinthos, Evia, Greece · 160 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa reformada de 160 m² cuenta con cinco dormitorios, tres baños, cocina y salón distribuidos en dos plantas. Se encuentra en una parcela de 1.000 m², a 300 metros del mar, e incluye calefacción de gasóleo, aire acondicionado, jardín, trastero y chimenea de bajo consumo. Piden 290.000 € (unos 1.812 €/m²).
+
+https://realhunt.co/es/deal/gr-amarinthos-house-290k-vazua7
+
+### Casa familiar con vistas al mar a 40 metros de la playa en Xilokastro
+
+310.000 € · Xilokastro, Corinthia, Greece · 200 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Construida en 2006, esta casa de 200 metros cuadrados dispone de cuatro dormitorios, dos baños, dos cocinas y dos salones distribuidos en cuatro niveles. Está en buen estado general y cuenta con calefacción de gasóleo, aire acondicionado, calentador solar de agua, jardín y terraza; la playa se encuentra a solo 40 metros. Piden 310.000 € (unos 1.550 €/m²).
+
+https://realhunt.co/es/deal/gr-xilokastro-house-310k-xax4s9
 
 ### Casa con patio de naranjos y limoneros y vistas a la montaña a 7 km del mar en Pervolakia
 
@@ -823,6 +999,14 @@ https://realhunt.co/es/deal/gr-schinokapsala-house-120k-q619
 Casa de 62 m² en una parcela llana de 980 m² entre olivos y pocos vecinos, cerca de Marathopolis: zona de estar con estufa de leña, cocina abierta, dormitorio y baño con ducha abajo, y una escalera de madera que sube a un altillo con balcón y más camas. Jardín con caminos, trastero y barbacoa de obra. A 2 km de la playa de Lagouvardos, a 15 minutos de Gialova y sus campos de golf y a 25 de Pylos. Precio 158.000 €, unos 2.548 €/m².
 
 https://realhunt.co/es/deal/gr-gargaliani-garden-sea-158k
+
+### Casa isleña reformada con un balcón soleado en Skopelos
+
+170.000 € · Skopelos, Magnesia, Greece · 86 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Reformada en 2007 y descrita como en excelente estado, esta casa de 86 m² se distribuye en dos plantas. Cuenta con cocina abierta al salón, dos dormitorios, un baño, aire acondicionado para frío y calor y un balcón; el puerto, la playa, los restaurantes y el mercado local están cerca. Piden 170.000 € (unos 1.977 €/m²).
+
+https://realhunt.co/es/deal/gr-skopelos-house-170k-t3z10d
 
 ### Casa de 3 dormitorios con jardín y vistas al mar en Valimitika, Achaea
 
@@ -888,6 +1072,46 @@ La vivienda de 123 m² tiene dos dormitorios, un baño y una zona diáfana de sa
 
 https://realhunt.co/es/deal/gr-sourpi-olive-grove-sea-views-house-230k
 
+### Casa de piedra renovada con terraza y vistas al mar en Kavousi
+
+255.000 € · Kavousi, Lasithi, Greece · 107 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa de piedra de dos plantas tiene 107 m², tres dormitorios, cocina equipada y dos baños. Renovada con un alto nivel, cuenta con aire acondicionado, suelo radiante en un dormitorio, estufa de leña y patio ajardinado; desde la terraza de la azotea se ven el pueblo, las montañas y el mar, y la playa de Tholos está a cinco minutos en coche. Piden 255.000 € (unos 2.383 €/m²).
+
+https://realhunt.co/es/deal/gr-kavousi-house-255k-uw8ser
+
+### Amplia casa con vistas al mar y a las islas en Lachi
+
+275.000 € · Lachi, Laconia, Greece · 160 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa de 160 m² ofrece tres dormitorios, dos baños, dos salones y dos cocinas, además de aparcamiento cubierto para dos vehículos. Construida en 1930 y renovada en 1985, tiene terrazas, jardín y almacén, con vistas al mar, las montañas y Elafonisos; el anuncio señala que hay playas y servicios locales cerca. Piden 275.000 € (unos 1.719 €/m²).
+
+https://realhunt.co/es/deal/gr-lachi-house-275k-hpmjg7
+
+### Casa con vistas al mar, terrazas y garaje privado en Kouvalata
+
+280.000 € · Kouvalata, Greece · 115 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas y 115 m² tiene dos dormitorios, una zona diáfana de salón y comedor, una cocina parcialmente independiente y un baño. Está lista para entrar a vivir y cuenta con aire acondicionado, chimenea, garaje cerrado privado y amplias terrazas con vistas al mar, en una parcela de 503 m² cerca de Lixouri. Piden 280.000 € (unos 2.435 €/m²).
+
+https://realhunt.co/es/deal/gr-kouvalata-house-280k-i834t8
+
+### Calefacción de gasóleo y piscina en esta casa en Vamos
+
+280.000 € · Vamos, Apokoronas, Greece · 120 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa amueblada de 120 m² se construyó en 2002 y cuenta con tres dormitorios, dos baños, sala de estar y cocina independiente. Está en buen estado y dispone de calefacción de gasóleo, aire acondicionado, chimenea y calentador solar de agua; en el exterior hay jardín, terraza, piscina y una plaza de aparcamiento. Piden 280.000 € (unos 2.333 €/m²).
+
+https://realhunt.co/es/deal/gr-vamos-house-280k-0pnaqc
+
+### Villa con vistas a la montaña, piscina y jardín en Sarlata
+
+300.000 € · Sarlata, Greece · 119 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta villa de 119 m² tiene tres dormitorios, un baño, un aseo independiente y cocina, y fue renovada en 2018. Cuenta con aire acondicionado, calefacción eléctrica, jardín, aparcamiento privado y piscina, además de balcones y terraza; la playa de Ammes está a 1,8 km y el aeropuerto, a 2 km. Piden 300.000 € (unos 2.521 €/m²).
+
+https://realhunt.co/es/deal/gr-sarlata-villa-300k-a1fpgg
+
 ### Casa de piedra renovada con chimenea, patio y horno de pan antiguo en Grigoria, Creta
 
 110.000 € · Grigoria, Heraklion, Crete · 72 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
@@ -912,6 +1136,14 @@ Esta casa independiente de 95 m² tiene tres dormitorios, un baño y un salón c
 
 https://realhunt.co/es/deal/gr-longos-house-140k-2171
 
+### Villa bien cuidada con dos terrazas y piscina compartida en Drapanos
+
+149.750 € · Drapanos, Chania, Greece · 59 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 59 m² se terminó en 2006 y está muy bien cuidada, lista para entrar a vivir. Tiene dos dormitorios, dos baños con ducha, aire acondicionado, terrazas privadas en ambas plantas y acceso a una piscina compartida; el centro del pueblo queda a un corto paseo. Piden 149.750 € (unos 2.538 €/m²).
+
+https://realhunt.co/es/deal/gr-drapanos-villa-150k-lt9dej
+
 ### Casa amueblada con vistas a la montaña y chimenea en Agios Konstantinos
 
 150.000 € · Agios Konstantinos, Phthiotis, Greece · 77 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
@@ -920,6 +1152,14 @@ La vivienda principal, de 77 metros cuadrados, tiene dos dormitorios, chimenea y
 
 https://realhunt.co/es/deal/gr-agios-konstantinos-house-150k-6176
 
+### Bungaló reformado con terraza y piscina compartida en Drapanos
+
+175.000 € · Drapanos, Chania, Greece · 46 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Reformada por completo en 2019, esta casa de 46 m² tiene distribución diáfana, un dormitorio, cocina equipada y baño con ducha. Las puertas del balcón dan a una terraza y un patio, con acceso a una piscina compartida; las playas de arena de Almirida están a unos 7 km. Piden 175.000 € (unos 3.804 €/m²).
+
+https://realhunt.co/es/deal/gr-drapanos-bungalow-175k-b91ov7
+
 ### Casa adosada amueblada de 2 dormitorios con jardín en Portaria, Magnesia
 
 220.000 € · Portaria, Magnesia · 148 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-10
@@ -927,6 +1167,62 @@ https://realhunt.co/es/deal/gr-agios-konstantinos-house-150k-6176
 Esta maisonette de 148 m² tiene dos dormitorios, dos baños, dos salas de estar y una cocina. Se vende amueblada y totalmente equipada. La vivienda cuenta con jardín, tres plazas de aparcamiento y dos chimeneas, una en cada planta. Precio 220.000 €, unos 1.486 €/m².
 
 https://realhunt.co/es/deal/gr-portaria-furnished-townhouse-garden-fireplaces-220k
+
+### Casa de campo de piedra restaurada de 1884 con vistas al mar en Methana
+
+235.000 € · Methana, Attica, Greece · 100 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Restaurada desde sus ruinas hace poco más de dos años, esta casa de piedra de 100 m² tiene tres dormitorios, cocina-comedor y salón, y conserva elementos tradicionales. Su parcela aterrazada de 1.701 m² incluye jardines plantados, patios y una amplia terraza con vistas al mar y a la montaña; el mar y las playas cercanas están a unos 1,5 km. Piden 235.000 € (unos 2.350 €/m²).
+
+https://realhunt.co/es/deal/gr-methana-farmhouse-235k-dty9jt
+
+### Casa renovada con energía solar y vistas a la montaña en Exopoli
+
+250.000 € · Exopoli, Apokoronas, Greece · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa renovada de 85 m² cuenta con dos dormitorios dobles, un baño, una sala de estar y comedor diáfanos y una cocina totalmente equipada. Tiene veranda cubierta, jardín ajardinado, aparcamiento y cobertizo, además de paneles fotovoltaicos y baterías; la playa de Georgioupoli está a 4,5 km. Piden 250.000 € (unos 2.941 €/m²).
+
+https://realhunt.co/es/deal/gr-exopoli-house-250k-4ojgqp
+
+### Casa amueblada con vistas al mar a 110 metros de la playa en Asproneri
+
+250.000 € · Asproneri, Phthiotis, Greece · 124 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa amueblada de dos plantas tiene 124 m², tres dormitorios, dos baños y una cocina abierta al salón. Cuenta con aire acondicionado para frío y calor, chimenea, vistas al mar y un trastero exterior de 7 m²; la playa está a unos 110 metros. Piden 250.000 € (unos 2.016 €/m²).
+
+https://realhunt.co/es/deal/gr-asproneri-house-250k-83f2tc
+
+### Casa adosada tradicional de tres plantas en Katouna
+
+260.000 € · Katouna, Lefkada, Greece · 107 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de 107 m² se distribuye en tres plantas, con salón, cocina y comedor diáfanos, un dormitorio y dos baños. Tiene vigas de madera en el techo, chimenea, aire acondicionado y un balcón con vistas al pueblo y una lejana vista al mar; el jardín incluye una zona para sentarse. Piden 260.000 € (unos 2.430 €/m²).
+
+https://realhunt.co/es/deal/gr-katouna-townhouse-260k-4kdrqo
+
+### Casa adosada de dos dormitorios con jardín y piscina compartida en Anissaras
+
+260.000 € · Anissaras, Heraklion, Greece · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas y 85 m² dispone de cocina y salón diáfanos, dos dormitorios, un baño, balcón y terraza. Construida en 2007 y en buen estado, cuenta con jardín privado y aparcamiento, además de acceso a una piscina comunitaria; la playa está a unos 250 metros. Piden 260.000 € (unos 3.059 €/m²).
+
+https://realhunt.co/es/deal/gr-anissaras-townhouse-260k-fsdhzh
+
+### Casa de tres dormitorios con piscina y garaje en Fourka
+
+265.000 € · Fourka, Chalkidiki, Greece · 110 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda de 110 m² se distribuye en tres plantas, con una suite independiente en la planta baja, zonas de estar y cocina, además de dos dormitorios en la planta superior. Está en muy buen estado e incluye piscina privada, jardín cuidado, chimenea y garaje con espacio para tres coches; el mar está a 800 metros. Piden 265.000 € (unos 2.409 €/m²).
+
+https://realhunt.co/es/deal/gr-fourka-house-265k-oot3r1
+
+### Casa de piedra restaurada con vistas a la montaña en Paidochori
+
+275.000 € · Paidochori, Apokoronas, Greece · 86 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de piedra restaurada de 86 m² tiene dos dormitorios, un baño y una zona diáfana de cocina y salón con chimenea de leña. La parcela de 238 m² cuenta con jardín aterrazado, pérgola y ducha exterior; dispone de aire acondicionado, calefactores y agua caliente solar, y la playa de Kalyves está a 11 km. Piden 275.000 € (unos 3.198 €/m²).
+
+https://realhunt.co/es/deal/gr-paidochori-house-275k-lezas3
 
 ### Cabaña de piedra con patio cerrado y cuarto de almacenamiento en Stylos
 
@@ -952,6 +1248,14 @@ Esta casa de piedra de 65 m² tiene un dormitorio, un baño y zonas de almacenam
 
 https://realhunt.co/es/deal/gr-pilalimata-stone-house-garden-pilalimata-140k
 
+### Casa luminosa renovada cerca del mar en Skopelos
+
+160.000 € · Skopelos, Sporades, Greece · 50 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente de 50 m², construida en 2012, cuenta con cocina-salón, un dormitorio y un baño. Descrita como una vivienda en excelente estado, tiene suelos de baldosas y carpintería de aluminio, y se encuentra a 100 metros del mar en Skopelos. Piden 160.000 € (unos 3.200 €/m²).
+
+https://realhunt.co/es/deal/gr-skopelos-house-160k-ilp1yv
+
 ### Piso de dos dormitorios amueblado con vistas al mar en Nea Fokea, Kassandra, Halkidiki
 
 170.000 € · Nea Fokea, Kassandra, Halkidiki · 60 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-11-20
@@ -959,6 +1263,14 @@ https://realhunt.co/es/deal/gr-pilalimata-stone-house-garden-pilalimata-140k
 Un piso de 60 m² en la primera planta de un edificio de dos plantas en Nea Fokea, un pueblo costero en la península de Kassandra de Halkidiki. El anuncio dice que se puede ver el mar desde las ventanas y que los propietarios dejarán el mobiliario. Salón abierto con una cocina moderna equipada y estufa de leña, dos dormitorios y un cuarto de ducha, con ventanas en dos lados y un balcón cubierto con toldos. Aire acondicionado, calefacción central de fuel con radiadores y calefacción solar del agua. Las fotos muestran una casa bien cuidada lista para usar.
 
 https://realhunt.co/es/deal/gr-halkidiki-nea-fokea-two-bed-flat-sea-view-170k
+
+### Piedra renovada y vistas a la montaña en esta casa de Perivoli
+
+175.000 € · Perivoli, Phthiotis, Greece · 71 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de dos plantas y 71 m² se renovó ampliamente en 2017, con nuevas instalaciones eléctricas y de fontanería y aislamiento térmico. Tiene dos dormitorios, chimenea, aire acondicionado y calefacción de gasóleo, y se vende amueblada; sus terrazas y jardín ajardinado, con unos 313 m² de espacio exterior de uso exclusivo, ofrecen vistas panorámicas al valle y las montañas. Piden 175.000 € (unos 2.465 €/m²).
+
+https://realhunt.co/es/deal/gr-perivoli-house-175k-4cbunc
 
 ### Casa reformada de 2 dormitorios con terraza elevada y vistas al mar en Tsikalaria, Creta
 
@@ -976,6 +1288,14 @@ Esta casa independiente renovada de 85 m² tiene salón, cocina, dos dormitorios
 
 https://realhunt.co/es/deal/gr-nea-potidea-house-189k-2188
 
+### Casa adosada reformada con vistas al mar y piscina en Nea Skioni
+
+210.000 € · Nea Skioni, Chalkidiki, Greece · 67 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda reformada y amueblada de 67 m² se distribuye en dos plantas y cuenta con dos dormitorios, dos baños, salón y cocina. Tiene aire acondicionado y acceso a un jardín, además de piscina comunitaria y vistas al mar y al bosque; el anuncio indica que es adecuada para usar durante todo el año. Piden 210.000 € (unos 3.134 €/m²).
+
+https://realhunt.co/es/deal/gr-nea-skioni-townhouse-210k-vf18xe
+
 ### Casa adosada cerca de la playa con balcón y jardín privado en Sozopoli
 
 210.000 € · Sozopoli, Chalkidiki, Greece · 95 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
@@ -992,6 +1312,94 @@ Esta casa independiente amueblada de 120 m² se construyó en 2000 y se encuentr
 
 https://realhunt.co/es/deal/gr-fourni-house-220k-2186
 
+### Casa de dos plantas con amplia terraza junto al casco antiguo en Palia Chora
+
+230.000 € · Palia Chora, Sporades, Greece · 75 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente de 75 m² se construyó en 1999 y está en muy buen estado. Tiene salón con cocina, dormitorio abuhardillado, baño y chimeneas en ambas plantas, además de una amplia terraza con vistas; hay tiendas y restaurantes cerca, y el mar queda a 900 metros. Piden 230.000 € (unos 3.067 €/m²).
+
+https://realhunt.co/es/deal/gr-palia-chora-house-230k-molu2y
+
+### Casa costera reformada con jardín y vistas al mar en Agios Nikolaos
+
+230.000 € · Agios Nikolaos, Lasithi, Greece · 50 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Reformada en 2019, esta vivienda amueblada de 50 m² cuenta con dos dormitorios, salón con cocina abierta y baño con ducha. Tiene terraza, jardín ajardinado, aparcamiento privado, aire acondicionado y calentador solar de agua, y está a 200 metros de una playa de arena. Piden 230.000 € (unos 4.600 €/m²).
+
+https://realhunt.co/es/deal/gr-agios-nikolaos-house-230k-rxtwch
+
+### Casa adosada reformada frente al mar con vistas en Lygia
+
+240.000 € · Lygia, Lefkada, Greece · 84 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de 84 m², totalmente reformada, se distribuye en dos plantas y cuenta con dos dormitorios, un baño y una zona diáfana de salón y cocina. Tiene chimenea, aire acondicionado, una veranda con vistas al mar Jónico, dos plazas de aparcamiento cerradas y dos trasteros; la orilla está a solo 15 metros. Piden 240.000 € (unos 2.857 €/m²).
+
+https://realhunt.co/es/deal/gr-lygia-townhouse-240k-9vlaee
+
+### Casa de piedra con patio privado y vistas al mar en Milatos
+
+250.000 € · Milatos, Lasithi, Greece · 95 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de piedra de 95 m² tiene dos dormitorios, una cocina abierta al salón y un baño exterior. La parcela de 127 m² incluye un patio amurallado con pérgola de parra, una terraza delantera y una azotea con vistas al mar; la playa más cercana está a cinco minutos. Piden 250.000 € (unos 2.632 €/m²).
+
+https://realhunt.co/es/deal/gr-milatos-house-250k-bkvxlg
+
+### Casa con vistas al mar, jardín y playa cercana en Pefkali
+
+250.000 € · Pefkali, Corinthia, Greece · 93 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 93 m² cuenta con tres dormitorios, cocina independiente, salón, un baño y un aseo separado. Está en muy buen estado, dispone de calefacción de gasóleo y aire acondicionado, y se encuentra en una parcela de 1.010 m² con jardín y vistas al mar; la playa está a 400 metros. Piden 250.000 € (unos 2.688 €/m²).
+
+https://realhunt.co/es/deal/gr-pefkali-house-250k-y5d9wi
+
+### Casa renovada con vistas al mar y jardín privado en Minia
+
+278.000 € · Minia, Kefalonia, Greece · 98 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas y 98 m², renovada en 2015, cuenta con dos dormitorios, salón, cocina independiente, baño y aseo de cortesía. La parcela de 260 m² incluye un jardín privado y un trastero de 8 m²; además, ofrece vistas panorámicas al mar Jónico y está cerca del aeropuerto y de varias playas. Piden 278.000 € (unos 2.837 €/m²).
+
+https://realhunt.co/es/deal/gr-minia-house-278k-3gbnsw
+
+### Bungaló con vistas al mar entre olivares en Koroni
+
+290.000 € · Koroni, Messenia, Greece · 104 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Construida en 2006, esta vivienda amueblada de 104 m² y una sola planta tiene dos dormitorios, un baño, un aseo, cocina y salón-comedor con chimenea. La parcela de 4.239 m² cuenta con unos 70 olivos, árboles frutales, una veranda y un pabellón en el jardín; la playa está a poca distancia en coche. Piden 290.000 € (unos 2.788 €/m²).
+
+https://realhunt.co/es/deal/gr-koroni-bungalow-290k-oyfuwe
+
+### Villa con vistas al mar, piscina privada y jardín en Kounali
+
+300.000 € · Kounali, Lasithi, Greece · 120 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta villa de 120 m² tiene dos dormitorios, tres baños, cocina totalmente equipada y salón-comedor. Se encuentra en una parcela de 300 m² con piscina privada y veranda, y dispone de calefacción autónoma y aire acondicionado; la playa más cercana está a unos 6 km. Piden 300.000 € (unos 2.500 €/m²).
+
+https://realhunt.co/es/deal/gr-kounali-villa-300k-dhihbe
+
+### Casa de piedra reformada con piscina privada y vistas a la montaña en Armenoi
+
+300.000 € · Armenoi, Apokoronas, Greece · 85 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Construida en 2007 y reformada en 2025, esta casa de piedra amueblada de 85 m² tiene dos dormitorios, un baño, dos aseos adicionales y salón con chimenea. El jardín cuenta con piscina privada, terraza cubierta y zona de barbacoa, con vistas panorámicas al pueblo, al entorno verde y a las Montañas Blancas; la playa más cercana está a unos 4,9 km. Piden 300.000 € (unos 3.529 €/m²).
+
+https://realhunt.co/es/deal/gr-armenoi-house-300k-7xmkl2
+
+### Casa de campo de piedra renovada con vistas al mar desde la azotea en Faleliana
+
+315.000 € · Faleliana, Chania, Greece · 115 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Renovada en 2026, esta casa de piedra de 115 m² tiene tres dormitorios, una cocina nueva y un baño con ducha, además de una habitación de invitados separada al otro lado del patio. Dispone de dos estufas de leña, electricidad solar y calentador solar de agua; cuenta con una terraza cubierta con pérgola y una azotea, y Kissamos está a unos 10 minutos. Piden 315.000 € (unos 2.739 €/m²).
+
+https://realhunt.co/es/deal/gr-faleliana-cottage-315k-y8es6u
+
+### Casa luminosa de 2012 a solo 100 metros del mar en Skopelos
+
+120.000 € · Skopelos, Sporades, Greece · 33 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Construida en 2012 y descrita como en excelente estado, esta luminosa casa independiente de 33 m² cuenta con cocina-salón, un dormitorio y un baño. Tiene suelos de baldosas, carpintería de aluminio y cocina equipada, y está a 100 metros del mar. Piden 120.000 € (unos 3.636 €/m²).
+
+https://realhunt.co/es/deal/gr-skopelos-house-120k-udei6v
+
 ### Apartamento de planta baja amueblado de un dormitorio con patio privado en Elounda, Creta
 
 125.000 € · Elounda, Crete · 35 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-11-18
@@ -1007,6 +1415,14 @@ https://realhunt.co/es/deal/gr-crete-elounda-one-bed-private-yard-125k
 La vivienda tiene tres estudios, cada uno con entrada propia, zona de cocina y baño, y está a 450 metros de la playa. La propiedad incluye un jardín privado con barbacoa y ducha exterior, tres plazas de aparcamiento, trastero, muebles y electrodomésticos. Piden 160.016 € (unos 2.222 €/m²).
 
 https://realhunt.co/es/deal/gr-nea-kallikratia-house-160k-6123
+
+### Casa de campo tradicional de piedra con terraza y vistas al valle en Pitsidia
+
+195.000 € · Pitsidia, Heraklion, Greece · 81 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa cretense de piedra de 81 m² tiene un dormitorio en una entreplanta, una sala de estar con cocina abierta y un baño amplio. Convertida en 2003 y reformada en 2020, dispone de chimenea, aire acondicionado que también sirve de calefacción en invierno y una terraza con vistas al valle de Messara y a las montañas. Piden 195.000 € (unos 2.407 €/m²).
+
+https://realhunt.co/es/deal/gr-pitsidia-cottage-195k-4fhhck
 
 ### Casa amueblada de 2 dormitorios con jardín y vistas al mar en Nea Potidaia, Chalkidiki
 
@@ -1031,6 +1447,118 @@ https://realhunt.co/es/deal/gr-perdika-sea-view-apartment-fireplace-210k
 Esta casa amueblada de 110 m² tiene tres dormitorios, cocina y sala de estar de concepto abierto, un baño y un aseo separado. Cuenta con vistas a la montaña, piscina y barbacoa. Construida en 2025, incluye aire acondicionado, electrodomésticos y aparcamiento. Precio 215.000 €, unos 1.955 €/m².
 
 https://realhunt.co/es/deal/gr-kastelli-house-mountain-views-pool-215k
+
+### Casa de cuatro dormitorios, jardín y vistas a la montaña en Gouva
+
+225.000 € · Gouva, Argolis, Greece · 113 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de 113 m² dispone de cuatro dormitorios y dos baños distribuidos en dos plantas, con salón-comedor diáfano, cocina y chimenea. Se encuentra en una parcela de 1.286 m² con jardín cuidado, zona de barbacoa, trastero y aparcamiento para ocho coches; está en excelente estado y tiene calefacción de gasóleo. Piden 225.000 € (unos 1.991 €/m²).
+
+https://realhunt.co/es/deal/gr-gouva-house-225k-mfa0v9
+
+### Casa rural de piedra reformada con vistas al golfo en Milies
+
+230.000 € · Milies, Magnesia, Greece · 90 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de piedra reformada, construida en 1924, tiene 90 m², salón-comedor con cocina, un baño y una planta superior diáfana distribuida como dos dormitorios. Se encuentra en una parcela de 350 m² y cuenta con estufa de leña, aire acondicionado, tejado nuevo y vistas al golfo Pagasético; los últimos 40 metros se recorren a pie. Piden 230.000 € (unos 2.556 €/m²).
+
+https://realhunt.co/es/deal/gr-milies-cottage-230k-g836y6
+
+### Bungalow amueblado con piscina compartida y vistas al mar en Sfakaki
+
+235.000 € · Sfakaki, Rethymno, Greece · 56 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda amueblada de una sola planta ofrece 60,29 m², con cocina y salón diáfanos, dos dormitorios y un baño. Tiene una terraza cubierta, un jardín de bajo mantenimiento y una piscina compartida con un vecino; desde la terraza de la azotea se ven el mar y las montañas, y la playa está a 850 metros. Piden 235.000 € (unos 4.196 €/m²).
+
+https://realhunt.co/es/deal/gr-sfakaki-bungalow-235k-qukh1n
+
+### Casa tradicional de piedra con dos viviendas independientes en Provarma
+
+249.000 € · Provarma, Apokoronas, Greece · 89 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Reformada y descrita en muy buen estado, esta casa de piedra de 89 m² cuenta con dos viviendas independientes, cada una con cocina y salón diáfanos, un dormitorio y un baño. El patio ajardinado incluye una zona para sentarse, barbacoa, árboles y flores; la vivienda superior tiene una terraza con vistas despejadas. Piden 249.000 € (unos 2.798 €/m²).
+
+https://realhunt.co/es/deal/gr-provarma-house-249k-ydd0y5
+
+### Casa costera de dos plantas con aparcamiento en Vrasna
+
+250.000 € · Vrasna, Greece · 98 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta maisonette de 98 m² cuenta con tres dormitorios, dos baños, dos salones con cocina y dos plazas de aparcamiento. Está en buen estado e incluye instalación de calefacción por radiadores y dos aparatos de aire acondicionado; el mar está a unos 200 metros. Piden 250.000 € (unos 2.551 €/m²).
+
+https://realhunt.co/es/deal/gr-vrasna-house-250k-do66l7
+
+### Casa de piedra con vistas a la montaña y terraza soleada en Paidochori
+
+250.000 € · Paidochori, Chania, Greece · 86 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de piedra de dos plantas ofrece 86 m² de superficie habitable, con dos dormitorios, un baño y cocina equipada. El jardín y la terraza tienen vistas a las Montañas Blancas, y cuenta con calefacción eléctrica, aire acondicionado y calentador solar de agua; las playas de arena están a menos de 15 minutos en coche. Piden 250.000 € (unos 2.907 €/m²).
+
+https://realhunt.co/es/deal/gr-paidochori-house-250k-s4kous
+
+### Casa con vistas al mar, terraza de piedra y sendero costero en Mouresi
+
+250.000 € · Mouresi, Pelion, Greece · 76 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas y 76 m² dispone de dos dormitorios, salón con chimenea, cocina funcional, baño y aseo independiente. Su patio ajardinado de 174 m², de uso exclusivo, hace las veces de amplia terraza, y un sendero pavimentado desde el conjunto lleva hasta un acceso rocoso al mar; la playa de Papa Nero está a 1,7 km. Piden 250.000 € (unos 3.289 €/m²).
+
+https://realhunt.co/es/deal/gr-mouresi-house-250k-oevjnj
+
+### Casa de tres dormitorios con vistas despejadas y amplia parcela en Polychrono
+
+260.000 € · Polychrono, Chalkidiki, Greece · 110 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda ofrece tres dormitorios, un baño, un aseo independiente y una plaza de aparcamiento, con 110 m² de superficie y una parcela de 450 m². Se describe en buen estado y cuenta con chimenea, sótano y calefacción central de gasóleo. Piden 260.000 € (unos 2.364 €/m²).
+
+https://realhunt.co/es/deal/gr-polychrono-house-260k-ulay27
+
+### Casa familiar cerca del mar y con vistas en Ormos Panagias
+
+260.000 € · Ormos Panagias, Chalkidiki, Greece · 100 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa independiente de 100 m² tiene tres dormitorios, dos baños y aparcamiento para dos coches, y se describe en buen estado. Está en una parcela de 679 m² y cuenta con sótano, vistas despejadas y el mar a un paseo, una base práctica para disfrutar de la costa de Sithonia. Piden 260.000 € (unos 2.600 €/m²).
+
+https://realhunt.co/es/deal/gr-ormos-panagias-house-260k-s3qgr4
+
+### Casa adosada de piedra restaurada con dos terrazas en Mochos
+
+290.000 € · Mochos, Heraklion, Greece · 100 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de piedra restaurada reúne dos antiguas casas y dispone de tres dormitorios, dos baños, cocina totalmente equipada y salón con chimenea original y estufa de leña. Sus gruesos muros de piedra, el aire acondicionado y el patio aportan comodidad durante todo el año; dos terrazas en altura ofrecen vistas al pueblo y al campo, y el aeropuerto de Heraklion está a unos 30 minutos. Piden 290.000 € (unos 2.900 €/m²).
+
+https://realhunt.co/es/deal/gr-mochos-townhouse-290k-dbbsxn
+
+### Casa con jardín, cenador y barbacoa en Longos
+
+295.000 € · Longos, Achaea, Greece · 135 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Construida en 2001 y reformada en 2016, esta vivienda de 135 m² tiene tres dormitorios, salón, sala de estar, comedor, cocina, baño y un aseo independiente. La parcela de 600 m² incluye un jardín cuidado, barbacoa y cenador; la casa cuenta con calefacción central, aire acondicionado, ventanas de doble acristalamiento y un almacén de 20 m². Piden 295.000 € (unos 2.185 €/m²).
+
+https://realhunt.co/es/deal/gr-longos-house-295k-x1pvjo
+
+### Casa de campo renovada con piscina privada y jardín en Soullari
+
+295.000 € · Soullari, Greece · 55 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de 55 m², completamente renovada y equipada, cuenta con un dormitorio, salón con cocina abierta y un baño con ducha a ras de suelo. La parcela vallada de 1.100 m² tiene olivos, higueras y un peral, además de piscina privada y aparcamiento para dos coches; el aire acondicionado sirve para calentar y enfriar, y la playa está a unos 1,5 km. Piden 295.000 € (unos 5.364 €/m²).
+
+https://realhunt.co/es/deal/gr-soullari-cottage-295k-91mbpo
+
+### Casa amueblada con vistas al mar y gran jardín en Mesimvria
+
+300.000 € · Mesimvria, Evros, Greece · 81 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 81 m² tiene dos dormitorios, cocina y salón diáfanos, un baño y un balcón de 24 m². Está en una parcela de 3.000 m² con jardín y cuenta con chimenea, calefacción mediante estufa, barbacoa y aparcamiento; el mar está a 150 metros y el pueblo más cercano, a 1,5 km. Piden 300.000 € (unos 3.704 €/m²).
+
+https://realhunt.co/es/deal/gr-mesimvria-house-300k-frzpiy
+
+### Casa con piscina y vistas al mar en Kyparissia
+
+310.000 € · Kyparissia, Messenia, Greece · 75 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de 75 m² cuenta con un dormitorio, un baño, cocina equipada y chimenea, y se describe en buen estado. La terraza da a una piscina privada y ofrece vistas panorámicas al mar; la parcela de 2.176 m² conserva vegetación mediterránea natural y la costa está a unos 2,55 km. Piden 310.000 € (unos 4.133 €/m²).
+
+https://realhunt.co/es/deal/gr-kyparissia-house-310k-xvz7y0
 
 ### Bungalow renovado con jardín y aparcamiento en Kefalas
 
@@ -1064,6 +1592,78 @@ Esta maisonette de 75 m² se distribuye en dos niveles, con salón, cocina abier
 
 https://realhunt.co/es/deal/gr-xinovrysi-townhouse-220k-2184
 
+### Casa adosada equipada con vistas panorámicas y parcela privada en Makrilia
+
+240.000 € · Makrilia, Lasithi, Greece · 98 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de dos plantas de 98 m² tiene dos dormitorios, un baño principal y un segundo cuarto de ducha con inodoro. La cocina equipada, la chimenea, el aire acondicionado y la calefacción central de gasóleo se complementan con ventanas de triple acristalamiento, alarma, zona de barbacoa y horno de leña, además de una parcela privada de 186 m² y vistas panorámicas. Piden 240.000 € (unos 2.449 €/m²).
+
+https://realhunt.co/es/deal/gr-makrilia-townhouse-240k-rih2bs
+
+### Casa independiente con jardín privado junto a la playa de Agios Georgios
+
+250.000 € · Agios Georgios Argiradon, Corfu, Greece · 75 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Construida en 2010, esta casa independiente de 74,53 m² está en buen estado y es habitable; cuenta con dos dormitorios, salón con cocina abierta y un baño. El jardín privado de 185,16 m² ofrece espacio exterior, y la playa de arena está a 500 metros, con tiendas y cafeterías a poca distancia a pie. Piden 250.000 € (unos 3.333 €/m²).
+
+https://realhunt.co/es/deal/gr-agios-georgios-argiradon-house-250k-0zhtgz
+
+### Adosado amueblado de dos dormitorios con jardín en Chaniotis
+
+260.000 € · Chaniotis, Chalkidiki, Greece · 80 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 80 m² se distribuye en dos plantas y cuenta con dos dormitorios, salón con cocina abierta, chimenea, un baño y un aseo adicional. Está en buen estado y dispone de jardín cuidado y aparcamiento privado, a 1.000 metros del mar y a 700 metros del centro del pueblo. Piden 260.000 € (unos 3.250 €/m²).
+
+https://realhunt.co/es/deal/gr-chaniotis-townhouse-260k-e4honf
+
+### Casa de dos dormitorios bien cuidada a 100 metros del mar en Skopelos
+
+260.000 € · Skopelos, Sporades, Greece · 75 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Construida en 2012, esta casa independiente de 75 m² está en excelente estado y cuenta con dos dormitorios, un baño y una cocina abierta al salón. También dispone de aire acondicionado, cocina equipada y balcón; el mar está a solo 100 metros. Piden 260.000 € (unos 3.467 €/m²).
+
+https://realhunt.co/es/deal/gr-skopelos-house-260k-8h78hw
+
+### Vistas al mar y piscina privada en esta casa de Kyrianna
+
+275.000 € · Kyrianna, Rethymno, Greece · 71 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de 71 m² cuenta con dos dormitorios, un baño y una zona diáfana de cocina y salón con electrodomésticos modernos. La parcela de 405 m² incluye jardín, terraza bajo pérgola y piscina privada de 18 m², con vistas al mar; el pueblo está a unos 6 km de la costa norte. Piden 275.000 € (unos 3.873 €/m²).
+
+https://realhunt.co/es/deal/gr-kyrianna-house-275k-93oh2p
+
+### Villa amueblada con amplio jardín en Katerini
+
+300.000 € · Katerini, Pieria, Greece · 75 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta villa amueblada de 75 m² tiene dos dormitorios, un baño y una zona diáfana de salón y cocina. Construida en 2003 y lista para entrar a vivir, cuenta con aire acondicionado, suelos de baldosa, parcela ajardinada de 800 m², amplias terrazas, garaje cubierto para dos coches, almacén y quiosco con barbacoa; el mar está a 150 metros. Piden 300.000 € (unos 4.000 €/m²).
+
+https://realhunt.co/es/deal/gr-katerini-villa-300k-p0x84t
+
+### Casa de nueva construcción con jardín en Peratata
+
+315.000 € · Peratata, Kefalonia, Greece · 83 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de una sola planta, de nueva construcción, tiene 83 metros cuadrados, dos dormitorios con baño en suite y una zona diáfana de salón y comedor. El jardín acondicionado, los patios con pérgola y el aparcamiento privado ofrecen espacio exterior; cuenta con calefacción aerotérmica y aire acondicionado, y está cerca de las playas y a pocos minutos en coche de Argostoli. Piden 315.000 € (unos 3.795 €/m²).
+
+https://realhunt.co/es/deal/gr-peratata-house-315k-i8ut2v
+
+### Villa lista para entrar a vivir con piscina privada y vistas a la montaña en Darmarochori
+
+315.000 € · Darmarochori, Chania, Greece · 61 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 61 m² cuenta con dos dormitorios, dos baños y una sala de estar con cocina abierta, aire acondicionado y estufa de leña. El jardín ajardinado incluye piscina privada, barbacoa y ducha exterior; la playa más cercana está a siete minutos en coche. Piden 315.000 € (unos 5.164 €/m²).
+
+https://realhunt.co/es/deal/gr-darmarochori-villa-315k-32zkfp
+
+### Piscina climatizada y vistas a la montaña en este bungalow en Stylos
+
+315.000 € · Stylos, Apokoronas, Greece · 65 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Este bungalow de 65 m² cuenta con dos dormitorios dobles, una sala de estar diáfana y una cocina recién instalada, y se anuncia listo para entrar a vivir. Su parcela de 800 m² incluye una piscina climatizada de 30 m², una terraza cubierta, una terraza en la azotea y vistas a la montaña; la playa de Kalyves está a 8,1 km. Piden 315.000 € (unos 4.846 €/m²).
+
+https://realhunt.co/es/deal/gr-stylos-bungalow-315k-c2yg54
+
 ### Bungalow renovado con jardín y estufa en Neo Chorio
 
 159.025 € · Neo Chorio, Chania, Greece · 47 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
@@ -1071,6 +1671,14 @@ https://realhunt.co/es/deal/gr-xinovrysi-townhouse-220k-2184
 Esta vivienda renovada y de una sola planta tiene una zona abierta de salón y cocina, un dormitorio y un baño. También cuenta con un jardín plantado, dos terrazas, aparcamiento privado fuera de la vía y una estufa de leña. Piden 159.025 € (unos 3.384 €/m²).
 
 https://realhunt.co/es/deal/gr-neo-chorio-bungalow-159k-6117
+
+### Casa adosada de dos plantas con piscina y amplio terreno en Nea Fokea
+
+160.000 € · Nea Fokea, Chalkidiki, Greece · 36 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas y 36 m² cuenta con un dormitorio, cocina y salón diáfanos y un baño. El anuncio indica que se construyó en 2026 e incluye aire acondicionado, jardín, aparcamiento, trastero y piscina, en una parcela de 3.100 m². Piden 160.000 € (unos 4.444 €/m²).
+
+https://realhunt.co/es/deal/gr-nea-fokea-townhouse-160k-7oblc3
 
 ### Casa adosada de dos dormitorios con balcón y vistas al mar en Paliouri
 
@@ -1112,6 +1720,38 @@ Construida en 2007, esta casa independiente de piedra tiene 108 m² de superfici
 
 https://realhunt.co/es/deal/gr-mariolata-stone-house-mountain-garden-230k
 
+### Casa de dos plantas con vistas al mar y piscina comunitaria en Agia Paraskevi
+
+265.000 € · Agia Paraskevi, Rethymno, Greece · 75 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas ofrece aproximadamente 75 m², con una zona diáfana de salón, comedor y cocina, un baño y dos dormitorios. Cuenta con una veranda cubierta y una terraza superior con pérgolas y vistas al mar y al campo; los residentes pueden usar la piscina comunitaria y la playa está a 4,5 km. Piden 265.000 € (unos 3.533 €/m²).
+
+https://realhunt.co/es/deal/gr-agia-paraskevi-house-265k-b27jig
+
+### Casa moderna de dos dormitorios con balcón y vistas al mar en Myli
+
+270.000 € · Myli, Argolis, Greece · 92 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de 92 m² dispone de dos dormitorios, salón y cocina abierta en la planta baja, además de un aseo y un baño en la planta superior. Cuenta con bomba de calor, aire acondicionado, balcón con vistas al mar y aparcamiento descubierto; el mar está a poca distancia a pie. Piden 270.000 € (unos 2.935 €/m²).
+
+https://realhunt.co/es/deal/gr-myli-house-270k-iuej3j
+
+### Casa adosada con vistas al mar y a la roca de Monemvasia
+
+300.000 € · Monemvasia, Laconia, Greece · 100 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de 100 m², construida en 2005, dispone de dos dormitorios, un baño, un aseo independiente, cocina, salón y ático distribuidos en varios niveles. Está en muy buen estado y cuenta con calefacción independiente de gasóleo y aire acondicionado; el mar queda a 20 metros y desde las zonas exteriores se ve la roca de Monemvasia. Piden 300.000 € (unos 3.000 €/m²).
+
+https://realhunt.co/es/deal/gr-monemvasia-townhouse-300k-p6o5if
+
+### Villa con vistas al mar, piscina privada y jardín en Katomeri
+
+310.000 € · Katomeri, Lefkada, Greece · 70 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 70 m² cuenta con dos dormitorios, dos baños, salón y cocina contigua, además de dos pequeños espacios abuhardillados. Dispone de piscina privada de 8 × 3,5 m, barbacoa y una parcela exclusiva de 742 m², con vistas al mar Jónico; la playa de Limonari está a 2 km. Piden 310.000 € (unos 4.429 €/m²).
+
+https://realhunt.co/es/deal/gr-katomeri-villa-310k-f2d5mv
+
 ### Piso reformado y amueblado de 2 dormitorios con aire acondicionado en Dryopida, Kea-Kythnos
 
 180.000 € · Dryopida, Kea-Kythnos · 65 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-11-27
@@ -1128,6 +1768,14 @@ Esta casa adosada de 85 m² tiene tres dormitorios, dos baños y dos plantas, co
 
 https://realhunt.co/es/deal/gr-metamorfosi-townhouse-190k-6129
 
+### Casa con olivar, jardín y azotea en Aggeliana
+
+210.000 € · Aggeliana, Rethymno, Greece · 68 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+La casa de 68 m² tiene una zona abierta de salón y comedor con estufa de leña, cocina equipada, dos dormitorios y un moderno baño con ducha. La parcela de 370 m² cuenta con jardín y porche cubierto, y se incluye un olivar independiente de 950 m²; la azotea ofrece vistas al campo. Piden 210.000 € (unos 3.088 €/m²).
+
+https://realhunt.co/es/deal/gr-aggeliana-house-210k-0rcssh
+
 ### Casa con dos apartamentos y vistas al golfo y la ciudad en Makrinitsa
 
 220.000 € · Makrinitsa, Magnesia, Greece · 105 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
@@ -1136,6 +1784,22 @@ Esta casa de dos plantas, de 105 m², se construyó en 1986 y está distribuida 
 
 https://realhunt.co/es/deal/gr-makrinitsa-house-220k-2224
 
+### Casa adosada amueblada con jardín privado cerca de la playa en Pefkochori
+
+250.000 € · Pefkochori, Chalkidiki, Greece · 55 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda amueblada de 55 m² tiene un dormitorio, salón con cocina abierta y un baño moderno. Construida en 1999, dispone de calefacción eléctrica, aire acondicionado, chimenea, calentador solar de agua y jardín privado; la playa está a 200 metros y el centro del pueblo, a 400 metros. Piden 250.000 € (unos 4.545 €/m²).
+
+https://realhunt.co/es/deal/gr-pefkochori-townhouse-250k-khzbdf
+
+### Casa adosada de tres plantas con jardín privado junto al mar en Neapoli
+
+280.000 € · Neapoli, Greece · 94 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de 94 m² se distribuye en tres plantas y tiene dos dormitorios, dos baños, salón diáfano y cocina. Cuenta con un jardín privado de 158 m² y verandas con vistas al mar; un sendero por el jardín comunitario lleva directamente hasta el mar. Piden 280.000 € (unos 2.979 €/m²).
+
+https://realhunt.co/es/deal/gr-neapoli-townhouse-280k-dk1ko0
+
 ### Casa con vistas a la montaña y dos espacios independientes en Tsitalia
 
 215.000 € · Tsitalia, Arcadia, Greece · 113 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
@@ -1143,6 +1807,14 @@ https://realhunt.co/es/deal/gr-makrinitsa-house-220k-2224
 Esta propiedad de 113 m² en una parcela de 303 m² consta de dos espacios independientes sin conexión interior: un apartamento en planta baja de 38,63 m² y la vivienda principal de 74,34 m². La vivienda principal se construyó en 1995 y tiene dos dormitorios, cocina y salón; se ofrece amueblada y equipada con electrodomésticos. La propiedad disfruta de vistas a la montaña y al paisaje. Piden 215.000 € (unos 1.903 €/m²).
 
 https://realhunt.co/es/deal/gr-tsitalia-house-215k-2175
+
+### Casa de tres plantas con parcela de 676 m² en Kalyvia Livadiou
+
+260.000 € · Kalyvia Livadiou, Boeotia, Greece · 96 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta vivienda de 96 m² se distribuye en tres niveles e incluye salón-comedor, cocina abierta y chimenea, además de tres dormitorios y tres baños. Tiene el uso exclusivo de una parcela de 676 m² y se describe como un refugio de montaña cerca de la estación de esquí de Parnassos. Piden 260.000 € (unos 2.708 €/m²).
+
+https://realhunt.co/es/deal/gr-kalyvia-livadiou-house-260k-eyh5rs
 
 ### Casa amueblada de dos dormitorios con chimenea en Viranepiskopi
 

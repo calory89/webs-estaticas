@@ -1,6 +1,6 @@
 # Casas baratas en Irlanda: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 5 casas en venta en Irlanda, revisadas una a una por una persona. En Irlanda, el precio de salida mediano de esas 5 casas es de 220.000 € (1.901 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 170.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 2,5–3,5% del precio de una casa en Irlanda (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Irlanda es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 6 casas en venta en Irlanda, revisadas una a una por una persona. En Irlanda, el precio de salida mediano de esas 6 casas es de 230.000 € (1.901 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 170.000 € y la más cara, 275.000 €. Los impuestos y gastos de compra suman alrededor del 2,5–3,5% del precio de una casa en Irlanda (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de Irlanda es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/ireland · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/ireland.json · PDF: https://realhunt.co/data/countries/ireland.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/ireland.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 5 (muestra pequeña) |
-| Precio de salida mediano | 220.000 € |
+| Casas en RealHunt | 6 (muestra pequeña) |
+| Precio de salida mediano | 230.000 € |
 | Precio mediano por m² | 1.901 € (5 casas de superficie conocida) |
 | Superficie mediana | 102 m² |
-| La más barata y la más cara | 170.000 € · 230.000 € |
+| La más barata y la más cara | 170.000 € · 275.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 80 |
 | Impuestos y gastos de compra | 2,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones para que los extranjeros compren viviendas en Irlanda, y ser propietario no da derecho a vivir allí. |
@@ -31,7 +31,7 @@ Fuentes:
 - https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx
 - https://www.globalpropertyguide.com/Europe/Ireland/buying-guide
 
-## Las 5 casas, de mejor a peor nota
+## Las 6 casas, de mejor a peor nota
 
 ### Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo
 
@@ -72,3 +72,11 @@ https://realhunt.co/es/deal/ie-cloongoonagh-cottage-175k-2747
 Un piso de planta baja en la promoción Pebble Beach en Tramore, a distancia de paseo de la playa y del paseo marítimo, situado entre césped con vistas a la bahía desde la finca. Aproximadamente 76 m²: una sala de estar, comedor y cocina de planta abierta muy grande con chimenea, dos dormitorios dobles (el principal con baño en suite) y un segundo baño. Las fotos muestran que está recién pintado, limpio y listo para usar, con puertas de patio hacia la zona verde. BER B. Se llega a la ciudad de Waterford con autobuses regulares. Cuota de administración para 2026: 1.025 euros al año.
 
 https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k
+
+### Casa moderna de tres dormitorios con patio cubierto en Castlerea
+
+275.000 € · Castlerea, Roscommon, Ireland · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de tres dormitorios cuenta con un salón luminoso, una cocina moderna equipada y un baño moderno. Se describe en excelente estado y dispone de un despacho o sala de juegos lateral y un patio trasero cubierto con bañera de hidromasaje. Piden 275.000 €.
+
+https://realhunt.co/es/deal/ie-castlerea-house-275k-5oyc63

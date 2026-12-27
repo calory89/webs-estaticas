@@ -1,6 +1,6 @@
 # Casas baratas en Austria: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 3 casas en venta en Austria, revisadas una a una por una persona. En Austria, el precio de salida mediano de esas 3 casas es de 149.000 € (993 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 139.000 € y la más cara, 197.000 €. Con 3 casas la muestra es pequeña, así que la mediana de Austria es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 4 casas en venta en Austria, revisadas una a una por una persona. En Austria, el precio de salida mediano de esas 4 casas es de 197.000 € (1.951 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 139.000 € y la más cara, 279.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Austria es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/austria · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/austria.json · PDF: https://realhunt.co/data/countries/austria.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/austria.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
-| Precio de salida mediano | 149.000 € |
-| Precio mediano por m² | 993 € (3 casas de superficie conocida) |
+| Casas en RealHunt | 4 (muestra pequeña) |
+| Precio de salida mediano | 197.000 € |
+| Precio mediano por m² | 1.951 € (4 casas de superficie conocida) |
 | Superficie mediana | 150 m² |
-| La más barata y la más cara | 139.000 € · 197.000 € |
+| La más barata y la más cara | 139.000 € · 279.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
 
-## Las 3 casas, de mejor a peor nota
+## Las 4 casas, de mejor a peor nota
 
 ### Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirio
 
@@ -42,3 +42,11 @@ https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5
 Una casa de alrededor de 81 m² de los años 50 en el pueblo de vinos de Altruppersdorf en el Weinviertel, que el agente describe como generalmente renovada: ventanas de triple acristalamiento en 2022, tejado nuevo e instalación eléctrica nueva en 2023, aislamiento del tejado y una calefacción central de pellets de 2023 que también calienta el agua. Arriba están la sala de estar, una cocina equipada con comedor, un dormitorio y un cuarto de ducha; abajo un segundo dormitorio, un trastero y un garaje de 22 m². Las fotos muestran habitaciones luminosas y modernas y una amplia vista sobre la campiña. Los 1.011 m² de terreno incluyen una parcela de jardín de 841 m² a pocos minutos a pie.
 
 https://realhunt.co/es/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k
+
+### Un amplio jardín y una casita de abejas tradicional en una casa en Sankt Margareten im Rosental
+
+279.000 € · Sankt Margareten im Rosental, Kärnten, Austria · 143 m² · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de seis habitaciones ofrece 143 m² repartidos en tres plantas, con dos baños, sótano y un balcón con vistas a las laderas boscosas. El jardín de 1.576 m² cuenta con árboles maduros y frutales, además de una casita tradicional de madera para abejas y otra construcción auxiliar. Piden 279.000 € (unos 1.951 €/m²).
+
+https://realhunt.co/es/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6

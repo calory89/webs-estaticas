@@ -29,14 +29,14 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 
 ### Best homes in Norway
 
+- [€117,312 · Updated three-level house with a large terrace in Eidså](https://realhunt.co/deal/no-eidsa-house-117k-664477) · Eidså, Vanylven, Norway · score 91 · 162 m² · 3 bed
 - [€195,986 · Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045) · Syvde, Vanylven, Norway · score 90 · 314 m² · 5 bed
 - [€149,647 · Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · score 89 · 275 m² · 5 bed
 - [€98,973 · 1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · score 89 · 197 m² · 4 bed
-- [€103,235 · Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517) · Sørreisa, Troms, Norway · score 88 · 78 m² · 5 bed
-- [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
-- [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
+- [€164,238 · Spacious two-level house with garage and sea nearby in Ballangen](https://realhunt.co/deal/no-ballangen-house-164k-709674) · Ballangen, Nordland, Norway · score 88 · 159 m² · 3 bed
+- [€83,526 · Well-kept cabin with lake views and a sunny terrace in Landåsbygda](https://realhunt.co/deal/no-landasbygda-cabin-84k-547360) · Landåsbygda, Innlandet, Norway · score 88 · 50 m² · 2 bed
 
-[All 96 homes in Norway](https://realhunt.co/homes/norway)
+[All 126 homes in Norway](https://realhunt.co/homes/norway)
 
 [Costs, taxes and sources for Norway](https://realhunt.co/costs/norway) · [Buying-cost calculator for Norway](https://realhunt.co/buying-costs/norway) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -45,11 +45,11 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [Norway vs United States](https://realhunt.co/countries/norway-vs-united-states)
 - [Norway vs Denmark](https://realhunt.co/countries/denmark-vs-norway)
 - [Norway vs France](https://realhunt.co/countries/france-vs-norway)
-- [Norway vs Sweden](https://realhunt.co/countries/norway-vs-sweden)
 - [Norway vs Spain](https://realhunt.co/countries/norway-vs-spain)
+- [Norway vs Sweden](https://realhunt.co/countries/norway-vs-sweden)
 - [Norway vs Greece](https://realhunt.co/countries/greece-vs-norway)
 - [Norway vs Italy](https://realhunt.co/countries/italy-vs-norway)
-- [Norway vs Canada](https://realhunt.co/countries/canada-vs-norway)
+- [Norway vs South Africa](https://realhunt.co/countries/norway-vs-south-africa)
 
 ### Sources
 

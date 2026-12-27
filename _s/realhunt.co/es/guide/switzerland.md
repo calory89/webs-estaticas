@@ -44,11 +44,11 @@ Impuesto sobre los ingresos por alquiler: Los no residentes tributan por el rend
 - [Suiza vs Estados Unidos](https://realhunt.co/es/countries/switzerland-vs-united-states)
 - [Suiza vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-switzerland)
 - [Suiza vs Francia](https://realhunt.co/es/countries/france-vs-switzerland)
-- [Suiza vs Suecia](https://realhunt.co/es/countries/sweden-vs-switzerland)
 - [Suiza vs España](https://realhunt.co/es/countries/spain-vs-switzerland)
+- [Suiza vs Suecia](https://realhunt.co/es/countries/sweden-vs-switzerland)
 - [Suiza vs Grecia](https://realhunt.co/es/countries/greece-vs-switzerland)
 - [Suiza vs Italia](https://realhunt.co/es/countries/italy-vs-switzerland)
-- [Suiza vs Noruega](https://realhunt.co/es/countries/norway-vs-switzerland)
+- [Suiza vs Sudáfrica](https://realhunt.co/es/countries/south-africa-vs-switzerland)
 
 ### Fuentes
 

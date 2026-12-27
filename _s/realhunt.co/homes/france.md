@@ -1,4 +1,4 @@
-Title: Houses for sale in France (397, from €28,000) · RealHunt
+Title: Houses for sale in France (480, from €28,000) · RealHunt
 URL: https://realhunt.co/homes/france
 Updated: 2026-12-27
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 27 December 2026. Jump to the homes
 
-397 homes from €28,000 median €123,000
+480 homes from €28,000 median €130,800
 
 ### Three picks from this list
 
@@ -15,22 +15,22 @@ List last changed 27 December 2026. Jump to the homes
 - [CheapestNew€28,000Town house with three bedrooms and a games room 10 minutes from the TGVMontbard, Côte-d'Or124 m² · 3 bed · €226/m² · 7 days on RealHunt](https://realhunt.co/deal/fr-montbard-townhouse-28k-i9hp)
 - [Most space for the moneyNew€53,000Stone house from 1701 with six bedrooms and a fruit-tree garden on 2,004 m²Outremécourt, Haute-Marne226 m² · 6 bed · €235/m² · 7 days on RealHunt](https://realhunt.co/deal/fr-outremecourt-house-53k-nmcy)
 
-RealHunt lists 397 houses for sale in France today, priced from €28,000 to €290,000. The cheapest costs €28,000: [Town house with three bedrooms and a games room 10 minutes from the TGV in Montbard](https://realhunt.co/deal/fr-montbard-townhouse-28k-i9hp), in Montbard (124 m², 3 bedrooms). The median price is €123,000 (€1,008/m²), against €119,000 (€828/m²) for the 3352 homes on RealHunt in 45 countries.
+RealHunt lists 480 houses for sale in France today, priced from €28,000 to €315,000. The cheapest costs €28,000: [Town house with three bedrooms and a games room 10 minutes from the TGV in Montbard](https://realhunt.co/deal/fr-montbard-townhouse-28k-i9hp), in Montbard (124 m², 3 bedrooms). The median price is €130,800 (€1,106/m²), against €140,480 (€943/m²) for the 4451 homes on RealHunt in 48 countries.
 
 Homes
-397
+480
 
 From
 [€28,000](https://realhunt.co/deal/fr-montbard-townhouse-28k-i9hp)
 
 Median price
-€123,000
+€130,800
 
 Median per m²
-€1,008/m²
+€1,106/m²
 
 Median size
-118 m²
+120 m²
 
 Top score
 92
@@ -45,7 +45,7 @@ Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 397, by score
+### The 30 best of 480, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=France)
 
@@ -80,11 +80,11 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 87New€95,000Stone village house with two fireplaces, attic rooms and outbuildingsChampagne-et-Fontaine, Dordogne162 m² · 3 bed · €586/m² · 7 days on RealHuntA character house of 162 m² on a 364 m² plot in the quiet village of Champagne-et-Fontaine (Dordogne), walking distance from the village bar, a…](https://realhunt.co/deal/fr-champagne-et-fontaine-house-95k-9awy)
 - [Score 87New€88,000Pair of 18th-century stone houses with a cantou hearth and a verandaSaint-Sulpice-d'Excideuil, Dordogne190 m² · 5 bed · €463/m² · 7 days on RealHuntTwo stone houses built at the end of the 18th century in Saint-Sulpice-d'Excideuil (Dordogne), 10 minutes from all amenities, 190 m² in all on an…](https://realhunt.co/deal/fr-saint-sulpice-d-excideuil-house-88k-1ohz)
 
-Showing the 30 best-scored of 397 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 480 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 397
+### Compare the 30 cheapest of 480
 
-Median price per m² of this list: €1,008/m².
+Median price per m² of this list: €1,106/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Town house with three bedrooms and a games room 10 minutes from the TGV in Montbard](https://realhunt.co/deal/fr-montbard-townhouse-28k-i9hp) | Montbard, Côte-d'Or | €28,000 | 124 m² | €226/m² | 3 | 83 | 20 Dec 2026
@@ -118,21 +118,21 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [2-bed country cottage in a lovely hamlet](https://realhunt.co/deal/DdEOA5_llrJ) | Exideuil-sur-Vienne, Nouvelle-Aquitaine | €56,000 | · | · | 2 | 79 | 23 Sep 2026
 [2-bedroom cottage with barn and land in Exideuil-sur-Vienne, Charente](https://realhunt.co/deal/fr-exideuil-sur-vienne-holiday-cottage-barn-plot-56k) | Exideuil-sur-Vienne, Charente | €56,000 | 84 m² | €667/m² | 2 | 87 | 28 Nov 2026
 
-### The 397 homes in numbers
+### The 480 homes in numbers
 
-- Size: half of them have 118 m² or more. The largest has 386 m²: [Six-Bedroom Manor House with Pool and 3-Acre Grounds in Tonneins](https://realhunt.co/deal/fr-tonneins-house-265k-681708).
-- Bedrooms: 14 with 1 bedroom, 91 with 2, 150 with 3, 139 with 4 or more; 3 listings do not say.
-- Type: 11 apartments and 379 houses.
-- Setting: 1 by the sea, 329 in villages, 41 in towns.
-- Where: Charente (35), Dordogne (22), Lot-et-Garonne (18), Burgundy (17), Languedoc (15), Vienne (15).
-- Lowest median price: Côte-d'Or, €49,000 across 5 homes. Highest: Pyrénées-Atlantiques, €227,000 across 3.
-- Extras named in the listings: 264 with a garden, 177 with a terrace, 192 with a garage, 35 with a pool, 149 with a fireplace, 2 with a sauna.
+- Size: half of them have 120 m² or more. The largest has 386 m²: [Six-Bedroom Manor House with Pool and 3-Acre Grounds in Tonneins](https://realhunt.co/deal/fr-tonneins-house-265k-681708).
+- Bedrooms: 17 with 1 bedroom, 109 with 2, 179 with 3, 172 with 4 or more; 3 listings do not say.
+- Type: 11 apartments and 460 houses.
+- Setting: 2 by the sea, 403 in villages, 48 in towns.
+- Where: Charente (36), Dordogne (30), Lot-et-Garonne (21), Vienne (18), Burgundy (17), Gironde (17).
+- Lowest median price: Côte-d'Or, €49,000 across 5 homes. Highest: Vaucluse, €300,000 across 4.
+- Extras named in the listings: 320 with a garden, 242 with a terrace, 253 with a garage, 62 with a pool, 168 with a fireplace, 2 with a sauna.
 - Scores: 71 to 92 out of 98. The best rated: [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k).
-- Newest, added 27 December 2026: [Six-Bedroom Manor House with Pool and 3-Acre Grounds in Tonneins](https://realhunt.co/deal/fr-tonneins-house-265k-681708). 368 of these homes were added in the last 30 days.
+- Newest, added 27 December 2026: [South-facing house with a garden and two fireplaces in Romagne](https://realhunt.co/deal/fr-romagne-house-116k-n27x66). 451 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €28,000 to €99,510, 132 homes with a median of 103 m², most often 2 bedrooms; from €99,900 to €139,900, 133 homes with a median of 117 m², most often 3 bedrooms; from €139,990 to €290,000, 132 homes with a median of 131 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €28,000 to €109,760, 160 homes with a median of 105 m², most often 3 bedrooms; from €110,000 to €149,950, 160 homes with a median of 121 m², most often 3 bedrooms; from €149,950 to €315,000, 160 homes with a median of 130 m², most often 3 bedrooms.
 
 ### Median price by region in France
 
@@ -144,76 +144,81 @@ Marseille | 1 | €54,000
 Le Mans | 1 | €55,000
 Nouvelle-Aquitaine | 2 | €56,000
 Loire | 1 | €56,000
-[Haute-Marne](https://realhunt.co/homes/france/haute-marne) | 7 | €59,000
 Grenoble | 1 | €59,000
 Le Havre | 1 | €59,990
 Perpignan | 2 | €60,000
 Rhône | 1 | €63,500
 [Ardennes](https://realhunt.co/homes/france/ardennes) | 3 | €68,500
-[Aveyron](https://realhunt.co/homes/france/aveyron) | 7 | €69,900
 [Puy-de-Dôme](https://realhunt.co/homes/france/puy-de-dome) | 4 | €70,000
+[Aveyron](https://realhunt.co/homes/france/aveyron) | 8 | €75,000
+[Haute-Marne](https://realhunt.co/homes/france/haute-marne) | 8 | €81,700
 Normandy | 2 | €87,500
 [Cher](https://realhunt.co/homes/france/cher) | 8 | €92,500
-[Saône-et-Loire](https://realhunt.co/homes/france/saone-et-loire) | 4 | €95,400
 [Aude](https://realhunt.co/homes/france/aude) | 9 | €98,000
 Limousin | 5 | €98,000
-[Creuse](https://realhunt.co/homes/france/creuse) | 5 | €99,000
 [Haute-Vienne](https://realhunt.co/homes/france/haute-vienne) | 10 | €99,999
-[Ariège](https://realhunt.co/homes/france/ariege) | 8 | €107,000
-[Tarn-et-Garonne](https://realhunt.co/homes/france/tarn-et-garonne) | 5 | €107,000
-[Vienne](https://realhunt.co/homes/france/vienne) | 15 | €109,000
+[Vienne](https://realhunt.co/homes/france/vienne) | 18 | €109,000
+[Ariège](https://realhunt.co/homes/france/ariege) | 12 | €109,000
 [Nièvre](https://realhunt.co/homes/france/nievre) | 3 | €110,000
 Aquitaine | 1 | €113,000
 [Languedoc](https://realhunt.co/homes/france/languedoc) | 15 | €115,000
 Midi-Pyrénées | 1 | €115,000
 [Indre](https://realhunt.co/homes/france/indre) | 10 | €116,600
-[Allier](https://realhunt.co/homes/france/allier) | 9 | €119,000
 Vosges | 1 | €119,000
 Meuse | 2 | €120,000
 [Burgundy](https://realhunt.co/homes/france/burgundy) | 17 | €123,000
 [Poitou-Charentes](https://realhunt.co/homes/france/poitou-charentes) | 10 | €123,050
 [Deux-Sèvres](https://realhunt.co/homes/france/deux-sevres) | 11 | €124,800
-[Lot](https://realhunt.co/homes/france/lot) | 3 | €125,000
 Morbihan | 1 | €125,080
-[Charente](https://realhunt.co/homes/france/charente) | 35 | €126,500
+[Charente](https://realhunt.co/homes/france/charente) | 36 | €127,000
 [Mayenne](https://realhunt.co/homes/france/mayenne) | 5 | €127,000
 Haute-Loire | 1 | €127,000
 [Brittany](https://realhunt.co/homes/france/brittany) | 13 | €129,000
+[Allier](https://realhunt.co/homes/france/allier) | 11 | €129,000
 [Lorraine](https://realhunt.co/homes/france/lorraine) | 4 | €129,000
 Île-de-France | 1 | €129,990
 [Corrèze](https://realhunt.co/homes/france/correze) | 6 | €130,800
-Alpes-de-Haute-Provence | 1 | €134,500
+[Alpes-de-Haute-Provence](https://realhunt.co/homes/france/alpes-de-haute-provence) | 3 | €134,500
 Orne | 2 | €137,900
-[Charente-Maritime](https://realhunt.co/homes/france/charente-maritime) | 5 | €138,000
+[Tarn-et-Garonne](https://realhunt.co/homes/france/tarn-et-garonne) | 6 | €139,000
 Haute-Garonne | 2 | €140,000
-[Finistère](https://realhunt.co/homes/france/finistere) | 3 | €142,425
-[Lot-et-Garonne](https://realhunt.co/homes/france/lot-et-garonne) | 18 | €143,800
-[Gers](https://realhunt.co/homes/france/gers) | 9 | €144,000
-[Vendée](https://realhunt.co/homes/france/vendee) | 8 | €145,000
-Landes | 1 | €147,000
+[Gers](https://realhunt.co/homes/france/gers) | 10 | €144,000
+[Vendée](https://realhunt.co/homes/france/vendee) | 9 | €145,000
+[Lot-et-Garonne](https://realhunt.co/homes/france/lot-et-garonne) | 21 | €145,800
 Picardy | 1 | €147,500
 [Indre-et-Loire](https://realhunt.co/homes/france/indre-et-loire) | 6 | €148,400
 Nord | 1 | €148,400
+[Creuse](https://realhunt.co/homes/france/creuse) | 8 | €149,000
 Champagne-Ardenne | 1 | €149,000
 [Hautes-Pyrénées](https://realhunt.co/homes/france/hautes-pyrenees) | 6 | €149,500
 [Pyrénées-Orientales](https://realhunt.co/homes/france/pyrenees-orientales) | 4 | €149,900
 Centre-Val de Loire | 1 | €149,900
-[Dordogne](https://realhunt.co/homes/france/dordogne) | 22 | €149,950
 [Auvergne](https://realhunt.co/homes/france/auvergne) | 4 | €150,000
+[Dordogne](https://realhunt.co/homes/france/dordogne) | 30 | €159,000
+[Saône-et-Loire](https://realhunt.co/homes/france/saone-et-loire) | 6 | €160,000
 [Côtes-d'Armor](https://realhunt.co/homes/france/cotes-d-armor) | 5 | €160,000
-Haute-Saône | 2 | €160,000
+[Haute-Saône](https://realhunt.co/homes/france/haute-saone) | 3 | €160,000
 [Provence](https://realhunt.co/homes/france/provence) | 3 | €168,000
-[Hérault](https://realhunt.co/homes/france/herault) | 6 | €175,000
-Tarn | 1 | €185,000
-[Ardèche](https://realhunt.co/homes/france/ardeche) | 3 | €192,000
 Manche | 2 | €198,000
-Seine-Maritime | 1 | €209,000
-[Gironde](https://realhunt.co/homes/france/gironde) | 9 | €212,000
 [Pas-de-Calais](https://realhunt.co/homes/france/pas-de-calais) | 4 | €220,000
 [Pyrénées-Atlantiques](https://realhunt.co/homes/france/pyrenees-atlantiques) | 3 | €227,000
+[Charente-Maritime](https://realhunt.co/homes/france/charente-maritime) | 9 | €231,000
+[Ardèche](https://realhunt.co/homes/france/ardeche) | 6 | €235,000
+[Finistère](https://realhunt.co/homes/france/finistere) | 6 | €246,000
+[Seine-Maritime](https://realhunt.co/homes/france/seine-maritime) | 3 | €249,900
+[Gironde](https://realhunt.co/homes/france/gironde) | 17 | €255,000
+[Lot](https://realhunt.co/homes/france/lot) | 9 | €259,000
+[Hérault](https://realhunt.co/homes/france/herault) | 10 | €260,000
+[Var](https://realhunt.co/homes/france/var) | 7 | €265,000
+Tarn | 2 | €265,000
 Loiret | 1 | €265,000
+Landes | 2 | €269,000
 Seine-et-Marne | 1 | €270,000
+Drôme | 1 | €279,900
 Ille-et-Vilaine | 1 | €290,000
+[Gard](https://realhunt.co/homes/france/gard) | 3 | €295,000
+Oise | 2 | €297,000
+[Vaucluse](https://realhunt.co/homes/france/vaucluse) | 4 | €300,000
 
 ### Buying costs and rules for foreigners in France
 
@@ -225,7 +230,7 @@ Can buy freely
 
 Can foreigners buy? Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer.
 
-Taxes and fees add about 7 to 8.5% to the price: Transfer taxes (droits de mutation) of about 5.8%, or about 6.3% in departments that raised their rate for 2025 to March 2028; notary fee (émoluments) on a sliding scale from 3.87% down to 0.799% plus 20% VAT, about 1.3% on a €150,000 home; land security contribution (contribution de sécurité immobilière) 0.10%; disbursements (débours) of about €800 to €1,200; the agent fee is usually built into the advertised price (FAI) and paid by the seller, sometimes shared. On the median home on this page (€123,000) that is €8,610 to €10,455, so €131,610 to €133,455 in all.
+Taxes and fees add about 7 to 8.5% to the price: Transfer taxes (droits de mutation) of about 5.8%, or about 6.3% in departments that raised their rate for 2025 to March 2028; notary fee (émoluments) on a sliding scale from 3.87% down to 0.799% plus 20% VAT, about 1.3% on a €150,000 home; land security contribution (contribution de sécurité immobilière) 0.10%; disbursements (débours) of about €800 to €1,200; the agent fee is usually built into the advertised price (FAI) and paid by the seller, sometimes shared. On the median home on this page (€130,800) that is €9,156 to €11,118, so €139,956 to €141,918 in all.
 
 At the same percentages: on €40,000, €2,800 to €3,400; on €80,000, €5,600 to €6,800; on €150,000, €10,500 to €12,750.
 
@@ -237,18 +242,18 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 3 of the 397 listings give no floor area, so their price per m² cannot be compared.
+- 5 of the 480 listings give no floor area, so their price per m² cannot be compared.
 - 9 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 3 of 397 are close to a motorway, a railway or an airport (high on our noise check).
-- 15 of 397 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 2 of 397 show an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on buying costs (36/100 on average) and highest on distance to an airport (78/100).
+- 3 of 480 are close to a motorway, a railway or an airport (high on our noise check).
+- 15 of 480 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 2 of 480 show an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on buying costs (36/100 on average) and highest on distance to an airport (79/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in France cost?
 
-Asking prices run from €28,000 to €290,000 across 397 homes. The median is €123,000, or €1,008/m².
+Asking prices run from €28,000 to €315,000 across 480 homes. The median is €130,800, or €1,106/m².
 
 #### What is the cheapest house for sale in France?
 
@@ -260,43 +265,43 @@ Yes. Foreigners can buy property in France without major restrictions, and non-E
 
 #### What are the buying costs in France?
 
-About 7 to 8.5% on top of the price: Transfer taxes (droits de mutation) of about 5.8%, or about 6.3% in departments that raised their rate for 2025 to March 2028; notary fee (émoluments) on a sliding scale from 3.87% down to 0.799% plus 20% VAT, about 1.3% on a €150,000 home; land security contribution (contribution de sécurité immobilière) 0.10%; disbursements (débours) of about €800 to €1,200; the agent fee is usually built into the advertised price (FAI) and paid by the seller, sometimes shared. On the median home on this page (€123,000) that is €8,610 to €10,455. General information, not tax advice.
+About 7 to 8.5% on top of the price: Transfer taxes (droits de mutation) of about 5.8%, or about 6.3% in departments that raised their rate for 2025 to March 2028; notary fee (émoluments) on a sliding scale from 3.87% down to 0.799% plus 20% VAT, about 1.3% on a €150,000 home; land security contribution (contribution de sécurité immobilière) 0.10%; disbursements (débours) of about €800 to €1,200; the agent fee is usually built into the advertised price (FAI) and paid by the seller, sometimes shared. On the median home on this page (€130,800) that is €9,156 to €11,118. General information, not tax advice.
 
 #### Which region is cheapest in France?
 
-Among regions with at least 3 homes on RealHunt, Côte-d'Or has the lowest median price, €49,000 across 5 homes, and Pyrénées-Atlantiques the highest, €227,000.
+Among regions with at least 3 homes on RealHunt, Côte-d'Or has the lowest median price, €49,000 across 5 homes, and Vaucluse the highest, €300,000.
 
 ### More searches in France
 
-By budget [Under €40,000 5](https://realhunt.co/homes/france/under-40000) [Under €50,000 17](https://realhunt.co/homes/france/under-50000) [Under €60,000 45](https://realhunt.co/homes/france/under-60000) [Under €80,000 79](https://realhunt.co/homes/france/under-80000) [Under €100,000 137](https://realhunt.co/homes/france/under-100000) [Under €150,000 318](https://realhunt.co/homes/france/under-150000)
+By budget [Under €40,000 5](https://realhunt.co/homes/france/under-40000) [Under €50,000 17](https://realhunt.co/homes/france/under-50000) [Under €60,000 45](https://realhunt.co/homes/france/under-60000) [Under €80,000 79](https://realhunt.co/homes/france/under-80000) [Under €100,000 137](https://realhunt.co/homes/france/under-100000) [Under €150,000 328](https://realhunt.co/homes/france/under-150000) [Under €200,000 370](https://realhunt.co/homes/france/under-200000)
 
-By setting [Village houses 329](https://realhunt.co/homes/france/village-houses) [In town 41](https://realhunt.co/homes/france/in-town)
+By setting [Village houses 403](https://realhunt.co/homes/france/village-houses) [In town 48](https://realhunt.co/homes/france/in-town)
 
 By type [Apartments 11](https://realhunt.co/homes/france/apartments)
 
-By bedrooms [1 bedroom 14](https://realhunt.co/homes/france/1-bedroom) [2 bedrooms 91](https://realhunt.co/homes/france/2-bedroom) [3 bedrooms 150](https://realhunt.co/homes/france/3-bedroom) [4+ bedrooms 139](https://realhunt.co/homes/france/4-bedroom)
+By bedrooms [1 bedroom 17](https://realhunt.co/homes/france/1-bedroom) [2 bedrooms 109](https://realhunt.co/homes/france/2-bedroom) [3 bedrooms 179](https://realhunt.co/homes/france/3-bedroom) [4+ bedrooms 172](https://realhunt.co/homes/france/4-bedroom)
 
-By region [Charente 35](https://realhunt.co/homes/france/charente) [Dordogne 22](https://realhunt.co/homes/france/dordogne) [Lot-et-Garonne 18](https://realhunt.co/homes/france/lot-et-garonne) [Burgundy 17](https://realhunt.co/homes/france/burgundy) [Languedoc 15](https://realhunt.co/homes/france/languedoc) [Vienne 15](https://realhunt.co/homes/france/vienne) [Brittany 13](https://realhunt.co/homes/france/brittany) [Deux-Sèvres 11](https://realhunt.co/homes/france/deux-sevres) [Haute-Vienne 10](https://realhunt.co/homes/france/haute-vienne) [Indre 10](https://realhunt.co/homes/france/indre) [Poitou-Charentes 10](https://realhunt.co/homes/france/poitou-charentes) [Allier 9](https://realhunt.co/homes/france/allier) [Aude 9](https://realhunt.co/homes/france/aude) [Gers 9](https://realhunt.co/homes/france/gers) [Gironde 9](https://realhunt.co/homes/france/gironde) [Ariège 8](https://realhunt.co/homes/france/ariege) [Cher 8](https://realhunt.co/homes/france/cher) [Vendée 8](https://realhunt.co/homes/france/vendee) [Aveyron 7](https://realhunt.co/homes/france/aveyron) [Haute-Marne 7](https://realhunt.co/homes/france/haute-marne) [Corrèze 6](https://realhunt.co/homes/france/correze) [Hautes-Pyrénées 6](https://realhunt.co/homes/france/hautes-pyrenees) [Hérault 6](https://realhunt.co/homes/france/herault) [Indre-et-Loire 6](https://realhunt.co/homes/france/indre-et-loire)
+By region [Charente 36](https://realhunt.co/homes/france/charente) [Dordogne 30](https://realhunt.co/homes/france/dordogne) [Lot-et-Garonne 21](https://realhunt.co/homes/france/lot-et-garonne) [Vienne 18](https://realhunt.co/homes/france/vienne) [Burgundy 17](https://realhunt.co/homes/france/burgundy) [Gironde 17](https://realhunt.co/homes/france/gironde) [Languedoc 15](https://realhunt.co/homes/france/languedoc) [Brittany 13](https://realhunt.co/homes/france/brittany) [Ariège 12](https://realhunt.co/homes/france/ariege) [Allier 11](https://realhunt.co/homes/france/allier) [Deux-Sèvres 11](https://realhunt.co/homes/france/deux-sevres) [Gers 10](https://realhunt.co/homes/france/gers) [Haute-Vienne 10](https://realhunt.co/homes/france/haute-vienne) [Hérault 10](https://realhunt.co/homes/france/herault) [Indre 10](https://realhunt.co/homes/france/indre) [Poitou-Charentes 10](https://realhunt.co/homes/france/poitou-charentes) [Aude 9](https://realhunt.co/homes/france/aude) [Charente-Maritime 9](https://realhunt.co/homes/france/charente-maritime) [Lot 9](https://realhunt.co/homes/france/lot) [Vendée 9](https://realhunt.co/homes/france/vendee) [Aveyron 8](https://realhunt.co/homes/france/aveyron) [Cher 8](https://realhunt.co/homes/france/cher) [Creuse 8](https://realhunt.co/homes/france/creuse) [Haute-Marne 8](https://realhunt.co/homes/france/haute-marne)
 
-By area [Limousin 26](https://realhunt.co/homes/france/limousin)
+By area [Limousin 29](https://realhunt.co/homes/france/limousin)
 
-By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-france) [With a garden 264](https://realhunt.co/cheap-houses/with-garden-in-france) [With a pool 35](https://realhunt.co/cheap-houses/with-pool-in-france) [Stone houses 109](https://realhunt.co/cheap-houses/stone-houses-in-france) [Cabins and cottages 19](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [With a terrace 180](https://realhunt.co/cheap-houses/with-a-terrace-in-france) [Move-in ready 63](https://realhunt.co/cheap-houses/turnkey-in-france) [To renovate 27](https://realhunt.co/cheap-houses/to-renovate-in-france) [With land 70](https://realhunt.co/cheap-houses/with-land-in-france) [With a fireplace 149](https://realhunt.co/cheap-houses/with-fireplace-in-france) [With a garage 192](https://realhunt.co/cheap-houses/with-garage-in-france) [In the mountains 15](https://realhunt.co/cheap-houses/in-the-mountains-in-france) [Olive trees or vines 13](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-france) [Near an airport 50](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Under €500/m² 45](https://realhunt.co/cheap-houses/under-500-per-sqm-in-france) [Over 100 m² under €50,000 11](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-france) [Score 90+ 9](https://realhunt.co/cheap-houses/score-90-plus-in-france) [Hand-picked 7](https://realhunt.co/cheap-houses/editors-picks-in-france) [New this week 137](https://realhunt.co/cheap-houses/new-this-week-in-france) [Price cuts 6](https://realhunt.co/cheap-houses/price-drops-in-france) [Single-storey 21](https://realhunt.co/cheap-houses/single-storey-in-france) [Period features 52](https://realhunt.co/cheap-houses/with-period-features-in-france) [Quiet location 13](https://realhunt.co/cheap-houses/quiet-location-in-france) [Unusual buildings 4](https://realhunt.co/cheap-houses/unusual-buildings-in-france) [Fibre internet 10](https://realhunt.co/cheap-houses/with-fibre-internet-in-france) [Over 120 m² 185](https://realhunt.co/cheap-houses/over-120-sqm-in-france)
+By feature [Near a lake 4](https://realhunt.co/cheap-houses/near-a-lake-in-france) [With a garden 320](https://realhunt.co/cheap-houses/with-garden-in-france) [With a pool 62](https://realhunt.co/cheap-houses/with-pool-in-france) [Stone houses 126](https://realhunt.co/cheap-houses/stone-houses-in-france) [Cabins and cottages 25](https://realhunt.co/cheap-houses/cabins-and-cottages-in-france) [With a terrace 245](https://realhunt.co/cheap-houses/with-a-terrace-in-france) [Move-in ready 69](https://realhunt.co/cheap-houses/turnkey-in-france) [To renovate 27](https://realhunt.co/cheap-houses/to-renovate-in-france) [With land 92](https://realhunt.co/cheap-houses/with-land-in-france) [With a fireplace 168](https://realhunt.co/cheap-houses/with-fireplace-in-france) [With a garage 253](https://realhunt.co/cheap-houses/with-garage-in-france) [In the mountains 19](https://realhunt.co/cheap-houses/in-the-mountains-in-france) [Olive trees or vines 19](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-france) [Near an airport 70](https://realhunt.co/cheap-houses/near-an-airport-in-france) [Under €500/m² 45](https://realhunt.co/cheap-houses/under-500-per-sqm-in-france) [Over 100 m² under €50,000 11](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-france) [Score 90+ 9](https://realhunt.co/cheap-houses/score-90-plus-in-france) [Hand-picked 7](https://realhunt.co/cheap-houses/editors-picks-in-france) [New this week 220](https://realhunt.co/cheap-houses/new-this-week-in-france) [Price cuts 6](https://realhunt.co/cheap-houses/price-drops-in-france) [Single-storey 42](https://realhunt.co/cheap-houses/single-storey-in-france) [Period features 56](https://realhunt.co/cheap-houses/with-period-features-in-france) [Quiet location 13](https://realhunt.co/cheap-houses/quiet-location-in-france) [Unusual buildings 6](https://realhunt.co/cheap-houses/unusual-buildings-in-france) [Fibre internet 11](https://realhunt.co/cheap-houses/with-fibre-internet-in-france) [Over 80 m² 428](https://realhunt.co/cheap-houses/over-80-sqm-in-france) [Over 120 m² 228](https://realhunt.co/cheap-houses/over-120-sqm-in-france)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-france) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-france)
 
 By feature and budget [With a garden under €100,000 81](https://realhunt.co/cheap-houses/with-garden-under-100000-in-france) [Stone houses under €100,000 37](https://realhunt.co/cheap-houses/stone-houses-under-100000-in-france) [Move-in ready under €100,000 22](https://realhunt.co/cheap-houses/turnkey-under-100000-in-france) [Village houses under €50,000 15](https://realhunt.co/cheap-houses/village-houses-under-50000-in-france)
 
-In pounds and dollars [Under £50,000 39](https://realhunt.co/cheap-houses/under-50000-pounds-in-france) [Under £100,000 187](https://realhunt.co/cheap-houses/under-100000-pounds-in-france) [Under $50,000 8](https://realhunt.co/cheap-houses/under-50000-dollars-in-france) [Under $100,000 106](https://realhunt.co/cheap-houses/under-100000-dollars-in-france)
+In pounds and dollars [Under £50,000 39](https://realhunt.co/cheap-houses/under-50000-pounds-in-france) [Under £100,000 190](https://realhunt.co/cheap-houses/under-100000-pounds-in-france) [Under $50,000 8](https://realhunt.co/cheap-houses/under-50000-dollars-in-france) [Under $100,000 106](https://realhunt.co/cheap-houses/under-100000-dollars-in-france)
 
-Near a city [Near Lyon 10](https://realhunt.co/cheap-houses/near-lyon) [Near Toulouse 41](https://realhunt.co/cheap-houses/near-toulouse)
+Near a city [Near Paris 7](https://realhunt.co/cheap-houses/near-paris) [Near Lyon 14](https://realhunt.co/cheap-houses/near-lyon) [Near Toulouse 50](https://realhunt.co/cheap-houses/near-toulouse)
 
-Neighbouring countries [Spain 243](https://realhunt.co/homes/spain) [Italy 135](https://realhunt.co/homes/italy) [Switzerland 8](https://realhunt.co/homes/switzerland) [Germany 19](https://realhunt.co/homes/germany) [Belgium 3](https://realhunt.co/homes/belgium)
+Neighbouring countries [Spain 343](https://realhunt.co/homes/spain) [Italy 219](https://realhunt.co/homes/italy) [Switzerland 8](https://realhunt.co/homes/switzerland) [Germany 27](https://realhunt.co/homes/germany) [Belgium 4](https://realhunt.co/homes/belgium)
 
-By country [United States 791](https://realhunt.co/homes/united-states) [Denmark 521](https://realhunt.co/homes/denmark) [Sweden 250](https://realhunt.co/homes/sweden) [Spain 243](https://realhunt.co/homes/spain) [Greece 138](https://realhunt.co/homes/greece) [Italy 135](https://realhunt.co/homes/italy) [Norway 96](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [South Africa 66](https://realhunt.co/homes/south-africa) [Poland 59](https://realhunt.co/homes/poland) [Thailand 57](https://realhunt.co/homes/thailand) [Portugal 51](https://realhunt.co/homes/portugal) [Japan 46](https://realhunt.co/homes/japan) [Finland 42](https://realhunt.co/homes/finland) [Brazil 39](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Bulgaria 24](https://realhunt.co/homes/bulgaria) [United Kingdom 22](https://realhunt.co/homes/united-kingdom) [Slovenia 20](https://realhunt.co/homes/slovenia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 16](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Switzerland 8](https://realhunt.co/homes/switzerland) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
+By country [United States 996](https://realhunt.co/homes/united-states) [Denmark 696](https://realhunt.co/homes/denmark) [Spain 343](https://realhunt.co/homes/spain) [Sweden 313](https://realhunt.co/homes/sweden) [Greece 222](https://realhunt.co/homes/greece) [Italy 219](https://realhunt.co/homes/italy) [South Africa 138](https://realhunt.co/homes/south-africa) [Norway 126](https://realhunt.co/homes/norway) [Thailand 93](https://realhunt.co/homes/thailand) [Portugal 87](https://realhunt.co/homes/portugal) [Canada 75](https://realhunt.co/homes/canada) [Brazil 72](https://realhunt.co/homes/brazil) [Poland 69](https://realhunt.co/homes/poland) [Panama 50](https://realhunt.co/homes/panama) [Japan 46](https://realhunt.co/homes/japan) [United Kingdom 43](https://realhunt.co/homes/united-kingdom) [Finland 42](https://realhunt.co/homes/finland) [Bulgaria 32](https://realhunt.co/homes/bulgaria) [Germany 27](https://realhunt.co/homes/germany) [Estonia 24](https://realhunt.co/homes/estonia) [Slovenia 22](https://realhunt.co/homes/slovenia) [Romania 18](https://realhunt.co/homes/romania) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Uruguay 15](https://realhunt.co/homes/uruguay) [Tunisia 14](https://realhunt.co/homes/tunisia) [Senegal 10](https://realhunt.co/homes/senegal) [Latvia 9](https://realhunt.co/homes/latvia) [Costa Rica 9](https://realhunt.co/homes/costa-rica) [Mexico 9](https://realhunt.co/homes/mexico) [Serbia 8](https://realhunt.co/homes/serbia) [Switzerland 8](https://realhunt.co/homes/switzerland) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Cyprus 7](https://realhunt.co/homes/cyprus) [Argentina 7](https://realhunt.co/homes/argentina) [Ireland 6](https://realhunt.co/homes/ireland) [Colombia 5](https://realhunt.co/homes/colombia) [Mauritius 5](https://realhunt.co/homes/mauritius) [Belgium 4](https://realhunt.co/homes/belgium) [Turkey 4](https://realhunt.co/homes/turkey) [Morocco 4](https://realhunt.co/homes/morocco) [Austria 4](https://realhunt.co/homes/austria) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Czech Republic 3](https://realhunt.co/homes/czech-republic)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 336 of these 397 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 336 of these 480 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (324), kyero.com (47), bienici.com (19), green-acres.es (4), french-property.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (402), kyero.com (52), bienici.com (19), green-acres.es (4), french-property.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in France](https://realhunt.co/alerts?country=France)[Filter and sort these homes](https://realhunt.co/?country=France#filters)[See these homes on the map](https://realhunt.co/map?country=France)
 

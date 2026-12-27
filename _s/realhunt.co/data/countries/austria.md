@@ -1,6 +1,6 @@
 # Cheap homes in Austria: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 3 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 3 homes is €149,000 (€993 per m², from the 3 homes with a known size); the cheapest costs €139,000 and the most expensive €197,000. With 3 homes this is a small sample, so the median for Austria is a rough guide.
+On 27 December 2026, RealHunt lists 4 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 4 homes is €197,000 (€1,951 per m², from the 4 homes with a known size); the cheapest costs €139,000 and the most expensive €279,000. With 4 homes this is a small sample, so the median for Austria is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/austria · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/austria.json · PDF: https://realhunt.co/data/countries/austria.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/austria.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 3 (small sample) |
-| Median asking price | €149,000 |
-| Median price per m² | €993 (3 homes with a known size) |
+| Homes on RealHunt | 4 (small sample) |
+| Median asking price | €197,000 |
+| Median price per m² | €1,951 (4 homes with a known size) |
 | Median size | 150 m² |
-| Cheapest and most expensive | €139,000 · €197,000 |
+| Cheapest and most expensive | €139,000 · €279,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Date of these figures | 27 December 2026 |
 
-## The 3 homes, best score first
+## The 4 homes, best score first
 
 ### Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa country
 
@@ -42,3 +42,11 @@ https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5
 A house of about 81 m² from around 1950 in the wine village of Altruppersdorf in the Weinviertel, which the agent describes as generally renovated: triple-glazed windows in 2022, a new roof and new wiring in 2023, roof insulation and a 2023 pellet central heating that also heats the water. Upstairs are the living room, a fitted kitchen with dining area, a bedroom and a shower room; downstairs a second bedroom, a utility room and a 22 m² garage. The photos show bright, modern rooms and a wide view over the countryside. The 1,011 m² of land includes an 841 m² garden plot a few minutes' walk away.
 
 https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k
+
+### A spacious garden and traditional bee house in a house in Sankt Margareten im Rosental
+
+€279,000 · Sankt Margareten im Rosental, Kärnten, Austria · 143 m² · RealHunt score 79 · added 2026-12-27
+
+This six-room home offers 143 m² across three levels, with two bathrooms, a cellar and a balcony overlooking the wooded slopes. The 1,576 m² garden has mature and fruit trees, plus a separate traditional wooden bee house and an additional outbuilding. Asking €279,000 (about €1,951/m²).
+
+https://realhunt.co/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6

@@ -1,13 +1,13 @@
-Título: Casas en venta en Uruguay (12, desde 40.039 €) · RealHunt
+Título: Casas en venta en Uruguay (15, desde 40.039 €) · RealHunt
 URL: https://realhunt.co/es/homes/uruguay
 Actualizado: 2026-12-27
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Uruguay
 
-Lista cambiada por última vez el 22 de diciembre de 2026. Ir a las viviendas
+Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
-12 viviendas desde 40.039 € mediana 107.436 €
+15 viviendas desde 40.039 € mediana 130.848 €
 
 ### Tres de esta lista
 
@@ -15,22 +15,22 @@ Lista cambiada por última vez el 22 de diciembre de 2026. Ir a las viviendas
 - [La más barata40.039 €Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en RiveraLagos del Norte, Rivera150 m² · 3 dorm. · 267 €/m² · 21 días en RealHunt](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l)
 - [Más metros por el dineroNueva54.939 €Casa grande con estufa de leña en 867 m²Rosario, Colonia213 m² · 2 dorm. · 258 €/m² · 13 días en RealHunt](https://realhunt.co/es/deal/uy-rosario-house-55k-3384)
 
-RealHunt tiene hoy 12 casas en venta en Uruguay, con precios de 40.039 € a 180.300 €. La más barata cuesta 40.039 €: [Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l), en Lagos del Norte (150 m², 3 dormitorios). El precio mediano es de 107.436 € (547 €/m²), frente a 119.000 € (828 €/m²) de las 3352 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 15 casas en venta en Uruguay, con precios de 40.039 € a 297.146 €. La más barata cuesta 40.039 €: [Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l), en Lagos del Norte (150 m², 3 dormitorios). El precio mediano es de 130.848 € (659 €/m²), frente a 140.480 € (943 €/m²) de las 4451 viviendas de RealHunt en 48 países.
 
 Viviendas
-12
+15
 
 Desde
 [40.039 €](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l)
 
 Precio mediano
-107.436 €
+130.848 €
 
 Mediana por m²
-547 €/m²
+659 €/m²
 
 Tamaño mediano
-183 m²
+166 m²
 
 Mejor nota
 92
@@ -42,7 +42,7 @@ Datos del 27 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 12 viviendas, de mejor a peor nota
+### Las 15 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/uruguay/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Uruguay)
 
@@ -56,12 +56,15 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 86Nueva130.848 €Casa tipo cabaña con piscina y barbacoa cerca de la playaCosta Azul, Canelones150 m² · 3 dorm. · 872 €/m² · 5 días en RealHuntCasa de dos plantas estilo cabaña, muy bien mantenida, de 150 m² en un terreno de 800 m² en Costa Azul, Canelones, a menos de diez cuadras del mar.](https://realhunt.co/es/deal/uy-costa-azul-house-131k-ca150)
 - [Nota 85180.300 €Casa de techo de madera con chimenea y barbacoa a menos de 100 m del mar, Playa GrandePlaya Grande, Maldonado115 m² · 2 dorm. · 1.568 €/m² · 37 días en RealHuntSe pide US$198.000 (unos €180.300).](https://realhunt.co/es/deal/uy-piriapolis-playa-grande-house-near-sea-198k)
 - [Nota 84Nueva107.436 €Casa y apartamento separado en la trasera con barbacoa y patio grande en Rivera ChicoRivera163 m² · 3 dorm. · 659 €/m² · 7 días en RealHuntUna casa con un apartamento separado en la trasera en el barrio Rivera Chico de Rivera, la ciudad fronteriza uruguaya, en Monseñor Vera y Vitalina…](https://realhunt.co/es/deal/uy-rivera-house-107k-575o)
+- [Nota 80Nueva297.146 €Casa independiente con jardín, garaje y barbacoaCiudad de la Costa, Canelones166 m² · 3 dorm. · 1.790 €/m² · Añadida hoyEsta casa independiente de 166 m² tiene tres dormitorios, tres baños y una cocina semiabierta; uno de los dormitorios se usa actualmente como comedor.](https://realhunt.co/es/deal/uy-ciudad-de-la-costa-house-297k-h9dyv8)
 - [Nota 80Rebajada un 3 %169.056 €Casa de 3 dormitorios con jardín y vistas a Villa Serrana en LavallejaVilla Serrana, Lavalleja183 m² · 3 dorm. · 924 €/m² · 17 días en RealHuntLa casa cuenta con salón-comedor con estufa de leña, cocina independiente y tres dormitorios.](https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k)
+- [Nota 77Nueva271.653 €Casa dúplex con tres dormitorios, balcón y barbacoaPunta Ballena, Maldonado117 m² · 3 dorm. · 2.322 €/m² · Añadida hoyEsta casa dúplex de 117 m² tiene tres dormitorios, uno de ellos en suite en la planta baja, y tres baños.](https://realhunt.co/es/deal/uy-punta-ballena-house-272k-1cm4rg)
+- [Nota 77Nueva289.670 €Casa con estufa de leña y piscina a dos manzanas de la playaBarra de Maldonado, Maldonado100 m² · 3 dorm. · 2.897 €/m² · Añadida hoyEsta casa de 100 m² cuenta con tres dormitorios, dos baños, cocina y salón con estufa de leña.](https://realhunt.co/es/deal/uy-barra-de-maldonado-house-290k-fc88sl)
 - [Nota 77135.796 €Casa de 1 dormitorio con piscina y amplio patio en Rivera, RiveraRivera65 m² · 1 dorm. · 2.089 €/m² · 17 días en RealHuntLa casa tiene un dormitorio, una cocina con parrilla y un salón con estufa de leña.](https://realhunt.co/es/deal/uy-rivera-house-pool-spacious-patio-133k)
 
-### Compara las 12 viviendas, de más barata a más cara
+### Compara las 15 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 547 €/m².
+Precio mediano por m² de esta lista: 659 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l) | Lagos del Norte, Rivera | 40.039 € | 150 m² | 267 €/m² | 3 | 91 | 6 dic 2026
@@ -76,33 +79,36 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k) | Cerros de los Rochas, Rocha | 164.607 € | 301 m² | 547 €/m² | 8 | 88 | 28 nov 2026
 [Casa de 3 dormitorios con jardín y vistas a Villa Serrana en Lavalleja](https://realhunt.co/es/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k) | Villa Serrana, Lavalleja | 169.056 € | 183 m² | 924 €/m² | 3 | 80 | 10 dic 2026
 [Casa de techo de madera con chimenea y barbacoa a menos de 100 m del mar, Playa Grande](https://realhunt.co/es/deal/uy-piriapolis-playa-grande-house-near-sea-198k) | Playa Grande, Maldonado | 180.300 € | 115 m² | 1.568 €/m² | 2 | 85 | 20 nov 2026
+[Casa dúplex con tres dormitorios, balcón y barbacoa en Punta Ballena](https://realhunt.co/es/deal/uy-punta-ballena-house-272k-1cm4rg) | Punta Ballena, Maldonado | 271.653 € | 117 m² | 2.322 €/m² | 3 | 77 | 27 dic 2026
+[Casa con estufa de leña y piscina a dos manzanas de la playa en Barra de Maldonado](https://realhunt.co/es/deal/uy-barra-de-maldonado-house-290k-fc88sl) | Barra de Maldonado, Maldonado | 289.670 € | 100 m² | 2.897 €/m² | 3 | 77 | 27 dic 2026
+[Casa independiente con jardín, garaje y barbacoa en Ciudad de la Costa](https://realhunt.co/es/deal/uy-ciudad-de-la-costa-house-297k-h9dyv8) | Ciudad de la Costa, Canelones | 297.146 € | 166 m² | 1.790 €/m² | 3 | 80 | 27 dic 2026
 
-### Las 12 viviendas en cifras
+### Las 15 viviendas en cifras
 
-- Tamaño: la mitad tiene 183 m² o más. La más grande tiene 301 m²: [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k).
-- Dormitorios: 2 con 1 dormitorio, 3 con 2, 5 con 3, 2 con 4 o más.
-- Tipo: 12 casas.
-- Entorno: 6 junto al mar, 2 en pueblos, 4 en ciudad.
-- Dónde: Rivera (4), Canelones (3), Colonia (1), Lavalleja (1), Maldonado (1), Montevideo (1).
-- Precio mediano más bajo: Canelones, 93.425 € entre 3 viviendas. El más alto: Rivera, 107.436 € entre 4.
-- Extras que mencionan los anuncios: 7 con jardín, 4 con terraza, 4 con garaje, 2 con piscina, 6 con chimenea.
+- Tamaño: la mitad tiene 166 m² o más. La más grande tiene 301 m²: [Casa en buen estado con estufa de leña y playa cercana en Cerros de los Rochas, Rocha](https://realhunt.co/es/deal/uy-cerros-de-los-rochas-good-condition-beach-houses-cabin-165k).
+- Dormitorios: 2 con 1 dormitorio, 3 con 2, 8 con 3, 2 con 4 o más.
+- Tipo: 1 piso y 13 casas.
+- Entorno: 9 junto al mar, 2 en pueblos, 4 en ciudad.
+- Dónde: Canelones (4), Rivera (4), Maldonado (3), Colonia (1), Lavalleja (1), Montevideo (1).
+- Precio mediano más bajo: Rivera, 107.436 € entre 4 viviendas. El más alto: Maldonado, 271.653 € entre 3.
+- Extras que mencionan los anuncios: 8 con jardín, 5 con terraza, 6 con garaje, 3 con piscina, 7 con chimenea.
 - Notas: de 77 a 92 sobre 98. La de mejor nota: [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k).
-- La más reciente, añadida el 22 de diciembre de 2026: [Casa tipo cabaña con piscina y barbacoa cerca de la playa en Costa Azul](https://realhunt.co/es/deal/uy-costa-azul-house-131k-ca150). 11 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 27 de diciembre de 2026: [Casa independiente con jardín, garaje y barbacoa en Ciudad de la Costa](https://realhunt.co/es/deal/uy-ciudad-de-la-costa-house-297k-h9dyv8). 14 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 40.039 € a 71.660 €, 4 viviendas con una mediana de 213 m², casi siempre con 3 dormitorios; de 74.987 € a 130.848 €, 4 viviendas con una mediana de 173 m², casi siempre con 3 dormitorios; de 135.796 € a 180.300 €, 4 viviendas con una mediana de 183 m², casi siempre con 1 dormitorio.
+Divididas por precio en tres grupos del mismo tamaño: de 40.039 € a 74.987 €, 5 viviendas con una mediana de 213 m², casi siempre con 3 dormitorios; de 93.425 € a 164.607 €, 5 viviendas con una mediana de 163 m², casi siempre con 3 dormitorios; de 169.056 € a 297.146 €, 5 viviendas con una mediana de 117 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Uruguay
 
 Región | Viviendas | Precio mediano
 Colonia | 1 | 54.939 €
 Montevideo | 1 | 71.660 €
-[Canelones](https://realhunt.co/es/homes/uruguay/canelones) | 3 | 93.425 €
 Rivera | 4 | 107.436 €
+[Canelones](https://realhunt.co/es/homes/uruguay/canelones) | 4 | 130.848 €
 Rocha | 1 | 164.607 €
 Lavalleja | 1 | 169.056 €
-Maldonado | 1 | 180.300 €
+[Maldonado](https://realhunt.co/es/homes/uruguay/maldonado) | 3 | 271.653 €
 
 ### Gastos de compra y normas para extranjeros en Uruguay
 
@@ -111,7 +117,7 @@ Gastos de compra
 
 ¿Pueden comprar los extranjeros? Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros en Uruguay, y tienen los mismos derechos de propiedad que los ciudadanos.
 
-Los impuestos y gastos añaden alrededor de un 5 a 8 % al precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (107.436 €) son de 5.372 € a 8.595 €, es decir, de 112.808 € a 116.031 € en total.
+Los impuestos y gastos añaden alrededor de un 5 a 8 % al precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (130.848 €) son de 6.542 € a 10.468 €, es decir, de 137.390 € a 141.316 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 2.000 € a 3.200 €; sobre 80.000 €, de 4.000 € a 6.400 €; sobre 150.000 €, de 7.500 € a 12.000 €.
 
@@ -121,13 +127,13 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- En conjunto, estas viviendas puntúan más bajo en precio (52/100 de media) y más alto en cercanía a un aeropuerto (89/100).
+- En conjunto, estas viviendas puntúan más bajo en precio (43/100 de media) y más alto en cercanía a un aeropuerto (91/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Uruguay?
 
-Los precios de venta van de 40.039 € a 180.300 € entre 12 viviendas. La mediana es de 107.436 € (547 €/m²).
+Los precios de venta van de 40.039 € a 297.146 € entre 15 viviendas. La mediana es de 130.848 € (659 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Uruguay?
 
@@ -139,35 +145,35 @@ Sí. No hay límites a los tipos de inmuebles que pueden comprar los extranjeros
 
 #### ¿Cuáles son los gastos de compra en Uruguay?
 
-Alrededor de un 5 a 8 % además del precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (107.436 €) son de 5.372 € a 8.595 €. Información general, no asesoramiento fiscal.
+Alrededor de un 5 a 8 % además del precio: Impuesto a las Transmisiones Patrimoniales (ITP) del 2% para el comprador y del 2% para el vendedor, sobre el valor real fijado por la Dirección Nacional de Catastro; honorarios del escribano de alrededor del 3%; y una comisión de la inmobiliaria de alrededor del 3%. En la vivienda mediana de esta página (130.848 €) son de 6.542 € a 10.468 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Uruguay?
 
-Entre las regiones con al menos 3 viviendas en RealHunt, Canelones tiene el precio mediano más bajo, 93.425 € entre 3 viviendas, y Rivera el más alto, 107.436 €.
+Entre las regiones con al menos 3 viviendas en RealHunt, Rivera tiene el precio mediano más bajo, 107.436 € entre 4 viviendas, y Maldonado el más alto, 271.653 €.
 
 ### Más búsquedas en Uruguay
 
-Por presupuesto [Menos de 80.000 € 5](https://realhunt.co/es/homes/uruguay/under-80000) [Menos de 100.000 € 6](https://realhunt.co/es/homes/uruguay/under-100000) [Menos de 150.000 € 9](https://realhunt.co/es/homes/uruguay/under-150000)
+Por presupuesto [Menos de 80.000 € 5](https://realhunt.co/es/homes/uruguay/under-80000) [Menos de 100.000 € 6](https://realhunt.co/es/homes/uruguay/under-100000) [Menos de 150.000 € 9](https://realhunt.co/es/homes/uruguay/under-150000) [Menos de 200.000 € 12](https://realhunt.co/es/homes/uruguay/under-200000)
 
-Por entorno [Junto al mar 6](https://realhunt.co/es/homes/uruguay/by-the-sea) [En ciudad 4](https://realhunt.co/es/homes/uruguay/in-town)
+Por entorno [Junto al mar 9](https://realhunt.co/es/homes/uruguay/by-the-sea) [En ciudad 4](https://realhunt.co/es/homes/uruguay/in-town)
 
-Por dormitorios [3 dormitorios 5](https://realhunt.co/es/homes/uruguay/3-bedroom)
+Por dormitorios [3 dormitorios 8](https://realhunt.co/es/homes/uruguay/3-bedroom)
 
-Por región [Canelones 3](https://realhunt.co/es/homes/uruguay/canelones)
+Por región [Canelones 4](https://realhunt.co/es/homes/uruguay/canelones) [Maldonado 3](https://realhunt.co/es/homes/uruguay/maldonado)
 
-Por característica [Con jardín 7](https://realhunt.co/es/cheap-houses/with-garden-in-uruguay) [Cabañas y casas de campo 3](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-uruguay) [Con terraza 4](https://realhunt.co/es/cheap-houses/with-a-terrace-in-uruguay) [Con chimenea 6](https://realhunt.co/es/cheap-houses/with-fireplace-in-uruguay) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-uruguay) [Cerca de un aeropuerto 6](https://realhunt.co/es/cheap-houses/near-an-airport-in-uruguay) [Nota 90 o más 4](https://realhunt.co/es/cheap-houses/score-90-plus-in-uruguay) [Más de 120 m² 10](https://realhunt.co/es/cheap-houses/over-120-sqm-in-uruguay)
+Por característica [Con jardín 8](https://realhunt.co/es/cheap-houses/with-garden-in-uruguay) [Cabañas y casas de campo 3](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-uruguay) [Con terraza 5](https://realhunt.co/es/cheap-houses/with-a-terrace-in-uruguay) [Con chimenea 7](https://realhunt.co/es/cheap-houses/with-fireplace-in-uruguay) [Con garaje 6](https://realhunt.co/es/cheap-houses/with-garage-in-uruguay) [Cerca de un aeropuerto 9](https://realhunt.co/es/cheap-houses/near-an-airport-in-uruguay) [Nota 90 o más 4](https://realhunt.co/es/cheap-houses/score-90-plus-in-uruguay) [Más de 120 m² 11](https://realhunt.co/es/cheap-houses/over-120-sqm-in-uruguay)
 
 Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-uruguay)
 
 En libras y en dólares [Menos de 100.000 libras 7](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-uruguay)
 
-Países vecinos [Argentina 7](https://realhunt.co/es/homes/argentina) [Brasil 39](https://realhunt.co/es/homes/brazil)
+Países vecinos [Argentina 7](https://realhunt.co/es/homes/argentina) [Brasil 72](https://realhunt.co/es/homes/brazil)
 
-Por país [Estados Unidos 791](https://realhunt.co/es/homes/united-states) [Dinamarca 521](https://realhunt.co/es/homes/denmark) [Francia 397](https://realhunt.co/es/homes/france) [Suecia 250](https://realhunt.co/es/homes/sweden) [España 243](https://realhunt.co/es/homes/spain) [Grecia 138](https://realhunt.co/es/homes/greece) [Italia 135](https://realhunt.co/es/homes/italy) [Noruega 96](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Sudáfrica 66](https://realhunt.co/es/homes/south-africa) [Polonia 59](https://realhunt.co/es/homes/poland) [Tailandia 57](https://realhunt.co/es/homes/thailand) [Portugal 51](https://realhunt.co/es/homes/portugal) [Japón 46](https://realhunt.co/es/homes/japan) [Finlandia 42](https://realhunt.co/es/homes/finland) [Brasil 39](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Bulgaria 24](https://realhunt.co/es/homes/bulgaria) [Reino Unido 22](https://realhunt.co/es/homes/united-kingdom) [Eslovenia 20](https://realhunt.co/es/homes/slovenia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Rumanía 16](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Suiza 8](https://realhunt.co/es/homes/switzerland) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
+Por país [Estados Unidos 996](https://realhunt.co/es/homes/united-states) [Dinamarca 696](https://realhunt.co/es/homes/denmark) [Francia 480](https://realhunt.co/es/homes/france) [España 343](https://realhunt.co/es/homes/spain) [Suecia 313](https://realhunt.co/es/homes/sweden) [Grecia 222](https://realhunt.co/es/homes/greece) [Italia 219](https://realhunt.co/es/homes/italy) [Sudáfrica 138](https://realhunt.co/es/homes/south-africa) [Noruega 126](https://realhunt.co/es/homes/norway) [Tailandia 93](https://realhunt.co/es/homes/thailand) [Portugal 87](https://realhunt.co/es/homes/portugal) [Canadá 75](https://realhunt.co/es/homes/canada) [Brasil 72](https://realhunt.co/es/homes/brazil) [Polonia 69](https://realhunt.co/es/homes/poland) [Panamá 50](https://realhunt.co/es/homes/panama) [Japón 46](https://realhunt.co/es/homes/japan) [Reino Unido 43](https://realhunt.co/es/homes/united-kingdom) [Finlandia 42](https://realhunt.co/es/homes/finland) [Bulgaria 32](https://realhunt.co/es/homes/bulgaria) [Alemania 27](https://realhunt.co/es/homes/germany) [Estonia 24](https://realhunt.co/es/homes/estonia) [Eslovenia 22](https://realhunt.co/es/homes/slovenia) [Rumanía 18](https://realhunt.co/es/homes/romania) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Letonia 9](https://realhunt.co/es/homes/latvia) [Costa Rica 9](https://realhunt.co/es/homes/costa-rica) [México 9](https://realhunt.co/es/homes/mexico) [Serbia 8](https://realhunt.co/es/homes/serbia) [Suiza 8](https://realhunt.co/es/homes/switzerland) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Chipre 7](https://realhunt.co/es/homes/cyprus) [Argentina 7](https://realhunt.co/es/homes/argentina) [Irlanda 6](https://realhunt.co/es/homes/ireland) [Colombia 5](https://realhunt.co/es/homes/colombia) [Mauricio 5](https://realhunt.co/es/homes/mauritius) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Turquía 4](https://realhunt.co/es/homes/turkey) [Marruecos 4](https://realhunt.co/es/homes/morocco) [Austria 4](https://realhunt.co/es/homes/austria) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 12 de estas 12 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 12 de estas 15 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (5), infocasas.com.uy (5), green-acres.es (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (5), infocasas.com.uy (5), uy.green-acres.com (3), green-acres.es (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Uruguay](https://realhunt.co/es/alerts?country=Uruguay)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Uruguay#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Uruguay)
 

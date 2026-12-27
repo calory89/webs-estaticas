@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 51 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 51 casas es de 154.000 € (1.274 € por m², calculado con las 51 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 285.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 87 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 87 casas es de 199.000 € (1.563 € por m², calculado con las 86 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 325.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 51 |
-| Precio de salida mediano | 154.000 € |
-| Precio mediano por m² | 1.274 € (51 casas de superficie conocida) |
+| Casas en RealHunt | 87 |
+| Precio de salida mediano | 199.000 € |
+| Precio mediano por m² | 1.563 € (86 casas de superficie conocida) |
 | Superficie mediana | 119 m² |
-| La más barata y la más cara | 41.000 € · 285.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 82 |
+| La más barata y la más cara | 41.000 € · 325.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 79 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
 | Impuesto anual sobre la vivienda | IMI 0,3-0,45% del valor fiscal (urbano), fijado por cada municipio. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 51 casas, de mejor a peor nota
+## Las 87 casas, de mejor a peor nota
 
 ### Casa de piedra totalmente reformada con terraza y anexo en Tabuaço, Douro
 
@@ -118,6 +118,14 @@ Esta casa lista para entrar a vivir en Aldeias puede habitarse ya mismo. En la p
 
 https://realhunt.co/es/deal/pt-aldeias-move-in-ready-house-fireplace-92k
 
+### Casa renovada de cinco dormitorios con jardín en Amendoeira
+
+239.000 € · Amendoeira, Bragança, Portugal · 361 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-27
+
+Esta casa renovada cuenta con cinco dormitorios, dos baños y 361 m² de superficie habitable distribuidos en tres plantas. Dispone de cocina abierta, calefacción central, aire acondicionado reversible y ventanas de doble acristalamiento, además de jardín, terraza con vistas al entorno, barbacoa y anexo con aparcamiento para dos coches. Piden 239.000 € (unos 662 €/m²).
+
+https://realhunt.co/es/deal/pt-amendoeira-house-239k-bpjhuo
+
 ### Casa alentejana de una planta rehabilitada con techos de caña cerca de Mértola
 
 68.500 € · Penilhos, Mértola, Beja · 75 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-11-14
@@ -158,6 +166,14 @@ Casa de dos plantas renovada, con acabados de calidad que conserva sus elementos
 
 https://realhunt.co/es/deal/pt-candal-e-carvalhais-renovated-house-solar-panels-balcony-200k
 
+### Villa algarviana de tres dormitorios con terraza en Boliqueime
+
+325.000 € · Boliqueime, Faro, Portugal · 1611 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas cuenta con tres dormitorios, tres baños, una cocina amplia y un gran salón. Se describe como en buen estado y lista para entrar a vivir, con jardín, terraza en la azotea y estufa de leña; los supermercados y servicios están a unos cinco minutos. Piden 325.000 € (unos 202 €/m²).
+
+https://realhunt.co/es/deal/pt-boliqueime-villa-325k-290838
+
 ### Casa de pueblo de 2 dormitorios con terraza en la región vinícola del Dão
 
 76.500 € · Carregal do Sal, Viseu · 134 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-10-05
@@ -182,6 +198,14 @@ Esta casa de piedra totalmente reformada está lista para entrar a vivir y se di
 
 https://realhunt.co/es/deal/pt-cidadelhe-renovated-stone-house-courtyard-143k
 
+### Casa de cuatro dormitorios con piscina de agua salada en Penela
+
+259.000 € · Penela, Coimbra, Portugal · 322 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta propiedad de 322 m² cuenta con cuatro dormitorios, cuatro baños y varias zonas de uso independiente, incluido un anexo con sala de estar y cocina pequeña. La casa principal conserva una chimenea original y un horno de pan, y la parcela de unos 1.000 m² incluye jardines, espacios exteriores y una piscina de agua salada de 9 por 4 metros. Piden 259.000 € (unos 804 €/m²).
+
+https://realhunt.co/es/deal/pt-penela-house-259k-a37avi
+
 ### Casa de pueblo con balcón, anexo y parcela de 606 m² en Trás-os-Montes
 
 47.000 € · Paradinha de Besteiros, Macedo de Cavaleiros · 93 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
@@ -205,6 +229,14 @@ https://realhunt.co/es/deal/pt-mogadouro-48k-19109522
 La vivienda ha sido reformada con acabados de calidad. Tiene dos plantas, dos dormitorios con armarios empotrados y dos baños, uno de ellos de servicio en la planta baja. Cuenta con balcón, cocina totalmente equipada, aire acondicionado, estufa de leña y paneles solares para el agua caliente y el termo. Arouca está a 18 km y São Pedro do Sul a 23,5 km, con acceso a carreteras nacionales y a la ruta de senderismo PR3 Rota da Cárcoda. Precio 160.000 €, unos 1.221 €/m².
 
 https://realhunt.co/es/deal/pt-candal-renovated-storey-house-wood-stove-160k
+
+### Casa de esquisto restaurada con manantial y huerto en Benfeita
+
+263.000 € · Benfeita, Coimbra, Portugal · 236 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta vivienda de tres dormitorios, recientemente renovada, cuenta con 236 m², muros originales de esquisto y calefacción central. La parcela de 2.641 m² incluye cuatro terrazas de piedra, huerto, invernadero, estanque, manantial y un patio con barbacoa y pérgola; los paneles solares proporcionan electricidad y calientan el agua. Piden 263.000 € (unos 1.114 €/m²).
+
+https://realhunt.co/es/deal/pt-benfeita-house-263k-sk23tt
 
 ### Casa de pueblo de dos plantas con terreno extra en Montes da Senhora
 
@@ -262,6 +294,38 @@ Esta casa reconstruida recientemente cuenta con tres dormitorios con baño en su
 
 https://realhunt.co/es/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k
 
+### Casa reformada con jardín y dos anexos en Vila Chã de Ourique
+
+250.000 € · Vila Chã de Ourique, Santarém, Portugal · 160 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+La casa reformada de 160 m² tiene dos dormitorios, un baño, cocina equipada y dos salas de estar, una de las cuales podría usarse como despacho o dormitorio adicional. En el exterior, la terraza y el jardín se complementan con dos anexos, uno acondicionado como lavadero; la vivienda se describe como lista para entrar a vivir. Piden 250.000 € (unos 1.562 €/m²).
+
+https://realhunt.co/es/deal/pt-vila-cha-de-ourique-house-250k-v7vczr
+
+### Bungaló con amplio jardín, garaje y chimenea en Cabanas de Viriato
+
+260.000 € · Cabanas de Viriato, Viseu, Portugal · 150 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Este bungaló de una planta ofrece tres dormitorios, dos baños, cocina y un salón-comedor con chimenea. La parcela de 879 m² proporciona espacio exterior, y la vivienda también dispone de garaje y radiadores eléctricos; su ubicación cerca de la IC12 facilita las conexiones por carretera. Piden 260.000 € (unos 1.733 €/m²).
+
+https://realhunt.co/es/deal/pt-cabanas-de-viriato-bungalow-260k-7vc8pq
+
+### Casa renovada con jardín frutal y vistas al bosque en Carvalhal Benfeito
+
+263.000 € · Carvalhal Benfeito, Leiria District, Portugal · 126 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa renovada de 126 m² tiene dos dormitorios en la planta baja, otro dormitorio en el ático, cocina diáfana y un baño. La parcela de 1.300 m² incluye un jardín frutal, patio con barbacoa, terraza, pozo y edificio auxiliar; las playas de São Martinho do Porto y Foz do Arelho están a unos 20 minutos. Piden 263.000 € (unos 2.087 €/m²).
+
+https://realhunt.co/es/deal/pt-carvalhal-benfeito-house-263k-n4fjls
+
+### Casa renovada de cuatro dormitorios con piscina en el patio en Vimieiro
+
+325.000 € · Vimieiro, Évora District, Portugal · 232 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+La vivienda renovada de 232 m² tiene cuatro dormitorios, cuatro baños, una cocina que da al patio trasero y una terraza en la primera planta. El patio cuenta con piscina y un anexo con aseo y amplio espacio de almacenaje; la casa dispone de aire acondicionado en todas las estancias y está conectada a los servicios públicos. Piden 325.000 € (unos 1.401 €/m²).
+
+https://realhunt.co/es/deal/pt-vimieiro-house-325k-696021
+
 ### Casa independiente con estudio para invitados y chimenea en Espírito Santo, Alentejo
 
 155.000 € · Espírito Santo, Alentejo · 120 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-11-28
@@ -302,6 +366,22 @@ Esta casa de 157 m² tiene tres habitaciones, incluidos dos dormitorios, y muy b
 
 https://realhunt.co/es/deal/pt-crato-fireplace-patio-garage-countryside-200k
 
+### Casa adosada restaurada con patio y garaje cerrado en Veiros
+
+220.000 € · Veiros, Évora District, Portugal · 121 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Reformada en 2018 y descrita como lista para entrar a vivir, esta casa de una planta tiene dos dormitorios, cocina equipada, salón y un aseo de cortesía. Cuenta con dos entradas, un patio para disfrutar al aire libre y un garaje cerrado de unos 42 m² con espacio bajo cubierta; Estremoz está a 15 km. Piden 220.000 € (unos 1.818 €/m²).
+
+https://realhunt.co/es/deal/pt-veiros-townhouse-220k-0536u5
+
+### Casa de una planta con tres suites y piscina en Alandroal
+
+275.000 € · Alandroal, Évora District, Portugal · 187 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Construida en 2020, esta casa de una planta cuenta con tres suites, un baño de cortesía y cocina y salón diáfanos con chimenea. Incluye patio privado, trastero y paneles solares, y está en un condominio con piscina compartida, a 3 km del centro de Alandroal y a 7 km de la presa de Lucefécit. Piden 275.000 € (unos 1.471 €/m²).
+
+https://realhunt.co/es/deal/pt-alandroal-house-275k-19n6b2
+
 ### Casa de dos dormitorios con jardín vallado y vistas al río cerca de Marvão, Alentejo
 
 140.000 € · Ponte Velha, Marvão, Portalegre · 70 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-11-20
@@ -309,6 +389,62 @@ https://realhunt.co/es/deal/pt-crato-fireplace-patio-garage-countryside-200k
 Una casa luminosa de 70 m2 en la tranquila zona de Ponte Velha bajo Marvão, con vistas al río y la montaña, en una parcela completamente vallada de 476 m2 con viñas, olivos y un árbol de caqui. Dos dormitorios dobles, una sala de estar con estufa de pellets, una cocina con horno de gas y un calentador de agua nuevo, y un cuarto de baño, antiguo pero limpio. Dos anexos podrían convertirse en una unidad pequeña separada. El anuncio sitúa la piscina de río y los cafés de Portagem a 5 minutos, Marvão y Castelo de Vide a 15 minutos, y dice que la licencia y los documentos del registro de la propiedad están listos. El portal lo clasifica bajo Pernes; el texto lo sitúa cerca de Marvão.
 
 https://realhunt.co/es/deal/pt-alentejo-marvao-ponte-velha-house-river-view-140k
+
+### Casa histórica reformada con terraza soleada en Aljezur
+
+199.500 € · Aljezur, Faro, Portugal · 38 m² · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Reformada recientemente, esta casa de un dormitorio y 38 m² cuenta con cocina moderna, baño reformado con ducha y una pequeña zona de estar. Su terraza orientada al sur mide casi 5 m² y ofrece vistas al pueblo, la sierra de Monchique y los jardines; tiendas y cafeterías están a poca distancia a pie, y varias playas quedan a unos 10 minutos en coche. Piden 199.500 € (unos 5.250 €/m²).
+
+https://realhunt.co/es/deal/pt-aljezur-house-200k-8h90fr
+
+### Casa bien conservada con jardín frutal y terraza en Cerdeira e Moura da Serra
+
+249.000 € · Cerdeira e Moura da Serra, Coimbra, Portugal · 94 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de dos plantas, bien conservada, tiene 94 m², tres dormitorios y dos baños, además de aire acondicionado en las zonas principales y calefacción de leña. La parcela de 1.600 m² incluye un jardín con frutales y nogales, un patio sombreado, una terraza con vistas y un anexo; Coja está a unos nueve minutos en coche. Piden 249.000 € (unos 2.649 €/m²).
+
+https://realhunt.co/es/deal/pt-cerdeira-e-moura-da-serra-house-249k-5eqrh2
+
+### Casa de tres dormitorios con garaje cerca de Óbidos y las playas en Olho Marinho
+
+250.000 € · Olho Marinho, Leiria District, Portugal · 130 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de 130 m² tiene tres dormitorios, uno de ellos con baño privado, además de cocina, salón y un segundo baño. Cuenta con garaje, chimenea y espacio exterior privado, y está a poca distancia en coche de Óbidos, las playas de la Costa de Plata, campos de golf y la autopista A8. Piden 250.000 € (unos 1.923 €/m²).
+
+https://realhunt.co/es/deal/pt-olho-marinho-house-250k-yn33kf
+
+### Casa de una planta con anexo de invitados y jardín frutal en Almodôvar
+
+260.000 € · Almodôvar, Beja, Portugal · 133 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de una planta tiene tres dormitorios, un baño con bañera y una cocina con chimenea. La parcela de 353 m² incluye jardines delantero y trasero con árboles frutales, barbacoa y pozo, y el anexo independiente cuenta con horno de leña y altillo; Almodôvar está a unos 10 minutos. Piden 260.000 € (unos 1.955 €/m²).
+
+https://realhunt.co/es/deal/pt-almodovar-house-260k-5gb433
+
+### Casa de cuatro dormitorios con olivos, pozo y barbacoa en São João da Ribeira
+
+285.000 € · São João da Ribeira, Santarém, Portugal · 144 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda de cuatro dormitorios cuenta con tres baños, dos cocinas y un acogedor salón, además de garaje y chimenea. La parcela de 1.200 m² incluye olivos, un pozo, zona de barbacoa y horno tradicional; está a unos ocho minutos de Rio Maior y a 25 minutos de las playas. Piden 285.000 € (unos 1.979 €/m²).
+
+https://realhunt.co/es/deal/pt-sao-joao-da-ribeira-house-285k-psjppa
+
+### Casa de piedra restaurada con ventanas de doble acristalamiento en Vila de Rei
+
+149.000 € · Vila de Rei, Castelo Branco, Portugal · 77 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de piedra totalmente renovada ofrece 77 m² de superficie habitable, con salón, cocina equipada, dos dormitorios y un baño con ducha doble. Tiene ventanas de doble acristalamiento, contraventanas y mosquiteras, y está cerca del río Zêzere, con una playa fluvial a 14 minutos en coche. Piden 149.000 € (unos 1.935 €/m²).
+
+https://realhunt.co/es/deal/pt-vila-de-rei-cottage-149k-qkch7i
+
+### Casa con vistas al campo y un patio tranquilo en Santana de Cambas
+
+150.000 € · Santana de Cambas, Beja, Portugal · 35 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de 35 m² tiene dos dormitorios, una cocina abierta al salón y un baño. En el exterior hay una pequeña terraza, un patio dividido en dos zonas, un jardín y dos dependencias de almacenaje; la playa fluvial de Mina de São Domingos está a cinco minutos en coche. Piden 150.000 € (unos 4.286 €/m²).
+
+https://realhunt.co/es/deal/pt-santana-de-cambas-house-150k-0qqwfl
 
 ### Casa de campo renovada y amueblada en 860 m² de terreno en Lajes do Pico, Azores
 
@@ -318,6 +454,14 @@ Una casa de piedra completamente renovada en Silveira, 3 km del antiguo pueblo b
 
 https://realhunt.co/es/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-179k
 
+### Bungalow listo para entrar a vivir, con pozos y gran parcela en Pedreiras
+
+199.000 € · Pedreiras, Leiria District, Portugal · 104 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de una sola planta, de 104 m², está lista para entrar a vivir y cuenta con dos dormitorios, cocina independiente, salón y baño completo. La parcela de 1.230 m² tiene dos pozos, y el anexo de 36 m² puede utilizarse como garaje, taller o espacio de almacenaje; el anuncio destaca su orientación soleada por los cuatro lados. Piden 199.000 € (unos 1.913 €/m²).
+
+https://realhunt.co/es/deal/pt-pedreiras-bungalow-199k-p696hg
+
 ### Casa de piedra de 2 dormitorios con jardín y bodega en Figueira, Pedrógão Grande
 
 204.500 € · Figueira, Pedrógão Grande · 157 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
@@ -325,6 +469,30 @@ https://realhunt.co/es/deal/pt-azores-pico-silveira-renovated-cottage-big-plot-1
 La casa de dos plantas cuenta con dos dormitorios, un baño y una sala de estar con estufa de leña. El terreno aterrazado y cuidado incluye árboles frutales, un pozo, espacios de almacenamiento y zonas verdes. La bodega de piedra tiene techos de madera y una chimenea; la propiedad también dispone de barbacoa, horno de leña y aparcamiento privado. El anuncio describe la vivienda como lista para entrar a vivir. Precio 204.500 €, unos 1.303 €/m².
 
 https://realhunt.co/es/deal/pt-figueira-stone-house-wine-cellar-garden-204k
+
+### Casa de cuatro dormitorios con frutales y vistas despejadas en Rendo
+
+250.000 € · Rendo, Guarda, Portugal · 100 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+En buen estado, esta casa de 100 m² cuenta con cuatro dormitorios y dos baños distribuidos en dos plantas, además de garaje. La cocina y el salón de planta abierta tienen chimenea, y la vivienda dispone también de aire acondicionado y ventanas de PVC con doble acristalamiento; fuera, un jardín con frutales y castaños ocupa una parcela de 6.418 m². Piden 250.000 € (unos 2.500 €/m²).
+
+https://realhunt.co/es/deal/pt-rendo-house-250k-d8l2og
+
+### Villa renovada de dos dormitorios con jardín y vistas al valle en Carvoeiro
+
+269.000 € · Carvoeiro, Viana do Castelo, Portugal · 90 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa, completamente renovada y lista para entrar a vivir, tiene 90 m², dos dormitorios, uno de ellos en suite, y dos baños. El salón orientado al sur y la cocina equipada de planta abierta dan a una parcela de 338 m² con jardín, pozo, terraza y anexo, además de agradables vistas al valle. Piden 269.000 € (unos 2.989 €/m²).
+
+https://realhunt.co/es/deal/pt-carvoeiro-villa-269k-fcyj77
+
+### Casa compacta de dos plantas con distribución diáfana en Chosendo
+
+73.000 € · Chosendo, Viseu, Portugal · 30 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de dos plantas tiene 30 m², con cocina y salón diáfanos, un dormitorio y un baño. Está en Chosendo, a 12 km de Sernancelhe y a 60 km de Viseu, con el embalse de Vilar y el entorno histórico de Fonte Arcada en las proximidades. Piden 73.000 € (unos 2.433 €/m²).
+
+https://realhunt.co/es/deal/pt-chosendo-house-73k-8jdbye
 
 ### Cabaña encalada de dos dormitorios renovada en Alcaria Ruiva, cerca de Mértola, Alentejo
 
@@ -374,6 +542,30 @@ Esta villa de dos plantas, bien conservada, tiene cuatro dormitorios, dos salone
 
 https://realhunt.co/es/deal/pt-tomar-villa-285k-648577
 
+### Casa de tres dormitorios con balcones y garaje en Marinha Grande
+
+299.000 € · Marinha Grande, Leiria District, Portugal · 170 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de 170 m² cuenta con tres dormitorios con armarios empotrados, tres baños y un salón con chimenea. También ofrece calefacción central, doble acristalamiento, garaje cerrado, balcones y acceso a un jardín comunitario; el centro de la ciudad está a dos minutos andando. Piden 299.000 € (unos 1.759 €/m²).
+
+https://realhunt.co/es/deal/pt-marinha-grande-house-299k-b1cbcn
+
+### Casa reformada y eficiente con parcela de 1.250 m² en Olival
+
+310.000 € · Olival, Santarém, Portugal · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa reformada tiene cuatro dormitorios, dos baños y un ático acondicionado. La parcela de 1.250 m² incluye un pozo, trastero y una zona cubierta de 61 m² para aparcar o comer al aire libre; cuenta con aire acondicionado, aislamiento en paredes y tejado, paneles solares térmicos y calificación energética A. Piden 310.000 €.
+
+https://realhunt.co/es/deal/pt-olival-house-310k-az65n9
+
+### Casa adosada renovada con piscina y anexo para invitados en Alferce
+
+310.000 € · Alferce, Faro, Portugal · 81 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda reformada de 81 m² combina una casa principal con un dormitorio independiente con baño privado y cuenta con una moderna cocina equipada. El jardín y la terraza privados incluyen una pequeña piscina y una zona de comedor a la sombra, con vistas a la montaña; el centro del pueblo está a seis minutos andando. Piden 310.000 € (unos 3.827 €/m²).
+
+https://realhunt.co/es/deal/pt-alferce-townhouse-310k-dv451d
+
 ### Casa rural encalada con chimenea en Roncão do Meio
 
 99.000 € · Roncão do Meio, Beja, Portugal · 49 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
@@ -406,6 +598,46 @@ Villa tradicional totalmente reformada en dos plantas, respetando su diseño ori
 
 https://realhunt.co/es/deal/pt-alcoutim-renovated-villa-river-views-garden-199k
 
+### Casa algarvía reformada con jardín en Santa Catarina da Fonte do Bispo
+
+229.000 € · Santa Catarina da Fonte do Bispo, Faro, Portugal · 49 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda reformada de 49 m² cuenta con un dormitorio, salón, cocina con comedor y un baño. Está en buen estado y lista para entrar a vivir; dispone de aire acondicionado en el dormitorio y la cocina, además de jardín con comedor exterior y barbacoa. Piden 229.000 € (unos 4.673 €/m²).
+
+https://realhunt.co/es/deal/pt-santa-catarina-da-fonte-do-b-house-229k-ymrllx
+
+### Casa de una planta de 1937 con amplia parcela en Alcanede
+
+260.000 € · Alcanede, Santarém, Portugal · 125 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Construida en 1937, esta casa de una sola planta tiene 125 m² de superficie habitable, tres dormitorios, dos baños y cocina independiente. La parcela de 1.360 m² ofrece espacio exterior; entre sus características figuran calefacción individual, chimenea y cargador para coche eléctrico. Piden 260.000 € (unos 2.080 €/m²).
+
+https://realhunt.co/es/deal/pt-alcanede-house-260k-m7fs4p
+
+### Casa totalmente renovada con terraza en Odeleite
+
+280.000 € · Odeleite, Faro, Portugal · 119 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda de 119 m², completamente renovada, tiene dos dormitorios y dos baños, además de instalaciones eléctricas y de fontanería nuevas. La reforma conservó el carácter del edificio original y lo adaptó a la vida actual; la casa cuenta con una terraza para disfrutar del exterior. Piden 280.000 € (unos 2.353 €/m²).
+
+https://realhunt.co/es/deal/pt-odeleite-house-280k-wtnojj
+
+### Casa reformada de tres dormitorios con jardín en Azinhal
+
+295.000 € · Azinhal, Faro, Portugal · 84 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa totalmente reformada tiene tres dormitorios, un baño y un luminoso espacio diáfano con salón y cocina moderna. Cuenta con un pequeño jardín y está lista para entrar a vivir; el anuncio indica que la zona está cerca de las playas y de la frontera española. Piden 295.000 € (unos 3.512 €/m²).
+
+https://realhunt.co/es/deal/pt-azinhal-house-295k-uzk2ge
+
+### Casa de una planta de reciente construcción con jardín en Calvaria de Baixo
+
+299.990 € · Calvaria de Baixo, Leiria District, Portugal · 135 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de una planta, construida en 2023, cuenta con 135 m², tres dormitorios y dos baños. La cocina equipada, el jardín, el porche, la terraza y las cinco plazas de aparcamiento aportan comodidad; dispone de calefacción aerotérmica y de un recuperador de calor para pellets o leña. Piden 299.990 € (unos 2.222 €/m²).
+
+https://realhunt.co/es/deal/pt-calvaria-de-baixo-house-300k-f7cxae
+
 ### Casa reformada de tres dormitorios con vistas a la montaña
 
 250.000 € · Figueiró dos Vinhos, Leiria District, Portugal · 119 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
@@ -413,6 +645,14 @@ https://realhunt.co/es/deal/pt-alcoutim-renovated-villa-river-views-garden-199k
 Reformada a principios de 2025, la casa tiene tres dormitorios, dos baños y una terraza con vistas a la montaña. El jardín cuenta con árboles frutales y la propiedad también dispone de garaje, trastero exterior y aire acondicionado reversible. Piden 250.000 € (unos 2.101 €/m²).
 
 https://realhunt.co/es/deal/pt-figueiro-dos-vinhos-house-250k-547824
+
+### Casa moderna con jardín privado y piscina en Avintes
+
+259.000 € · Avintes, Porto, Portugal · 64 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Construida en 2010, esta casa de dos dormitorios tiene salón y cocina equipada en espacio diáfano, un baño moderno, doble acristalamiento y aire acondicionado. En el exterior hay jardín privado, piscina y zona de barbacoa; los supermercados están a cuatro minutos a pie y el centro de Gaia, a 11 minutos en coche. Piden 259.000 € (unos 4.047 €/m²).
+
+https://realhunt.co/es/deal/pt-avintes-house-259k-059178
 
 ### Casa de 4 dormitorios con piscina y vistas a la montaña en Murganheira
 
@@ -446,6 +686,30 @@ Esta casa de pueblo de una sola planta cuenta con 88 m² de vivienda en una parc
 
 https://realhunt.co/es/deal/pt-alcaria-dos-javazes-house-195k-2162
 
+### Casa totalmente reformada con jardín privado en Casével
+
+275.000 € · Casével, Beja, Portugal · 90 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa reformada tiene dos dormitorios, un salón parcialmente abierto a una cocina moderna equipada y un baño con ducha a ras de suelo. El jardín privado ofrece vistas al paisaje ondulado, y el pueblo cuenta con servicios diarios; Castro Verde está a unos 10 minutos en coche. Piden 275.000 € (unos 3.056 €/m²).
+
+https://realhunt.co/es/deal/pt-casevel-house-275k-6umhls
+
+### Casa adosada totalmente reformada con patio privado en Lagos
+
+299.000 € · Lagos, Faro, Portugal · 54 m² · 1 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta vivienda reformada de 54 m² en una sola planta tiene un dormitorio, cocina equipada, lavadero y baño, además de un ático de 14 m². La reforma incluyó fontanería y electricidad nuevas, aire acondicionado y ventanas nuevas; el patio privado, de unos 16 m², combina zonas cubiertas y al aire libre, y está cerca de Meia Praia y del puerto deportivo. Piden 299.000 € (unos 5.537 €/m²).
+
+https://realhunt.co/es/deal/pt-lagos-townhouse-299k-jg089w
+
+### Casa orientada al sur con acabados artesanales y jardín privado en Vila do Bispo
+
+299.500 € · Vila do Bispo, Faro, Portugal · 54 m² · 1 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta vivienda de 54 m² y un dormitorio se distribuye en dos plantas y cuenta con un jardín privado de 27 m² orientado al sur, con ducha exterior. Incluye suelos de terracota artesanal, paredes y tejado aislados, cocina equipada y baño; las tiendas y los servicios están a poca distancia a pie, y las playas cercanas quedan a unos minutos en coche. Piden 299.500 € (unos 5.546 €/m²).
+
+https://realhunt.co/es/deal/pt-vila-do-bispo-house-300k-2ufejn
+
 ### Casa adosada con sótano y terreno en Cachopo
 
 220.000 € · Cachopo, Faro, Portugal · 72 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
@@ -453,3 +717,27 @@ https://realhunt.co/es/deal/pt-alcaria-dos-javazes-house-195k-2162
 Esta casa pareada de Cachopo tiene tres dormitorios, un baño y un sótano. Incluye terreno alrededor y se describe como una vivienda en buen estado. Piden 220.000 € (unos 3.056 €/m²).
 
 https://realhunt.co/es/deal/pt-cachopo-townhouse-220k-6269
+
+### Villa moderna de dos dormitorios con pozo profundo en Vila de Punhe
+
+297.000 € · Vila de Punhe, Viana do Castelo, Portugal · 100 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta villa de dos plantas tiene 100 m², dos dormitorios y dos baños, con cocina abierta al salón. Cuenta con bomba de calor, preinstalación de aire acondicionado, ventanas con rotura de puente térmico y acústico, y un pozo de más de 70 metros de profundidad; la parcela mide 916 m². Piden 297.000 € (unos 2.970 €/m²).
+
+https://realhunt.co/es/deal/pt-vila-de-punhe-villa-297k-885744
+
+### Casa adosada de diseño arquitectónico con jardín privado en Vau
+
+300.000 € · Vau, Leiria District, Portugal · 70 m² · 1 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Este dúplex amueblado de 70 m² cuenta con salón y cocina diáfanos, dormitorio en altillo con vestidor y dos baños. Incluye terraza cubierta y jardín privado con acceso a jardines comunitarios y piscina; dispone de aire acondicionado reversible y está equipado para su uso inmediato. Piden 300.000 € (unos 4.286 €/m²).
+
+https://realhunt.co/es/deal/pt-vau-townhouse-300k-hujgbn
+
+### Casa de dos dormitorios con zona de barbacoa en Alhadas
+
+287.000 € · Alhadas, Coimbra, Portugal · 83 m² · 2 dormitorios · nota RealHunt 72 · añadida el 2026-12-27
+
+Esta vivienda de 83 m² tiene dos dormitorios, uno de ellos con baño privado, dos baños y salón con cocina abierta. También ofrece garaje, patio trasero, terraza y zona de barbacoa; Figueira da Foz está cerca y el anuncio indica una clasificación energética B-. Piden 287.000 € (unos 3.458 €/m²).
+
+https://realhunt.co/es/deal/pt-alhadas-house-287k-mnzmat

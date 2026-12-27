@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 12 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 12 homes is €107,436 (€547 per m², from the 12 homes with a known size); the cheapest costs €40,039 and the most expensive €180,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 27 December 2026, RealHunt lists 15 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 15 homes is €130,848 (€659 per m², from the 15 homes with a known size); the cheapest costs €40,039 and the most expensive €297,146. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
-| Median asking price | €107,436 |
-| Median price per m² | €547 (12 homes with a known size) |
-| Median size | 183 m² |
-| Cheapest and most expensive | €40,039 · €180,300 |
-| Median RealHunt score (70 to 98) | 88 |
+| Homes on RealHunt | 15 |
+| Median asking price | €130,848 |
+| Median price per m² | €659 (15 homes with a known size) |
+| Median size | 166 m² |
+| Cheapest and most expensive | €40,039 · €297,146 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
 | Date of these figures | 27 December 2026 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 12 homes, best score first
+## The 15 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -119,6 +119,14 @@ The house has a living and dining room with a wood-burning stove, a separate kit
 
 https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k
 
+### Detached house with garden, garage and barbecue in Ciudad de la Costa
+
+€297,146 · Ciudad de la Costa, Canelones, Uruguay · 166 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 166 m² detached home has three bedrooms, three bathrooms and a semi-open kitchen, with one bedroom currently used as a dining room. Built in 1990, it includes a wood-burning stove, a garden with fruit trees, a shed and a garage with barbecue area; the Rambla is a few blocks away. Asking USD 318,000, about €297,146 (about €1,790/m²).
+
+https://realhunt.co/deal/uy-ciudad-de-la-costa-house-297k-h9dyv8
+
 ### 1-bedroom house with pool and spacious patio in Rivera, Rivera
 
 €135,796 · Rivera · 65 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
@@ -126,3 +134,19 @@ https://realhunt.co/deal/uy-villa-serrana-house-garden-villa-serrana-views-175k
 The house has one bedroom, a kitchen with a barbecue grill, and a living room with a wood-burning stove. The listing says a large room could allow for two more bedrooms to be built inside. Outside, there is a swimming pool with a waterfall, a spacious patio, two barbecue areas, and a pantry. Asking €133,264, about €2,050/m².
 
 https://realhunt.co/deal/uy-rivera-house-pool-spacious-patio-133k
+
+### Duplex house with three bedrooms, a balcony and barbecue in Punta Ballena
+
+€271,653 · Punta Ballena, Maldonado, Uruguay · 117 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 117 m² duplex has three bedrooms, including a ground-floor en-suite, and three bathrooms. The living room has a wood-burning stove, while the upper floor includes a balcony and terrace; outside, the property has a barbecue area, laundry room and covered parking. Asking €271,653 (about €2,322/m²).
+
+https://realhunt.co/deal/uy-punta-ballena-house-272k-1cm4rg
+
+### Wood-stove home with a pool two blocks from the beach in Barra de Maldonado
+
+€289,670 · Barra de Maldonado, Maldonado, Uruguay · 100 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 100 m² home has three bedrooms, two bathrooms, a kitchen and a living room with a wood stove. Outside, it offers a covered barbecue area and a swimming pool on a 637 m² plot, with the beach two blocks away. Asking USD 310,000, about €289,670 (about €2,897/m²).
+
+https://realhunt.co/deal/uy-barra-de-maldonado-house-290k-fc88sl

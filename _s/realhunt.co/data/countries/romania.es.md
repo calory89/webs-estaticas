@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 16 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 16 casas es de 79.900 € (512 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 32.000 € y la más cara, 170.000 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 18 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 18 casas es de 80.000 € (527 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 32.000 € y la más cara, 259.000 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 16 |
-| Precio de salida mediano | 79.900 € |
-| Precio mediano por m² | 512 € (16 casas de superficie conocida) |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 80.000 € |
+| Precio mediano por m² | 527 € (18 casas de superficie conocida) |
 | Superficie mediana | 165 m² |
-| La más barata y la más cara | 32.000 € · 170.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 88 |
+| La más barata y la más cara | 32.000 € · 259.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 87 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana. |
 | Impuesto anual sobre la vivienda | Impuesto sobre edificios que fija el ayuntamiento, del 0,08% al 0,2% del valor fiscal para una vivienda, más un impuesto aparte sobre el terreno; desde 2026 el valor fiscal sale de una tabla nacional (Ley 239/2025), que da a la mayoría de las viviendas un valor fiscal más alto que antes. |
@@ -34,7 +34,7 @@ Fuentes:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## Las 16 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa en buen estado con parcela de 2.000 m² en Terebești
 
@@ -148,6 +148,14 @@ Una casa de unos 150 m² útiles en una parcela de 1.450 m² en Ghizdaru (condad
 
 https://realhunt.co/es/deal/ro-ghizdaru-house-80k-ee17
 
+### Casa con vistas a la montaña y garaje privado en Bușteni
+
+259.000 € · Bușteni, Prahova, Romania · 200 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda aislada cuenta con un estudio en el semisótano con cocina y baño propios, una planta principal elevada con cocina abierta y salón, y dos dormitorios en la planta superior, cada uno con baño y vestidor. Los balcones ofrecen vistas a los montes Bucegi y la propiedad incluye garaje privado en una parcela de 470 m². Piden 259.000 € (unos 1.295 €/m²).
+
+https://realhunt.co/es/deal/ro-busteni-house-259k-3uwcgg
+
 ### Casa de cuatro dormitorios en una parcela de 1.000 m² en Satu Nou
 
 155.000 € · Satu Nou, Constanța, Romania · 125 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
@@ -155,6 +163,14 @@ https://realhunt.co/es/deal/ro-ghizdaru-house-80k-ee17
 La casa independiente tiene cuatro dormitorios y está situada en una parcela de 1.000 m² con fachada a tres calles. El anuncio describe la zona como tranquila y con rápido acceso a Medgidia. Piden 155.000 € (unos 1.240 €/m²).
 
 https://realhunt.co/es/deal/ro-satu-nou-house-155k-6428
+
+### Casa de una planta amueblada y eficiente en Sânpetru
+
+229.000 € · Sânpetru, Brașov, Romania · 92 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de una planta de 92 m² cuenta con salón y cocina diáfanos, dos dormitorios y dos baños, uno de ellos en suite. Se encuentra en una parcela de 500 m² y se vende amueblada y equipada; dispone de suelo radiante, ventanas con triple acristalamiento, aislamiento exterior y un ático convertible. Piden 229.000 € (unos 2.489 €/m²).
+
+https://realhunt.co/es/deal/ro-sanpetru-house-229k-6kf0hv
 
 ### Casa con estructura de madera y dos baños en Siminoc
 

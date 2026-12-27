@@ -1,6 +1,6 @@
 # Cheap homes in Norway: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 96 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 96 homes is €183,008 (€2,696 per m², from the 95 homes with a known size); the cheapest costs €65,431 and the most expensive €262,780. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
+On 27 December 2026, RealHunt lists 126 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 126 homes is €177,376 (€2,524 per m², from the 125 homes with a known size); the cheapest costs €65,431 and the most expensive €262,780. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/norway · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 96 |
-| Median asking price | €183,008 |
-| Median price per m² | €2,696 (95 homes with a known size) |
-| Median size | 71 m² |
+| Homes on RealHunt | 126 |
+| Median asking price | €177,376 |
+| Median price per m² | €2,524 (125 homes with a known size) |
+| Median size | 70 m² |
 | Cheapest and most expensive | €65,431 · €262,780 |
 | Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 2.5–3% of the price (as of 2026) |
@@ -50,7 +50,15 @@ Sources:
 
 Full guide: https://realhunt.co/guide/norway
 
-## The 96 homes, best score first
+## The 126 homes, best score first
+
+### Updated three-level house with a large terrace in Eidså
+
+€117,312 · Eidså, Vanylven, Norway · 162 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-27
+
+This upgraded detached house has 162 m² across three levels, with three bedrooms, a new kitchen and an upgraded bathroom. Recent work also includes new windows, electrical improvements and new surfaces. A 54 m² terrace opens from the living room, and the 1,283 m² plot includes a garage and green space. Asking NOK 1,250,000, about €117,312 (about €724/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-eidsa-house-117k-664477
 
 ### Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde
 
@@ -76,6 +84,14 @@ A well-kept 1953 house of 275 m² on a hillside in Malm, with terraces and a per
 
 https://realhunt.co/deal/no-malm-house-150k-gm718
 
+### Well-kept cabin with lake views and a sunny terrace in Landåsbygda
+
+€83,526 · Landåsbygda, Innlandet, Norway · 50 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-27
+
+This 50 m² cabin has two bedrooms, a functional bathroom with shower, a separate toilet and a newer kitchen. The living room opens onto a 32 m² terrace overlooking Landåsvatnet; the 1,397 m² plot has road access, parking and electricity, and the cabin has a wood-burning stove. Asking NOK 890,000, about €83,526 (about €1,671/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-landasbygda-cabin-84k-547360
+
 ### Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal
 
 €93,317 · Folldal, Innlandet · 162 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-23
@@ -100,6 +116,14 @@ A well-kept 1960 house of 188 m² near the shore of the Beitstad fjord, on an 85
 
 https://realhunt.co/deal/no-malm-house-122k-jv6
 
+### Spacious two-level house with garage and sea nearby in Ballangen
+
+€164,238 · Ballangen, Nordland, Norway · 159 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-27
+
+This 159 m² two-level property has three bedrooms, a living room, a basement sitting room, two bathrooms and a separate laundry room. The 1,509 m² plot includes a large terrace, covered balcony, double garage and carport; the home also has three wood stoves and an air-source heat pump. Asking NOK 1,750,000, about €164,238 (about €1,033/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-ballangen-house-164k-709674
+
 ### Cabin with Large Terraces and Three Bedrooms in Beitstad
 
 €92,912 · Beitstad, Trøndelag, Norway · 60 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-27
@@ -107,6 +131,14 @@ https://realhunt.co/deal/no-malm-house-122k-jv6
 This 60 m² cabin has three bedrooms and is set on an owned 936 m² plot. It has 74 m² of terrace and balcony area, an open-plan living room and kitchen, and a separate outbuilding with a shower cabin. The advert describes the property as well kept and notes solar-panel electricity, an aggregate and fishing and hiking opportunities nearby. Asking NOK 990,000, about €92,912 (about €1,549/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-beitstad-cabin-93k-722693
+
+### Log cabin with a sauna and panoramic fjord views in Børselv
+
+€98,542 · Børselv, Finnmark, Norway · 75 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-27
+
+Built in 2010 and extended in 2016, this 75 m² log cabin has three bedrooms and a 16 m² external storage area. It has a south- and west-facing veranda of about 40 m², a fireplace and a wood stove; electricity, seasonal water and greywater drainage are connected. Asking NOK 1,050,000, about €98,542 (about €1,314/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-borselv-cabin-99k-810822
 
 ### South Facing Terrace and Garage House in Onøy
 
@@ -147,6 +179,14 @@ https://realhunt.co/deal/no-malm-house-93k-em15
 A 1951 house in the Arctic fishing village of Berlevåg, much updated by its owner and sold with sea view. 121 m² over two floors plus a full basement: open living room and black kitchen, main-floor bedroom, loft lounge and a second bedroom upstairs. The basement has a large room, laundry, a second bathroom and a sauna. Outside, a terrace of about 40 m² on a 600 m² plot. A place for northern lights in winter and midnight sun in summer, sold directly by the owner. Asking NOK 1,099,000 (about €103,591, €856/m²); buying costs add 2.5% stamp duty.
 
 https://realhunt.co/deal/no-berlevag-house-104k-lg7
+
+### Secluded fjord-view cabin with an annex and broad terrace in Kviby
+
+€140,775 · Kviby, Finnmark, Norway · 81 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This 81 m² cabin has an open-plan living room and kitchen, three bedrooms and a bathroom, with sleeping space for six. A terrace extends from the living room, and the property also includes a detached annex and a tool shed. The secluded setting is close to the sea and looks out over the fjord. Asking NOK 1,500,000, about €140,775 (about €1,738/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-kviby-cabin-141k-799499
 
 ### Charming House with Fruit Garden and Mountain Views in Måndalen
 
@@ -196,6 +236,22 @@ This 88 m² cabin, built in 1977, has four bedrooms and a 500 m² leased plot. A
 
 https://realhunt.co/deal/no-tingvatn-cabin-124k-046098
 
+### Expanded and modernised cabin with fjord views in Dirdal
+
+€139,836 · Dirdal, Rogaland, Norway · 68 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-27
+
+The 68 m² cabin has two bedrooms, a bathroom, a living room with an alcove, and a kitchen. It was insulated and updated with new flooring and wall panelling, then extended with a conservatory-style entrance in 2018; water, drainage, electricity and fibre internet are connected. Asking NOK 1,490,000, about €139,836 (about €2,056/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-dirdal-cabin-140k-566881
+
+### Updated three-bedroom house with a new kitchen in Våler
+
+€183,008 · Våler, Innlandet, Norway · 138 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This 138 m² semi-detached home has three bedrooms, a bathroom, a separate toilet, a living room, and a basement with a laundry room and storage. The kitchen was installed in 2024, and recent work includes a new terrace, heat pump, water heater, and drainage improvements; the property also has a 1,627 m² plot. Asking NOK 1,950,000, about €183,008 (about €1,326/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-valer-house-183k-311006
+
 ### Country House with Large Garden and Fjord Views on Ytterøya Island
 
 €186,609 · Ytterøya, Levanger, Norway · 222 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-25
@@ -227,6 +283,14 @@ https://realhunt.co/deal/no-fannrem-cabin-93k-663743
 This 53 m² cabin has two bedrooms, a 599 m² owned plot and a 58 m² terrace overlooking Sundsbarmvatnet. It was built in 1969 and includes an annex for storage, a heat pump and a wood-burning stove; the roof was replaced in 2025 and windows in 2024–2026. Swimming, boating, fishing and walking opportunities are nearby. Asking NOK 1,050,000, about €98,542 (about €1,859/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-flatdal-cabin-99k-398014
+
+### Mountain cabin with a newer kitchen and lake views in Steinkjer
+
+€102,296 · Steinkjer, Norway · 46 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 46 m² cabin has two bedrooms and an open living room and kitchen, with a newer kitchen and some newer windows noted in the listing. A 35 m² terrace faces views of Lake Øyingen; the cabin was built in 1990 and is reached by a roughly ten-minute walk from the parking area. Asking NOK 1,090,000, about €102,296 (about €2,224/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-steinkjer-cabin-102k-887510
 
 ### Cabin in Fishing and Hiking Country beside Skipsfjorden in Vannareid
 
@@ -300,6 +364,14 @@ This 159 m² house has three bedrooms, a bright living room with a wood stove, a
 
 https://realhunt.co/deal/no-verdal-house-234k-308869
 
+### Historic cabin with a waterside boathouse and fjord views in Bogøy
+
+€140,775 · Bogøy, Nordland, Norway · 47 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+The 47 m² home has two bedrooms in the loft, a bathroom, kitchen and living room with a wood-burning stove. It was extensively renovated in 1996–98 and has mains water and electricity, a separate outbuilding, and a boathouse by the sea; the 5,286 m² property overlooks the fjord. Asking NOK 1,500,000, about €140,775 (about €2,995/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-bogoy-cabin-141k-367831
+
 ### Traditional mountain cabin with annex and highland views in Øvre Årdal
 
 €149,222 · Øvre Årdal, Vestland, Norway · 98 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
@@ -332,6 +404,14 @@ This 66 m² cabin has two bedrooms, a bathroom and a 2,176 m² owned plot, with 
 
 https://realhunt.co/deal/no-lensvik-cabin-174k-137446
 
+### Modernised house with mountain views and a garden in Nesbyen
+
+€261,842 · Nesbyen, Buskerud, Norway · 172 m² · 1 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This modernised 172 m² house is arranged over two floors, with a bedroom, bathroom and living room with kitchen on the main floor, plus three additional rooms and a laundry room downstairs. It has a heat pump, wood-burning stove, garage and 40 m² terrace on a landscaped 921 m² plot, about 2 km from Nesbyen centre. Asking NOK 2,790,000, about €261,842 (about €1,522/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-nesbyen-house-262k-324247
+
 ### Secluded mountain cabin beside the Minnilla in Rennebu
 
 €92,912 · Rennebu, Trøndelag, Norway · 54 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
@@ -347,6 +427,14 @@ https://realhunt.co/deal/no-rennebu-cabin-93k-502333
 This 40 m² cabin has two bedrooms, a loft and space for at least six sleepers, with a 21 m² outbuilding for storage. The advert highlights views towards Sylan and Skardøra, nearby ski terrain and year-round road access. It also states that the cabin has electricity, water from a rainwater well, a wood-burning stove, and a terrace. Asking NOK 1,190,000, about €111,682 (about €2,792/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-tydal-cabin-112k-134171
+
+### Well-kept mountain cabin with a covered terrace in Brumunddal
+
+€121,066 · Brumunddal, Innlandet, Norway · 48 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 48 m² cabin has three bedrooms and a 27 m² covered, southwest-facing terrace. It is described as well maintained and updated, with a wood stove, solar-panel power, a water system and gas appliances; electricity can be connected from the nearby grid cable, and the surrounding area offers mountain trails. Asking NOK 1,290,000, about €121,066 (about €2,522/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-brumunddal-cabin-121k-533986
 
 ### Well kept lakeside cabin with garage and garden in Eina
 
@@ -364,6 +452,14 @@ This 46 m² cabin from 1974 has three bedrooms, a bathroom with shower and washb
 
 https://realhunt.co/deal/no-roros-cabin-141k-173708
 
+### Three-bedroom cabin with mountain views and a terrace in Vuku
+
+€149,222 · Vuku, Trøndelag, Norway · 66 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+The 66 m² cabin has three bedrooms, a bathroom, a kitchen and a living room with space for dining. Its 17 m² terrace and open mountain views complement the forest and mountain setting; the property was built in 1962 and has electricity. Asking NOK 1,590,000, about €149,222 (about €2,261/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-vuku-cabin-149k-136418
+
 ### Cabin with Mountain Views and Terrace near the Beach in Bortelid
 
 €149,222 · Bortelid, Agder, Norway · 54 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
@@ -380,6 +476,14 @@ This 58 m² cabin has two bedrooms, a living room, kitchen and a bathroom, with 
 
 https://realhunt.co/deal/no-harstad-cabin-164k-001406
 
+### Mountain cabin with three bedrooms and wide views in Sørstraumen
+
+€168,930 · Sørstraumen, Troms, Norway · 70 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 70 m² cabin was built in 2014 and has three bedrooms, a bathroom with shower and a wood-burning stove. Its 1,113 m² plot includes terraces around much of the home and a separate storage shed; electricity comes from solar panels and a generator, while water must be brought to the property. Asking NOK 1,800,000, about €168,930 (about €2,413/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-sorstraumen-cabin-169k-356400
+
 ### Three-Bedroom Cabin with Large Terrace in Froland
 
 €177,376 · Froland, Agder, Norway · 71 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
@@ -387,6 +491,14 @@ https://realhunt.co/deal/no-harstad-cabin-164k-001406
 This well-maintained cabin has three bedrooms, an open-plan living room and kitchen, and a bathroom. Its 102 m² sunny terrace overlooks a popular recreational area, with Førevann nearby for swimming, fishing and paddling. Asking NOK 1,890,000, about €177,376 (about €2,498/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-froland-cabin-177k-468185
+
+### Roomy family cabin with four bedrooms and broad views in Brumunddal
+
+€186,762 · Brumunddal, Innlandet, Norway · 112 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 112 m² family cabin has four bedrooms and was extended and remodelled in 2012. It is described as having attractive interior finishes and a practical layout, with storage indoors and outdoors. The 750 m² leased plot has large terraces and lawn, while the cabin sits near the end of a quiet dead-end road. Asking NOK 1,990,000, about €186,762 (about €1,668/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-brumunddal-cabin-187k-751571
 
 ### Modern cabin, annex and mountain views in Glåmos
 
@@ -420,6 +532,14 @@ This 57 m² cabin has three bedrooms, a kitchen, a living room and a washing are
 
 https://realhunt.co/deal/no-vraliosen-cabin-117k-709058
 
+### Former school cabin beside a river in Frøystul
+
+€130,452 · Frøystul, Telemark, Norway · 70 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This former school, built in 1925 and later extended, is now a 70 m² cabin with three bedrooms, a living room, separate kitchen and toilet room. The 743 m² owned plot has a terrace, and the river runs directly in front; the listing also notes a fireplace and wood-burning stove, hiking from the door and groomed ski trails about 116 metres away. Asking NOK 1,390,000, about €130,452 (about €1,864/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-froystul-cabin-130k-792409
+
 ### Three-Bedroom Cabin with Mountain Views near Blefjell in Lampeland
 
 €139,836 · Lampeland, Buskerud, Norway · 50 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
@@ -427,6 +547,30 @@ https://realhunt.co/deal/no-vraliosen-cabin-117k-709058
 This 50 m² cabin has three bedrooms, a bathroom, a living room and kitchen, plus two storage sheds and a separate toilet room. The advert describes it as well kept and notes electricity and water brought to the wall. Three terraces and a sheltered outdoor gathering place overlook the mountain scenery, with Blefjellheisen nearby. Asking NOK 1,490,000, about €139,836 (about €2,797/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-lampeland-cabin-140k-639723
+
+### Updated mountain cabin beside a river with long terraces in Dirdal
+
+€158,606 · Dirdal, Rogaland, Norway · 55 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 55 m² cabin has two bedrooms, a living room and kitchen, a toilet room, and storage space. Built in 1965 and extended in 2009, it has had several recent upgrades, is described as being in generally good condition, and offers long terraces beside a river in mountain terrain. Asking NOK 1,690,000, about €158,606 (about €2,884/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-dirdal-cabin-159k-057836
+
+### Updated mountain cabin with three plots and sunny terrace in Etnedal
+
+€164,238 · Etnedal, Innlandet, Norway · 78 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 78 m² mountain cabin has three bedrooms, an open living and kitchen area, and a bathroom updated in 2017. The kitchen was also renovated in 2017, while a wood stove, a southwest-facing terrace and an outbuilding add practical comforts; the property includes three plots totalling 3,597 m² and year-round road access. Asking NOK 1,750,000, about €164,238 (about €2,106/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-etnedal-cabin-164k-822009
+
+### Secluded cabin with wide lake views and a full cellar in Oppdal
+
+€167,992 · Oppdal, Trøndelag, Norway · 68 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 68 m² cabin has three bedrooms, an open-plan living and kitchen area, a 25 m² terrace and a full cellar for storage. Set on a 1,342 m² plot above Skarvatnet, it has wide lake views, electricity, a right to a boat berth and mountain trails nearby. Asking NOK 1,790,000, about €167,992 (about €2,470/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-oppdal-cabin-168k-480690
 
 ### Timber Cabin with Mountain Views and Ski Trails in Engerdal
 
@@ -460,6 +604,14 @@ This 67 m² cabin has one bedroom, an entrance, living room, separate hearth roo
 
 https://realhunt.co/deal/no-mesnali-cabin-140k-455657
 
+### Year-round mountain cabin with a large terrace in Rødberg
+
+€140,775 · Rødberg, Buskerud, Norway · 61 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 61 m² cabin has a living room, kitchen, bathroom and two bedrooms, with an additional bedroom in the outbuilding. Built in 1978, it has electricity, fibre broadband and a fireplace; the 1,000 m² leased plot includes 60 m² of terrace, and ski trails, walking routes and fishing and swimming spots are nearby. Asking NOK 1,500,000, about €140,775 (about €2,308/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-rodberg-cabin-141k-522094
+
 ### Cabin with Sunny Lake-View Terrace and Boat Berth in Vrådal
 
 €145,374 · Vrådal, Telemark, Norway · 52 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -468,6 +620,14 @@ This 52 m² cabin, built in 1983, has an open-plan living room and kitchen, two 
 
 https://realhunt.co/deal/no-vradal-cabin-145k-091918
 
+### Cabin with a separate annex and ski trails nearby in Mesnali
+
+€148,283 · Mesnali, Innlandet, Norway · 78 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 78 m² cabin has two bedrooms, a kitchen, a living room and a separate annex with another bedroom, living room and shower room. A south-west-facing veranda looks over the surrounding landscape, and ski trails are just 41 metres away; the buildings date from 1960. Asking NOK 1,580,000, about €148,283 (about €1,901/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-mesnali-cabin-148k-574678
+
 ### Cabin with a large sunny terrace on a wooded plot in Ørje
 
 €149,222 · Ørje, Østfold, Norway · 49 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -475,6 +635,14 @@ https://realhunt.co/deal/no-vradal-cabin-145k-091918
 This 49 m² cabin has two bedrooms, a bathroom and a loft with additional sleeping or living space. It stands on a 1,617 m² natural plot surrounded by woodland and has a spacious terrace with several areas for sitting. The advert describes the cabin as well kept and regularly maintained, and lists a heat pump, wood stove and electric panel heaters. Asking NOK 1,590,000, about €149,222 (about €3,045/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-orje-cabin-149k-886477
+
+### Traditional mountain cabin beside ski trails in Lampeland
+
+€154,852 · Lampeland, Buskerud, Norway · 58 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 58 m² cabin, built in 1967, has two bedrooms and a practical single-level layout. It has electricity and connected water and drainage, plus a 30 m² terrace and a separate annex; the views and nearby mountain trails offer access to outdoor activities, while the final 400 metres from parking are on foot or skis. Asking NOK 1,650,000, about €154,852 (about €2,670/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-lampeland-cabin-155k-599604
 
 ### Panoramic Lake Views from a Mountain Cabin in Hovet
 
@@ -491,6 +659,22 @@ https://realhunt.co/deal/no-hovet-cabin-160k-767903
 This 93 m² cabin has three bedrooms, a bathroom, a separate toilet room and an 843 m² owned plot. The living room has a fireplace insert, while the kitchen has a wood-burning stove; traditional finishes include pine floors and wood panelling. It sits in open mountain pastureland above Veslesetervannet, with views across the water, wooded hills and surrounding mountains. Asking NOK 1,700,000, about €159,545 (about €1,716/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-svingvoll-cabin-160k-770806
+
+### Modernised cabin with three bedrooms and year-round access in Molde
+
+€168,930 · Molde, Møre og Romsdal, Norway · 56 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Built in 2007 and significantly surface-updated, this 56 m² cabin has three bedrooms, a wood-burning stove, and connected water and electricity. It sits on a 1,089 m² plot and has a 55 m² terrace; winter road clearing has been approved, and the home has a vacuum toilet. Asking NOK 1,800,000, about €168,930 (about €3,017/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-molde-cabin-169k-279022
+
+### Traditional five-bedroom cabin with mountain views in Reinli
+
+€178,315 · Reinli, Innlandet, Norway · 78 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 78 m² cabin, built in 1977, has five bedrooms, a kitchen with solid-wood fittings and two fireplaces. It sits on a 4,600 m² owned plot with a veranda and an outbuilding containing a sauna; ski trails start nearby, and Bagn is about 11 km away. Asking NOK 1,900,000, about €178,315 (about €2,286/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-reinli-cabin-178k-248396
 
 ### Sunny Terrace and Woodland Views at a Kept Cabin in Jordet
 
@@ -564,6 +748,14 @@ This 74 m² cabin has three bedrooms and sleeps up to eight people inside, with 
 
 https://realhunt.co/deal/no-eggedal-cabin-177k-697730
 
+### Well-kept mountain cabin with open views in Tuddal
+
+€178,315 · Tuddal, Telemark, Norway · 70 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 70 m² cabin was built in 1993 and has three bedrooms, a loft, an open kitchen and living area, and a washroom with underfloor heating. Its 24 m² terraces have open views, and the property is close to prepared ski trails and walking routes; the roof covering was renewed in 2026 and the exterior was stained recently. Asking NOK 1,900,000, about €178,315 (about €2,547/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tuddal-cabin-178k-218162
+
 ### Five bedroom mountain cabin with terraces in Ljosland
 
 €214,916 · Ljosland, Agder, Norway · 105 m² · 5 bedrooms · RealHunt score 79 · added 2026-12-27
@@ -571,6 +763,14 @@ https://realhunt.co/deal/no-eggedal-cabin-177k-697730
 This 105 m² cabin has five bedrooms, two bathrooms, a living room and kitchen, plus a loft lounge. It sits in mountain terrain with large terraces, a fireplace and water connected, and the listing highlights year round hiking, skiing, fishing and swimming opportunities nearby. Asking NOK 2,290,000, about €214,916 (about €2,047/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-ljosland-cabin-215k-203739
+
+### Spacious family cabin with four bedrooms in Rennebu
+
+€234,625 · Rennebu, Trøndelag, Norway · 121 m² · 4 bedrooms · RealHunt score 79 · added 2026-12-27
+
+Built in 1992, this 121 m² cabin has four bedrooms, a loft, several living areas, a kitchen with pantry, and an upgraded bathroom. It has connected water, electricity and drainage, a large partly covered 56 m² terrace and an outbuilding; the property has year-round road access and a secluded setting with few neighbours. Asking NOK 2,500,000, about €234,625 (about €1,939/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-rennebu-cabin-235k-498724
 
 ### Log cabin with lake views and a spacious terrace in Notodden
 
@@ -620,6 +820,14 @@ This 64 m² cabin has three bedrooms, a bathroom, a newer kitchen and a newer ba
 
 https://realhunt.co/deal/no-roros-cabin-187k-150551
 
+### Year-round cabin with a broad terrace in Kvinesdal
+
+€206,470 · Kvinesdal, Agder, Norway · 84 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+Built in 2012, this 84 m² cabin has three bedrooms and an open-plan living room and kitchen. It has mains electricity and water, a private well, a mini sewage treatment plant and a wood-burning stove, plus a 57 m² terrace; a bathing spot and walking routes are nearby. Asking NOK 2,200,000, about €206,470 (about €2,458/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-kvinesdal-cabin-206k-832754
+
 ### Sunny cabin with wide mountain views in Etnedal
 
 €220,548 · Etnedal, Innlandet, Norway · 93 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -643,6 +851,14 @@ https://realhunt.co/deal/no-ostby-cabin-225k-713027
 This 68 m² cabin has two bedrooms, a loft and six stated sleeping places, on an owned plot of 1,556 m². Its 47 m² terrace enjoys sun and views, and the cabin has a kitchen and wood stove updated in 2023. The advert describes hiking terrain just outside the door and ski-in, ski-out access to Røros Alpinsenter Hummelfjell. Asking NOK 2,490,000, about €233,686 (about €3,437/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-os-cabin-234k-052900
+
+### Timber-beamed cabin with a sauna and ski trails nearby in Løten
+
+€178,315 · Løten, Innlandet, Norway · 55 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 2001, this 55 m² cabin has two bedrooms, a kitchen open to the living room, a bathroom and a wood-burning stove. The 1,000 m² leased plot includes a partly covered terrace, a separate sauna and two storage sheds, with groomed ski trails and a ski lift nearby. Asking NOK 1,900,000, about €178,315 (about €3,242/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-loten-cabin-178k-728002
 
 ### Cabin with sunny terrace and water and forest views in Nissedal
 
@@ -764,6 +980,14 @@ Built in 2019, this cabin has a living room with a wood-burning stove and a mode
 
 https://realhunt.co/deal/no-aseral-cabin-234k-888514
 
+### Traditional mountain cabin on 18,196 m² in Leira
+
+€244,010 · Leira, Innlandet, Norway · 82 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+The 82 m² cabin was built in 1950 and extended in 2013, with two bedrooms, a bathroom, timber walls, wooden floors and a high-ceilinged living room. It stands on 18,196 m² of private land and has two terraces, two annexes, solar power, well water and a septic tank; it is offered partly furnished. Asking NOK 2,600,000, about €244,010 (about €2,976/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-leira-cabin-244k-835834
+
 ### Sheltered terraces and sauna cabin in Passebekk
 
 €248,702 · Passebekk, Buskerud, Norway · 71 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
@@ -779,6 +1003,14 @@ https://realhunt.co/deal/no-passebekk-cabin-249k-595227
 This 79 m² cabin has three bedrooms, a bathroom, a separate toilet room and an open kitchen, dining and living area. A 40 m² covered veranda, walkway and patio provide outdoor space, while the garden has lawn and a hedge. The advert states that the property has public water and sewage, a heat pump, electricity in the annex, and prepared ski trails nearby. Asking NOK 2,690,000, about €252,456 (about €3,196/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-tuddal-cabin-252k-123205
+
+### Woodland cabin with ski trails nearby in Sjusjøen
+
+€253,395 · Sjusjøen, Innlandet, Norway · 83 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 83 m² cabin has two bedrooms, an open kitchen and living room with a wood stove, a sanitary room and a separate toilet. A 19 m² terrace opens onto a peaceful 1,000 m² plot, with ski trails and the stadium nearby and shops and cafés within walking distance. Asking NOK 2,700,000, about €253,395 (about €3,053/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-sjusjoen-cabin-253k-301921
 
 ### Secluded Mountain Setting and Three Bedrooms in a Cabin in Eggedal
 
@@ -811,6 +1043,14 @@ https://realhunt.co/deal/no-gala-cabin-188k-884860
 Built in 2014, this 69 m² cabin has three bedrooms, a 57 m² terrace and a wood-fired hot tub. It is close to Gongevann and has underfloor heating throughout the ground floor, a gas-fired system and solar panels. Asking NOK 2,600,000, about €244,010 (about €3,536/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-lunde-cabin-244k-274010
+
+### Ski-in cabin with two bathrooms and a hot tub in Rauland
+
+€224,302 · Rauland, Telemark, Norway · 68 m² · 3 bedrooms · RealHunt score 71 · added 2026-12-27
+
+Built in 2015, this 68 m² cabin offers three bedrooms, two tiled bathrooms with underfloor heating, and an open-plan living room and kitchen with a wood-burning stove. The west-facing terrace includes a built-in grill and hot tub, and the ski slope is directly accessible from the property. Asking NOK 2,390,000, about €224,302 (about €3,299/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-rauland-cabin-224k-340752
 
 ### Mountain views and sunny terrace cabin in Uvdal
 

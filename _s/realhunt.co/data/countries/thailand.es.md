@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 57 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 57 casas es de 50.655 € (345 € por m², calculado con las 57 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 217.724 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 93 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 93 casas es de 71.380 € (431 € por m², calculado con las 93 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 316.940 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 57 |
-| Precio de salida mediano | 50.655 € |
-| Precio mediano por m² | 345 € (57 casas de superficie conocida) |
-| Superficie mediana | 140 m² |
-| La más barata y la más cara | 15.065 € · 217.724 € |
-| Nota RealHunt mediana (de 70 a 98) | 83 |
+| Casas en RealHunt | 93 |
+| Precio de salida mediano | 71.380 € |
+| Precio mediano por m² | 431 € (93 casas de superficie conocida) |
+| Superficie mediana | 155 m² |
+| La más barata y la más cara | 15.065 € · 316.940 € |
+| Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito. |
 | Impuesto anual sobre la vivienda | Impuesto sobre terrenos y edificios sobre el valor oficial de tasación, con tipos según el uso: una vivienda que no es la residencia principal registrada del dueño paga desde el 0,02%, y el suelo comercial o sin uso paga más, hasta el 1,2%. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## Las 57 casas, de mejor a peor nota
+## Las 93 casas, de mejor a peor nota
 
 ### Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai
 
@@ -123,6 +123,14 @@ Una casa adosada totalmente amueblada de 220 m² en Si Racha (Chon Buri, en la c
 
 https://realhunt.co/es/deal/th-si-racha-townhouse-69k-8va5
 
+### Casa renovada y amueblada con piscina privada en Bang Lamung
+
+261.792 € · Bang Lamung, Chon Buri, Thailand · 536 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta vivienda de una sola planta tiene 536 metros cuadrados de superficie útil, tres dormitorios y tres baños. Está renovada y completamente amueblada; cuenta con cocina europea, aire acondicionado, jardín y piscina privados, y vistas a la piscina. El anuncio indica que está lista para entrar a vivir. Piden 9.499.000 THB, unos 261.792 € (unos 488 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-lamung-house-262k-49lfmu
+
 ### Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit
 
 15.065 € · Laplae, Uttaradit · 100 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -203,6 +211,22 @@ Una casa unifamiliar de dos plantas en una parcela de 50,5 square wah (202 m²) 
 
 https://realhunt.co/es/deal/th-thanyaburi-house-59k-p82x
 
+### Amplia casa de tres dormitorios en una parcela extensa en Bang Lamung
+
+181.896 € · Bang Lamung, Chon Buri, Thailand · 650 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta casa de Bang Lamung figura con 650 m² de superficie habitable y una parcela de 650 m². Tiene tres dormitorios y dos baños. El anuncio no ofrece detalles sobre el estado de la vivienda, la calefacción ni las características del exterior. Piden 6.600.000 THB, unos 181.896 € (unos 280 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-lamung-house-182k-pz2msb
+
+### Casa amueblada con piscina privada y amplio jardín en Hua Hin
+
+234.260 € · Hua Hin, Prachuap Khiri Khan, Thailand · 265 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta vivienda totalmente amueblada ofrece 265 m² de superficie habitable, tres dormitorios, cuatro baños y una cocina de estilo europeo. Se encuentra en una parcela de 756 m² y cuenta con piscina privada, jardines, una amplia terraza con zona de barbacoa, aparcamiento cubierto y trastero; el mercado nocturno de Hua Hin está a 6,8 km. Piden 8.500.000 THB, unos 234.260 € (unos 884 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-house-234k-9do92d
+
 ### Casa adosada bien mantenida con pisos de mármol y parqué en Piyawararom 2, Bang Bua Thong
 
 30.017 € · Bang Bua Thong, Nonthaburi · 90 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
@@ -226,6 +250,30 @@ https://realhunt.co/es/deal/th-bang-pa-in-house-68k-lu03
 Una casa adosada de tres plantas con 360 m² de espacio útil en una parcela de 29 square wah (116 m²) en Soi Tiwanon 43 (Mueang Nonthaburi, norte de Bangkok), con cuatro dormitorios, tres baños y aparcamiento para dos vehículos. Los gastos de transferencia se dividen al 50/50. Se pide 3.690.000 baht (aproximadamente 99.862 €), aproximadamente 277 €/m².
 
 https://realhunt.co/es/deal/th-nonthaburi-townhouse-100k-vz0u
+
+### Villa amueblada con vistas a la montaña y piscina privada en Cha-am
+
+179.140 € · Cha-am, Phetchaburi, Thailand · 165 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta villa amueblada y lista para entrar a vivir cuenta con 165 m², tres dormitorios, dos baños y una cocina equipada con horno y lavavajillas. Se encuentra en una parcela de 406 m², en un entorno tranquilo, y dispone de vistas a la montaña, piscina privada, jardín y zona exterior de descanso. Piden 6.500.000 THB, unos 179.140 € (unos 1.086 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-cha-am-villa-179k-d6q3fo
+
+### Villa esquinera con jardín, cenador y bar interior en Thalang
+
+200.912 € · Thalang, Phuket, Thailand · 309 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta vivienda esquinera de Phuket Thani Village tiene tres dormitorios, tres baños, cocina y salón. El anuncio indica 309 m² de superficie habitable y de terreno, además de jardín, muebles empotrados, un bar interior, un cenador y aparcamiento para dos coches. Piden 7.290.000 THB, unos 200.912 € (unos 650 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-thalang-villa-201k-qndy1z
+
+### Casa de cuatro dormitorios lista para entrar con aparcamiento cubierto en Lat Krabang
+
+222.960 € · Lat Krabang, Bangkok, Thailand · 280 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa independiente de dos plantas tiene cuatro dormitorios, cuatro baños, cocina y unos 280 m² de superficie habitable. Se describe como lista para entrar a vivir y cuenta con aire acondicionado, cortinas, cocina integrada y aparcamiento cubierto para dos coches. Piden 8.090.000 THB, unos 222.960 € (unos 796 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-lat-krabang-house-223k-7wmy38
 
 ### Townhouse de dos plantas nueva en la urbanización Makmai-Chai Nam junto al río Pa Sak, Saraburi
 
@@ -274,6 +322,38 @@ https://realhunt.co/es/deal/th-nong-khai-house-51k-43pa
 Una casa esquinera desapegada de dos pisos con 280 m² de espacio habitable en un terreno de 69 vatios cuadrados (276 m²) en Soi Boonsiri 18/2 fuera de Soi Sala 1, cerca de la estación BTS de la Academia Naval Real Tailandesa (Samut Prakan). Cuatro dormitorios, dos baños, una sala de estar, una cocina y estacionamiento para seis autos. Pidiendo 2.970.000 baht (aproximadamente €81.508), aproximadamente €291/m².
 
 https://realhunt.co/es/deal/th-bang-phli-house-82k-g7zw
+
+### Casa adosada de una planta con cocina ampliada en Phuket
+
+118.240 € · Phuket, Thailand · 170 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda pareada de una sola planta tiene unos 170 m², dos dormitorios y dos baños. Se describe en buen estado y disponible para entrar a vivir; cuenta con cocina ampliada, depósito y bomba de agua, y aparcamiento para un coche. Piden 118.240 € (unos 696 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-phuket-townhouse-118k-ik8kuw
+
+### Casa de dos plantas con aparcamiento para cuatro coches en Ratsada
+
+163.706 € · Ratsada, Phuket, Thailand · 240 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa de dos plantas en Ratsada tiene tres dormitorios y tres baños, con unos 240 m² de superficie habitable en una parcela de 240 m². El anuncio indica que dispone de aparcamiento para cuatro coches, pero no aporta detalles sobre el mobiliario, la calefacción ni el estado de la vivienda. Piden 5.940.000 THB, unos 163.706 € (unos 682 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-ratsada-house-164k-31swti
+
+### Villa de esquina lista para entrar con un dormitorio añadido en Bang Khen
+
+206.700 € · Bang Khen, Bangkok, Thailand · 220 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda amueblada y bien cuidada, distribuida en dos plantas, cuenta con 220 m² de superficie útil, cuatro dormitorios y tres baños, incluido un dormitorio añadido en la planta baja. La parcela esquinera de 255 m² tiene espacio lateral y no hay otra casa justo detrás; incluye aire acondicionado y electrodomésticos, y la estación de MRT Ramintra Km. 6 está a 1,4 km. Piden 7.500.000 THB, unos 206.700 € (unos 940 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-khen-villa-207k-17oyj4
+
+### Casa amueblada lista para entrar con cargador para coche eléctrico en Bang Khun Thian
+
+264.516 € · Bang Khun Thian, Bangkok, Thailand · 240 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda amueblada y lista para entrar, distribuida en dos plantas, tiene 240 m² útiles, tres dormitorios, tres baños, cocina y varias zonas de estar. La parcela de 272 m² incluye jardín y la casa cuenta con cargador mural para coche eléctrico; la urbanización cerrada ofrece piscina y vigilancia las 24 horas. Piden 264.516 € (unos 1.102 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-khun-thian-house-265k-sanhze
 
 ### Casa unifamiliar de dos plantas tranquila en una parcela de 264 m² en Thoeng, Chiang Rai
 
@@ -330,6 +410,30 @@ https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-51k-vekn
 Una casa adosada esquinera de dos plantas de aproximadamente 240 m² en una parcela de 26,7 square wah (107 m²) en Pruksa Ville 56, Phutthamonthon Sai 5 (Salaya, Nakhon Pathom), a 300 m de Central Salaya. Nunca habitada pero mantenida y ampliada por el propietario: tres dormitorios, dos baños, plaza de aparcamiento cubierto, área de cocina con azulejos nuevos y patio lateral. La Universidad Mahidol está a 9 minutos. Se pide 2.650.000 baht (aproximadamente 72.016 €), aproximadamente 300 €/m².
 
 https://realhunt.co/es/deal/th-salaya-townhouse-72k-fmf5
+
+### Amplia casa con gran jardín cerca de la playa de Hua Hin
+
+161.842 € · Hua Hin, Prachuap Khiri Khan, Thailand · 150 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+La vivienda, de 150 m², cuenta con tres dormitorios, dos baños y aparcamiento privado en una parcela de 508 m². Está en una zona residencial tranquila de Hua Hin, a unos 2 km de la playa, y dispone de un amplio jardín sin cuotas de zonas comunes. Piden 161.842 € (unos 1.079 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-house-162k-5xowcc
+
+### Villa amueblada con jardín y piscina en Hua Hin
+
+227.503 € · Hua Hin, Prachuap Khiri Khan, Thailand · 220 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta villa amueblada de 220 m² tiene tres dormitorios y dos baños; el anuncio indica que se terminó en 2022. La vivienda cuenta con cocina equipada y el complejo dispone de jardín, piscina y aparcamiento cubierto. Piden 227.503 € (unos 1.034 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-villa-228k-m1jeym
+
+### Amplia casa esquinera frente a un jardín en Thanyaburi
+
+316.940 € · Thanyaburi, Pathum Thani, Thailand · 455 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa independiente en esquina tiene 455 m² útiles, cinco dormitorios, cinco baños, cocina y salón, además de un dormitorio de servicio con baño privado. La parcela de 443 m² da a un jardín y dispone de aparcamiento para dos o tres coches; Future Park y la estación de Rangsit están cerca. Piden 11.500.000 THB, unos 316.940 € (unos 697 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-thanyaburi-house-317k-bli5w0
 
 ### Casa adosada de tres dormitorios con frente amplio y pisos de parqué en Pattra Private 1, Sam Khok
 
@@ -395,6 +499,62 @@ Una vivienda adosada de dos plantas completamente amueblada de 200 m² en una pa
 
 https://realhunt.co/es/deal/th-samut-prakan-townhouse-73k-fyy0
 
+### Villa amueblada de cuatro dormitorios lista para entrar a vivir en Bang Khen
+
+173.628 € · Bang Khen, Bangkok, Thailand · 167 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda independiente de dos plantas está completamente amueblada y se anuncia como lista para entrar a vivir. Ofrece 167 m² útiles, cuatro dormitorios, tres baños y una parcela de 208 m²; cerca hay un Tops Daily, un mercado flotante, un colegio y el hospital Synphaet Ramintra. Piden 6.300.000 THB, unos 173.628 € (unos 1.040 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-khen-villa-174k-oxl6ro
+
+### Villa amueblada de cuatro dormitorios con piscina en Pattaya
+
+245.284 € · Pattaya, Chon Buri, Thailand · 246 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta villa amueblada ofrece cuatro dormitorios, seis baños y 246 m² de superficie habitable. Construida en 2013, cuenta con piscina y está situada en el distrito de Bang Lamung, en Pattaya. Piden 8.900.000 THB, unos 245.284 € (unos 997 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-pattaya-villa-245k-d5fxvy
+
+### Casa de cinco dormitorios con piscina comunitaria en Krathum Baen
+
+245.284 € · Krathum Baen, Samut Sakhon, Thailand · 229 m² · 5 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa esquinera de dos plantas tiene 229 m² de superficie habitable, cinco dormitorios, tres baños, cocina y zonas independientes de estar y comedor. La parcela de 271 m² incluye aparcamiento para dos coches, y la urbanización ofrece piscina comunitaria, club social, gimnasio y jardín ajardinado. Piden 8.900.000 THB, unos 245.284 € (unos 1.071 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-krathum-baen-house-245k-347557
+
+### Casa moderna de cuatro dormitorios con terraza ajardinada en Chon Buri
+
+256.308 € · Chon Buri, Thailand · 283 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de dos plantas cuenta con 283 m² de superficie habitable, cuatro dormitorios, cuatro baños y una habitación multiusos adicional. La parcela de 319 m² incluye jardines delante y al lado, además de una terraza ampliada; la cocina tiene una zona de barra y la vivienda dispone de aire acondicionado y electrodomésticos. Piden 9.300.000 THB, unos 256.308 € (unos 906 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-chon-buri-house-256k-tk7d0j
+
+### Villa de tres dormitorios con amplios espacios interiores en Pran Buri
+
+272.844 € · Pran Buri, Prachuap Khiri Khan, Thailand · 307 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta villa ofrece 307 m² de superficie habitable, con tres dormitorios y tres baños. Entre sus elementos se incluyen un balcón, bañera y cocina, y la vivienda está situada en el distrito de Pran Buri, en Prachuap Khiri Khan. Piden 9.900.000 THB, unos 272.844 € (unos 889 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-pran-buri-villa-273k-elgmme
+
+### Villa amueblada de tres dormitorios con piscina en Sam Roi Yot
+
+297.648 € · Sam Roi Yot, Prachuap Khiri Khan, Thailand · 348 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta villa completamente amueblada ofrece 347,8 m² de superficie habitable, tres dormitorios y tres baños. Terminada en 2016, cuenta con cocina equipada y acceso a una piscina; el complejo dispone de aparcamiento cubierto y al aire libre. Piden 10.800.000 THB, unos 297.648 € (unos 855 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-sam-roi-yot-villa-298k-k2k8y5
+
+### Casa contemporánea amueblada con vistas a la piscina en Pong
+
+300.404 € · Pong, Chon Buri, Thailand · 300 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa contemporánea de una sola planta en Pong tiene 300 m² útiles, tres dormitorios y cuatro baños en una parcela de 400 m². Está completamente amueblada y se describe con interiores amplios, acabados de calidad y vistas a la piscina; el anuncio no indica que tenga piscina propia. Piden 10.900.000 THB, unos 300.404 € (unos 1.001 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-pong-house-300k-xw5c4x
+
 ### Casa de dos pisos recién pintada con cocina extendida en Thanapirom, Nong Khaem
 
 47.741 € · Bangkok, Nong Khaem · 100 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
@@ -419,6 +579,78 @@ Una casa adosada de dos pisos de 140 m² en un terreno de 17,4 vatios cuadrados 
 
 https://realhunt.co/es/deal/th-samut-prakan-townhouse-52k-7xgp
 
+### Casa independiente en esquina con tres baños en Khlong Sam Wa
+
+206.700 € · Khlong Sam Wa, Bangkok, Thailand · 223 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente de esquina y dos plantas cuenta con 223 m² útiles, tres dormitorios, tres baños y cocina. Se encuentra en una parcela de 305 m² cerca de la entrada de la urbanización, con Safari World, el club de golf Panya Indra y Fashion Island en las proximidades. Piden 7.500.000 THB, unos 206.700 € (unos 927 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-khlong-sam-wa-house-207k-ul5iak
+
+### Casa amueblada de estilo europeo con jardín y aparcamiento en Bang Lamung
+
+245.284 € · Bang Lamung, Chon Buri, Thailand · 155 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa amueblada de una planta, lista para entrar a vivir, tiene 155 m², tres dormitorios y dos baños. La parcela de 1.000 m² incluye jardín y terraza, y la vivienda dispone de cocina equipada, bañera y aparcamiento cubierto para dos coches. Piden 8.900.000 THB, unos 245.284 € (unos 1.582 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-lamung-house-245k-iomv8o
+
+### Casa de dos plantas con energía solar y aparcamiento en Chalong
+
+261.544 € · Chalong, Phuket, Thailand · 266 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente de dos plantas tiene tres dormitorios, uno de ellos en la planta baja, y tres baños en 266 m² de superficie habitable. Se encuentra en una parcela de 267 m² e incluye dos plazas de aparcamiento, un sistema solar de 5 kW, cuatro aparatos de aire acondicionado y un sistema de filtración de agua. Piden 9.490.000 THB, unos 261.544 € (unos 983 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-chalong-house-262k-a10pbo
+
+### Villa amueblada con piscina, jacuzzi y aparcamiento cubierto en Hua Hin
+
+272.844 € · Hua Hin, Prachuap Khiri Khan, Thailand · 220 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta villa amueblada de tres dormitorios y tres baños tiene 220 m² de superficie habitable y figura en una parcela de 565 m². La residencia se terminó en 2023 y cuenta con piscina y aparcamiento cubierto; la villa también incluye un jacuzzi moderno, microondas, frigorífico y televisión. Piden 9.900.000 THB, unos 272.844 € (unos 1.240 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-villa-273k-jjlkut
+
+### Casa independiente de cuatro dormitorios con cuarto de servicio en Hua Hin
+
+272.844 € · Hua Hin, Prachuap Khiri Khan, Thailand · 280 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa independiente cuenta con cuatro dormitorios, tres baños, un cuarto de servicio y 280 m² de superficie habitable. Ofrece luminosas zonas de estar y comedor en una comunidad tranquila y cuidada, con acceso a carreteras principales, colegios, tiendas y servicios cotidianos. Piden 9.900.000 THB, unos 272.844 € (unos 974 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-house-273k-kdfy86
+
+### Villa amueblada de tres dormitorios con piscina en Hua Hin
+
+272.844 € · Hua Hin, Prachuap Khiri Khan, Thailand · 197 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda amueblada cuenta con tres dormitorios, tres baños y 197 metros cuadrados de superficie habitable. La parcela de 550 metros cuadrados incluye una piscina, y la propiedad dispone de cocina equipada y aparcamiento cubierto. Piden 9.900.000 THB, unos 272.844 € (unos 1.385 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-villa-273k-j8z69q
+
+### Villa de cuatro dormitorios orientada al sur con piscina comunitaria en Prawet
+
+300.404 € · Prawet, Thailand · 262 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda independiente, orientada al sur, ofrece 262 metros cuadrados de superficie útil, cuatro dormitorios y cuatro baños, además de aparcamiento para dos coches. La urbanización incluye piscina, gimnasio, parque público y zona de juegos; entre los servicios cercanos figuran colegios, un hospital y Mega Bangna. Piden 10.900.000 THB, unos 300.404 € (unos 1.147 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-prawet-villa-300k-kxmysk
+
+### Villa con piscina renovada y jardín ajardinado en Hua Hin
+
+302.906 € · Hua Hin, Prachuap Khiri Khan, Thailand · 146 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda de una sola planta, recientemente renovada y totalmente amueblada, cuenta con 146 m², dos dormitorios, dos baños y cocina equipada. En el exterior, la parcela ajardinada de 500 m² incluye piscina privada con jacuzzi, terraza cubierta y pabellón amueblado. Piden 302.906 € (unos 2.075 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-villa-303k-u140ch
+
+### Villa con piscina y cuatro dormitorios en una amplia parcela en Doi Saket
+
+303.160 € · Doi Saket, Chiang Mai, Thailand · 360 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta villa de dos plantas ofrece 360 m² útiles, con cuatro dormitorios y cuatro baños. La parcela de 786 m² incluye una piscina privada y la venta incluye muebles y electrodomésticos; el centro de Chiang Mai está a unos 18 minutos en coche. Piden 11.000.000 THB, unos 303.160 € (unos 842 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-doi-saket-villa-303k-9imjz4
+
 ### Casa adosada de dos pisos al final de hilera con aparcamiento para dos coches y aire acondicionado nuevo en Bang Bua Thong
 
 51.576 € · Laphawan 1, Bang Bua Thong, Nonthaburi · 130 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-22
@@ -426,6 +658,22 @@ https://realhunt.co/es/deal/th-samut-prakan-townhouse-52k-7xgp
 Una casa adosada de dos pisos al final de hilera en la urbanización Laphawan 1 en Bang Bua Thong, Nonthaburi, con 130 m² de espacio útil en 30 square wah (aproximadamente 120 m²) de terreno, orientada al este. Dos dormitorios, dos baños, una sala de estar, una cocina, una zona separada de lavado y secado en la parte trasera, aparcamiento para dos coches, tres aires acondicionados nuevos y un calentador de agua; un parque y una zona de juegos en la urbanización, un mercado fresco en la entrada y servicio de furgoneta a The Mall Ngamwongwan y Pinklao. Precio solicitado 1.890.000 baht (aproximadamente 51.576 €), aproximadamente 397 €/m².
 
 https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-52k-hxcu
+
+### Casa pareada de cuatro dormitorios cerca del metro en Bang Khae
+
+182.388 € · Bang Khae, Bangkok, Thailand · 140 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa pareada de dos plantas tiene 140 m² útiles, cuatro dormitorios, tres baños y aparcamiento para dos coches. Cuenta con encimera de cocina integrada, algunos muebles incluidos y tres aparatos de aire acondicionado; el complejo cerrado también ofrece jardín y piscina, a unos 4 km del metro de Lak Song. Piden 182.388 € (unos 1.303 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-bang-khae-house-182k-g1i93n
+
+### Casa amueblada de tres dormitorios cerca de Mega Bangna en Ban Bang Ping
+
+190.164 € · Ban Bang Ping, Samut Prakan, Thailand · 137 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa independiente de dos plantas tiene 137 m² útiles, tres dormitorios y tres baños. Está completamente amueblada y lista para entrar a vivir, con Mega Bangna, IKEA Bangna y Design Village Bangna en las proximidades. Piden 6.900.000 THB, unos 190.164 € (unos 1.388 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-ban-bang-ping-house-190k-3mrx8a
 
 ### Villa con piscina y cuatro dormitorios junto a un estanque de lotos en Hua Hin
 
@@ -435,6 +683,30 @@ La villa tiene cuatro dormitorios y piscina, y está junto a un estanque natural
 
 https://realhunt.co/es/deal/th-hua-hin-villa-218k-6346
 
+### Casa de una planta con piscina privada y jardín en Pong
+
+243.957 € · Pong, Chon Buri, Thailand · 156 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa amueblada de una sola planta cuenta con 156 m² útiles, tres dormitorios y dos baños. La parcela de 548 m² incluye una piscina privada y un amplio jardín, con vistas a la piscina. Piden 243.957 € (unos 1.564 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-pong-house-244k-3ch38r
+
+### Casa amueblada de tres dormitorios con amplia parcela en Thalang
+
+173.157 € · Thalang, Phuket, Thailand · 150 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda totalmente amueblada ofrece 150,2 m² de superficie habitable, con tres dormitorios y dos baños. La parcela mide unos 323 m² y ofrece un amplio espacio exterior alrededor de la casa; el anuncio la sitúa en el popular distrito de Thalang. Piden 173.157 € (unos 1.154 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-thalang-house-173k-qz291p
+
+### Casa amueblada de tres dormitorios en una parcela amplia en Mueang Phuket
+
+181.416 € · Mueang Phuket, Phuket, Thailand · 150 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa totalmente amueblada tiene 150,2 m² de superficie habitable, tres dormitorios y dos baños. Su parcela de unos 372 m² ofrece un amplio espacio exterior; el anuncio la sitúa en el distrito de Mueang Phuket y una descripción relacionada menciona las conexiones con Phuket Town. Piden 181.416 € (unos 1.209 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-mueang-phuket-house-181k-bmh66c
+
 ### Casa amueblada con cuatro baños y piscina en Bang Lamung
 
 217.724 € · Bang Lamung, Chon Buri, Thailand · 400 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
@@ -442,6 +714,22 @@ https://realhunt.co/es/deal/th-hua-hin-villa-218k-6346
 Esta casa totalmente amueblada tiene 400 m² de superficie habitable, tres dormitorios y cuatro baños, en una parcela de 40 m² según el anuncio. Entre sus prestaciones figuran una piscina, frigorífico, cocina y televisor; la vivienda está en el distrito de Bang Lamung. Piden 7.900.000 THB, unos 217.724 € (unos 544 €/m²).
 
 https://realhunt.co/es/deal/th-bang-lamung-house-218k-2431
+
+### Casa de seis años con cocina ampliada en Prawet
+
+232.889 € · Prawet, Bangkok, Thailand · 161 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de seis años tiene 161 m² útiles, tres dormitorios, tres baños y aparcamiento para dos coches en una parcela de 210 m². Incluye cocina ampliada con despensa, aire acondicionado, depósito y bomba de agua, y un sistema automático de riego para el jardín. Piden 232.889 € (unos 1.447 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-prawet-house-233k-ytya8m
+
+### Casa amueblada de tres dormitorios en una amplia parcela en Hua Hin
+
+300.404 € · Hua Hin, Prachuap Khiri Khan, Thailand · 227 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda totalmente amueblada cuenta con 227 m² de superficie habitable, tres dormitorios y tres baños, en una parcela de 624 m². El anuncio la sitúa en una zona popular de Hua Hin, pero ofrece pocos detalles adicionales sobre el interior, los espacios exteriores o los servicios cercanos. Piden 10.900.000 THB, unos 300.404 € (unos 1.323 €/m²). Los extranjeros no pueden tener suelo a su nombre en Tailandia: consulta con un abogado un arrendamiento antes de pagar.
+
+https://realhunt.co/es/deal/th-hua-hin-house-300k-fxe3rv
 
 ### Adosado en esquina con 4 dormitorios y garaje cubierto en Lam Luk Ka
 

@@ -36,7 +36,7 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 - [€99,999 · Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · score 91 · 180 m² · 4 bed
 - [€49,980 · Renovated three-level house with an energy rating C in Decazeville, Aveyron](https://realhunt.co/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · score 90 · 116 m² · 3 bed
 
-[All 398 homes in France](https://realhunt.co/homes/france)
+[All 481 homes in France](https://realhunt.co/homes/france)
 
 [Costs, taxes and sources for France](https://realhunt.co/costs/france) · [Buying-cost calculator for France](https://realhunt.co/buying-costs/france) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -44,12 +44,12 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 
 - [France vs United States](https://realhunt.co/countries/france-vs-united-states)
 - [France vs Denmark](https://realhunt.co/countries/denmark-vs-france)
-- [France vs Sweden](https://realhunt.co/countries/france-vs-sweden)
 - [France vs Spain](https://realhunt.co/countries/france-vs-spain)
+- [France vs Sweden](https://realhunt.co/countries/france-vs-sweden)
 - [France vs Greece](https://realhunt.co/countries/france-vs-greece)
 - [France vs Italy](https://realhunt.co/countries/france-vs-italy)
+- [France vs South Africa](https://realhunt.co/countries/france-vs-south-africa)
 - [France vs Norway](https://realhunt.co/countries/france-vs-norway)
-- [France vs Canada](https://realhunt.co/countries/canada-vs-france)
 
 ### Sources
 

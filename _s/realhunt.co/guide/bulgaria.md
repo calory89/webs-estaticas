@@ -36,7 +36,7 @@ Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly
 - [€66,000 · Ready-to-move-in two-bedroom flat with a sea-view terrace in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (Black Sea) · score 92 · 87 m² · 2 bed
 - [€32,000 · Five-bedroom two-storey house with a terrace and fruit garden in Kula](https://realhunt.co/deal/bg-kula-house-32k-s9ax) · Kula, Vidin · score 91 · 168 m² · 5 bed
 
-[All 24 homes in Bulgaria](https://realhunt.co/homes/bulgaria)
+[All 32 homes in Bulgaria](https://realhunt.co/homes/bulgaria)
 
 [Costs, taxes and sources for Bulgaria](https://realhunt.co/costs/bulgaria) · [Buying-cost calculator for Bulgaria](https://realhunt.co/buying-costs/bulgaria) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -45,11 +45,11 @@ Tax on rental income: Non-residents: 10% final tax on gross rent, paid quarterly
 - [Bulgaria vs United States](https://realhunt.co/countries/bulgaria-vs-united-states)
 - [Bulgaria vs Denmark](https://realhunt.co/countries/bulgaria-vs-denmark)
 - [Bulgaria vs France](https://realhunt.co/countries/bulgaria-vs-france)
-- [Bulgaria vs Sweden](https://realhunt.co/countries/bulgaria-vs-sweden)
 - [Bulgaria vs Spain](https://realhunt.co/countries/bulgaria-vs-spain)
+- [Bulgaria vs Sweden](https://realhunt.co/countries/bulgaria-vs-sweden)
 - [Bulgaria vs Greece](https://realhunt.co/countries/bulgaria-vs-greece)
 - [Bulgaria vs Italy](https://realhunt.co/countries/bulgaria-vs-italy)
-- [Bulgaria vs Norway](https://realhunt.co/countries/bulgaria-vs-norway)
+- [Bulgaria vs South Africa](https://realhunt.co/countries/bulgaria-vs-south-africa)
 
 ### Sources
 

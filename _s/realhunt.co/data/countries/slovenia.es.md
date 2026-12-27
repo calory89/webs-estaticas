@@ -1,6 +1,6 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 20 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 20 casas es de 139.000 € (1.040 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
+A 27 de diciembre de 2026, RealHunt publica 22 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 22 casas es de 139.000 € (1.040 € por m², calculado con las 22 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 20 |
+| Casas en RealHunt | 22 |
 | Precio de salida mediano | 139.000 € |
-| Precio mediano por m² | 1.040 € (20 casas de superficie conocida) |
-| Superficie mediana | 139 m² |
+| Precio mediano por m² | 1.040 € (22 casas de superficie conocida) |
+| Superficie mediana | 136 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 20 casas, de mejor a peor nota
+## Las 22 casas, de mejor a peor nota
 
 ### Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč
 
@@ -105,6 +105,14 @@ https://realhunt.co/es/deal/si-col-townhouse-139k-6419
 Una casa de 204 m² en 6.117 m² de terreno, a cinco minutos en coche del centro de Gornja Radgona, dividida en dos pisos separados de cuatro habitaciones con sus propias entradas, cada uno con una cocina, sala de estar, tres dormitorios y un cuarto de baño. Ha sido renovada a lo largo de los años con nuevas instalaciones eléctricas y de fontanería, ventanas de calidad, tejado de tejas nuevo, fachada aislada, bomba de calor, ventilación con recuperación de calor, aire acondicionado e internet de fibra; clase energética B1. Debajo hay una bodega abovedada con control climático, y afuera un edificio auxiliar de 73,5 m² con un garaje, un huerto, parterres elevados y aproximadamente 200 vides blancas. Se vende completamente amueblado, con permisos de construcción y uso.
 
 https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k
+
+### Casa rural lista para entrar a vivir con bodega en Majšperk
+
+63.000 € · Majšperk, Styria, Slovenia · 105 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta casa lista para entrar cuenta con cocina, salón con chimenea, baño y dos dormitorios en el ático, además de un balcón en la planta baja y otro en el ático. La parcela ajardinada de 1.428 m² tiene viñas y el sótano incluye una bodega y espacio para herramientas; el anuncio indica que puede servir como residencia permanente. Piden 63.000 € (unos 600 €/m²).
+
+https://realhunt.co/es/deal/si-majsperk-house-63k-50019
 
 ### Casa de madera para vacaciones con granero en las colinas de Hotavlje
 
@@ -193,3 +201,11 @@ https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558
 Esta casa independiente está a unos 10 minutos en coche de Maribor y se encuentra en una parcela vallada de 748 m² junto a un bosque y un arroyo. Tiene tres dormitorios, un balcón y una terraza cubierta. Piden 209.900 € (unos 1.653 €/m²).
 
 https://realhunt.co/es/deal/si-hoce-house-210k-6427
+
+### Casa de cinco dormitorios con dos garajes y acceso al jardín en Dramlje
+
+227.000 € · Dramlje, Gorenjska, Slovenia · 114 m² · 5 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Los 114 m² de superficie habitable útil se distribuyen en dos plantas, con cinco dormitorios, dos baños y una cocina con comedor. La propiedad incluye dos garajes y una parcela de 1.268 m²; dispone de calefacción central de gasóleo, tejado renovado y está situada en un callejón sin salida cerca de la autopista. Piden 227.000 € (unos 1.991 €/m²).
+
+https://realhunt.co/es/deal/si-dramlje-house-227k-29srfd

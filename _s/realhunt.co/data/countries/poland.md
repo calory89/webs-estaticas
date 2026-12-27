@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 59 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 59 homes is €72,885 (€724 per m², from the 59 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 27 December 2026, RealHunt lists 69 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 69 homes is €75,398 (€819 per m², from the 69 homes with a known size); the cheapest costs €26,722 and the most expensive €317,520. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 59 |
-| Median asking price | €72,885 |
-| Median price per m² | €724 (59 homes with a known size) |
+| Homes on RealHunt | 69 |
+| Median asking price | €75,398 |
+| Median price per m² | €819 (69 homes with a known size) |
 | Median size | 120 m² |
-| Cheapest and most expensive | €26,722 · €226,337 |
-| Median RealHunt score (70 to 98) | 86 |
+| Cheapest and most expensive | €26,722 · €317,520 |
+| Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
 | Can foreigners buy? | EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land. |
 | Yearly property tax | Owners pay a local property tax (podatek od nieruchomości) set by the commune, capped in 2026 at PLN 1.25 per m² of usable floor space for flats and houses. |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 59 homes, best score first
+## The 69 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -447,6 +447,14 @@ The house has four separate bedrooms, a living room with an open-plan kitchen, a
 
 https://realhunt.co/deal/pl-liski-lake-view-sauna-house-liski-175k
 
+### Detached house with a sauna and landscaped garden in Kobiór
+
+€303,408 · Kobiór, Śląskie, Poland · 211 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 2004 detached home has five rooms, two bathrooms and 211 m² of stated living space, including a fitted kitchen, fireplace and home sauna. It sits on a landscaped 1,220 m² plot with a covered south-facing terrace, garage and cellar, and includes air conditioning. Asking PLN 1,290,000, about €303,408 (about €1,438/m²).
+
+https://realhunt.co/deal/pl-kobior-house-303k-1j4ry9
+
 ### Two-generation house with large outbuildings on a 2,141 m² plot in Lubków
 
 €79,618 · Lubków, Lower Silesia · 110 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-20
@@ -471,6 +479,22 @@ https://realhunt.co/deal/pl-suwalki-80k-028116
 
 https://realhunt.co/deal/pl-kolo-80k-024273
 
+### Well-kept timber chalet with mountain views in Kasinka Mała
+
+€136,416 · Kasinka Mała, Małopolskie, Poland · 100 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This well-maintained 100 m² home has a living room with terrace access, a kitchen, a bathroom and two attic bedrooms. The 500 m² landscaped plot borders meadows, and the house has a fireplace, wooden floors and views towards Mount Szczebel; forest trails are close by. Asking PLN 580,000, about €136,416 (about €1,364/m²).
+
+https://realhunt.co/deal/pl-kasinka-mala-chalet-136k-6xrokf
+
+### Energy-efficient house with a landscaped garden in Kleszczewo
+
+€317,520 · Kleszczewo, Pomorskie, Poland · 200 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This four-room home has a 52 m² living room, two bedrooms, a study and two bathrooms, with a usable area of 200 m² including the garage. A heat pump and photovoltaic panels provide efficient heating, while the landscaped garden includes a terrace, two summer cottages and space planned for a pool. Asking PLN 1,350,000, about €317,520 (about €1,588/m²).
+
+https://realhunt.co/deal/pl-kleszczewo-house-318k-2pqyuy
+
 ### Four-room flat with open kitchen and city views in Wałbrzych
 
 €79,740 · Wałbrzych, Lower Silesia · 57 m² · 3 bedrooms · RealHunt score 80 · added 2026-10-13
@@ -486,6 +510,54 @@ https://realhunt.co/deal/pl-walbrzych-80k-970297
 A sunny 71 m² ground-floor flat in a quiet part of Szklarska Poręba, a mountain resort in the Karkonosze, in a building that was thermally modernised a few years ago. Two rooms, kitchen and bathroom, with a garden and terrace, a large wooden balcony off the bedroom, a garage, a cellar and a store room. Heated by a fireplace and electric heating. The advert says it can be lived in as it is or freshened up. Separate ownership with its own land register entry. Asking 399,000 zł (about €90,600). Fee to the owners association: 600 zł a month (about €136).
 
 https://realhunt.co/deal/pl-szklarska-poreba-garden-flat-91k-543867
+
+### Renovated year-round house with lake beach access in Bożkowice
+
+€103,140 · Bożkowice, Dolnośląskie, Poland · 71 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Fully renovated in 2021, this 71 m² brick house has a fitted kitchen, a bathroom with a bathtub and two upstairs rooms. The enclosed terrace adds about 30 m², and the beach on Lake Leśniańskie is 200 metres away; heating is by air conditioning and electric heaters. Asking €103,140 (about €1,453/m²).
+
+https://realhunt.co/deal/pl-bozkowice-house-103k-cpz947
+
+### House with two separate living areas and a garden in Gąski
+
+€159,936 · Gąski, Warmińsko-Mazurskie, Poland · 162 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+Built in 2005, this 162 m² detached home has two separate living areas, each with a kitchen and bathroom. The 1,275 m² landscaped plot includes a garage, outbuilding, shelter, smokehouse, fruit trees and vegetable garden; heating is by pellet boiler, with municipal water and sewerage. Asking PLN 680,000, about €159,936 (about €987/m²).
+
+https://realhunt.co/deal/pl-gaski-house-160k-qsgm53
+
+### Landscaped garden and four bedrooms in a townhouse in Sadków
+
+€248,213 · Sadków, Dolnośląskie, Poland · 117 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This well-maintained 116.5 m² home, built in 2015, has four bedrooms, two bathrooms and a fitted kitchen. Underfloor heating serves both floors, with a wood-burning stove in the living room; outside, the 450 m² plot includes a terrace, landscaped garden and tool shed. Asking €248,213 (about €2,121/m²).
+
+https://realhunt.co/deal/pl-sadkow-townhouse-248k-ebdv3c
+
+### Spacious house with a smokehouse shelter and large garden in Olchowa
+
+€305,760 · Olchowa, Podkarpackie, Poland · 173 m² · 6 bedrooms · RealHunt score 80 · added 2026-12-27
+
+The house offers six rooms, two bathrooms and 173.27 m² of residential usable area, with a basement and a separate two-car garage. Set on a landscaped 1,772 m² plot, it also has a barbecue shelter with a smokehouse; the home is insulated, has PVC windows and is heated by a solid-fuel stove. Asking PLN 1,300,000, about €305,760 (about €1,767/m²).
+
+https://realhunt.co/deal/pl-olchowa-house-306k-lh5cfn
+
+### Rustic house with exposed beams, a fireplace and a lake beach nearby in Gołubie
+
+€152,880 · Gołubie, Pomorskie, Poland · 60 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 60 m² year-round home has a living room, semi-open kitchen, two separate upstairs rooms and two shower bathrooms. Oak ceiling beams and a fireplace with a water jacket add character; the fenced, landscaped 1,064 m² garden includes a terrace and an outbuilding, while a lake and beach are about a 10-minute walk away. Asking PLN 650,000, about €152,880 (about €2,548/m²).
+
+https://realhunt.co/deal/pl-golubie-house-153k-eqoafu
+
+### Mountain-view house with sauna and separate guest space in Wisła
+
+€246,960 · Wisła, Śląskie, Poland · 148 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+The 148 m² main home has a living room, kitchen, two bedrooms and a separate apartment, with a further 51 m² guest building on the 1,730 m² plot. Five bathrooms, a sauna, whirlpool bath, terrace and mountain views add to the facilities; the property is offered furnished. Asking PLN 1,050,000, about €246,960 (about €1,669/m²).
+
+https://realhunt.co/deal/pl-wisla-house-247k-jx5wa2
 
 ### Furnished four-room flat with two loggias in Łobez
 
@@ -510,6 +582,14 @@ https://realhunt.co/deal/pl-krasnopol-wooden-house-private-plot-220k
 This single-storey detached house has 4 bedrooms and a spacious living room, with 139 m² of usable floor area. The 1,000 m² plot includes a terrace, and the living room opens directly onto it. The house has a bathroom with a bathtub and shower, plus gas, electricity, mains water and sewerage. Asking €221,492, about €1,288/m².
 
 https://realhunt.co/deal/pl-kodowo-modern-house-terrace-plot-221k
+
+### Detached house with a private pool and generous grounds in Renice
+
+€258,720 · Renice, Zachodniopomorskie, Poland · 102 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 102 m² detached home has three bedrooms, an open-plan kitchen and dining area, a living room opening onto the terrace, and one bathroom. Set on a fenced 3,175 m² plot, it includes a separate pool building, a garage, a heat pump and photovoltaic panels. Asking PLN 1,100,000, about €258,720 (about €2,536/m²).
+
+https://realhunt.co/deal/pl-renice-house-259k-7tvd8l
 
 ### Year-round house with 480 m² plot in Regiel, Masurian Region
 

@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 - [49.707 € · Casa adosada bien mantenida con jardín y chimenea en Rumia, Pomerania](https://realhunt.co/es/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · nota 93 · 100 m²
 - [68.316 € · Piso de cinco habitaciones en un edificio de 1904 junto a la universidad de medicina de Zabrze](https://realhunt.co/es/deal/pl-zabrze-68k-033339) · Centrum, Zabrze · nota 92 · 77 m² · 4 dorm.
 
-[Las 59 casas en Polonia](https://realhunt.co/es/homes/poland)
+[Las 69 casas en Polonia](https://realhunt.co/es/homes/poland)
 
 [Gastos, impuestos y fuentes de Polonia](https://realhunt.co/es/costs/poland) · [Calculadora de gastos de compra para Polonia](https://realhunt.co/es/buying-costs/poland) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -45,11 +45,11 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 - [Polonia vs Estados Unidos](https://realhunt.co/es/countries/poland-vs-united-states)
 - [Polonia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-poland)
 - [Polonia vs Francia](https://realhunt.co/es/countries/france-vs-poland)
-- [Polonia vs Suecia](https://realhunt.co/es/countries/poland-vs-sweden)
 - [Polonia vs España](https://realhunt.co/es/countries/poland-vs-spain)
+- [Polonia vs Suecia](https://realhunt.co/es/countries/poland-vs-sweden)
 - [Polonia vs Grecia](https://realhunt.co/es/countries/greece-vs-poland)
 - [Polonia vs Italia](https://realhunt.co/es/countries/italy-vs-poland)
-- [Polonia vs Noruega](https://realhunt.co/es/countries/norway-vs-poland)
+- [Polonia vs Sudáfrica](https://realhunt.co/es/countries/poland-vs-south-africa)
 
 ### Fuentes
 

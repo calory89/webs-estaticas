@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 57 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 57 homes is €50,655 (€345 per m², from the 57 homes with a known size); the cheapest costs €15,065 and the most expensive €217,724. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
+On 27 December 2026, RealHunt lists 93 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 93 homes is €71,380 (€431 per m², from the 93 homes with a known size); the cheapest costs €15,065 and the most expensive €316,940. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 57 |
-| Median asking price | €50,655 |
-| Median price per m² | €345 (57 homes with a known size) |
-| Median size | 140 m² |
-| Cheapest and most expensive | €15,065 · €217,724 |
-| Median RealHunt score (70 to 98) | 83 |
+| Homes on RealHunt | 93 |
+| Median asking price | €71,380 |
+| Median price per m² | €431 (93 homes with a known size) |
+| Median size | 155 m² |
+| Cheapest and most expensive | €15,065 · €316,940 |
+| Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
 | Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
@@ -33,7 +33,7 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 57 homes, best score first
+## The 93 homes, best score first
 
 ### Single-storey house with 300 m² of living space in Saraphi, Chiang Mai
 
@@ -123,6 +123,14 @@ A fully furnished townhouse of 220 m² in Si Racha (Chon Buri, on the Gulf coast
 
 https://realhunt.co/deal/th-si-racha-townhouse-69k-8va5
 
+### Renovated furnished house with a private pool in Bang Lamung
+
+€261,792 · Bang Lamung, Chon Buri, Thailand · 536 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This single-storey home has 536 square metres of usable area, three bedrooms and three bathrooms. It has been renovated and is fully furnished, with a European kitchen, air conditioning, a private garden and pool, and a view of the pool; the listing describes it as ready to move in. Asking THB 9,499,000, about €261,792 (about €488/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-lamung-house-262k-49lfmu
+
 ### Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit
 
 €15,065 · Laplae, Uttaradit · 100 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-20
@@ -203,6 +211,22 @@ A two-storey detached house on a 50.5 square wah plot (202 m²) in Pruksa Villag
 
 https://realhunt.co/deal/th-thanyaburi-house-59k-p82x
 
+### Spacious three-bedroom house on a generous plot in Bang Lamung
+
+€181,896 · Bang Lamung, Chon Buri, Thailand · 650 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This house in Bang Lamung is listed with 650 m² of living space and a 650 m² plot. It has three bedrooms and two bathrooms. The advert does not provide details about the home's condition, heating or outdoor features. Asking THB 6,600,000, about €181,896 (about €280/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-lamung-house-182k-pz2msb
+
+### Furnished house with a private pool and large garden in Hua Hin
+
+€234,260 · Hua Hin, Prachuap Khiri Khan, Thailand · 265 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This fully furnished home offers 265 m² of living space, three bedrooms, four bathrooms and a European-style kitchen. Set on 756 m² of land, it has a private pool, landscaped gardens, a large terrace with barbecue area, covered parking and a storage room; Hua Hin Night Market is 6.8 km away. Asking THB 8,500,000, about €234,260 (about €884/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-house-234k-9do92d
+
 ### Well-kept townhouse with marble and parquet floors in Piyawararom 2, Bang Bua Thong
 
 €30,017 · Bang Bua Thong, Nonthaburi · 90 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
@@ -226,6 +250,30 @@ https://realhunt.co/deal/th-bang-pa-in-house-68k-lu03
 A three-storey townhome with 360 m² of usable space on a 29 square wah plot (116 m²) off Soi Tiwanon 43 (Mueang Nonthaburi, north of Bangkok), with four bedrooms, three bathrooms and parking for two cars. Transfer fees are split 50/50. Asking 3,690,000 baht (about €99,862), about €277/m².
 
 https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u
+
+### Furnished mountain-view villa with a private pool in Cha-am
+
+€179,140 · Cha-am, Phetchaburi, Thailand · 165 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This move-in-ready, furnished villa has 165 m² of living space, three bedrooms, two bathrooms and a fitted kitchen with oven and dishwasher. It sits on a 406 m² plot in a peaceful setting, with mountain views, a private pool, garden and outdoor relaxation area. Asking THB 6,500,000, about €179,140 (about €1,086/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-cha-am-villa-179k-d6q3fo
+
+### Corner villa with a garden, gazebo and indoor bar in Thalang
+
+€200,912 · Thalang, Phuket, Thailand · 309 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This corner home in Phuket Thani Village has three bedrooms, three bathrooms, a kitchen and a living room. The advert lists 309 m² of living space and land, plus a garden, built-in furnishings, an indoor bar, a gazebo and parking for two cars. Asking THB 7,290,000, about €200,912 (about €650/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-thalang-villa-201k-qndy1z
+
+### Move-in-ready four-bedroom house with covered parking in Lat Krabang
+
+€222,960 · Lat Krabang, Bangkok, Thailand · 280 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This two-storey detached home has four bedrooms, four bathrooms, a kitchen and about 280 m² of living space. It is described as ready to move into, with air conditioning, curtains, a built-in kitchen and covered parking for two cars. Asking THB 8,090,000, about €222,960 (about €796/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-lat-krabang-house-223k-7wmy38
 
 ### New two-storey townhouse in the Makmai-Chai Nam estate by the Pa Sak River, Saraburi
 
@@ -274,6 +322,38 @@ https://realhunt.co/deal/th-nong-khai-house-51k-43pa
 A two-storey detached corner house with 280 m² of living space on a 69 square wah plot (276 m²) in Soi Boonsiri 18/2 off Soi Sala 1, near the Royal Thai Naval Academy BTS station (Samut Prakan). Four bedrooms, two bathrooms, a living room, a kitchen and parking for six cars. Asking 2,970,000 baht (about €81,508), about €291/m².
 
 https://realhunt.co/deal/th-bang-phli-house-82k-g7zw
+
+### Single-storey townhouse with an extended kitchen in Phuket
+
+€118,240 · Phuket, Thailand · 170 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This semi-detached, single-storey home has about 170 m² of living space, two bedrooms and two bathrooms. It is described as being in good condition and available to move into, with an extended kitchen, water tank and pump, and parking for one car. Asking €118,240 (about €696/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-phuket-townhouse-118k-ik8kuw
+
+### Two-storey house with parking for four cars in Ratsada
+
+€163,706 · Ratsada, Phuket, Thailand · 240 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This two-storey home in Ratsada has three bedrooms and three bathrooms, with around 240 m² of living space on a 240 m² plot. The advert states that it has parking for four cars; it does not provide details about furnishing, heating or the home's condition. Asking THB 5,940,000, about €163,706 (about €682/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-ratsada-house-164k-31swti
+
+### Move-in-ready corner villa with added bedroom in Bang Khen
+
+€206,700 · Bang Khen, Bangkok, Thailand · 220 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This well-maintained, furnished two-storey home has 220 m² of usable space, four bedrooms and three bathrooms, including an added ground-floor bedroom. The 255 m² corner plot has side space and no house directly behind; it includes air conditioning and appliances, and Ramintra Km. 6 MRT station is 1.4 km away. Asking THB 7,500,000, about €206,700 (about €940/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-khen-villa-207k-17oyj4
+
+### Move-in-ready furnished house with EV charger in Bang Khun Thian
+
+€264,516 · Bang Khun Thian, Bangkok, Thailand · 240 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This move-in-ready, furnished two-storey home has 240 m² of usable space, three bedrooms, three bathrooms, a kitchen and separate living areas. The 272 m² plot includes a garden, and the property comes with an EV wall charger; the gated community has a pool and 24-hour security. Asking €264,516 (about €1,102/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-khun-thian-house-265k-sanhze
 
 ### Quiet two-storey detached house on a 264 m² plot in Thoeng, Chiang Rai
 
@@ -330,6 +410,30 @@ https://realhunt.co/deal/th-bang-bua-thong-townhouse-51k-vekn
 A two-storey corner townhouse of about 240 m² on a 26.7 square wah plot (107 m²) in Pruksa Ville 56, Phutthamonthon Sai 5 (Salaya, Nakhon Pathom), 300 m from Central Salaya. Never lived in but kept up and extended by the owner: three bedrooms, two bathrooms, a covered car park, a new-tiled kitchen area and a side yard. Mahidol University is 9 minutes away. Asking 2,650,000 baht (about €72,016), about €300/m².
 
 https://realhunt.co/deal/th-salaya-townhouse-72k-fmf5
+
+### Spacious house with a large garden near Hua Hin Beach
+
+€161,842 · Hua Hin, Prachuap Khiri Khan, Thailand · 150 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+The 150 m² home has three bedrooms, two bathrooms and private parking on a 508 m² plot. It is in a quiet residential area of Hua Hin, about 2 km from the beach, and has a spacious garden with no common-area fees. Asking €161,842 (about €1,079/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-house-162k-5xowcc
+
+### Furnished villa with garden and pool in Hua Hin
+
+€227,503 · Hua Hin, Prachuap Khiri Khan, Thailand · 220 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This fully furnished 220 m² villa has three bedrooms and two bathrooms, and the advert lists its completion year as 2022. The property features an equipped kitchen, while the development includes a garden, swimming pool and covered car park. Asking €227,503 (about €1,034/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-villa-228k-m1jeym
+
+### Spacious corner house facing a garden in Thanyaburi
+
+€316,940 · Thanyaburi, Pathum Thani, Thailand · 455 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This detached corner home has 455 m² of usable space, five bedrooms, five bathrooms, a kitchen and a living room, plus a maid's room with an en-suite bathroom. The 443 m² plot faces a garden and has parking for two to three cars; Future Park and Rangsit station are nearby. Asking THB 11,500,000, about €316,940 (about €697/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-thanyaburi-house-317k-bli5w0
 
 ### Three-bedroom townhome with a wide front and parquet floors in Pattra Private 1, Sam Khok
 
@@ -395,6 +499,62 @@ A fully furnished two-storey townhome of 200 m² on a 26.8 square wah plot in Pr
 
 https://realhunt.co/deal/th-samut-prakan-townhouse-73k-fyy0
 
+### Furnished four-bedroom villa ready to move into in Bang Khen
+
+€173,628 · Bang Khen, Bangkok, Thailand · 167 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This detached, two-storey home is fully furnished and described as ready to move in. It offers 167 m² of usable space, four bedrooms, three bathrooms and a 208 m² plot, with Tops Daily, a floating market, a school and Synphaet Ramintra Hospital nearby. Asking THB 6,300,000, about €173,628 (about €1,040/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-khen-villa-174k-oxl6ro
+
+### Furnished four-bedroom villa with a pool in Pattaya
+
+€245,284 · Pattaya, Chon Buri, Thailand · 246 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This furnished villa offers four bedrooms, six bathrooms and 246 m² of living space. Completed in 2013, it has a swimming pool and is located in the Bang Lamung district of Pattaya. Asking THB 8,900,000, about €245,284 (about €997/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-pattaya-villa-245k-d5fxvy
+
+### Five-bedroom house with a shared pool in Krathum Baen
+
+€245,284 · Krathum Baen, Samut Sakhon, Thailand · 229 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This two-storey corner home has 229 m² of living space, five bedrooms, three bathrooms, a kitchen and separate living and dining areas. The 271 m² plot includes parking for two cars, and the development offers a communal pool, clubhouse, gym and landscaped garden. Asking THB 8,900,000, about €245,284 (about €1,071/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-krathum-baen-house-245k-347557
+
+### Modern four-bedroom house with a garden terrace in Chon Buri
+
+€256,308 · Chon Buri, Thailand · 283 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This two-storey home has 283 m² of living space, four bedrooms, four bathrooms and an additional multipurpose room. The 319 m² plot includes front and side gardens and an extended terrace, while the kitchen has a fitted counter-bar area; the home also comes with air conditioning and appliances. Asking THB 9,300,000, about €256,308 (about €906/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-chon-buri-house-256k-tk7d0j
+
+### Three-bedroom villa with generous living space in Pran Buri
+
+€272,844 · Pran Buri, Prachuap Khiri Khan, Thailand · 307 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This villa offers 307 m² of living space, with three bedrooms and three bathrooms. The listed amenities include a balcony, bathtub and stove, and the property is located in the Pran Buri district of Prachuap Khiri Khan. Asking THB 9,900,000, about €272,844 (about €889/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-pran-buri-villa-273k-elgmme
+
+### Furnished three-bedroom villa with a swimming pool in Sam Roi Yot
+
+€297,648 · Sam Roi Yot, Prachuap Khiri Khan, Thailand · 348 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This fully furnished villa offers 347.8 m² of living space, three bedrooms and three bathrooms. Completed in 2016, it has an equipped kitchen and access to a swimming pool, with covered and open parking available at the development. Asking THB 10,800,000, about €297,648 (about €855/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-sam-roi-yot-villa-298k-k2k8y5
+
+### Furnished contemporary house with pool views in Pong
+
+€300,404 · Pong, Chon Buri, Thailand · 300 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This single-storey contemporary home in Pong has 300 m² of usable space, three bedrooms and four bathrooms on a 400 m² plot. It is fully furnished and described as having spacious interiors, quality finishes and pool views; the advert does not state that the home has its own pool. Asking THB 10,900,000, about €300,404 (about €1,001/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-pong-house-300k-xw5c4x
+
 ### Freshly painted two-storey townhouse with an extended kitchen in Thanapirom, Nong Khaem
 
 €47,741 · Bangkok, Nong Khaem · 100 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-20
@@ -419,6 +579,78 @@ A two-storey townhome of 140 m² on a 17.4 square wah plot in Baan Pruksa Prime 
 
 https://realhunt.co/deal/th-samut-prakan-townhouse-52k-7xgp
 
+### Corner detached house with three bathrooms in Khlong Sam Wa
+
+€206,700 · Khlong Sam Wa, Bangkok, Thailand · 223 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This two-storey detached corner home has 223 m² of usable space, three bedrooms, three bathrooms and a kitchen. It sits on a 305 m² plot near the entrance of its development, with Safari World, Panya Indra Golf Club and Fashion Island nearby. Asking THB 7,500,000, about €206,700 (about €927/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-khlong-sam-wa-house-207k-ul5iak
+
+### Furnished European-style house with a garden and parking in Bang Lamung
+
+€245,284 · Bang Lamung, Chon Buri, Thailand · 155 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This move-in-ready, furnished single-storey home has 155 m² of living space, three bedrooms and two bathrooms. The 1,000 m² plot includes a garden and terrace, and the house has a fitted kitchen, bathtub and covered parking for two cars. Asking THB 8,900,000, about €245,284 (about €1,582/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-lamung-house-245k-iomv8o
+
+### Two-storey house with solar power and parking in Chalong
+
+€261,544 · Chalong, Phuket, Thailand · 266 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This detached two-storey home has three bedrooms, including one downstairs, and three bathrooms across 266 m² of living space. It sits on a 267 m² plot and includes two parking spaces, a 5 kW solar system, four air conditioners and a water filtration system. Asking THB 9,490,000, about €261,544 (about €983/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-chalong-house-262k-a10pbo
+
+### Furnished villa with a pool, jacuzzi and covered car park in Hua Hin
+
+€272,844 · Hua Hin, Prachuap Khiri Khan, Thailand · 220 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This furnished three-bedroom, three-bathroom villa has 220 m² of living space and is listed on a 565 m² plot. The residence was completed in 2023 and has a swimming pool and covered car park; the villa also includes a modern jacuzzi, microwave, refrigerator and television. Asking THB 9,900,000, about €272,844 (about €1,240/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-villa-273k-jjlkut
+
+### Detached four-bedroom house with a maid’s room in Hua Hin
+
+€272,844 · Hua Hin, Prachuap Khiri Khan, Thailand · 280 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This detached home has four bedrooms, three bathrooms, a maid’s room and 280 m² of living space. It offers bright living and dining areas in a quiet, maintained community, with access to main roads, schools, shops and everyday amenities. Asking THB 9,900,000, about €272,844 (about €974/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-house-273k-kdfy86
+
+### Furnished three-bedroom villa with a pool in Hua Hin
+
+€272,844 · Hua Hin, Prachuap Khiri Khan, Thailand · 197 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This furnished home has three bedrooms, three bathrooms and 197 square metres of living space. The 550-square-metre plot includes a swimming pool, and the property has an equipped kitchen and covered parking. Asking THB 9,900,000, about €272,844 (about €1,385/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-villa-273k-j8z69q
+
+### South-facing four-bedroom villa with shared pool in Prawet
+
+€300,404 · Prawet, Thailand · 262 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This detached, south-facing home offers 262 square metres of usable space, four bedrooms and four bathrooms, with parking for two cars. The residential development lists a swimming pool, fitness centre, public park and playground among its facilities, and nearby amenities include schools, a hospital and Mega Bangna. Asking THB 10,900,000, about €300,404 (about €1,147/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-prawet-villa-300k-kxmysk
+
+### Renovated pool villa with a landscaped garden in Hua Hin
+
+€302,906 · Hua Hin, Prachuap Khiri Khan, Thailand · 146 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This recently renovated, fully furnished single-storey home has 146 m² of living space, two bedrooms, two bathrooms and an equipped kitchen. Outside, a landscaped 500 m² plot includes a private pool and jacuzzi, a covered terrace and a furnished pavilion. Asking €302,906 (about €2,075/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-villa-303k-u140ch
+
+### Four-bedroom pool villa on a large plot in Doi Saket
+
+€303,160 · Doi Saket, Chiang Mai, Thailand · 360 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This two-storey villa offers 360 m² of usable space, with four bedrooms and four bathrooms. The 786 m² plot includes a private swimming pool, and the sale includes furniture and appliances; Chiang Mai city centre is about an 18-minute drive away. Asking THB 11,000,000, about €303,160 (about €842/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-doi-saket-villa-303k-9imjz4
+
 ### End-of-row two-storey townhouse with parking for two cars and new air conditioning in Bang Bua Thong
 
 €51,576 · Laphawan 1, Bang Bua Thong, Nonthaburi · 130 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-22
@@ -426,6 +658,22 @@ https://realhunt.co/deal/th-samut-prakan-townhouse-52k-7xgp
 An end-of-row two-storey townhouse in the Laphawan 1 estate in Bang Bua Thong, Nonthaburi, with 130 m² of usable space on 30 square wah (about 120 m²) of land, facing east. Two bedrooms, two bathrooms, a living room, a kitchen, a separate washing and drying area at the back, parking for two cars, three new air conditioners and a water heater; a park and a playground on the estate, a fresh market at the entrance and a van service to The Mall Ngamwongwan and Pinklao. Asking 1,890,000 baht (about €51,576), about €397/m².
 
 https://realhunt.co/deal/th-bang-bua-thong-townhouse-52k-hxcu
+
+### Four-bedroom semi-detached house near the MRT in Bang Khae
+
+€182,388 · Bang Khae, Bangkok, Thailand · 140 m² · 4 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This two-storey semi-detached house has 140 m² of usable space, four bedrooms, three bathrooms and parking for two cars. It has a built-in kitchen counter, some included furniture and three air conditioners; the gated development also offers a garden and swimming pool, about 4 km from Lak Song MRT. Asking €182,388 (about €1,303/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-bang-khae-house-182k-g1i93n
+
+### Furnished three-bedroom house near Mega Bangna in Ban Bang Ping
+
+€190,164 · Ban Bang Ping, Samut Prakan, Thailand · 137 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This two-storey detached house has 137 m² of usable space, three bedrooms and three bathrooms. It is fully furnished and ready to move in, with Mega Bangna, IKEA Bangna and Design Village Bangna nearby. Asking THB 6,900,000, about €190,164 (about €1,388/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-ban-bang-ping-house-190k-3mrx8a
 
 ### Four-Bedroom Pool Villa Beside a Lotus Pond in Hua Hin
 
@@ -435,6 +683,30 @@ The villa has four bedrooms and a swimming pool, and stands beside a natural lot
 
 https://realhunt.co/deal/th-hua-hin-villa-218k-6346
 
+### Single-storey house with a private pool and garden in Pong
+
+€243,957 · Pong, Chon Buri, Thailand · 156 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This fully furnished, single-storey home has 156 m² of usable space, with three bedrooms and two bathrooms. The 548 m² plot includes a private swimming pool and a large garden, with pool views. Asking €243,957 (about €1,564/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-pong-house-244k-3ch38r
+
+### Furnished three-bedroom house with a generous plot in Thalang
+
+€173,157 · Thalang, Phuket, Thailand · 150 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This fully furnished home offers 150.2 m² of living space, with three bedrooms and two bathrooms. The plot measures about 323 m², providing substantial outdoor space around the house; the listing describes the property as being in the popular Thalang district. Asking €173,157 (about €1,154/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-thalang-house-173k-qz291p
+
+### Furnished three-bedroom house on a spacious plot in Mueang Phuket
+
+€181,416 · Mueang Phuket, Phuket, Thailand · 150 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This fully furnished house has 150.2 m² of living space, three bedrooms and two bathrooms. Its plot of about 372 m² provides ample outdoor space, and the listing places it in Mueang Phuket district, with Phuket Town connections mentioned in a related description. Asking €181,416 (about €1,209/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-mueang-phuket-house-181k-bmh66c
+
 ### Furnished four-bathroom home with pool in Bang Lamung
 
 €217,724 · Bang Lamung, Chon Buri, Thailand · 400 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -442,6 +714,22 @@ https://realhunt.co/deal/th-hua-hin-villa-218k-6346
 This fully furnished house has 400 m² of living space, three bedrooms and four bathrooms, on a 40 m² plot as stated in the advert. Listed amenities include a swimming pool, refrigerator, stove and television; the property is in Bang Lamung district. Asking THB 7,900,000, about €217,724 (about €544/m²).
 
 https://realhunt.co/deal/th-bang-lamung-house-218k-2431
+
+### Six-year-old house with an extended kitchen in Prawet
+
+€232,889 · Prawet, Bangkok, Thailand · 161 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This six-year-old home has 161 m² of usable space, three bedrooms, three bathrooms and parking for two cars on a 210 m² plot. It includes an extended kitchen with pantry, air conditioning, a water tank and pump, and an automatic garden sprinkler system. Asking €232,889 (about €1,447/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-prawet-house-233k-ytya8m
+
+### Fully furnished three-bedroom house on a generous plot in Hua Hin
+
+€300,404 · Hua Hin, Prachuap Khiri Khan, Thailand · 227 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This fully furnished home has 227 m² of living space, three bedrooms and three bathrooms, on a 624 m² plot. The listing identifies it as being in the popular Hua Hin district, but provides few further details about the interior, outdoor features or nearby amenities. Asking THB 10,900,000, about €300,404 (about €1,323/m²). Foreigners cannot own land in Thailand in their own name, so ask a lawyer about a lease before paying.
+
+https://realhunt.co/deal/th-hua-hin-house-300k-fxe3rv
 
 ### Corner Townhouse With 4 Bedrooms and Covered Garage in Lam Luk Ka
 

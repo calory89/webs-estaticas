@@ -1,6 +1,6 @@
 # Cheap homes in Turkey: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €179,000 (€881 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €185,000. Taxes and fees add about 2–5% to the price of a home in Turkey (figures as of 2026). With 4 homes this is a small sample, so the median for Turkey is a rough guide.
+On 27 December 2026, RealHunt lists 4 homes for sale in Turkey, each one checked by a person. In Turkey, the median asking price of those 4 homes is €250,000 (€1,087 per m², from the 4 homes with a known size); the cheapest costs €160,000 and the most expensive €250,000. Taxes and fees add about 2–5% to the price of a home in Turkey (figures as of 2026). With 4 homes this is a small sample, so the median for Turkey is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/turkey · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://realhunt.co/data/countries/turkey.pdf
@@ -10,11 +10,11 @@ Also as JSON: https://realhunt.co/data/countries/turkey.json · PDF: https://rea
 | Fact | Value |
 | --- | --- |
 | Homes on RealHunt | 4 (small sample) |
-| Median asking price | €179,000 |
-| Median price per m² | €881 (4 homes with a known size) |
+| Median asking price | €250,000 |
+| Median price per m² | €1,087 (4 homes with a known size) |
 | Median size | 210 m² |
-| Cheapest and most expensive | €160,000 · €185,000 |
-| Median RealHunt score (70 to 98) | 90 |
+| Cheapest and most expensive | €160,000 · €250,000 |
+| Median RealHunt score (70 to 98) | 89 |
 | Taxes and fees to buy | 2–5% of the price (as of 2026) |
 | Can foreigners buy? | Yes for citizens of most countries, under reciprocity. Foreigners cannot buy in military forbidden and security zones, so a military clearance is part of the process, and one person may own at most 30 hectares in the whole country. |
 | Yearly property tax | Property tax (emlak vergisi) paid to the municipality in two instalments: for homes, 0.1% of the tax value, or 0.2% inside a metropolitan municipality. The rates stay the same in 2026, but new valuations have raised the amounts a lot in big cities. |
@@ -43,14 +43,6 @@ The fully furnished home is ready to move in and offers 4 bedrooms and 3 bathroo
 
 https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k
 
-### Furnished villa with private pool and garden in Alanya, Antalya
-
-€161,533 · Alanya, Antalya · 250 m² · 2 bedrooms · RealHunt score 90 · added 2026-11-28
-
-This fully furnished villa offers 250 m2 of living space with two bedrooms and two bathrooms. It also has two separate WCs and brand-new air conditioning units. The large terrace has views from the south-west to the north, and the property includes a private pool and a secluded garden. Secure indoor parking is included, and the sea is 1.5 km away. Asking €161,533, about €646/m².
-
-https://realhunt.co/deal/tr-alanya-furnished-villa-private-pool-garden-162k
-
 ### Move-in ready furnished 3-bedroom villa with pool and plot in Belek, Antalya
 
 €185,000 · Belek, Antalya · 210 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-28
@@ -59,10 +51,18 @@ This move-in ready semi-detached villa is fully furnished and ready to live in. 
 
 https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k
 
-### Move-in ready 3-bedroom semi-detached villa with pool and views in Alanya, Antalya
+### Three-bedroom villa with a shared pool near Belek Beach in Belek
 
-€179,000 · Alanya, Antalya · 150 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
+€250,000 · Belek, Antalya, Turkey · 210 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
 
-This move-in ready semi-detached villa was built in 2006 and spans three floors. It has 3 bedrooms and 2 bathrooms, and white goods and furniture are included. Outdoor features include a garden, a spacious terrace, a big balcony, a pool with a children's pool, and views of the castle, city and sea. The property has open car parking, bicycle parking, camera surveillance and concierge service. It is 5 km from the city centre and beaches, and 140 metres from the airport. Asking €179,000, about €1,193/m².
+This three-bedroom semi-detached home has 210 m² of living space, four bathrooms, a living room and a dressing room. It is in a small complex with a shared pool and offers a terrace, garden and sauna; Belek Beach is 1.5 km away, with golf courses 1 km from the property. Asking €250,000 (about €1,190/m²).
 
-https://realhunt.co/deal/tr-alanya-furnished-villa-pool-views-179k
+https://realhunt.co/deal/tr-belek-villa-250k-etb6np
+
+### Furnished villa with a private pool and fireplace in Döşemealtı
+
+€250,000 · Döşemealtı, Antalya, Turkey · 230 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This furnished detached home has 230 m² of living space, three bedrooms, two living rooms, a separate kitchen and two balconies. It sits on a 690 m² plot with a private pool, and includes underfloor heating, air conditioning in every room and a fireplace; the town center is 11.2 km away. Asking €250,000 (about €1,087/m²).
+
+https://realhunt.co/deal/tr-dosemealt-villa-250k-gehepi

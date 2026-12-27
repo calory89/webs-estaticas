@@ -1,6 +1,6 @@
 # Casas baratas en el Reino Unido: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 22 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 22 casas es de 95.509 € (1.063 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 215.032 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 43 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 43 casas es de 179.193 € (1.155 € por m², calculado con las 21 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 316.574 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 22 |
-| Precio de salida mediano | 95.509 € |
-| Precio mediano por m² | 1.063 € (19 casas de superficie conocida) |
-| Superficie mediana | 85 m² |
-| La más barata y la más cara | 53.797 € · 215.032 € |
-| Nota RealHunt mediana (de 70 a 98) | 84 |
+| Casas en RealHunt | 43 |
+| Precio de salida mediano | 179.193 € |
+| Precio mediano por m² | 1.155 € (21 casas de superficie conocida) |
+| Superficie mediana | 84 m² |
+| La más barata y la más cara | 53.797 € · 316.574 € |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Los propietarios u ocupantes pagan el council tax al ayuntamiento, y muchos ayuntamientos de Inglaterra cobran a las segundas viviendas un recargo de hasta el 100% desde abril de 2025. |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-kingdom
 
-## Las 22 casas, de mejor a peor nota
+## Las 43 casas, de mejor a peor nota
 
 ### Casa adosada de tres dormitorios con habitación abuhardillada en Shildon
 
@@ -130,6 +130,22 @@ Esta casa adosada moderna está en buen estado y se ofrece sin cadena de compra.
 
 https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 
+### Casa de piedra con vistas al mar y estufa de leña en Stronsay
+
+167.247 € · Stronsay, Orkney, United Kingdom · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta casa tradicional de piedra está en las afueras de la localidad de Whitehall, con vistas hacia Papa Stronsay y Mill Bay. Cuenta con tres dormitorios en la planta superior, salón con estufa de leña, cocina-comedor, sala familiar independiente, cuarto de ducha, baño y jardín trasero con césped y cobertizo. Piden 140.000 GBP, unos 167.247 €.
+
+https://realhunt.co/es/deal/uk-stronsay-house-167k-94rxy1
+
+### Bungalow adosado moderno con jardín bien cuidado en Seaham
+
+167.247 € · Seaham, County Durham, United Kingdom · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Este bungalow adosado moderno de dos dormitorios dispone de un salón luminoso comunicado con una cocina contemporánea, dos dormitorios amplios y un baño. El jardín bien cuidado ofrece espacio para descansar al aire libre, y hay comercios, colegios y conexiones de transporte a mano. Piden 140.000 GBP, unos 167.247 €.
+
+https://realhunt.co/es/deal/uk-seaham-bungalow-167k-62e2kd
+
 ### Casa adosada de piedra de dos dormitorios en el pueblo de Cockfield
 
 83.684 € · Cockfield, County Durham · 72 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-18
@@ -137,6 +153,14 @@ https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 Una casa adosada tradicional de piedra de aproximadamente 72 m² en Model Terrace en Cockfield, un pueblo tranquilo semirrural en el Condado de Durham con una escuela primaria y una tienda, a corta distancia en coche de Barnard Castle y Bishop Auckland, vendida sin cadena de ventas posterior. Un porche de entrada, una sala de estar con chimenea, una cocina y un cuarto de baño en la planta baja, dos dormitorios dobles en la planta superior, calefacción eléctrica. Un patio amurallado al frente y un patio cerrado con un cobertizo de ladrillo en la parte trasera. Precio solicitado 70.000 £ (aproximadamente 83.684 €), aproximadamente 1.162 €/m².
 
 https://realhunt.co/es/deal/gb-cockfield-house-84k-qkum
+
+### Casa de tres dormitorios con jardines y vistas a las colinas en Keighley
+
+179.193 € · Keighley, Yorkshire, United Kingdom · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa adosada de tres dormitorios cuenta con salón con ventanal saliente, cocina-comedor de lado a lado y baño alicatado con ducha a ras de suelo. Tiene jardines delantero y trasero, además de un patio con vistas a otros jardines y a las colinas boscosas; hay autobuses locales y estación de tren en Keighley. Piden 150.000 GBP, unos 179.193 €.
+
+https://realhunt.co/es/deal/uk-keighley-house-179k-5xnui7
 
 ### Casa adosada de 2 dormitorios con altillo en Peterlee
 
@@ -162,6 +186,14 @@ Se pide £140.000 (unos €161.000). Una casa adosada de tres dormitorios en una
 
 https://realhunt.co/es/deal/uk-enniskillen-three-bed-semi-solar-panels-140k
 
+### Bungalow rural con jardín envolvente y taller en Burwick
+
+191.139 € · Burwick, Orkney, United Kingdom · 1 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda de un dormitorio cuenta con un luminoso porche acristalado, sala de estar con chimenea eléctrica, cocina equipada y cuarto de ducha. Una estancia adicional puede utilizarse como dormitorio ocasional o despacho; fuera, el jardín de césped rodea la casa y hay taller y amplio aparcamiento, en un entorno de campo abierto. Piden 160.000 GBP, unos 191.139 €.
+
+https://realhunt.co/es/deal/uk-burwick-bungalow-191k-0q38cs
+
 ### Casa adosada de época renovada con garaje doble en el pueblo de Lack, County Fermanagh
 
 198.400 € · Lack, County Fermanagh, Northern Ireland · 107 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-11-20
@@ -170,6 +202,54 @@ Se piden £172,500 (aproximadamente €198,400) por una casa adosada de época d
 
 https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k
 
+### Casa adosada en esquina de tres plantas con jardín en Denby Dale
+
+215.032 € · Denby Dale, Yorkshire, United Kingdom · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda adosada en esquina de tres dormitorios se distribuye en tres plantas y está situada en el pueblo de Denby Dale. Cuenta con salón con chimenea de ladrillo visto y fuego eléctrico, jardín, sótano y cocina equipada; el pueblo dispone de tiendas, cafeterías, pubs y estación de tren de la línea Penistone. Piden 180.000 GBP, unos 215.032 €.
+
+https://realhunt.co/es/deal/uk-denby-dale-townhouse-215k-77tuo0
+
+### Casa de tres dormitorios con amplio jardín y aparcamiento en Barnsley
+
+215.032 € · Barnsley, Yorkshire, United Kingdom · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda pareada bien presentada cuenta con tres dormitorios dobles, salón, cocina-comedor y un moderno cuarto de ducha. En el exterior, el amplio jardín trasero y el aparcamiento cerrado fuera de la vía pública ofrecen espacio para actividades al aire libre y varios vehículos; el salón tiene una chimenea eléctrica con aspecto de estufa de leña. Piden 180.000 GBP, unos 215.032 €.
+
+https://realhunt.co/es/deal/uk-barnsley-house-215k-oi7bd2
+
+### Casa moderna de tres dormitorios con conservatorio y jardín en Blackburn
+
+221.005 € · Blackburn, Blackburn with Darwen, United Kingdom · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda pareada moderna cuenta con tres dormitorios, salón, cocina-comedor y un conservatorio con vistas al jardín trasero. También ofrece calefacción central de gas, aparcamiento en la entrada, césped delantero, jardín trasero cerrado con patio y un cobertizo independiente, además de servicios, colegios y transporte cerca. Piden 185.000 GBP, unos 221.005 €.
+
+https://realhunt.co/es/deal/uk-blackburn-house-221k-ftupq1
+
+### Casa de campo lista para entrar a vivir, con vistas a los estanques del molino y estufa multicombustible en Armitage Bridge
+
+238.924 € · Armitage Bridge, Yorkshire, United Kingdom · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda de dos dormitorios, recién decorada, cuenta con cocina-comedor, salón con chimenea de estilo rinconera y estufa multicombustible, y un baño. Sus jardines, el aparcamiento fuera de la vía pública y las vistas a los estanques ofrecen atractivo exterior; el anuncio indica que está lista para entrar a vivir. Piden 200.000 GBP, unos 238.924 €.
+
+https://realhunt.co/es/deal/uk-armitage-bridge-cottage-239k-gw00q2
+
+### Bungalow listo para entrar a vivir con jardín privado en Huddersfield
+
+238.924 € · Huddersfield, Yorkshire, United Kingdom · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Este bungalow bien cuidado de dos dormitorios está al final de un callejón sin salida y cuenta con salón, baño y cocina equipada. Entre sus mejoras recientes figuran la caldera y el aire acondicionado; el jardín trasero cerrado tiene césped, patio e invernadero con electricidad, además de entrada y garaje. Piden 200.000 GBP, unos 238.924 €.
+
+https://realhunt.co/es/deal/uk-huddersfield-bungalow-239k-1ggjhw
+
+### Bungalow elevado de tres dormitorios con vistas al jardín en Huddersfield
+
+250.870 € · Huddersfield, Yorkshire, United Kingdom · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+La vivienda cuenta con tres dormitorios, incluido un dormitorio doble en la planta baja, además de salón, cocina, comedor independiente y conservatorio. Tiene cocina equipada con electrodomésticos integrados, chimenea de gas, aparcamiento en la entrada, patio y jardín trasero; el Museo Tolson y su parque están a poca distancia a pie. Piden 210.000 GBP, unos 250.870 €.
+
+https://realhunt.co/es/deal/uk-huddersfield-bungalow-251k-es94jv
+
 ### Piso en planta baja de tres dormitorios con sus propios jardines frontal y lateral en Rothesay
 
 101.616 € · Rothesay, Isle of Bute, Argyll and Bute · 88 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-18
@@ -177,6 +257,22 @@ https://realhunt.co/es/deal/uk-lack-fermanagh-refurbished-townhouse-double-garag
 Un espacioso piso en planta baja de tres dormitorios de aproximadamente 88 m² en 25 Roslin Crescent en Rothesay en la Isla de Bute, en una zona residencial con vistas elevadas y buen almacenamiento, ofrecido a precio fijo. Una sala de estar, una cocina, tres dormitorios dobles y un cuarto de ducha, más jardines frontal y lateral solo para este piso. El centro de la ciudad, la terminal de transbordadores y las escuelas están a aproximadamente diez minutos a pie, y un parque a cinco. Precio solicitado 85.000 £, precio fijo (aproximadamente 101.616 €), aproximadamente 1.155 €/m².
 
 https://realhunt.co/es/deal/gb-rothesay-flat-102k-hkaa
+
+### Bungaló de tres dormitorios con jardín elevado en Cheddleton
+
+226.978 € · Cheddleton, Staffordshire, United Kingdom · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Este bungaló de tres dormitorios cuenta con salón, cocina y baño, además de calefacción de gas y doble acristalamiento. El jardín trasero elevado combina zonas pavimentadas y de césped con un espacio para sentarse y vistas al campo; el camino de entrada ofrece aparcamiento fuera de la vía pública. Piden 190.000 GBP, unos 226.978 €.
+
+https://realhunt.co/es/deal/uk-cheddleton-bungalow-227k-j2lncr
+
+### Casa adosada en esquina de tres dormitorios con jardín en Rochdale
+
+250.870 € · Rochdale, United Kingdom · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta vivienda en esquina, bien presentada y con tres dormitorios, cuenta con un salón luminoso con chimenea moderna y una cocina equipada con espacio para comer. Dispone de dos baños y un jardín trasero cerrado con patio, césped y cobertizos de almacenaje; está cerca de comercios, parques y conexiones de transporte. Piden 210.000 GBP, unos 250.870 €.
+
+https://realhunt.co/es/deal/uk-rochdale-townhouse-251k-imw3lv
 
 ### Cottage de dos dormitorios con garaje y entrada doble en la aldea de Cockfield
 
@@ -194,6 +290,14 @@ Una cottage terraced tradicional en el centro de Whithorn, en el extremo más al
 
 https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k
 
+### Casa pareada bien cuidada cerca de los servicios en Seaham
+
+131.348 € · Seaham, Durham, United Kingdom · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa pareada ofrece dos dormitorios de buenas dimensiones, un salón luminoso, una cocina práctica y un baño. El anuncio la sitúa en un barrio residencial tranquilo, cerca de servicios, colegios y transporte público, pero no indica la superficie ni el espacio exterior. Piden 109.950 GBP, unos 131.348 €.
+
+https://realhunt.co/es/deal/uk-seaham-house-131k-iyn42e
+
 ### Casa pareada de tres dormitorios con jardín en Seaham
 
 161.274 € · Seaham, Durham, United Kingdom · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
@@ -201,6 +305,30 @@ https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k
 Esta casa pareada de tres dormitorios está en una zona residencial tranquila. Cuenta con jardín y aparcamiento fuera de la calle, y su distribución espaciosa se describe como adecuada para una familia. Piden 135.000 GBP, unos 161.274 €.
 
 https://realhunt.co/es/deal/uk-seaham-house-161k-6402
+
+### Casa pareada lista para entrar a vivir con jardín cerrado en Wigton
+
+203.085 € · Wigton, Cumbria, United Kingdom · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda pareada lista para entrar a vivir tiene tres dormitorios, un amplio salón y una cocina moderna equipada con zona de comedor. Las puertas dobles del patio dan a un jardín trasero cerrado, y la propiedad incluye dos plazas de aparcamiento asignadas y un punto de recarga para vehículos eléctricos. Piden 170.000 GBP, unos 203.085 €.
+
+https://realhunt.co/es/deal/uk-wigton-house-203k-a4g910
+
+### Bungalow ampliado con conservatorio y garaje en Wigston Magna
+
+298.655 € · Wigston Magna, Leicestershire, United Kingdom · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda lista para entrar cuenta con dos dormitorios, cocina equipada, cuarto de servicio independiente y baño con ducha sobre la bañera. El salón se abre a un amplio conservatorio, y en el exterior hay jardín, entrada para vehículos y garaje de 20 pies; las tiendas, los parques y el centro están a poca distancia a pie. Piden 250.000 GBP, unos 298.655 €.
+
+https://realhunt.co/es/deal/uk-wigston-magna-bungalow-299k-xzv8fy
+
+### Casa familiar lista para entrar a vivir, con jardines y garaje en Deal
+
+316.574 € · Deal, Kent, United Kingdom · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa adosada de tres dormitorios cuenta con salón-comedor de lado a lado, cocina equipada y baño moderno, además de calefacción central de gas y doble acristalamiento. Tiene jardines delantero y trasero, garaje independiente y entrada para aparcar; hay tiendas, colegios y tren cerca. Piden 265.000 GBP, unos 316.574 €.
+
+https://realhunt.co/es/deal/uk-deal-house-317k-zqamw5
 
 ### Casa adosada de tres dormitorios con paneles solares en Sheffield
 
@@ -210,6 +338,22 @@ Esta casa adosada de tres dormitorios está en High Green, Sheffield, y dispone 
 
 https://realhunt.co/es/deal/uk-sheffield-house-179k-6404
 
+### Casa rural de piedra amueblada con estufa multicombustible en Pateley Bridge
+
+226.978 € · Pateley Bridge, Yorkshire, United Kingdom · 1 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa rural de piedra, amueblada y de un dormitorio, tiene salón con estufa multicombustible, cocina-comedor moderna y baño en la primera planta. Dispone de calefacción central de gas y una estancia abuhardillada adicional; las tiendas, cafeterías y rutas por el campo quedan a poca distancia a pie. Piden 190.000 GBP, unos 226.978 €.
+
+https://realhunt.co/es/deal/uk-pateley-bridge-cottage-227k-cg6r1g
+
+### Casa bien presentada con jardín ajardinado en Shipston on Stour
+
+304.628 € · Shipston on Stour, Warwickshire, United Kingdom · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda pareada de dos dormitorios, bien presentada, está a pocos minutos a pie del centro y cuenta con doble acristalamiento de PVC y calefacción de gas. Su jardín cerrado orientado al suroeste incluye patio, césped, parterres y un pequeño estanque; el salón también tiene una chimenea decorativa. Piden 255.000 GBP, unos 304.628 €.
+
+https://realhunt.co/es/deal/uk-shipston-on-stour-house-305k-rd6keb
+
 ### Casa rural reformada con estufa de leña en Filey
 
 209.058 € · Filey, Yorkshire, United Kingdom · 70 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
@@ -218,6 +362,14 @@ Esta casa rural independiente de dos dormitorios tiene 70 m², con una zona diá
 
 https://realhunt.co/es/deal/uk-filey-cottage-209k-2542
 
+### Casa de campo en una antigua estación de tren con jardín en Polesworth
+
+310.601 € · Polesworth, Warwickshire, United Kingdom · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de dos dormitorios, bien presentada, data de la década de 1860 y fue construida como casa de estación de tren. Dispone de un amplio salón, una moderna cocina-comedor, un baño familiar y un jardín trasero cuidado; también cuenta con calefacción central de gas. Piden 260.000 GBP, unos 310.601 €.
+
+https://realhunt.co/es/deal/uk-polesworth-cottage-311k-j1s3xd
+
 ### Casa de dos dormitorios con jardín privado en Wigston Magna
 
 215.032 € · Wigston Magna, Leicestershire, United Kingdom · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
@@ -225,3 +377,19 @@ https://realhunt.co/es/deal/uk-filey-cottage-209k-2542
 Esta casa con carácter tiene dos dormitorios dobles y un jardín privado. El anuncio también menciona tiendas, colegios y servicios locales. Piden 180.000 GBP, unos 215.032 €.
 
 https://realhunt.co/es/deal/uk-wigston-magna-house-215k-6394
+
+### Casa de piedra independiente con vistas al valle en Bingley
+
+292.682 € · Bingley, Yorkshire, United Kingdom · 77 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa independiente de piedra tiene dos dormitorios y 829 pies cuadrados de superficie, en una posición elevada con vistas al valle. Cuenta con calefacción de gas; el anuncio no detalla el baño, el jardín ni otros espacios exteriores. Piden 245.000 GBP, unos 292.682 € (unos 3.801 €/m²).
+
+https://realhunt.co/es/deal/uk-bingley-house-293k-60kqvt
+
+### Bungaló de dos dormitorios con práctico espacio abuhardillado en Wilsden
+
+292.682 € · Wilsden, Yorkshire, United Kingdom · 72 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Este bungaló de dos dormitorios ofrece 775 pies cuadrados de superficie y un práctico espacio abuhardillado, con una distribución versátil. Está situado en el pueblo de Wilsden y cuenta con calefacción de gas; el anuncio no aporta más detalles sobre el baño, el jardín u otros espacios exteriores. Piden 245.000 GBP, unos 292.682 € (unos 4.065 €/m²).
+
+https://realhunt.co/es/deal/uk-wilsden-bungalow-293k-47fcys

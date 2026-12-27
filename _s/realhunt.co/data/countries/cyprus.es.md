@@ -1,6 +1,6 @@
 # Casas baratas en Chipre: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 3 casas en venta en Chipre, revisadas una a una por una persona. En Chipre, el precio de salida mediano de esas 3 casas es de 187.000 € (2.527 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 130.000 € y la más cara, 470.000 €. Los impuestos y gastos de compra suman alrededor del 2,5–3,5% del precio de una casa en Chipre (cifras de 2026). Con 3 casas la muestra es pequeña, así que la mediana de Chipre es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 7 casas en venta en Chipre, revisadas una a una por una persona. En Chipre, el precio de salida mediano de esas 7 casas es de 245.000 € (2.784 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 130.000 € y la más cara, 470.000 €. Los impuestos y gastos de compra suman alrededor del 2,5–3,5% del precio de una casa en Chipre (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de Chipre es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/cyprus · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/cyprus.json · PDF: https://realhunt.co/data/countries/cyprus.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/cyprus.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 3 (muestra pequeña) |
-| Precio de salida mediano | 187.000 € |
-| Precio mediano por m² | 2.527 € (3 casas de superficie conocida) |
-| Superficie mediana | 85 m² |
+| Casas en RealHunt | 7 (muestra pequeña) |
+| Precio de salida mediano | 245.000 € |
+| Precio mediano por m² | 2.784 € (4 casas de superficie conocida) |
+| Superficie mediana | 88 m² |
 | La más barata y la más cara | 130.000 € · 470.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 84 |
+| Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 2,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Los ciudadanos de la UE compran sin restricciones. Los compradores no ciudadanos de la UE necesitan permiso del Consejo de Ministros, solicitado a través del Oficial de Distrito, y normalmente están limitados a una vivienda o una parcela de hasta 4.014 m². |
 | Impuesto anual sobre la vivienda | No hay impuesto nacional anual sobre la propiedad (se suprimió en 2017); los propietarios pagan tasas municipales de unos 90 € a 300 € al año, más tasas de alcantarillado y de la administración local. |
@@ -49,7 +49,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/cyprus
 
-## Las 3 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol
 
@@ -67,6 +67,14 @@ Bajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cav
 
 https://realhunt.co/es/deal/cy-protaras-470k-585375
 
+### Vistas al mar y patio con sombra en una villa en Paralímni
+
+310.000 € · Paralímni, Famagusta, Cyprus · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta vivienda amueblada y bien cuidada dispone de salón-comedor diáfano, cocina equipada, tres dormitorios y dos baños. Cuenta con una terraza parcialmente cubierta y un patio privado con palmeras maduras y pérgola; la playa está a pocos minutos a pie y el dormitorio principal tiene un balcón con vistas al mar. Piden 310.000 €.
+
+https://realhunt.co/es/deal/cy-paralimni-villa-310k-tvmq3c
+
 ### Casa adosada de dos dormitorios completamente renovada con escritura de propiedad en Paralimni, Famagusta
 
 187.000 € · Paralimni, Famagusta · 74 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
@@ -74,3 +82,27 @@ https://realhunt.co/es/deal/cy-protaras-470k-585375
 Una casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada. 74 m² de interior más una verandá delantera de 11 m² y un balcón de 5 m² con vista parcial al mar desde el dormitorio principal. Cocina nueva con lavavajillas y horno integrados, un WC de cortesía, un cuarto de baño con ducha de obra, aire acondicionado nuevo, armarios empotrados mejorados y un nuevo sistema de agua caliente solar. Aparcamiento asignado en la parte trasera. El anuncio sitúa la playa más cercana a 10 minutos. Se vende sin amueblar. Se pide 187.000 euros, aproximadamente 2.530 euros/m². Los gastos comunitarios no se especifican.
 
 https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k
+
+### Villa amueblada con piscina privada y jardín en Liopétri
+
+225.000 € · Liopétri, Famagusta, Cyprus · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta villa amueblada y bien cuidada tiene dos dormitorios, dos baños y una zona diáfana de salón y comedor con cocina equipada. El jardín cuenta con piscina privada, pérgola cubierta, ducha exterior y cobertizo; además, dispone de aire acondicionado, garaje y aparcamiento privado, y las playas están a unos 15 minutos. Piden 225.000 €.
+
+https://realhunt.co/es/deal/cy-liopetri-villa-225k-mkxart
+
+### Vistas al mar y la montaña y piscina comunitaria en una casa en Goudi
+
+245.000 € · Goudi, Paphos, Cyprus · 88 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta vivienda de 88 m², bien cuidada, tiene dos dormitorios con armarios empotrados, salón-comedor diáfano y cocina equipada con encimeras de granito. Un amplio patio y jardines de fácil mantenimiento ofrecen espacio para comer al aire libre; los residentes pueden usar la piscina comunitaria y la playa más cercana está a 12 minutos en coche. Piden 245.000 € (unos 2.784 €/m²).
+
+https://realhunt.co/es/deal/cy-goudi-house-245k-sw9ffb
+
+### Vistas al campo y tres balcones en una villa en Avgórou
+
+245.000 € · Avgórou, Famagusta, Cyprus · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda bien presentada cuenta con tres dormitorios, salón-comedor diáfano, cocina equipada, aseo de cortesía y dos baños, uno de ellos en suite. Cada dormitorio doble tiene un balcón con vistas al campo, y la parcela esquinera que rodea la casa ofrece espacio exterior, garaje y aparcamiento privado. Piden 245.000 €.
+
+https://realhunt.co/es/deal/cy-avgorou-villa-245k-p14uyt

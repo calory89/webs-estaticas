@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 16 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 16 homes is €79,900 (€512 per m², from the 16 homes with a known size); the cheapest costs €32,000 and the most expensive €170,000. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
+On 27 December 2026, RealHunt lists 18 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 18 homes is €80,000 (€527 per m², from the 18 homes with a known size); the cheapest costs €32,000 and the most expensive €259,000. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 16 |
-| Median asking price | €79,900 |
-| Median price per m² | €512 (16 homes with a known size) |
+| Homes on RealHunt | 18 |
+| Median asking price | €80,000 |
+| Median price per m² | €527 (18 homes with a known size) |
 | Median size | 165 m² |
-| Cheapest and most expensive | €32,000 · €170,000 |
-| Median RealHunt score (70 to 98) | 88 |
+| Cheapest and most expensive | €32,000 · €259,000 |
+| Median RealHunt score (70 to 98) | 87 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
 | Yearly property tax | Building tax set by the local council at 0.08% to 0.2% of the taxable value for a home, plus a separate land tax; since 2026 the taxable value comes from a national grid (Law 239/2025), which gives most homes a higher taxable value than before. |
@@ -34,7 +34,7 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 16 homes, best score first
+## The 18 homes, best score first
 
 ### House in good condition with a 2,000 m² plot in Terebești
 
@@ -148,6 +148,14 @@ A house of about 150 m² usable on a 1,450 m² plot in Ghizdaru (Giurgiu county,
 
 https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17
 
+### Mountain-view house with a private garage in Bușteni
+
+€259,000 · Bușteni, Prahova, Romania · 200 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This insulated home has a semi-basement studio with its own kitchen and bathroom, a raised ground floor with an open-plan kitchen and living room, and two upstairs bedrooms, each with a bathroom and dressing room. Balconies look toward the Bucegi Mountains, and the property includes a private garage on a 470 m² plot. Asking €259,000 (about €1,295/m²).
+
+https://realhunt.co/deal/ro-busteni-house-259k-3uwcgg
+
 ### Four-Bedroom House on a 1,000 m² Plot in Satu Nou
 
 €155,000 · Satu Nou, Constanța, Romania · 125 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -155,6 +163,14 @@ https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17
 The detached house has four bedrooms and is set on a 1,000 m² plot with frontage on three streets. The listing describes the area as quiet, with quick access to Medgidia. Asking €155,000 (about €1,240/m²).
 
 https://realhunt.co/deal/ro-satu-nou-house-155k-6428
+
+### Furnished single-storey house with efficient heating in Sânpetru
+
+€229,000 · Sânpetru, Brașov, Romania · 92 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 92 m² single-storey home has an open-plan living room and kitchen, two bedrooms and two bathrooms, including an en-suite. It sits on a 500 m² plot and is sold furnished and equipped, with underfloor heating, triple-glazed windows, exterior insulation and a convertible attic. Asking €229,000 (about €2,489/m²).
+
+https://realhunt.co/deal/ro-sanpetru-house-229k-6kf0hv
 
 ### Timber Frame Home with Two Bathrooms in Siminoc
 

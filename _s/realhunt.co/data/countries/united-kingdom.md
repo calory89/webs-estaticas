@@ -1,6 +1,6 @@
 # Cheap homes in the United Kingdom: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 22 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 22 homes is €95,509 (€1,063 per m², from the 19 homes with a known size); the cheapest costs €53,797 and the most expensive €215,032. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
+On 27 December 2026, RealHunt lists 43 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 43 homes is €179,193 (€1,155 per m², from the 21 homes with a known size); the cheapest costs €53,797 and the most expensive €316,574. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: htt
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 22 |
-| Median asking price | €95,509 |
-| Median price per m² | €1,063 (19 homes with a known size) |
-| Median size | 85 m² |
-| Cheapest and most expensive | €53,797 · €215,032 |
-| Median RealHunt score (70 to 98) | 84 |
+| Homes on RealHunt | 43 |
+| Median asking price | €179,193 |
+| Median price per m² | €1,155 (21 homes with a known size) |
+| Median size | 84 m² |
+| Cheapest and most expensive | €53,797 · €316,574 |
+| Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there. |
 | Yearly property tax | Owners or occupiers pay council tax to the local council, and many councils in England charge second homes a premium of up to 100% from April 2025. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-kingdom
 
-## The 22 homes, best score first
+## The 43 homes, best score first
 
 ### Three-bedroom terraced house with an attic room in Shildon
 
@@ -130,6 +130,22 @@ This modern terraced house is in good condition and offered with no onward chain
 
 https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 
+### Stone house with sea views and a wood-burning stove in Stronsay
+
+€167,247 · Stronsay, Orkney, United Kingdom · 3 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This traditional stone home is at the edge of Whitehall village, with views towards Papa Stronsay and Mill Bay. It has three upstairs bedrooms, a living room with a wood-burning stove, kitchen-diner, separate family room, shower room, bathroom and a rear lawned garden with a shed. Asking GBP 140,000, about €167,247.
+
+https://realhunt.co/deal/uk-stronsay-house-167k-94rxy1
+
+### Modern terraced bungalow with a well-kept garden in Seaham
+
+€167,247 · Seaham, County Durham, United Kingdom · 2 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This modern two-bedroom terraced bungalow has a bright lounge that opens into a contemporary kitchen, two generously sized bedrooms and one bathroom. The well-maintained garden offers space to relax outdoors, while local amenities, schools and transport links are readily accessible. Asking GBP 140,000, about €167,247.
+
+https://realhunt.co/deal/uk-seaham-bungalow-167k-62e2kd
+
 ### Stone-built two-bedroom terraced house in the village of Cockfield
 
 €83,684 · Cockfield, County Durham · 72 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-18
@@ -137,6 +153,14 @@ https://realhunt.co/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k
 A traditional stone-built terraced house of about 72 m² on Model Terrace in Cockfield, a quiet semi-rural village in County Durham with a primary school and a shop, a short drive from Barnard Castle and Bishop Auckland, sold with no onward chain. An entrance porch, a living room with a fireplace, a kitchen and a bathroom on the ground floor, two double bedrooms upstairs, electric heating. A walled forecourt at the front and an enclosed yard with a brick-built shed at the back. Asking £70,000 (about €83,684), about €1,162/m².
 
 https://realhunt.co/deal/gb-cockfield-house-84k-qkum
+
+### Three-bedroom house with gardens and hillside views in Keighley
+
+€179,193 · Keighley, Yorkshire, United Kingdom · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This three-bedroom semi-detached home has a bay-fronted lounge, full-width kitchen-diner and tiled shower room with a walk-in shower. Gardens lie at both the front and rear, with a patio overlooking neighbouring gardens and wooded hills; local buses and Keighley railway station provide transport links. Asking GBP 150,000, about €179,193.
+
+https://realhunt.co/deal/uk-keighley-house-179k-5xnui7
 
 ### 2-bedroom terraced house with a loft in Peterlee
 
@@ -162,6 +186,14 @@ Asking £140,000 (about €161,000). A three-bedroom semi-detached house in a qu
 
 https://realhunt.co/deal/uk-enniskillen-three-bed-semi-solar-panels-140k
 
+### Rural bungalow with wraparound garden and workshop in Burwick
+
+€191,139 · Burwick, Orkney, United Kingdom · 1 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This one-bedroom home has a bright sun porch, a sitting room with an electric fireplace, a fitted kitchen and a shower room. A further flexible room can serve as an occasional bedroom or office; outside, the wraparound lawn garden, workshop and ample parking are set amid open countryside. Asking GBP 160,000, about €191,139.
+
+https://realhunt.co/deal/uk-burwick-bungalow-191k-0q38cs
+
 ### Refurbished period townhouse with a double garage in Lack village, County Fermanagh
 
 €198,400 · Lack, County Fermanagh, Northern Ireland · 107 m² · 3 bedrooms · RealHunt score 83 · added 2026-11-20
@@ -170,6 +202,54 @@ Asking £172,500 (about €198,400) for a 107 m² traditional end-terrace townho
 
 https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-172k
 
+### Three-storey end-terrace townhouse with a garden in Denby Dale
+
+€215,032 · Denby Dale, Yorkshire, United Kingdom · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This three-bedroom end-terrace home is arranged over three floors in the village of Denby Dale. It has a lounge with an exposed brick fireplace and electric fire, a garden, cellar and fitted kitchen; the village has shops, cafés, pubs and a railway station on the Penistone Line. Asking GBP 180,000, about €215,032.
+
+https://realhunt.co/deal/uk-denby-dale-townhouse-215k-77tuo0
+
+### Three-bedroom house with a large garden and parking in Barnsley
+
+€215,032 · Barnsley, Yorkshire, United Kingdom · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This well-presented semi-detached home has three double bedrooms, a lounge, kitchen-diner and modern shower room. Outside, a spacious rear garden and gated off-road parking provide room for outdoor activities and several vehicles; the lounge has an electric fire styled like a log burner. Asking GBP 180,000, about €215,032.
+
+https://realhunt.co/deal/uk-barnsley-house-215k-oi7bd2
+
+### Modern three-bedroom house with conservatory and garden in Blackburn
+
+€221,005 · Blackburn, Blackburn with Darwen, United Kingdom · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This modern semi-detached home has three bedrooms, a lounge, a dining kitchen and a conservatory overlooking the rear garden. It also offers gas central heating, driveway parking, a front lawn, an enclosed rear garden with patio, and a detached storage outbuilding, with local amenities, schools and transport links nearby. Asking GBP 185,000, about €221,005.
+
+https://realhunt.co/deal/uk-blackburn-house-221k-ftupq1
+
+### Move-in-ready cottage with mill pond views and a multi-fuel stove in Armitage Bridge
+
+€238,924 · Armitage Bridge, Yorkshire, United Kingdom · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This freshly decorated two-bedroom home has a dining kitchen, a lounge with an inglenook-style fireplace and multi-fuel stove, and one bathroom. Its gardens, off-road parking and views across the mill ponds add outdoor appeal, and the listing describes it as ready to move into. Asking GBP 200,000, about €238,924.
+
+https://realhunt.co/deal/uk-armitage-bridge-cottage-239k-gw00q2
+
+### Move-in-ready bungalow with a private garden in Huddersfield
+
+€238,924 · Huddersfield, Yorkshire, United Kingdom · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This well-maintained two-bedroom bungalow sits at the end of a cul-de-sac and has a lounge, bathroom and equipped kitchen. Recent upgrades include a boiler and air conditioning; outside, an enclosed rear garden has a lawn, patio and powered greenhouse, alongside a driveway and garage. Asking GBP 200,000, about €238,924.
+
+https://realhunt.co/deal/uk-huddersfield-bungalow-239k-1ggjhw
+
+### Elevated three-bedroom bungalow with garden views in Huddersfield
+
+€250,870 · Huddersfield, Yorkshire, United Kingdom · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+The home has three bedrooms, including a ground-floor double, plus a lounge, kitchen, separate dining room and conservatory. It has a fitted kitchen with integrated appliances, a gas fire, driveway parking, a patio and a rear garden; Tolson Museum and its parkland are within walking distance. Asking GBP 210,000, about €250,870.
+
+https://realhunt.co/deal/uk-huddersfield-bungalow-251k-es94jv
+
 ### Three-bedroom ground-floor flat with its own front and side gardens in Rothesay
 
 €101,616 · Rothesay, Isle of Bute, Argyll and Bute · 88 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-18
@@ -177,6 +257,22 @@ https://realhunt.co/deal/uk-lack-fermanagh-refurbished-townhouse-double-garage-1
 A spacious three-bedroom ground-floor flat of about 88 m² at 25 Roslin Crescent in Rothesay on the Isle of Bute, in a residential area with raised views and good storage, offered at a fixed price. A lounge, a kitchen, three double bedrooms and a shower room, plus front and side gardens for this flat alone. The town centre, the ferry terminal and schools are about ten minutes away on foot, and a park five. Asking £85,000, fixed price (about €101,616), about €1,155/m².
 
 https://realhunt.co/deal/gb-rothesay-flat-102k-hkaa
+
+### Three-bedroom bungalow with an elevated garden in Cheddleton
+
+€226,978 · Cheddleton, Staffordshire, United Kingdom · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This three-bedroom bungalow has a living room, kitchen and bathroom, with gas-fired central heating and double glazing. Its elevated rear garden has paved and lawned areas with a sitting spot and views over the surrounding countryside; a driveway provides off-road parking. Asking GBP 190,000, about €226,978.
+
+https://realhunt.co/deal/uk-cheddleton-bungalow-227k-j2lncr
+
+### Three-bedroom end-terrace townhouse with garden in Rochdale
+
+€250,870 · Rochdale, United Kingdom · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This well-presented three-bedroom end-of-terrace home has a bright lounge with a modern fireplace and a fitted kitchen with dining space. There are two bathrooms, and the enclosed rear garden combines patio and lawn with storage sheds; the home is near local amenities, parks and transport links. Asking GBP 210,000, about €250,870.
+
+https://realhunt.co/deal/uk-rochdale-townhouse-251k-imw3lv
 
 ### Two-bedroom cottage with a garage and double driveway in the village of Cockfield
 
@@ -194,6 +290,14 @@ A traditional terraced cottage in the centre of Whithorn, in the far south-west 
 
 https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
 
+### Well-presented semi-detached house near local amenities in Seaham
+
+€131,348 · Seaham, Durham, United Kingdom · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This semi-detached home offers two well-proportioned bedrooms, a bright living room, a practical kitchen and one bathroom. The advert describes a quiet residential neighbourhood close to local amenities, schools and public transport, but does not specify the floor area or outdoor space. Asking GBP 109,950, about €131,348.
+
+https://realhunt.co/deal/uk-seaham-house-131k-iyn42e
+
 ### Three-Bedroom Semi-Detached House with Garden in Seaham
 
 €161,274 · Seaham, Durham, United Kingdom · 3 bedrooms · RealHunt score 81 · added 2026-12-27
@@ -201,6 +305,30 @@ https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
 This three-bedroom semi-detached house is in a peaceful residential area. It has a garden and off-street parking, with a spacious layout described as suitable for family living. Asking GBP 135,000, about €161,274.
 
 https://realhunt.co/deal/uk-seaham-house-161k-6402
+
+### Turn-key semi-detached house with enclosed garden in Wigton
+
+€203,085 · Wigton, Cumbria, United Kingdom · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This turn-key semi-detached home has three bedrooms, a spacious living room and a contemporary fitted kitchen with a dining area. Double patio doors open onto an enclosed rear garden, and the property includes two allocated parking spaces and an EV charging point. Asking GBP 170,000, about €203,085.
+
+https://realhunt.co/deal/uk-wigton-house-203k-a4g910
+
+### Extended bungalow with conservatory and garage in Wigston Magna
+
+€298,655 · Wigston Magna, Leicestershire, United Kingdom · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This ready-to-move-into home has two bedrooms, a fitted kitchen, a separate utility room and a bathroom with a shower over the bath. The lounge opens into a generous conservatory, while outside there is a garden, driveway and 20-foot garage; shops, parks and the town centre are within walking distance. Asking GBP 250,000, about €298,655.
+
+https://realhunt.co/deal/uk-wigston-magna-bungalow-299k-xzv8fy
+
+### Ready-to-live-in family house with gardens and garage in Deal
+
+€316,574 · Deal, Kent, United Kingdom · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This three-bedroom semi-detached home has a through lounge-diner, fitted kitchen and modern bathroom, with gas central heating and double glazing. Front and rear gardens, a detached garage and a driveway provide outdoor space and parking; shops, schools and rail services are nearby. Asking GBP 265,000, about €316,574.
+
+https://realhunt.co/deal/uk-deal-house-317k-zqamw5
 
 ### Three-Bedroom Mid-Terrace House with Solar Panels in Sheffield
 
@@ -210,6 +338,22 @@ This three-bedroom mid-terrace house is in High Green, Sheffield, and has owned 
 
 https://realhunt.co/deal/uk-sheffield-house-179k-6404
 
+### Furnished stone cottage with a multi-fuel stove in Pateley Bridge
+
+€226,978 · Pateley Bridge, Yorkshire, United Kingdom · 1 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This furnished, stone-built one-bedroom cottage has a sitting room with a multi-fuel stove, a modern dining kitchen and a first-floor bathroom. Gas central heating serves the home, while an attic room offers additional flexible space; shops, cafés and countryside walks are a short walk away. Asking GBP 190,000, about €226,978.
+
+https://realhunt.co/deal/uk-pateley-bridge-cottage-227k-cg6r1g
+
+### Well-presented house with a landscaped garden in Shipston on Stour
+
+€304,628 · Shipston on Stour, Warwickshire, United Kingdom · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This well-presented two-bedroom semi-detached home is a short walk from the town centre and has uPVC double glazing and gas-fired heating. Its enclosed south-west-facing garden features a patio, lawn, planted borders and a small pond; the living room also has a feature fireplace. Asking GBP 255,000, about €304,628.
+
+https://realhunt.co/deal/uk-shipston-on-stour-house-305k-rd6keb
+
 ### Refurbished Cottage with Log Burner in Filey
 
 €209,058 · Filey, Yorkshire, United Kingdom · 70 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -218,6 +362,14 @@ This detached two-bedroom holiday cottage has 70 m² of accommodation, including
 
 https://realhunt.co/deal/uk-filey-cottage-209k-2542
 
+### Historic railway station cottage with a garden in Polesworth
+
+€310,601 · Polesworth, Warwickshire, United Kingdom · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This well-presented two-bedroom home dates from the 1860s and was built as a railway station cottage. It has a spacious lounge, a modern kitchen-diner, a family bathroom and a maintained rear garden; gas-fired central heating is also listed. Asking GBP 260,000, about €310,601.
+
+https://realhunt.co/deal/uk-polesworth-cottage-311k-j1s3xd
+
 ### Two-Bedroom House with Private Garden in Wigston Magna
 
 €215,032 · Wigston Magna, Leicestershire, United Kingdom · 2 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -225,3 +377,19 @@ https://realhunt.co/deal/uk-filey-cottage-209k-2542
 This character home has two double bedrooms and a private garden. The listing also notes local shops, schools and amenities. Asking GBP 180,000, about €215,032.
 
 https://realhunt.co/deal/uk-wigston-magna-house-215k-6394
+
+### Detached stone character house with valley views in Bingley
+
+€292,682 · Bingley, Yorkshire, United Kingdom · 77 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This detached stone home has two bedrooms and 829 sq ft of living space, with an elevated position overlooking the valley. It has gas-fired central heating; the advert does not specify the bathroom, garden or other outdoor space. Asking GBP 245,000, about €292,682 (about €3,801/m²).
+
+https://realhunt.co/deal/uk-bingley-house-293k-60kqvt
+
+### Two-bedroom bungalow with useful loft space in Wilsden
+
+€292,682 · Wilsden, Yorkshire, United Kingdom · 72 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This two-bedroom bungalow offers 775 sq ft of living space and a useful loft area, providing versatile accommodation. It is in the village of Wilsden and has gas-fired central heating; the advert gives no further details about the bathroom, garden or other outdoor space. Asking GBP 245,000, about €292,682 (about €4,065/m²).
+
+https://realhunt.co/deal/uk-wilsden-bungalow-293k-47fcys

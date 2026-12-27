@@ -1,6 +1,6 @@
 # Casas baratas en Letonia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 8 casas en venta en Letonia, revisadas una a una por una persona. En Letonia, el precio de salida mediano de esas 8 casas es de 120.000 € (301 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 30.000 € y la más cara, 225.000 €. Con 8 casas la muestra es pequeña, así que la mediana de Letonia es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 9 casas en venta en Letonia, revisadas una a una por una persona. En Letonia, el precio de salida mediano de esas 9 casas es de 120.000 € (301 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 30.000 € y la más cara, 225.000 €. Con 9 casas la muestra es pequeña, así que la mediana de Letonia es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/latvia · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://realhunt.co/data/countries/latvia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/latvia.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 8 (muestra pequeña) |
+| Casas en RealHunt | 9 (muestra pequeña) |
 | Precio de salida mediano | 120.000 € |
-| Precio mediano por m² | 301 € (8 casas de superficie conocida) |
-| Superficie mediana | 246 m² |
+| Precio mediano por m² | 301 € (9 casas de superficie conocida) |
+| Superficie mediana | 239 m² |
 | La más barata y la más cara | 30.000 € · 225.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Nota RealHunt mediana (de 70 a 98) | 86 |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
 
-## Las 8 casas, de mejor a peor nota
+## Las 9 casas, de mejor a peor nota
 
 ### Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosque en Staicele
 
@@ -66,6 +66,14 @@ https://realhunt.co/es/deal/lv-ropazi-house-120k-bakz
 Esta casa unifamiliar renovada de dos plantas tiene dos habitaciones independientes en cada planta y una veranda. Cuenta con calefacción de gas, una cocina en cada planta y un baño con ducha, bañera y suelo radiante. La propiedad incluye un estanque, un jardín frutal, un invernadero, una dependencia de 102 m² y una sauna de 30 m² calentada con leña. Precio 225.000 €, unos 941 €/m².
 
 https://realhunt.co/es/deal/lv-salaspils-renovated-house-garden-sauna-225k
+
+### Casa de campo luminosa con jardín y playa a poca distancia en Saulkrasti
+
+139.000 € · Saulkrasti, Riga, Latvia · 99 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta vivienda de casi 100 m² cuenta con un amplio salón con salida a la terraza, un dormitorio, cocina independiente y baño con ducha. La parcela cuidada de 622 m² incluye jardín, caminos pavimentados y zona de barbacoa; la casa dispone de chimenea, suelo radiante en la cocina y el baño, agua de red y tratamiento biológico de aguas residuales. Piden 139.000 € (unos 1.404 €/m²).
+
+https://realhunt.co/es/deal/lv-saulkrasti-cottage-139k-yjjrq7
 
 ### Casa de 3 dormitorios con huerto y acceso al lago en Kombuļi, Latgale
 

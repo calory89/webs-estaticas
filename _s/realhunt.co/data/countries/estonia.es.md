@@ -1,6 +1,6 @@
 # Casas baratas en Estonia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 17 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 17 casas es de 75.000 € (401 € por m², calculado con las 17 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 24 casas en venta en Estonia, revisadas una a una por una persona. En Estonia, el precio de salida mediano de esas 24 casas es de 85.000 € (627 € por m², calculado con las 24 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 298.000 €. Los impuestos y gastos de compra suman alrededor del 0,5–1,5% del precio de una casa en Estonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/estonia · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https://realhunt.co/data/countries/estonia.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/estonia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 17 |
-| Precio de salida mediano | 75.000 € |
-| Precio mediano por m² | 401 € (17 casas de superficie conocida) |
-| Superficie mediana | 130 m² |
-| La más barata y la más cara | 29.000 € · 229.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| Casas en RealHunt | 24 |
+| Precio de salida mediano | 85.000 € |
+| Precio mediano por m² | 627 € (24 casas de superficie conocida) |
+| Superficie mediana | 126 m² |
+| La más barata y la más cara | 29.000 € · 298.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 0,5–1,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los ciudadanos de la UE, del EEE y de los países de la OCDE compran como los estonios. Los compradores de otros países pueden comprar pisos y casas, pero necesitan permiso para comprar terrenos con 10 hectáreas o más de tierra agrícola o bosque, y los terrenos en islas pequeñas y en algunas zonas de la frontera oriental tienen restricciones. |
 | Impuesto anual sobre la vivienda | Solo impuesto sobre el terreno, nunca sobre los edificios. Cada municipio fija el tipo dentro de unos límites: en 2026, del 0,1% al 1,0% al año del valor fiscal del suelo residencial y del 0,1% al 0,5% para tierras agrícolas y bosque, y la subida anual tiene un tope. Un municipio puede dar una rebaja de hasta 1.000 € por el terreno bajo la vivienda del propietario. |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/estonia
 
-## Las 17 casas, de mejor a peor nota
+## Las 24 casas, de mejor a peor nota
 
 ### Casa de piedra de 3 habitaciones con garaje, jardín e invernadero cerca del lago en Põltsamaa
 
@@ -144,6 +144,14 @@ Una casa de troncos con una veranda y 103 m² de espacio habitable, a 18 km de K
 
 https://realhunt.co/es/deal/ee-tolluste-house-58k-jwrj
 
+### Una casa de campo de madera apartada con sauna en Mõndavere
+
+69.900 € · Mõndavere, Lääne-Viru, Estonia · 111 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de madera de tres dormitorios conserva en buen estado los muros de troncos y la cimentación original de piedra; dispone de un ático diáfano, despensa independiente y sótano. La finca de 5.553 m² incluye una sauna de troncos, un pozo y una construcción auxiliar, y linda con un bosque mixto; hay vecinos todo el año y se despejan las carreteras en invierno. Piden 69.900 € (unos 630 €/m²).
+
+https://realhunt.co/es/deal/ee-mondavere-farmhouse-70k-pexdpu
+
 ### Casa en una parcela de 2.260 m² cerca del Lago Tamula en Võru
 
 85.900 € · Võru, Võrumaa · 114 m² · nota RealHunt 80 · añadida el 2026-12-14
@@ -160,6 +168,22 @@ Esta casa de madera de 1923 tiene dos habitaciones y una veranda en la planta ba
 
 https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k
 
+### Seis habitaciones y amplia parcela en una casa en Rakvere
+
+184.000 € · Rakvere, Lääne-Viru, Estonia · 302 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de seis habitaciones cuenta con 302 m² de superficie habitable, cuatro dormitorios y un baño. La propiedad incluye además una parcela de 2.783 m², con amplio espacio exterior en Rakvere. Piden 184.000 € (unos 609 €/m²).
+
+https://realhunt.co/es/deal/ee-rakvere-house-184k-u3feti
+
+### Chalet de madera para todo el año con finca privada cerca del mar en Lõu
+
+235.000 € · Lõu, Saare, Estonia · 89 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de madera de 89,2 m² cuenta con tres dormitorios, cocina-comedor diáfana, sauna y un baño. Se describe como apta para vivir todo el año y dispone de bomba de calor aire-agua con suelo radiante en la planta baja y una estufa de acumulación; tiene dos terrazas y un balcón en una finca de 4,7 hectáreas. Piden 235.000 € (unos 2.640 €/m²).
+
+https://realhunt.co/es/deal/ee-lou-chalet-235k-3zwgju
+
 ### Casa de campo de 6 habitaciones con vistas al estanque y 8,5 acres en Kirikuküla, Tõrva vald
 
 190.000 € · Kirikuküla, Tõrva vald · 137 m² · 6 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
@@ -167,6 +191,14 @@ https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k
 La casa de 137 m² tiene seis habitaciones en dos plantas, además de cocina y un baño con ducha. La propiedad de 34.384 m² incluye un estanque, una sauna, un granero y un cobertizo. El anuncio menciona vistas al estanque y árboles maduros alrededor de la propiedad. Está a unos 6 km de Tõrva, con 3,5 km de camino de grava hasta la propiedad. Precio 190.000 €, unos 1.387 €/m².
 
 https://realhunt.co/es/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k
+
+### Una casa de campo cuidada entre bosques en Vilivalla
+
+85.000 € · Vilivalla, Harjumaa, Estonia · 50 m² · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda de 50 m² y tres habitaciones se ha cuidado y renovado, y cuenta con baño, agua, bomba de calor aire-aire, estufa y acumulador de mampostería. El jardín de 1.987 m² tiene árboles frutales y arbustos de bayas; Harju-Risti, con tienda y conexión de autobús, está a menos de un kilómetro. Piden 85.000 € (unos 1.700 €/m²).
+
+https://realhunt.co/es/deal/ee-vilivalla-farmhouse-85k-mbc787
 
 ### Casa de troncos de 3 dormitorios con jardín cerca de la playa en Pihlaspea, Haljala vald
 
@@ -183,3 +215,27 @@ https://realhunt.co/es/deal/ee-pihlaspea-log-cottage-near-beach-229k
 Esta vivienda pareada de dos plantas, construida en 1947, tiene 118 m² de superficie habitable y cuatro estancias, en una parcela de 1.924 m² en el distrito de Nõmme. El anuncio indica que está reformada y menciona un balcón, además de una bomba de calor de aire para la calefacción. Piden 220.000 € (unos 1.864 €/m²).
 
 https://realhunt.co/es/deal/ee-tallinn-townhouse-220k-893
+
+### Casa moderna de diseño arquitectónico con sauna en Võru
+
+149.000 € · Võru, Võrumaa, Estonia · 47 m² · 1 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Terminada en 2022, esta casa amueblada de 47 m² cuenta con dormitorio, salón con cocina abierta, baño con sauna y aseo independiente. Tiene una terraza orientada al sur, un pequeño estanque en una parcela de 3.630 m², agua y alcantarillado centralizados y calefacción mediante estufa-camino y bomba de calor de aire. Piden 149.000 € (unos 3.170 €/m²).
+
+https://realhunt.co/es/deal/ee-voru-house-149k-58erzw
+
+### Luminoso espacio diáfano en una amplia parcela en una casa en Rakvere
+
+274.438 € · Rakvere, Lääne-Viru, Estonia · 127 m² · 4 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta casa contemporánea de cinco habitaciones tiene 127 m² de superficie habitable, cuatro dormitorios y un baño. Está situada en una parcela de 1.362 m² en Rakvere, y el anuncio describe un salón con cocina de concepto abierto. Piden 274.438 € (unos 2.161 €/m²).
+
+https://realhunt.co/es/deal/ee-rakvere-house-274k-kgabh0
+
+### Exterior renovado y calefacción mejorada en una casa en Tallinn
+
+298.000 € · Tallinn, Harjumaa, Estonia · 75 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+La vivienda de 75 m² tiene cuatro habitaciones, tres dormitorios y un baño, y cuenta con una parcela de 1.054 m². El anuncio indica que se han renovado la fachada, el tejado, la instalación eléctrica y el sistema de calefacción, y menciona ventanas de triple acristalamiento. Piden 298.000 € (unos 3.973 €/m²).
+
+https://realhunt.co/es/deal/ee-tallinn-house-298k-duje1g

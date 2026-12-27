@@ -1,8 +1,8 @@
 # Las casas más baratas por metro cuadrado de Europa (2026)
 
-La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Albergue de vacaciones de ladrillo con sauna y playa propia en el Daugava, en Naudiši, Krāslava: 62.000 € por 540 m², 115 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Estonia (401 €/m²) y Bulgaria (484 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
+La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Albergue de vacaciones de ladrillo con sauna y playa propia en el Daugava, en Naudiši, Krāslava: 62.000 € por 540 m², 115 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Rumanía (527 €/m²) y Serbia (527 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 2.074 casas de 25 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 27 de diciembre de 2026.
+A partir de 2.769 casas de 25 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 27 de diciembre de 2026.
 
 Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
@@ -38,35 +38,35 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | País | Casas con superficie | Mediana €/m² | La más barata por m² |
 | --- | --- | --- | --- |
-| Letonia | 8 | 301 € | 115 € |
-| Estonia | 17 | 401 € | 215 € |
-| Bulgaria | 24 | 484 € | 155 € |
-| Rumanía | 16 | 512 € | 215 € |
+| Letonia | 9 | 301 € | 115 € |
+| Rumanía | 18 | 527 € | 215 € |
 | Serbia | 8 | 527 € | 287 € |
-| Dinamarca | 521 | 579 € | 123 € |
-| Suecia | 238 | 624 € | 148 € |
+| Bulgaria | 32 | 602 € | 155 € |
+| Estonia | 24 | 627 € | 215 € |
 | Finlandia | 42 | 672 € | 274 € |
-| Polonia | 59 | 724 € | 130 € |
-| Austria | 3 | 993 € | 368 € |
-| Francia | 395 | 1.008 € | 226 € |
-| Eslovenia | 20 | 1.040 € | 148 € |
-| Alemania | 19 | 1.053 € | 618 € |
-| Reino Unido | 19 | 1.063 € | 476 € |
-| Bélgica | 3 | 1.131 € | 497 € |
-| Italia | 123 | 1.160 € | 204 € |
-| Grecia | 137 | 1.250 € | 294 € |
-| Portugal | 51 | 1.274 € | 146 € |
-| España | 238 | 1.296 € | 243 € |
+| Suecia | 300 | 704 € | 148 € |
+| Dinamarca | 696 | 736 € | 123 € |
+| Polonia | 69 | 819 € | 130 € |
+| Eslovenia | 22 | 1.040 € | 148 € |
+| Francia | 476 | 1.106 € | 226 € |
+| Reino Unido | 21 | 1.155 € | 476 € |
+| Alemania | 27 | 1.220 € | 618 € |
+| Italia | 206 | 1.386 € | 204 € |
 | República Checa | 3 | 1.464 € | 1.091 € |
+| Portugal | 86 | 1.563 € | 146 € |
+| España | 338 | 1.587 € | 243 € |
+| Grecia | 221 | 1.719 € | 294 € |
 | Irlanda | 5 | 1.901 € | 1.336 € |
+| Austria | 4 | 1.951 € | 368 € |
+| Bélgica | 4 | 2.231 € | 497 € |
 | Suiza | 8 | 2.337 € | 461 € |
-| Chipre | 3 | 2.527 € | 798 € |
-| Noruega | 95 | 2.696 € | 502 € |
+| Noruega | 125 | 2.524 € | 502 € |
+| Chipre | 4 | 2.784 € | 798 € |
 | Países Bajos | 18 | 4.286 € | 3.037 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.352 anuncios escogidos (el 42% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.451 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - El precio por m² es el precio de salida dividido por la superficie que da el anuncio. Se dejan fuera las casas de menos de 20 m² y las que no indican superficie. Las superficies son las del anuncio y pueden medirse de forma distinta según el país.
 - Europa son aquí los países de Europa, Chipre incluido. Los países con menos de 3 casas con superficie no aparecen en la tabla por país.

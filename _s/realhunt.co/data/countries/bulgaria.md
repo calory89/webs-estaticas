@@ -1,6 +1,6 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 24 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 24 homes is €55,000 (€484 per m², from the 24 homes with a known size); the cheapest costs €26,000 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+On 27 December 2026, RealHunt lists 32 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 32 homes is €65,000 (€602 per m², from the 32 homes with a known size); the cheapest costs €26,000 and the most expensive €305,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 24 |
-| Median asking price | €55,000 |
-| Median price per m² | €484 (24 homes with a known size) |
-| Median size | 110 m² |
-| Cheapest and most expensive | €26,000 · €160,000 |
-| Median RealHunt score (70 to 98) | 88 |
+| Homes on RealHunt | 32 |
+| Median asking price | €65,000 |
+| Median price per m² | €602 (32 homes with a known size) |
+| Median size | 120 m² |
+| Cheapest and most expensive | €26,000 · €305,000 |
+| Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
 | Yearly property tax | 0.01-0.45% of the property's tax value plus a municipal garbage fee. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/bulgaria
 
-## The 24 homes, best score first
+## The 32 homes, best score first
 
 ### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
 
@@ -214,6 +214,14 @@ A house of 100 m² with mountain views in the village of Granitovo, 5 km from Be
 
 https://realhunt.co/deal/bg-granitovo-house-55k-rtev
 
+### Private pool and landscaped garden house in Kableshkovo
+
+€260,000 · Kableshkovo, Burgas, Bulgaria · 179 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+Built in 2010, this furnished 179 m² home has three bedrooms, three bathrooms, a living room with fireplace and a fitted kitchen. It comes with a landscaped 500 m² garden, a private 9 × 5 m pool, two balconies and a large terrace; the sea is about 3 km away. Asking €260,000 (about €1,453/m²).
+
+https://realhunt.co/deal/bg-kableshkovo-house-260k-n0apo6
+
 ### Well-kept furnished brick house with a stone cellar, a well and a 1,500 m² garden in Pisarevo
 
 €26,500 · Pisarevo, Veliko Tarnovo · 90 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -221,6 +229,14 @@ https://realhunt.co/deal/bg-granitovo-house-55k-rtev
 A well-kept, structurally sound single-storey brick house of 90 m² on a quiet street near the centre of Pisarevo (Bulgaria), 4 km from Dolna Oryahovitsa and 22 km from Veliko Tarnovo, sold with its furniture. Two bedrooms, a living room, a large kitchen with a dining area, a pantry, a hall and a large stone cellar. A level fenced 1,500 m² garden with a well and pump, a large barn and a gate wide enough for cars. Asking €26,500, about €294/m².
 
 https://realhunt.co/deal/bg-pisarevo-house-26k-og5w
+
+### Renovated home with a pool and garden house in Izvor
+
+€86,999 · Izvor, Burgas, Bulgaria · 80 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 80 m² home has a 40 m² living room with kitchenette, two bedrooms, a bathroom, summer kitchen and cellar. It has undergone major renovation, with wall and floor finishes installed and the bathroom completed; the property also includes a 531 m² garden, parking, a pool and panoramic views. Asking €86,999 (about €1,087/m²).
+
+https://realhunt.co/deal/bg-izvor-house-87k-dazjx2
 
 ### Furnished two-floor house with a 2,400 m² lawn and a garage 2 km from the Danube in Kovachitsa
 
@@ -230,6 +246,46 @@ A furnished two-storey house with a built-up area of 120 m² in Kovachitsa, 7 km
 
 https://realhunt.co/deal/bg-kovachitsa-house-57k-cc18
 
+### Sea and golf course views townhouse in Balchik
+
+€190,000 · Balchik, Dobrich, Bulgaria · 142 m² · RealHunt score 80 · added 2026-12-27
+
+This furnished 142 m² home is in a golf complex on the Black Sea coast, with views of the sea, golf course and lake. It has a fully equipped kitchen, living and dining area, air conditioning in the bedrooms, convector heating and two or three bathrooms; some homes in the complex also have a fireplace. Asking €190,000 (about €1,338/m²).
+
+https://realhunt.co/deal/bg-balchik-townhouse-190k-j9ppmg
+
+### Furnished nine-bedroom guesthouse and house in Byala
+
+€299,000 · Byala, Varna, Bulgaria · 270 m² · 9 bedrooms · RealHunt score 80 · added 2026-12-27
+
+The property combines a two-level 140 m² main home with a single-level 130 m² guesthouse, for 270 m² in total. Together they provide nine bedrooms and eight bathrooms, and come furnished and equipped; the 600 m² garden is landscaped and includes a summer kitchen. The buildings have Act 16. Asking €299,000 (about €1,107/m²).
+
+https://realhunt.co/deal/bg-byala-house-299k-2g8yy9
+
+### Two-house family property with garden in Trilistnik
+
+€300,000 · Trilistnik, Plovdiv, Bulgaria · 205 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-27
+
+The property has two separate homes and a shared 650 m² garden, with five bedrooms and four bathrooms in total. The furnished main home has a 60 m² living area and is heated by a pellet fireplace with a water jacket; there is also a large cellar, a traditional dining room with kitchen, and covered parking for two cars. Asking €300,000 (about €1,463/m²).
+
+https://realhunt.co/deal/bg-trilistnik-house-300k-slug33
+
+### Renovated and furnished house with garden in Tsarevtsi
+
+€154,900 · Tsarevtsi, Varna, Bulgaria · 110 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+Recently renovated and sold fully furnished, this 110 m² home has a living room with fitted kitchen, three bedrooms and two bathrooms. The level 650 m² garden is landscaped and includes several outbuildings; the property is around 30 minutes from Varna and is described as suitable for year-round living. Asking €154,900 (about €1,408/m²).
+
+https://realhunt.co/deal/bg-tsarevtsi-house-155k-tgxctn
+
+### Furnished single-storey home with fireplace house in Bliznatsi
+
+€277,000 · Bliznatsi, Varna, Bulgaria · 146 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This single-storey 146 m² home has three bedrooms, two bathrooms and a bright open-plan living and kitchen area. The 790 m² maintained plot includes a barbecue area and outbuilding; it has a wood-burning fireplace and is an eight-minute drive from Kamchia Beach. Asking €277,000 (about €1,897/m²).
+
+https://realhunt.co/deal/bg-bliznatsi-house-277k-setziv
+
 ### House with Panoramic Hill Views and Enclosed Garden in Gradishte
 
 €65,000 · Gradishte, Gabrovo, Bulgaria · 108 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -237,3 +293,11 @@ https://realhunt.co/deal/bg-kovachitsa-house-57k-cc18
 This two-storey village house has 108 m² of built area, three bedrooms and five rooms. Its 1,600 m² garden is level, sunny and enclosed by stone walls, with outbuildings and panoramic views of green hills. The advert also notes new plumbing and electrical installations, a renovated roof and new gutters. Asking €65,000 (about €602/m²).
 
 https://realhunt.co/deal/bg-gradishte-house-65k-2485
+
+### Single-storey home with veranda and barbecue house in Belchin
+
+€305,000 · Belchin, Sofia, Bulgaria · 88 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This single-storey, 88 m² home has an open-plan living, dining and kitchen area, two bedrooms and two bathrooms. The 346 m² plot includes a veranda, barbecue area and two outdoor parking spaces; heating is by convector heaters, with water heaters supplying hot water. Asking €305,000 (about €3,466/m²).
+
+https://realhunt.co/deal/bg-belchin-house-305k-7y5t0d
