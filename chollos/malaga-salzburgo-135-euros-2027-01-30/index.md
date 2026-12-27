@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 230 €
 - **Ahorro:** 41 %
-- **Comprobado:** 2026-12-25
+- **Comprobado:** 2026-12-26
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Málaga a Salzburgo?
 
-135 € ida y vuelta con Ryanair, saliendo el 30 ene 2027 y volviendo el 8 feb 2027. Precio comprobado por última vez el 25 dic 2026.
+135 € ida y vuelta con Ryanair, saliendo el 30 ene 2027 y volviendo el 8 feb 2027. Precio comprobado por última vez el 26 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

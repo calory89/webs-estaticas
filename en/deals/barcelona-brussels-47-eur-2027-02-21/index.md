@@ -1,25 +1,25 @@
-# Barcelona → Brussels from €52 return on Ryanair, nonstop, February 2027
+# Barcelona → Brussels from €47 return with Ryanair nonstop
 
-> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/barcelona-brussels-52-eur-2027-02-21/
+> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/barcelona-brussels-47-eur-2027-02-21/
 
-- **Price:** €52 return
+- **Price:** €47 return
 - **Outbound:** 2027-02-21
-- **Return:** 2027-02-26
+- **Return:** 2027-03-05
 - **Airline:** Ryanair
 - **Stops:** 0
 - **Usual price on this route:** €100
-- **Saving:** 48 %
+- **Saving:** 53 %
 - **Checked:** 2026-12-26
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Brussels?
 
-€52 return with Ryanair, leaving 21 Feb 2027 and coming back 26 Feb 2027. Price last checked on 26 Dec 2026.
+€47 return with Ryanair, leaving 21 Feb 2027 and coming back 5 Mar 2027. Price last checked on 26 Dec 2026.
 
 ### How much do I save?
 
-The usual price for this route and trip length is about €100, so this fare is 48% cheaper.
+The usual price for this route and trip length is about €100, so this fare is 53% cheaper.
 
 ### Is it a nonstop flight?
 

@@ -1,6 +1,6 @@
 # Happy Low Cost: cheap flight routes with real prices
 
-> 979 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-12-26T13:04Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
+> 977 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-12-27T13:16Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
 
 - [Alicante → Venice](https://www.happylowcost.com/en/flights/alicante-venice/): from 32 € return, usual 32 €, nonstop, Wizz Air Malta, 1,330 km, checked 2026-12-14
 - [Alicante → Milan](https://www.happylowcost.com/en/flights/alicante-milan/): from 34 € return, usual 36 €, nonstop, Wizz Air Malta, 1,130 km, checked 2026-12-13
@@ -351,7 +351,7 @@
 - [London → Edinburgh](https://www.happylowcost.com/en/flights/london-edinburgh/): from 45 € return, usual 46 €, nonstop, Ryanair UK, cheapest month 2027-01 (44 €), 540 km, checked 2026-10-22
 - [London → Prague](https://www.happylowcost.com/en/flights/london-prague/): from 45 € return, usual 62 €, nonstop, Ryanair, cheapest month 2027-01 (43 €), 1,020 km, checked 2026-10-22
 - [London → Florence](https://www.happylowcost.com/en/flights/london-florence/): from 59 € return, usual 59 €, nonstop, Vueling, cheapest month 2027-03 (77 €), 1,200 km, checked 2026-10-22
-- [London → Salzburg](https://www.happylowcost.com/en/flights/london-salzburg/): from 59 € return, usual 60 €, nonstop, Ryanair, cheapest month 2027-01 (88 €), 1,030 km, checked 2026-10-22
+- [London → Salzburg](https://www.happylowcost.com/en/flights/london-salzburg/): from 59 € return, usual 60 €, nonstop, Ryanair, cheapest month 2027-01 (46 €), 1,030 km, checked 2026-10-22
 - [London → Athens](https://www.happylowcost.com/en/flights/london-athens/): from 83 € return, usual 109 €, nonstop, easyJet, cheapest month 2027-03 (90 €), 2,410 km, checked 2026-10-22
 - [London → Munich](https://www.happylowcost.com/en/flights/london-munich/): from 94 € return, usual 150 €, nonstop, easyJet, cheapest month 2027-02 (120 €), 920 km, checked 2026-10-22
 - [London → Iceland](https://www.happylowcost.com/en/flights/london-iceland/): from 104 € return, usual 107 €, nonstop, easyJet, cheapest month 2027-01 (81 €), airport Keflavik, 1,900 km, checked 2026-10-22
@@ -359,39 +359,38 @@
 - [London → Hong Kong](https://www.happylowcost.com/en/flights/london-hong-kong/): from 437 € return, usual 477 €, 1 stop(s), China Eastern Airlines, cheapest month 2027-04 (445 €), 9,610 km, checked 2026-10-22
 - [London → Burbank](https://www.happylowcost.com/en/flights/london-burbank/): from 537 € return, usual 561 €, 1 stop(s), Alaska Airlines, cheapest month 2027-02 (567 €), 8,750 km, checked 2026-10-22
 - [London → Cape Town](https://www.happylowcost.com/en/flights/london-cape-town/): from 542 € return, usual 689 €, nonstop, Norse Atlantic UK, cheapest month 2027-05 (748 €), 9,680 km, checked 2026-10-22
-- [London → Singapore](https://www.happylowcost.com/en/flights/london-singapore/): from 546 € return, usual 547 €, 1 stop(s), Hainan Airlines, cheapest month 2027-02 (542 €), 10,860 km, checked 2026-10-22
+- [London → Singapore](https://www.happylowcost.com/en/flights/london-singapore/): from 546 € return, usual 547 €, 1 stop(s), Hainan Airlines, cheapest month 2027-04 (568 €), 10,860 km, checked 2026-10-22
 - [London → Manila](https://www.happylowcost.com/en/flights/london-manila/): from 602 € return, usual 653 €, 1 stop(s), China Southern Airlines, cheapest month 2027-01 (625 €), 10,750 km, checked 2026-10-22
 - [London → Nairobi](https://www.happylowcost.com/en/flights/london-nairobi/): from 654 € return, usual 710 €, 1 stop(s), Etihad Airways, cheapest month 2027-01 (517 €), 6,830 km, checked 2026-10-22
 - [London → Bali](https://www.happylowcost.com/en/flights/london-bali/): from 692 € return, usual 705 €, 2 stop(s), Turkmenistan Airlines, cheapest month 2027-04 (725 €), airport Denpasar, 12,500 km, checked 2026-10-22
-- [London → San Juan](https://www.happylowcost.com/en/flights/london-san-juan/): from 746 € return, usual 787 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-01 (636 €), 6,750 km, checked 2026-10-22
-- [London → Zanzibar](https://www.happylowcost.com/en/flights/london-zanzibar/): from 750 € return, usual 762 €, 1 stop(s), easyJet, cheapest month 2027-01 (599 €), 7,430 km, checked 2026-10-22
+- [London → San Juan](https://www.happylowcost.com/en/flights/london-san-juan/): from 746 € return, usual 787 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-03 (710 €), 6,750 km, checked 2026-10-22
+- [London → Zanzibar](https://www.happylowcost.com/en/flights/london-zanzibar/): from 750 € return, usual 762 €, 1 stop(s), easyJet, cheapest month 2027-01 (591 €), 7,430 km, checked 2026-10-22
 - [London → Nassau](https://www.happylowcost.com/en/flights/london-nassau/): from 764 € return, usual 764 €, 1 stop(s), Air Canada, cheapest month 2027-03 (746 €), 7,000 km, checked 2026-10-22
 - [London → Mexico City](https://www.happylowcost.com/en/flights/london-mexico-city/): from 952 € return, usual 992 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-02 (827 €), 8,920 km, checked 2026-10-22
+- [Madrid → Marrakesh](https://www.happylowcost.com/en/flights/madrid-marrakesh/): from 37 € return, usual 38 €, nonstop, Ryanair, cheapest month 2027-01 (37 €), airport Marrakech, 1,070 km, checked 2026-12-26
 - [Madrid → Dublin](https://www.happylowcost.com/en/flights/madrid-dublin/): from 40 € return, usual 63 €, nonstop, Ryanair, cheapest month 2027-02 (42 €), 1,450 km, checked 2026-12-26
-- [Madrid → Fez](https://www.happylowcost.com/en/flights/madrid-fez/): from 41 € return, usual 53 €, nonstop, Ryanair, cheapest month 2027-02 (37 €), airport Fes, 740 km, checked 2026-12-26
-- [Madrid → London](https://www.happylowcost.com/en/flights/madrid-london/): from 41 € return, usual 44 €, nonstop, Ryanair, cheapest month 2027-01 (39 €), 1,250 km, checked 2026-12-05
-- [Madrid → Agadir](https://www.happylowcost.com/en/flights/madrid-agadir/): from 42 € return, usual 43 €, nonstop, Ryanair, cheapest month 2027-01 (48 €), 1,250 km, checked 2026-12-25
-- [Madrid → Bologna](https://www.happylowcost.com/en/flights/madrid-bologna/): from 60 € return, usual 105 €, nonstop, Ryanair, cheapest month 2027-03 (69 €), 1,300 km, checked 2026-12-26
+- [Madrid → London](https://www.happylowcost.com/en/flights/madrid-london/): from 41 € return, usual 41 €, nonstop, Ryanair, cheapest month 2027-01 (39 €), 1,250 km, checked 2026-12-26
+- [Madrid → Agadir](https://www.happylowcost.com/en/flights/madrid-agadir/): from 42 € return, usual 43 €, nonstop, Ryanair, cheapest month 2027-02 (37 €), 1,250 km, checked 2026-12-25
+- [Madrid → Bologna](https://www.happylowcost.com/en/flights/madrid-bologna/): from 60 € return, usual 105 €, nonstop, Ryanair, cheapest month 2027-02 (52 €), 1,300 km, checked 2026-12-26
 - [Madrid → Warsaw](https://www.happylowcost.com/en/flights/madrid-warsaw/): from 75 € return, usual 84 €, nonstop, Ryanair, cheapest month 2027-02 (67 €), 2,270 km, checked 2026-12-06
-- [Madrid → Bruges](https://www.happylowcost.com/en/flights/madrid-bruges/): from 77 € return, usual 87 €, nonstop, Ryanair, cheapest month 2027-02 (79 €), airport Brussels, 1,310 km, checked 2026-12-26
-- [Madrid → Sardinia](https://www.happylowcost.com/en/flights/madrid-sardinia/): from 115 € return, usual 125 €, 1 stop(s), Ryanair, cheapest month 2027-05 (80 €), airport Cagliari, 1,080 km, checked 2026-12-26
-- [Madrid → Salzburg](https://www.happylowcost.com/en/flights/madrid-salzburg/): from 162 € return, usual 169 €, 1 stop(s), Ryanair, cheapest month 2027-02 (140 €), 1,550 km, checked 2026-12-06
+- [Madrid → Bruges](https://www.happylowcost.com/en/flights/madrid-bruges/): from 77 € return, usual 87 €, nonstop, Ryanair, cheapest month 2027-02 (70 €), airport Brussels, 1,310 km, checked 2026-12-26
+- [Madrid → Sardinia](https://www.happylowcost.com/en/flights/madrid-sardinia/): from 115 € return, usual 125 €, 1 stop(s), Ryanair, cheapest month 2027-05 (88 €), airport Cagliari, 1,080 km, checked 2026-12-26
+- [Madrid → Salzburg](https://www.happylowcost.com/en/flights/madrid-salzburg/): from 139 € return, usual 167 €, 1 stop(s), Ryanair, cheapest month 2027-02 (140 €), 1,550 km, checked 2026-12-27
+- [Madrid → Iceland](https://www.happylowcost.com/en/flights/madrid-iceland/): from 141 € return, usual 175 €, 1 stop(s), Wizz Air UK, cheapest month 2027-02 (162 €), airport Keflavik, 2,890 km, checked 2026-12-27
 - [Madrid → Istanbul](https://www.happylowcost.com/en/flights/madrid-istanbul/): from 166 € return, usual 201 €, nonstop, Pegasus, cheapest month 2027-01 (157 €), 2,710 km, checked 2026-12-26
-- [Madrid → Iceland](https://www.happylowcost.com/en/flights/madrid-iceland/): from 172 € return, usual 179 €, 1 stop(s), Wizz Air UK, cheapest month 2027-02 (162 €), airport Keflavik, 2,890 km, checked 2026-12-06
-- [Madrid → The Azores](https://www.happylowcost.com/en/flights/madrid-azores/): from 198 € return, usual 205 €, 1 stop(s), TAP Portugal, cheapest month 2027-04 (186 €), airport Ponta Delgada, 1,930 km, checked 2026-12-25
+- [Madrid → The Azores](https://www.happylowcost.com/en/flights/madrid-azores/): from 198 € return, usual 205 €, 1 stop(s), TAP Portugal, cheapest month 2027-04 (197 €), airport Ponta Delgada, 1,930 km, checked 2026-12-25
 - [Madrid → Crete](https://www.happylowcost.com/en/flights/madrid-crete/): from 220 € return, usual 275 €, 1 stop(s), Wizz Air Malta, cheapest month 2027-04 (120 €), airport Heraklion, 2,570 km, checked 2026-12-26
-- [Madrid → Sal Island](https://www.happylowcost.com/en/flights/madrid-sal-island/): from 244 € return, usual 252 €, 1 stop(s), Air Europa, cheapest month 2027-04 (241 €), airport Amilcar Cabral, 3,230 km, checked 2026-12-06
+- [Madrid → Sal Island](https://www.happylowcost.com/en/flights/madrid-sal-island/): from 258 € return, usual 290 €, 1 stop(s), Air Europa, cheapest month 2027-04 (241 €), airport Amilcar Cabral, 3,230 km, checked 2026-12-27
 - [Madrid → Dubai](https://www.happylowcost.com/en/flights/madrid-dubai/): from 276 € return, usual 410 €, 1 stop(s), Pegasus, cheapest month 2027-01 (352 €), 5,650 km, checked 2026-12-26
-- [Madrid → New York](https://www.happylowcost.com/en/flights/madrid-new-york/): from 391 € return, usual 392 €, nonstop, KLM Royal Dutch Airlines, cheapest month 2027-01 (393 €), 5,780 km, checked 2026-12-06
-- [Madrid → Kuala Lumpur](https://www.happylowcost.com/en/flights/madrid-kuala-lumpur/): from 618 € return, usual 620 €, 1 stop(s), Etihad Airways, cheapest month 2027-02 (490 €), 11,090 km, checked 2026-12-05
-- [Madrid → Seoul](https://www.happylowcost.com/en/flights/madrid-seoul/): from 656 € return, usual 675 €, 1 stop(s), SAS, cheapest month 2027-01 (664 €), 9,960 km, checked 2026-12-06
-- [Madrid → Vietnam](https://www.happylowcost.com/en/flights/madrid-vietnam/): from 668 € return, usual 683 €, 1 stop(s), Ryanair, cheapest month 2027-02 (657 €), airport Hanoi, 10,010 km, checked 2026-12-05
+- [Madrid → Kuala Lumpur](https://www.happylowcost.com/en/flights/madrid-kuala-lumpur/): from 502 € return, usual 578 €, 1 stop(s), Saudi Arabian Airlines, cheapest month 2027-02 (490 €), 11,090 km, checked 2026-12-26
+- [Madrid → Vietnam](https://www.happylowcost.com/en/flights/madrid-vietnam/): from 546 € return, usual 618 €, 3 stop(s), Ryanair, cheapest month 2027-02 (657 €), airport Hanoi, 10,010 km, checked 2026-12-26
+- [Madrid → Seoul](https://www.happylowcost.com/en/flights/madrid-seoul/): from 663 € return, usual 674 €, 1 stop(s), China Southern Airlines, cheapest month 2027-01 (664 €), 9,960 km, checked 2026-12-27
 - [Madrid → Sri Lanka](https://www.happylowcost.com/en/flights/madrid-sri-lanka/): from 704 € return, usual 791 €, 1 stop(s), Etihad Airways, cheapest month 2027-02 (709 €), airport Colombo, 8,940 km, checked 2026-12-06
-- [Madrid → Nassau](https://www.happylowcost.com/en/flights/madrid-nassau/): from 709 € return, usual 721 €, 2 stop(s), Air Canada, cheapest month 2027-04 (719 €), 6,920 km, checked 2026-12-06
-- [Madrid → Mauritius](https://www.happylowcost.com/en/flights/madrid-mauritius/): from 727 € return, usual 961 €, 2 stop(s), Air Europa, cheapest month 2027-05 (873 €), airport Plaisance, 9,270 km, checked 2026-12-05
-- [Madrid → Kyoto](https://www.happylowcost.com/en/flights/madrid-kyoto/): from 753 € return, usual 774 €, 1 stop(s), KLM Royal Dutch Airlines, cheapest month 2027-01 (752 €), airport Osaka, 10,660 km, checked 2026-12-05
-- [Madrid → Mexico City](https://www.happylowcost.com/en/flights/madrid-mexico-city/): from 764 € return, usual 767 €, nonstop, AeroMexico, cheapest month 2027-02 (737 €), 9,070 km, checked 2026-12-26
-- [Madrid → Buenos Aires](https://www.happylowcost.com/en/flights/madrid-buenos-aires/): from 980 € return, usual 985 €, 1 stop(s), LATAM Airlines, cheapest month 2027-04 (748 €), 10,060 km, checked 2026-12-26
+- [Madrid → Kyoto](https://www.happylowcost.com/en/flights/madrid-kyoto/): from 720 € return, usual 789 €, 1 stop(s), Air China, cheapest month 2027-01 (752 €), airport Osaka, 10,660 km, checked 2026-12-26
+- [Madrid → Nassau](https://www.happylowcost.com/en/flights/madrid-nassau/): from 736 € return, usual 753 €, 1 stop(s), Iberia Airlines, cheapest month 2027-04 (719 €), 6,920 km, checked 2026-12-27
+- [Madrid → Mexico City](https://www.happylowcost.com/en/flights/madrid-mexico-city/): from 764 € return, usual 767 €, nonstop, AeroMexico, cheapest month 2027-02 (703 €), 9,070 km, checked 2026-12-26
+- [Madrid → Mauritius](https://www.happylowcost.com/en/flights/madrid-mauritius/): from 848 € return, usual 848 €, 2 stop(s), Etihad Airways, cheapest month 2027-05 (873 €), airport Plaisance, 9,270 km, checked 2026-12-26
+- [Madrid → Buenos Aires](https://www.happylowcost.com/en/flights/madrid-buenos-aires/): from 980 € return, usual 985 €, 1 stop(s), LATAM Airlines, cheapest month 2027-05 (938 €), 10,060 km, checked 2026-12-26
 - [Manchester → Bruges](https://www.happylowcost.com/en/flights/manchester-bruges/): from 42 € return, usual 42 €, nonstop, Ryanair, airport Brussels, 530 km, checked 2026-10-23
 - [Manchester → Brussels](https://www.happylowcost.com/en/flights/manchester-brussels/): from 42 € return, usual 42 €, nonstop, Ryanair, 530 km, checked 2026-10-23
 - [Manchester → Copenhagen](https://www.happylowcost.com/en/flights/manchester-copenhagen/): from 42 € return, usual 49 €, nonstop, Ryanair UK, 990 km, checked 2026-10-23
@@ -418,7 +417,6 @@
 - [Milan → Budapest](https://www.happylowcost.com/en/flights/milan-budapest/): from 40 € return, usual 41 €, nonstop, Ryanair, 800 km, checked 2026-10-23
 - [Milan → Krakow](https://www.happylowcost.com/en/flights/milan-krakow/): from 40 € return, usual 43 €, nonstop, Ryanair, 940 km, checked 2026-10-23
 - [Milan → Fez](https://www.happylowcost.com/en/flights/milan-fez/): from 40 € return, usual 46 €, nonstop, Ryanair, airport Fes, 1,760 km, checked 2026-10-23
-- [Milan → Marrakesh](https://www.happylowcost.com/en/flights/milan-marrakesh/): from 40 € return, usual 45 €, nonstop, Ryanair, airport Marrakech, 2,140 km, checked 2026-10-23
 - [Milan → Porto](https://www.happylowcost.com/en/flights/milan-porto/): from 41 € return, usual 42 €, nonstop, Ryanair, 1,510 km, checked 2026-10-23
 - [Milan → Oslo](https://www.happylowcost.com/en/flights/milan-oslo/): from 41 € return, usual 57 €, nonstop, Ryanair, 1,640 km, checked 2026-10-23
 - [Milan → Bruges](https://www.happylowcost.com/en/flights/milan-bruges/): from 42 € return, usual 46 €, nonstop, Ryanair, airport Brussels, 700 km, checked 2026-10-23

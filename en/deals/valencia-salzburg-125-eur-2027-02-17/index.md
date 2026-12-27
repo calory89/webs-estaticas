@@ -9,13 +9,13 @@
 - **Stops:** 2
 - **Usual price on this route:** €230
 - **Saving:** 46 %
-- **Checked:** 2026-12-26
+- **Checked:** 2026-12-27
 
 ## FAQ
 
 ### How much is the flight from Valencia to Salzburg?
 
-€125 return with Wizz Air Malta, leaving 17 Feb 2027 and coming back 27 Feb 2027. Price last checked on 26 Dec 2026.
+€125 return with Wizz Air Malta, leaving 17 Feb 2027 and coming back 27 Feb 2027. Price last checked on 27 Dec 2026.
 
 ### How much do I save?
 

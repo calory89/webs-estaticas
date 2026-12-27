@@ -9,7 +9,7 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 110 €
 - **Ahorro:** 51 %
-- **Comprobado:** 2026-12-25
+- **Comprobado:** 2026-12-26
 
 ## Preguntas frecuentes
 

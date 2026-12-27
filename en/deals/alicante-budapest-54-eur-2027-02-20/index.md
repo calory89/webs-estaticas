@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €90
 - **Saving:** 40 %
-- **Checked:** 2026-12-25
+- **Checked:** 2026-12-27
 
 ## FAQ
 
 ### How much is the flight from Alicante to Budapest?
 
-€54 return with Ryanair, leaving 20 Feb 2027 and coming back 27 Feb 2027. Price last checked on 25 Dec 2026.
+€54 return with Ryanair, leaving 20 Feb 2027 and coming back 27 Feb 2027. Price last checked on 27 Dec 2026.
 
 ### How much do I save?
 

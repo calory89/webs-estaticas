@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €120
 - **Saving:** 66 %
-- **Checked:** 2026-12-25
+- **Checked:** 2026-12-27
 
 ## FAQ
 
 ### How much is the flight from Madrid to Luxembourg?
 
-€41 return with Ryanair, leaving 20 Feb 2027 and coming back 26 Feb 2027. Price last checked on 25 Dec 2026.
+€41 return with Ryanair, leaving 20 Feb 2027 and coming back 26 Feb 2027. Price last checked on 27 Dec 2026.
 
 ### How much do I save?
 

@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 120 €
 - **Ahorro:** 66 %
-- **Comprobado:** 2026-12-25
+- **Comprobado:** 2026-12-27
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Luxemburgo?
 
-41 € ida y vuelta con Ryanair, saliendo el 20 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 25 dic 2026.
+41 € ida y vuelta con Ryanair, saliendo el 20 feb 2027 y volviendo el 26 feb 2027. Precio comprobado por última vez el 27 dic 2026.
 
 ### ¿Cuánto se ahorra?
 
