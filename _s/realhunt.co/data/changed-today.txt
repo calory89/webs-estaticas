@@ -332,19 +332,16 @@ https://realhunt.co/de/cheap-houses/near-gothenburg
 https://realhunt.co/de/cheap-houses/near-malaga
 https://realhunt.co/de/cheap-houses/near-toulouse
 https://realhunt.co/de/cheap-houses/near-valencia
-https://realhunt.co/de/cheap-houses/new-this-month
 https://realhunt.co/de/cheap-houses/new-this-month-in-greece
 https://realhunt.co/de/cheap-houses/new-this-month-in-italy
 https://realhunt.co/de/cheap-houses/new-this-month-in-portugal
-https://realhunt.co/de/cheap-houses/new-this-month-in-spain
 https://realhunt.co/de/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/de/cheap-houses/new-this-month-in-united-kingdom
-https://realhunt.co/de/cheap-houses/new-this-week
 https://realhunt.co/de/cheap-houses/new-this-week-in-denmark
 https://realhunt.co/de/cheap-houses/new-this-week-in-france
 https://realhunt.co/de/cheap-houses/new-this-week-in-greece
 https://realhunt.co/de/cheap-houses/new-this-week-in-italy
-https://realhunt.co/de/cheap-houses/new-this-week-in-spain
+https://realhunt.co/de/cheap-houses/new-this-week-in-south-africa
 https://realhunt.co/de/cheap-houses/new-this-week-in-sweden
 https://realhunt.co/de/cheap-houses/on-an-island
 https://realhunt.co/de/cheap-houses/on-an-island-in-denmark
@@ -360,7 +357,6 @@ https://realhunt.co/de/cheap-houses/over-120-sqm-in-italy
 https://realhunt.co/de/cheap-houses/over-120-sqm-in-norway
 https://realhunt.co/de/cheap-houses/over-120-sqm-in-portugal
 https://realhunt.co/de/cheap-houses/over-120-sqm-in-south-africa
-https://realhunt.co/de/cheap-houses/over-120-sqm-in-spain
 https://realhunt.co/de/cheap-houses/over-120-sqm-in-sweden
 https://realhunt.co/de/cheap-houses/over-120-sqm-in-thailand
 https://realhunt.co/de/cheap-houses/over-80-sqm
@@ -371,14 +367,12 @@ https://realhunt.co/de/cheap-houses/over-80-sqm-in-norway
 https://realhunt.co/de/cheap-houses/over-80-sqm-in-panama
 https://realhunt.co/de/cheap-houses/over-80-sqm-in-portugal
 https://realhunt.co/de/cheap-houses/over-80-sqm-in-slovenia
-https://realhunt.co/de/cheap-houses/over-80-sqm-in-spain
 https://realhunt.co/de/cheap-houses/over-80-sqm-in-sweden
 https://realhunt.co/de/cheap-houses/score-90-plus
 https://realhunt.co/de/cheap-houses/score-90-plus-in-sweden
 https://realhunt.co/de/cheap-houses/single-storey
 https://realhunt.co/de/cheap-houses/single-storey-in-denmark
 https://realhunt.co/de/cheap-houses/single-storey-in-france
-https://realhunt.co/de/cheap-houses/single-storey-in-spain
 https://realhunt.co/de/cheap-houses/stone-houses
 https://realhunt.co/de/cheap-houses/stone-houses-in-france
 https://realhunt.co/de/cheap-houses/stone-houses-in-greece
@@ -389,6 +383,7 @@ https://realhunt.co/de/cheap-houses/turnkey-in-france
 https://realhunt.co/de/cheap-houses/turnkey-in-italy
 https://realhunt.co/de/cheap-houses/turnkey-in-spain
 https://realhunt.co/de/cheap-houses/turnkey-in-sweden
+https://realhunt.co/de/cheap-houses/turnkey-in-thailand
 https://realhunt.co/de/cheap-houses/turnkey-under-100000-in-denmark
 https://realhunt.co/de/cheap-houses/under-100000
 https://realhunt.co/de/cheap-houses/under-100000-dollars-in-france
@@ -402,6 +397,7 @@ https://realhunt.co/de/cheap-houses/under-100000-pounds-in-south-africa
 https://realhunt.co/de/cheap-houses/under-500-per-sqm
 https://realhunt.co/de/cheap-houses/under-500-per-sqm-in-brazil
 https://realhunt.co/de/cheap-houses/under-500-per-sqm-in-denmark
+https://realhunt.co/de/cheap-houses/under-500-per-sqm-in-finland
 https://realhunt.co/de/cheap-houses/under-500-per-sqm-in-south-africa
 https://realhunt.co/de/cheap-houses/under-500-per-sqm-in-sweden
 https://realhunt.co/de/cheap-houses/under-50000
@@ -422,7 +418,6 @@ https://realhunt.co/de/cheap-houses/with-a-terrace-in-norway
 https://realhunt.co/de/cheap-houses/with-a-terrace-in-panama
 https://realhunt.co/de/cheap-houses/with-a-terrace-in-portugal
 https://realhunt.co/de/cheap-houses/with-a-terrace-in-south-africa
-https://realhunt.co/de/cheap-houses/with-a-terrace-in-spain
 https://realhunt.co/de/cheap-houses/with-a-terrace-in-sweden
 https://realhunt.co/de/cheap-houses/with-a-terrace-in-united-kingdom
 https://realhunt.co/de/cheap-houses/with-fireplace
@@ -433,7 +428,6 @@ https://realhunt.co/de/cheap-houses/with-fireplace-in-greece
 https://realhunt.co/de/cheap-houses/with-fireplace-in-italy
 https://realhunt.co/de/cheap-houses/with-fireplace-in-norway
 https://realhunt.co/de/cheap-houses/with-fireplace-in-portugal
-https://realhunt.co/de/cheap-houses/with-fireplace-in-spain
 https://realhunt.co/de/cheap-houses/with-fireplace-in-sweden
 https://realhunt.co/de/cheap-houses/with-garage
 https://realhunt.co/de/cheap-houses/with-garage-in-brazil
@@ -450,6 +444,7 @@ https://realhunt.co/de/cheap-houses/with-garage-in-sweden
 https://realhunt.co/de/cheap-houses/with-garage-in-thailand
 https://realhunt.co/de/cheap-houses/with-garden
 https://realhunt.co/de/cheap-houses/with-garden-in-brazil
+https://realhunt.co/de/cheap-houses/with-garden-in-bulgaria
 https://realhunt.co/de/cheap-houses/with-garden-in-denmark
 https://realhunt.co/de/cheap-houses/with-garden-in-finland
 https://realhunt.co/de/cheap-houses/with-garden-in-france
@@ -459,7 +454,6 @@ https://realhunt.co/de/cheap-houses/with-garden-in-norway
 https://realhunt.co/de/cheap-houses/with-garden-in-panama
 https://realhunt.co/de/cheap-houses/with-garden-in-portugal
 https://realhunt.co/de/cheap-houses/with-garden-in-south-africa
-https://realhunt.co/de/cheap-houses/with-garden-in-spain
 https://realhunt.co/de/cheap-houses/with-garden-in-sweden
 https://realhunt.co/de/cheap-houses/with-garden-in-united-kingdom
 https://realhunt.co/de/cheap-houses/with-garden-under-100000-in-denmark
@@ -468,18 +462,18 @@ https://realhunt.co/de/cheap-houses/with-garden-under-100000-in-south-africa
 https://realhunt.co/de/cheap-houses/with-garden-under-100000-in-sweden
 https://realhunt.co/de/cheap-houses/with-land
 https://realhunt.co/de/cheap-houses/with-land-in-denmark
+https://realhunt.co/de/cheap-houses/with-land-in-estonia
 https://realhunt.co/de/cheap-houses/with-land-in-finland
 https://realhunt.co/de/cheap-houses/with-land-in-france
 https://realhunt.co/de/cheap-houses/with-land-in-norway
-https://realhunt.co/de/cheap-houses/with-land-in-spain
 https://realhunt.co/de/cheap-houses/with-land-in-sweden
 https://realhunt.co/de/cheap-houses/with-olive-trees-or-vines
+https://realhunt.co/de/cheap-houses/with-olive-trees-or-vines-in-italy
 https://realhunt.co/de/cheap-houses/with-olive-trees-or-vines-in-sweden
 https://realhunt.co/de/cheap-houses/with-period-features
 https://realhunt.co/de/cheap-houses/with-period-features-in-denmark
 https://realhunt.co/de/cheap-houses/with-period-features-in-france
 https://realhunt.co/de/cheap-houses/with-period-features-in-italy
-https://realhunt.co/de/cheap-houses/with-period-features-in-spain
 https://realhunt.co/de/cheap-houses/with-pool
 https://realhunt.co/de/cheap-houses/with-pool-in-brazil
 https://realhunt.co/de/cheap-houses/with-pool-in-france
@@ -556,6 +550,7 @@ https://realhunt.co/de/homes/france/limousin
 https://realhunt.co/de/homes/france/lot-et-garonne
 https://realhunt.co/de/homes/france/under-100000
 https://realhunt.co/de/homes/france/under-150000
+https://realhunt.co/de/homes/france/vienne
 https://realhunt.co/de/homes/france/village-houses
 https://realhunt.co/de/homes/greece
 https://realhunt.co/de/homes/greece/1-bedroom
@@ -613,11 +608,9 @@ https://realhunt.co/de/homes/south-africa/gauteng/under-150000
 https://realhunt.co/de/homes/south-africa/houses
 https://realhunt.co/de/homes/south-africa/in-town
 https://realhunt.co/de/homes/south-africa/under-150000
-https://realhunt.co/de/homes/spain
 https://realhunt.co/de/homes/spain/1-bedroom
 https://realhunt.co/de/homes/spain/2-bedroom
 https://realhunt.co/de/homes/spain/3-bedroom
-https://realhunt.co/de/homes/spain/4-bedroom
 https://realhunt.co/de/homes/spain/alicante
 https://realhunt.co/de/homes/spain/alicante/under-150000
 https://realhunt.co/de/homes/spain/alicante/under-200000
@@ -631,8 +624,6 @@ https://realhunt.co/de/homes/spain/by-the-sea
 https://realhunt.co/de/homes/spain/canary-islands
 https://realhunt.co/de/homes/spain/granada
 https://realhunt.co/de/homes/spain/granada/under-150000
-https://realhunt.co/de/homes/spain/houses
-https://realhunt.co/de/homes/spain/in-town
 https://realhunt.co/de/homes/spain/murcia
 https://realhunt.co/de/homes/spain/murcia/under-150000
 https://realhunt.co/de/homes/spain/murcia/under-200000
@@ -650,6 +641,7 @@ https://realhunt.co/de/homes/sweden/dalarna
 https://realhunt.co/de/homes/sweden/dalarna/under-100000
 https://realhunt.co/de/homes/sweden/kalmar-county
 https://realhunt.co/de/homes/sweden/norrland
+https://realhunt.co/de/homes/sweden/norrland/under-100000
 https://realhunt.co/de/homes/sweden/norrland/under-80000
 https://realhunt.co/de/homes/sweden/under-100000
 https://realhunt.co/de/homes/sweden/under-50000
@@ -665,6 +657,7 @@ https://realhunt.co/de/homes/thailand/houses
 https://realhunt.co/de/homes/thailand/in-town
 https://realhunt.co/de/homes/thailand/under-80000
 https://realhunt.co/de/homes/united-kingdom
+https://realhunt.co/de/homes/united-kingdom/2-bedroom
 https://realhunt.co/de/homes/united-kingdom/houses
 https://realhunt.co/de/homes/united-kingdom/under-200000
 https://realhunt.co/deal/bg-gradishte-house-65k-2485
@@ -957,6 +950,8 @@ https://realhunt.co/deal/it-sant-angelo-in-pontano-farmhouse-200k-2015
 https://realhunt.co/deal/it-sassetta-house-150k-6054
 https://realhunt.co/deal/it-smerillo-villa-200k-2018
 https://realhunt.co/deal/it-trinita-d-agultu-e-vignola-townhouse-200k-6087
+https://realhunt.co/deal/live-pisos-3fpw11
+https://realhunt.co/deal/live-pisos-phxqvx
 https://realhunt.co/deal/ma-essaouira-villa-220k-2781
 https://realhunt.co/deal/no-alvdal-cabin-185k-288670
 https://realhunt.co/deal/no-amli-cabin-159k-859140
@@ -1722,6 +1717,8 @@ https://realhunt.co/es/deal/it-sant-angelo-in-pontano-farmhouse-200k-2015
 https://realhunt.co/es/deal/it-sassetta-house-150k-6054
 https://realhunt.co/es/deal/it-smerillo-villa-200k-2018
 https://realhunt.co/es/deal/it-trinita-d-agultu-e-vignola-townhouse-200k-6087
+https://realhunt.co/es/deal/live-pisos-3fpw11
+https://realhunt.co/es/deal/live-pisos-phxqvx
 https://realhunt.co/es/deal/ma-essaouira-villa-220k-2781
 https://realhunt.co/es/deal/no-alvdal-cabin-185k-288670
 https://realhunt.co/es/deal/no-amli-cabin-159k-859140
@@ -2127,9 +2124,9 @@ https://realhunt.co/es/homes/italy/page/3
 https://realhunt.co/es/homes/italy/page/4
 https://realhunt.co/es/homes/italy/page/5
 https://realhunt.co/es/homes/italy/piedmont
-https://realhunt.co/es/homes/italy/piedmont/under-100000
 https://realhunt.co/es/homes/italy/piedmont/under-150000
 https://realhunt.co/es/homes/italy/sardinia
+https://realhunt.co/es/homes/italy/sardinia/under-200000
 https://realhunt.co/es/homes/italy/sassari
 https://realhunt.co/es/homes/italy/sicily
 https://realhunt.co/es/homes/italy/southern-italy
@@ -2315,6 +2312,7 @@ https://realhunt.co/es/homes/sweden/kalmar-county/vimmerby
 https://realhunt.co/es/homes/sweden/kronoberg
 https://realhunt.co/es/homes/sweden/kronoberg/under-80000
 https://realhunt.co/es/homes/sweden/norrland
+https://realhunt.co/es/homes/sweden/norrland/under-100000
 https://realhunt.co/es/homes/sweden/norrland/under-50000
 https://realhunt.co/es/homes/sweden/norrland/under-80000
 https://realhunt.co/es/homes/sweden/ostergotland
@@ -2331,6 +2329,7 @@ https://realhunt.co/es/homes/sweden/page/7
 https://realhunt.co/es/homes/sweden/page/8
 https://realhunt.co/es/homes/sweden/page/9
 https://realhunt.co/es/homes/sweden/skane
+https://realhunt.co/es/homes/sweden/skane/under-150000
 https://realhunt.co/es/homes/sweden/under-100000
 https://realhunt.co/es/homes/sweden/under-50000
 https://realhunt.co/es/homes/sweden/under-60000
@@ -2398,6 +2397,7 @@ https://realhunt.co/es/sources/green-acres-it
 https://realhunt.co/es/sources/green-acres-pt
 https://realhunt.co/es/sources/kyero-com
 https://realhunt.co/es/sources/pa-green-acres-com
+https://realhunt.co/es/sources/pisos-com
 https://realhunt.co/es/sources/si-green-acres-com
 https://realhunt.co/es/sources/svenskfast-se
 https://realhunt.co/es/sources/th-green-acres-com
@@ -2451,19 +2451,16 @@ https://realhunt.co/fr/cheap-houses/near-gothenburg
 https://realhunt.co/fr/cheap-houses/near-malaga
 https://realhunt.co/fr/cheap-houses/near-toulouse
 https://realhunt.co/fr/cheap-houses/near-valencia
-https://realhunt.co/fr/cheap-houses/new-this-month
 https://realhunt.co/fr/cheap-houses/new-this-month-in-greece
 https://realhunt.co/fr/cheap-houses/new-this-month-in-italy
 https://realhunt.co/fr/cheap-houses/new-this-month-in-portugal
-https://realhunt.co/fr/cheap-houses/new-this-month-in-spain
 https://realhunt.co/fr/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/fr/cheap-houses/new-this-month-in-united-kingdom
-https://realhunt.co/fr/cheap-houses/new-this-week
 https://realhunt.co/fr/cheap-houses/new-this-week-in-denmark
 https://realhunt.co/fr/cheap-houses/new-this-week-in-france
 https://realhunt.co/fr/cheap-houses/new-this-week-in-greece
 https://realhunt.co/fr/cheap-houses/new-this-week-in-italy
-https://realhunt.co/fr/cheap-houses/new-this-week-in-spain
+https://realhunt.co/fr/cheap-houses/new-this-week-in-south-africa
 https://realhunt.co/fr/cheap-houses/new-this-week-in-sweden
 https://realhunt.co/fr/cheap-houses/on-an-island
 https://realhunt.co/fr/cheap-houses/on-an-island-in-denmark
@@ -2479,7 +2476,6 @@ https://realhunt.co/fr/cheap-houses/over-120-sqm-in-italy
 https://realhunt.co/fr/cheap-houses/over-120-sqm-in-norway
 https://realhunt.co/fr/cheap-houses/over-120-sqm-in-portugal
 https://realhunt.co/fr/cheap-houses/over-120-sqm-in-south-africa
-https://realhunt.co/fr/cheap-houses/over-120-sqm-in-spain
 https://realhunt.co/fr/cheap-houses/over-120-sqm-in-sweden
 https://realhunt.co/fr/cheap-houses/over-120-sqm-in-thailand
 https://realhunt.co/fr/cheap-houses/over-80-sqm
@@ -2490,14 +2486,12 @@ https://realhunt.co/fr/cheap-houses/over-80-sqm-in-norway
 https://realhunt.co/fr/cheap-houses/over-80-sqm-in-panama
 https://realhunt.co/fr/cheap-houses/over-80-sqm-in-portugal
 https://realhunt.co/fr/cheap-houses/over-80-sqm-in-slovenia
-https://realhunt.co/fr/cheap-houses/over-80-sqm-in-spain
 https://realhunt.co/fr/cheap-houses/over-80-sqm-in-sweden
 https://realhunt.co/fr/cheap-houses/score-90-plus
 https://realhunt.co/fr/cheap-houses/score-90-plus-in-sweden
 https://realhunt.co/fr/cheap-houses/single-storey
 https://realhunt.co/fr/cheap-houses/single-storey-in-denmark
 https://realhunt.co/fr/cheap-houses/single-storey-in-france
-https://realhunt.co/fr/cheap-houses/single-storey-in-spain
 https://realhunt.co/fr/cheap-houses/stone-houses
 https://realhunt.co/fr/cheap-houses/stone-houses-in-france
 https://realhunt.co/fr/cheap-houses/stone-houses-in-greece
@@ -2508,6 +2502,7 @@ https://realhunt.co/fr/cheap-houses/turnkey-in-france
 https://realhunt.co/fr/cheap-houses/turnkey-in-italy
 https://realhunt.co/fr/cheap-houses/turnkey-in-spain
 https://realhunt.co/fr/cheap-houses/turnkey-in-sweden
+https://realhunt.co/fr/cheap-houses/turnkey-in-thailand
 https://realhunt.co/fr/cheap-houses/turnkey-under-100000-in-denmark
 https://realhunt.co/fr/cheap-houses/under-100000
 https://realhunt.co/fr/cheap-houses/under-100000-dollars-in-france
@@ -2521,6 +2516,7 @@ https://realhunt.co/fr/cheap-houses/under-100000-pounds-in-south-africa
 https://realhunt.co/fr/cheap-houses/under-500-per-sqm
 https://realhunt.co/fr/cheap-houses/under-500-per-sqm-in-brazil
 https://realhunt.co/fr/cheap-houses/under-500-per-sqm-in-denmark
+https://realhunt.co/fr/cheap-houses/under-500-per-sqm-in-finland
 https://realhunt.co/fr/cheap-houses/under-500-per-sqm-in-south-africa
 https://realhunt.co/fr/cheap-houses/under-500-per-sqm-in-sweden
 https://realhunt.co/fr/cheap-houses/under-50000
@@ -2541,7 +2537,6 @@ https://realhunt.co/fr/cheap-houses/with-a-terrace-in-norway
 https://realhunt.co/fr/cheap-houses/with-a-terrace-in-panama
 https://realhunt.co/fr/cheap-houses/with-a-terrace-in-portugal
 https://realhunt.co/fr/cheap-houses/with-a-terrace-in-south-africa
-https://realhunt.co/fr/cheap-houses/with-a-terrace-in-spain
 https://realhunt.co/fr/cheap-houses/with-a-terrace-in-sweden
 https://realhunt.co/fr/cheap-houses/with-a-terrace-in-united-kingdom
 https://realhunt.co/fr/cheap-houses/with-fireplace
@@ -2552,7 +2547,6 @@ https://realhunt.co/fr/cheap-houses/with-fireplace-in-greece
 https://realhunt.co/fr/cheap-houses/with-fireplace-in-italy
 https://realhunt.co/fr/cheap-houses/with-fireplace-in-norway
 https://realhunt.co/fr/cheap-houses/with-fireplace-in-portugal
-https://realhunt.co/fr/cheap-houses/with-fireplace-in-spain
 https://realhunt.co/fr/cheap-houses/with-fireplace-in-sweden
 https://realhunt.co/fr/cheap-houses/with-garage
 https://realhunt.co/fr/cheap-houses/with-garage-in-brazil
@@ -2569,6 +2563,7 @@ https://realhunt.co/fr/cheap-houses/with-garage-in-sweden
 https://realhunt.co/fr/cheap-houses/with-garage-in-thailand
 https://realhunt.co/fr/cheap-houses/with-garden
 https://realhunt.co/fr/cheap-houses/with-garden-in-brazil
+https://realhunt.co/fr/cheap-houses/with-garden-in-bulgaria
 https://realhunt.co/fr/cheap-houses/with-garden-in-denmark
 https://realhunt.co/fr/cheap-houses/with-garden-in-finland
 https://realhunt.co/fr/cheap-houses/with-garden-in-france
@@ -2578,7 +2573,6 @@ https://realhunt.co/fr/cheap-houses/with-garden-in-norway
 https://realhunt.co/fr/cheap-houses/with-garden-in-panama
 https://realhunt.co/fr/cheap-houses/with-garden-in-portugal
 https://realhunt.co/fr/cheap-houses/with-garden-in-south-africa
-https://realhunt.co/fr/cheap-houses/with-garden-in-spain
 https://realhunt.co/fr/cheap-houses/with-garden-in-sweden
 https://realhunt.co/fr/cheap-houses/with-garden-in-united-kingdom
 https://realhunt.co/fr/cheap-houses/with-garden-under-100000-in-denmark
@@ -2587,18 +2581,18 @@ https://realhunt.co/fr/cheap-houses/with-garden-under-100000-in-south-africa
 https://realhunt.co/fr/cheap-houses/with-garden-under-100000-in-sweden
 https://realhunt.co/fr/cheap-houses/with-land
 https://realhunt.co/fr/cheap-houses/with-land-in-denmark
+https://realhunt.co/fr/cheap-houses/with-land-in-estonia
 https://realhunt.co/fr/cheap-houses/with-land-in-finland
 https://realhunt.co/fr/cheap-houses/with-land-in-france
 https://realhunt.co/fr/cheap-houses/with-land-in-norway
-https://realhunt.co/fr/cheap-houses/with-land-in-spain
 https://realhunt.co/fr/cheap-houses/with-land-in-sweden
 https://realhunt.co/fr/cheap-houses/with-olive-trees-or-vines
+https://realhunt.co/fr/cheap-houses/with-olive-trees-or-vines-in-italy
 https://realhunt.co/fr/cheap-houses/with-olive-trees-or-vines-in-sweden
 https://realhunt.co/fr/cheap-houses/with-period-features
 https://realhunt.co/fr/cheap-houses/with-period-features-in-denmark
 https://realhunt.co/fr/cheap-houses/with-period-features-in-france
 https://realhunt.co/fr/cheap-houses/with-period-features-in-italy
-https://realhunt.co/fr/cheap-houses/with-period-features-in-spain
 https://realhunt.co/fr/cheap-houses/with-pool
 https://realhunt.co/fr/cheap-houses/with-pool-in-brazil
 https://realhunt.co/fr/cheap-houses/with-pool-in-france
@@ -2675,6 +2669,7 @@ https://realhunt.co/fr/homes/france/limousin
 https://realhunt.co/fr/homes/france/lot-et-garonne
 https://realhunt.co/fr/homes/france/under-100000
 https://realhunt.co/fr/homes/france/under-150000
+https://realhunt.co/fr/homes/france/vienne
 https://realhunt.co/fr/homes/france/village-houses
 https://realhunt.co/fr/homes/greece
 https://realhunt.co/fr/homes/greece/1-bedroom
@@ -2732,11 +2727,9 @@ https://realhunt.co/fr/homes/south-africa/gauteng/under-150000
 https://realhunt.co/fr/homes/south-africa/houses
 https://realhunt.co/fr/homes/south-africa/in-town
 https://realhunt.co/fr/homes/south-africa/under-150000
-https://realhunt.co/fr/homes/spain
 https://realhunt.co/fr/homes/spain/1-bedroom
 https://realhunt.co/fr/homes/spain/2-bedroom
 https://realhunt.co/fr/homes/spain/3-bedroom
-https://realhunt.co/fr/homes/spain/4-bedroom
 https://realhunt.co/fr/homes/spain/alicante
 https://realhunt.co/fr/homes/spain/alicante/under-150000
 https://realhunt.co/fr/homes/spain/alicante/under-200000
@@ -2750,8 +2743,6 @@ https://realhunt.co/fr/homes/spain/by-the-sea
 https://realhunt.co/fr/homes/spain/canary-islands
 https://realhunt.co/fr/homes/spain/granada
 https://realhunt.co/fr/homes/spain/granada/under-150000
-https://realhunt.co/fr/homes/spain/houses
-https://realhunt.co/fr/homes/spain/in-town
 https://realhunt.co/fr/homes/spain/murcia
 https://realhunt.co/fr/homes/spain/murcia/under-150000
 https://realhunt.co/fr/homes/spain/murcia/under-200000
@@ -2769,6 +2760,7 @@ https://realhunt.co/fr/homes/sweden/dalarna
 https://realhunt.co/fr/homes/sweden/dalarna/under-100000
 https://realhunt.co/fr/homes/sweden/kalmar-county
 https://realhunt.co/fr/homes/sweden/norrland
+https://realhunt.co/fr/homes/sweden/norrland/under-100000
 https://realhunt.co/fr/homes/sweden/norrland/under-80000
 https://realhunt.co/fr/homes/sweden/under-100000
 https://realhunt.co/fr/homes/sweden/under-50000
@@ -2784,6 +2776,7 @@ https://realhunt.co/fr/homes/thailand/houses
 https://realhunt.co/fr/homes/thailand/in-town
 https://realhunt.co/fr/homes/thailand/under-80000
 https://realhunt.co/fr/homes/united-kingdom
+https://realhunt.co/fr/homes/united-kingdom/2-bedroom
 https://realhunt.co/fr/homes/united-kingdom/houses
 https://realhunt.co/fr/homes/united-kingdom/under-200000
 https://realhunt.co/homes
@@ -3004,9 +2997,9 @@ https://realhunt.co/homes/italy/page/3
 https://realhunt.co/homes/italy/page/4
 https://realhunt.co/homes/italy/page/5
 https://realhunt.co/homes/italy/piedmont
-https://realhunt.co/homes/italy/piedmont/under-100000
 https://realhunt.co/homes/italy/piedmont/under-150000
 https://realhunt.co/homes/italy/sardinia
+https://realhunt.co/homes/italy/sardinia/under-200000
 https://realhunt.co/homes/italy/sassari
 https://realhunt.co/homes/italy/sicily
 https://realhunt.co/homes/italy/southern-italy
@@ -3192,6 +3185,7 @@ https://realhunt.co/homes/sweden/kalmar-county/vimmerby
 https://realhunt.co/homes/sweden/kronoberg
 https://realhunt.co/homes/sweden/kronoberg/under-80000
 https://realhunt.co/homes/sweden/norrland
+https://realhunt.co/homes/sweden/norrland/under-100000
 https://realhunt.co/homes/sweden/norrland/under-50000
 https://realhunt.co/homes/sweden/norrland/under-80000
 https://realhunt.co/homes/sweden/ostergotland
@@ -3208,6 +3202,7 @@ https://realhunt.co/homes/sweden/page/7
 https://realhunt.co/homes/sweden/page/8
 https://realhunt.co/homes/sweden/page/9
 https://realhunt.co/homes/sweden/skane
+https://realhunt.co/homes/sweden/skane/under-150000
 https://realhunt.co/homes/sweden/under-100000
 https://realhunt.co/homes/sweden/under-50000
 https://realhunt.co/homes/sweden/under-60000
@@ -3254,6 +3249,7 @@ https://realhunt.co/nl/cheap-houses/cheapest-in-portugal
 https://realhunt.co/nl/cheap-houses/cheapest-in-sweden
 https://realhunt.co/nl/cheap-houses/houses-under-100000-in-south-africa
 https://realhunt.co/nl/cheap-houses/in-the-mountains
+https://realhunt.co/nl/cheap-houses/in-the-mountains-in-france
 https://realhunt.co/nl/cheap-houses/in-the-mountains-in-greece
 https://realhunt.co/nl/cheap-houses/in-the-mountains-in-norway
 https://realhunt.co/nl/cheap-houses/in-the-mountains-in-spain
@@ -3264,10 +3260,10 @@ https://realhunt.co/nl/cheap-houses/most-space-for-the-money-in-sweden
 https://realhunt.co/nl/cheap-houses/most-space-for-the-money-in-united-kingdom
 https://realhunt.co/nl/cheap-houses/near-a-lake
 https://realhunt.co/nl/cheap-houses/near-a-lake-in-norway
-https://realhunt.co/nl/cheap-houses/near-a-lake-in-sweden
 https://realhunt.co/nl/cheap-houses/near-aarhus
 https://realhunt.co/nl/cheap-houses/near-alicante
 https://realhunt.co/nl/cheap-houses/near-an-airport
+https://realhunt.co/nl/cheap-houses/near-an-airport-in-brazil
 https://realhunt.co/nl/cheap-houses/near-an-airport-in-denmark
 https://realhunt.co/nl/cheap-houses/near-an-airport-in-finland
 https://realhunt.co/nl/cheap-houses/near-an-airport-in-france
@@ -3284,24 +3280,19 @@ https://realhunt.co/nl/cheap-houses/near-gothenburg
 https://realhunt.co/nl/cheap-houses/near-malaga
 https://realhunt.co/nl/cheap-houses/near-toulouse
 https://realhunt.co/nl/cheap-houses/near-valencia
-https://realhunt.co/nl/cheap-houses/new-this-month
 https://realhunt.co/nl/cheap-houses/new-this-month-in-greece
 https://realhunt.co/nl/cheap-houses/new-this-month-in-italy
 https://realhunt.co/nl/cheap-houses/new-this-month-in-portugal
-https://realhunt.co/nl/cheap-houses/new-this-month-in-spain
 https://realhunt.co/nl/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/nl/cheap-houses/new-this-month-in-united-kingdom
-https://realhunt.co/nl/cheap-houses/new-this-week
 https://realhunt.co/nl/cheap-houses/new-this-week-in-denmark
 https://realhunt.co/nl/cheap-houses/new-this-week-in-france
 https://realhunt.co/nl/cheap-houses/new-this-week-in-greece
 https://realhunt.co/nl/cheap-houses/new-this-week-in-italy
-https://realhunt.co/nl/cheap-houses/new-this-week-in-spain
 https://realhunt.co/nl/cheap-houses/new-this-week-in-sweden
 https://realhunt.co/nl/cheap-houses/on-an-island
 https://realhunt.co/nl/cheap-houses/on-an-island-in-denmark
 https://realhunt.co/nl/cheap-houses/on-an-island-in-greece
-https://realhunt.co/nl/cheap-houses/on-an-island-in-italy
 https://realhunt.co/nl/cheap-houses/over-120-sqm
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-brazil
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-denmark
@@ -3312,7 +3303,6 @@ https://realhunt.co/nl/cheap-houses/over-120-sqm-in-italy
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-norway
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-portugal
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-south-africa
-https://realhunt.co/nl/cheap-houses/over-120-sqm-in-spain
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-sweden
 https://realhunt.co/nl/cheap-houses/over-120-sqm-in-thailand
 https://realhunt.co/nl/cheap-houses/over-80-sqm
@@ -3323,14 +3313,12 @@ https://realhunt.co/nl/cheap-houses/over-80-sqm-in-norway
 https://realhunt.co/nl/cheap-houses/over-80-sqm-in-panama
 https://realhunt.co/nl/cheap-houses/over-80-sqm-in-portugal
 https://realhunt.co/nl/cheap-houses/over-80-sqm-in-slovenia
-https://realhunt.co/nl/cheap-houses/over-80-sqm-in-spain
 https://realhunt.co/nl/cheap-houses/over-80-sqm-in-sweden
 https://realhunt.co/nl/cheap-houses/score-90-plus
 https://realhunt.co/nl/cheap-houses/score-90-plus-in-sweden
 https://realhunt.co/nl/cheap-houses/single-storey
 https://realhunt.co/nl/cheap-houses/single-storey-in-denmark
 https://realhunt.co/nl/cheap-houses/single-storey-in-france
-https://realhunt.co/nl/cheap-houses/single-storey-in-spain
 https://realhunt.co/nl/cheap-houses/stone-houses
 https://realhunt.co/nl/cheap-houses/stone-houses-in-france
 https://realhunt.co/nl/cheap-houses/stone-houses-in-greece
@@ -3340,6 +3328,7 @@ https://realhunt.co/nl/cheap-houses/turnkey-in-denmark
 https://realhunt.co/nl/cheap-houses/turnkey-in-france
 https://realhunt.co/nl/cheap-houses/turnkey-in-italy
 https://realhunt.co/nl/cheap-houses/turnkey-in-spain
+https://realhunt.co/nl/cheap-houses/turnkey-in-sweden
 https://realhunt.co/nl/cheap-houses/turnkey-under-100000-in-denmark
 https://realhunt.co/nl/cheap-houses/under-100000
 https://realhunt.co/nl/cheap-houses/under-100000-dollars-in-france
@@ -3348,6 +3337,7 @@ https://realhunt.co/nl/cheap-houses/under-100000-pounds
 https://realhunt.co/nl/cheap-houses/under-100000-pounds-in-denmark
 https://realhunt.co/nl/cheap-houses/under-100000-pounds-in-france
 https://realhunt.co/nl/cheap-houses/under-100000-pounds-in-italy
+https://realhunt.co/nl/cheap-houses/under-100000-pounds-in-norway
 https://realhunt.co/nl/cheap-houses/under-100000-pounds-in-south-africa
 https://realhunt.co/nl/cheap-houses/under-500-per-sqm
 https://realhunt.co/nl/cheap-houses/under-500-per-sqm-in-brazil
@@ -3364,6 +3354,7 @@ https://realhunt.co/nl/cheap-houses/village-houses
 https://realhunt.co/nl/cheap-houses/with-a-terrace
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-brazil
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-denmark
+https://realhunt.co/nl/cheap-houses/with-a-terrace-in-finland
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-france
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-greece
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-italy
@@ -3371,7 +3362,6 @@ https://realhunt.co/nl/cheap-houses/with-a-terrace-in-norway
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-panama
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-portugal
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-south-africa
-https://realhunt.co/nl/cheap-houses/with-a-terrace-in-spain
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-sweden
 https://realhunt.co/nl/cheap-houses/with-a-terrace-in-united-kingdom
 https://realhunt.co/nl/cheap-houses/with-fireplace
@@ -3382,7 +3372,6 @@ https://realhunt.co/nl/cheap-houses/with-fireplace-in-greece
 https://realhunt.co/nl/cheap-houses/with-fireplace-in-italy
 https://realhunt.co/nl/cheap-houses/with-fireplace-in-norway
 https://realhunt.co/nl/cheap-houses/with-fireplace-in-portugal
-https://realhunt.co/nl/cheap-houses/with-fireplace-in-spain
 https://realhunt.co/nl/cheap-houses/with-fireplace-in-sweden
 https://realhunt.co/nl/cheap-houses/with-garage
 https://realhunt.co/nl/cheap-houses/with-garage-in-brazil
@@ -3408,11 +3397,9 @@ https://realhunt.co/nl/cheap-houses/with-garden-in-norway
 https://realhunt.co/nl/cheap-houses/with-garden-in-panama
 https://realhunt.co/nl/cheap-houses/with-garden-in-portugal
 https://realhunt.co/nl/cheap-houses/with-garden-in-south-africa
-https://realhunt.co/nl/cheap-houses/with-garden-in-spain
 https://realhunt.co/nl/cheap-houses/with-garden-in-sweden
 https://realhunt.co/nl/cheap-houses/with-garden-in-united-kingdom
 https://realhunt.co/nl/cheap-houses/with-garden-under-100000-in-denmark
-https://realhunt.co/nl/cheap-houses/with-garden-under-100000-in-italy
 https://realhunt.co/nl/cheap-houses/with-garden-under-100000-in-south-africa
 https://realhunt.co/nl/cheap-houses/with-garden-under-100000-in-sweden
 https://realhunt.co/nl/cheap-houses/with-land
@@ -3420,7 +3407,6 @@ https://realhunt.co/nl/cheap-houses/with-land-in-denmark
 https://realhunt.co/nl/cheap-houses/with-land-in-finland
 https://realhunt.co/nl/cheap-houses/with-land-in-france
 https://realhunt.co/nl/cheap-houses/with-land-in-norway
-https://realhunt.co/nl/cheap-houses/with-land-in-spain
 https://realhunt.co/nl/cheap-houses/with-land-in-sweden
 https://realhunt.co/nl/cheap-houses/with-olive-trees-or-vines
 https://realhunt.co/nl/cheap-houses/with-period-features
@@ -3451,6 +3437,7 @@ https://realhunt.co/nl/homes/bulgaria/houses
 https://realhunt.co/nl/homes/bulgaria/under-80000
 https://realhunt.co/nl/homes/bulgaria/village-houses
 https://realhunt.co/nl/homes/denmark
+https://realhunt.co/nl/homes/denmark/1-bedroom
 https://realhunt.co/nl/homes/denmark/2-bedroom
 https://realhunt.co/nl/homes/denmark/3-bedroom
 https://realhunt.co/nl/homes/denmark/4-bedroom
@@ -3458,6 +3445,7 @@ https://realhunt.co/nl/homes/denmark/by-the-sea
 https://realhunt.co/nl/homes/denmark/east-jutland
 https://realhunt.co/nl/homes/denmark/east-jutland/under-150000
 https://realhunt.co/nl/homes/denmark/funen
+https://realhunt.co/nl/homes/denmark/funen/under-100000
 https://realhunt.co/nl/homes/denmark/funen/under-150000
 https://realhunt.co/nl/homes/denmark/houses
 https://realhunt.co/nl/homes/denmark/in-town
@@ -3501,6 +3489,7 @@ https://realhunt.co/nl/homes/france/limousin
 https://realhunt.co/nl/homes/france/lot-et-garonne
 https://realhunt.co/nl/homes/france/under-100000
 https://realhunt.co/nl/homes/france/under-150000
+https://realhunt.co/nl/homes/france/vienne
 https://realhunt.co/nl/homes/france/village-houses
 https://realhunt.co/nl/homes/greece
 https://realhunt.co/nl/homes/greece/1-bedroom
@@ -3558,11 +3547,9 @@ https://realhunt.co/nl/homes/south-africa/gauteng/under-150000
 https://realhunt.co/nl/homes/south-africa/houses
 https://realhunt.co/nl/homes/south-africa/in-town
 https://realhunt.co/nl/homes/south-africa/under-150000
-https://realhunt.co/nl/homes/spain
 https://realhunt.co/nl/homes/spain/1-bedroom
 https://realhunt.co/nl/homes/spain/2-bedroom
 https://realhunt.co/nl/homes/spain/3-bedroom
-https://realhunt.co/nl/homes/spain/4-bedroom
 https://realhunt.co/nl/homes/spain/alicante
 https://realhunt.co/nl/homes/spain/alicante/under-150000
 https://realhunt.co/nl/homes/spain/alicante/under-200000
@@ -3576,8 +3563,6 @@ https://realhunt.co/nl/homes/spain/by-the-sea
 https://realhunt.co/nl/homes/spain/canary-islands
 https://realhunt.co/nl/homes/spain/granada
 https://realhunt.co/nl/homes/spain/granada/under-150000
-https://realhunt.co/nl/homes/spain/houses
-https://realhunt.co/nl/homes/spain/in-town
 https://realhunt.co/nl/homes/spain/murcia
 https://realhunt.co/nl/homes/spain/murcia/under-150000
 https://realhunt.co/nl/homes/spain/murcia/under-200000
@@ -3595,6 +3580,7 @@ https://realhunt.co/nl/homes/sweden/dalarna
 https://realhunt.co/nl/homes/sweden/dalarna/under-100000
 https://realhunt.co/nl/homes/sweden/kalmar-county
 https://realhunt.co/nl/homes/sweden/norrland
+https://realhunt.co/nl/homes/sweden/norrland/under-100000
 https://realhunt.co/nl/homes/sweden/norrland/under-80000
 https://realhunt.co/nl/homes/sweden/under-100000
 https://realhunt.co/nl/homes/sweden/under-50000
@@ -3625,6 +3611,7 @@ https://realhunt.co/pl/cheap-houses/cheapest-in-portugal
 https://realhunt.co/pl/cheap-houses/cheapest-in-sweden
 https://realhunt.co/pl/cheap-houses/houses-under-100000-in-south-africa
 https://realhunt.co/pl/cheap-houses/in-the-mountains
+https://realhunt.co/pl/cheap-houses/in-the-mountains-in-france
 https://realhunt.co/pl/cheap-houses/in-the-mountains-in-greece
 https://realhunt.co/pl/cheap-houses/in-the-mountains-in-norway
 https://realhunt.co/pl/cheap-houses/in-the-mountains-in-spain
@@ -3635,10 +3622,10 @@ https://realhunt.co/pl/cheap-houses/most-space-for-the-money-in-sweden
 https://realhunt.co/pl/cheap-houses/most-space-for-the-money-in-united-kingdom
 https://realhunt.co/pl/cheap-houses/near-a-lake
 https://realhunt.co/pl/cheap-houses/near-a-lake-in-norway
-https://realhunt.co/pl/cheap-houses/near-a-lake-in-sweden
 https://realhunt.co/pl/cheap-houses/near-aarhus
 https://realhunt.co/pl/cheap-houses/near-alicante
 https://realhunt.co/pl/cheap-houses/near-an-airport
+https://realhunt.co/pl/cheap-houses/near-an-airport-in-brazil
 https://realhunt.co/pl/cheap-houses/near-an-airport-in-denmark
 https://realhunt.co/pl/cheap-houses/near-an-airport-in-finland
 https://realhunt.co/pl/cheap-houses/near-an-airport-in-france
@@ -3655,24 +3642,19 @@ https://realhunt.co/pl/cheap-houses/near-gothenburg
 https://realhunt.co/pl/cheap-houses/near-malaga
 https://realhunt.co/pl/cheap-houses/near-toulouse
 https://realhunt.co/pl/cheap-houses/near-valencia
-https://realhunt.co/pl/cheap-houses/new-this-month
 https://realhunt.co/pl/cheap-houses/new-this-month-in-greece
 https://realhunt.co/pl/cheap-houses/new-this-month-in-italy
 https://realhunt.co/pl/cheap-houses/new-this-month-in-portugal
-https://realhunt.co/pl/cheap-houses/new-this-month-in-spain
 https://realhunt.co/pl/cheap-houses/new-this-month-in-sweden
 https://realhunt.co/pl/cheap-houses/new-this-month-in-united-kingdom
-https://realhunt.co/pl/cheap-houses/new-this-week
 https://realhunt.co/pl/cheap-houses/new-this-week-in-denmark
 https://realhunt.co/pl/cheap-houses/new-this-week-in-france
 https://realhunt.co/pl/cheap-houses/new-this-week-in-greece
 https://realhunt.co/pl/cheap-houses/new-this-week-in-italy
-https://realhunt.co/pl/cheap-houses/new-this-week-in-spain
 https://realhunt.co/pl/cheap-houses/new-this-week-in-sweden
 https://realhunt.co/pl/cheap-houses/on-an-island
 https://realhunt.co/pl/cheap-houses/on-an-island-in-denmark
 https://realhunt.co/pl/cheap-houses/on-an-island-in-greece
-https://realhunt.co/pl/cheap-houses/on-an-island-in-italy
 https://realhunt.co/pl/cheap-houses/over-120-sqm
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-brazil
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-denmark
@@ -3683,7 +3665,6 @@ https://realhunt.co/pl/cheap-houses/over-120-sqm-in-italy
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-norway
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-portugal
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-south-africa
-https://realhunt.co/pl/cheap-houses/over-120-sqm-in-spain
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-sweden
 https://realhunt.co/pl/cheap-houses/over-120-sqm-in-thailand
 https://realhunt.co/pl/cheap-houses/over-80-sqm
@@ -3694,14 +3675,12 @@ https://realhunt.co/pl/cheap-houses/over-80-sqm-in-norway
 https://realhunt.co/pl/cheap-houses/over-80-sqm-in-panama
 https://realhunt.co/pl/cheap-houses/over-80-sqm-in-portugal
 https://realhunt.co/pl/cheap-houses/over-80-sqm-in-slovenia
-https://realhunt.co/pl/cheap-houses/over-80-sqm-in-spain
 https://realhunt.co/pl/cheap-houses/over-80-sqm-in-sweden
 https://realhunt.co/pl/cheap-houses/score-90-plus
 https://realhunt.co/pl/cheap-houses/score-90-plus-in-sweden
 https://realhunt.co/pl/cheap-houses/single-storey
 https://realhunt.co/pl/cheap-houses/single-storey-in-denmark
 https://realhunt.co/pl/cheap-houses/single-storey-in-france
-https://realhunt.co/pl/cheap-houses/single-storey-in-spain
 https://realhunt.co/pl/cheap-houses/stone-houses
 https://realhunt.co/pl/cheap-houses/stone-houses-in-france
 https://realhunt.co/pl/cheap-houses/stone-houses-in-greece
@@ -3711,6 +3690,7 @@ https://realhunt.co/pl/cheap-houses/turnkey-in-denmark
 https://realhunt.co/pl/cheap-houses/turnkey-in-france
 https://realhunt.co/pl/cheap-houses/turnkey-in-italy
 https://realhunt.co/pl/cheap-houses/turnkey-in-spain
+https://realhunt.co/pl/cheap-houses/turnkey-in-sweden
 https://realhunt.co/pl/cheap-houses/turnkey-under-100000-in-denmark
 https://realhunt.co/pl/cheap-houses/under-100000
 https://realhunt.co/pl/cheap-houses/under-100000-dollars-in-france
@@ -3719,6 +3699,7 @@ https://realhunt.co/pl/cheap-houses/under-100000-pounds
 https://realhunt.co/pl/cheap-houses/under-100000-pounds-in-denmark
 https://realhunt.co/pl/cheap-houses/under-100000-pounds-in-france
 https://realhunt.co/pl/cheap-houses/under-100000-pounds-in-italy
+https://realhunt.co/pl/cheap-houses/under-100000-pounds-in-norway
 https://realhunt.co/pl/cheap-houses/under-100000-pounds-in-south-africa
 https://realhunt.co/pl/cheap-houses/under-500-per-sqm
 https://realhunt.co/pl/cheap-houses/under-500-per-sqm-in-brazil
@@ -3735,6 +3716,7 @@ https://realhunt.co/pl/cheap-houses/village-houses
 https://realhunt.co/pl/cheap-houses/with-a-terrace
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-brazil
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-denmark
+https://realhunt.co/pl/cheap-houses/with-a-terrace-in-finland
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-france
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-greece
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-italy
@@ -3742,7 +3724,6 @@ https://realhunt.co/pl/cheap-houses/with-a-terrace-in-norway
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-panama
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-portugal
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-south-africa
-https://realhunt.co/pl/cheap-houses/with-a-terrace-in-spain
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-sweden
 https://realhunt.co/pl/cheap-houses/with-a-terrace-in-united-kingdom
 https://realhunt.co/pl/cheap-houses/with-fireplace
@@ -3753,7 +3734,6 @@ https://realhunt.co/pl/cheap-houses/with-fireplace-in-greece
 https://realhunt.co/pl/cheap-houses/with-fireplace-in-italy
 https://realhunt.co/pl/cheap-houses/with-fireplace-in-norway
 https://realhunt.co/pl/cheap-houses/with-fireplace-in-portugal
-https://realhunt.co/pl/cheap-houses/with-fireplace-in-spain
 https://realhunt.co/pl/cheap-houses/with-fireplace-in-sweden
 https://realhunt.co/pl/cheap-houses/with-garage
 https://realhunt.co/pl/cheap-houses/with-garage-in-brazil
@@ -3779,11 +3759,9 @@ https://realhunt.co/pl/cheap-houses/with-garden-in-norway
 https://realhunt.co/pl/cheap-houses/with-garden-in-panama
 https://realhunt.co/pl/cheap-houses/with-garden-in-portugal
 https://realhunt.co/pl/cheap-houses/with-garden-in-south-africa
-https://realhunt.co/pl/cheap-houses/with-garden-in-spain
 https://realhunt.co/pl/cheap-houses/with-garden-in-sweden
 https://realhunt.co/pl/cheap-houses/with-garden-in-united-kingdom
 https://realhunt.co/pl/cheap-houses/with-garden-under-100000-in-denmark
-https://realhunt.co/pl/cheap-houses/with-garden-under-100000-in-italy
 https://realhunt.co/pl/cheap-houses/with-garden-under-100000-in-south-africa
 https://realhunt.co/pl/cheap-houses/with-garden-under-100000-in-sweden
 https://realhunt.co/pl/cheap-houses/with-land
@@ -3791,7 +3769,6 @@ https://realhunt.co/pl/cheap-houses/with-land-in-denmark
 https://realhunt.co/pl/cheap-houses/with-land-in-finland
 https://realhunt.co/pl/cheap-houses/with-land-in-france
 https://realhunt.co/pl/cheap-houses/with-land-in-norway
-https://realhunt.co/pl/cheap-houses/with-land-in-spain
 https://realhunt.co/pl/cheap-houses/with-land-in-sweden
 https://realhunt.co/pl/cheap-houses/with-olive-trees-or-vines
 https://realhunt.co/pl/cheap-houses/with-period-features
@@ -3822,6 +3799,7 @@ https://realhunt.co/pl/homes/bulgaria/houses
 https://realhunt.co/pl/homes/bulgaria/under-80000
 https://realhunt.co/pl/homes/bulgaria/village-houses
 https://realhunt.co/pl/homes/denmark
+https://realhunt.co/pl/homes/denmark/1-bedroom
 https://realhunt.co/pl/homes/denmark/2-bedroom
 https://realhunt.co/pl/homes/denmark/3-bedroom
 https://realhunt.co/pl/homes/denmark/4-bedroom
@@ -3829,6 +3807,7 @@ https://realhunt.co/pl/homes/denmark/by-the-sea
 https://realhunt.co/pl/homes/denmark/east-jutland
 https://realhunt.co/pl/homes/denmark/east-jutland/under-150000
 https://realhunt.co/pl/homes/denmark/funen
+https://realhunt.co/pl/homes/denmark/funen/under-100000
 https://realhunt.co/pl/homes/denmark/funen/under-150000
 https://realhunt.co/pl/homes/denmark/houses
 https://realhunt.co/pl/homes/denmark/in-town
@@ -3872,6 +3851,7 @@ https://realhunt.co/pl/homes/france/limousin
 https://realhunt.co/pl/homes/france/lot-et-garonne
 https://realhunt.co/pl/homes/france/under-100000
 https://realhunt.co/pl/homes/france/under-150000
+https://realhunt.co/pl/homes/france/vienne
 https://realhunt.co/pl/homes/france/village-houses
 https://realhunt.co/pl/homes/greece
 https://realhunt.co/pl/homes/greece/1-bedroom
@@ -3929,11 +3909,9 @@ https://realhunt.co/pl/homes/south-africa/gauteng/under-150000
 https://realhunt.co/pl/homes/south-africa/houses
 https://realhunt.co/pl/homes/south-africa/in-town
 https://realhunt.co/pl/homes/south-africa/under-150000
-https://realhunt.co/pl/homes/spain
 https://realhunt.co/pl/homes/spain/1-bedroom
 https://realhunt.co/pl/homes/spain/2-bedroom
 https://realhunt.co/pl/homes/spain/3-bedroom
-https://realhunt.co/pl/homes/spain/4-bedroom
 https://realhunt.co/pl/homes/spain/alicante
 https://realhunt.co/pl/homes/spain/alicante/under-150000
 https://realhunt.co/pl/homes/spain/alicante/under-200000
@@ -3947,8 +3925,6 @@ https://realhunt.co/pl/homes/spain/by-the-sea
 https://realhunt.co/pl/homes/spain/canary-islands
 https://realhunt.co/pl/homes/spain/granada
 https://realhunt.co/pl/homes/spain/granada/under-150000
-https://realhunt.co/pl/homes/spain/houses
-https://realhunt.co/pl/homes/spain/in-town
 https://realhunt.co/pl/homes/spain/murcia
 https://realhunt.co/pl/homes/spain/murcia/under-150000
 https://realhunt.co/pl/homes/spain/murcia/under-200000
@@ -3966,6 +3942,7 @@ https://realhunt.co/pl/homes/sweden/dalarna
 https://realhunt.co/pl/homes/sweden/dalarna/under-100000
 https://realhunt.co/pl/homes/sweden/kalmar-county
 https://realhunt.co/pl/homes/sweden/norrland
+https://realhunt.co/pl/homes/sweden/norrland/under-100000
 https://realhunt.co/pl/homes/sweden/norrland/under-80000
 https://realhunt.co/pl/homes/sweden/under-100000
 https://realhunt.co/pl/homes/sweden/under-50000
@@ -4022,6 +3999,8 @@ https://realhunt.co/ru/cheap-houses/under-75000
 https://realhunt.co/ru/homes/brazil
 https://realhunt.co/ru/homes/brazil/3-bedroom
 https://realhunt.co/ru/homes/brazil/in-town
+https://realhunt.co/ru/homes/brazil/rio-de-janeiro
+https://realhunt.co/ru/homes/brazil/sao-paulo
 https://realhunt.co/ru/homes/brazil/under-150000
 https://realhunt.co/ru/homes/brazil/under-200000
 https://realhunt.co/ru/homes/bulgaria
@@ -4069,6 +4048,7 @@ https://realhunt.co/ru/homes/finland/under-200000
 https://realhunt.co/ru/homes/finland/under-80000
 https://realhunt.co/ru/homes/finland/village-houses
 https://realhunt.co/ru/homes/france
+https://realhunt.co/ru/homes/france/1-bedroom
 https://realhunt.co/ru/homes/france/2-bedroom
 https://realhunt.co/ru/homes/france/3-bedroom
 https://realhunt.co/ru/homes/france/4-bedroom
@@ -4139,11 +4119,9 @@ https://realhunt.co/ru/homes/south-africa/gauteng/under-150000
 https://realhunt.co/ru/homes/south-africa/houses
 https://realhunt.co/ru/homes/south-africa/in-town
 https://realhunt.co/ru/homes/south-africa/under-150000
-https://realhunt.co/ru/homes/spain
 https://realhunt.co/ru/homes/spain/1-bedroom
 https://realhunt.co/ru/homes/spain/2-bedroom
 https://realhunt.co/ru/homes/spain/3-bedroom
-https://realhunt.co/ru/homes/spain/4-bedroom
 https://realhunt.co/ru/homes/spain/alicante
 https://realhunt.co/ru/homes/spain/alicante/under-150000
 https://realhunt.co/ru/homes/spain/alicante/under-200000
@@ -4157,8 +4135,6 @@ https://realhunt.co/ru/homes/spain/by-the-sea
 https://realhunt.co/ru/homes/spain/canary-islands
 https://realhunt.co/ru/homes/spain/granada
 https://realhunt.co/ru/homes/spain/granada/under-150000
-https://realhunt.co/ru/homes/spain/houses
-https://realhunt.co/ru/homes/spain/in-town
 https://realhunt.co/ru/homes/spain/murcia
 https://realhunt.co/ru/homes/spain/murcia/under-150000
 https://realhunt.co/ru/homes/spain/murcia/under-200000
@@ -4174,10 +4150,9 @@ https://realhunt.co/ru/homes/sweden/3-bedroom
 https://realhunt.co/ru/homes/sweden/4-bedroom
 https://realhunt.co/ru/homes/sweden/dalarna
 https://realhunt.co/ru/homes/sweden/dalarna/under-100000
-https://realhunt.co/ru/homes/sweden/gavleborg
-https://realhunt.co/ru/homes/sweden/in-town
 https://realhunt.co/ru/homes/sweden/kalmar-county
 https://realhunt.co/ru/homes/sweden/norrland
+https://realhunt.co/ru/homes/sweden/norrland/under-100000
 https://realhunt.co/ru/homes/sweden/norrland/under-80000
 https://realhunt.co/ru/homes/sweden/under-100000
 https://realhunt.co/ru/homes/sweden/under-50000
@@ -4209,6 +4184,7 @@ https://realhunt.co/sources/green-acres-it
 https://realhunt.co/sources/green-acres-pt
 https://realhunt.co/sources/kyero-com
 https://realhunt.co/sources/pa-green-acres-com
+https://realhunt.co/sources/pisos-com
 https://realhunt.co/sources/si-green-acres-com
 https://realhunt.co/sources/svenskfast-se
 https://realhunt.co/sources/th-green-acres-com

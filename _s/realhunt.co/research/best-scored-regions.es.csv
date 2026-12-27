@@ -9,13 +9,13 @@ Nabeul,Túnez,5,91,93,75786,429,https://realhunt.co/homes/tunisia/nabeul
 Spøttrup,Dinamarca,5,91,96,52949,303,https://realhunt.co/homes/denmark/spottrup
 Roslev,Dinamarca,7,90,94,60322,314,https://realhunt.co/homes/denmark/roslev
 Djerba,Túnez,6,90,93,135438,542,https://realhunt.co/homes/tunisia/djerba
+Norrbotten,Suecia,6,89,93,51646,441,https://realhunt.co/homes/sweden/norrbotten
 North Jutland,Dinamarca,97,88,98,103800,695,https://realhunt.co/homes/denmark/north-jutland
 West Jutland,Dinamarca,76,88,96,106500,768,https://realhunt.co/homes/denmark/west-jutland
 Funen,Dinamarca,24,88,94,93200,737,https://realhunt.co/homes/denmark/funen
 Amsterdam,Países Bajos,18,88,94,325000,4286,https://realhunt.co/homes/netherlands/amsterdam
 Newfoundland,Canadá,13,88,90,123400,642,https://realhunt.co/homes/canada/newfoundland
 Vidin,Bulgaria,9,88,91,45000,253,https://realhunt.co/homes/bulgaria/vidin
-Calabria,Italia,6,88,93,30000,700,https://realhunt.co/homes/italy/calabria
 Nova Scotia,Canadá,6,88,94,90400,771,https://realhunt.co/homes/canada/nova-scotia
 La Chorrera,Panamá,5,88,90,80098,353,https://realhunt.co/homes/panama/la-chorrera
 Crete,Grecia,46,87,93,105000,978,https://realhunt.co/homes/greece/crete
@@ -26,7 +26,7 @@ West and South Zealand,Dinamarca,10,87,91,113200,810,https://realhunt.co/homes/d
 Santa Cruz,Bolivia,9,87,91,59717,279,https://realhunt.co/homes/bolivia/santa-cruz
 Kalmar,Suecia,8,87,90,60326,464,https://realhunt.co/homes/sweden/kalmar
 Laconia,Grecia,8,87,91,97000,808,https://realhunt.co/homes/greece/laconia
-Norrbotten,Suecia,7,87,93,51646,441,https://realhunt.co/homes/sweden/norrbotten
+Calabria,Italia,5,87,93,30000,700,https://realhunt.co/homes/italy/calabria
 Guarda,Portugal,5,87,88,142900,1162,https://realhunt.co/homes/portugal/guarda
 East Jutland,Dinamarca,24,86,94,129300,874,https://realhunt.co/homes/denmark/east-jutland
 Almería,España,22,86,95,129000,926,https://realhunt.co/homes/spain/almeria
@@ -45,9 +45,10 @@ Viseu,Portugal,5,86,92,140000,809,https://realhunt.co/homes/portugal/viseu
 New York,Estados Unidos,85,85,89,130792,793,https://realhunt.co/homes/united-states/new-york
 Pennsylvania,Estados Unidos,78,85,93,107436,699,https://realhunt.co/homes/united-states/pennsylvania
 Michigan,Estados Unidos,35,85,93,163397,903,https://realhunt.co/homes/united-states/michigan
+Värmland,Suecia,20,85,90,65100,571,https://realhunt.co/homes/sweden/varmland
 Kalmar County,Suecia,18,85,88,73780,620,https://realhunt.co/homes/sweden/kalmar-county
 São Paulo,Brasil,14,85,93,120858,432,https://realhunt.co/homes/brazil/sao-paulo
-Västerbotten,Suecia,14,85,92,56420,476,https://realhunt.co/homes/sweden/vasterbotten
+Västerbotten,Suecia,13,85,92,51166,476,https://realhunt.co/homes/sweden/vasterbotten
 Ohio,Estados Unidos,12,85,95,163490,997,https://realhunt.co/homes/united-states/ohio
 Nebraska,Estados Unidos,10,85,87,186753,906,https://realhunt.co/homes/united-states/nebraska
 Maine,Estados Unidos,8,85,87,224122,980,https://realhunt.co/homes/united-states/maine
@@ -64,9 +65,8 @@ Niigata,Japón,24,84,90,74729,349,https://realhunt.co/homes/japan/niigata
 Granada,España,23,84,94,99500,914,https://realhunt.co/homes/spain/granada
 Virginia,Estados Unidos,23,84,93,223300,1001,https://realhunt.co/homes/united-states/virginia
 Indiana,Estados Unidos,21,84,91,126028,796,https://realhunt.co/homes/united-states/indiana
-Värmland,Suecia,21,84,90,65100,571,https://realhunt.co/homes/sweden/varmland
 Florida,Estados Unidos,19,84,88,255400,2057,https://realhunt.co/homes/united-states/florida
-Gävleborg,Suecia,15,84,95,69006,618,https://realhunt.co/homes/sweden/gavleborg
+Gävleborg,Suecia,14,84,95,69006,618,https://realhunt.co/homes/sweden/gavleborg
 Kronoberg,Suecia,13,84,88,77686,610,https://realhunt.co/homes/sweden/kronoberg
 Missouri,Estados Unidos,11,84,89,185912,832,https://realhunt.co/homes/united-states/missouri
 Mississippi,Estados Unidos,10,84,93,211043,915,https://realhunt.co/homes/united-states/mississippi
@@ -74,6 +74,7 @@ Poitou-Charentes,Francia,10,84,86,123050,979,https://realhunt.co/homes/france/po
 Haute-Marne,Francia,7,84,88,59000,750,https://realhunt.co/homes/france/haute-marne
 Iowa,Estados Unidos,7,84,87,168161,893,https://realhunt.co/homes/united-states/iowa
 Nordland,Noruega,6,84,87,168930,2495,https://realhunt.co/homes/norway/nordland
+Piedmont,Italia,6,84,88,140000,1167,https://realhunt.co/homes/italy/piedmont
 Creuse,Francia,5,84,89,99000,1222,https://realhunt.co/homes/france/creuse
 South Carolina,Estados Unidos,5,84,85,232623,930,https://realhunt.co/homes/united-states/south-carolina
 South Savo,Finlandia,5,84,88,65000,458,https://realhunt.co/homes/finland/south-savo
@@ -109,7 +110,6 @@ Cher,Francia,8,82,83,92500,565,https://realhunt.co/homes/france/cher
 Lolland,Dinamarca,8,82,88,146500,999,https://realhunt.co/homes/denmark/lolland
 Magnesia,Grecia,8,82,86,220000,2049,https://realhunt.co/homes/greece/magnesia
 Georgia,Estados Unidos,7,82,87,191517,980,https://realhunt.co/homes/united-states/georgia
-Piedmont,Italia,7,82,88,140000,1167,https://realhunt.co/homes/italy/piedmont
 Agder,Noruega,6,82,85,177376,2763,https://realhunt.co/homes/norway/agder
 Hérault,Francia,6,82,86,175000,2250,https://realhunt.co/homes/france/herault
 Indre-et-Loire,Francia,6,82,86,148400,1150,https://realhunt.co/homes/france/indre-et-loire
@@ -125,28 +125,28 @@ Málaga,España,11,81,92,125000,1491,https://realhunt.co/homes/spain/malaga
 Indre,Francia,10,81,88,116600,954,https://realhunt.co/homes/france/indre
 Gers,Francia,9,81,86,144000,794,https://realhunt.co/homes/france/gers
 Tenerife,España,9,81,84,196000,2873,https://realhunt.co/homes/spain/tenerife
-Lazio,Italia,8,81,89,64000,571,https://realhunt.co/homes/italy/lazio
 Vendée,Francia,8,81,85,145000,1150,https://realhunt.co/homes/france/vendee
 Skåne,Suecia,7,81,88,93823,805,https://realhunt.co/homes/sweden/skane
 Corrèze,Francia,6,81,83,130800,1217,https://realhunt.co/homes/france/correze
 Hautes-Pyrénées,Francia,6,81,88,149500,870,https://realhunt.co/homes/france/hautes-pyrenees
+Valais,Suiza,6,81,85,59300,2372,https://realhunt.co/homes/switzerland/valais
+Lazio,Italia,5,81,85,120000,571,https://realhunt.co/homes/italy/lazio
 Phthiotis,Grecia,5,81,88,150000,1474,https://realhunt.co/homes/greece/phthiotis
 Tarn-et-Garonne,Francia,5,81,84,107000,1264,https://realhunt.co/homes/france/tarn-et-garonne
 Innlandet,Noruega,21,80,88,184884,2888,https://realhunt.co/homes/norway/innlandet
-Sardinia,Italia,10,80,84,158000,1860,https://realhunt.co/homes/italy/sardinia
 Alentejo,Portugal,8,80,83,165000,1292,https://realhunt.co/homes/portugal/alentejo
+Sardinia,Italia,8,80,81,160000,2341,https://realhunt.co/homes/italy/sardinia
 Chania,Grecia,7,80,89,149024,1481,https://realhunt.co/homes/greece/chania
 Western Cape,Sudáfrica,7,80,87,181712,939,https://realhunt.co/homes/south-africa/western-cape
 Côtes-d'Armor,Francia,5,80,83,160000,879,https://realhunt.co/homes/france/cotes-d-armor
 Massa and Carrara,Italia,5,80,82,160000,1136,https://realhunt.co/homes/italy/massa-and-carrara
 Örebro County,Suecia,5,80,88,60326,815,https://realhunt.co/homes/sweden/orebro-county
-Alicante,España,57,79,91,184900,2109,https://realhunt.co/homes/spain/alicante
+Alicante,España,56,79,91,187700,2109,https://realhunt.co/homes/spain/alicante
 Copenhagen,Dinamarca,47,79,84,788766,8876,https://realhunt.co/homes/denmark/copenhagen
 Östergötland,Suecia,12,79,87,129122,1113,https://realhunt.co/homes/sweden/ostergotland
 Chalkidiki,Grecia,8,79,80,190000,2235,https://realhunt.co/homes/greece/chalkidiki
 Charente-Maritime,Francia,5,79,86,138000,1050,https://realhunt.co/homes/france/charente-maritime
 Telemark,Noruega,17,78,84,183008,2992,https://realhunt.co/homes/norway/telemark
-Valais,Suiza,7,78,85,59300,2372,https://realhunt.co/homes/switzerland/valais
 Rio de Janeiro,Brasil,14,77,88,183354,1528,https://realhunt.co/homes/brazil/rio-de-janeiro
 Buskerud,Noruega,8,77,81,214916,2944,https://realhunt.co/homes/norway/buskerud
 Lucca,Italia,6,77,86,155000,1824,https://realhunt.co/homes/italy/lucca

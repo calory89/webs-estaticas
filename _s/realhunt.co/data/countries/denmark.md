@@ -1,6 +1,6 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 523 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 523 homes is €93,100 (€579 per m², from the 521 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 27 December 2026, RealHunt lists 521 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 521 homes is €93,100 (€579 per m², from the 521 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/denmark · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
@@ -9,7 +9,7 @@ Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 523 |
+| Homes on RealHunt | 521 |
 | Median asking price | €93,100 |
 | Median price per m² | €579 (521 homes with a known size) |
 | Median size | 154 m² |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 523 homes, best score first
+## The 521 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -924,14 +924,6 @@ https://realhunt.co/deal/dk-agersted-house-33k-1617
 A villa of 139 m² in the child-friendly village of Hæstrup Mølleby, five minutes by car from Hjørring, on a 778 m² plot with an enclosed, private back garden, rendered and insulated walls, an original red-tile roof and windows and doors from 2005. Photos show a white house and a white kitchen. Asking DKK 249,900 (about €33,499), about €241/m².
 
 https://realhunt.co/deal/dk-haestrup-house-33k-c4f9
-
-### Thatched cottage from 1800 in open countryside
-
-€35,400 · Bønderby, Sønderjylland, Denmark · RealHunt score 91 · added 2026-09-23
-
-A charming cottage under the Danish sky, surrounded by open fields and peaceful countryside. Originally built in 1800, this home combines historic character with modern updates. Inside, you find a kitchen, living spaces, a wood-burning stove, two bathrooms, and several bedrooms.
-
-https://realhunt.co/deal/Dc4LcqwjPZX
 
 ### Charming 143 m² 1877 town house with a large garden in central Glamsbjerg
 
@@ -3148,14 +3140,6 @@ https://realhunt.co/deal/dk-hoerby-villa-66k-hy009
 A classic brick house from 1860 with a tiled roof and fieldstone base in the village of Bregninge on north-east Falster, with 149 m² on two floors on a plot of 2,746 m² with small outbuildings. Nykøbing Falster is about 15 minutes away and the coast at Hesnæs, with forest and beach, is near. Asking 495,000 kr (about €66,332), about €445/m².
 
 https://realhunt.co/deal/dk-bregninge-house-66k-0542
-
-### Family home with a big garden, sunny terrace, garage and hobby space
-
-€82,800 · Føvling, Vejen · RealHunt score 85 · added 2026-09-23
-
-Surrounded by a generous garden, this inviting family home offers bright living spaces, a practical layout and plenty of room to make it your own.
-
-https://realhunt.co/deal/DcafB5FFW8n
 
 ### Renovated half-timbered villa in a Lolland village
 

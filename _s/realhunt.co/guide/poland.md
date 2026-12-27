@@ -47,8 +47,8 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [Poland vs France](https://realhunt.co/countries/france-vs-poland)
 - [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
 - [Poland vs Spain](https://realhunt.co/countries/poland-vs-spain)
-- [Poland vs Italy](https://realhunt.co/countries/italy-vs-poland)
 - [Poland vs Greece](https://realhunt.co/countries/greece-vs-poland)
+- [Poland vs Italy](https://realhunt.co/countries/italy-vs-poland)
 - [Poland vs Norway](https://realhunt.co/countries/norway-vs-poland)
 
 ### Sources

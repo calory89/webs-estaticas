@@ -30,12 +30,12 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 
 - [22.000 € · Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria](https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976) · Sangineto, Cosenza, Calabria · nota 93 · 108 m² · 2 dorm.
 - [95.000 € · Casa de piedra reformada con balcón con vistas al lago de Como](https://realhunt.co/es/deal/it-san-siro-95k-057133) · San Siro, Lago de Como · nota 91 · 60 m² · 2 dorm.
-- [29.000 € · Apartamento vacacional con una gran terraza con vistas al mar y jardín en Calabria](https://realhunt.co/es/deal/it-falconara-torremezzo-sea-terrace-29k-942544) · Torremezzo, Falconara Albanese, Calabria · nota 91 · 55 m² · 1 dorm.
-- [12.000 € · Casa de piedra en un pueblo de colina a 55 min de Roma](https://realhunt.co/es/deal/DcoUnwBDDxF) · Lacio, Italia · nota 89 · 1 dorm.
 - [85.000 € · Casa de 3 dormitorios en buen estado con terraza y terreno en San Venanzo, Umbría](https://realhunt.co/es/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbría · nota 89 · 166 m² · 3 dorm.
 - [30.000 € · Apartamento junto al mar amueblado a pocos pasos de la playa en Acqualadrone, Mesina](https://realhunt.co/es/deal/it-messina-acqualadrone-seafront-30k-356356) · Acqualadrone, Messina, Sicilia · nota 88 · 40 m² · 1 dorm.
+- [32.000 € · Casa con vistas al lago a seis minutos del lago](https://realhunt.co/es/deal/DdUZvbGkTvh) · Umbría, Italia · nota 88 · 1 dorm.
+- [30.000 € · Casa con vistas al mar a cinco minutos de la playa](https://realhunt.co/es/deal/Dcgta8yjCAR) · Calabria, Italia · nota 88 · 1 dorm.
 
-[Las 146 casas en Italia](https://realhunt.co/es/homes/italy)
+[Las 135 casas en Italia](https://realhunt.co/es/homes/italy)
 
 [Gastos, impuestos y fuentes de Italia](https://realhunt.co/es/costs/italy) · [Calculadora de gastos de compra para Italia](https://realhunt.co/es/buying-costs/italy) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

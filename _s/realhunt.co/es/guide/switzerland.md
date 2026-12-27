@@ -31,11 +31,11 @@ Impuesto sobre los ingresos por alquiler: Los no residentes tributan por el rend
 - [32.300 € · Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno](https://realhunt.co/es/deal/ch-lengnau-30k-26130) · Lengnau, Berna · nota 92 · 70 m² · 1 dorm.
 - [52.800 € · Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547) · Salgesch, Valais · nota 85 · 40 m² · 1 dorm.
 - [42.600 € · Casa de camping vallada de 2,5 habitaciones con terraza soleada en Raron](https://realhunt.co/es/deal/ch-raron-40k-76568) · Raron, Valais · nota 84 · 45 m² · 2 dorm.
-- [80.700 € · Chalet de madera para todo el año con jardín y piscina cerca del lago de Zúrich](https://realhunt.co/es/deal/ch-gommiswald-75k-93656) · Gommiswald, San Galo · nota 83 · 50 m² · 2 dorm.
 - [70.100 € · Chalet reformado con jardín en un camping verde de las colinas de Neuchâtel](https://realhunt.co/es/deal/ch-lignieres-65k-24005) · Lignières, Neuchâtel · nota 82 · 30 m² · 1 dorm.
 - [74.900 € · Chalet de madera preparado para el invierno junto a un arroyo en los Alpes del Valais](https://realhunt.co/es/deal/ch-raron-70k-61979) · Raron, Valais · nota 81 · 48 m² · 1 dorm.
+- [59.300 € · Tiny house de madera con dos altillos y estufa de leña, lista para trasladar](https://realhunt.co/es/deal/ch-brig-55k-63831) · Brig, Valais · nota 78 · 25 m² · 1 dorm.
 
-[Las 10 casas en Suiza](https://realhunt.co/es/homes/switzerland)
+[Las 8 casas en Suiza](https://realhunt.co/es/homes/switzerland)
 
 [Gastos, impuestos y fuentes de Suiza](https://realhunt.co/es/costs/switzerland) · [Calculadora de gastos de compra para Suiza](https://realhunt.co/es/buying-costs/switzerland) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -46,8 +46,8 @@ Impuesto sobre los ingresos por alquiler: Los no residentes tributan por el rend
 - [Suiza vs Francia](https://realhunt.co/es/countries/france-vs-switzerland)
 - [Suiza vs Suecia](https://realhunt.co/es/countries/sweden-vs-switzerland)
 - [Suiza vs España](https://realhunt.co/es/countries/spain-vs-switzerland)
-- [Suiza vs Italia](https://realhunt.co/es/countries/italy-vs-switzerland)
 - [Suiza vs Grecia](https://realhunt.co/es/countries/greece-vs-switzerland)
+- [Suiza vs Italia](https://realhunt.co/es/countries/italy-vs-switzerland)
 - [Suiza vs Noruega](https://realhunt.co/es/countries/norway-vs-switzerland)
 
 ### Fuentes

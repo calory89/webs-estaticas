@@ -15,7 +15,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 242 casas revisadas, https://realhunt.co/es/homes/spain
+RealHunt: 243 casas revisadas, https://realhunt.co/es/homes/spain
 
 ## Portugal
 
@@ -38,7 +38,7 @@ RealHunt: 51 casas revisadas, https://realhunt.co/es/homes/portugal
 6. [Gate-away](https://www.gate-away.com/)
 7. [Trovit IT](https://case.trovit.it/)
 
-RealHunt: 146 casas revisadas, https://realhunt.co/es/homes/italy
+RealHunt: 135 casas revisadas, https://realhunt.co/es/homes/italy
 
 ## Francia
 
@@ -101,7 +101,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/belgium
 2. [ImmoScout24 CH](https://www.immoscout24.ch/)
 3. [Comparis](https://en.comparis.ch/)
 
-RealHunt: 10 casas revisadas, https://realhunt.co/es/homes/switzerland
+RealHunt: 8 casas revisadas, https://realhunt.co/es/homes/switzerland
 
 ## Austria
 
@@ -118,14 +118,14 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/austria
 3. [home.dk](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 523 casas revisadas, https://realhunt.co/es/homes/denmark
+RealHunt: 521 casas revisadas, https://realhunt.co/es/homes/denmark
 
 ## Suecia
 
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 260 casas revisadas, https://realhunt.co/es/homes/sweden
+RealHunt: 250 casas revisadas, https://realhunt.co/es/homes/sweden
 
 ## Noruega
 

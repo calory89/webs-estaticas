@@ -9506,8 +9506,10 @@ m/sb/jp-tainai-farmhouse-125k-6h0v-0.webp
 m/sb/jp-tsubame-house-78k-sedp-0.webp
 m/sb/jp-yahiko-house-74k-r0db-0.webp
 m/sb/jp-yahiko-house-81k-52vv-0.webp
+m/sb/live-pisos-3fpw11-0.webp
 m/sb/live-pisos-402uzp-0.webp
 m/sb/live-pisos-huy007-0.webp
+m/sb/live-pisos-phxqvx-0.webp
 m/sb/live-supercasas-um525l-0.webp
 m/sb/lv-gauja-house-80k-35jh-0.webp
 m/sb/lv-jaunsabile-house-30k-62vj-0.webp
@@ -15956,6 +15958,7 @@ sb/jp-yahiko-house-81k-52vv-1.webp
 sb/jp-yahiko-house-81k-52vv-2.webp
 sb/jp-yahiko-house-81k-52vv-3.webp
 sb/jp-yahiko-house-81k-52vv-4.webp
+sb/live-pisos-3fpw11-0.webp
 sb/live-pisos-402uzp-0.webp
 sb/live-pisos-402uzp-1.webp
 sb/live-pisos-402uzp-2.webp
@@ -15976,6 +15979,7 @@ sb/live-pisos-huy007-6.webp
 sb/live-pisos-huy007-7.webp
 sb/live-pisos-huy007-8.webp
 sb/live-pisos-huy007-9.webp
+sb/live-pisos-phxqvx-0.webp
 sb/live-supercasas-um525l-0.webp
 sb/live-supercasas-um525l-1.webp
 sb/live-supercasas-um525l-2.webp

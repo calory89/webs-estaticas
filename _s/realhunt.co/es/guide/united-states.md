@@ -33,8 +33,8 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [82.875 € · Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia Occidental](https://realhunt.co/es/deal/chapmanville-82875) · Chapmanville, Virginia Occidental · nota 95 · 176 m² · 2 dorm.
 - [78.426 € · Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental](https://realhunt.co/es/deal/huntington-78426) · Huntington, Virginia Occidental · nota 95 · 150 m² · 3 dorm.
 - [30.090 € · Casa lista para entrar de 3 dormitorios con patio privado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt) · 11th Ward, Johnstown, Pensilvania · nota 93 · 134 m² · 3 dorm.
-- [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
 - [46.199 € · Casa de 4 dormitorios con chimenea en Oak Forest, Jackson](https://realhunt.co/es/deal/us-jackson-house-46k-13hg) · Oak Forest, Jackson, Mississippi · nota 93 · 167 m² · 4 dorm.
+- [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
 
 [Las 791 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
@@ -46,8 +46,8 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [Estados Unidos vs Francia](https://realhunt.co/es/countries/france-vs-united-states)
 - [Estados Unidos vs Suecia](https://realhunt.co/es/countries/sweden-vs-united-states)
 - [Estados Unidos vs España](https://realhunt.co/es/countries/spain-vs-united-states)
-- [Estados Unidos vs Italia](https://realhunt.co/es/countries/italy-vs-united-states)
 - [Estados Unidos vs Grecia](https://realhunt.co/es/countries/greece-vs-united-states)
+- [Estados Unidos vs Italia](https://realhunt.co/es/countries/italy-vs-united-states)
 - [Estados Unidos vs Noruega](https://realhunt.co/es/countries/norway-vs-united-states)
 - [Estados Unidos vs Canadá](https://realhunt.co/es/countries/canada-vs-united-states)
 

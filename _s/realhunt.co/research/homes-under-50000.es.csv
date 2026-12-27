@@ -1,8 +1,8 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
-pais,Dinamarca,,62,12,9,17158,,https://realhunt.co/homes/denmark/under-50000
+pais,Dinamarca,,61,12,9,17158,,https://realhunt.co/homes/denmark/under-50000
 pais,Suecia,,38,15,7,17283,,https://realhunt.co/homes/sweden/under-50000
-pais,Italia,,33,23,13,12000,,https://realhunt.co/homes/italy/under-50000
 pais,Tailandia,,27,47,6,15065,,https://realhunt.co/homes/thailand/under-50000
+pais,Italia,,24,18,9,16000,,https://realhunt.co/homes/italy/under-50000
 pais,Sudáfrica,,19,29,2,21997,,https://realhunt.co/homes/south-africa/under-50000
 pais,Francia,,17,4,1,28000,,https://realhunt.co/homes/france/under-50000
 pais,Estados Unidos,,17,2,0,30090,,https://realhunt.co/homes/united-states/under-50000
@@ -22,15 +22,14 @@ region,Suecia,Dalarna,7,,,,31020,https://realhunt.co/homes/sweden/dalarna
 region,Suecia,Värmland,7,,,,39883,https://realhunt.co/homes/sweden/varmland
 region,Grecia,Crete,7,,,,45000,https://realhunt.co/homes/greece/crete
 region,Finlandia,Lapland,7,,,,46000,https://realhunt.co/homes/finland/lapland
-region,Italia,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Suecia,Västerbotten,6,,,,34286,https://realhunt.co/homes/sweden/vasterbotten
 region,Bulgaria,Vidin,6,,,,42000,https://realhunt.co/homes/bulgaria/vidin
 region,Tailandia,Nonthaburi,6,,,,43216,https://realhunt.co/homes/thailand/nonthaburi
 region,Dinamarca,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
+region,Italia,Calabria,5,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Sudáfrica,North West,5,,,,33947,https://realhunt.co/homes/south-africa/north-west
 region,Sudáfrica,Gauteng,5,,,,47732,https://realhunt.co/homes/south-africa/gauteng
 region,Alemania,Chemnitz,5,,,,50000,https://realhunt.co/homes/germany/chemnitz
-region,Italia,Lazio,4,,,,16000,https://realhunt.co/homes/italy/lazio
 region,Dinamarca,Hjørring,4,,,,33499,https://realhunt.co/homes/denmark/hjorring
 region,Suecia,Gävleborg,4,,,,41230,https://realhunt.co/homes/sweden/gavleborg
 region,Brasil,São Paulo,4,,,,48601,https://realhunt.co/homes/brazil/sao-paulo

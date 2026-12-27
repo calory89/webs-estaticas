@@ -33,8 +33,8 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [€82,875 · Move-in ready 2-bed house in Chapmanville, West Virginia](https://realhunt.co/deal/chapmanville-82875) · Chapmanville, West Virginia · score 95 · 176 m² · 2 bed
 - [€78,426 · Updated 3-bed house in Huntington, West Virginia](https://realhunt.co/deal/huntington-78426) · Huntington, West Virginia · score 95 · 150 m² · 3 bed
 - [€30,090 · Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt) · 11th Ward, Johnstown, Pennsylvania · score 93 · 134 m² · 3 bed
-- [€55,549 · 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown](https://realhunt.co/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pennsylvania · score 93 · 242 m² · 5 bed
 - [€46,199 · 4-bedroom house with a fireplace in Oak Forest, Jackson](https://realhunt.co/deal/us-jackson-house-46k-13hg) · Oak Forest, Jackson, Mississippi · score 93 · 167 m² · 4 bed
+- [€55,549 · 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown](https://realhunt.co/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pennsylvania · score 93 · 242 m² · 5 bed
 
 [All 791 homes in the United States](https://realhunt.co/homes/united-states)
 
@@ -46,8 +46,8 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [United States vs France](https://realhunt.co/countries/france-vs-united-states)
 - [United States vs Sweden](https://realhunt.co/countries/sweden-vs-united-states)
 - [United States vs Spain](https://realhunt.co/countries/spain-vs-united-states)
-- [United States vs Italy](https://realhunt.co/countries/italy-vs-united-states)
 - [United States vs Greece](https://realhunt.co/countries/greece-vs-united-states)
+- [United States vs Italy](https://realhunt.co/countries/italy-vs-united-states)
 - [United States vs Norway](https://realhunt.co/countries/norway-vs-united-states)
 - [United States vs Canada](https://realhunt.co/countries/canada-vs-united-states)
 

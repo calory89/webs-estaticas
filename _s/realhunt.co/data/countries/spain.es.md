@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 242 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 242 casas es de 150.000 € (1.293 € por m², calculado con las 236 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 243 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 243 casas es de 150.000 € (1.296 € por m², calculado con las 238 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 242 |
+| Casas en RealHunt | 243 |
 | Precio de salida mediano | 150.000 € |
-| Precio mediano por m² | 1.293 € (236 casas de superficie conocida) |
+| Precio mediano por m² | 1.296 € (238 casas de superficie conocida) |
 | Superficie mediana | 104 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 242 casas, de mejor a peor nota
+## Las 243 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -215,14 +215,6 @@ https://realhunt.co/es/deal/es-el-valle-93k-84294
 85.000 € por 93 m² y 1 dormitorio en Gualchos (Granada), unos 914 €/m². A unos 4 km de la costa (en línea recta). Con terraza y vistas a la montaña. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-gualchos-85k-92930
-
-### Refugio de un dormitorio con vistas de 360 grados desde la azotea hacia la costa
-
-99.000 € · Alicante, Spain · 1 dormitorios · nota RealHunt 89 · añadida el 2026-09-23
-
-Luminosa y sin complicaciones, esta casa de un dormitorio en Alicante combina un espacio diáfano con un solárium privado en la azotea con amplias vistas de 360 grados sobre el campo y hacia la costa.
-
-https://realhunt.co/es/deal/DcazSjCjUUx
 
 ### Casa de pueblo amueblada de más de 200 años con siete dormitorios y patio de 180 m² en Rodriguillo
 
@@ -608,14 +600,6 @@ Una casa de pueblo grande de 353 m² en Macisvenda, en el municipio de Abanilla 
 
 https://realhunt.co/es/deal/es-macisvenda-house-131k-vv86
 
-### Casa adosada con terraza cubierta y vistas al campo en El Colmenar, Málaga, Andalucía
-
-135.000 € · El Colmenar, Málaga, Andalusia · 158 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
-
-Casa adosada de dos plantas en el pueblo blanco de El Colmenar, con 158 m2 de superficie habitable. Tiene dos dormitorios, dos baños, cocina abierta y salón abierto con ventanas francesas de terraza. En el exterior hay una terraza cubierta, un balcón, un patio interior y vistas al campo. La propiedad cuenta con 807 sq ft de terreno. Las ventanas de PVC de doble acristalamiento y el suelo de baldosas de cerámica se extienden por toda la vivienda. Precio 135.000 €, unos 854 €/m².
-
-https://realhunt.co/es/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
-
 ### Casa de pueblo tradicional de siete dormitorios con baldosas hidráulicas y garaje en el centro de Pinoso
 
 135.000 € · Pinoso, Alicante · 322 m² · 7 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -623,6 +607,14 @@ https://realhunt.co/es/deal/es-el-colmenar-townhouse-terrace-countryside-views-1
 Una gran casa de pueblo tradicional de 322 m² en el centro de Pinoso (Alicante), a un corto paseo del ayuntamiento, tiendas y cafés. Planta baja: un vestíbulo de entrada, dos dormitorios, un salón con chimenea, una cocina, un cuarto de baño, un trastero y la escalera original; en el piso superior varios dormitorios más y una sala muy grande con cuatro balcones a la calle. Suelos originales con baldosas hidráulicas, puertas de madera antigua, una escalera de hierro forjado y techos altos; una terraza y un garaje. Necesita reforma. Precio solicitado 135.000 €, aproximadamente 419 €/m².
 
 https://realhunt.co/es/deal/es-pinoso-townhouse-135k-vp24
+
+### Casa adosada con terraza cubierta y vistas al campo en El Colmenar, Málaga, Andalucía
+
+135.000 € · El Colmenar, Málaga, Andalusia · 158 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-11-28
+
+Casa adosada de dos plantas en el pueblo blanco de El Colmenar, con 158 m2 de superficie habitable. Tiene dos dormitorios, dos baños, cocina abierta y salón abierto con ventanas francesas de terraza. En el exterior hay una terraza cubierta, un balcón, un patio interior y vistas al campo. La propiedad cuenta con 807 sq ft de terreno. Las ventanas de PVC de doble acristalamiento y el suelo de baldosas de cerámica se extienden por toda la vivienda. Precio 135.000 €, unos 854 €/m².
+
+https://realhunt.co/es/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
 
 ### Amplia casa de pueblo de 6 dormitorios con garaje y chimenea en Zurgena, Almería
 
@@ -1192,6 +1184,14 @@ Bungalow en esquina recién reformado en primera línea de la playa de L'Almadra
 
 https://realhunt.co/es/deal/es-denia-249k-235125
 
+### Casa de cuatro dormitorios con jardín y patio cubierto en Chiclana de la Frontera
+
+325.000 € · Pinar de los Franceses-El Marquesado, Chiclana de la Frontera · 210 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Vivienda espaciosa de 210 m² en parcela grande de 750 m² con jardín maduro y zonas de descanso. Cuenta con patio cubierto con hamaca, vigas de madera y detalles arquitectónicos tradicionales españoles. Interior bien mantenido con chimenea, múltiples espacios de convivencia y distribución funcional apta como residencia permanente o segunda vivienda.
+
+https://realhunt.co/es/deal/live-pisos-phxqvx
+
 ### Piso de 2 dormitorios con patio en Manresa
 
 61.990 € · Manresa, Barcelona, Spain · 55 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-10-01
@@ -1607,6 +1607,14 @@ https://realhunt.co/es/deal/es-fortuna-villa-259k-256626
 Esta villa de tres dormitorios se distribuye en tres niveles e incluye un amplio semisótano con posibilidad de habilitar una zona de vivienda independiente. Tiene varias terrazas, bañera de hidromasaje, entrada privada para vehículos y espacio exterior con sitio para una piscina. Piden 284.950 € (unos 1.540 €/m²).
 
 https://realhunt.co/es/deal/es-villamartin-villa-285k-674252
+
+### Chalet de cuatro dormitorios con piscina en 2.400 m² en Chiclana de la Frontera
+
+290.000 € · Pago del Humo-Polígono de Pelagatos, Chiclana de la Frontera · 175 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Distribución en planta única con cuatro dormitorios amplios y parcela de 2.400 m². Incluye piscina privada, chimenea y zonas comunes con azulejos decorativos. Ubicado en un entorno rural ideal para quienes buscan vida en la naturaleza.
+
+https://realhunt.co/es/deal/live-pisos-3fpw11
 
 ### Vivienda renovada con piscina y paneles solares en La Pobla del Duc
 

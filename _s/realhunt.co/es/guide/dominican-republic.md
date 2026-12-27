@@ -47,8 +47,8 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado en el extranjero a 
 - [República Dominicana vs Francia](https://realhunt.co/es/countries/dominican-republic-vs-france)
 - [República Dominicana vs Suecia](https://realhunt.co/es/countries/dominican-republic-vs-sweden)
 - [República Dominicana vs España](https://realhunt.co/es/countries/dominican-republic-vs-spain)
-- [República Dominicana vs Italia](https://realhunt.co/es/countries/dominican-republic-vs-italy)
 - [República Dominicana vs Grecia](https://realhunt.co/es/countries/dominican-republic-vs-greece)
+- [República Dominicana vs Italia](https://realhunt.co/es/countries/dominican-republic-vs-italy)
 - [República Dominicana vs Noruega](https://realhunt.co/es/countries/dominican-republic-vs-norway)
 
 ### Fuentes

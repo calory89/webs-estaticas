@@ -4834,14 +4834,6 @@ Una casa completamente renovada lista para usar de 1972 en una acre en 2213 Cres
 
 https://realhunt.co/es/deal/us-pine-bluff-house-125k-kijd
 
-### Casa de estuco con porche de columnas de piedra, pórtico de entrenador y sala de estar acristalada de ancho completo en Elmira
-
-126.121 € · Elmira, New York · 148 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
-
-Una casa clásica de dos pisos de 1920 en 129 Verona Street en Elmira, New York, llena de detalles vintage. Una fachada de estuco impecable, un porche con columnas de piedra con un columpio, un raro pórtico de entrenador cubierto, una enorme sala de estar acristalada luminosa en todo el frente superior, dos dormitorios, dos baños, un camino de entrada pavimentado profundo, árboles maduros y un patio trasero parcialmente cercado. Impuesto sobre la propiedad aproximadamente US$2,980 al año. Pidiendo US$135,000 (aproximadamente €126,121), aproximadamente €852/m².
-
-https://realhunt.co/es/deal/us-elmira-house-126k-1flo
-
 ### Casa de cuatro dormitorios recientemente actualizada con cocina nueva, baños nuevos y suelos nuevos en Mobile
 
 126.121 € · Mobile, Alabama · 133 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-22
@@ -4849,6 +4841,14 @@ https://realhunt.co/es/deal/us-elmira-house-126k-1flo
 Una casa recientemente actualizada y lista para entrar a vivir de 1983 en 1257 Pecan Street en Mobile, Alabama, con 1.431 pies cuadrados. Cuatro dormitorios espaciosos, dos baños completos, una habitación extra junto a la cocina para un cuarto de estudio o comedor formal, una cocina con armarios personalizados completamente nuevos y electrodomésticos nuevos incluyendo frigorífico y estufa de gas, baños completamente actualizados con tocadores y accesorios nuevos, suelos de vinilo de aspecto madera completamente nuevos y un porche delantero. Impuesto sobre la propiedad de aproximadamente US$ 403 al año. Precio solicitado US$ 135.000 (aproximadamente 126.121 €), aproximadamente 948 €/m².
 
 https://realhunt.co/es/deal/us-mobile-house-126k-yogg
+
+### Casa de estuco con porche de columnas de piedra, pórtico de entrenador y sala de estar acristalada de ancho completo en Elmira
+
+126.121 € · Elmira, New York · 148 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa clásica de dos pisos de 1920 en 129 Verona Street en Elmira, New York, llena de detalles vintage. Una fachada de estuco impecable, un porche con columnas de piedra con un columpio, un raro pórtico de entrenador cubierto, una enorme sala de estar acristalada luminosa en todo el frente superior, dos dormitorios, dos baños, un camino de entrada pavimentado profundo, árboles maduros y un patio trasero parcialmente cercado. Impuesto sobre la propiedad aproximadamente US$2,980 al año. Pidiendo US$135,000 (aproximadamente €126,121), aproximadamente €852/m².
+
+https://realhunt.co/es/deal/us-elmira-house-126k-1flo
 
 ### Casa amarilla encantadora con porche cubierto en un solar de esquina a pasos del centro de Duncan
 
@@ -5674,14 +5674,6 @@ Una casa de 1958 en 1016 Cass Street al final de una calle sin salida en Sulphur
 
 https://realhunt.co/es/deal/us-sulphur-house-121k-htfc
 
-### Casa de ladrillo tipo rancho luminosa con cochera y cocina comedor en Albany, Georgia
-
-121.357 € · Albany, Georgia · 131 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
-
-Una casa de ladrillo tipo rancho de 1965 en 2208 Tompkins Avenue en Albany, Georgia, con 1.411 sq ft llena de luz natural. Tres dormitorios, un baño completo y un baño medio, una cocina con área de comedor integrado, una cochera y un lote de 0,25 acre. Impuesto sobre la propiedad aproximadamente US$1.604 al año. Precio de venta US$129.900 (aproximadamente €121.357), aproximadamente €926/m².
-
-https://realhunt.co/es/deal/us-albany-house-121k-73in
-
 ### Casa completamente remodelada de cuatro dormitorios con una suite en la planta principal y un garaje en Arkansas City
 
 121.357 € · Arkansas City, Kansas · 130 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-22
@@ -5689,6 +5681,14 @@ https://realhunt.co/es/deal/us-albany-house-121k-73in
 Una casa totalmente remodelada lista para mudarse en 617 N 4th Street en Arkansas City, Kansas. Tres dormitorios y un baño completo arriba, un dormitorio principal con su propio baño en la planta principal, una cocina grande con espacio para una mesa de desayuno, lavandería al lado de la cocina, habitaciones luminosas, pisos de laminado nuevo y moqueta, un patio y un garaje separado. Impuesto sobre la propiedad de aproximadamente US$626 por año. Pidiendo US$129.900 (aproximadamente €121.357), aproximadamente €934/m².
 
 https://realhunt.co/es/deal/us-arkansas-city-house-121k-f8sj
+
+### Casa de ladrillo tipo rancho luminosa con cochera y cocina comedor en Albany, Georgia
+
+121.357 € · Albany, Georgia · 131 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
+
+Una casa de ladrillo tipo rancho de 1965 en 2208 Tompkins Avenue en Albany, Georgia, con 1.411 sq ft llena de luz natural. Tres dormitorios, un baño completo y un baño medio, una cocina con área de comedor integrado, una cochera y un lote de 0,25 acre. Impuesto sobre la propiedad aproximadamente US$1.604 al año. Precio de venta US$129.900 (aproximadamente €121.357), aproximadamente €926/m².
+
+https://realhunt.co/es/deal/us-albany-house-121k-73in
 
 ### Casa de cuatro dormitorios con suelos de madera, aparcamiento cubierto y sala adicional en una calle tranquila en Alice
 

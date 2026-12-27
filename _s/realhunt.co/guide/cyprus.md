@@ -44,8 +44,8 @@ Tax on rental income: Non-residents pay income tax on Cyprus rental income at 20
 - [Cyprus vs France](https://realhunt.co/countries/cyprus-vs-france)
 - [Cyprus vs Sweden](https://realhunt.co/countries/cyprus-vs-sweden)
 - [Cyprus vs Spain](https://realhunt.co/countries/cyprus-vs-spain)
-- [Cyprus vs Italy](https://realhunt.co/countries/cyprus-vs-italy)
 - [Cyprus vs Greece](https://realhunt.co/countries/cyprus-vs-greece)
+- [Cyprus vs Italy](https://realhunt.co/countries/cyprus-vs-italy)
 - [Cyprus vs Norway](https://realhunt.co/countries/cyprus-vs-norway)
 
 ### Sources

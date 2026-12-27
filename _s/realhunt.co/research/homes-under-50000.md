@@ -1,6 +1,6 @@
 # Where the homes under €50,000 are: countries and regions (2026)
 
-322 of the 3,376 homes on RealHunt cost €50,000 or less, and 65 cost €30,000 or less. Most are in Denmark (62), Sweden (38), Italy (33). The region with the most is Pennsylvania, United States, with 8.
+312 of the 3,352 homes on RealHunt cost €50,000 or less, and 61 cost €30,000 or less. Most are in Denmark (61), Sweden (38), Thailand (27). The region with the most is Pennsylvania, United States, with 8.
 
 Homes checked by a person and ready to live in, at their asking price on 27 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
@@ -10,10 +10,10 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 
 | Country | Homes at or under €50,000 | Share of the country's homes | At or under €30,000 | Cheapest | Median size |
 | --- | --- | --- | --- | --- | --- |
-| Denmark | 62 | 12% | 9 | €17,158 | 155 m² |
+| Denmark | 61 | 12% | 9 | €17,158 | 155 m² |
 | Sweden | 38 | 15% | 7 | €17,283 | 100 m² |
-| Italy | 33 | 23% | 13 | €12,000 | 55 m² |
 | Thailand | 27 | 47% | 6 | €15,065 | 115 m² |
+| Italy | 24 | 18% | 9 | €16,000 | 51 m² |
 | South Africa | 19 | 29% | 2 | €21,997 | 179 m² |
 | France | 17 | 4% | 1 | €28,000 | 106 m² |
 | United States | 17 | 2% | 0 | €30,090 | 151 m² |
@@ -36,15 +36,14 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 | Värmland | Sweden | 7 | €39,883 | €425 |
 | Crete | Greece | 7 | €45,000 | €553 |
 | Lapland | Finland | 7 | €46,000 | €400 |
-| Calabria | Italy | 6 | €30,000 | €700 |
 | Västerbotten | Sweden | 6 | €34,286 | €321 |
 | Vidin | Bulgaria | 6 | €42,000 | €190 |
 | Nonthaburi | Thailand | 6 | €43,216 | €384 |
 | Fjerritslev | Denmark | 5 | €26,676 | €157 |
+| Calabria | Italy | 5 | €30,000 | €700 |
 | North West | South Africa | 5 | €33,947 | €190 |
 | Gauteng | South Africa | 5 | €47,732 | €267 |
 | Chemnitz | Germany | 5 | €50,000 | €976 |
-| Lazio | Italy | 4 | €16,000 | €400 |
 | Hjørring | Denmark | 4 | €33,499 | €256 |
 | Gävleborg | Sweden | 4 | €41,230 | €507 |
 | São Paulo | Brazil | 4 | €48,601 | €244 |
@@ -63,7 +62,7 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,376 chosen listings (42% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,352 chosen listings (42% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

@@ -21,7 +21,7 @@ Date | Home | Before | After
 19 November 2026 | [Adirondack farmhouse on 10.8 acres of autumn forest](https://realhunt.co/deal/us-adirondacks-farmhouse-10-acres-179k) | €159,100 | €163,100
 19 November 2026 | Move-in ready 2-bed house in Marion, Indiana | €87,150 | €118,300
 19 November 2026 | Renovated 0-bed condo in Little River, South Carolina | €92,471 | €88,800
-19 November 2026 | [Three-bedroom hilltop home with two fireplaces and a panoramic mountain terrace](https://realhunt.co/deal/DdLhHoAESiS) | €90,000 | €85,000
+19 November 2026 | Three-bedroom hilltop home with two fireplaces and a panoramic mountain terrace | €90,000 | €85,000
 14 November 2026 | ['La Casa Felice': a 2-bed home in an Umbrian hill village for €48k](https://realhunt.co/deal/it-san-venanzo-48k-knitz9) | €48,000 | €43,500
 30 October 2026 | [Hilltop village house with a sunny terrace in Bourmont](https://realhunt.co/deal/fr-bourmont-60k-q27mnf) | €60,000 | €55,000
 

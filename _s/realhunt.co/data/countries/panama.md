@@ -243,14 +243,6 @@ A single-family house of 163.5 m² built on a flat, fully walled 337 m² plot in
 
 https://realhunt.co/deal/pa-las-cumbres-house-125k-2ira
 
-### 2-bedroom house with terrace on 1,361 m² of green land in Altos de Cerro Azul
-
-€80,098 · Altos de Cerro Azul, Panamá · 2 bedrooms · RealHunt score 81 · added 2026-12-14
-
-A house in the cool hills of Altos de Cerro Azul, on 1,361 m² of green land. 2 bedrooms with closets, 2 bathrooms, a living and dining area, kitchen, a terrace and outdoor areas surrounded by nature. Asking price B/. 90,000. Asking €80,098.
-
-https://realhunt.co/deal/pa-altos-de-cerro-azul-house-80k-2rh7
-
 ### Three-bedroom house with a two-car garage and a rear terrace in Las Quintas de Pilón, Colón
 
 €80,098 · Puerto Pilón, Colón · 122 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
@@ -258,6 +250,14 @@ https://realhunt.co/deal/pa-altos-de-cerro-azul-house-80k-2rh7
 A house of 122 m² on a 300 m² lot (10 by 30 m) in Las Quintas de Pilón, Puerto Pilón (Colón, Panama), in good condition and free of liens. A living and dining room, a kitchen, three bedrooms, two bathrooms, a two-car garage, a laundry, a rear terrace and a front porch, close to San Isidro and Costa de Oro with public transport nearby. Asking US$90,000 (about €84,081), about €689/m².
 
 https://realhunt.co/deal/pa-puerto-pilon-house-84k-aexh
+
+### 2-bedroom house with terrace on 1,361 m² of green land in Altos de Cerro Azul
+
+€80,098 · Altos de Cerro Azul, Panamá · 2 bedrooms · RealHunt score 81 · added 2026-12-14
+
+A house in the cool hills of Altos de Cerro Azul, on 1,361 m² of green land. 2 bedrooms with closets, 2 bathrooms, a living and dining area, kitchen, a terrace and outdoor areas surrounded by nature. Asking price B/. 90,000. Asking €80,098.
+
+https://realhunt.co/deal/pa-altos-de-cerro-azul-house-80k-2rh7
 
 ### Furnished two-bedroom beach house with air conditioning on the beach of Las Guías, Coclé
 

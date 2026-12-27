@@ -20,13 +20,13 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Spøttrup | Dinamarca | 5 | 91 | 96 | 52.949 € | 303 € |
 | Roslev | Dinamarca | 7 | 90 | 94 | 60.322 € | 314 € |
 | Djerba | Túnez | 6 | 90 | 93 | 135.438 € | 542 € |
+| Norrbotten | Suecia | 6 | 89 | 93 | 51.646 € | 441 € |
 | North Jutland | Dinamarca | 97 | 88 | 98 | 103.800 € | 695 € |
 | West Jutland | Dinamarca | 76 | 88 | 96 | 106.500 € | 768 € |
 | Funen | Dinamarca | 24 | 88 | 94 | 93.200 € | 737 € |
 | Amsterdam | Países Bajos | 18 | 88 | 94 | 325.000 € | 4.286 € |
 | Newfoundland | Canadá | 13 | 88 | 90 | 123.400 € | 642 € |
 | Vidin | Bulgaria | 9 | 88 | 91 | 45.000 € | 253 € |
-| Calabria | Italia | 6 | 88 | 93 | 30.000 € | 700 € |
 | Nova Scotia | Canadá | 6 | 88 | 94 | 90.400 € | 771 € |
 | La Chorrera | Panamá | 5 | 88 | 90 | 80.098 € | 353 € |
 | Crete | Grecia | 46 | 87 | 93 | 105.000 € | 978 € |
@@ -37,7 +37,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Santa Cruz | Bolivia | 9 | 87 | 91 | 59.717 € | 279 € |
 | Kalmar | Suecia | 8 | 87 | 90 | 60.326 € | 464 € |
 | Laconia | Grecia | 8 | 87 | 91 | 97.000 € | 808 € |
-| Norrbotten | Suecia | 7 | 87 | 93 | 51.646 € | 441 € |
+| Calabria | Italia | 5 | 87 | 93 | 30.000 € | 700 € |
 | Guarda | Portugal | 5 | 87 | 88 | 142.900 € | 1.162 € |
 | East Jutland | Dinamarca | 24 | 86 | 94 | 129.300 € | 874 € |
 | Almería | España | 22 | 86 | 95 | 129.000 € | 926 € |
@@ -56,9 +56,10 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | New York | Estados Unidos | 85 | 85 | 89 | 130.792 € | 793 € |
 | Pennsylvania | Estados Unidos | 78 | 85 | 93 | 107.436 € | 699 € |
 | Michigan | Estados Unidos | 35 | 85 | 93 | 163.397 € | 903 € |
+| Värmland | Suecia | 20 | 85 | 90 | 65.100 € | 571 € |
 | Kalmar County | Suecia | 18 | 85 | 88 | 73.780 € | 620 € |
 | São Paulo | Brasil | 14 | 85 | 93 | 120.858 € | 432 € |
-| Västerbotten | Suecia | 14 | 85 | 92 | 56.420 € | 476 € |
+| Västerbotten | Suecia | 13 | 85 | 92 | 51.166 € | 476 € |
 | Ohio | Estados Unidos | 12 | 85 | 95 | 163.490 € | 997 € |
 | Nebraska | Estados Unidos | 10 | 85 | 87 | 186.753 € | 906 € |
 | Maine | Estados Unidos | 8 | 85 | 87 | 224.122 € | 980 € |
@@ -75,9 +76,8 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Granada | España | 23 | 84 | 94 | 99.500 € | 914 € |
 | Virginia | Estados Unidos | 23 | 84 | 93 | 223.300 € | 1.001 € |
 | Indiana | Estados Unidos | 21 | 84 | 91 | 126.028 € | 796 € |
-| Värmland | Suecia | 21 | 84 | 90 | 65.100 € | 571 € |
 | Florida | Estados Unidos | 19 | 84 | 88 | 255.400 € | 2.057 € |
-| Gävleborg | Suecia | 15 | 84 | 95 | 69.006 € | 618 € |
+| Gävleborg | Suecia | 14 | 84 | 95 | 69.006 € | 618 € |
 | Kronoberg | Suecia | 13 | 84 | 88 | 77.686 € | 610 € |
 | Missouri | Estados Unidos | 11 | 84 | 89 | 185.912 € | 832 € |
 | Mississippi | Estados Unidos | 10 | 84 | 93 | 211.043 € | 915 € |
@@ -85,6 +85,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Haute-Marne | Francia | 7 | 84 | 88 | 59.000 € | 750 € |
 | Iowa | Estados Unidos | 7 | 84 | 87 | 168.161 € | 893 € |
 | Nordland | Noruega | 6 | 84 | 87 | 168.930 € | 2.495 € |
+| Piedmont | Italia | 6 | 84 | 88 | 140.000 € | 1.167 € |
 | Creuse | Francia | 5 | 84 | 89 | 99.000 € | 1.222 € |
 | South Carolina | Estados Unidos | 5 | 84 | 85 | 232.623 € | 930 € |
 | South Savo | Finlandia | 5 | 84 | 88 | 65.000 € | 458 € |
@@ -120,7 +121,6 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Lolland | Dinamarca | 8 | 82 | 88 | 146.500 € | 999 € |
 | Magnesia | Grecia | 8 | 82 | 86 | 220.000 € | 2.049 € |
 | Georgia | Estados Unidos | 7 | 82 | 87 | 191.517 € | 980 € |
-| Piedmont | Italia | 7 | 82 | 88 | 140.000 € | 1.167 € |
 | Agder | Noruega | 6 | 82 | 85 | 177.376 € | 2.763 € |
 | Hérault | Francia | 6 | 82 | 86 | 175.000 € | 2.250 € |
 | Indre-et-Loire | Francia | 6 | 82 | 86 | 148.400 € | 1.150 € |
@@ -136,28 +136,28 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Indre | Francia | 10 | 81 | 88 | 116.600 € | 954 € |
 | Gers | Francia | 9 | 81 | 86 | 144.000 € | 794 € |
 | Tenerife | España | 9 | 81 | 84 | 196.000 € | 2.873 € |
-| Lazio | Italia | 8 | 81 | 89 | 64.000 € | 571 € |
 | Vendée | Francia | 8 | 81 | 85 | 145.000 € | 1.150 € |
 | Skåne | Suecia | 7 | 81 | 88 | 93.823 € | 805 € |
 | Corrèze | Francia | 6 | 81 | 83 | 130.800 € | 1.217 € |
 | Hautes-Pyrénées | Francia | 6 | 81 | 88 | 149.500 € | 870 € |
+| Valais | Suiza | 6 | 81 | 85 | 59.300 € | 2.372 € |
+| Lazio | Italia | 5 | 81 | 85 | 120.000 € | 571 € |
 | Phthiotis | Grecia | 5 | 81 | 88 | 150.000 € | 1.474 € |
 | Tarn-et-Garonne | Francia | 5 | 81 | 84 | 107.000 € | 1.264 € |
 | Innlandet | Noruega | 21 | 80 | 88 | 184.884 € | 2.888 € |
-| Sardinia | Italia | 10 | 80 | 84 | 158.000 € | 1.860 € |
 | Alentejo | Portugal | 8 | 80 | 83 | 165.000 € | 1.292 € |
+| Sardinia | Italia | 8 | 80 | 81 | 160.000 € | 2.341 € |
 | Chania | Grecia | 7 | 80 | 89 | 149.024 € | 1.481 € |
 | Western Cape | Sudáfrica | 7 | 80 | 87 | 181.712 € | 939 € |
 | Côtes-d'Armor | Francia | 5 | 80 | 83 | 160.000 € | 879 € |
 | Massa and Carrara | Italia | 5 | 80 | 82 | 160.000 € | 1.136 € |
 | Örebro County | Suecia | 5 | 80 | 88 | 60.326 € | 815 € |
-| Alicante | España | 57 | 79 | 91 | 184.900 € | 2.109 € |
+| Alicante | España | 56 | 79 | 91 | 187.700 € | 2.109 € |
 | Copenhagen | Dinamarca | 47 | 79 | 84 | 788.766 € | 8.876 € |
 | Östergötland | Suecia | 12 | 79 | 87 | 129.122 € | 1.113 € |
 | Chalkidiki | Grecia | 8 | 79 | 80 | 190.000 € | 2.235 € |
 | Charente-Maritime | Francia | 5 | 79 | 86 | 138.000 € | 1.050 € |
 | Telemark | Noruega | 17 | 78 | 84 | 183.008 € | 2.992 € |
-| Valais | Suiza | 7 | 78 | 85 | 59.300 € | 2.372 € |
 | Rio de Janeiro | Brasil | 14 | 77 | 88 | 183.354 € | 1.528 € |
 | Buskerud | Noruega | 8 | 77 | 81 | 214.916 € | 2.944 € |
 | Lucca | Italia | 6 | 77 | 86 | 155.000 € | 1.824 € |
@@ -168,7 +168,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.376 anuncios escogidos (el 42% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.352 anuncios escogidos (el 42% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

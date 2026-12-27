@@ -1,6 +1,6 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 242 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 242 homes is €150,000 (€1,293 per m², from the 236 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 27 December 2026, RealHunt lists 243 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 243 homes is €150,000 (€1,296 per m², from the 238 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/spain · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 242 |
+| Homes on RealHunt | 243 |
 | Median asking price | €150,000 |
-| Median price per m² | €1,293 (236 homes with a known size) |
+| Median price per m² | €1,296 (238 homes with a known size) |
 | Median size | 104 m² |
 | Cheapest and most expensive | €39,000 · €348,000 |
 | Median RealHunt score (70 to 98) | 83 |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/spain
 
-## The 242 homes, best score first
+## The 243 homes, best score first
 
 ### Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería
 
@@ -215,14 +215,6 @@ https://realhunt.co/deal/es-el-valle-93k-84294
 €85,000 for 93 m² and 1 bedroom in Gualchos (Granada), about €914/m². About 4 km from the coast (straight line). With terrace and mountain views. Ready to move in: listed as almost new, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-gualchos-85k-92930
-
-### One-bedroom escape with 360-degree rooftop views towards the coast
-
-€99,000 · Alicante, Spain · 1 bedrooms · RealHunt score 89 · added 2026-09-23
-
-Bright and easygoing, this one-bedroom home in Alicante pairs open-plan living with a private rooftop solarium offering sweeping 360-degree views across the countryside and towards the coast.
-
-https://realhunt.co/deal/DcazSjCjUUx
 
 ### Furnished 200-year-old village house with seven bedrooms and a 180 m² patio in Rodriguillo
 
@@ -608,14 +600,6 @@ A large village house of 353 m² in Macisvenda, in the municipality of Abanilla 
 
 https://realhunt.co/deal/es-macisvenda-house-131k-vv86
 
-### Townhouse with covered terrace and countryside views in El Colmenar, Málaga, Andalusia
-
-€135,000 · El Colmenar, Málaga, Andalusia · 158 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-28
-
-Two-storey townhouse in the white village of El Colmenar, with 158 m2 of living area. It has two bedrooms, two bathrooms, an open-plan kitchen and an open-plan living room with French terrace windows. Outdoors there is a covered terrace, a balcony, an internal patio and countryside views. The property sits on 807 sq ft of land. Double-glazed PVC windows and ceramic floor tiles run throughout. Asking €135,000, about €854/m².
-
-https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
-
 ### Traditional seven-bedroom townhouse with hydraulic tiles and a garage in central Pinoso
 
 €135,000 · Pinoso, Alicante · 322 m² · 7 bedrooms · RealHunt score 85 · added 2026-12-20
@@ -623,6 +607,14 @@ https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
 A large traditional townhouse of 322 m² in the centre of Pinoso (Alicante), a short walk from the town hall, shops and cafés. Ground floor: an entrance hall, two bedrooms, a living room with a fireplace, a kitchen, a bathroom, a storeroom and the original staircase; upstairs several more bedrooms and a very large room with four balconies over the street. Original hydraulic tiled floors, old wooden doors, a wrought iron staircase and high ceilings; a terrace and a garage. It needs renovating. Asking €135,000, about €419/m².
 
 https://realhunt.co/deal/es-pinoso-townhouse-135k-vp24
+
+### Townhouse with covered terrace and countryside views in El Colmenar, Málaga, Andalusia
+
+€135,000 · El Colmenar, Málaga, Andalusia · 158 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-28
+
+Two-storey townhouse in the white village of El Colmenar, with 158 m2 of living area. It has two bedrooms, two bathrooms, an open-plan kitchen and an open-plan living room with French terrace windows. Outdoors there is a covered terrace, a balcony, an internal patio and countryside views. The property sits on 807 sq ft of land. Double-glazed PVC windows and ceramic floor tiles run throughout. Asking €135,000, about €854/m².
+
+https://realhunt.co/deal/es-el-colmenar-townhouse-terrace-countryside-views-135k
 
 ### Spacious 6-bedroom house with garage and fireplace in Zurgena, Almería
 
@@ -1192,6 +1184,14 @@ A just-renovated corner bungalow on the front line of L'Almadrava beach in Els P
 
 https://realhunt.co/deal/es-denia-249k-235125
 
+### Four-bedroom house with garden and covered patio in Chiclana de la Frontera
+
+€325,000 · Pinar de los Franceses-El Marquesado, Chiclana de la Frontera · 210 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+Spacious 210 m² home on a large 750 m² plot with mature garden and relaxation areas. Features a covered patio with hammock, wooden beams and traditional Spanish architectural details. Well-maintained interior with fireplace, multiple living spaces and functional layout suitable for year-round residence or holiday home.
+
+https://realhunt.co/deal/live-pisos-phxqvx
+
 ### 2-bedroom flat with patio in Manresa
 
 €61,990 · Manresa, Barcelona, Spain · 55 m² · 2 bedrooms · RealHunt score 81 · added 2026-10-01
@@ -1607,6 +1607,14 @@ https://realhunt.co/deal/es-fortuna-villa-259k-256626
 This three-bedroom villa is arranged over three levels and includes a substantial underbuild with potential for separate living accommodation. The property has multiple terraces, a hot tub, a private driveway and outdoor space with room for a pool. Asking €284,950 (about €1,540/m²).
 
 https://realhunt.co/deal/es-villamartin-villa-285k-674252
+
+### Four-bedroom chalet with swimming pool on 2,400 m² in Chiclana de la Frontera
+
+€290,000 · Pago del Humo-Polígono de Pelagatos, Chiclana de la Frontera · 175 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-27
+
+Single-story layout with four spacious bedrooms and a large 2,400 m² plot. Features a private swimming pool, fireplace, and comfortable common areas with decorative tilework. Located in a rural setting ideal for those seeking a countryside lifestyle.
+
+https://realhunt.co/deal/live-pisos-3fpw11
 
 ### Renovated home with pool and solar panels in La Pobla del Duc
 

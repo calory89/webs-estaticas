@@ -1,14 +1,22 @@
 {
  "noindex_copies": 9,
  "written_by_hand": {
-  "pages": 3492,
-  "words": 6459366,
+  "pages": 3468,
+  "words": 6418672,
   "english": 32,
   "failed": [
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
     "english": 1,
     "words": 1563,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
+    "english": 1,
+    "words": 1667,
     "hits": [
      "map"
     ]
@@ -30,25 +38,9 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
-    "english": 1,
-    "words": 1667,
-    "hits": [
-     "map"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/Db59YYrjN5h",
     "english": 1,
     "words": 1693,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
-    "english": 1,
-    "words": 1658,
     "hits": [
      "map"
     ]
@@ -65,6 +57,23 @@
     "url": "https://realhunt.co/es/deal/DbbD15oDKLz",
     "english": 1,
     "words": 1554,
+    "hits": [
+     "map"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
+    "english": 2,
+    "words": 2229,
+    "hits": [
+     "under",
+     "under"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
+    "english": 1,
+    "words": 1658,
     "hits": [
      "map"
     ]
@@ -167,15 +176,6 @@
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
-    "english": 2,
-    "words": 2229,
-    "hits": [
-     "under",
-     "under"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/us-oil-city-house-92k-rpog",
     "english": 2,
     "words": 2248,
@@ -185,20 +185,20 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
+    "english": 1,
+    "words": 1931,
+    "hits": [
+     "Price"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
     "words": 1998,
     "hits": [
      "up",
      "up"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
-    "english": 1,
-    "words": 1931,
-    "hits": [
-     "Price"
     ]
    },
    {
@@ -237,35 +237,35 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2576,
+ "twins": 2565,
  "groups": {
   "homes": {
-   "pages": 3376,
-   "twins": 3376,
+   "pages": 3352,
+   "twins": 3352,
    "words": 0,
    "english": 0,
-   "by_hand": 3376,
+   "by_hand": 3352,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1906,
-   "twins": 1906,
-   "words": 1949882,
+   "pages": 1895,
+   "twins": 1895,
+   "words": 1940017,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3665,
+   "words": 3688,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.43
+   "spanish_pct": 85.52
   },
   "content": {
    "pages": 717,
    "twins": 710,
-   "words": 597338,
+   "words": 596236,
    "english": 256,
    "by_hand": 46,
    "spanish_pct": 99.96

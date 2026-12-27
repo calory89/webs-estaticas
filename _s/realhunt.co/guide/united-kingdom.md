@@ -47,8 +47,8 @@ Tax on rental income: Non-resident landlords pay UK income tax on rent at 20%, 4
 - [United Kingdom vs France](https://realhunt.co/countries/france-vs-united-kingdom)
 - [United Kingdom vs Sweden](https://realhunt.co/countries/sweden-vs-united-kingdom)
 - [United Kingdom vs Spain](https://realhunt.co/countries/spain-vs-united-kingdom)
-- [United Kingdom vs Italy](https://realhunt.co/countries/italy-vs-united-kingdom)
 - [United Kingdom vs Greece](https://realhunt.co/countries/greece-vs-united-kingdom)
+- [United Kingdom vs Italy](https://realhunt.co/countries/italy-vs-united-kingdom)
 - [United Kingdom vs Norway](https://realhunt.co/countries/norway-vs-united-kingdom)
 
 ### Sources

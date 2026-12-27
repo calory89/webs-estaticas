@@ -1,12 +1,12 @@
 ﻿country,years_of_net_earnings,median_price_eur,annual_net_earnings_eur,earnings_year,homes,small_sample
 Germany,1.5,55000,36535,2025,19,no
-Sweden,1.9,75633,38950,2025,260,no
-Denmark,2,93100,45430,2025,523,no
+Sweden,1.9,75950,38950,2025,250,no
+Denmark,2,93100,45430,2025,521,no
 Bulgaria,3.8,55000,14450,2025,24,no
 France,3.8,123000,32346,2025,398,no
 Poland,3.8,72885,19086,2025,59,no
-Italy,4.3,120000,27788,2025,146,no
-Spain,5.5,150000,27041,2025,242,no
+Italy,4.7,130000,27788,2025,135,no
+Spain,5.5,150000,27041,2025,243,no
 Greece,5.8,125000,21498,2025,138,no
 Portugal,7.2,154000,21449,2025,51,no
 Netherlands,8,325000,40793,2025,18,no

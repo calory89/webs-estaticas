@@ -1,6 +1,6 @@
 # Casas baratas en Italia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 146 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 146 casas es de 120.000 € (1.150 € por m², calculado con las 128 casas de superficie conocida); la más barata cuesta 12.000 € y la más cara, 290.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 135 casas en venta en Italia, revisadas una a una por una persona. En Italia, el precio de salida mediano de esas 135 casas es de 130.000 € (1.160 € por m², calculado con las 123 casas de superficie conocida); la más barata cuesta 16.000 € y la más cara, 290.000 €. Los impuestos y gastos de compra suman alrededor del 4–15% del precio de una casa en Italia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/italy · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/italy.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 146 |
-| Precio de salida mediano | 120.000 € |
-| Precio mediano por m² | 1.150 € (128 casas de superficie conocida) |
-| Superficie mediana | 100 m² |
-| La más barata y la más cara | 12.000 € · 290.000 € |
+| Casas en RealHunt | 135 |
+| Precio de salida mediano | 130.000 € |
+| Precio mediano por m² | 1.160 € (123 casas de superficie conocida) |
+| Superficie mediana | 104 m² |
+| La más barata y la más cara | 16.000 € · 290.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 81 |
 | Impuestos y gastos de compra | 4–15% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para ciudadanos de la UE; los compradores no comunitarios necesitan reciprocidad (EE.UU., Reino Unido, Canadá, Australia califican). |
@@ -43,7 +43,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/italy
 
-## Las 146 casas, de mejor a peor nota
+## Las 135 casas, de mejor a peor nota
 
 ### Casa de pueblo en cuatro niveles con vistas al mar y la montaña en Sangineto, Calabria
 
@@ -53,14 +53,6 @@ Una casa de 108 m² distribuida en cuatro niveles en el pueblo antiguo de Sangin
 
 https://realhunt.co/es/deal/it-sangineto-sea-view-house-22k-129976
 
-### Apartamento vacacional con una gran terraza con vistas al mar y jardín en Calabria
-
-29.000 € · Torremezzo, Falconara Albanese, Calabria · 55 m² · 1 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
-
-Un apartamento de 47 m² en la planta baja de la Residencia Solemar en Torremezzo di Falconara Albanese, en la costa tirrena de Calabria. Salón luminoso con cocina pequeña que se abre directamente a una gran terraza embaldosada con buganvilla y una amplia vista al mar, además de un dormitorio y un baño. Buen estado. Precio de salida €29.000.
-
-https://realhunt.co/es/deal/it-falconara-torremezzo-sea-terrace-29k-942544
-
 ### Casa de piedra reformada con balcón con vistas al lago de Como
 
 95.000 € · San Siro, Lake Como · 60 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-10-12
@@ -69,14 +61,6 @@ Una casa de piedra semiadosada en un pueblo antiguo y tranquilo de San Siro, en 
 
 https://realhunt.co/es/deal/it-san-siro-95k-057133
 
-### Casa de piedra en un pueblo de colina a 55 min de Roma
-
-12.000 € · Lazio, Italy · 1 dormitorios · nota RealHunt 89 · añadida el 2026-09-23
-
-1 dormitorio · 1 baño · 50 min a la playa · 55 min al aeropuerto de Roma.
-
-https://realhunt.co/es/deal/DcoUnwBDDxF
-
 ### Casa de 3 dormitorios en buen estado con terraza y terreno en San Venanzo, Umbría
 
 85.000 € · San Venanzo, Umbria · 166 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-11-28
@@ -84,14 +68,6 @@ https://realhunt.co/es/deal/DcoUnwBDDxF
 Esta casa independiente en San Venanzo está en buen estado. Se distribuye en dos plantas y tiene tres dormitorios, dos baños, un amplio salón, una pequeña cocina y un despacho. Dispone de terraza, balcón, chimenea tradicional, garaje independiente, una pequeña construcción auxiliar y unos 3.500 m² de terreno privado, en parte bosque. La vivienda cuenta con calefacción independiente de GLP, y Orvieto está a 20 km. Precio 85.000 €, unos 512 €/m².
 
 https://realhunt.co/es/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k
-
-### Casa encalada a 25 minutos de la playa
-
-28.000 € · Puglia, Italy · 1 dormitorios · nota RealHunt 88 · añadida el 2026-09-23
-
-1 dormitorio · 1 baño · 25 min a la playa · 37 min al aeropuerto de Brindisi.
-
-https://realhunt.co/es/deal/Dc1cyxRDM9Y
 
 ### Apartamento junto al mar amueblado a pocos pasos de la playa en Acqualadrone, Mesina
 
@@ -132,14 +108,6 @@ https://realhunt.co/es/deal/it-san-benedetto-belbo-village-house-garden-views-14
 2 dormitorios · 1 baño · 5 min a la playa · 1 h 15 min al aeropuerto de Lamezia.
 
 https://realhunt.co/es/deal/Dc32k2tDKLf
-
-### Piso con vistas al mar en Falconara Albanese, Cosenza
-
-41.000 € · Falconara Albanese, Cosenza, Italy · 86 m² · nota RealHunt 87 · añadida el 2026-09-22
-
-477 €/m² · 86 m² · 3 habitaciones. Piso de tres habitaciones con vistas al mar en Torremezzo di Falconara Albanese ReteImmobiliare.
-
-https://realhunt.co/es/deal/falconara-albanese-41000
 
 ### Casa de pueblo con cuatro dormitorios y jardín de 570 m² en Castel di Ieri
 
@@ -245,14 +213,6 @@ https://realhunt.co/es/deal/it-san-ginesio-villa-140k-2020
 
 https://realhunt.co/es/deal/Dc6Y4UKDLyc
 
-### Casa de 5 dormitorios con terraza y patio
-
-34.000 € · Como area, Italy · 5 dormitorios · nota RealHunt 85 · añadida el 2026-09-23
-
-Una sorprendentemente grande casa italiana independiente en una de las regiones más deseables del norte de Italia, por solo 34.000 euros. ¿Quieres el listado completo, la ubicación exacta y mi análisis detallado de la propiedad? Propiedades italianas curadas por menos de 100.000 euros.
-
-https://realhunt.co/es/deal/Dc8TyIDkexU
-
 ### Casa de piedra restaurada con dos terrazas panorámicas cerca de un lago en Abruzzo
 
 59.000 € · Bomba, Chieti, Abruzzo, Italy · nota RealHunt 85 · añadida el 2026-09-13
@@ -317,14 +277,6 @@ Casa unifamiliar libre por tres lados en Roccastrada, en las colinas de Grosseto
 
 https://realhunt.co/es/deal/it-tuscany-roccastrada-stone-loft-158k
 
-### Casa torre histórica amueblada
-
-35.000 € · Sardinia, Italy · 75 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-09-23
-
-Casa torre histórica por 35.000 € en Cerdeña 75 m² · 2 dormitorios · 1 baño · balcón · amueblada Repartida en cuatro plantas en el colorido barrio histórico de Cerdeña, y a solo unos 3 km de las playas.
-
-https://realhunt.co/es/deal/Dcmar6QDXXm
-
 ### Casa de 1 dormitorio a 11 minutos del lago de Como
 
 38.000 € · Lake Como, Italy · 1 dormitorios · nota RealHunt 84 · añadida el 2026-09-23
@@ -372,14 +324,6 @@ https://realhunt.co/es/deal/it-piedmont-acqui-terme-country-house-garden-180k
 2 dormitorios, 1 baño, 40 m² (431 pies cuadrados). En un casco histórico con encanto, este acogedor piso une un entorno precioso con interiores recogidos: un salón acogedor, cocina americana, zona de comedor y dos balcones para disfrutar de las vistas. La sensación de una casa de campo metida en un pueblo fácil de disfrutar.
 
 https://realhunt.co/es/deal/Dcsm9sZoDMp
-
-### Casa de pueblo de 2 dormitorios a 30 minutos de la playa
-
-39.000 € · Sardinia, Italy · 2 dormitorios · nota RealHunt 83 · añadida el 2026-09-23
-
-2 dormitorios · 1 baño · 32 min a la playa · 59 min al aeropuerto de Olbia.
-
-https://realhunt.co/es/deal/Dcq2xGyDDey
 
 ### Casa abovedada cerca de la costa de Apulia
 
@@ -573,14 +517,6 @@ Esta villa de principios del siglo XX ha sido renovada recientemente y está div
 
 https://realhunt.co/es/deal/it-barga-villa-290k-581643
 
-### Casa en un pueblo de piedra cerca de Viterbo, a 1 h 30 de Roma
-
-13.000 € · Grotte Santo Stefano, Viterbo, Lazio, Italy · 25 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-09-22
-
-520 €/m² por una casa en planta baja con vigas y chimenea en un pueblo de piedra cerca de Viterbo, a 1 h 30 de Roma.
-
-https://realhunt.co/es/deal/grotte-santo-stefano-13000
-
 ### 'La Casa Felice': casa de 2 dormitorios en un pueblo de colina de Umbría por 48.000 €
 
 43.500 € · San Venanzo, Umbria · 77 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-10-05
@@ -596,14 +532,6 @@ https://realhunt.co/es/deal/it-san-venanzo-48k-knitz9
 Casa de piedra por 45.000 € en la Toscana, Italia 65 m² · 2 dormitorios · 1 baño · bodega · pueblo medieval
 
 https://realhunt.co/es/deal/DclJGYkDf8l
-
-### Casa rústica de piedra con patio, balcón y varias dependencias anexas
-
-64.000 € · Colfelice, Frosinone, Lazio, Italy · nota RealHunt 81 · añadida el 2026-09-23
-
-Llena de encanto rústico, esta casa tradicional de piedra en Colfelice, Frosinone, tiene una acogedora chimenea, estancias amplias y un bonito balcón con vistas al paisaje de alrededor. Un patio privado y varias dependencias anexas muy prácticas suman mucho espacio y potencial, ya sea como almacén, taller o para futuros proyectos.
-
-https://realhunt.co/es/deal/Dc26pZMj0VD
 
 ### Casa toscana aislada con una terraza panorámica, un jardín y un garaje de 53 m² en Lucignano
 
@@ -716,14 +644,6 @@ https://realhunt.co/es/deal/it-ostuni-villa-255k-118412
 1 dormitorio, 1 baño, 51 m² (549 pies cuadrados). Pequeño, colorido y con mucha personalidad, este piso saca el máximo partido a su superficie compacta con un salón amplio, zona de comedor, cocina americana y una buhardilla muy práctica.
 
 https://realhunt.co/es/deal/Dcxwhq4kRRe
-
-### Chalet alpino listo para entrar a vivir a 1.000 m con terreno propio
-
-39.000 € · Paesana, Cuneo, Piedmont, Italy · 30 m² · nota RealHunt 80 · añadida el 2026-09-23
-
-Chalet independiente con terreno propio y terraza panorámica en Via Ponte Vecchio, Paesana, Cuneo, Piamonte. Unos 30 m² de espacio diáfano, 1 baño, aprox. 600-650 m² de terreno privado y una terraza panorámica de 20 m². Aparcamiento para hasta 2 coches cerca, acceso por carretera asfaltada, a unos 1.000 m de altitud.
-
-https://realhunt.co/es/deal/DdVwBL7DVl0
 
 ### Casa de piedra totalmente reformada y amueblada en un pueblo toscano tranquilo
 
@@ -1076,14 +996,6 @@ https://realhunt.co/es/deal/it-cisternino-65k-4hcrku
 Una 'cummersa' típica e independiente de unos 45 m² en la Via Porta Nuova, en el casco histórico de Locorotondo, uno de los pueblos más bonitos de Italia, en el valle de Itria. Lista para entrar y en excelente estado estructural: salón y aseo abajo, dormitorio con chimenea de época arriba. Para vivir o para alquilar a turistas.
 
 https://realhunt.co/es/deal/it-locorotondo-75k-3me3r0
-
-### Casa de tres dormitorios en la cima de una colina con dos chimeneas y una terraza panorámica de montaña
-
-85.000 € · Bajardo, Liguria · 3 dormitorios · nota RealHunt 75 · añadida el 2026-09-23
-
-Situada en un tranquilo pueblo en la cima de una colina en Liguria, esta casa radiante combina espacios de vida generosos, dos chimeneas y una terraza panorámica con hermosas vistas sobre las montañas circundantes. Con tres dormitorios espaciosos y un interior listo para entrar a vivir, es un lugar acogedor para disfrutar de la auténtica vida de pueblo toscano.
-
-https://realhunt.co/es/deal/DdLhHoAESiS
 
 ### Casa de campo de un dormitorio con veranda cerca de la playa de La Cinta en San Teodoro
 

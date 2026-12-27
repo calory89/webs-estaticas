@@ -21,7 +21,7 @@ Fecha | Casa | Antes | Después
 19 de noviembre de 2026 | [Casa de campo en los Adirondacks con 4 hectáreas de bosque otoñal](https://realhunt.co/es/deal/us-adirondacks-farmhouse-10-acres-179k) | 159.100 € | 163.100 €
 19 de noviembre de 2026 | Casa de 2 dormitorios lista para entrar a vivir en Marion, Indiana | 87.150 € | 118.300 €
 19 de noviembre de 2026 | Apartamento reformado sin dormitorio en Little River, Carolina del Sur | 92.471 € | 88.800 €
-19 de noviembre de 2026 | [Casa de tres dormitorios en lo alto de una colina, con dos chimeneas y terraza panorámica a la montaña](https://realhunt.co/es/deal/DdLhHoAESiS) | 90.000 € | 85.000 €
+19 de noviembre de 2026 | Casa de tres dormitorios en lo alto de una colina, con dos chimeneas y terraza panorámica a la montaña | 90.000 € | 85.000 €
 14 de noviembre de 2026 | ['La Casa Felice': casa de 2 dormitorios en un pueblo de colina de Umbría por 48.000 €](https://realhunt.co/es/deal/it-san-venanzo-48k-knitz9) | 48.000 € | 43.500 €
 30 de octubre de 2026 | [Bourmont, Haute-Marne](https://realhunt.co/es/deal/fr-bourmont-60k-q27mnf) | 60.000 € | 55.000 €
 

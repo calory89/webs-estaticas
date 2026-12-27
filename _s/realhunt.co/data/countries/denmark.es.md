@@ -1,6 +1,6 @@
 # Casas baratas en Dinamarca: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 523 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 523 casas es de 93.100 € (579 € por m², calculado con las 521 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 521 casas en venta en Dinamarca, revisadas una a una por una persona. En Dinamarca, el precio de salida mediano de esas 521 casas es de 93.100 € (579 € por m², calculado con las 521 casas de superficie conocida); la más barata cuesta 17.158 € y la más cara, 2.742.952 €. Los impuestos y gastos de compra suman alrededor del 1,5–3% del precio de una casa en Dinamarca (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/denmark · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.es.pdf
@@ -9,7 +9,7 @@ También en JSON: https://realhunt.co/data/countries/denmark.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 523 |
+| Casas en RealHunt | 521 |
 | Precio de salida mediano | 93.100 € |
 | Precio mediano por m² | 579 € (521 casas de superficie conocida) |
 | Superficie mediana | 154 m² |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/denmark
 
-## Las 523 casas, de mejor a peor nota
+## Las 521 casas, de mejor a peor nota
 
 ### Villa familiar de 198 m² junto al Limfjord por menos de 80.000 €
 
@@ -924,14 +924,6 @@ https://realhunt.co/es/deal/dk-agersted-house-33k-1617
 Una villa de 139 m² en el pueblo familiar de Hæstrup Mølleby, a cinco minutos en coche de Hjørring, en una parcela de 778 m² con un jardín trasero cerrado y privado, paredes revocadas y aisladas, un tejado original de tejas rojas y ventanas y puertas de 2005. Las fotos muestran una casa blanca y una cocina blanca. Precio: 249.900 coronas danesas (unos 33.499 €), unos 241 €/m².
 
 https://realhunt.co/es/deal/dk-haestrup-house-33k-c4f9
-
-### Casita con tejado de paja de 1800 en pleno campo abierto
-
-35.400 € · Bønderby, Sønderjylland, Denmark · nota RealHunt 91 · añadida el 2026-09-23
-
-Una casita con encanto bajo el cielo danés, rodeada de campos abiertos y campo tranquilo. Construida originalmente en 1800, combina carácter histórico con reformas modernas. Dentro hay cocina, zonas de estar, estufa de leña, dos baños y varios dormitorios.
-
-https://realhunt.co/es/deal/Dc4LcqwjPZX
 
 ### Encantadora casa de pueblo de 143 m² de 1877 con un gran jardín en el centro de Glamsbjerg
 
@@ -3148,14 +3140,6 @@ https://realhunt.co/es/deal/dk-hoerby-villa-66k-hy009
 Una casa de ladrillo clásica de 1860 con tejado de tejas y base de piedra de campo en el pueblo de Bregninge en el nordeste de Falster, con 149 m² en dos plantas en una parcela de 2.746 m² con pequeñas dependencias. Nykøbing Falster está a unos 15 minutos de distancia y la costa en Hesnæs, con bosque y playa, está cerca. Se pide 495.000 kr (aproximadamente €66.332), aproximadamente €445/m².
 
 https://realhunt.co/es/deal/dk-bregninge-house-66k-0542
-
-### Casa familiar con gran jardín, terraza soleada, garaje y espacio para hobbies
-
-82.800 € · Føvling, Vejen · nota RealHunt 85 · añadida el 2026-09-23
-
-Rodeada de un jardín generoso, esta acogedora casa familiar tiene espacios luminosos, una distribución práctica y mucho margen para hacerla tuya.
-
-https://realhunt.co/es/deal/DcafB5FFW8n
 
 ### Villa de entramado reformada en un pueblo de Lolland
 

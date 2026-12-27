@@ -47,8 +47,8 @@ Tax on rental income: Non-residents: 25% ISR withholding on gross rent; plus 16%
 - [Mexico vs France](https://realhunt.co/countries/france-vs-mexico)
 - [Mexico vs Sweden](https://realhunt.co/countries/mexico-vs-sweden)
 - [Mexico vs Spain](https://realhunt.co/countries/mexico-vs-spain)
-- [Mexico vs Italy](https://realhunt.co/countries/italy-vs-mexico)
 - [Mexico vs Greece](https://realhunt.co/countries/greece-vs-mexico)
+- [Mexico vs Italy](https://realhunt.co/countries/italy-vs-mexico)
 - [Mexico vs Norway](https://realhunt.co/countries/mexico-vs-norway)
 
 ### Sources

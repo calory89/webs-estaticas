@@ -1,6 +1,6 @@
 # Casas baratas en Suiza: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 10 casas en venta en Suiza, revisadas una a una por una persona. En Suiza, el precio de salida mediano de esas 10 casas es de 70.100 € (2.337 € por m², calculado con las 10 casas de superficie conocida); la más barata cuesta 32.300 € y la más cara, 88.400 €. Los impuestos y gastos de compra suman alrededor del 1–5% del precio de una casa en Suiza (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 8 casas en venta en Suiza, revisadas una a una por una persona. En Suiza, el precio de salida mediano de esas 8 casas es de 59.300 € (2.337 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 32.300 € y la más cara, 88.400 €. Los impuestos y gastos de compra suman alrededor del 1–5% del precio de una casa en Suiza (cifras de 2026). Con 8 casas la muestra es pequeña, así que la mediana de Suiza es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/switzerland · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/switzerland.json · PDF: https://realhunt.co/data/countries/switzerland.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/switzerland.json · PDF: ht
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 10 |
-| Precio de salida mediano | 70.100 € |
-| Precio mediano por m² | 2.337 € (10 casas de superficie conocida) |
+| Casas en RealHunt | 8 (muestra pequeña) |
+| Precio de salida mediano | 59.300 € |
+| Precio mediano por m² | 2.337 € (8 casas de superficie conocida) |
 | Superficie mediana | 40 m² |
 | La más barata y la más cara | 32.300 € · 88.400 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
@@ -49,7 +49,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/switzerland
 
-## Las 10 casas, de mejor a peor nota
+## Las 8 casas, de mejor a peor nota
 
 ### Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno
 
@@ -75,14 +75,6 @@ Una casa de camping de madera de unos 45 m², vallada para tener intimidad: coci
 
 https://realhunt.co/es/deal/ch-raron-40k-76568
 
-### Chalet de madera para todo el año con jardín y piscina cerca del lago de Zúrich
-
-80.700 € · Gommiswald, St. Gallen · 50 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-10-04
-
-Dos dormitorios, salón con cocina abierta y baño en unos 50 m², en una parcela de 189 m² dentro del parque de ocio de Ricken, sobre el lago de Zúrich. Tiene aire acondicionado para calor y frío, lavadora y váter nuevos y plaza de aparcamiento propia. El parque tiene piscina y dos pistas de tenis, y sales a caminar o a hacer esquí de fondo desde la puerta. Lista para usar ya. La parcela es de alquiler: unos 5.832 CHF al año (2026) con agua y cuotas básicas incluidas, más la luz, y se firma un contrato nuevo con el operador. Es una casa de vacaciones y fines de semana; no se puede empadronar como vivienda principal. Precio de venta: 74.900 CHF, unos 80.700 €. Comprar en Suiza siendo extranjero no residente está limitado por la ley Lex Koller; pregunta a la agencia si puedes comprar antes de seguir.
-
-https://realhunt.co/es/deal/ch-gommiswald-75k-93656
-
 ### Chalet reformado con jardín en un camping verde de las colinas de Neuchâtel
 
 70.100 € · Lignières, Neuchâtel · 30 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-10-04
@@ -106,14 +98,6 @@ https://realhunt.co/es/deal/ch-raron-70k-61979
 Una minicasa recién construida: unos 25 m² con salón abierto, cocina a medida con inducción y horno, baño con ducha y váter de cisterna, dos altillos para dormir y techos de hasta 3,26 m. Suelo radiante por infrarrojos y estufa de leña, fachada de abeto y tejado aislado. Va sobre un remolque ligero (7,3 × 2,55 m), así que la colocas en un camping o en un terreno donde la normativa lo permita. Se puede ver cerca de Brig. Precio de venta: 55.000 CHF, unos 59.300 €. Comprar en Suiza siendo extranjero no residente está limitado por la ley Lex Koller; pregunta a la agencia si puedes comprar antes de seguir.
 
 https://realhunt.co/es/deal/ch-brig-55k-63831
-
-### Casa móvil con 120 m² de jardín, cenador y calefacción de pellets en el Valais
-
-85.900 € · Raron, Valais · 34 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-10-04
-
-La casa móvil 'Bijou': 34 m² habitables más veranda, en una parcela de 213 m² con unos 120 m² de jardín, cenador con zona chill-out y chimenea exterior. Encimera de granito, baño con ducha y calefacción de pellets con suelo radiante y estufa. Construida en 2000, reformada en 2015 y vendida con todos los muebles. Está al final de un callejón tranquilo del camping Santa Monica, en Raron, cerca de la piscina del camping, el golf de Leuk y las pistas de esquí. Se aplican las normas del camping y una cuota anual. Precio de venta: 79.700 CHF, unos 85.900 €. Comprar en Suiza siendo extranjero no residente está limitado por la ley Lex Koller; pregunta a la agencia si puedes comprar antes de seguir.
-
-https://realhunt.co/es/deal/ch-raron-80k-63919
 
 ### Tiny house luminosa como nueva, con altillo para dormir y bomba de calor
 

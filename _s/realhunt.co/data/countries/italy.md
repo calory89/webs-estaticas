@@ -1,6 +1,6 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 146 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 146 homes is €120,000 (€1,150 per m², from the 128 homes with a known size); the cheapest costs €12,000 and the most expensive €290,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 27 December 2026, RealHunt lists 135 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 135 homes is €130,000 (€1,160 per m², from the 123 homes with a known size); the cheapest costs €16,000 and the most expensive €290,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/italy · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 146 |
-| Median asking price | €120,000 |
-| Median price per m² | €1,150 (128 homes with a known size) |
-| Median size | 100 m² |
-| Cheapest and most expensive | €12,000 · €290,000 |
+| Homes on RealHunt | 135 |
+| Median asking price | €130,000 |
+| Median price per m² | €1,160 (123 homes with a known size) |
+| Median size | 104 m² |
+| Cheapest and most expensive | €16,000 · €290,000 |
 | Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
 | Can foreigners buy? | Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify). |
@@ -43,7 +43,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/italy
 
-## The 146 homes, best score first
+## The 135 homes, best score first
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
@@ -53,14 +53,6 @@ A 108 m² house over four levels in the old village of Sangineto, on the Riviera
 
 https://realhunt.co/deal/it-sangineto-sea-view-house-22k-129976
 
-### Holiday flat with a big sea-view terrace and garden in Calabria
-
-€29,000 · Torremezzo, Falconara Albanese, Calabria · 55 m² · 1 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A 47 m² ground-floor flat in the Residence Solemar at Torremezzo di Falconara Albanese, on the Tyrrhenian coast of Calabria. Bright living room with kitchenette opening straight onto a large tiled terrace with bougainvillea and a wide view over the sea, plus a bedroom and a bathroom. Good condition. Asking €29,000.
-
-https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544
-
 ### Renovated stone house with a lake-view balcony above Lake Como
 
 €95,000 · San Siro, Lake Como · 60 m² · 2 bedrooms · RealHunt score 91 · added 2026-10-12
@@ -69,14 +61,6 @@ A semi-detached stone house in a quiet old village in San Siro, on the western s
 
 https://realhunt.co/deal/it-san-siro-95k-057133
 
-### Stone house in a hill town 55 min from Rome
-
-€12,000 · Lazio, Italy · 1 bedrooms · RealHunt score 89 · added 2026-09-23
-
-1 bedrooms · 1 bathroom · 50 min to the beach · 55 min to Rome Airport.
-
-https://realhunt.co/deal/DcoUnwBDDxF
-
 ### In good condition 3-bedroom house with terrace and land in San Venanzo, Umbria
 
 €85,000 · San Venanzo, Umbria · 166 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-28
@@ -84,14 +68,6 @@ https://realhunt.co/deal/DcoUnwBDDxF
 This detached house in San Venanzo is in good condition. It is arranged over two floors and has three bedrooms, two bathrooms, a spacious living room, a kitchenette and a study. It has a terrace, a balcony, a traditional fireplace, a detached garage, a small outbuilding and about 3,500 sqm of private land, partly woodland. The home has independent LPG heating, and Orvieto is 20 km away. Asking €85,000, about €512/m².
 
 https://realhunt.co/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k
-
-### Whitewashed house 25 minutes from the beach
-
-€28,000 · Puglia, Italy · 1 bedrooms · RealHunt score 88 · added 2026-09-23
-
-1 bedroom · 1 bathroom · 25 min to the beach · 37 min to Brindisi Airport.
-
-https://realhunt.co/deal/Dc1cyxRDM9Y
 
 ### Furnished seaside flat a few steps from the beach at Acqualadrone, Messina
 
@@ -132,14 +108,6 @@ https://realhunt.co/deal/it-san-benedetto-belbo-village-house-garden-views-145k
 2 bedrooms · 1 bathroom · 5 min to the beach · 1 hour 15 min to Lamezia Airport.
 
 https://realhunt.co/deal/Dc32k2tDKLf
-
-### Apartment with sea view in Falconara Albanese, Cosenza
-
-€41,000 · Falconara Albanese, Cosenza, Italy · 86 m² · RealHunt score 87 · added 2026-09-22
-
-€477/m² · 86 m² · 3 rooms. Three-room apartment with sea view in Torremezzo di Falconara Albanese ReteImmobiliare.
-
-https://realhunt.co/deal/falconara-albanese-41000
 
 ### Four-bedroom village house with a 570 m² garden in Castel di Ieri
 
@@ -245,14 +213,6 @@ https://realhunt.co/deal/it-san-ginesio-villa-140k-2020
 
 https://realhunt.co/deal/Dc6Y4UKDLyc
 
-### 5-bed house with a terrace and courtyard
-
-€34,000 · Como area, Italy · 5 bedrooms · RealHunt score 85 · added 2026-09-23
-
-A surprisingly large independent Italian home in one of Northern Italy’s most desirable regions, for just €34,000. Want the full listing, exact location and my detailed property analysis? Curated Italian properties under €100,000.
-
-https://realhunt.co/deal/Dc8TyIDkexU
-
 ### Restored stone home with two panoramic terraces near a lake in Abruzzo
 
 €59,000 · Bomba, Chieti, Abruzzo, Italy · RealHunt score 85 · added 2026-09-13
@@ -317,14 +277,6 @@ A single-family home free on three sides in Roccastrada, in the Grosseto hills, 
 
 https://realhunt.co/deal/it-tuscany-roccastrada-stone-loft-158k
 
-### Furnished historic tower house
-
-€35,000 · Sardinia, Italy · 75 m² · 2 bedrooms · RealHunt score 84 · added 2026-09-23
-
-Historic tower house for €35,000 in Sardinia 75 m² · 2 beds · 1 bath · balcony · furnished Set across four levels in the colorful historic district in Sardinia, and just around 3 km from the beaches.
-
-https://realhunt.co/deal/Dcmar6QDXXm
-
 ### 1-bed house 11 minutes from Lake Como
 
 €38,000 · Lake Como, Italy · 1 bedrooms · RealHunt score 84 · added 2026-09-23
@@ -372,14 +324,6 @@ https://realhunt.co/deal/it-piedmont-acqui-terme-country-house-garden-180k
 2 bedrooms, 1 bathroom, 40 m² (431 sq ft). Set in a charming historic center, this cozy apartment brings scenic surroundings together with snug interiors: a welcoming living room, kitchenette, dining area and two balconies for enjoying the views. The feel of a country home wrapped into an easy-to-enjoy village setting.
 
 https://realhunt.co/deal/Dcsm9sZoDMp
-
-### 2-bed village house 30 minutes from the beach
-
-€39,000 · Sardinia, Italy · 2 bedrooms · RealHunt score 83 · added 2026-09-23
-
-2 bedrooms · 1 bathroom · 32 min to the beach · 59 min to Olbia Airport.
-
-https://realhunt.co/deal/Dcq2xGyDDey
 
 ### Vaulted house near the Puglia coast
 
@@ -573,14 +517,6 @@ This early-1900s villa has been recently renovated and divided into two independ
 
 https://realhunt.co/deal/it-barga-villa-290k-581643
 
-### Stone-village home near Viterbo, 1h30 from Rome
-
-€13,000 · Grotte Santo Stefano, Viterbo, Lazio, Italy · 25 m² · 1 bedrooms · RealHunt score 81 · added 2026-09-22
-
-€520/m² for a ground-floor home with beams and a fireplace in a stone village near Viterbo, 1h30 from Rome.
-
-https://realhunt.co/deal/grotte-santo-stefano-13000
-
 ### 'La Casa Felice': a 2-bed home in an Umbrian hill village for €48k
 
 €43,500 · San Venanzo, Umbria · 77 m² · 2 bedrooms · RealHunt score 81 · added 2026-10-05
@@ -596,14 +532,6 @@ https://realhunt.co/deal/it-san-venanzo-48k-knitz9
 Stone house for €45,000 in Tuscany, Italy 65 m² · 2 beds · 1 bath · cellar · medieval village
 
 https://realhunt.co/deal/DclJGYkDf8l
-
-### Rustic stone house with courtyard, balcony and several outbuildings
-
-€64,000 · Colfelice, Frosinone, Lazio, Italy · RealHunt score 81 · added 2026-09-23
-
-Full of rustic charm, this traditional stone home in Colfelice, Frosinone, features a cozy fireplace, generous rooms and a lovely balcony overlooking the surrounding landscape. A private courtyard and several useful outbuildings add plenty of space and potential, whether for storage, a workshop or future projects.
-
-https://realhunt.co/deal/Dc26pZMj0VD
 
 ### Detached Tuscan house with a panoramic terrace, a garden and a 53 m² garage in Lucignano
 
@@ -716,14 +644,6 @@ https://realhunt.co/deal/it-ostuni-villa-255k-118412
 1 bedroom, 1 bathroom, 51 m² (549 sq ft). Small, colorful and full of personality, this apartment makes the most of its compact footprint with a spacious living room, dining area, kitchenette and a handy attic.
 
 https://realhunt.co/deal/Dcxwhq4kRRe
-
-### Move-in-ready alpine chalet at 1,000 m with private land
-
-€39,000 · Paesana, Cuneo, Piedmont, Italy · 30 m² · RealHunt score 80 · added 2026-09-23
-
-Independent chalet with private land and panoramic terrace at Via Ponte Vecchio, Paesana, Cuneo, Piedmont. About 30 m² of open-plan living space, 1 bathroom, approx. 600-650 m² of private land and a 20 m² panoramic terrace. Parking for up to 2 cars nearby, paved road access, at about 1,000 m altitude.
-
-https://realhunt.co/deal/DdVwBL7DVl0
 
 ### Fully renovated, fully furnished stone home in a quiet Tuscan village
 
@@ -1076,14 +996,6 @@ https://realhunt.co/deal/it-cisternino-65k-4hcrku
 A typical detached 'cummersa' of about 45 m² on Via Porta Nuova in the historic centre of Locorotondo, one of Italy's most beautiful villages in the Itria Valley. Ready to move into and in excellent structural condition: living area and guest bathroom below, a bedroom with a period fireplace above. Works as a home or a holiday let.
 
 https://realhunt.co/deal/it-locorotondo-75k-3me3r0
-
-### Three-bedroom hilltop home with two fireplaces and a panoramic mountain terrace
-
-€85,000 · Bajardo, Liguria · 3 bedrooms · RealHunt score 75 · added 2026-09-23
-
-Set in a peaceful hilltop village in Liguria, this bright home pairs generous living spaces, two fireplaces and a panoramic terrace with beautiful views across the surrounding mountains. With three spacious bedrooms and a move-in-ready interior, it is a welcoming place to enjoy authentic Tuscan village life.
-
-https://realhunt.co/deal/DdLhHoAESiS
 
 ### One-Bedroom Cottage with Veranda near La Cinta Beach in San Teodoro
 

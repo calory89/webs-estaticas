@@ -329,14 +329,6 @@ A stone country house dating from 1550 in a quiet hamlet, 5 km from shops. It wa
 
 https://realhunt.co/deal/fr-nieuil-109k-mo5052
 
-### 3-bedroom house with garden and garage in Antugnac, Aude, Languedoc
-
-€115,000 · Antugnac, Aude, Languedoc · 160 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
-
-This house in the village of Antugnac offers approximately 160 m2 of living space on three levels. It has three bedrooms, a 26 m2 ground floor room, a 23 m2 living room, a 17.75 m2 dining room and a 10.73 m2 open-plan kitchen. Outdoor features include a rear garden, a front courtyard, a large garage, one parking space, 5,167 sq ft of land and two stone outbuildings. The village is about 40 minutes from Carcassonne and its airport, and less than an hour from the Pyrenees. Asking €115,000, about €719/m².
-
-https://realhunt.co/deal/fr-antugnac-family-house-garden-garage-115k
-
 ### Semi-detached house with five bedrooms, a Pyrenees view and a garden in Laroque-d'Olmes
 
 €115,000 · Laroque-d'Olmes, Ariège · 225 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-20
@@ -344,6 +336,14 @@ https://realhunt.co/deal/fr-antugnac-family-house-garden-garage-115k
 A well-built semi-detached house of 225 m² in Laroque-d'Olmes (Ariège, at the foot of the Pyrenees), less than two minutes from the shops, with a garden reached straight from the house. A 30 m² living and dining room with a fireplace, a fitted kitchen and two big bedrooms on the ground floor; three bedrooms upstairs, one facing the Pyrenees; parquet floors, high ceilings, a full attic and a 57 m² garage and workshop below. Asking €115,000, about €511/m².
 
 https://realhunt.co/deal/fr-laroque-d-olmes-house-115k-yjoo
+
+### 3-bedroom house with garden and garage in Antugnac, Aude, Languedoc
+
+€115,000 · Antugnac, Aude, Languedoc · 160 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-28
+
+This house in the village of Antugnac offers approximately 160 m2 of living space on three levels. It has three bedrooms, a 26 m2 ground floor room, a 23 m2 living room, a 17.75 m2 dining room and a 10.73 m2 open-plan kitchen. Outdoor features include a rear garden, a front courtyard, a large garage, one parking space, 5,167 sq ft of land and two stone outbuildings. The village is about 40 minutes from Carcassonne and its airport, and less than an hour from the Pyrenees. Asking €115,000, about €719/m².
+
+https://realhunt.co/deal/fr-antugnac-family-house-garden-garage-115k
 
 ### Fully renovated 19th-century longère on one level with garage in Lencloître, Vienne
 
@@ -425,14 +425,6 @@ A stone house of 135.5 m² on the banks of the Lot in Livinhac-le-Haut (Aveyron)
 
 https://realhunt.co/deal/fr-livinhac-le-haut-house-80k-xx35
 
-### 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne
-
-€82,000 · Le Vigeant, Vienne · 83 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-28
-
-This house in good condition is habitable as is. It has 2 bedrooms, a separate fitted kitchen, a living room with a fireplace, a bathroom, a toilet and an attic bedroom. The property has a south-facing terrace, a garden side, 2,600 m² of land, a spring and a shed on adjoining land. Heating is electric, and the home is quiet and not overlooked, with 2 parking spaces. Asking €82,000, about €988/m².
-
-https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
-
 ### House and separate apartment with six bedrooms in all in a village near Saint-Girons
 
 €82,000 · Lescure, Ariège · 241 m² · 6 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -440,6 +432,14 @@ https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 A property of 241 m² in a small village 10 minutes from Saint-Girons (Ariège), split into two homes with their own front doors: a house with generous rooms downstairs and three bedrooms upstairs, and an apartment with a pleasant living room and three bedrooms upstairs. Two bathrooms, an open-plan kitchen, wood heating, a terrace facing east and south, a garage and a parking space. Some refreshing is needed. Asking €82,000, about €340/m².
 
 https://realhunt.co/deal/fr-lescure-house-82k-kkg2
+
+### 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne
+
+€82,000 · Le Vigeant, Vienne · 83 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-28
+
+This house in good condition is habitable as is. It has 2 bedrooms, a separate fitted kitchen, a living room with a fireplace, a bathroom, a toilet and an attic bedroom. The property has a south-facing terrace, a garden side, 2,600 m² of land, a spring and a shed on adjoining land. Heating is electric, and the home is quiet and not overlooked, with 2 parking spaces. Asking €82,000, about €988/m².
+
+https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 
 ### Period 3-bedroom village house with terraces and rooftop views in Caunes-Minervois, Languedoc
 
@@ -1161,14 +1161,6 @@ Village house in the centre of Quillan with character, arranged over several lev
 
 https://realhunt.co/deal/fr-quillan-village-house-character-attic-69k
 
-### Village house with a 40 m² veranda, a well and a vegetable garden in Montaigu-de-Quercy
-
-€70,000 · Montaigu-de-Quercy, Tarn-et-Garonne · 116 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
-
-A pleasant village house of 116 m² close to the shops in Montaigu-de-Quercy (Tarn-et-Garonne), on a 279 m² plot with a garage, a vegetable garden and a well. A 10 m² hall, a 28 m² living room with a stove, a 20 m² kitchen with an old fireplace, a 40 m² sunny veranda and a shower room downstairs; a 22 m² bedroom, an 18 m² bedroom with an old fireplace, a 13 m² bathroom and a laundry upstairs. Asking €70,000, about €603/m².
-
-https://realhunt.co/deal/fr-montaigu-de-quercy-house-70k-2ek5
-
 ### Stone house in good condition with 2 bedrooms in Périgueux, Dordogne
 
 €70,000 · Périgueux, Dordogne · 77 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-28
@@ -1176,6 +1168,14 @@ https://realhunt.co/deal/fr-montaigu-de-quercy-house-70k-2ek5
 This stone house in good condition is located in the centre of Périgueux. The ground floor has a main room with a kitchen and a toilet, the first floor has a landing, a bedroom and a shower room, and the second floor has a bedroom, a bathroom and an additional room. It has two bedrooms, a living area of 77 m² and no garden. It is suited to a first purchase or to investors wishing to create flats. Asking €70,000, about €909/m².
 
 https://realhunt.co/deal/fr-perigueux-good-condition-stone-house-centre-70k
+
+### Village house with a 40 m² veranda, a well and a vegetable garden in Montaigu-de-Quercy
+
+€70,000 · Montaigu-de-Quercy, Tarn-et-Garonne · 116 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-20
+
+A pleasant village house of 116 m² close to the shops in Montaigu-de-Quercy (Tarn-et-Garonne), on a 279 m² plot with a garage, a vegetable garden and a well. A 10 m² hall, a 28 m² living room with a stove, a 20 m² kitchen with an old fireplace, a 40 m² sunny veranda and a shower room downstairs; a 22 m² bedroom, an 18 m² bedroom with an old fireplace, a 13 m² bathroom and a laundry upstairs. Asking €70,000, about €603/m².
+
+https://realhunt.co/deal/fr-montaigu-de-quercy-house-70k-2ek5
 
 ### 3-bedroom village house with garden and terrace in Montfranc, Aveyron
 
@@ -1465,14 +1465,6 @@ A single-storey house of 95 m² on a 633 m² plot in Bruère-Allichamps (Cher), 
 
 https://realhunt.co/deal/fr-bruere-allichamps-house-46k-dgnf
 
-### 5-bedroom stone village house 12 km from Montbard
-
-€49,000 · Montbard, Côte-d'Or · 140 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-14
-
-A charming stone house to renovate 12 km from Montbard (TGV station, 1h06 from Paris Gare de Lyon), with an open living space, dining room and kitchen downstairs and three large bedrooms upstairs, on a 535 m² plot. Photos show exposed beams and wood floors. Asking €49,000, about €350/m².
-
-https://realhunt.co/deal/fr-montbard-house-49k-cmao
-
 ### Three-bedroom terraced house with a courtyard and a separate garden in Le Châtelet
 
 €49,000 · Le Châtelet, Cher · 98 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -1480,6 +1472,14 @@ https://realhunt.co/deal/fr-montbard-house-49k-cmao
 A terraced house of 98 m² in Le Châtelet (Cher, Berry). A spacious entrance, a kitchen open to the living room and a shower room downstairs; three bedrooms and a room with a WC upstairs. A small courtyard, an outbuilding, two parking spaces and a 290 m² garden a few steps away; double glazing, mains drainage, electrics redone in 2021 and electric heating. Agency fees of 11.36% are paid by the buyer. Asking €49,000, about €500/m².
 
 https://realhunt.co/deal/fr-le-chatelet-house-49k-0dnn
+
+### 5-bedroom stone village house 12 km from Montbard
+
+€49,000 · Montbard, Côte-d'Or · 140 m² · 5 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A charming stone house to renovate 12 km from Montbard (TGV station, 1h06 from Paris Gare de Lyon), with an open living space, dining room and kitchen downstairs and three large bedrooms upstairs, on a 535 m² plot. Photos show exposed beams and wood floors. Asking €49,000, about €350/m².
+
+https://realhunt.co/deal/fr-montbard-house-49k-cmao
 
 ### 50 m² flat with city views on the tram line in Le Mans
 

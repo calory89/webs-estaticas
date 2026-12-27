@@ -47,8 +47,8 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [Norway vs France](https://realhunt.co/countries/france-vs-norway)
 - [Norway vs Sweden](https://realhunt.co/countries/norway-vs-sweden)
 - [Norway vs Spain](https://realhunt.co/countries/norway-vs-spain)
-- [Norway vs Italy](https://realhunt.co/countries/italy-vs-norway)
 - [Norway vs Greece](https://realhunt.co/countries/greece-vs-norway)
+- [Norway vs Italy](https://realhunt.co/countries/italy-vs-norway)
 - [Norway vs Canada](https://realhunt.co/countries/canada-vs-norway)
 
 ### Sources

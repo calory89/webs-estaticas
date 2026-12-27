@@ -46,8 +46,8 @@ Impuesto sobre los ingresos por alquiler: Larga estancia: 25% fijo para no resid
 - [Portugal vs Francia](https://realhunt.co/es/countries/france-vs-portugal)
 - [Portugal vs Suecia](https://realhunt.co/es/countries/portugal-vs-sweden)
 - [Portugal vs España](https://realhunt.co/es/countries/portugal-vs-spain)
-- [Portugal vs Italia](https://realhunt.co/es/countries/italy-vs-portugal)
 - [Portugal vs Grecia](https://realhunt.co/es/countries/greece-vs-portugal)
+- [Portugal vs Italia](https://realhunt.co/es/countries/italy-vs-portugal)
 - [Portugal vs Noruega](https://realhunt.co/es/countries/norway-vs-portugal)
 
 ### Fuentes

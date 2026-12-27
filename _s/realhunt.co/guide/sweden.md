@@ -30,13 +30,13 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 ### Best homes in Sweden
 
 - [€36,890 · Former village shop turned 250 m² house with lake views in Hassela](https://realhunt.co/deal/se-hassela-house-37k-5261) · Hassela, Nordanstig, Gävleborg, Sweden · score 95 · 250 m² · 3 bed
-- [€62,300 · Three-bedroom brick townhouse with a garden near the south coast in Skivarp](https://realhunt.co/deal/se-skivarp-62k-1795989) · Skivarp, Skurup, Skåne (about 60 min from Copenhagen) · score 93 · 102 m² · 3 bed
 - [€25,960 · Cosy villa with sauna, 100 m from the river](https://realhunt.co/deal/DdPBLT2CLlb) · Norriån, Boden, Norrbotten · score 93
 - [€54,000 · Cottage on 6,148 m² of garden and woodland near two lakes](https://realhunt.co/deal/DcNI1r5oM57) · Eringsboda, Blekinge, Sweden · score 93 · 148 m² · 3 bed
 - [€34,286 · Semi-detached house with a fireplace, sauna and double garage in Malgovik](https://realhunt.co/deal/se-vilhelmina-house-34k-0272) · Malgovik, Vilhelmina, Västerbotten, Sweden · score 92 · 108 m² · 3 bed
+- [€77,858 · Bright 214 m² Villa with 2025 Kitchen, Glazed Terrace and Sauna in Väja](https://realhunt.co/deal/se-vaja-villa-78k-pv031) · Väja, Kramfors, Sweden · score 92 · 214 m² · 5 bed
 - [€59,000 · Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Sweden · score 92 · 156 m² · 4 bed
 
-[All 260 homes in Sweden](https://realhunt.co/homes/sweden)
+[All 250 homes in Sweden](https://realhunt.co/homes/sweden)
 
 [Costs, taxes and sources for Sweden](https://realhunt.co/costs/sweden) · [Buying-cost calculator for Sweden](https://realhunt.co/buying-costs/sweden) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -46,8 +46,8 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 - [Sweden vs Denmark](https://realhunt.co/countries/denmark-vs-sweden)
 - [Sweden vs France](https://realhunt.co/countries/france-vs-sweden)
 - [Sweden vs Spain](https://realhunt.co/countries/spain-vs-sweden)
-- [Sweden vs Italy](https://realhunt.co/countries/italy-vs-sweden)
 - [Sweden vs Greece](https://realhunt.co/countries/greece-vs-sweden)
+- [Sweden vs Italy](https://realhunt.co/countries/italy-vs-sweden)
 - [Sweden vs Norway](https://realhunt.co/countries/norway-vs-sweden)
 - [Sweden vs Canada](https://realhunt.co/countries/canada-vs-sweden)
 

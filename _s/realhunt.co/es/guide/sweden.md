@@ -30,13 +30,13 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 ### Mejores casas en Suecia
 
 - [36.890 € · Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela](https://realhunt.co/es/deal/se-hassela-house-37k-5261) · Hassela, Nordanstig, Gävleborg, Suecia · nota 95 · 250 m² · 3 dorm.
-- [62.300 € · Adosado de ladrillo de tres dormitorios con jardín cerca de la costa sur en Skivarp](https://realhunt.co/es/deal/se-skivarp-62k-1795989) · Skivarp, Skurup, Skåne (a unos 60 min de Copenhague) · nota 93 · 102 m² · 3 dorm.
 - [25.960 € · Villa acogedora con sauna, a 100 m del río](https://realhunt.co/es/deal/DdPBLT2CLlb) · Norriån, Boden, Norrbotten · nota 93
 - [54.000 € · Casita en 6.148 m² de jardín y bosque cerca de dos lagos](https://realhunt.co/es/deal/DcNI1r5oM57) · Eringsboda, Blekinge, Suecia · nota 93 · 148 m² · 3 dorm.
 - [34.286 € · Casa adosada con chimenea, sauna y garaje doble en Malgovik](https://realhunt.co/es/deal/se-vilhelmina-house-34k-0272) · Malgovik, Vilhelmina, Västerbotten, Suecia · nota 92 · 108 m² · 3 dorm.
+- [77.858 € · Villa luminosa de 214 m² con cocina de 2025, terraza acristalada y sauna en Väja](https://realhunt.co/es/deal/se-vaja-villa-78k-pv031) · Väja, Kramfors, Suecia · nota 92 · 214 m² · 5 dorm.
 - [59.000 € · Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica](https://realhunt.co/es/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Suecia · nota 92 · 156 m² · 4 dorm.
 
-[Las 260 casas en Suecia](https://realhunt.co/es/homes/sweden)
+[Las 250 casas en Suecia](https://realhunt.co/es/homes/sweden)
 
 [Gastos, impuestos y fuentes de Suecia](https://realhunt.co/es/costs/sweden) · [Calculadora de gastos de compra para Suecia](https://realhunt.co/es/buying-costs/sweden) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -46,8 +46,8 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 - [Suecia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-sweden)
 - [Suecia vs Francia](https://realhunt.co/es/countries/france-vs-sweden)
 - [Suecia vs España](https://realhunt.co/es/countries/spain-vs-sweden)
-- [Suecia vs Italia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Suecia vs Grecia](https://realhunt.co/es/countries/greece-vs-sweden)
+- [Suecia vs Italia](https://realhunt.co/es/countries/italy-vs-sweden)
 - [Suecia vs Noruega](https://realhunt.co/es/countries/norway-vs-sweden)
 - [Suecia vs Canadá](https://realhunt.co/es/countries/canada-vs-sweden)
 

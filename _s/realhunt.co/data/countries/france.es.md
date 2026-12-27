@@ -329,14 +329,6 @@ Casa de campo de piedra de 1550 en una aldea tranquila, a 5 km de las tiendas. S
 
 https://realhunt.co/es/deal/fr-nieuil-109k-mo5052
 
-### Casa de 3 dormitorios con jardín y garaje en Antugnac, Aude, Languedoc
-
-115.000 € · Antugnac, Aude, Languedoc · 160 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-28
-
-Esta casa en el pueblo de Antugnac ofrece unos 160 m2 de superficie habitable repartidos en tres plantas. Tiene tres dormitorios, una estancia de 26 m2 en planta baja, un salón de 23 m2, un comedor de 17,75 m2 y una cocina abierta de 10,73 m2. Entre los exteriores hay un jardín trasero, un patio delantero, un garaje amplio, una plaza de aparcamiento, 5.167 sq ft de terreno y dos dependencias de piedra. El pueblo está a unos 40 minutos de Carcassonne y de su aeropuerto, y a menos de una hora de los Pirineos. Precio 115.000 €, unos 719 €/m².
-
-https://realhunt.co/es/deal/fr-antugnac-family-house-garden-garage-115k
-
 ### Casa adosada con cinco dormitorios, vista a los Pirineos y jardín en Laroque-d'Olmes
 
 115.000 € · Laroque-d'Olmes, Ariège · 225 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
@@ -344,6 +336,14 @@ https://realhunt.co/es/deal/fr-antugnac-family-house-garden-garage-115k
 Una casa adosada bien construida de 225 m² en Laroque-d'Olmes (Ariège, al pie de los Pirineos), a menos de dos minutos de las tiendas, con un jardín accesible directamente desde la casa. Un salón y comedor de 30 m² con chimenea, una cocina equipada y dos dormitorios grandes en la planta baja; tres dormitorios arriba, uno con vista a los Pirineos; parqué, techos altos, un ático completo y un garaje y taller de 57 m² abajo. Pidiendo 115.000 €, aproximadamente 511 €/m².
 
 https://realhunt.co/es/deal/fr-laroque-d-olmes-house-115k-yjoo
+
+### Casa de 3 dormitorios con jardín y garaje en Antugnac, Aude, Languedoc
+
+115.000 € · Antugnac, Aude, Languedoc · 160 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-28
+
+Esta casa en el pueblo de Antugnac ofrece unos 160 m2 de superficie habitable repartidos en tres plantas. Tiene tres dormitorios, una estancia de 26 m2 en planta baja, un salón de 23 m2, un comedor de 17,75 m2 y una cocina abierta de 10,73 m2. Entre los exteriores hay un jardín trasero, un patio delantero, un garaje amplio, una plaza de aparcamiento, 5.167 sq ft de terreno y dos dependencias de piedra. El pueblo está a unos 40 minutos de Carcassonne y de su aeropuerto, y a menos de una hora de los Pirineos. Precio 115.000 €, unos 719 €/m².
+
+https://realhunt.co/es/deal/fr-antugnac-family-house-garden-garage-115k
 
 ### Longère del siglo XIX totalmente renovada en una planta con garaje en Lencloître, Vienne
 
@@ -425,14 +425,6 @@ Una casa de piedra de 135,5 m² en las orillas del Lot en Livinhac-le-Haut (Avey
 
 https://realhunt.co/es/deal/fr-livinhac-le-haut-house-80k-xx35
 
-### Casa de 2 dormitorios en buen estado con chimenea y terreno en Le Vigeant, Vienne
-
-82.000 € · Le Vigeant, Vienne · 83 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
-
-Esta casa en buen estado puede habitarse tal cual. Tiene 2 dormitorios, cocina independiente equipada, salón con chimenea, baño, aseo y un dormitorio en el desván. La propiedad cuenta con terraza orientada al sur, jardín, 2.600 m² de terreno, un manantial y un cobertizo en el terreno contiguo. La calefacción es eléctrica, la casa es tranquila y no tiene vistas a vecinos, y dispone de 2 plazas de aparcamiento. Precio 82.000 €, unos 988 €/m².
-
-https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
-
 ### Casa y apartamento separado con seis dormitorios en total en un pueblo cerca de Saint-Girons
 
 82.000 € · Lescure, Ariège · 241 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -440,6 +432,14 @@ https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82
 Una propiedad de 241 m² en un pequeño pueblo a 10 minutos de Saint-Girons (Ariège), dividida en dos viviendas con sus propias puertas de entrada: una casa con habitaciones generosas en la planta baja y tres dormitorios en la planta superior, y un apartamento con una agradable sala de estar y tres dormitorios en la planta superior. Dos cuartos de baño, una cocina de planta abierta, calefacción de leña, una terraza orientada al este y al sur, un garaje y una plaza de aparcamiento. Necesita cierto refresco. Pidiendo 82.000 €, aproximadamente 340 €/m².
 
 https://realhunt.co/es/deal/fr-lescure-house-82k-kkg2
+
+### Casa de 2 dormitorios en buen estado con chimenea y terreno en Le Vigeant, Vienne
+
+82.000 € · Le Vigeant, Vienne · 83 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
+
+Esta casa en buen estado puede habitarse tal cual. Tiene 2 dormitorios, cocina independiente equipada, salón con chimenea, baño, aseo y un dormitorio en el desván. La propiedad cuenta con terraza orientada al sur, jardín, 2.600 m² de terreno, un manantial y un cobertizo en el terreno contiguo. La calefacción es eléctrica, la casa es tranquila y no tiene vistas a vecinos, y dispone de 2 plazas de aparcamiento. Precio 82.000 €, unos 988 €/m².
+
+https://realhunt.co/es/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 
 ### Casa de pueblo de 3 dormitorios con terrazas y vistas a los tejados en Caunes-Minervois, Languedoc
 
@@ -1161,14 +1161,6 @@ Casa de pueblo en el centro de Quillan, con carácter y distribuida en varias pl
 
 https://realhunt.co/es/deal/fr-quillan-village-house-character-attic-69k
 
-### Casa de pueblo con terraza de 40 m², un pozo y un huerto en Montaigu-de-Quercy
-
-70.000 € · Montaigu-de-Quercy, Tarn-et-Garonne · 116 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
-
-Una agradable casa de pueblo de 116 m² cerca de las tiendas en Montaigu-de-Quercy (Tarn-et-Garonne), en una parcela de 279 m² con garaje, huerto y pozo. Un vestíbulo de 10 m², una sala de estar de 28 m² con estufa, una cocina de 20 m² con chimenea antigua, una terraza soleada de 40 m² y un cuarto de ducha en la planta baja; un dormitorio de 22 m², un dormitorio de 18 m² con chimenea antigua, un cuarto de baño de 13 m² y un lavadero en el piso superior. Pidiendo 70.000 euros, aproximadamente 603 euros/m².
-
-https://realhunt.co/es/deal/fr-montaigu-de-quercy-house-70k-2ek5
-
 ### Casa de piedra en buen estado con 2 dormitorios en Périgueux, Dordogne
 
 70.000 € · Périgueux, Dordogne · 77 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-28
@@ -1176,6 +1168,14 @@ https://realhunt.co/es/deal/fr-montaigu-de-quercy-house-70k-2ek5
 Esta casa de piedra en buen estado se encuentra en el centro de Périgueux. La planta baja tiene una sala principal con cocina y un aseo, la primera planta tiene un descansillo, un dormitorio y una ducha, y la segunda planta tiene un dormitorio, un baño y una habitación adicional. Tiene dos dormitorios, una superficie habitable de 77 m² y no tiene jardín. Es adecuada para una primera compra o para inversores que quieran crear pisos. Precio 70.000 €, unos 909 €/m².
 
 https://realhunt.co/es/deal/fr-perigueux-good-condition-stone-house-centre-70k
+
+### Casa de pueblo con terraza de 40 m², un pozo y un huerto en Montaigu-de-Quercy
+
+70.000 € · Montaigu-de-Quercy, Tarn-et-Garonne · 116 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
+
+Una agradable casa de pueblo de 116 m² cerca de las tiendas en Montaigu-de-Quercy (Tarn-et-Garonne), en una parcela de 279 m² con garaje, huerto y pozo. Un vestíbulo de 10 m², una sala de estar de 28 m² con estufa, una cocina de 20 m² con chimenea antigua, una terraza soleada de 40 m² y un cuarto de ducha en la planta baja; un dormitorio de 22 m², un dormitorio de 18 m² con chimenea antigua, un cuarto de baño de 13 m² y un lavadero en el piso superior. Pidiendo 70.000 euros, aproximadamente 603 euros/m².
+
+https://realhunt.co/es/deal/fr-montaigu-de-quercy-house-70k-2ek5
 
 ### Casa de pueblo de 3 dormitorios con jardín y terraza en Montfranc, Aveyron
 
@@ -1465,14 +1465,6 @@ Una casa de una planta de 95 m² en una parcela de 633 m² en Bruère-Allichamps
 
 https://realhunt.co/es/deal/fr-bruere-allichamps-house-46k-dgnf
 
-### Casa de pueblo de piedra de 5 dormitorios a 12 km de Montbard
-
-49.000 € · Montbard, Côte-d'Or · 140 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
-
-Una encantadora casa de piedra para reformar a 12 km de Montbard (estación TGV, 1h06 desde París Gare de Lyon), con una sala de estar abierta, comedor y cocina en la planta baja y tres dormitorios grandes en la planta superior, en una parcela de 535 m². Las fotos muestran vigas vistas y suelos de madera. Precio solicitado 49.000 €, aproximadamente 350 €/m².
-
-https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
-
 ### Casa adosada de tres dormitorios con patio y jardín separado en Le Châtelet
 
 49.000 € · Le Châtelet, Cher · 98 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -1480,6 +1472,14 @@ https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
 Una casa adosada de 98 m² en Le Châtelet (Cher, Berry). Una entrada espaciosa, una cocina abierta al salón y un cuarto de ducha en la planta baja; tres dormitorios y una habitación con WC en la planta alta. Un pequeño patio, un edificio anexo, dos plazas de aparcamiento y un jardín de 290 m² a pocos pasos; acristalamiento doble, desagüe a red, instalación eléctrica reecha en 2021 y calefacción eléctrica. Los gastos de agencia del 11,36% son pagados por el comprador. Pidiendo 49.000 €, aproximadamente 500 €/m².
 
 https://realhunt.co/es/deal/fr-le-chatelet-house-49k-0dnn
+
+### Casa de pueblo de piedra de 5 dormitorios a 12 km de Montbard
+
+49.000 € · Montbard, Côte-d'Or · 140 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una encantadora casa de piedra para reformar a 12 km de Montbard (estación TGV, 1h06 desde París Gare de Lyon), con una sala de estar abierta, comedor y cocina en la planta baja y tres dormitorios grandes en la planta superior, en una parcela de 535 m². Las fotos muestran vigas vistas y suelos de madera. Precio solicitado 49.000 €, aproximadamente 350 €/m².
+
+https://realhunt.co/es/deal/fr-montbard-house-49k-cmao
 
 ### Piso de 50 m² con vistas a la ciudad junto al tranvía en Le Mans
 

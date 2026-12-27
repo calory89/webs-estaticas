@@ -243,14 +243,6 @@ Una casa unifamiliar de 163,5 m² construida en una parcela plana y totalmente v
 
 https://realhunt.co/es/deal/pa-las-cumbres-house-125k-2ira
 
-### Casa de 2 dormitorios con terraza en 1.361 m² de terreno verde en Altos de Cerro Azul
-
-80.098 € · Altos de Cerro Azul, Panamá · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
-
-Una casa en las colinas frescas de Altos de Cerro Azul, en 1.361 m² de terreno verde. 2 dormitorios con armarios, 2 baños, una sala de estar y comedor, cocina, una terraza y áreas exteriores rodeadas de naturaleza. Precio solicitado B/. 90.000. 80.098 €.
-
-https://realhunt.co/es/deal/pa-altos-de-cerro-azul-house-80k-2rh7
-
 ### Casa de tres dormitorios con garaje de dos plazas y terraza trasera en Las Quintas de Pilón, Colón
 
 80.098 € · Puerto Pilón, Colón · 122 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
@@ -258,6 +250,14 @@ https://realhunt.co/es/deal/pa-altos-de-cerro-azul-house-80k-2rh7
 Una casa de 122 m² en un lote de 300 m² (10 por 30 m) en Las Quintas de Pilón, Puerto Pilón (Colón, Panamá), en buen estado y sin gravámenes. Una sala de estar y comedor, cocina, tres dormitorios, dos baños, garaje de dos plazas, lavandería, terraza trasera y porche delantero, cerca de San Isidro y Costa de Oro con transporte público cercano. Precio solicitado US$90,000 (aproximadamente €84,081), aproximadamente €689/m².
 
 https://realhunt.co/es/deal/pa-puerto-pilon-house-84k-aexh
+
+### Casa de 2 dormitorios con terraza en 1.361 m² de terreno verde en Altos de Cerro Azul
+
+80.098 € · Altos de Cerro Azul, Panamá · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
+
+Una casa en las colinas frescas de Altos de Cerro Azul, en 1.361 m² de terreno verde. 2 dormitorios con armarios, 2 baños, una sala de estar y comedor, cocina, una terraza y áreas exteriores rodeadas de naturaleza. Precio solicitado B/. 90.000. 80.098 €.
+
+https://realhunt.co/es/deal/pa-altos-de-cerro-azul-house-80k-2rh7
 
 ### Casa de playa amueblada de dos dormitorios con aire acondicionado en la playa de Las Guías, Coclé
 

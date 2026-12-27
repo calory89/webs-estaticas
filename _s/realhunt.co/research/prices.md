@@ -1,8 +1,8 @@
 # Median asking price of a cheap home, by country (2026)
 
-Among the 30 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€295/m²), Bolivia (€314/m²), Thailand (€345/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Thailand (€50,655) and Bulgaria (€55,000).
+Among the 29 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€295/m²), Bolivia (€314/m²), Thailand (€345/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Thailand (€50,655) and Bulgaria (€55,000).
 
-Medians of 3,376 listings in 45 countries, each checked by a person, on 27 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 3,352 listings in 45 countries, each checked by a person, on 27 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -26,10 +26,10 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Panama | 37 | €111,196 | €528 | 31 | 210 m² | €56,647 | €214,917 | 18 | 83 |
 | Ecuador | 18 | €68,380 | €542 | 18 | 140 m² | €41,052 | €132,023 | 6 | 84 |
 | Uruguay | 12 | €107,436 | €547 | 12 | 183 m² | €40,039 | €180,300 | 7 | 88 |
-| Denmark | 523 | €93,100 | €579 | 521 | 154 m² | €17,158 | €2,742,952 | 128 | 88 |
+| Denmark | 521 | €93,100 | €579 | 521 | 154 m² | €17,158 | €2,742,952 | 127 | 88 |
 | Brazil | 39 | €138,349 | €591 | 38 | 169 m² | €16,139 | €225,026 | 11 | 83 |
 | Chile (small sample) | 7 | €94,292 | €615 | 7 | 160 m² | €63,980 | €210,220 | 6 | 86 |
-| Sweden | 260 | €75,633 | €624 | 242 | 116 m² | €17,283 | €231,530 | 49 | 84 |
+| Sweden | 250 | €75,950 | €624 | 238 | 116 m² | €17,283 | €231,530 | 45 | 84 |
 | Finland | 42 | €97,000 | €672 | 42 | 120 m² | €25,000 | €253,000 | 18 | 83 |
 | Poland | 59 | €72,885 | €724 | 59 | 120 m² | €26,722 | €226,337 | 42 | 86 |
 | Argentina (small sample) | 7 | €112,428 | €800 | 7 | 120 m² | €71,063 | €196,749 | 4 | 84 |
@@ -42,23 +42,23 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Germany | 19 | €55,000 | €1,053 | 19 | 56 m² | €40,000 | €219,000 | 9 | 80 |
 | United Kingdom | 22 | €95,509 | €1,063 | 19 | 85 m² | €53,797 | €215,032 | 11 | 84 |
 | Belgium (small sample) | 3 | €199,000 | €1,131 | 3 | 176 m² | €99,000 | €249,900 | 2 | 83 |
-| Italy | 146 | €120,000 | €1,150 | 128 | 100 m² | €12,000 | €290,000 | 48 | 81 |
+| Italy | 135 | €130,000 | €1,160 | 123 | 104 m² | €16,000 | €290,000 | 47 | 81 |
 | Greece | 138 | €125,000 | €1,250 | 137 | 96 m² | €38,000 | €230,000 | 38 | 86 |
 | Portugal | 51 | €154,000 | €1,274 | 51 | 119 m² | €41,000 | €285,000 | 27 | 82 |
-| Spain | 242 | €150,000 | €1,293 | 236 | 104 m² | €39,000 | €348,000 | 45 | 83 |
+| Spain | 243 | €150,000 | €1,296 | 238 | 104 m² | €39,000 | €348,000 | 46 | 83 |
 | Mexico (small sample) | 9 | €143,000 | €1,388 | 9 | 75 m² | €50,575 | €216,600 | 4 | 85 |
 | Czech Republic (small sample) | 3 | €159,600 | €1,464 | 3 | 109 m² | €130,900 | €179,700 | 3 | 84 |
 | Costa Rica (small sample) | 3 | €177,930 | €1,609 | 3 | 120 m² | €127,081 | €215,400 | 1 | 79 |
 | Ireland (small sample) | 5 | €220,000 | €1,901 | 5 | 102 m² | €170,000 | €230,000 | 5 | 80 |
 | Dominican Republic (small sample) | 7 | €214,917 | €2,130 | 6 | 105 m² | €150,000 | €470,400 | 5 | 88 |
-| Switzerland | 10 | €70,100 | €2,337 | 10 | 40 m² | €32,300 | €88,400 | 4 | 82 |
+| Switzerland (small sample) | 8 | €59,300 | €2,337 | 8 | 40 m² | €32,300 | €88,400 | 3 | 82 |
 | Cyprus (small sample) | 3 | €187,000 | €2,527 | 3 | 85 m² | €130,000 | €470,000 | 2 | 84 |
 | Norway | 96 | €183,008 | €2,696 | 95 | 71 m² | €65,431 | €262,780 | 19 | 81 |
 | Netherlands | 18 | €325,000 | €4,286 | 18 | 74 m² | €299,000 | €339,500 | 1 | 88 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,376 chosen listings (42% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,352 chosen listings (42% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

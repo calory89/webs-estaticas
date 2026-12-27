@@ -15,7 +15,7 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/propert
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 242 checked homes, https://realhunt.co/homes/spain
+RealHunt: 243 checked homes, https://realhunt.co/homes/spain
 
 ## Portugal
 
@@ -38,7 +38,7 @@ RealHunt: 51 checked homes, https://realhunt.co/homes/portugal
 6. [Gate-away](https://www.gate-away.com/)
 7. [Trovit IT](https://case.trovit.it/)
 
-RealHunt: 146 checked homes, https://realhunt.co/homes/italy
+RealHunt: 135 checked homes, https://realhunt.co/homes/italy
 
 ## France
 
@@ -101,7 +101,7 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/belgium
 2. [ImmoScout24 CH](https://www.immoscout24.ch/)
 3. [Comparis](https://en.comparis.ch/)
 
-RealHunt: 10 checked homes, https://realhunt.co/homes/switzerland
+RealHunt: 8 checked homes, https://realhunt.co/homes/switzerland
 
 ## Austria
 
@@ -118,14 +118,14 @@ RealHunt: 3 checked homes, https://realhunt.co/homes/austria
 3. [home](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 523 checked homes, https://realhunt.co/homes/denmark
+RealHunt: 521 checked homes, https://realhunt.co/homes/denmark
 
 ## Sweden
 
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 260 checked homes, https://realhunt.co/homes/sweden
+RealHunt: 250 checked homes, https://realhunt.co/homes/sweden
 
 ## Norway
 

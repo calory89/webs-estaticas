@@ -1,6 +1,6 @@
 # Cheap homes in Switzerland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 10 homes for sale in Switzerland, each one checked by a person. In Switzerland, the median asking price of those 10 homes is €70,100 (€2,337 per m², from the 10 homes with a known size); the cheapest costs €32,300 and the most expensive €88,400. Taxes and fees add about 1–5% to the price of a home in Switzerland (figures as of 2026).
+On 27 December 2026, RealHunt lists 8 homes for sale in Switzerland, each one checked by a person. In Switzerland, the median asking price of those 8 homes is €59,300 (€2,337 per m², from the 8 homes with a known size); the cheapest costs €32,300 and the most expensive €88,400. Taxes and fees add about 1–5% to the price of a home in Switzerland (figures as of 2026). With 8 homes this is a small sample, so the median for Switzerland is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/switzerland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/switzerland.json · PDF: https://realhunt.co/data/countries/switzerland.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/switzerland.json · PDF: https:
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 10 |
-| Median asking price | €70,100 |
-| Median price per m² | €2,337 (10 homes with a known size) |
+| Homes on RealHunt | 8 (small sample) |
+| Median asking price | €59,300 |
+| Median price per m² | €2,337 (8 homes with a known size) |
 | Median size | 40 m² |
 | Cheapest and most expensive | €32,300 · €88,400 |
 | Median RealHunt score (70 to 98) | 82 |
@@ -49,7 +49,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/switzerland
 
-## The 10 homes, best score first
+## The 8 homes, best score first
 
 ### 70 m² modular house with heat pump, to move to your own plot
 
@@ -75,14 +75,6 @@ A wooden camping house of about 45 m², fenced for privacy: furnished kitchen, a
 
 https://realhunt.co/deal/ch-raron-40k-76568
 
-### Year-round wooden chalet with garden and pool access near Lake Zurich
-
-€80,700 · Gommiswald, St. Gallen · 50 m² · 2 bedrooms · RealHunt score 83 · added 2026-10-04
-
-Two bedrooms, an open living and kitchen area and a bathroom in about 50 m², on a 189 m² pitch in the Ricken leisure park above Lake Zurich. It comes with air conditioning for heating and cooling, a new washing machine and toilet, and a private parking space. The park has a swimming pool and two tennis courts, with hiking and cross-country skiing from the door. Ready to use now. The pitch is rented: about CHF 5,832 a year (2026) including water and basic fees, plus electricity, and a new pitch contract is signed with the operator. It is a holiday and weekend home; it cannot be registered as a main residence. Asking price CHF 74,900, about €80,700. Buying in Switzerland as a non-resident foreigner is limited by the Lex Koller rules; ask the agent whether you qualify before you go further.
-
-https://realhunt.co/deal/ch-gommiswald-75k-93656
-
 ### Renovated chalet with garden in a green campsite in the Neuchâtel hills
 
 €70,100 · Lignières, Neuchâtel · 30 m² · 1 bedrooms · RealHunt score 82 · added 2026-10-04
@@ -106,14 +98,6 @@ https://realhunt.co/deal/ch-raron-70k-61979
 A newly built tiny house: about 25 m² with an open living area, a custom kitchen with induction hob and oven, a shower room with flush toilet, two sleeping lofts and ceilings up to 3.26 m. Infrared underfloor heating plus a wood-burning stove, spruce facade and an insulated roof. It sits on a light trailer (7.3 × 2.55 m), so you place it on a campsite or a plot where the rules allow it. Shown near Brig. Asking price CHF 55,000, about €59,300. Buying in Switzerland as a non-resident foreigner is limited by the Lex Koller rules; ask the agent whether you qualify before you go further.
 
 https://realhunt.co/deal/ch-brig-55k-63831
-
-### Mobile home with 120 m² garden, gazebo and pellet heating in Valais
-
-€85,900 · Raron, Valais · 34 m² · 1 bedrooms · RealHunt score 76 · added 2026-10-04
-
-The 'Bijou' mobile home: 34 m² of living space plus a veranda, on a 213 m² plot with about 120 m² of garden, a gazebo with lounge and an outdoor fireplace. Granite kitchen worktop, shower room, pellet heating with underfloor heating and a pellet stove. Built in 2000, renovated in 2015 and sold with all furniture. It sits at the end of a quiet cul-de-sac at Camping Santa Monica in Raron, with the campsite pool, golf in Leuk and the ski areas nearby. Campsite rules and a yearly fee apply. Asking price CHF 79,700, about €85,900. Buying in Switzerland as a non-resident foreigner is limited by the Lex Koller rules; ask the agent whether you qualify before you go further.
-
-https://realhunt.co/deal/ch-raron-80k-63919
 
 ### Bright as-new tiny house with sleeping loft and heat pump
 
