@@ -202,7 +202,7 @@
    "pages": 4451,
    "indexable": 4451,
    "noindex": 0,
-   "median_words": 1609,
+   "median_words": 1615,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -427,7 +427,7 @@
    "pages": 4451,
    "indexable": 4451,
    "noindex": 0,
-   "median_words": 1584,
+   "median_words": 1589,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1258,7 +1258,7 @@
    "places": {
     "pages": 2297,
     "twins": 2297,
-    "words": 2392419,
+    "words": 2392415,
     "english": 0,
     "spanish_pct": 100
    },

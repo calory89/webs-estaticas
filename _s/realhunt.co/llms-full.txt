@@ -10622,9 +10622,9 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Five-room flat in a 1904 building next to the medical university in Zabrze | Poland | €68,316 | 77 m² | 92 | https://realhunt.co/deal/pl-zabrze-68k-033339
 - 2-bedroom house with sea views and terrace in Agios Stefanos, Crete | Greece | €92,000 | 130 m² | 92 | https://realhunt.co/deal/gr-agios-stefanos-sea-view-terrace-fireplace-house-92k
 - Semi-detached house with a fireplace, sauna and double garage in Malgovik | Sweden | €34,286 | 108 m² | 92 | https://realhunt.co/deal/se-vilhelmina-house-34k-0272
+- Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama | Greece | €80,000 | 148 m² | 92 | https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
 - Historic two-storey stone house with a building plot near the Abava river in Sabile | Latvia | €30,000 | 162 m² | 92 | https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj
 - 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones | Uruguay | €93,425 | 173 m² | 92 | https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
-- Fully renovated 3-bedroom detached house with garden and fireplace in Mikropoli, Drama | Greece | €80,000 | 148 m² | 92 | https://realhunt.co/deal/gr-mikropoli-renovated-house-garden-fireplace-80k
 - 4-bedroom house with hardwood floors and a fenced yard in Jackson | United States | €48,607 | 156 m² | 92 | https://realhunt.co/deal/us-jackson-house-49k-3jt8
 - Move-in ready 6-bedroom weekend house near the lake and forest in Vlasina | Serbia | €80,000 | 186 m² | 92 | https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51
 - Brick country house on 1,900 m² by open fields in Masuria | Poland | €31,579 | 182 m² | 92 | https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m
@@ -10837,12 +10837,12 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Traditional two-storey house 3 km from the sea in Sfaka, Crete | Greece | €67,000 | 123 m² | 90 | https://realhunt.co/deal/gr-sfaka-house-67k-213u
 - Two-storey house 7 km from the sea in Stavrochori, Crete | Greece | €70,000 | 140 m² | 90 | https://realhunt.co/deal/gr-stavrochori-house-70k-x0lv
 - Charming wooden house in the forest near a lake | Sweden | €22,000 | size n/a | 90 | https://realhunt.co/deal/Dc6j54PF6hV
+- Traditional stone house with sea views and fireplace in Achladia, Crete | Greece | €86,000 | 95 m² | 90 | https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
 - Three-bedroom 1890 house with two covered porches and a garage in Latrobe | United States | €37,276 | 146 m² | 90 | https://realhunt.co/deal/us-latrobe-house-37k-ydcc
 - Country house with valley views on 1,660 m² in Oria | Spain | €69,500 | 283 m² | 90 | https://realhunt.co/deal/es-oria-house-70k-d07q
 - Characterful house with a 2,200 m² garden near the lake in Puka | Estonia | €35,000 | 134 m² | 90 | https://realhunt.co/deal/ee-puka-house-35k-a8ow
 - Large old stone house with a private entrance in Limnes, Crete | Greece | €75,000 | 166 m² | 90 | https://realhunt.co/deal/gr-limnes-house-75k-he1t
 - Well-maintained 2-bedroom house with garden and cellar in Novo Selo, Vidin | Bulgaria | €45,000 | 94 m² | 90 | https://realhunt.co/deal/bg-novo-selo-furnished-house-garden-45k
-- Traditional stone house with sea views and fireplace in Achladia, Crete | Greece | €86,000 | 95 m² | 90 | https://realhunt.co/deal/gr-achladia-traditional-stone-house-sea-views-86k
 - Detached two-level village house with a courtyard in Limnes, Crete | Greece | €70,000 | 163 m² | 90 | https://realhunt.co/deal/gr-limnes-house-70k-c4k5
 - Habitable 5-bedroom house with a terrace, view and woodland in Virlet | France | €78,000 | 154 m² | 90 | https://realhunt.co/deal/fr-virlet-house-78k-uzca
 - Six-bedroom 1948 villa with a ground-source heat pump in Virserum | Sweden | €45,570 | 154 m² | 90 | https://realhunt.co/deal/se-virserum-villa-46k-4221
@@ -10978,6 +10978,7 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Move-in ready furnished house with terrace and fireplace in Komnina, Phthiotis, Central Greece | Greece | €120,000 | 106 m² | 89 | https://realhunt.co/deal/gr-komnina-furnished-detached-house-terrace-fireplace-120k
 - Traditional 3-bedroom two-storey house with sea views in Tourloti, Crete | Greece | €87,000 | 89 m² | 89 | https://realhunt.co/deal/gr-tourloti-traditional-storey-house-sea-views-87k
 - Japanese home with a sakura garden | Japan | €19,320 | size n/a | 89 | https://realhunt.co/deal/DbbD15oDKLz
+- Two small houses with fireplaces, a shared courtyard and a roof terrace in Lithines | Greece | €85,000 | 139 m² | 89 | https://realhunt.co/deal/gr-lithines-house-85k-2v54
 - Stone house with a mountain-view courtyard 10 km from Xerokampos beach in Adravasti | Greece | €75,000 | 110 m² | 89 | https://realhunt.co/deal/gr-adravasti-house-75k-og27
 - Two-storey village house with a fireplace and a mountain-view balcony in Katsidoni, Sitia | Greece | €48,500 | 85 m² | 89 | https://realhunt.co/deal/gr-katsidoni-house-48k-4vzw
 - Large stone family house with a 100 m² barn and Monts de Blond views in Cieux | France | €129,000 | 218 m² | 89 | https://realhunt.co/deal/fr-cieux-house-129k-wrc9
@@ -10985,7 +10986,6 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Stone house with a restored guest cottage and White Mountain views in Emprosneros | Greece | €140,000 | 162 m² | 89 | https://realhunt.co/deal/gr-emprosneros-house-140k-02x7
 - Village house with a courtyard, bread oven and sea views 9 km from the coast in Achladia | Greece | €68,000 | 90 m² | 89 | https://realhunt.co/deal/gr-achladia-house-68k-zhae
 - Furnished 200-year-old village house with seven bedrooms and a 180 m² patio in Rodriguillo | Spain | €125,000 | 460 m² | 89 | https://realhunt.co/deal/es-rodriguillo-house-125k-i4n3
-- Two small houses with fireplaces, a shared courtyard and a roof terrace in Lithines | Greece | €85,000 | 139 m² | 89 | https://realhunt.co/deal/gr-lithines-house-85k-2v54
 - Farm property with a 1921 farmhouse, outbuildings and 1.2 hectares in Eggen near Malung | Sweden | €33,236 | 118 m² | 89 | https://realhunt.co/deal/se-malung-farmhouse-33k-0377
 - Stone village house with a fireplace, garage and garden in Val-d'Oire-et-Gartempe | France | €81,700 | 262 m² | 89 | https://realhunt.co/deal/fr-val-d-oire-et-gartempe-house-82k-sqvw
 - 1958 two-storey house with a sauna and fireplace room above the wetlands of Meltosjärvi | Finland | €29,000 | 106 m² | 89 | https://realhunt.co/deal/fi-meltosjarvi-house-29k-ezgd
@@ -11293,8 +11293,8 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Holiday house of 100 m² in Sälen | Sweden | €25,172 | 100 m² | 87 | https://realhunt.co/deal/se-salen-house-25k-7849
 - 1937 villa with a garage and a greenhouse in Överum | Sweden | €60,326 | 114 m² | 87 | https://realhunt.co/deal/se-overum-villa-60k-2982
 - Traditional house with hill-view terraces 8 km from Romanos beach in Platanos, Messenia | Greece | €50,000 | 70 m² | 87 | https://realhunt.co/deal/gr-platanos-house-50k-qgos
-- Furnished village house with an orchard and a 1,700 m² garden in Someșeni | Romania | €32,000 | 100 m² | 87 | https://realhunt.co/deal/ro-someseni-house-32k-i2pz
 - Well-kept two-storey house with a den, a covered porch and a flat yard in south-east Roanoke | United States | €149,010 | 245 m² | 87 | https://realhunt.co/deal/us-roanoke-house-149k-rhea
+- Furnished village house with an orchard and a 1,700 m² garden in Someșeni | Romania | €32,000 | 100 m² | 87 | https://realhunt.co/deal/ro-someseni-house-32k-i2pz
 - 1967 villa with a glazed veranda and a garage in Klavreström | Sweden | €59,892 | 114 m² | 87 | https://realhunt.co/deal/se-klavrestrom-villa-60k-8122
 - Six-bedroom country house with a vine-covered terrace in a hamlet near Huércal-Overa | Spain | €145,000 | 319 m² | 87 | https://realhunt.co/deal/es-huercal-overa-house-145k-n2ms
 - 1978 row house with a garage in Gusum | Sweden | €42,966 | 96 m² | 87 | https://realhunt.co/deal/se-gusum-townhouse-43k-3584
@@ -11536,8 +11536,8 @@ How we choose these homes: a person reads every listing and checks its price, si
 - 1909 holiday house with a tiled stove and a wood-fired range in Voxnabruk | Sweden | €55,986 | 104 m² | 86 | https://realhunt.co/deal/se-voxnabruk-house-56k-4526
 - Brick ranch with nine rooms including a sunroom and a bonus room on a fenced third of an acre in Dothan | United States | €172,739 | 223 m² | 86 | https://realhunt.co/deal/us-dothan-house-173k-yeno
 - Corner townhouse with five bedrooms, a patio and a garage in Pinoso | Spain | €142,500 | 313 m² | 86 | https://realhunt.co/deal/es-pinoso-townhouse-142k-udnz
-- Single-storey 1935 house with a basement and two garages on a corner plot in Fredriksberg | Sweden | €31,020 | 90 m² | 86 | https://realhunt.co/deal/se-fredriksberg-house-31k-1571
 - Large 1910 family house with three two-room suites and new wiring, plumbing and roof in Marshall | United States | €177,504 | 262 m² | 86 | https://realhunt.co/deal/us-marshall-house-178k-dcgf
+- Single-storey 1935 house with a basement and two garages on a corner plot in Fredriksberg | Sweden | €31,020 | 90 m² | 86 | https://realhunt.co/deal/se-fredriksberg-house-31k-1571
 - 1972 villa with a wood stove and a carport in Virserum | Sweden | €47,740 | 97 m² | 86 | https://realhunt.co/deal/se-virserum-villa-48k-8311
 - 1904 two-apartment house on 15,700 m² with the Svenstaån river running through, in Svenstavik | Sweden | €132,943 | 222 m² | 86 | https://realhunt.co/deal/se-svenstavik-house-133k-8426
 - Two-storey duplex villa with ocean views a few metres from El Rompío beach | Panama | €141,507 | 259 m² | 86 | https://realhunt.co/deal/pa-los-santos-house-149k-qte0
@@ -11829,8 +11829,8 @@ How we choose these homes: a person reads every listing and checks its price, si
 - Updated old-style house with Vermont mountain views, an oak kitchen, hardwood floors and a double garage on 1.45 acres near Plattsburgh | United States | €233,464 | 226 m² | 85 | https://realhunt.co/deal/us-plattsburgh-house-233k-6ip5
 - Traditional stone house with two courtyards and three bedrooms in Sykia, Sitia | Greece | €112,000 | 112 m² | 85 | https://realhunt.co/deal/gr-sykia-house-112k-0nwq
 - Stone-built 1930 house with a 950 m² garden and open views in Mavriki, Tegea | Greece | €46,000 | 85 m² | 85 | https://realhunt.co/deal/gr-tegea-house-46k-kjsj
-- Three-level stone house with lake views and fireplace in Vicalvi, Frosinone, Lazio | Italy | €120,000 | 210 m² | 85 | https://realhunt.co/deal/it-vicalvi-stone-house-views-fireplace-120k
 - 2014 brick house with a new roof, a tray-ceiling main suite, a granite kitchen and a double garage near downtown Laurel | United States | €219,451 | 242 m² | 85 | https://realhunt.co/deal/us-laurel-house-219k-wazx
+- Three-level stone house with lake views and fireplace in Vicalvi, Frosinone, Lazio | Italy | €120,000 | 210 m² | 85 | https://realhunt.co/deal/it-vicalvi-stone-house-views-fireplace-120k
 - Cute bungalow with hardwood floors, an updated kitchen, two porches and a big garage in Hastings | United States | €163,490 | 193 m² | 85 | https://realhunt.co/deal/us-hastings-house-163k-fewo
 - Detached house with a 350 m2 garden and garage in San Lorenzo in Campo, Marche | Italy | €120,000 | 130 m² | 85 | https://realhunt.co/deal/it-marche-san-lorenzo-in-campo-house-garden-garage-120k
 - Charming four-bedroom West End house with a breakfast nook and an attached garage near Millikin University | United States | €144,339 | 166 m² | 85 | https://realhunt.co/deal/us-decatur-house-144k-v74s
