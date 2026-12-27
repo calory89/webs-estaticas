@@ -202,7 +202,7 @@
    "pages": 3218,
    "indexable": 3218,
    "noindex": 0,
-   "median_words": 1619,
+   "median_words": 1620,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1194,7 +1194,7 @@
  "json_ld": {
   "notes": {
    "pages with JSON-LD changed": 11800,
-   "RealEstateListing: availability left out (advert not confirmed)": 842,
+   "RealEstateListing: availability left out (advert not confirmed)": 848,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1253,7 +1253,7 @@
    "places": {
     "pages": 1838,
     "twins": 1838,
-    "words": 1874616,
+    "words": 1874521,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1292,9 +1292,9 @@
    "click_handler_instead_of_link": 3526,
    "year_in_title": 4,
    "no_text_without_javascript": 1,
-   "keyword_stuffing": 18,
+   "keyword_stuffing": 17,
    "html_over_300kb": 2,
-   "near_identical_pages": 638,
+   "near_identical_pages": 639,
    "fixed_here": 10,
    "links_pointed_past_a_redirect": 10
   },
@@ -1359,9 +1359,8 @@
     "/es/regions: \"todas las viviendas\" 29 times, 30% of the words",
     "/es/research/property-portals: \"green acres\" 58 times, 7% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 21 times, 9% of the words",
-    "/homes/denmark/page/11: \"bedroom house\" 15 times, 8% of the words",
-    "/homes/denmark/page/12: \"bedroom house\" 14 times, 7% of the words",
-    "/homes/denmark/page/13: \"bedroom house\" 15 times, 8% of the words",
+    "/homes/denmark/page/12: \"bedroom house\" 17 times, 9% of the words",
+    "/homes/denmark/page/13: \"bedroom house\" 12 times, 6% of the words",
     "/homes/denmark/page/14: \"bedroom house\" 12 times, 6% of the words",
     "/homes/denmark/page/15: \"bedroom house\" 21 times, 11% of the words",
     "/homes/denmark/page/16: \"bedroom house\" 23 times, 13% of the words",
@@ -1417,7 +1416,7 @@
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/french-in-estonia (98%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/german-in-estonia (97%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/irish-in-estonia (95%)",
-    "... 598 more"
+    "... 599 more"
    ]
   },
   "depth": {

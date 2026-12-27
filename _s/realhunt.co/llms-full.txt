@@ -14135,14 +14135,14 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - 162 m² 1907 house on a 1,396 m² plot in Skovby near Vojens | Denmark | €59,651 | 162 m² | 87 | https://realhunt.co/deal/dk-skovby-house-60k-5b97
 - 3-bedroom house on two plots of 1,152 m² near Cuchilla Alta | Uruguay | €71,660 | 210 m² | 87 | https://realhunt.co/deal/uy-cuchilla-alta-house-72k-3414
 - House plus apartment on a 360 m² plot at km 14, La Guardia | Bolivia | €59,717 | size n/a | 87 | https://realhunt.co/deal/bo-la-guardia-house-60k-2315
-- 140 m² house with a large living room in quiet countryside near Østervrå | Denmark | €43,551 | 140 m² | 87 | https://realhunt.co/deal/dk-soholt-house-44k-0259
 - Remodelled house on one acre with mountain views and a new roof in Covington, Virginia | United States | €130,699 | 186 m² | 87 | https://realhunt.co/deal/us-covington-house-131k-mjqj
+- 140 m² house with a large living room in quiet countryside near Østervrå | Denmark | €43,551 | 140 m² | 87 | https://realhunt.co/deal/dk-soholt-house-44k-0259
 - Brick and timber house on a 2,061 m² plot in Chwaszczewo | Poland | €26,722 | 179 m² | 87 | https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj
 - 158 m² house with a big garage and basement in Ølby near Struer | Denmark | €73,056 | 158 m² | 87 | https://realhunt.co/deal/dk-olby-house-73k-7ea2
 - Thatched 1820 cottage of 96 m² outside Turup on Funen, to renovate | Denmark | €26,676 | 96 m² | 87 | https://realhunt.co/deal/dk-turup-cottage-27k-9a8d
 - Single-storey 150 m² house with a sunroom and field views near Assens | Denmark | €60,322 | 150 m² | 87 | https://realhunt.co/deal/dk-sandager-house-60k-360a
-- Move-in ready 149 m² 1918 house with field views in Ljørslev on Mors | Denmark | €77,078 | 149 m² | 87 | https://realhunt.co/deal/dk-ljorslev-house-77k-3245
 - Updated country ranch with a big new kitchen under a wood ceiling on 1.38 wooded acres near Olean | United States | €154,615 | 186 m² | 87 | https://realhunt.co/deal/us-olean-house-155k-hpgv
+- Move-in ready 149 m² 1918 house with field views in Ljørslev on Mors | Denmark | €77,078 | 149 m² | 87 | https://realhunt.co/deal/dk-ljorslev-house-77k-3245
 - 1923 former village shop, now a 166 m² house in Vester Smidstrup | Denmark | €79,759 | 166 m² | 87 | https://realhunt.co/deal/dk-v-smidstrup-house-80k-af0a
 - Two-storey house with 6 rooms on 1,600 m² between Żary and Iłowa | Poland | €56,583 | 200 m² | 87 | https://realhunt.co/deal/pl-lutynka-house-57k-vplf
 - 198 m² house with a heat pump and three entrances in Poulstrup near Vrå | Denmark | €77,052 | 198 m² | 87 | https://realhunt.co/deal/dk-poulstrup-house-77k-0128
@@ -14156,8 +14156,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Freshly renovated 2-bedroom townhouse in Lam Luk Ka, Pathum Thani | Thailand | €28,720 | 100 m² | 87 | https://realhunt.co/deal/th-lam-luk-ka-townhouse-29k-1hfe
 - 1920 wooden villa with carved details and an outbuilding in Glava | Sweden | €39,060 | 98 m² | 87 | https://realhunt.co/deal/se-glava-villa-39k-3489
 - Brick holiday lodge with a sauna and its own beach on the Daugava | Latvia | €62,000 | 540 m² | 87 | https://realhunt.co/deal/lv-naudisi-house-62k-bxvr
-- 5-bedroom 1909 house on a 0.17-acre lot in New Castle | United States | €69,224 | 170 m² | 87 | https://realhunt.co/deal/us-new-castle-house-69k-1ufh
 - Traditional 1960 house in very good condition with a fireplace and garden in Vlachokerasia | Greece | €150,000 | 160 m² | 87 | https://realhunt.co/deal/gr-vlachokerasia-house-150k-vsr7
+- 5-bedroom 1909 house on a 0.17-acre lot in New Castle | United States | €69,224 | 170 m² | 87 | https://realhunt.co/deal/us-new-castle-house-69k-1ufh
 - 200 m² village house with a large kitchen near Gråsten | Denmark | €79,732 | 200 m² | 87 | https://realhunt.co/deal/dk-kvaers-house-80k-0508
 - 3-bedroom house with dam views and balconies in Bronkhorstspruit, Gauteng | South Africa | €114,949 | 240 m² | 87 | https://realhunt.co/deal/za-bronkhorstspruit-three-bedroom-dam-view-house-115k
 - 4-bedroom family house with garden and braai room in Kempton Park, Gauteng | South Africa | €211,136 | 641 m² | 87 | https://realhunt.co/deal/za-kempton-park-family-house-garden-braai-room-211k
@@ -14384,8 +14384,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - 220 m² house with 7 rooms on a 1,500 m² plot in Bzowo | Poland | €56,419 | 220 m² | 86 | https://realhunt.co/deal/pl-bzowo-house-56k-7m38
 - 2-bedroom house with lagoon sunset views in Tibau do Sul | Brazil | €24,216 | 100 m² | 86 | https://realhunt.co/deal/br-cabeceiras-house-23k-ngwy
 - Part of a house with two flats and a big garden in Vändra | Estonia | €40,000 | 130 m² | 86 | https://realhunt.co/deal/ee-vandra-house-40k-3pdp
-- 4-bedroom sea-view villa in a secured estate in Ngaparou | Senegal | €241,000 | 300 m² | 86 | https://realhunt.co/deal/sn-ngaparou-villa-241k-1co7
 - Move-in ready four-bedroom brick house of over 3,000 sq ft with a bonus room on a big lot in Dothan | United States | €209,174 | 286 m² | 86 | https://realhunt.co/deal/us-dothan-house-209k-tsu7
+- 4-bedroom sea-view villa in a secured estate in Ngaparou | Senegal | €241,000 | 300 m² | 86 | https://realhunt.co/deal/sn-ngaparou-villa-241k-1co7
 - Single-storey 133 m² house with a basement in Durup | Denmark | €66,354 | 133 m² | 86 | https://realhunt.co/deal/dk-durup-house-66k-7127
 - 3-bedroom contemporary house with patio and pool in Boksburg, Gauteng | South Africa | €169,067 | 350 m² | 86 | https://realhunt.co/deal/za-boksburg-contemporary-house-patio-pool-169k
 - 3-bedroom brick house with land in Gaylord, Sibley | United States | €220,575 | 176 m² | 86 | https://realhunt.co/deal/us-gaylord-brick-house-large-lot-221k
@@ -14422,8 +14422,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Old village house with a gated courtyard garden in the centre of Limnes | Greece | €78,000 | 119 m² | 86 | https://realhunt.co/deal/gr-limnes-house-78k-wb9g
 - Newly remodelled three-bedroom house with a new roof, tiled baths and a fenced yard near Fort Sill | United States | €102,765 | 139 m² | 86 | https://realhunt.co/deal/us-lawton-house-103k-mk6y
 - Move-in ready 2-bedroom house with river views and terrace in Brigueil-le-Chantre, Vienne | France | €75,000 | 78 m² | 86 | https://realhunt.co/deal/fr-brigueil-le-chantre-renovated-house-river-views-terrace-75k
-- 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne | France | €82,000 | 83 m² | 86 | https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 - Four-bedroom house with a bohío on a fenced 736 m² lot in the beach area of Gorgona | Panama | €124,367 | 250 m² | 86 | https://realhunt.co/deal/pa-gorgona-house-124k-shj0
+- 2-bedroom house in good condition with fireplace and land in Le Vigeant, Vienne | France | €82,000 | 83 m² | 86 | https://realhunt.co/deal/fr-le-vigeant-good-condition-house-fireplace-land-82k
 - Fully furnished four-bedroom townhouse of 220 m² in an estate with a pool and gym, Si Racha | Thailand | €68,712 | 220 m² | 86 | https://realhunt.co/deal/th-si-racha-townhouse-69k-8va5
 - Spacious three-bedroom house with a sunny dinette, a flex room and a fenced yard in Lake Charles | United States | €159,753 | 238 m² | 86 | https://realhunt.co/deal/us-lake-charles-house-160k-qzuv
 - Refreshed four-bedroom house on a corner lot with new floors, a main-floor suite and a French drain in central Champaign | United States | €214,780 | 234 m² | 86 | https://realhunt.co/deal/us-champaign-house-215k-diiz
@@ -14443,8 +14443,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Victorian-style house with cedar shake siding, a fireplace and a front porch in Oil City | United States | €92,489 | 192 m² | 86 | https://realhunt.co/deal/us-oil-city-house-92k-g7ci
 - Renovated two-storey house, fully furnished, 50 m from the sea in Afissos, Magnesia | Greece | €180,000 | 104 m² | 86 | https://realhunt.co/deal/gr-afissos-renovated-furnished-two-storey-house-180k
 - Renovated 3-bedroom country house with terrace and wood burner in Brigueil-le-Chantre, Vienne | France | €109,000 | 108 m² | 86 | https://realhunt.co/deal/fr-brigueil-le-chantre-renovated-country-house-wood-burner-109k
-- Renovated stone house with fireplace and terrace in Voulismeni, Crete | Greece | €135,000 | 75 m² | 86 | https://realhunt.co/deal/gr-voulismeni-renovated-stone-house-fireplace-135k
 - Well-kept bungalow with a deep front porch, mature shade trees, a basement and a double garage on South Main, Stuttgart | United States | €172,833 | 203 m² | 86 | https://realhunt.co/deal/us-stuttgart-house-173k-ejba
+- Renovated stone house with fireplace and terrace in Voulismeni, Crete | Greece | €135,000 | 75 m² | 86 | https://realhunt.co/deal/gr-voulismeni-renovated-stone-house-fireplace-135k
 - 1920 village house with a patio, bread oven and mountain views in Casas del Señor | Spain | €134,900 | 296 m² | 86 | https://realhunt.co/deal/es-casas-del-senor-house-135k-v3sx
 - Traditional Cretan house with sea and mountain views on a 675 m² plot in Glossa | Greece | €78,000 | 92 m² | 86 | https://realhunt.co/deal/gr-glossa-house-78k-hwhp
 - House with a stone fireplace wall, an updated kitchen, a walk-out basement and a carport under big trees in Neosho | United States | €233,090 | 271 m² | 86 | https://realhunt.co/deal/us-neosho-house-233k-4xr2
@@ -14627,6 +14627,7 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Ground-floor flat of 140 m² with three bedrooms in Urdenor 2, north Guayaquil | Ecuador | €56,223 | 140 m² | 85 | https://realhunt.co/deal/ec-guayaquil-flat-56k-hqq6
 - 1938 country house with a wood-burning range on a 3,615 m² plot near Gunnarskog | Sweden | €39,883 | 102 m² | 85 | https://realhunt.co/deal/se-gunnarskog-house-40k-4766
 - 1936 villa with a wood-fired range and a garage in Söderbärke | Sweden | €56,420 | 97 m² | 85 | https://realhunt.co/deal/se-soderbarke-villa-56k-3273
+- Spacious Four-Bedroom Villa with Fireplace in Hovmantorp | Sweden | €108,386 | 188 m² | 85 | https://realhunt.co/deal/se-hovmantorp-villa-108k-e7tk
 - Solid brick 1925 house with hardwood floors and built-ins near the Allegheny River trail in Oil City | United States | €91,555 | 164 m² | 85 | https://realhunt.co/deal/us-oil-city-house-92k-rpog
 - Newly renovated three-bedroom townhouse on Bang Kruai-Sai Noi Road in Nanthicha 3, Bang Bua Thong | Thailand | €34,604 | 115 m² | 85 | https://realhunt.co/deal/th-bang-bua-thong-townhouse-35k-xgvr
 - 3-bedroom home with a flatlet and a triple garage in Meiringspark | South Africa | €46,164 | 339 m² | 85 | https://realhunt.co/deal/za-meiringspark-house-46k-muco
@@ -14690,8 +14691,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Well-maintained 4-bedroom house with garden and views in Grænge, West and South Zealand | Denmark | €113,200 | 128 m² | 85 | https://realhunt.co/deal/dk-graenge-maintained-villa-garden-views-113k
 - Mid-century brick ranch with cork floors, a courtyard and a new roof across from the Country Club in Chickasha | United States | €204,596 | 217 m² | 85 | https://realhunt.co/deal/us-chickasha-house-205k-6r2p
 - Well-maintained 4-bedroom house with 795 m2 plot in Asp, West Jutland | Denmark | €132,000 | 199 m² | 85 | https://realhunt.co/deal/dk-asp-well-maintained-villa-132k
-- Renovated 5-bedroom house with garden in Errindlev, West and South Zealand | Denmark | €133,300 | 223 m² | 85 | https://realhunt.co/deal/dk-errindlev-renovated-house-garden-133k
 - 1878 colonial with high ceilings, an island kitchen, a jacuzzi bath, two new porches and a double garage in Albion | United States | €168,068 | 212 m² | 85 | https://realhunt.co/deal/us-albion-house-168k-lyx6
+- Renovated 5-bedroom house with garden in Errindlev, West and South Zealand | Denmark | €133,300 | 223 m² | 85 | https://realhunt.co/deal/dk-errindlev-renovated-house-garden-133k
 - Six-bedroom village house with a stone oven, two living rooms and a garage in Macisvenda | Spain | €131,000 | 353 m² | 85 | https://realhunt.co/deal/es-macisvenda-house-131k-vv86
 - Stone house with a knotty pine den, a fireplace, an updated kitchen and an in-ground pool on a corner lot in Claremore | United States | €219,544 | 221 m² | 85 | https://realhunt.co/deal/us-claremore-house-220k-mhzf
 - 1920 detached house with high ceilings, a garage and a 3,500 m² garden near the forest in Milanów | Poland | €78,762 | 130 m² | 85 | https://realhunt.co/deal/pl-milanow-house-79k-r5rv
@@ -14728,8 +14729,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Detached 3-bedroom house with garden and mountain views in Zachloritika, Achaea | Greece | €205,000 | 132 m² | 85 | https://realhunt.co/deal/gr-zachloritika-mountain-views-fireplace-garden-205k
 - House with annexe and pool on walled plot in Albox, Almería | Spain | €174,995 | 189 m² | 85 | https://realhunt.co/deal/es-albox-pool-annexe-walled-plot-174k
 - Double-home chalet with sea views and pool in Alcossebre, Costa del Azahar, Castellón | Spain | €175,000 | 142 m² | 85 | https://realhunt.co/deal/es-alcossebre-double-chalet-sea-views-pool-175k
-- Move-in-ready 4-bedroom townhouse with pool and garage in Bigastro, Costa Blanca, Alicante | Spain | €215,000 | 224 m² | 85 | https://realhunt.co/deal/es-bigastro-ready-townhouse-private-garage-pool-215k
 - 1918 farmhouse with barns, ponds, a creek and a double garage on 20 acres near Route 66 east of Vinita | United States | €233,558 | 254 m² | 85 | https://realhunt.co/deal/us-vinita-house-234k-csec
+- Move-in-ready 4-bedroom townhouse with pool and garage in Bigastro, Costa Blanca, Alicante | Spain | €215,000 | 224 m² | 85 | https://realhunt.co/deal/es-bigastro-ready-townhouse-private-garage-pool-215k
 - Single-storey 5-bedroom country house with pool and garage in Hondón de los Frailes, Alicante | Spain | €210,000 | 270 m² | 85 | https://realhunt.co/deal/es-hondon-de-los-frailes-bright-country-house-pool-garage-210k
 - Move-in ready two-storey house with a front porch and a fenced yard near downtown Roanoke | United States | €120,469 | 145 m² | 85 | https://realhunt.co/deal/us-roanoke-house-120k-g06n
 - Renovated detached house with large land and garden in Carpasio, Imperia | Italy | €89,000 | 82 m² | 85 | https://realhunt.co/deal/it-carpasio-renovated-detached-house-large-garden-89k
@@ -14812,7 +14813,6 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Move-In Ready House Renovated in 2019 with Decks in Bay Roberts | Canada | €162,738 | 197 m² | 85 | https://realhunt.co/deal/ca-bay-roberts-house-163k-br591
 - Charming Town House with Conservatory, Wood Stove and Terrace in Brovst | Denmark | €100,325 | 133 m² | 85 | https://realhunt.co/deal/dk-brovst-villa-100k-cj7
 - Renovated Post-War House with a Flowering Garden and Guest Room in Kemi | Finland | €105,000 | 188 m² | 85 | https://realhunt.co/deal/fi-kemi-house-105k-hk1957
-- Spacious Four-Bedroom Villa with Fireplace in Hovmantorp | Sweden | €108,386 | 188 m² | 85 | https://realhunt.co/deal/se-hovmantorp-villa-108k-e7tk
 - Old village house with a private garden a few minutes from the centre of Kritsa | Greece | €119,000 | 150 m² | 84 | https://realhunt.co/deal/gr-kritsa-house-119k-z4p3
 - Renovated two-bedroom mountain house with a vine-covered terrace in Tocón de Quéntar, Granada | Spain | €105,000 | 72 m² | 84 | https://realhunt.co/deal/es-tocon-de-quentar-105k-063140
 - Sea-front ground-floor flat with a 50 m² terrace and overflow pool in Protaras | Cyprus | €470,000 | 85 m² | 84 | https://realhunt.co/deal/cy-protaras-470k-585375
@@ -14926,8 +14926,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Ashlar stone house with a covered courtyard, barns and a meadow on 2,518 m² in Chalvraines | France | €59,000 | 137 m² | 84 | https://realhunt.co/deal/fr-chalvraines-house-59k-6om4
 - Well-kept 1906 Craftsman with window seats, built-in bookshelves and a deck on a fenced corner lot in Sapulpa | United States | €166,293 | 179 m² | 84 | https://realhunt.co/deal/us-sapulpa-house-166k-wge3
 - Beautifully renovated 1896 house with a fireplace and rose garden in Vrede | South Africa | €68,981 | 440 m² | 84 | https://realhunt.co/deal/za-vrede-house-69k-dsr3
-- Furnished 3-suite villa with a solar-powered pool in Saly | Senegal | €245,000 | 275 m² | 84 | https://realhunt.co/deal/sn-saly-villa-245k-feu1
 - One-and-a-half storey house with a den and a finished basement near the high school in Great Bend | United States | €121,170 | 205 m² | 84 | https://realhunt.co/deal/us-great-bend-house-121k-lzef
+- Furnished 3-suite villa with a solar-powered pool in Saly | Senegal | €245,000 | 275 m² | 84 | https://realhunt.co/deal/sn-saly-villa-245k-feu1
 - 3-bedroom house with a brick-wall kitchen near downtown Hornell | United States | €73,845 | 137 m² | 84 | https://realhunt.co/deal/us-hornell-house-74k-wfqd
 - 3-bedroom home with a garden on a corner stand in Stilfontein | South Africa | €33,947 | 179 m² | 84 | https://realhunt.co/deal/za-stilfontein-house-34k-o7tm
 - 3-bedroom house with a veranda and extra room in Springs | South Africa | €48,341 | 181 m² | 84 | https://realhunt.co/deal/za-springs-house-48k-45a6
@@ -14955,8 +14955,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Two-storey house with a fireplace, a main-floor suite, two HVAC systems and a new 2024 garage in Arkansas City | United States | €163,490 | 229 m² | 84 | https://realhunt.co/deal/us-arkansas-city-house-163k-xl7a
 - Fully renovated four-bedroom house with a quartz kitchen, new roof, rewiring and two HVAC systems near downtown Beckley | United States | €205,531 | 248 m² | 84 | https://realhunt.co/deal/us-beckley-house-206k-hcrj
 - Recently remodelled seven-bedroom house with an open plan and a big back yard in Orange, Texas | United States | €196,170 | 214 m² | 84 | https://realhunt.co/deal/us-orange-house-196k-miln
-- 3-bedroom house with garden and Corinthian Gulf views in Vochaiko, Corinthia | Greece | €195,000 | 155 m² | 84 | https://realhunt.co/deal/gr-vochaiko-house-garden-gulf-views-195k
 - Three-storey townhome of 360 m² with parking for two off Soi Tiwanon 43, Nonthaburi | Thailand | €99,862 | 360 m² | 84 | https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u
+- 3-bedroom house with garden and Corinthian Gulf views in Vochaiko, Corinthia | Greece | €195,000 | 155 m² | 84 | https://realhunt.co/deal/gr-vochaiko-house-garden-gulf-views-195k
 - Brick ranch with country views, a new well and septic, Andersen windows and a big deck just outside Hastings | United States | €266,256 | 248 m² | 84 | https://realhunt.co/deal/us-hastings-house-266k-mbhf
 - Brick split-level with five bedrooms, a beamed living room, wood-look floors and 0.44 acres in the heart of Dillon | United States | €176,570 | 218 m² | 84 | https://realhunt.co/deal/us-dillon-house-177k-m3cn
 - Completely remodelled five-bedroom house with refinished hardwood and a new kitchen on a big lot in east Decatur | United States | €186,753 | 196 m² | 84 | https://realhunt.co/deal/us-decatur-house-187k-jusp
@@ -14998,8 +14998,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Character 4-bedroom house with garden, terrace and cellar in Autun, Burgundy | France | €127,000 | 166 m² | 84 | https://realhunt.co/deal/fr-autun-character-house-vaulted-cellar-orchard-127k
 - Stone 4-bedroom house with fireplace and shops within walking distance in Eymet, Dordogne | France | €127,500 | 165 m² | 84 | https://realhunt.co/deal/fr-eymet-stone-house-fireplace-double-glazing-128k
 - Furnished single-storey house with a barbecue area and a small shop unit in Manta | Ecuador | €84,548 | 225 m² | 84 | https://realhunt.co/deal/ec-manta-house-89k-hijn
-- Move-in ready 4-bedroom stone house with garden and hangar in Chalvraines, Haute-Marne | France | €129,800 | 173 m² | 84 | https://realhunt.co/deal/fr-chalvraines-stone-house-hangar-garden-cellar-130k
 - Updated two-storey with a 2025 addition, a quartz island kitchen, two main suites and a workshop garage near Freeport | United States | €280,176 | 275 m² | 84 | https://realhunt.co/deal/us-freeport-house-280k-uocy
+- Move-in ready 4-bedroom stone house with garden and hangar in Chalvraines, Haute-Marne | France | €129,800 | 173 m² | 84 | https://realhunt.co/deal/fr-chalvraines-stone-house-hangar-garden-cellar-130k
 - Two-storey 1860 house with a small barn on a corner lot in the village of Bath | United States | €83,987 | 135 m² | 84 | https://realhunt.co/deal/us-bath-house-84k-zou9
 - 3-bedroom house with cellars, garage and terrace in Lormes, Burgundy | France | €59,400 | 104 m² | 84 | https://realhunt.co/deal/fr-lormes-house-cellars-garage-terrace-59k
 - Restored 1906 house with a turquoise door, a covered porch, hardwood floors and updated systems in Roanoke | United States | €224,169 | 224 m² | 84 | https://realhunt.co/deal/us-roanoke-house-224k-c1cs
@@ -15240,8 +15240,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - 3-bedroom villa with a pool in a gated community in Saly | Senegal | €230,200 | 210 m² | 83 | https://realhunt.co/deal/sn-saly-portudal-villa-230k-m1td
 - 2-bedroom house plus apartment on 697 m² in Carlos Paz | Argentina | €71,063 | 100 m² | 83 | https://realhunt.co/deal/ar-villa-carlos-paz-house-71k-fx00
 - Pet-friendly 3-bedroom townhouse with a garden and double garage in Potchefstroom | South Africa | €59,328 | 305 m² | 83 | https://realhunt.co/deal/za-the-bult-townhouse-59k-wfve
-- 3-bedroom house with an en-suite and a self-contained flatlet in Klerksdorp | South Africa | €29,984 | 160 m² | 83 | https://realhunt.co/deal/za-klerksdorp-house-30k-vr5w
 - Country ranch with a fireplace, two back decks and a two-car garage on over an acre near Charlotte | United States | €168,068 | 178 m² | 83 | https://realhunt.co/deal/us-charlotte-house-168k-latc
+- 3-bedroom house with an en-suite and a self-contained flatlet in Klerksdorp | South Africa | €29,984 | 160 m² | 83 | https://realhunt.co/deal/za-klerksdorp-house-30k-vr5w
 - Two-storey village house with extra land in Montes da Senhora | Portugal | €41,000 | 94 m² | 83 | https://realhunt.co/deal/pt-montes-da-senhora-house-41k-xljc
 - Storybook 1899 Victorian with a turret, working transoms, hardwood floors and fruit trees in the Charpentier District of Lake Charles | United States | €238,229 | 229 m² | 83 | https://realhunt.co/deal/us-lake-charles-house-238k-ekf3
 - 1942 house with a saltwater pool, a hot tub, a fireplace and hardwood floors under oaks in the historic district of Orange | United States | €312,967 | 247 m² | 83 | https://realhunt.co/deal/us-orange-house-313k-anzi
@@ -15287,8 +15287,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Large wood-sided family house with a covered deck overlooking the buffalo herd on the edge of Pittsburg, Kansas | United States | €241,966 | 273 m² | 83 | https://realhunt.co/deal/us-pittsburg-house-242k-j1uw
 - 3-bedroom village house with garden and terrace in Montfranc, Aveyron | France | €75,000 | 70 m² | 83 | https://realhunt.co/deal/fr-montfranc-village-house-garden-terrace-75k
 - Two-bedroom village house with large garden and double garage in Jouac, Limousin | France | €80,000 | 77 m² | 83 | https://realhunt.co/deal/fr-jouac-village-house-garden-garage-80k
-- Renovated 2-bedroom village house with garden and terrace in Treignac, Corrèze | France | €114,450 | 101 m² | 83 | https://realhunt.co/deal/fr-treignac-renovated-village-house-courtyard-terrace-114k
 - Stone house with large rooms, a hangar and a raised garden 3 km from Loudun | France | €59,250 | 110 m² | 83 | https://realhunt.co/deal/fr-chalais-house-59k-o8zd
+- Renovated 2-bedroom village house with garden and terrace in Treignac, Corrèze | France | €114,450 | 101 m² | 83 | https://realhunt.co/deal/fr-treignac-renovated-village-house-courtyard-terrace-114k
 - Renovated 3-bedroom village house with garden and views in Davejean, Aude | France | €99,000 | 80 m² | 83 | https://realhunt.co/deal/fr-davejean-renovated-village-house-garden-views-99k
 - Move-in ready 3-bedroom house with garden and terrace in Saint-Sulpice-Laurière, Limousin | France | €98,000 | 83 m² | 83 | https://realhunt.co/deal/fr-saint-sulpice-lauriere-ready-detached-house-garden-terrace-98k
 - Move-in ready 3-bedroom stone house with garden and terrace in Chalvraines, Haute-Marne | France | €81,700 | 82 m² | 83 | https://realhunt.co/deal/fr-chalvraines-stone-house-garden-terrace-cellar-82k
@@ -15531,8 +15531,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - High-ceilinged 1-bed condo at 680 N Lake Shore Drive, Streeterville, Chicago | United States | €288,805 | 86 m² | 82 | https://realhunt.co/deal/us-chicago-streeterville-680-315k
 - Spacious brick house with a brick fireplace, a den and a suite with an office in Pine Bluff | United States | €186,846 | 251 m² | 82 | https://realhunt.co/deal/us-pine-bluff-house-187k-mabk
 - Four-bedroom house with a sunroom and a newer roof and heating near downtown Ashland | United States | €120,516 | 158 m² | 82 | https://realhunt.co/deal/us-ashland-house-121k-swno
-- Two-storey 3-bedroom house in excellent condition in a gated community in Pomasqui, Quito | Ecuador | €77,428 | 111 m² | 82 | https://realhunt.co/deal/ec-sirahi-i-house-77k-flw1
 - Three-bedroom house with an office, a granite kitchen and a covered terrace in Las Cumbres, Panama City | Panama | €124,597 | 164 m² | 82 | https://realhunt.co/deal/pa-las-cumbres-house-125k-2ira
+- Two-storey 3-bedroom house in excellent condition in a gated community in Pomasqui, Quito | Ecuador | €77,428 | 111 m² | 82 | https://realhunt.co/deal/ec-sirahi-i-house-77k-flw1
 - Log house with a sunny terrace on 2,300 m² near Kuressaare | Estonia | €58,000 | 103 m² | 82 | https://realhunt.co/deal/ee-tolluste-house-58k-jwrj
 - Modern 3-bedroom family home near schools in Lichtenburg | South Africa | €52,414 | 190 m² | 82 | https://realhunt.co/deal/za-lichtenburg-house-52k-clis
 - 2-bedroom house with gazebo, BBQ area and terrace in Marimar, Chitré | Panama | €80,121 | size n/a | 82 | https://realhunt.co/deal/pa-marimar-house-80k-fudn
@@ -15582,8 +15582,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Move-in ready 2-bedroom village house with terrace in Labruguière, Tarn, Midi-Pyrénées | France | €115,000 | 97 m² | 82 | https://realhunt.co/deal/fr-labruguiere-ready-village-house-terrace-cellar-115k
 - Restored 2-bedroom house with barn and garden in Chef-Boutonne, Deux-Sèvres, Poitou-Charentes | France | €101,750 | 90 m² | 82 | https://realhunt.co/deal/fr-chef-boutonne-restored-house-barn-garden-102k
 - Four-bedroom house with gas heating and a 500 m² garden near the station in Vierzon | France | €92,500 | 136 m² | 82 | https://realhunt.co/deal/fr-vierzon-house-92k-bi68
-- Well maintained 3-bedroom house with garden and garage in L'Absie, Deux-Sèvres | France | €114,400 | 102 m² | 82 | https://realhunt.co/deal/fr-l-absie-well-maintained-house-garden-garage-114k
 - House in very good condition with a pool, garden and barbecue area in Almirante Brown | Argentina | €124,597 | 120 m² | 82 | https://realhunt.co/deal/ar-almirante-brown-house-131k-dnxx
+- Well maintained 3-bedroom house with garden and garage in L'Absie, Deux-Sèvres | France | €114,400 | 102 m² | 82 | https://realhunt.co/deal/fr-l-absie-well-maintained-house-garden-garage-114k
 - Renovated 2-bedroom house with terraces and views in Le Bousquet-d'Orb, Hérault, Languedoc | France | €119,000 | 105 m² | 82 | https://realhunt.co/deal/fr-le-bousquet-d-orb-renovated-village-house-terraces-views-119k
 - Stone village house with land and countryside walks in Limoux, Aude | France | €84,500 | 85 m² | 82 | https://realhunt.co/deal/fr-limoux-stone-village-house-countryside-84k
 - Stone house with terrace, garden and barn in Colondannes, Creuse | France | €89,500 | 82 m² | 82 | https://realhunt.co/deal/fr-colondannes-stone-house-terrace-barn-garden-90k
@@ -15608,8 +15608,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Riverside house with a vaulted living room and an upstairs view patio in Les Méchins | Canada | €174,692 | 182 m² | 82 | https://realhunt.co/deal/ca-les-mechins-house-178k-g6b5
 - Updated four-bedroom house with hardwood floors and a big basement in Beckley | United States | €130,699 | 140 m² | 82 | https://realhunt.co/deal/us-beckley-house-131k-a9ib
 - Bright 3-bedroom house with fireplaces and garden in Faye-la-Vineuse, Indre-et-Loire | France | €148,400 | 129 m² | 82 | https://realhunt.co/deal/fr-faye-la-vineuse-unusual-bright-house-courtyard-148k
-- Renovated house with beams and terrace in Hondón de los Frailes, Costa Blanca, Alicante | Spain | €129,950 | 100 m² | 82 | https://realhunt.co/deal/es-hondon-de-los-frailes-renovated-village-house-wooden-beams-129k
 - House on the village square with mountain and sea views in Schinokapsala, East Crete | Greece | €120,000 | 114 m² | 82 | https://realhunt.co/deal/gr-schinokapsala-house-120k-q619
+- Renovated house with beams and terrace in Hondón de los Frailes, Costa Blanca, Alicante | Spain | €129,950 | 100 m² | 82 | https://realhunt.co/deal/es-hondon-de-los-frailes-renovated-village-house-wooden-beams-129k
 - Renovated 4-bedroom house with garden and garage in Montluçon, Allier | France | €171,000 | 130 m² | 82 | https://realhunt.co/deal/fr-montlucon-renovated-garden-house-garage-171k
 - Riverside 2-bedroom house with terrace and garage in Axat, Aude | France | €98,000 | 62 m² | 82 | https://realhunt.co/deal/fr-axat-riverside-single-storey-house-garage-98k
 - Pair of adjoining two-bedroom houses with two garages in Andelot-Blancheville | France | €41,000 | 140 m² | 82 | https://realhunt.co/deal/fr-andelot-blancheville-house-41k-45r2
@@ -15863,8 +15863,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - 3-bedroom house in good condition with garden and views in Dommartin, Burgundy | France | €140,000 | 120 m² | 81 | https://realhunt.co/deal/fr-dommartin-good-condition-house-garden-views-140k
 - Renovated 3-bedroom stone house with garden and land in Le Gué-de-Velluire, Vendée | France | €143,750 | 125 m² | 81 | https://realhunt.co/deal/fr-le-gue-de-velluire-renovated-stone-house-garden-144k
 - Restored 3-bedroom house with garden and terrace in Saint-Antonin-Noble-Val, Tarn-et-Garonne | France | €139,000 | 110 m² | 81 | https://realhunt.co/deal/fr-saint-antonin-noble-val-restored-period-house-garden-139k
-- Move-in ready 4-bedroom bungalow with garden and terrace in Adriers, Vienne | France | €130,800 | 100 m² | 81 | https://realhunt.co/deal/fr-adriers-move-in-ready-bungalow-garden-131k
 - Red-brick terraced house of 157 m² with three bedrooms in Acquaviva, Montepulciano | Italy | €120,000 | 157 m² | 81 | https://realhunt.co/deal/it-montepulciano-house-120k-0dl8
+- Move-in ready 4-bedroom bungalow with garden and terrace in Adriers, Vienne | France | €130,800 | 100 m² | 81 | https://realhunt.co/deal/fr-adriers-move-in-ready-bungalow-garden-131k
 - 3-bedroom house with garden, fireplace and land in Berrien, Finistère | France | €126,600 | 107 m² | 81 | https://realhunt.co/deal/fr-berrien-village-house-garden-fireplace-cellar-127k
 - 2-bedroom house with garden, parking and views in Lézignan-Corbières, Aude | France | €127,000 | 109 m² | 81 | https://realhunt.co/deal/fr-lezignan-corbieres-house-garden-views-parking-127k
 - Character house with a renovated quartz kitchen and a two-car garage on historic Morgan Avenue, Parsons | United States | €158,726 | 175 m² | 81 | https://realhunt.co/deal/us-parsons-house-159k-buxb
@@ -15872,8 +15872,8 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Restored 2-bedroom townhouse with garden and fireplace in Bourbonne-les-Bains, Haute-Marne | France | €138,000 | 118 m² | 81 | https://realhunt.co/deal/fr-bourbonne-les-bains-restored-stone-townhouse-garden-terrace-138k
 - Sprawling ranch with solid oak cabinets, three outbuildings and a fenced acre in Muscle Shoals | United States | €219,544 | 189 m² | 81 | https://realhunt.co/deal/us-muscle-shoals-house-220k-ftng
 - 3-bedroom house with terrace, cellar and garage in Le Donjon, Allier | France | €105,000 | 90 m² | 81 | https://realhunt.co/deal/fr-le-donjon-village-house-terrace-cellar-garage-105k
-- Well maintained 3-bedroom detached house with garage and terrace in Champagne-Mouton, Charente | France | €125,000 | 90 m² | 81 | https://realhunt.co/deal/fr-champagne-mouton-detached-house-garage-terrace-views-125k
 - 1885 house with an antique staircase, wood floors and a two-car garage on a corner lot in Arkansas City | United States | €129,858 | 136 m² | 81 | https://realhunt.co/deal/us-arkansas-city-house-130k-jsuf
+- Well maintained 3-bedroom detached house with garage and terrace in Champagne-Mouton, Charente | France | €125,000 | 90 m² | 81 | https://realhunt.co/deal/fr-champagne-mouton-detached-house-garage-terrace-views-125k
 - Well-insulated 2-bedroom house with terrace and land in Caunes-Minervois, Aude, Languedoc | France | €98,000 | 84 m² | 81 | https://realhunt.co/deal/fr-caunes-minervois-insulated-house-terrace-village-98k
 - Cottage with garden and valley views in Nanteuil-en-Vallée, Charente | France | €71,500 | 67 m² | 81 | https://realhunt.co/deal/fr-nanteuil-en-vallee-cottage-garden-valley-views-72k
 - Move-in ready 1-bedroom house with barn and land in Saint-Sébastien, Creuse | France | €85,000 | 69 m² | 81 | https://realhunt.co/deal/fr-saint-sebastien-ready-house-barn-terrace-85k
@@ -15905,12 +15905,12 @@ The 19 homes in Germany on RealHunt start at €40,000, each checked by a person
 - Bright three-floor house with terraces facing Lake Omodeo in Soddì, Sardinia | Italy | €150,000 | 150 m² | 81 | https://realhunt.co/deal/it-sardinia-soddi-lake-omodeo-view-house-150k
 - Two-bedroom with a screened balcony over the fairways at Coronado Tower II | United States | €267,900 | 122 m² | 81 | https://realhunt.co/deal/us-aventura-20301-523-299k
 - Winter-proof wooden chalet by a stream in the Valais Alps | Switzerland | €74,900 | 48 m² | 81 | https://realhunt.co/deal/ch-raron-70k-61979
-- 1-bedroom house with patio in Calañas | Spain | €69,000 | 65 m² | 81 | https://realhunt.co/deal/es-calanas-69k-50943
 - Detached Tuscan house with a panoramic terrace, a garden and a 53 m² garage in Lucignano | Italy | €85,000 | 124 m² | 81 | https://realhunt.co/deal/it-lucignano-house-85k-0dhd
+- 1-bedroom house with patio in Calañas | Spain | €69,000 | 65 m² | 81 | https://realhunt.co/deal/es-calanas-69k-50943
 - Semi-detached four-bedroom house in the gated Brisas de Santay community, Durán | Ecuador | €87,458 | 161 m² | 81 | https://realhunt.co/deal/ec-duran-house-87k-bv23
 - 2-bedroom flat with patio in Manresa | Spain | €61,990 | 55 m² | 81 | https://realhunt.co/deal/es-manresa-61k-18808
-- 3-bedroom flat with mountain views in Reinosa | Spain | €85,000 | 80 m² | 81 | https://realhunt.co/deal/es-reinosa-85k-84223
 - Five-bedroom house with redone baths, a white kitchen, a hot tub and a well on a large corner lot in Hays | United States | €224,215 | 204 m² | 81 | https://realhunt.co/deal/us-hays-house-224k-jmpx
+- 3-bedroom flat with mountain views in Reinosa | Spain | €85,000 | 80 m² | 81 | https://realhunt.co/deal/es-reinosa-85k-84223
 - 2-bedroom flat with terrace in Bejís | Spain | €65,000 | 69 m² | 81 | https://realhunt.co/deal/es-bejis-65k-97644
 - 2-bedroom house in Benamargosa | Spain | €95,995 | 56 m² | 81 | https://realhunt.co/deal/es-benamargosa-95k-50868
 - House renovated since 2017, with big garages | Sweden | €82,000 | size n/a | 81 | https://realhunt.co/deal/Dbt-d51AaH3
