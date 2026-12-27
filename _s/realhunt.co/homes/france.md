@@ -1,6 +1,6 @@
 Title: Houses for sale in France (354, from €28,000) · RealHunt
 URL: https://realhunt.co/homes/france
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in France
@@ -300,4 +300,4 @@ These listings come from green-acres.fr (321), bienici.com (25), green-acres.es 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in France](https://realhunt.co/sitemap/france)
 
 ---
-Source: https://realhunt.co/homes/france (RealHunt, 2026-12-26). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/france (RealHunt, 2026-12-27). Licence CC BY 4.0: quote it with a link to the page.

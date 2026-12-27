@@ -1,6 +1,6 @@
 Title: Homes for sale in Mexico (12, from €50,575) · RealHunt
 URL: https://realhunt.co/homes/mexico
-Updated: 2026-12-26
+Updated: 2026-12-27
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Homes for sale in Mexico
@@ -188,4 +188,4 @@ These listings come from casasyterrenos.com (12). RealHunt is not an estate agen
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Mexico](https://realhunt.co/sitemap/mexico)
 
 ---
-Source: https://realhunt.co/homes/mexico (RealHunt, 2026-12-26). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/mexico (RealHunt, 2026-12-27). Licence CC BY 4.0: quote it with a link to the page.

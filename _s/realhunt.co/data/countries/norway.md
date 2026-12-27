@@ -1,8 +1,8 @@
 # Cheap homes in Norway: key facts and every home on RealHunt
 
-On 26 December 2026, RealHunt lists 15 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 15 homes is €149,647 (€649 per m², from the 14 homes with a known size); the cheapest costs €65,431 and the most expensive €215,679. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
+On 27 December 2026, RealHunt lists 15 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 15 homes is €149,647 (€649 per m², from the 14 homes with a known size); the cheapest costs €65,431 and the most expensive €215,679. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/norway · Updated 26 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/norway · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://rea
 | Taxes and fees to buy | 2.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there. |
 | Yearly property tax | Some municipalities charge property tax (eiendomsskatt), at most 4 per mille of the value after a reduction of at least 30%, and some also give a basic deduction; many charge nothing. |
-| Date of these figures | 26 December 2026 |
+| Date of these figures | 27 December 2026 |
 
 ## Costs and taxes
 

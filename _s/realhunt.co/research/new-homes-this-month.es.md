@@ -1,10 +1,10 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 26 de diciembre de 2026, se añadieron 2.032 casas a RealHunt, en 45 países. La mayoría están en Estados Unidos (818), Dinamarca (273) y Suecia (182). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 27 de diciembre de 2026, se añadieron 2.032 casas a RealHunt, en 45 países. La mayoría están en Estados Unidos (818), Dinamarca (273) y Suecia (182). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
-Actualizado el 26 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
+Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
 
 ## La tabla
 

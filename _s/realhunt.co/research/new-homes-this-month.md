@@ -1,10 +1,10 @@
 # New homes on RealHunt in December 2026, by country
 
-2,032 homes were added to RealHunt in December 2026 up to 26 December 2026, in 45 countries. Most are in the United States (818), Denmark (273), Sweden (182). The cheapest is Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit in Laplae, Uttaradit (€15,065) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
+2,032 homes were added to RealHunt in December 2026 up to 27 December 2026, in 45 countries. Most are in the United States (818), Denmark (273), Sweden (182). The cheapest is Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit in Laplae, Uttaradit (€15,065) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 
-Updated 26 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
+Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
 
 ## The table
 

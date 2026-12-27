@@ -1,6 +1,6 @@
 Título: Casas en venta en Grecia (119, desde 38.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/greece
-Actualizado: 2026-12-26
+Actualizado: 2026-12-27
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Grecia
@@ -270,4 +270,4 @@ Estos anuncios proceden de green-acres.fr (52), green-acres.gr (47), green-acres
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Grecia](https://realhunt.co/es/sitemap/greece)
 
 ---
-Fuente: https://realhunt.co/es/homes/greece (RealHunt, 2026-12-26). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/greece (RealHunt, 2026-12-27). Licencia CC BY 4.0: se puede citar con un enlace a la página.
