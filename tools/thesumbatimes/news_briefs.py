@@ -4,12 +4,217 @@
 WA = "https://www.waingapu.com/"
 BRIEFS = [
 {'section': 'travel',
+ 'slug': 'bmkg-waves-2-5-metres-ntt-waters-sumba-strait-savu-sea-27-30-december-2026',
+ 'date': '2026-12-28',
+ 'time': '06:00',
+ 'dateline': 'KUPANG',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'bmkg-olas-2-5-metros-aguas-ntt-estrecho-sumba-mar-savu-27-30-diciembre-2026',
+           'id': 'bmkg-gelombang-2-5-meter-perairan-ntt-selat-sumba-laut-sawu-27-30-desember-2026'},
+ 'keywords': {'en': ['Sumba waves forecast',
+                     'BMKG wave forecast NTT',
+                     'Sumba Strait waves',
+                     'Savu Sea waves',
+                     'Sumba ferry weather New Year 2027'],
+              'es': ['pronóstico de olas Sumba',
+                     'BMKG olas NTT',
+                     'oleaje estrecho de Sumba',
+                     'oleaje mar de Savu',
+                     'tiempo ferri Sumba Año Nuevo 2027'],
+              'id': ['prakiraan gelombang Sumba',
+                     'BMKG gelombang 2,5 meter NTT',
+                     'gelombang Selat Sumba',
+                     'gelombang Laut Sawu',
+                     'cuaca laut Sumba Tahun Baru 2027']},
+ 'en': {'title': 'BMKG: waves up to 2.5 m possible around Sumba until 30 December',
+        'dek': 'A BMKG forecast reported by ANTARA warns of 1.25 to 2.5 m waves in the Sumba Strait, the Savu Sea and south '
+               'of Sumba from 27 to 30 December.',
+        'answer': 'BMKG forecasts waves of 1.25 to 2.5 metres in parts of NTT waters, including the western Sumba Strait, '
+                  'the Savu Sea and the waters south of Sumba, from Sunday 27 to Wednesday 30 December 2026, ANTARA Kupang '
+                  'reported. Winds of 6 to 35 knots are expected, strongest in the Sumba Strait and the Savu Sea.',
+        'keys': ['BMKG forecasts waves of up to 2.5 metres in NTT waters from Sunday 27 to Wednesday 30 December 2026.',
+                 'Waves of 1.25 to 2.5 metres are expected in the western Sumba Strait, the Savu Sea and the waters south '
+                 'of Sumba, among other areas.',
+                 'Winds mostly blow from west to north at 6 to 35 knots, strongest in the Sumba Strait and the Savu Sea.',
+                 'BMKG links the conditions to a low-pressure system, an equatorial Rossby wave and the Madden-Julian '
+                 'Oscillation.',
+                 'Fishing boats should be cautious from 15 knots or 1.25 m waves, and barges from 16 knots or 1.5 m.'],
+        'visitors': 'Check the maritime forecast on the day before any boat or ferry trip until 30 December, ask the '
+                    'operator about its limits and keep a time margin for onward flights.',
+        'faq': [['How high could the waves around Sumba be?',
+                 'BMKG forecasts 1.25 to 2.5 metres in the western Sumba Strait, the Savu Sea and the waters south of Sumba '
+                 'from 27 to 30 December 2026, according to ANTARA Kupang.'],
+                ['Where can I check the maritime forecast?',
+                 'BMKG Tenau Kupang publishes it at maritime.ntt.bmkg.go.id, by telephone on 0812-1512-2192 and on '
+                 'Instagram at @bmkg.maritim.tenau.']],
+        'body': '<p>Waves of up to 2.5 metres are possible in waters around East Nusa Tenggara (NTT), including the sea '
+                'around Sumba, from Sunday 27 to Wednesday 30 December 2026, according to a forecast from the Meteorology, '
+                'Climatology and Geophysics Agency (BMKG) reported by ANTARA Kupang. Times are WITA (UTC+8). The report is '
+                'the only source for this story and we have not seen the BMKG bulletin itself.</p><h2>Where the waves could '
+                'be highest</h2><p>BMKG expects waves of 1.25 to 2.5 metres in several areas: the southern Sape Strait, the '
+                'waters south of Flores, the western Sumba Strait, the Savu Sea, the waters south of Sumba, the waters '
+                'north and south of Sabu-Raijua, the north of Kupang-Rote and the south of Timor-Rote. Winds mostly blow '
+                'from west to north at 6 to 35 knots. The strongest winds are expected in the Sape Strait, around Labuan '
+                'Bajo and Komodo National Park, north Flores, the Flores-Lamakera route, Pantar, Alor, the Sumba Strait, '
+                'the Savu Sea and the Pukuafu Strait.</p><h2>Why the sea is rougher</h2><p>BMKG links the conditions to a '
+                'low-pressure system in the Indian Ocean, south-east of Timor or north of Australia, together with an '
+                'active equatorial Rossby wave and the Madden-Julian Oscillation, both of which feed cloud and rain. It '
+                'also warns that cumulonimbus clouds can raise waves locally and change the wind abruptly.</p><h2>BMKG '
+                'safety thresholds</h2><p>The agency advises fishing boats to be cautious when the wind reaches 15 knots or '
+                'waves reach 1.25 metres, and barge operators when the wind reaches 16 knots or waves reach 1.5 metres. The '
+                'head of the Tenau Kupang Maritime Meteorological Station, Yandri Anderudson Tungga, said the latest '
+                'information is on maritime.ntt.bmkg.go.id, by telephone on 0812-1512-2192 and on Instagram at '
+                '@bmkg.maritim.tenau. The report does not say whether any ferry or flight has been changed. Earlier notes '
+                'on the <a href="/en/travel/bmkg-moderate-waves-sumba-strait-savu-sea-17-20-november-2026/">November wave '
+                'forecast</a>, the <a '
+                'href="/en/travel/waingapu-port-forkopimda-inspection-ferry-christmas-new-year-2026/">Waingapu port '
+                'inspection before Christmas</a> and the <a '
+                'href="/en/living/ntt-extreme-weather-cyclone-outlook-sumba-early-2027/">weather outlook for early 2027</a> '
+                'give more background.</p><h2>What it means for visitors, residents and investors</h2><p>This is a forecast '
+                'of possible conditions, not a ban on sailing. Visitors planning boat trips, ferry crossings or surf and '
+                'snorkel days around Sumba until 30 December should check the maritime forecast on the day, ask the '
+                'operator about its own limits and keep a margin in the schedule for onward flights, since the forecast '
+                'covers the busy New Year period. Residents with fishing or small cargo boats are in the group BMKG '
+                'addresses directly, and the thresholds above are the ones to watch. For investors, the item is a reminder '
+                'that sea transport and coastal tourism on this island are exposed to seasonal weather, which matters for '
+                'schedules and for operators who depend on boats; it gives no data on any specific route or business.</p>'},
+ 'es': {'title': 'BMKG: posibles olas de hasta 2,5 m alrededor de Sumba hasta el 30 de diciembre',
+        'dek': 'Un pronóstico de BMKG que recoge ANTARA avisa de olas de 1,25 a 2,5 m en el estrecho de Sumba, el mar de '
+               'Savu y el sur de Sumba del 27 al 30 de diciembre.',
+        'answer': 'BMKG pronostica olas de 1,25 a 2,5 metros en partes de las aguas de NTT, entre ellas el oeste del '
+                  'estrecho de Sumba, el mar de Savu y las aguas al sur de Sumba, del domingo 27 al miércoles 30 de '
+                  'diciembre de 2026, según ANTARA Kupang. Se esperan vientos de 6 a 35 nudos, más fuertes en el estrecho '
+                  'de Sumba y el mar de Savu.',
+        'keys': ['BMKG pronostica olas de hasta 2,5 metros en aguas de NTT del domingo 27 al miércoles 30 de diciembre de '
+                 '2026.',
+                 'Se esperan olas de 1,25 a 2,5 metros en el oeste del estrecho de Sumba, el mar de Savu y las aguas al sur '
+                 'de Sumba, entre otras zonas.',
+                 'El viento sopla sobre todo del oeste al norte, de 6 a 35 nudos, y es más fuerte en el estrecho de Sumba y '
+                 'el mar de Savu.',
+                 'BMKG lo relaciona con un sistema de bajas presiones, una onda de Rossby ecuatorial y la oscilación de '
+                 'Madden-Julian.',
+                 'Los barcos de pesca deben extremar la cautela desde 15 nudos u olas de 1,25 m, y las gabarras desde 16 '
+                 'nudos o 1,5 m.'],
+        'visitors': 'Consulta el pronóstico marítimo el mismo día antes de cualquier excursión en barco o travesía en ferri '
+                    'hasta el 30 de diciembre, pregunta al operador por sus límites y deja margen para los vuelos de '
+                    'conexión.',
+        'faq': [['¿Qué altura pueden alcanzar las olas alrededor de Sumba?',
+                 'BMKG pronostica de 1,25 a 2,5 metros en el oeste del estrecho de Sumba, el mar de Savu y las aguas al sur '
+                 'de Sumba del 27 al 30 de diciembre de 2026, según ANTARA Kupang.'],
+                ['¿Dónde puedo consultar el pronóstico marítimo?',
+                 'BMKG Tenau Kupang lo publica en maritime.ntt.bmkg.go.id, por teléfono en el 0812-1512-2192 y en Instagram '
+                 'en @bmkg.maritim.tenau.']],
+        'body': '<p>Pueden darse olas de hasta 2,5 metros en aguas de Nusa Tenggara Oriental (NTT), incluido el mar '
+                'alrededor de Sumba, del domingo 27 al miércoles 30 de diciembre de 2026, según un pronóstico de la Agencia '
+                'de Meteorología, Climatología y Geofísica (BMKG) que recoge ANTARA Kupang. Las horas son WITA (UTC+8). La '
+                'noticia es la única fuente de esta información y no hemos visto el boletín de BMKG.</p><h2>Dónde podrían '
+                'ser más altas</h2><p>BMKG espera olas de 1,25 a 2,5 metros en varias zonas: el sur del estrecho de Sape, '
+                'las aguas al sur de Flores, el oeste del estrecho de Sumba, el mar de Savu, las aguas al sur de Sumba, las '
+                'aguas al norte y al sur de Sabu-Raijua, el norte de Kupang-Rote y el sur de Timor-Rote. El viento sopla '
+                'sobre todo del oeste al norte, de 6 a 35 nudos. Los vientos más fuertes se esperan en el estrecho de Sape, '
+                'alrededor de Labuan Bajo y el Parque Nacional de Komodo, el norte de Flores, la ruta Flores-Lamakera, '
+                'Pantar, Alor, el estrecho de Sumba, el mar de Savu y el estrecho de Pukuafu.</p><h2>Por qué el mar está '
+                'más agitado</h2><p>BMKG lo relaciona con un sistema de bajas presiones en el océano Índico, al sureste de '
+                'Timor o al norte de Australia, junto con una onda de Rossby ecuatorial activa y la oscilación de '
+                'Madden-Julian, que favorecen nubes y lluvia. Avisa además de que los cumulonimbos pueden elevar las olas '
+                'de forma local y cambiar el viento de repente.</p><h2>Umbrales de seguridad de BMKG</h2><p>La agencia '
+                'recomienda cautela a los barcos de pesca cuando el viento llega a 15 nudos o las olas a 1,25 metros, y a '
+                'las gabarras cuando el viento llega a 16 nudos o las olas a 1,5 metros. El jefe de la estación '
+                'meteorológica marítima de Tenau Kupang, Yandri Anderudson Tungga, indicó que la información está en '
+                'maritime.ntt.bmkg.go.id, por teléfono en el 0812-1512-2192 y en Instagram en @bmkg.maritim.tenau. La '
+                'noticia no dice si se ha cambiado algún ferri o vuelo. Hay más contexto en el <a '
+                'href="/es/travel/bmkg-oleaje-moderado-estrecho-sumba-mar-savu-17-20-noviembre-2026/">pronóstico de olas de '
+                'noviembre</a>, la <a '
+                'href="/es/travel/puerto-waingapu-inspeccion-forkopimda-ferri-navidad-ano-nuevo-2026/">inspección del '
+                'puerto de Waingapu antes de Navidad</a> y la <a '
+                'href="/es/living/perspectiva-clima-extremo-ciclones-ntt-sumba-principios-2027/">perspectiva meteorológica '
+                'de principios de 2027</a>.</p><h2>Qué significa para visitantes, residentes e inversores</h2><p>Es un '
+                'pronóstico de condiciones posibles, no una prohibición de navegar. Quien tenga previstas excursiones en '
+                'barco, travesías en ferri o días de surf y snorkel en Sumba hasta el 30 de diciembre debería consultar el '
+                'pronóstico marítimo el mismo día, preguntar al operador por sus propios límites y dejar margen en el '
+                'calendario para los vuelos de conexión, porque el pronóstico cubre la época de más movimiento de Año '
+                'Nuevo. Los residentes con barcos de pesca o de carga pequeños están entre quienes BMKG avisa de forma '
+                'directa, y los umbrales de arriba son los que conviene vigilar. Para los inversores, la noticia recuerda '
+                'que el transporte marítimo y el turismo costero de la isla dependen del tiempo estacional, algo relevante '
+                'para horarios y para operadores que dependen de barcos; no aporta datos de ninguna ruta ni negocio '
+                'concretos.</p>'},
+ 'id': {'title': 'BMKG: gelombang hingga 2,5 m berpotensi di sekitar Sumba hingga 30 Desember',
+        'dek': 'Prakiraan BMKG yang diberitakan ANTARA memperingatkan gelombang 1,25 hingga 2,5 m di Selat Sumba, Laut '
+               'Sawu, dan selatan Sumba pada 27 hingga 30 Desember.',
+        'answer': 'BMKG memprakirakan gelombang 1,25 hingga 2,5 meter di sebagian perairan NTT, termasuk Selat Sumba bagian '
+                  'barat, Laut Sawu, dan perairan selatan Sumba, mulai Minggu 27 hingga Rabu 30 Desember 2026, lapor ANTARA '
+                  'Kupang. Angin 6 hingga 35 knot diperkirakan, tertinggi di Selat Sumba dan Laut Sawu.',
+        'keys': ['BMKG memprakirakan gelombang hingga 2,5 meter di perairan NTT mulai Minggu 27 hingga Rabu 30 Desember '
+                 '2026.',
+                 'Gelombang 1,25 hingga 2,5 meter diprakirakan di Selat Sumba bagian barat, Laut Sawu, dan perairan selatan '
+                 'Sumba, antara lain.',
+                 'Angin umumnya bertiup dari barat ke utara 6 hingga 35 knot, tertinggi di Selat Sumba dan Laut Sawu.',
+                 'BMKG mengaitkannya dengan sistem tekanan rendah, gelombang Rossby ekuator, dan Madden-Julian Oscillation.',
+                 'Perahu nelayan perlu waspada sejak angin 15 knot atau gelombang 1,25 m, dan tongkang sejak 16 knot atau '
+                 '1,5 m.'],
+        'visitors': 'Cek prakiraan maritim pada hari keberangkatan sebelum naik perahu atau feri hingga 30 Desember, '
+                    'tanyakan batas aman kepada operator, dan sisakan waktu cadangan untuk penerbangan lanjutan.',
+        'faq': [['Setinggi apa gelombang di sekitar Sumba?',
+                 'BMKG memprakirakan 1,25 hingga 2,5 meter di Selat Sumba bagian barat, Laut Sawu, dan perairan selatan '
+                 'Sumba pada 27 hingga 30 Desember 2026, menurut ANTARA Kupang.'],
+                ['Di mana saya bisa mengecek prakiraan maritim?',
+                 'BMKG Tenau Kupang menerbitkannya di maritime.ntt.bmkg.go.id, telepon 0812-1512-2192, dan Instagram '
+                 '@bmkg.maritim.tenau.']],
+        'body': '<p>Gelombang setinggi hingga 2,5 meter berpotensi terjadi di perairan Nusa Tenggara Timur (NTT), termasuk '
+                'laut di sekitar Sumba, mulai Minggu 27 hingga Rabu 30 Desember 2026, menurut prakiraan Badan Meteorologi, '
+                'Klimatologi, dan Geofisika (BMKG) yang diberitakan ANTARA Kupang. Waktu dalam WITA (UTC+8). Berita ini '
+                'satu-satunya sumber kami dan kami belum melihat buletin BMKG-nya langsung.</p><h2>Wilayah gelombang '
+                'tertinggi</h2><p>BMKG memprakirakan gelombang 1,25 hingga 2,5 meter di beberapa wilayah: Selat Sape bagian '
+                'selatan, perairan selatan Flores, Selat Sumba bagian barat, Laut Sawu, perairan selatan Sumba, perairan '
+                'utara dan selatan Sabu-Raijua, utara Kupang-Rote, dan selatan Timor-Rote. Angin umumnya bertiup dari barat '
+                'ke utara dengan kecepatan 6 hingga 35 knot. Angin tertinggi diprakirakan di Selat Sape, sekitar Labuan '
+                'Bajo dan Taman Nasional Komodo, utara Flores, Flores-Lamakera, Pantar, Alor, Selat Sumba, Laut Sawu, dan '
+                'Selat Pukuafu.</p><h2>Penyebab laut lebih bergelora</h2><p>BMKG mengaitkannya dengan sistem tekanan rendah '
+                'di Samudra Hindia, tenggara Timor atau utara Australia, ditambah gelombang Rossby ekuator yang aktif dan '
+                'Madden-Julian Oscillation, yang mendorong pertumbuhan awan dan hujan. BMKG juga mengingatkan bahwa awan '
+                'cumulonimbus dapat menaikkan gelombang secara lokal dan mengubah arah serta kecepatan angin secara '
+                'tiba-tiba.</p><h2>Batas kewaspadaan BMKG</h2><p>BMKG mengimbau perahu nelayan waspada saat angin mencapai '
+                '15 knot atau gelombang 1,25 meter, dan kapal tongkang saat angin mencapai 16 knot atau gelombang 1,5 '
+                'meter. Kepala Stasiun Meteorologi Maritim Tenau Kupang, Yandri Anderudson Tungga, menyebut informasi '
+                'terbaru ada di maritime.ntt.bmkg.go.id, telepon 0812-1512-2192, dan Instagram @bmkg.maritim.tenau. Berita '
+                'tidak menyebut ada perubahan jadwal kapal feri atau penerbangan. Latar belakang lain ada di <a '
+                'href="/id/travel/bmkg-gelombang-sedang-selat-sumba-laut-sawu-17-20-november-2026/">prakiraan gelombang '
+                'November</a>, <a '
+                'href="/id/travel/forkopimda-sumba-timur-sidak-pelabuhan-waingapu-kapal-nataru-2026/">pemeriksaan Pelabuhan '
+                'Waingapu menjelang Natal</a>, dan <a '
+                'href="/id/living/prakiraan-cuaca-ekstrem-siklon-ntt-sumba-awal-2027/">prakiraan cuaca awal '
+                '2027</a>.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Ini prakiraan kondisi yang '
+                'mungkin terjadi, bukan larangan berlayar. Pengunjung yang berencana naik perahu, menyeberang dengan feri, '
+                'atau berselancar dan snorkeling di sekitar Sumba hingga 30 Desember sebaiknya mengecek prakiraan maritim '
+                'pada hari itu, menanyakan batas aman operator, dan menyisakan waktu cadangan untuk penerbangan lanjutan, '
+                'karena prakiraan ini mencakup masa ramai Tahun Baru. Warga dengan perahu nelayan atau kapal kargo kecil '
+                'termasuk kelompok yang disapa langsung BMKG, dan batas di atas patut dipantau. Bagi investor, berita ini '
+                'mengingatkan bahwa transportasi laut dan wisata pesisir pulau ini terpapar cuaca musiman, yang penting '
+                'bagi jadwal dan operator yang bergantung pada kapal; berita tidak memberi data tentang rute atau usaha '
+                'tertentu.</p>'},
+ 'sources': [['ANTARA Kupang: BMKG memprakirakan potensi gelombang 2,5 meter di perairan NTT (27 Dec 2026)',
+              'https://kupang.antaranews.com/berita/210650/bmkg-memprakirakan-potensi-gelombang-25-meter-di-perairan-ntt'],
+             ['BMKG Maritime Meteorology NTT (Tenau Kupang station)', 'https://maritime.ntt.bmkg.go.id']],
+ 'image': {'ai': False,
+           'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Mangrove_at_Walakeri_Becah.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo: mangroves at dusk on Walakeri Beach, East Sumba. It does not show the forecast '
+                             'conditions. Photo: 06Ivonne, CC BY-SA 4.0, via Wikimedia Commons.',
+                       'es': 'Foto de archivo: manglares al atardecer en la playa de Walakeri, Sumba Oriental. No muestra '
+                             'las condiciones del pronóstico. Foto: 06Ivonne, CC BY-SA 4.0, vía Wikimedia Commons.',
+                       'id': 'Foto arsip: hutan bakau saat senja di Pantai Walakeri, Sumba Timur. Foto ini tidak '
+                             'menunjukkan kondisi prakiraan. Foto: 06Ivonne, CC BY-SA 4.0, melalui Wikimedia Commons.'}}},
+{'section': 'travel',
  'slug': 'waingapu-airport-police-drug-checks-crew-arrivals-umk-2026',
  'date': '2026-12-27',
  'time': '06:00',
  'dateline': 'WAINGAPU',
  'kind': 'brief',
- 'top': True,
  'slugs': {'es': 'policia-test-drogas-tripulacion-pasajeros-aeropuerto-waingapu-umk-2026',
            'id': 'polres-sumba-timur-tes-urine-awak-pesawat-penumpang-bandara-umk-2026'},
  'keywords': {'en': ['Waingapu airport',
