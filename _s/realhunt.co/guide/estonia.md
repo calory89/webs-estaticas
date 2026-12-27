@@ -46,9 +46,9 @@ Tax on rental income: Rental income is taxed at the flat income tax rate of 22% 
 - [Estonia vs France](https://realhunt.co/countries/estonia-vs-france)
 - [Estonia vs Sweden](https://realhunt.co/countries/estonia-vs-sweden)
 - [Estonia vs Spain](https://realhunt.co/countries/estonia-vs-spain)
-- [Estonia vs Greece](https://realhunt.co/countries/estonia-vs-greece)
 - [Estonia vs Italy](https://realhunt.co/countries/estonia-vs-italy)
-- [Estonia vs Canada](https://realhunt.co/countries/canada-vs-estonia)
+- [Estonia vs Greece](https://realhunt.co/countries/estonia-vs-greece)
+- [Estonia vs Norway](https://realhunt.co/countries/estonia-vs-norway)
 
 ### Sources
 

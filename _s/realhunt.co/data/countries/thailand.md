@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 57 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 57 homes is €49,120 (€334 per m², from the 57 homes with a known size); the cheapest costs €15,065 and the most expensive €139,500. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
+On 27 December 2026, RealHunt lists 51 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 51 homes is €48,645 (€338 per m², from the 51 homes with a known size); the cheapest costs €15,065 and the most expensive €217,724. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 57 |
-| Median asking price | €49,120 |
-| Median price per m² | €334 (57 homes with a known size) |
+| Homes on RealHunt | 51 |
+| Median asking price | €48,645 |
+| Median price per m² | €338 (51 homes with a known size) |
 | Median size | 140 m² |
-| Cheapest and most expensive | €15,065 · €139,500 |
-| Median RealHunt score (70 to 98) | 84 |
+| Cheapest and most expensive | €15,065 · €217,724 |
+| Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Only flats, and only within a quota. Foreigners can own a condominium unit freehold in their own name, as long as foreign owners hold no more than 49% of the building's floor area and the money comes from abroad (a foreign exchange form for US$50,000 and above). Foreigners cannot own land, so a house is held through a registered lease of the land (up to 30 years) or another registered right. |
 | Yearly property tax | Land and building tax on the official appraised value, at rates set by use: a home that is not the owner's registered main home pays from 0.02%, and commercial or unused land pays more, up to 1.2%. |
@@ -33,7 +33,7 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 57 homes, best score first
+## The 51 homes, best score first
 
 ### Single-storey house with 300 m² of living space in Saraphi, Chiang Mai
 
@@ -42,14 +42,6 @@ Sources:
 A single-storey detached house with 300 m² of usable area in Khua Mung, Saraphi, Chiang Mai, on a plot of about 437 m², with 2 bedrooms and a bathroom. Photos show a gated drive, a garden, a large covered outdoor area and spacious tiled rooms. Asking €24,089, about €80/m².
 
 https://realhunt.co/deal/th-khua-mung-house-24k-pdfv
-
-### 2-storey house in Na Yai Am, Chanthaburi
-
-€26,431 · Na Yai Am, Chanthaburi · 348 m² · 2 bedrooms · RealHunt score 94 · added 2026-12-06
-
-A two-storey detached house in the Ua-Athorn Na Yai Am project in Chanthaburi province, with 2 bedrooms, 1 bathroom, a kitchen, a hall and parking for one car, on a 6 × 29 m plot. Photos show a newly painted house with a covered porch and clean tiled rooms. Asking €26,431, about €76/m².
-
-https://realhunt.co/deal/th-na-yai-am-house-26k-5ep2
 
 ### Move-in ready furnished 3-bedroom house with garden and parking in Saraphi, Chiang Mai
 
@@ -107,14 +99,6 @@ A single-storey detached house with about 180 m² of usable space on a 50 square
 
 https://realhunt.co/deal/th-khlong-luang-house-44k-co3d
 
-### Recently renovated three-storey townhome with four bedrooms in Sinsap Nakorn Garden, Bang Khae
-
-€56,611 · Nong Khaem, Bangkok · 200 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-20
-
-A three-storey townhome of 200 m² on a 19.8 square wah plot (79 m²) in Sinsap Nakorn Garden village, Nong Khaem (west Bangkok), recently renovated and ready to move into. Four bedrooms, three bathrooms, a living room, a kitchen and a parking space, near the Kanchanaphisek expressway, Kalpapruek market and The Mall Bang Khae. Asking 2,100,000 baht (about €56,611), about €283/m².
-
-https://realhunt.co/deal/th-bangkok-townhouse-57k-apt1
-
 ### Fully renovated corner townhome of 196 m² with an added kitchen in Pruksa Ville 79, Pathum Thani
 
 €54,078 · Pruksa Ville 79, Pathum Thani · 196 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -138,14 +122,6 @@ https://realhunt.co/deal/th-bangkok-townhouse-64k-zwa2
 A fully furnished townhouse of 220 m² in Si Racha (Chon Buri, on the Gulf coast between Bangkok and Pattaya), with four bedrooms, two bathrooms and a balcony. The estate has a garden, a gym, a swimming pool, security cameras and 24-hour guards. Asking about €68,712 (Green-Acres conversion from baht), about €312/m².
 
 https://realhunt.co/deal/th-si-racha-townhouse-69k-8va5
-
-### Renovated two-bedroom condo with pool and gym near Chiang Mai Night Bazaar
-
-€76,700 · Chang Khlan, Chiang Mai · 62 m² · 2 bedrooms · RealHunt score 86 · added 2026-11-18
-
-A 62 m² apartment with two bedrooms and two bathrooms on the 2nd floor of Tree Boutique Resort, a 77-unit building completed in 2017 in Chang Khlan, a walk from the Night Bazaar. The advert says it was fully renovated and is sold fully furnished, with a balcony. The building has a pool, gym, garden, parking and 24-hour security. Listed under the foreign freehold quota. Asking US$84,300 (about €76,700), around €1,240/m². The monthly common fee is not clearly stated in the advert, so ask the seller.
-
-https://realhunt.co/deal/th-chiang-mai-2-bed-pool-condo-77k-5379536
 
 ### Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit
 
@@ -235,30 +211,6 @@ A two-storey townhouse of 90 m² on a 16 square wah plot in Piyawararom phase 2 
 
 https://realhunt.co/deal/th-bang-bua-thong-townhouse-30k-cflg
 
-### Newly renovated two-storey townhome in Manawadee Green Park, Bang Bua Thong
-
-€42,651 · Bang Bua Thong, Nonthaburi · 120 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
-
-A newly renovated two-storey townhome of 120 m² on a 16 square wah plot (64 m²) in Manawadee Green Park on Ban Kluay-Sai Noi Road (Bang Bua Thong, Nonthaburi), partly furnished. Two bedrooms, two bathrooms and a parking space, near Sai Noi Hospital and Big C Rattanathibet. Asking about €42,651 (Green-Acres conversion from baht), about €355/m².
-
-https://realhunt.co/deal/th-bang-bua-thong-townhouse-43k-8g0w
-
-### Three-storey townhouse of 200 m² off Ramkhamhaeng 124 near the future Orange Line
-
-€59,303 · Ramkhamhaeng 124, Bangkok · 200 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-20
-
-A three-storey townhouse of 200 m² on a 17 square wah plot (68 m²) in Kedsri 2, Ramkhamhaeng 124 (Saphan Sung, east Bangkok), 150 m from Ramkhamhaeng Road and near the expressway and the future Orange Line. Four bedrooms, three bathrooms, a living room, a kitchen and a parking space, suited to living or a home office. Asking 2,200,000 baht (about €59,303), about €297/m².
-
-https://realhunt.co/deal/th-bangkok-townhouse-59k-4wco
-
-### Three-storey townhouse of 220 m² off Sukhumvit 115 near BTS Pu Chao, Samut Prakan
-
-€64,699 · Thepharak, Samut Prakan · 220 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-20
-
-A three-storey townhouse of 220 m² on a 16 square wah plot (64 m²) in Ban Chu Charoen, off Sukhumvit 115 in Thepharak (Samut Prakan, south-east of Bangkok), near BTS Pu Chao and 30 m from Big C. Three bedrooms and three bathrooms, unfurnished; Imperial Samrong is 2 km away. Asking about €64,699 (Green-Acres conversion from baht), about €294/m².
-
-https://realhunt.co/deal/th-samut-prakan-townhouse-65k-8d3b
-
 ### Roomy family house with four bedrooms near the Rojana industrial estate in Bang Pa-in
 
 €68,220 · Bang Pa-in, Ayutthaya · 260 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-20
@@ -274,14 +226,6 @@ https://realhunt.co/deal/th-bang-pa-in-house-68k-lu03
 A three-storey townhome with 360 m² of usable space on a 29 square wah plot (116 m²) off Soi Tiwanon 43 (Mueang Nonthaburi, north of Bangkok), with four bedrooms, three bathrooms and parking for two cars. Transfer fees are split 50/50. Asking 3,690,000 baht (about €99,862), about €277/m².
 
 https://realhunt.co/deal/th-nonthaburi-townhouse-100k-vz0u
-
-### Two-bedroom 85 m² pool-view condo from 2012 near Khao Takiab beach, Hua Hin
-
-€139,500 · Khao Takiab, Hua Hin, Prachuap Khiri Khan · 85 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-20
-
-An 85.3 m² condo with two bedrooms and two bathrooms on the 6th floor of The Seacraze, a low-rise building from 2012 a short walk from Khao Takiab beach in Hua Hin. A patio looks over the large swimming pool and the flat is sold furnished. The complex has a pool, gym, kids room, key-card access, CCTV and 24-hour security. The unit is offered under the foreign quota, so a foreigner can own it freehold. Asking 5,200,000 baht (about €139,500), roughly €1,640/m². Maintenance: 45 baht per m² a month (about 3,840 baht or €103). Transfer costs shared 50/50.
-
-https://realhunt.co/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k
 
 ### New two-storey townhouse in the Makmai-Chai Nam estate by the Pa Sak River, Saraburi
 
@@ -322,14 +266,6 @@ https://realhunt.co/deal/th-bang-bua-thong-townhouse-46k-xk36
 A single-storey detached house on a 74.3 square wah plot (about 297 m²) in Phra That Bang Phuan, Mueang Nong Khai (north-east Thailand, by the Mekong), about 150 m² of living space according to the listing. Built by the owner to live in and ready to move into: two bedrooms, two bathrooms and parking for two cars, with three air conditioners, two water heaters, a kitchen counter, wardrobes, beds and fans included. On a paved road in the village, near the school and the temple; Wat Phra That Bang Phuan is 5 km away. Asking 1,860,000 baht (about €50,947), about €340/m².
 
 https://realhunt.co/deal/th-nong-khai-house-51k-43pa
-
-### Newly renovated single-storey house in Baan Kritsada Nakhon 10, Bang Bua Thong
-
-€50,950 · Bang Bua Thong, Nonthaburi · 140 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
-
-A newly renovated single-storey house of 140 m² on a 20 square wah plot (80 m²) in Baan Kritsada Nakhon 10 off Rattanathibet Road (Bang Bua Thong, Nonthaburi), partly furnished. Three bedrooms, a bathroom and a parking space, near Big C and Lotus Bang Yai. Asking about €50,950 (Green-Acres conversion from baht), about €364/m².
-
-https://realhunt.co/deal/th-bang-bua-thong-house-51k-0bip
 
 ### Two-storey corner house of 280 m² on a 276 m² plot with parking for six near the BTS, Samut Prakan
 
@@ -490,3 +426,19 @@ https://realhunt.co/deal/th-samut-prakan-townhouse-52k-7xgp
 An end-of-row two-storey townhouse in the Laphawan 1 estate in Bang Bua Thong, Nonthaburi, with 130 m² of usable space on 30 square wah (about 120 m²) of land, facing east. Two bedrooms, two bathrooms, a living room, a kitchen, a separate washing and drying area at the back, parking for two cars, three new air conditioners and a water heater; a park and a playground on the estate, a fresh market at the entrance and a van service to The Mall Ngamwongwan and Pinklao. Asking 1,890,000 baht (about €51,576), about €397/m².
 
 https://realhunt.co/deal/th-bang-bua-thong-townhouse-52k-hxcu
+
+### Furnished four-bathroom home with pool in Bang Lamung
+
+€217,724 · Bang Lamung, Chon Buri, Thailand · 400 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This fully furnished house has 400 m² of living space, three bedrooms and four bathrooms, on a 40 m² plot as stated in the advert. Listed amenities include a swimming pool, refrigerator, stove and television; the property is in Bang Lamung district. Asking THB 7,900,000, about €217,724 (about €544/m²).
+
+https://realhunt.co/deal/th-bang-lamung-house-218k-2431
+
+### Furnished Three Bedroom Home with Three Bathrooms in Hua Hin
+
+€99,216 · Hua Hin, Prachuap Khiri Khan, Thailand · 204 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This fully furnished house has 204 m² of living space, three bedrooms and three bathrooms. It also includes a 232 m² plot, and the advert places it in the popular Hua Hin district. No construction date or further details about the home's condition are provided. Asking THB 3,600,000, about €99,216 (about €486/m²).
+
+https://realhunt.co/deal/th-hua-hin-house-99k-2435

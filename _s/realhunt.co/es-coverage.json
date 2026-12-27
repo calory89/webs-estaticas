@@ -1,46 +1,14 @@
 {
- "noindex_copies": 11,
+ "noindex_copies": 10,
  "written_by_hand": {
-  "pages": 3408,
-  "words": 6371994,
-  "english": 38,
+  "pages": 3334,
+  "words": 6179489,
+  "english": 32,
   "failed": [
-   {
-    "url": "https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056",
-    "english": 1,
-    "words": 1653,
-    "hits": [
-     "map"
-    ]
-   },
    {
     "url": "https://realhunt.co/es/deal/jp-takayama-log-cabin-11k-225929",
     "english": 1,
-    "words": 1645,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694",
-    "english": 1,
-    "words": 1750,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899",
-    "english": 1,
-    "words": 1750,
-    "hits": [
-     "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430",
-    "english": 1,
-    "words": 1821,
+    "words": 1563,
     "hits": [
      "map"
     ]
@@ -48,7 +16,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-agano-forest-cabin-23k-775004",
     "english": 1,
-    "words": 1915,
+    "words": 1866,
     "hits": [
      "map"
     ]
@@ -56,7 +24,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-akagi-villa-28k-082879",
     "english": 1,
-    "words": 1529,
+    "words": 1518,
     "hits": [
      "map"
     ]
@@ -64,7 +32,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953",
     "english": 1,
-    "words": 1804,
+    "words": 1667,
     "hits": [
      "map"
     ]
@@ -72,7 +40,7 @@
    {
     "url": "https://realhunt.co/es/deal/Db59YYrjN5h",
     "english": 1,
-    "words": 1716,
+    "words": 1693,
     "hits": [
      "map"
     ]
@@ -80,7 +48,7 @@
    {
     "url": "https://realhunt.co/es/deal/DdWPFmBkdhr",
     "english": 1,
-    "words": 1677,
+    "words": 1658,
     "hits": [
      "map"
     ]
@@ -88,7 +56,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc_EC5LDMeg",
     "english": 1,
-    "words": 1751,
+    "words": 1581,
     "hits": [
      "map"
     ]
@@ -96,7 +64,7 @@
    {
     "url": "https://realhunt.co/es/deal/DbbD15oDKLz",
     "english": 1,
-    "words": 1635,
+    "words": 1554,
     "hits": [
      "map"
     ]
@@ -104,24 +72,16 @@
    {
     "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
     "english": 2,
-    "words": 1938,
+    "words": 1933,
     "hits": [
      "in",
      "in"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-nasushiobara-refreshed-2009-house-105k",
-    "english": 1,
-    "words": 1977,
-    "hits": [
-     "map"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/jp-shima-2018-house-large-plot-85k-596606",
     "english": 1,
-    "words": 1974,
+    "words": 1955,
     "hits": [
      "map"
     ]
@@ -129,7 +89,7 @@
    {
     "url": "https://realhunt.co/es/deal/jp-awaji-misawa-house-54k-788413",
     "english": 1,
-    "words": 1926,
+    "words": 1907,
     "hits": [
      "map"
     ]
@@ -137,7 +97,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcbA4gjAVct",
     "english": 1,
-    "words": 1865,
+    "words": 1846,
     "hits": [
      "map"
     ]
@@ -145,7 +105,7 @@
    {
     "url": "https://realhunt.co/es/deal/DdL76VHCMsm",
     "english": 1,
-    "words": 1739,
+    "words": 1720,
     "hits": [
      "map"
     ]
@@ -153,7 +113,7 @@
    {
     "url": "https://realhunt.co/es/deal/DbA4_hKEThx",
     "english": 1,
-    "words": 1773,
+    "words": 1754,
     "hits": [
      "map"
     ]
@@ -161,7 +121,7 @@
    {
     "url": "https://realhunt.co/es/deal/DdJ6Zs_DcnX",
     "english": 1,
-    "words": 1622,
+    "words": 1549,
     "hits": [
      "map"
     ]
@@ -169,7 +129,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc56aI-icMP",
     "english": 1,
-    "words": 1804,
+    "words": 1781,
     "hits": [
      "map"
     ]
@@ -177,7 +137,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dc07Tz9DoUf",
     "english": 1,
-    "words": 1734,
+    "words": 1711,
     "hits": [
      "map"
     ]
@@ -193,7 +153,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcjKIfMDIaB",
     "english": 1,
-    "words": 1771,
+    "words": 1752,
     "hits": [
      "map"
     ]
@@ -201,7 +161,7 @@
    {
     "url": "https://realhunt.co/es/deal/Dbk8HHgCAHX",
     "english": 1,
-    "words": 1827,
+    "words": 1808,
     "hits": [
      "map"
     ]
@@ -209,7 +169,7 @@
    {
     "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
     "english": 2,
-    "words": 2280,
+    "words": 2229,
     "hits": [
      "under",
      "under"
@@ -218,41 +178,33 @@
    {
     "url": "https://realhunt.co/es/deal/us-oil-city-house-92k-rpog",
     "english": 2,
-    "words": 2255,
+    "words": 2248,
     "hits": [
      "out",
      "out"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
-    "english": 1,
-    "words": 1932,
-    "hits": [
-     "Price"
-    ]
-   },
-   {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
-    "words": 2002,
+    "words": 1996,
     "hits": [
      "up",
      "up"
     ]
    },
    {
-    "url": "https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k",
+    "url": "https://realhunt.co/es/deal/ca-price-house-167k-sls5",
     "english": 1,
-    "words": 1950,
+    "words": 1931,
     "hits": [
-     "map"
+     "Price"
     ]
    },
    {
     "url": "https://realhunt.co/es/deal/jp-miura-misaki-four-bed-house-2004-80k",
     "english": 1,
-    "words": 1967,
+    "words": 1948,
     "hits": [
      "map"
     ]
@@ -260,7 +212,7 @@
    {
     "url": "https://realhunt.co/es/deal/Da7vZIFDIuo",
     "english": 1,
-    "words": 1756,
+    "words": 1737,
     "hits": [
      "map"
     ]
@@ -268,7 +220,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcjCuYlkrFY",
     "english": 1,
-    "words": 1605,
+    "words": 1532,
     "hits": [
      "map"
     ]
@@ -276,7 +228,7 @@
    {
     "url": "https://realhunt.co/es/deal/DcEQh3AjBbN",
     "english": 1,
-    "words": 1708,
+    "words": 1634,
     "hits": [
      "map"
     ]
@@ -285,38 +237,38 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2455,
+ "twins": 2505,
  "groups": {
   "homes": {
-   "pages": 3292,
-   "twins": 3292,
+   "pages": 3218,
+   "twins": 3218,
    "words": 0,
    "english": 0,
-   "by_hand": 3292,
+   "by_hand": 3218,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1784,
-   "twins": 1784,
-   "words": 1827819,
+   "pages": 1838,
+   "twins": 1838,
+   "words": 1874616,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3718,
+   "words": 3625,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.64
+   "spanish_pct": 85.27
   },
   "content": {
-   "pages": 713,
-   "twins": 711,
-   "words": 592145,
-   "english": 88,
+   "pages": 714,
+   "twins": 707,
+   "words": 593995,
+   "english": 241,
    "by_hand": 46,
-   "spanish_pct": 99.99
+   "spanish_pct": 99.96
   },
   "top": {
    "pages": 434,
@@ -326,7 +278,7 @@
    "spanish_pct": 88.64
   }
  },
- "not_published": 469,
+ "not_published": 474,
  "not_published_sample": [
   {
    "url": "https://realhunt.co/extension",
@@ -535,6 +487,101 @@
    "words": 25,
    "hits": [
     "(no static body)"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w52",
+   "english": 18,
+   "words": 1848,
+   "hits": [
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "of",
+    "the",
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "of",
+    "the"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w51",
+   "english": 33,
+   "words": 1783,
+   "hits": [
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "home",
+    "in",
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "home",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w50",
+   "english": 24,
+   "words": 1797,
+   "hits": [
+    "House",
+    "with",
+    "and",
+    "in",
+    "with",
+    "in",
+    "House",
+    "with",
+    "and",
+    "in",
+    "with",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w49",
+   "english": 36,
+   "words": 1809,
+   "hits": [
+    "Renovated",
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "in",
+    "Renovated",
+    "bedroom",
+    "house",
+    "with",
+    "and",
+    "in"
+   ]
+  },
+  {
+   "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w48",
+   "english": 42,
+   "words": 1814,
+   "hits": [
+    "Updated",
+    "house",
+    "with",
+    "and",
+    "in",
+    "Updated",
+    "house",
+    "with",
+    "and",
+    "in",
+    "bedroom",
+    "house"
    ]
   },
   {
@@ -6516,89 +6563,6 @@
     "Apartments",
     "in",
     "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/nbg-duo-khimshiashvili-batumi",
-   "english": 9,
-   "words": 82,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/marina-club-airport-batumi",
-   "english": 9,
-   "words": 90,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/villa-makhinjauri-batumi",
-   "english": 9,
-   "words": 91,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/dest-asatiani-batumi-batumi",
-   "english": 13,
-   "words": 79,
-   "hits": [
-    "Apartments",
-    "in",
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "Apartments",
-    "in",
-    "See"
-   ]
-  },
-  {
-   "url": "https://realhunt.co/top/batumi/parkside-villas-airport-batumi",
-   "english": 9,
-   "words": 83,
-   "hits": [
-    "Ranked",
-    "in",
-    "the",
-    "new",
-    "builds",
-    "by",
-    "buyers",
-    "See",
-    "the"
    ]
   }
  ]

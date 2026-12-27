@@ -1,6 +1,6 @@
 # Cheap homes in Cyprus: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 5 homes for sale in Cyprus, each one checked by a person. In Cyprus, the median asking price of those 5 homes is €187,000 (€2,527 per m², from the 5 homes with a known size); the cheapest costs €130,000 and the most expensive €470,000. Taxes and fees add about 2.5–3.5% to the price of a home in Cyprus (figures as of 2026). With 5 homes this is a small sample, so the median for Cyprus is a rough guide.
+On 27 December 2026, RealHunt lists 3 homes for sale in Cyprus, each one checked by a person. In Cyprus, the median asking price of those 3 homes is €187,000 (€2,527 per m², from the 3 homes with a known size); the cheapest costs €130,000 and the most expensive €470,000. Taxes and fees add about 2.5–3.5% to the price of a home in Cyprus (figures as of 2026). With 3 homes this is a small sample, so the median for Cyprus is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/cyprus · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/cyprus.json · PDF: https://realhunt.co/data/countries/cyprus.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/cyprus.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
+| Homes on RealHunt | 3 (small sample) |
 | Median asking price | €187,000 |
-| Median price per m² | €2,527 (5 homes with a known size) |
-| Median size | 84 m² |
+| Median price per m² | €2,527 (3 homes with a known size) |
+| Median size | 85 m² |
 | Cheapest and most expensive | €130,000 · €470,000 |
 | Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 2.5–3.5% of the price (as of 2026) |
@@ -49,15 +49,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/cyprus
 
-## The 5 homes, best score first
-
-### Ready 2-bed flat steps from the beach in Coral Bay, with pool and sea views
-
-€341,000 · Coral Bay, Paphos · 84 m² · 2 bedrooms · RealHunt score 93 · added 2026-10-12
-
-A ready-to-move-in 2-bedroom, 2-bathroom apartment a few steps from the Blue Flag beaches of Coral Bay, west of Paphos. 84 m² with a modern fitted kitchen, a bright open living area and a private balcony with sea views for the sunsets. Gated complex with a large communal pool in landscaped gardens and private parking. About 25 km from Paphos airport. At about €4,060/m² it is roughly 18% below the Paphos median asking price (€4,923/m², index.cy, October 2026).
-
-https://realhunt.co/deal/cy-coral-bay-341k-080655
+## The 3 homes, best score first
 
 ### Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol
 
@@ -74,14 +66,6 @@ https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k
 A 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay. 85 m² inside plus a 50 m² part-covered terrace with panoramic sea views, 2 bedrooms (one en suite), sold fully furnished, with private covered parking, a communal overflow pool and a gym. Reduced from €500,000 to €470,000.
 
 https://realhunt.co/deal/cy-protaras-470k-585375
-
-### Furnished two-bedroom flat with title deeds and a shared pool in Mazotos, Larnaca
-
-€130,000 · Mazotos, Larnaca · 70 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-18
-
-A resale two-bedroom apartment with title deeds in a well-kept complex in Mazotos, a coastal village south-west of Larnaca. 70 m² of covered area plus a 14 m² covered balcony, an open-plan living room with fitted kitchen, a family bathroom and a guest WC with shower, and air conditioning throughout. Sold fully furnished with an allocated covered parking bay, a storage unit and use of the communal pool. The advert gives 10 minutes to the sea and 20 minutes to Larnaca airport. Asking €130,000, about €1,860/m². Communal fees: about €1,295 a year.
-
-https://realhunt.co/deal/cy-mazotos-2-bed-pool-130k-477874
 
 ### Fully renovated two-bedroom townhouse with title deeds in Paralimni, Famagusta
 

@@ -1,6 +1,6 @@
 # Casas baratas en Bélgica: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 4 casas en venta en Bélgica, revisadas una a una por una persona. En Bélgica, el precio de salida mediano de esas 4 casas es de 249.000 € (1.131 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 99.000 € y la más cara, 249.900 €. Con 4 casas la muestra es pequeña, así que la mediana de Bélgica es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 3 casas en venta en Bélgica, revisadas una a una por una persona. En Bélgica, el precio de salida mediano de esas 3 casas es de 199.000 € (1.131 € por m², calculado con las 3 casas de superficie conocida); la más barata cuesta 99.000 € y la más cara, 249.900 €. Con 3 casas la muestra es pequeña, así que la mediana de Bélgica es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/belgium · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://realhunt.co/data/countries/belgium.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 4 (muestra pequeña) |
-| Precio de salida mediano | 249.000 € |
-| Precio mediano por m² | 1.131 € (4 casas de superficie conocida) |
-| Superficie mediana | 199 m² |
+| Casas en RealHunt | 3 (muestra pequeña) |
+| Precio de salida mediano | 199.000 € |
+| Precio mediano por m² | 1.131 € (3 casas de superficie conocida) |
+| Superficie mediana | 176 m² |
 | La más barata y la más cara | 99.000 € · 249.900 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
 
-## Las 4 casas, de mejor a peor nota
+## Las 3 casas, de mejor a peor nota
 
 ### Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, Lieja
 
@@ -26,14 +26,6 @@ También en JSON: https://realhunt.co/data/countries/belgium.json · PDF: https:
 Una casa situada en un parque ajardinado de 2.773 m² con árboles maduros y sin vecinos colindantes, con varias terrazas soleadas. Planta baja: hall de entrada, sala de estar luminosa, cocina equipada que se abre a la terraza y un baño; primer piso: 3 dormitorios y un segundo baño. Un anexo separado tiene su propia sala de estar, cocina, dormitorio y cuarto de ducha. Doble acristalamiento de PVC, aire acondicionado, alarma, videoportero y un garaje con puerta motorizada. Se pide €99.000, aproximadamente €497/m².
 
 https://realhunt.co/es/deal/be-herstal-house-99k-wi6v
-
-### Casa independiente de 5 dormitorios en 1.836 m² en Blaton
-
-249.000 € · Blaton, Hainaut · 327 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-14
-
-Una casa espaciosa de tres lados con 230 m² de espacio habitable, 5 dormitorios, 130 m² de edificios anexos y una terraza en una parcela de 1.836 m² en Blaton, parcialmente renovada. Las fotos muestran techos con vigas, una gran sala de estar con chimenea, una cocina equipada y una galería de cristal. Pidiendo 249.000 €, aproximadamente 761 €/m².
-
-https://realhunt.co/es/deal/be-blaton-house-249k-5ri0
 
 ### Casa espaciosa con jardín, terraza y dormitorio de 35 m² en la planta superior cerca del centro de Herstal
 

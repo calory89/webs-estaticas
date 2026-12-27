@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 - [195.986 € · Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde](https://realhunt.co/es/deal/no-syvde-house-196k-hb045) · Syvde, Vanylven, Noruega · nota 90 · 314 m² · 5 dorm.
 - [149.647 € · Casa con estilo, cinco dormitorios y terrazas con vistas al fiordo en Malm](https://realhunt.co/es/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · nota 89 · 275 m² · 5 dorm.
 - [98.973 € · Villa blanca de 1916 con interiores modernos y vistas al fiordo en Høyanger](https://realhunt.co/es/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · nota 89 · 197 m² · 4 dorm.
+- [103.235 € · Cabaña con vistas al Andsvatnet, anexo y garaje para barco en Sørreisa](https://realhunt.co/es/deal/no-sorreisa-cabin-103k-115517) · Sørreisa, Troms, Noruega · nota 88 · 78 m² · 5 dorm.
 - [93.317 € · Casa actualizada en pueblo de montaña con cocina abierta cerca de Rondane, Folldal](https://realhunt.co/es/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · nota 88 · 162 m² · 3 dorm.
 - [121.595 € · Casa familiar bien cuidada con gran jardín y dos terrazas en Malm](https://realhunt.co/es/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · nota 88 · 188 m² · 3 dorm.
-- [210.990 € · Villa del director de 1906, de estilo suizo, con vistas al fiordo en Stongfjorden](https://realhunt.co/es/deal/no-stongfjorden-villa-211k-sb008) · Stongfjorden, Askvoll, Noruega · nota 87 · 354 m² · 5 dorm.
 
-[Las 15 casas en Noruega](https://realhunt.co/es/homes/norway)
+[Las 90 casas en Noruega](https://realhunt.co/es/homes/norway)
 
 [Gastos, impuestos y fuentes de Noruega](https://realhunt.co/es/costs/norway) · [Calculadora de gastos de compra para Noruega](https://realhunt.co/es/buying-costs/norway) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -47,8 +47,8 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 - [Noruega vs Francia](https://realhunt.co/es/countries/france-vs-norway)
 - [Noruega vs Suecia](https://realhunt.co/es/countries/norway-vs-sweden)
 - [Noruega vs España](https://realhunt.co/es/countries/norway-vs-spain)
-- [Noruega vs Grecia](https://realhunt.co/es/countries/greece-vs-norway)
 - [Noruega vs Italia](https://realhunt.co/es/countries/italy-vs-norway)
+- [Noruega vs Grecia](https://realhunt.co/es/countries/greece-vs-norway)
 - [Noruega vs Canadá](https://realhunt.co/es/countries/canada-vs-norway)
 
 ### Fuentes

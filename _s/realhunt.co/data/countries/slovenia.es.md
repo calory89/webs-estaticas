@@ -1,6 +1,6 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 15 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 15 casas es de 105.000 € (787 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
+A 27 de diciembre de 2026, RealHunt publica 18 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 18 casas es de 130.000 € (1.040 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 15 |
-| Precio de salida mediano | 105.000 € |
-| Precio mediano por m² | 787 € (15 casas de superficie conocida) |
-| Superficie mediana | 143 m² |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 130.000 € |
+| Precio mediano por m² | 1.040 € (18 casas de superficie conocida) |
+| Superficie mediana | 139 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 87 |
+| Nota RealHunt mediana (de 70 a 98) | 85 |
 | ¿Puede comprar un extranjero? | Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados Unidos, el Reino Unido y Canadá), que compran como los eslovenos. Los ciudadanos de los países candidatos a la UE (Macedonia del Norte, Serbia, Montenegro, Albania, Ucrania, Moldavia, Bosnia y Herzegovina y Georgia) necesitan antes una resolución que confirme la reciprocidad, y los de los demás países, como China y Rusia, no pueden comprar, solo heredar cuando hay reciprocidad. |
 | Impuesto anual sobre la vivienda | Quien usa directamente la vivienda, normalmente el propietario, paga una tasa anual por el uso del suelo urbano (nadomestilo za uporabo stavbnega zemljišča, NUSZ), que fija la ordenanza de cada municipio y que la administración tributaria (FURS) liquida una vez al año; los propietarios de casas de vacaciones pagan además el impuesto sobre el patrimonio (davek od premoženja). |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 15 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč
 
@@ -114,13 +114,13 @@ Una antigua casita de viña de madera y tierra apisonada de 78 m² en la cima de
 
 https://realhunt.co/es/deal/si-lendava-house-51k-3awh
 
-### Casa familiar con jardín en Jagršče, cerca de Cerkno
+### Casa soleada en una colina con dos anexos en Precetinci
 
-81.000 € · Jagršče, Cerkno · 144 m² · nota RealHunt 83 · añadida el 2026-12-14
+159.000 € · Precetinci, Slovenia · 236 m² · 5 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
 
-Una casa de 144 m² en una parcela de 422 m² en Jagršče cerca de Cerkno, con cocina, sala de estar y cuarto extra en la planta baja y tres habitaciones más un espacio abierto en la planta alta, jardín delantero y pequeño almacén detrás. Necesita renovación. Las fotos muestran una casa clásica en una tranquila calle de montaña. Precio solicitado €81.000, aproximadamente €562/m².
+Esta espaciosa casa de campo está situada en una colina de Precetinci, cerca de Mala Nedelja, en Slovenske gorice. El anuncio indica cinco dormitorios y una parcela total de 7.174 m², con dos anexos incluidos en la propiedad. Describe una ubicación soleada y un entorno rural tranquilo, pero no ofrece más detalles sobre la distribución interior ni el estado de la casa. Piden 159.000 € (unos 674 €/m²).
 
-https://realhunt.co/es/deal/si-jagrsce-house-81k-p0zc
+https://realhunt.co/es/deal/si-precetinci-farmhouse-159k-2565
 
 ### Vivienda de 101 m² con patio cubierto en Koritnica, cerca de Tolmin
 
@@ -146,6 +146,14 @@ Esta vivienda terminada y amueblada se ocupó por primera vez en 2022 y tiene 13
 
 https://realhunt.co/es/deal/si-rance-modern-semi-detached-house-terrace-219k
 
+### Casa independiente con gran parcela y balcón en Radenci
+
+149.900 € · Radenci, Pomurje, Slovenia · 84 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa rústica independiente en Radenci tiene 84 m² útiles, tres dormitorios, habitaciones adicionales y sótano. La parcela contigua mide 10.321 m² y la vivienda cuenta con un balcón con vistas a los alrededores. El anuncio describe un entorno tranquilo, con luz natural y un ambiente agradable durante todo el año. Piden 149.900 € (unos 1.785 €/m²).
+
+https://realhunt.co/es/deal/si-radenci-house-150k-2576
+
 ### Casa rural en A con 1 dormitorio y vistas al río en Radlje ob Dravi, Koroška
 
 159.000 € · Radlje ob Dravi, Koroška · 86 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-10
@@ -153,3 +161,19 @@ https://realhunt.co/es/deal/si-rance-modern-semi-detached-house-terrace-219k
 Esta casa rural de 86 m² cuenta con una zona de estar diáfana, un espacio para dormir en el ático y un baño independiente. Sus espacios exteriores incluyen balcón, logia, terraza y césped, además de dos plazas de aparcamiento. La vivienda ofrece vistas panorámicas al río y combina calefacción central eléctrica con una estufa de combustible sólido. Precio 159.000 €, unos 1.849 €/m².
 
 https://realhunt.co/es/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k
+
+### Parcela ajardinada y casa en una planta en Majšperk
+
+189.000 € · Majšperk, Slovenia · 90 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa prefabricada bien mantenida tiene 90 m² en una sola planta, con dos dormitorios, un baño, un aseo independiente y una zona de estar diáfana que conecta la cocina, el comedor y el salón. La parcela vallada de 1.000 m² incluye un huerto ajardinado, y la zona de estar da a una terraza. Un pequeño sótano y un cuarto de servicio con entrada exterior ofrecen espacio de almacenamiento adicional. Piden 189.000 € (unos 2.100 €/m²).
+
+https://realhunt.co/es/deal/si-majsperk-house-189k-2583
+
+### Casa con parcela vallada de 1.900 m² cerca del centro en Gornja Radgona
+
+130.000 € · Gornja Radgona, Pomurska, Slovenia · 79 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+La casa tiene 79 m², un dormitorio y un invernadero, y se encuentra en una parcela vallada de unos 1.900 m². Está en una zona tranquila, a unos cinco minutos a pie del centro de Gornja Radgona, y el anuncio señala que existe la opción de construir una casa nueva conservando la actual. Piden 130.000 € (unos 1.646 €/m²).
+
+https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558

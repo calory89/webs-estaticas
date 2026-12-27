@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €75,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €164,900. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
+On 27 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €76,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €170,000. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -10,10 +10,10 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 | Fact | Value |
 | --- | --- |
 | Homes on RealHunt | 15 |
-| Median asking price | €75,000 |
+| Median asking price | €76,000 |
 | Median price per m² | €480 (15 homes with a known size) |
 | Median size | 165 m² |
-| Cheapest and most expensive | €32,000 · €164,900 |
+| Cheapest and most expensive | €32,000 · €170,000 |
 | Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 1–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes for flats and houses; land depends on nationality. EU and EEA citizens buy flats, houses and land like Romanians. Citizens of other countries can buy flats and houses but generally cannot own the land under a house, or farmland, in their own name unless a treaty allows it; the usual way round is a Romanian company. |
@@ -75,14 +75,6 @@ https://realhunt.co/deal/ro-masloc-well-maintained-house-garden-cellar-89k
 A house of 198 m² with 4 rooms including 3 bedrooms in Valea lui Mihai, Bihor, on a generous 1,802 m² plot with room for a garden, outbuildings or a garage, close to a paved road. It needs renovation. Photos show tiled stoves, wooden floors, high ceilings and a wooden gate to the yard. Asking €50,000, about €253/m².
 
 https://realhunt.co/deal/ro-valea-lui-mihai-house-50k-eu3k
-
-### Move-in-ready 3-bedroom house with garage and lake in Lechința, Mureș County
-
-€73,500 · Lechința, Mureș County · 100 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-29
-
-This 1970 house has classic-style finishes and is ready to move into. It offers 100 m² of usable floor area with 3 bedrooms, 1 bathroom and 1 kitchen. The 5,800 m² plot has excellent potential for landscaping and includes outbuildings. A garage provides parking, and a lake is nearby. Water, sewage, electricity, gas and internet are all available, and the property is on Main Street in Lechința. Asking €73,500, about €735/m².
-
-https://realhunt.co/deal/ro-lechinta-classic-house-lake-garage-74k
 
 ### Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu
 
@@ -155,3 +147,11 @@ https://realhunt.co/deal/ro-ardeoani-house-95k-nit6
 A house of about 150 m² usable on a 1,450 m² plot in Ghizdaru (Giurgiu county, Romania), sold furnished and equipped. Three bedrooms, a living room, a bathroom and a kitchen; a Lindab metal roof, external insulation and pellet heating. A garage, a storage shed, a gazebo, a cellar and a large yard. Asking €80,000, about €533/m².
 
 https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17
+
+### Timber Frame Home with Two Bathrooms in Siminoc
+
+€170,000 · Siminoc, Constanța, Romania · 104 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 104 m² timber-frame house has a living room, kitchen with dining area, two bedrooms, two dressing rooms and two bathrooms, including an en-suite bathroom. The home also has a hallway and utility room. Its 795 m² plot provides outdoor space, and the advert describes insulated walls and attic insulation intended to support energy efficiency and thermal comfort. Asking €170,000 (about €1,635/m²).
+
+https://realhunt.co/deal/ro-siminoc-house-170k-2588

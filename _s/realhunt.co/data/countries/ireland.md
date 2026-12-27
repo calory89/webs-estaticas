@@ -1,6 +1,6 @@
 # Cheap homes in Ireland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 4 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 4 homes is €230,000 (€2,255 per m², from the 4 homes with a known size); the cheapest costs €170,000 and the most expensive €230,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 4 homes this is a small sample, so the median for Ireland is a rough guide.
+On 27 December 2026, RealHunt lists 5 homes for sale in Ireland, each one checked by a person. In Ireland, the median asking price of those 5 homes is €220,000 (€1,901 per m², from the 5 homes with a known size); the cheapest costs €170,000 and the most expensive €230,000. Taxes and fees add about 2.5–3.5% to the price of a home in Ireland (figures as of 2026). With 5 homes this is a small sample, so the median for Ireland is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/ireland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/ireland.json · PDF: https://realhunt.co/data/countries/ireland.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/ireland.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 4 (small sample) |
-| Median asking price | €230,000 |
-| Median price per m² | €2,255 (4 homes with a known size) |
+| Homes on RealHunt | 5 (small sample) |
+| Median asking price | €220,000 |
+| Median price per m² | €1,901 (5 homes with a known size) |
 | Median size | 102 m² |
 | Cheapest and most expensive | €170,000 · €230,000 |
 | Median RealHunt score (70 to 98) | 80 |
@@ -31,7 +31,7 @@ Sources:
 - https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx
 - https://www.globalpropertyguide.com/Europe/Ireland/buying-guide
 
-## The 4 homes, best score first
+## The 5 homes, best score first
 
 ### Renovated village house with an A3 energy rating near Killala harbour, Mayo
 
@@ -56,6 +56,14 @@ https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k
 A 121 m² three-bedroom apartment for €230,000, sold fully furnished, with a private marina berth included. It faces south-east with open views over the marina, the Shannon-Erne Waterway and Sheemore Hill, from a large front balcony and a private roof terrace. The building has a lift and private parking, and the village shops, pubs and cafés are a short walk away. Gas central heating and a B energy rating. Photos show a bright living and dining room with big windows, a separate kitchen with island and tidy bathrooms. Service charge for 2026 is €2,022.95.
 
 https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k
+
+### Ox Mountain Views and Freehold Cottage in Cloongoonagh
+
+€175,000 · Cloongoonagh, Sligo, Ireland · 131 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This detached cottage has three bedrooms, a sitting room, a kitchen and dining area, a utility room, and a bathroom and toilet. It has 131 m² of floor area on approximately 4,047 m² of land, with views of the Ox Mountains and rolling countryside. The advert lists mains water, electricity, Wi-Fi, and a septic tank. Asking €175,000 (about €1,336/m²).
+
+https://realhunt.co/deal/ie-cloongoonagh-cottage-175k-2747
 
 ### Ground-floor two-bed flat with an en suite, a walk from Tramore beach, Waterford
 

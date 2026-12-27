@@ -32,11 +32,11 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [€57,120 · 127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977) · Bytom, Silesia · score 96 · 127 m² · 3 bed
 - [€60,547 · Bright 78 m² four-room flat in Sosnowiec, no agent fee](https://realhunt.co/deal/pl-sosnowiec-61k-790712) · Sosnowiec, Silesia · score 94 · 78 m² · 3 bed
 - [€53,693 · Two-level flat with its own garden and garage in Jędrzejów](https://realhunt.co/deal/pl-jedrzejow-54k-977114) · Jędrzejów, Świętokrzyskie · score 93 · 65 m² · 3 bed
-- [€68,316 · Designer attic flat with wooden beams and air conditioning in Bytom](https://realhunt.co/deal/pl-bytom-68k-687710) · Śródmieście, Bytom · score 93 · 74 m² · 3 bed
 - [€27,127 · Red-brick village house on a 3,900 m² plot near Namysłów](https://realhunt.co/deal/pl-wilkow-house-27k-asfc) · Wilków, Namysłów · score 93 · 200 m²
 - [€36,351 · 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte) · Koziegłowy, Silesia · score 93 · 280 m²
+- [€49,707 · Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · score 93 · 100 m²
 
-[All 75 homes in Poland](https://realhunt.co/homes/poland)
+[All 64 homes in Poland](https://realhunt.co/homes/poland)
 
 [Costs, taxes and sources for Poland](https://realhunt.co/costs/poland) · [Buying-cost calculator for Poland](https://realhunt.co/buying-costs/poland) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -47,9 +47,9 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [Poland vs France](https://realhunt.co/countries/france-vs-poland)
 - [Poland vs Sweden](https://realhunt.co/countries/poland-vs-sweden)
 - [Poland vs Spain](https://realhunt.co/countries/poland-vs-spain)
-- [Poland vs Greece](https://realhunt.co/countries/greece-vs-poland)
 - [Poland vs Italy](https://realhunt.co/countries/italy-vs-poland)
-- [Poland vs Canada](https://realhunt.co/countries/canada-vs-poland)
+- [Poland vs Greece](https://realhunt.co/countries/greece-vs-poland)
+- [Poland vs Norway](https://realhunt.co/countries/norway-vs-poland)
 
 ### Sources
 

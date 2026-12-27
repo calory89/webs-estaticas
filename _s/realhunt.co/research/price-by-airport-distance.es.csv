@@ -1,43 +1,43 @@
 ﻿tipo,nombre,desde_km,hasta_km,casas,precio_mediano_eur,mediana_eur_m2,casas_con_superficie,nota_mediana,distancia_mediana_km,a_menos_de_60_km_pct
-tramo,menos de 30 km,0,30,1167,124597,849,1144,85,,
-tramo,de 30 a 60 km,30,60,1223,99950,756,1199,85,,
-tramo,de 60 a 100 km,60,100,748,100000,753,736,84,,
-tramo,100 km o más,100,,135,85423,680,132,83,,
-pais,Bolivia,,,20,,,,,7,95
+tramo,menos de 30 km,0,30,1118,129858,856,1093,85,,
+tramo,de 30 a 60 km,30,60,1187,106500,785,1160,85,,
+tramo,de 60 a 100 km,60,100,738,108000,774,725,83,,
+tramo,100 km o más,100,,157,121086,810,154,82,,
+pais,Bolivia,,,18,,,,,7,94
 pais,Ecuador,,,18,,,,,8,94
 pais,Argentina,,,7,,,,,14,86
 pais,Países Bajos,,,18,,,,,14,100
-pais,Colombia,,,9,,,,,16,100
-pais,México,,,12,,,,,20,100
-pais,Tailandia,,,57,,,,,20,91
+pais,Colombia,,,5,,,,,16,100
+pais,México,,,9,,,,,20,100
 pais,Túnez,,,14,,,,,21,64
-pais,República Dominicana,,,5,,,,,25,100
-pais,Reino Unido,,,20,,,,,25,85
-pais,Panamá,,,33,,,,,26,82
+pais,Tailandia,,,51,,,,,22,92
+pais,República Dominicana,,,6,,,,,25,100
 pais,Rumanía,,,15,,,,,26,87
 pais,Senegal,,,10,,,,,26,100
-pais,Estados Unidos,,,884,,,,,28,81
-pais,Eslovenia,,,15,,,,,30,100
-pais,Grecia,,,138,,,,,33,90
-pais,Japón,,,51,,,,,34,90
-pais,Dinamarca,,,497,,,,,35,85
-pais,Chipre,,,5,,,,,36,100
-pais,Uruguay,,,17,,,,,37,65
-pais,Sudáfrica,,,59,,,,,39,58
-pais,España,,,200,,,,,40,77
-pais,Noruega,,,15,,,,,41,60
-pais,Italia,,,120,,,,,44,70
-pais,Brasil,,,28,,,,,53,61
-pais,Suecia,,,215,,,,,53,62
-pais,Finlandia,,,25,,,,,54,52
-pais,Estonia,,,17,,,,,55,76
-pais,Francia,,,412,,,,,59,52
-pais,Canadá,,,86,,,,,62,45
-pais,Polonia,,,75,,,,,62,47
-pais,Portugal,,,51,,,,,63,47
-pais,Alemania,,,21,,,,,66,33
-pais,Letonia,,,9,,,,,67,33
+pais,Panamá,,,36,,,,,27,86
+pais,Reino Unido,,,19,,,,,27,79
+pais,Eslovenia,,,18,,,,,31,100
+pais,Estados Unidos,,,798,,,,,31,80
+pais,Grecia,,,128,,,,,33,88
+pais,Japón,,,45,,,,,34,89
+pais,Dinamarca,,,483,,,,,35,86
+pais,Uruguay,,,12,,,,,35,75
+pais,Sudáfrica,,,56,,,,,36,59
+pais,España,,,214,,,,,42,75
+pais,Italia,,,132,,,,,45,70
+pais,Irlanda,,,5,,,,,50,60
+pais,Estonia,,,17,,,,,53,82
+pais,Finlandia,,,34,,,,,53,56
+pais,Suecia,,,242,,,,,53,64
+pais,Brasil,,,38,,,,,56,55
+pais,Francia,,,365,,,,,59,52
+pais,Canadá,,,75,,,,,62,45
+pais,Noruega,,,90,,,,,63,50
+pais,Polonia,,,64,,,,,64,44
+pais,Portugal,,,45,,,,,64,47
+pais,Alemania,,,19,,,,,66,32
 pais,Serbia,,,8,,,,,68,50
 pais,Chile,,,7,,,,,69,29
 pais,Suiza,,,10,,,,,71,30
+pais,Letonia,,,8,,,,,75,25
 pais,Bulgaria,,,24,,,,,81,25

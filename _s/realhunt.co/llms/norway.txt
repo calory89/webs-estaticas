@@ -1,6 +1,6 @@
 # RealHunt: Norway
 
-> Homes for sale in Norway on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 15 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Norway on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 90 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -8,32 +8,32 @@ Source: https://realhunt.co/homes/norway
 
 ## Houses for sale in Norway
 
-List last changed 26 December 2026. Jump to the homes
+List last changed 27 December 2026. Jump to the homes
 
-15 homes from €65,431 median €149,647
+90 homes from €65,431 median €183,008
 
 ### Three picks from this list
 
-- [Best scoreNew€195,986Well-Kept Five-Bedroom House with 2021 Kitchen and Garden RoomSyvde, Vanylven314 m² · 5 bed · €624/m² · 1 day on RealHunt](https://realhunt.co/deal/no-syvde-house-196k-hb045)
-- [Cheapest€65,431Hand-hewn 1941 log house in the heart of TelemarkBøgrend, Telemark94 days on RealHunt](https://realhunt.co/deal/DaYkWXMiFX4)
-- [Most space for the moneyNew€98,9731916 White Villa with Modern Interiors and Fjord ViewsHøyanger, Vestland197 m² · 4 bed · €502/m² · 3 days on RealHunt](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3)
+- [Best scoreNew€195,986Well-Kept Five-Bedroom House with 2021 Kitchen and Garden RoomSyvde, Vanylven314 m² · 5 bed · €624/m² · 2 days on RealHunt](https://realhunt.co/deal/no-syvde-house-196k-hb045)
+- [Cheapest€65,431Hand-hewn 1941 log house in the heart of TelemarkBøgrend, Telemark95 days on RealHunt](https://realhunt.co/deal/DaYkWXMiFX4)
+- [Most space for the moneyNew€98,9731916 White Villa with Modern Interiors and Fjord ViewsHøyanger, Vestland197 m² · 4 bed · €502/m² · 4 days on RealHunt](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3)
 
-RealHunt lists 15 houses for sale in Norway today, priced from €65,431 to €215,679. The cheapest costs €65,431: [Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4), in Bøgrend. The median price is €149,647 (€649/m²), against €106,500 (€783/m²) for the 3292 homes on RealHunt in 46 countries.
+RealHunt lists 90 houses for sale in Norway today, priced from €65,431 to €262,780. The cheapest costs €65,431: [Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4), in Bøgrend. The median price is €183,008 (€2,672/m²), against €113,000 (€809/m²) for the 3218 homes on RealHunt in 45 countries.
 
 Homes
-15
+90
 
 From
 [€65,431](https://realhunt.co/deal/DaYkWXMiFX4)
 
 Median price
-€149,647
+€183,008
 
 Median per m²
-€649/m²
+€2,672/m²
 
 Median size
-237 m²
+72 m²
 
 Top score
 90
@@ -44,82 +44,151 @@ Buying costs
 Foreign buyers
 Can buy freely
 
-Data of 26 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
-### The 15 homes, best score first
+### The 30 best of 90, by score
 
-Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Norway)
+Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/norway/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Norway)
 
-- [Score 90New€195,986Well-Kept Five-Bedroom House with 2021 Kitchen and Garden RoomSyvde, Vanylven314 m² · 5 bed · €624/m² · 1 day on RealHuntA well-maintained house of 314 m² including the lower floor, set on its own plot below the mountains and close to the fjord at Syvde.](https://realhunt.co/deal/no-syvde-house-196k-hb045)
-- [Score 89New€149,647Stylish Five-Bedroom House with Fjord-View TerracesMalm, Trøndelag275 m² · 5 bed · €544/m² · 2 days on RealHuntA well-kept 1953 house of 275 m² on a hillside in Malm, with terraces and a pergola lounge looking over the fjord.](https://realhunt.co/deal/no-malm-house-150k-gm718)
-- [Score 89New€98,9731916 White Villa with Modern Interiors and Fjord ViewsHøyanger, Vestland197 m² · 4 bed · €502/m² · 3 days on RealHuntThe last original house of Høyanger's old villa quarter, built in 1916 and listed in the national register of old buildings, with interiors…](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3)
-- [Score 88New€93,317Updated Mountain-Village Home with Open Kitchen near Rondane, FolldalFolldal, Innlandet162 m² · 3 bed · €576/m² · 3 days on RealHuntA 1962 house of 162 m² close to the centre of Folldal, on a 1,061 m² plot with garden, terrace and views towards the Rondane mountains.](https://realhunt.co/deal/no-folldal-house-93k-st15)
-- [Score 88New€121,595Well-Kept Family House with Large Garden and Two TerracesMalm, Trøndelag188 m² · 3 bed · €647/m² · 3 days on RealHuntA well-kept 1960 house of 188 m² near the shore of the Beitstad fjord, on an 851 m² plot with a mature garden.](https://realhunt.co/deal/no-malm-house-122k-jv6)
-- [Score 87New€210,9901906 Swiss-Style Director's Villa with Fjord ViewsStongfjorden, Askvoll354 m² · 5 bed · €596/m² · 1 day on RealHuntThe former director's residence of Scandinavia's first aluminium works, built in 1906 in the Swiss chalet style and set on a private rise above…](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008)
-- [Score 87New€186,609Renovated Fjord House with Its Own Quay in ValsøyfjordValsøybotn, Heim237 m² · 4 bed · €787/m² · 1 day on RealHuntA four-bedroom house of 237 m² standing right at the edge of the Valsøyfjord, with its own concrete quay and shoreline.](https://realhunt.co/deal/no-valsoybotn-house-187k-vf105)
-- [Score 86New€215,679Extended 335 m² Black House with Wraparound Veranda and Mountain ViewsSurnadal, Møre og Romsdal335 m² · 4 bed · €644/m² · Added todayA large black-painted wooden house from 1954, later extended to 335 m², with open views over the fields and mountains of Surnadal.](https://realhunt.co/deal/no-surnadal-house-216k-hv066)
-- [Score 86New€187,547Charming House with Fruit Garden and Mountain ViewsMåndalen, Rauma247 m² · 4 bed · €759/m² · 1 day on RealHuntA calm, light house of 247 m² over four levels, cellar and attic included, in the village of Måndalen near the Romsdalsfjord.](https://realhunt.co/deal/no-mandalen-house-188k-bv101)
-- [Score 86New€214,741Modernised Farmhouse with Barn and 7 Hectares near the FjordLyngstad, Hustadvika331 m² · 4 bed · €649/m² · 1 day on RealHuntA smallholding of about 71,000 m² by the fjord village of Lyngstad, with a 331 m² main house whose oldest part dates from around 1890.](https://realhunt.co/deal/no-lyngstad-farmhouse-215k-ly116)
-- [Score 86New€103,591Stylish Black Timber House with Sauna by the Barents SeaBerlevåg, Finnmark121 m² · 2 bed · €856/m² · 3 days on RealHuntA 1951 house in the Arctic fishing village of Berlevåg, much updated by its owner and sold with sea view.](https://realhunt.co/deal/no-berlevag-house-104k-lg7)
-- [Score 86New€93,317Updated Home with Big Fjord-View Terrace and GarageMalm, Trøndelag129 m² · 3 bed · €723/m² · 3 days on RealHuntA 1956 detached house of 129 m² set high above the village of Malm, on a 983 m² plot with garden and garage.](https://realhunt.co/deal/no-malm-house-93k-em15)
-- [Score 85New€186,609Country House with Large Garden and Fjord Views on Ytterøya IslandYtterøya, Levanger222 m² · 3 bed · €841/m² · 1 day on RealHuntA roomy house of 222 m², basement included, on the island of Ytterøya in the Trondheimsfjord.](https://realhunt.co/deal/no-ytteroya-house-187k-mb025)
-- [Score 85New€121,906Yellow House with 2021 Kitchen and Mountain Views in Ibestad, Arctic NorwayIbestad, Troms158 m² · 4 bed · €772/m² · Added todayA cheerful yellow house from 1962, 158 m² over three floors, in the island municipality of Ibestad near Harstad, with mountain views.](https://realhunt.co/deal/no-hamnvik-house-122k-bv991)
-- [Score 81€65,431Hand-hewn 1941 log house in the heart of TelemarkBøgrend, Telemark94 days on RealHuntThe walls are hand-cut timber, the windows the original small-paned glass, much of the fitting original to the build.](https://realhunt.co/deal/DaYkWXMiFX4)
+- [Score 90New€195,986Well-Kept Five-Bedroom House with 2021 Kitchen and Garden RoomSyvde, Vanylven314 m² · 5 bed · €624/m² · 2 days on RealHuntA well-maintained house of 314 m² including the lower floor, set on its own plot below the mountains and close to the fjord at Syvde.](https://realhunt.co/deal/no-syvde-house-196k-hb045)
+- [Score 89New€149,647Stylish Five-Bedroom House with Fjord-View TerracesMalm, Trøndelag275 m² · 5 bed · €544/m² · 3 days on RealHuntA well-kept 1953 house of 275 m² on a hillside in Malm, with terraces and a pergola lounge looking over the fjord.](https://realhunt.co/deal/no-malm-house-150k-gm718)
+- [Score 89New€98,9731916 White Villa with Modern Interiors and Fjord ViewsHøyanger, Vestland197 m² · 4 bed · €502/m² · 4 days on RealHuntThe last original house of Høyanger's old villa quarter, built in 1916 and listed in the national register of old buildings, with interiors…](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3)
+- [Score 88New€103,235Cabin with Andsvatnet views, annex and boat garageSørreisa, Troms78 m² · 5 bed · €1,324/m² · Added todayThe cabin has 78 m² of interior area, five bedrooms and a 4,763 m² plot, with a terrace of 89 m².](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517)
+- [Score 88New€93,317Updated Mountain-Village Home with Open Kitchen near Rondane, FolldalFolldal, Innlandet162 m² · 3 bed · €576/m² · 4 days on RealHuntA 1962 house of 162 m² close to the centre of Folldal, on a 1,061 m² plot with garden, terrace and views towards the Rondane mountains.](https://realhunt.co/deal/no-folldal-house-93k-st15)
+- [Score 88New€121,595Well-Kept Family House with Large Garden and Two TerracesMalm, Trøndelag188 m² · 3 bed · €647/m² · 4 days on RealHuntA well-kept 1960 house of 188 m² near the shore of the Beitstad fjord, on an 851 m² plot with a mature garden.](https://realhunt.co/deal/no-malm-house-122k-jv6)
+- [Score 87New€168,930South Facing Terrace and Garage HouseOnøy, Nordland176 m² · 5 bed · €960/m² · Added todayThis 176 m² detached home has five bedrooms, two bathrooms and a 1,033 m² owned plot.](https://realhunt.co/deal/no-onoy-house-169k-666413)
+- [Score 87New€92,912Cabin with Large Terraces and Three BedroomsBeitstad, Trøndelag60 m² · 3 bed · €1,549/m² · Added todayThis 60 m² cabin has three bedrooms and is set on an owned 936 m² plot.](https://realhunt.co/deal/no-beitstad-cabin-93k-722693)
+- [Score 87New€210,9901906 Swiss-Style Director's Villa with Fjord ViewsStongfjorden, Askvoll354 m² · 5 bed · €596/m² · 2 days on RealHuntThe former director's residence of Scandinavia's first aluminium works, built in 1906 in the Swiss chalet style and set on a private rise above…](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008)
+- [Score 87New€186,609Renovated Fjord House with Its Own Quay in ValsøyfjordValsøybotn, Heim237 m² · 4 bed · €787/m² · 2 days on RealHuntA four-bedroom house of 237 m² standing right at the edge of the Valsøyfjord, with its own concrete quay and shoreline.](https://realhunt.co/deal/no-valsoybotn-house-187k-vf105)
+- [Score 86New€215,679Extended 335 m² Black House with Wraparound Veranda and Mountain ViewsSurnadal, Møre og Romsdal335 m² · 4 bed · €644/m² · 1 day on RealHuntA large black-painted wooden house from 1954, later extended to 335 m², with open views over the fields and mountains of Surnadal.](https://realhunt.co/deal/no-surnadal-house-216k-hv066)
+- [Score 86New€187,547Charming House with Fruit Garden and Mountain ViewsMåndalen, Rauma247 m² · 4 bed · €759/m² · 2 days on RealHuntA calm, light house of 247 m² over four levels, cellar and attic included, in the village of Måndalen near the Romsdalsfjord.](https://realhunt.co/deal/no-mandalen-house-188k-bv101)
+- [Score 86New€214,741Modernised Farmhouse with Barn and 7 Hectares near the FjordLyngstad, Hustadvika331 m² · 4 bed · €649/m² · 2 days on RealHuntA smallholding of about 71,000 m² by the fjord village of Lyngstad, with a 331 m² main house whose oldest part dates from around 1890.](https://realhunt.co/deal/no-lyngstad-farmhouse-215k-ly116)
+- [Score 86New€103,591Stylish Black Timber House with Sauna by the Barents SeaBerlevåg, Finnmark121 m² · 2 bed · €856/m² · 4 days on RealHuntA 1951 house in the Arctic fishing village of Berlevåg, much updated by its owner and sold with sea view.](https://realhunt.co/deal/no-berlevag-house-104k-lg7)
+- [Score 86New€93,317Updated Home with Big Fjord-View Terrace and GarageMalm, Trøndelag129 m² · 3 bed · €723/m² · 4 days on RealHuntA 1956 detached house of 129 m² set high above the village of Malm, on a 983 m² plot with garden and garage.](https://realhunt.co/deal/no-malm-house-93k-em15)
+- [Score 85New€186,609Country House with Large Garden and Fjord Views on Ytterøya IslandYtterøya, Levanger222 m² · 3 bed · €841/m² · 2 days on RealHuntA roomy house of 222 m², basement included, on the island of Ytterøya in the Trondheimsfjord.](https://realhunt.co/deal/no-ytteroya-house-187k-mb025)
+- [Score 85New€211,162Renovated Spacious Cabin with TerraceBødalen, Innlandet173 m² · 2 bed · €1,221/m² · Added todayThis 173 m² cabin has two bedrooms, a bathroom, a separate toilet, living and dining areas, and a cellar with storage and a laundry room.](https://realhunt.co/deal/no-bodalen-cabin-211k-835130)
+- [Score 85New€112,620Two Living Rooms and Mountain Trails Near a CabinSoknedal, Trøndelag86 m² · 2 bed · €1,310/m² · Added todayBuilt in 2007, this 86 m² cabin has two bedrooms, a main living room and an additional living room on the loft.](https://realhunt.co/deal/no-soknedal-cabin-113k-064945)
+- [Score 85New€124,351Cabin with Lake Views and Four BedroomsTingvatn, Agder88 m² · 4 bed · €1,413/m² · Added todayThis 88 m² cabin, built in 1977, has four bedrooms and a 500 m² leased plot.](https://realhunt.co/deal/no-tingvatn-cabin-124k-046098)
+- [Score 85New€121,906Yellow House with 2021 Kitchen and Mountain Views in Ibestad, Arctic NorwayIbestad, Troms158 m² · 4 bed · €772/m² · 1 day on RealHuntA cheerful yellow house from 1962, 158 m² over three floors, in the island municipality of Ibestad near Harstad, with mountain views.](https://realhunt.co/deal/no-hamnvik-house-122k-bv991)
+- [Score 84New€150,160Cabin annex with sauna and mountain views above PettersenvatnetNarvik, Nordland61 m² · 2 bed · €2,462/m² · Added todayThis 61 m² cabin was built in 1954 and has two bedrooms, with a separate annex that includes a sauna and sitting room.](https://realhunt.co/deal/no-narvik-cabin-150k-325063)
+- [Score 84New€186,762Cabin with Sea Views and Productive GardenMolde, Møre og Romsdal74 m² · 3 bed · €2,524/m² · Added todayThis 74 m² cabin was built in 1963 and has three bedrooms on a 650 m² plot, with a 16 m² terrace.](https://realhunt.co/deal/no-molde-cabin-187k-081998)
+- [Score 84New€121,066Mountain Views and Sunny Terrace CabinDalekvam, Vestland54 m² · 3 bed · €2,242/m² · Added todayThis 54 m² cabin has three bedrooms, a living room with an open-plan kitchen, and a toilet room.](https://realhunt.co/deal/no-dalekvam-cabin-121k-191264)
+- [Score 84New€98,542Cabin with Lake Views and a Broad TerraceFlatdal, Telemark53 m² · 2 bed · €1,859/m² · Added todayThis 53 m² cabin has two bedrooms, a 599 m² owned plot and a 58 m² terrace overlooking Sundsbarmvatnet.](https://realhunt.co/deal/no-flatdal-cabin-99k-398014)
+- [Score 84New€112,620Cabin in Fishing and Hiking Country beside SkipsfjordenVannareid, Troms55 m² · 3 bed · €2,048/m² · Added todayThis 55 m² cabin, built in the early 1980s, has three bedrooms and an open-plan kitchen and living room.](https://realhunt.co/deal/no-vannareid-cabin-113k-686440)
+- [Score 84New€92,912Open mountain views from a secluded cabinFannrem, Trøndelag66 m² · 3 bed · €1,408/m² · Added todayThis 66 m² cabin, built in 1995, has three bedrooms, a living room, kitchen, bathroom, toilet room, entrance and storage.](https://realhunt.co/deal/no-fannrem-cabin-93k-663743)
+- [Score 84New€140,775Mountain-view cabin with large terracesNarvik, Nordland75 m² · 3 bed · €1,877/m² · Added todayThis 75 m² cabin has three bedrooms and a loft, with an open-ceiling living area and kitchen.](https://realhunt.co/deal/no-narvik-cabin-141k-403099)
+- [Score 84New€117,312Large Lakeside Plot with Boat Mooring at a CabinOsen, Innlandet58 m² · 2 bed · €2,023/m² · Added todayThis 58 m² cabin has two bedrooms and sits on an owned 2,749 m² plot.](https://realhunt.co/deal/no-osen-cabin-117k-235053)
+- [Score 84New€233,686House with Flat Garden, Sunny Terrace and Wood StoveVerdal, Trøndelag159 m² · 3 bed · €1,470/m² · Added todayThis 159 m² house has three bedrooms, a bright living room with a wood stove, and a separate kitchen with dining space.](https://realhunt.co/deal/no-verdal-house-234k-308869)
+- [Score 84New€126,698Cabin with lake views and a spacious terraceSkonseng, Nordland47 m² · 2 bed · €2,696/m² · Added todayThis 47 m² cabin from 2019 has two bedrooms, a bathroom and an open living area, plus two loft spaces reached by ladders.](https://realhunt.co/deal/no-skonseng-cabin-127k-116467)
 
-### Compare the 15 homes, cheapest first
+Showing the 30 best-scored of 90 homes. The table and the narrower searches below cover the rest.
 
-Median price per m² of this list: €649/m².
+### Compare the 60 cheapest of 90
+
+Median price per m² of this list: €2,672/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4) | Bøgrend, Telemark | €65,431 | · | · | · | 81 | 23 Sep 2026
+[Cabin with Large Terraces and Three Bedrooms in Beitstad](https://realhunt.co/deal/no-beitstad-cabin-93k-722693) | Beitstad, Trøndelag | €92,912 | 60 m² | €1,549/m² | 3 | 87 | 27 Dec 2026
+[Open mountain views from a secluded cabin in Fannrem](https://realhunt.co/deal/no-fannrem-cabin-93k-663743) | Fannrem, Trøndelag | €92,912 | 66 m² | €1,408/m² | 3 | 84 | 27 Dec 2026
+[Secluded mountain cabin beside the Minnilla in Rennebu](https://realhunt.co/deal/no-rennebu-cabin-93k-502333) | Rennebu, Trøndelag | €92,912 | 54 m² | €1,721/m² | 2 | 82 | 27 Dec 2026
 [Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) | Folldal, Innlandet | €93,317 | 162 m² | €576/m² | 3 | 88 | 23 Dec 2026
-[Updated Home with Big Fjord-View Terrace and Garage in Malm](https://realhunt.co/deal/no-malm-house-93k-em15) | Malm, Trøndelag | €93,317 | 129 m² | €723/m² | 3 | 86 | 23 Dec 2026
+[Updated Home with Big Fjord-View Terrace and Garage in Malm](https://realhunt.co/deal/no-malm-house-93k-em15) | [Malm, Trøndelag](https://realhunt.co/homes/norway/trondelag/malm) | €93,317 | 129 m² | €723/m² | 3 | 86 | 23 Dec 2026
+[Cabin with Lake Views and a Broad Terrace in Flatdal](https://realhunt.co/deal/no-flatdal-cabin-99k-398014) | Flatdal, Telemark | €98,542 | 53 m² | €1,859/m² | 2 | 84 | 27 Dec 2026
 [1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) | Høyanger, Vestland | €98,973 | 197 m² | €502/m² | 4 | 89 | 23 Dec 2026
+[Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517) | Sørreisa, Troms | €103,235 | 78 m² | €1,324/m² | 5 | 88 | 27 Dec 2026
 [Stylish Black Timber House with Sauna by the Barents Sea in Berlevåg](https://realhunt.co/deal/no-berlevag-house-104k-lg7) | Berlevåg, Finnmark | €103,591 | 121 m² | €856/m² | 2 | 86 | 23 Dec 2026
-[Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) | Malm, Trøndelag | €121,595 | 188 m² | €647/m² | 3 | 88 | 23 Dec 2026
+[Cabin with mountain views and a separate outbuilding in Tydal](https://realhunt.co/deal/no-tydal-cabin-112k-134171) | Tydal, Trøndelag | €111,682 | 40 m² | €2,792/m² | 2 | 82 | 27 Dec 2026
+[Two Living Rooms and Mountain Trails Near a Cabin in Soknedal](https://realhunt.co/deal/no-soknedal-cabin-113k-064945) | Soknedal, Trøndelag | €112,620 | 86 m² | €1,310/m² | 2 | 85 | 27 Dec 2026
+[Cabin in Fishing and Hiking Country beside Skipsfjorden in Vannareid](https://realhunt.co/deal/no-vannareid-cabin-113k-686440) | Vannareid, Troms | €112,620 | 55 m² | €2,048/m² | 3 | 84 | 27 Dec 2026
+[Large Lakeside Plot with Boat Mooring at a Cabin in Osen](https://realhunt.co/deal/no-osen-cabin-117k-235053) | Osen, Innlandet | €117,312 | 58 m² | €2,023/m² | 2 | 84 | 27 Dec 2026
+[Cabin with lake access for swimming and three bedrooms in Vråliosen](https://realhunt.co/deal/no-vraliosen-cabin-117k-709058) | Vråliosen, Telemark | €117,312 | 57 m² | €2,058/m² | 3 | 81 | 27 Dec 2026
+[Mountain Views and Sunny Terrace Cabin in Dalekvam](https://realhunt.co/deal/no-dalekvam-cabin-121k-191264) | Dalekvam, Vestland | €121,066 | 54 m² | €2,242/m² | 3 | 84 | 27 Dec 2026
+[Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) | [Malm, Trøndelag](https://realhunt.co/homes/norway/trondelag/malm) | €121,595 | 188 m² | €647/m² | 3 | 88 | 23 Dec 2026
 [Yellow House with 2021 Kitchen and Mountain Views in Ibestad, Arctic Norway](https://realhunt.co/deal/no-hamnvik-house-122k-bv991) | Ibestad, Troms | €121,906 | 158 m² | €772/m² | 4 | 85 | 26 Dec 2026
-[Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) | Malm, Trøndelag | €149,647 | 275 m² | €544/m² | 5 | 89 | 24 Dec 2026
+[Cabin with Lake Views and Four Bedrooms in Tingvatn](https://realhunt.co/deal/no-tingvatn-cabin-124k-046098) | Tingvatn, Agder | €124,351 | 88 m² | €1,413/m² | 4 | 85 | 27 Dec 2026
+[Cabin with lake views and a spacious terrace in Skonseng](https://realhunt.co/deal/no-skonseng-cabin-127k-116467) | Skonseng, Nordland | €126,698 | 47 m² | €2,696/m² | 2 | 84 | 27 Dec 2026
+[Three-Bedroom Cabin with Mountain Views near Blefjell in Lampeland](https://realhunt.co/deal/no-lampeland-cabin-140k-639723) | Lampeland, Buskerud | €139,836 | 50 m² | €2,797/m² | 3 | 81 | 27 Dec 2026
+[Traditional timber cabin beside ski trails in Mesnali](https://realhunt.co/deal/no-mesnali-cabin-140k-455657) | Mesnali, Innlandet | €139,836 | 67 m² | €2,087/m² | 1 | 80 | 27 Dec 2026
+[Well kept lakeside cabin with garage and garden in Eina](https://realhunt.co/deal/no-eina-cabin-141k-854691) | Eina, Innlandet | €140,775 | 42 m² | €3,352/m² | 1 | 82 | 27 Dec 2026
+[Mountain-view cabin with large terraces in Narvik](https://realhunt.co/deal/no-narvik-cabin-141k-403099) | Narvik, Nordland | €140,775 | 75 m² | €1,877/m² | 3 | 84 | 27 Dec 2026
+[Cabin with lake views, boat rights and three bedrooms in Røros](https://realhunt.co/deal/no-roros-cabin-141k-173708) | Røros, Trøndelag | €140,775 | 46 m² | €3,060/m² | 3 | 82 | 27 Dec 2026
+[Cabin with Sunny Lake-View Terrace and Boat Berth in Vrådal](https://realhunt.co/deal/no-vradal-cabin-145k-091918) | Vrådal, Telemark | €145,374 | 52 m² | €2,796/m² | 2 | 80 | 27 Dec 2026
+[Cabin with Mountain Views and Terrace near the Beach in Bortelid](https://realhunt.co/deal/no-bortelid-cabin-149k-795962) | Bortelid, Agder | €149,222 | 54 m² | €2,763/m² | 3 | 82 | 27 Dec 2026
+[Cabin with a large sunny terrace on a wooded plot in Ørje](https://realhunt.co/deal/no-orje-cabin-149k-886477) | Ørje, Østfold | €149,222 | 49 m² | €3,045/m² | 2 | 80 | 27 Dec 2026
+[Cabin with Annex, Year-Round Water and Sheltered Natural Setting in Os](https://realhunt.co/deal/no-os-cabin-149k-418124) | [Os, Innlandet](https://realhunt.co/homes/norway/innlandet/os) | €149,222 | 66 m² | €2,261/m² | 3 | 83 | 27 Dec 2026
+[Traditional mountain cabin with annex and highland views in Øvre Årdal](https://realhunt.co/deal/no-ovre-ardal-cabin-149k-642589) | Øvre Årdal, Vestland | €149,222 | 98 m² | €1,523/m² | 3 | 83 | 27 Dec 2026
+[Cabin with Updated Bathroom, Garage and Garden Spaces in Skogbygda](https://realhunt.co/deal/no-skogbygda-cabin-149k-325982) | Skogbygda, Akershus | €149,222 | 56 m² | €2,665/m² | 2 | 84 | 27 Dec 2026
+[Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) | [Malm, Trøndelag](https://realhunt.co/homes/norway/trondelag/malm) | €149,647 | 275 m² | €544/m² | 5 | 89 | 24 Dec 2026
+[Cabin annex with sauna and mountain views above Pettersenvatnet in Narvik](https://realhunt.co/deal/no-narvik-cabin-150k-325063) | Narvik, Nordland | €150,160 | 61 m² | €2,462/m² | 2 | 84 | 27 Dec 2026
+[Cabin with Lake Views and 88 m² Veranda in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-159k-641670) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €158,606 | 54 m² | €2,937/m² | 2 | 79 | 27 Dec 2026
+[Cabin with Mountain Views and Three Bedrooms in Heggenes](https://realhunt.co/deal/no-heggenes-cabin-160k-544571) | Heggenes, Innlandet | €159,545 | 55 m² | €2,901/m² | 3 | 76 | 27 Dec 2026
+[Panoramic Lake Views from a Mountain Cabin in Hovet](https://realhunt.co/deal/no-hovet-cabin-160k-767903) | Hovet, Buskerud | €159,545 | 70 m² | €2,279/m² | 3 | 80 | 27 Dec 2026
+[Cabin with Mountain Views and Three Bedrooms in Svingvoll](https://realhunt.co/deal/no-svingvoll-cabin-160k-770806) | Svingvoll, Innlandet | €159,545 | 93 m² | €1,716/m² | 3 | 80 | 27 Dec 2026
+[Secluded cabin with lake access and broad terraces in Harstad](https://realhunt.co/deal/no-harstad-cabin-164k-001406) | Harstad, Troms | €164,238 | 58 m² | €2,832/m² | 2 | 82 | 27 Dec 2026
+[Updated kitchen and terrace at a mountain cabin in Ljørdalen](https://realhunt.co/deal/no-ljordalen-cabin-168k-808950) | Ljørdalen, Innlandet | €167,992 | 66 m² | €2,545/m² | 2 | 83 | 27 Dec 2026
+[Timber Cabin with Mountain Views and Ski Trails in Engerdal](https://realhunt.co/deal/no-engerdal-cabin-169k-196788) | Engerdal, Innlandet | €168,930 | 63 m² | €2,681/m² | 3 | 81 | 27 Dec 2026
+[South Facing Terrace and Garage House in Onøy](https://realhunt.co/deal/no-onoy-house-169k-666413) | Onøy, Nordland | €168,930 | 176 m² | €960/m² | 5 | 87 | 27 Dec 2026
+[Cabin with Lake Views, Annex and Large Plot in Lensvik](https://realhunt.co/deal/no-lensvik-cabin-174k-137446) | Lensvik, Trøndelag | €173,622 | 66 m² | €2,631/m² | 2 | 83 | 27 Dec 2026
+[Large Terrace and Three Bedrooms Near Ski Trails in a Cabin in Eggedal](https://realhunt.co/deal/no-eggedal-cabin-177k-697730) | Eggedal, Buskerud | €177,376 | 74 m² | €2,397/m² | 3 | 79 | 27 Dec 2026
+[Sunny Terrace and Woodland Views at a Kept Cabin in Jordet](https://realhunt.co/deal/no-jordet-cabin-178k-308609) | Jordet, Innlandet | €178,315 | 55 m² | €3,242/m² | 2 | 80 | 27 Dec 2026
+[Cabin with sunny terrace and water and forest views in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-178k-076477) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €178,315 | 58 m² | €3,074/m² | 3 | 77 | 27 Dec 2026
+[Cabin with Lake and Mountain Views and Sunny Terrace in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-183k-055227) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €183,008 | 66 m² | €2,773/m² | 4 | 80 | 27 Dec 2026
+[Cabin with Three Bedrooms and Sunny Terrace in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-183k-819667) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €183,008 | 67 m² | €2,731/m² | 3 | 78 | 27 Dec 2026
+[Hardangervidda Mountain Views and Three Bedrooms in a Cabin in Tinn Austbygd](https://realhunt.co/deal/no-tinn-austbygd-cabin-183k-932567) | Tinn Austbygd, Telemark | €183,008 | 66 m² | €2,773/m² | 3 | 77 | 27 Dec 2026
+[Hand-hewn log cabin with sauna and outbuildings in Alvdal](https://realhunt.co/deal/no-alvdal-cabin-185k-288670) | Alvdal, Innlandet | €184,884 | 61 m² | €3,031/m² | 2 | 78 | 27 Dec 2026
 [Renovated Fjord House with Its Own Quay in Valsøyfjord](https://realhunt.co/deal/no-valsoybotn-house-187k-vf105) | Valsøybotn, Heim | €186,609 | 237 m² | €787/m² | 4 | 87 | 25 Dec 2026
 [Country House with Large Garden and Fjord Views on Ytterøya Island](https://realhunt.co/deal/no-ytteroya-house-187k-mb025) | Ytterøya, Levanger | €186,609 | 222 m² | €841/m² | 3 | 85 | 25 Dec 2026
+[Cabin with Sea Views and Productive Garden in Molde](https://realhunt.co/deal/no-molde-cabin-187k-081998) | Molde, Møre og Romsdal | €186,762 | 74 m² | €2,524/m² | 3 | 84 | 27 Dec 2026
+[Renovated historic log cabin with terrace in Oppdal](https://realhunt.co/deal/no-oppdal-cabin-187k-740951) | Oppdal, Trøndelag | €186,762 | 94 m² | €1,987/m² | 2 | 81 | 27 Dec 2026
+[Three bedroom cabin with annex near trails in Røros](https://realhunt.co/deal/no-roros-cabin-187k-150551) | Røros, Trøndelag | €186,762 | 64 m² | €2,918/m² | 3 | 78 | 27 Dec 2026
+[Two Bedrooms Near Stuggusjøen in a Cabin in Tydal](https://realhunt.co/deal/no-tydal-cabin-187k-039568) | Tydal, Trøndelag | €186,762 | 57 m² | €3,277/m² | 2 | 76 | 27 Dec 2026
 [Charming House with Fruit Garden and Mountain Views in Måndalen](https://realhunt.co/deal/no-mandalen-house-188k-bv101) | Måndalen, Rauma | €187,547 | 247 m² | €759/m² | 4 | 86 | 25 Dec 2026
+[Ski-in ski-out cabin with sunny terrace in Gålå](https://realhunt.co/deal/no-gala-cabin-188k-884860) | Gålå, Innlandet | €187,700 | 61 m² | €3,077/m² | 2 | 72 | 27 Dec 2026
+[Cabin with Panoramic Mountain Views and Ski Trails in Hol](https://realhunt.co/deal/no-hol-cabin-192k-823231) | Hol, Buskerud | €192,392 | 72 m² | €2,672/m² | 2 | 75 | 27 Dec 2026
 [Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045) | Syvde, Vanylven | €195,986 | 314 m² | €624/m² | 5 | 90 | 25 Dec 2026
-[1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008) | Stongfjorden, Askvoll | €210,990 | 354 m² | €596/m² | 5 | 87 | 25 Dec 2026
-[Modernised Farmhouse with Barn and 7 Hectares near the Fjord in Lyngstad](https://realhunt.co/deal/no-lyngstad-farmhouse-215k-ly116) | Lyngstad, Hustadvika | €214,741 | 331 m² | €649/m² | 4 | 86 | 25 Dec 2026
-[Extended 335 m² Black House with Wraparound Veranda and Mountain Views in Surnadal](https://realhunt.co/deal/no-surnadal-house-216k-hv066) | Surnadal, Møre og Romsdal | €215,679 | 335 m² | €644/m² | 4 | 86 | 26 Dec 2026
+[Upgraded Cabin Retreat with a Large Terrace in Skonseng](https://realhunt.co/deal/no-skonseng-cabin-197k-308919) | Skonseng, Nordland | €197,085 | 79 m² | €2,495/m² | 3 | 80 | 27 Dec 2026
 
-### The 15 homes in numbers
+### The 90 homes in numbers
 
-- Size: half of them have 237 m² or more. The largest has 354 m²: [1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008).
-- Bedrooms: 1 with 2 bedrooms, 4 with 3, 9 with 4 or more; 1 listing does not say.
-- Type: 15 houses.
-- Setting: 1 by the sea, 14 in villages.
-- Where: Trøndelag (3), Askvoll (1), Finnmark (1), Heim (1), Hustadvika (1), Innlandet (1).
-- Extras named in the listings: 8 with a garden, 11 with a terrace, 10 with a garage, 10 with a fireplace, 1 with a sauna.
-- Scores: 81 to 90 out of 98. The best rated: [Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045).
-- Newest, added 26 December 2026: [Extended 335 m² Black House with Wraparound Veranda and Mountain Views in Surnadal](https://realhunt.co/deal/no-surnadal-house-216k-hv066). 14 of these homes were added in the last 30 days.
+- Size: half of them have 72 m² or more. The largest has 354 m²: [1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008).
+- Bedrooms: 2 with 1 bedroom, 25 with 2, 45 with 3, 17 with 4 or more; 1 listing does not say.
+- Type: 90 houses.
+- Setting: 10 by the sea, 80 in villages.
+- Where: Innlandet (21), Trøndelag (18), Telemark (15), Buskerud (8), Nordland (6), Troms (4).
+- Lowest median price: Vestland, €121,066 across 3 homes. Highest: Buskerud, €214,916 across 8.
+- Extras named in the listings: 16 with a garden, 75 with a terrace, 22 with a garage, 29 with a fireplace, 7 with a sauna.
+- Scores: 71 to 90 out of 98. The best rated: [Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045).
+- Newest, added 27 December 2026: [Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517). 89 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €65,431 to €103,591, 5 homes with a median of 162 m², most often 3 bedrooms; from €121,595 to €186,609, 5 homes with a median of 222 m², most often 3 bedrooms; from €187,547 to €215,679, 5 homes with a median of 331 m², most often 4 or more bedrooms.
+Split into three groups of the same size by asking price: from €65,431 to €149,222, 30 homes with a median of 60 m², most often 3 bedrooms; from €149,222 to €197,085, 30 homes with a median of 66 m², most often 2 bedrooms; from €205,532 to €262,780, 30 homes with a median of 77 m², most often 3 bedrooms.
 
 ### Median price by region in Norway
 
 Region | Homes | Median price
-Telemark | 1 | €65,431
-Innlandet | 1 | €93,317
-Vestland | 1 | €98,973
 Finnmark | 1 | €103,591
-[Trøndelag](https://realhunt.co/homes/norway/trondelag) | 3 | €121,595
-Troms | 1 | €121,906
+[Vestland](https://realhunt.co/homes/norway/vestland) | 3 | €121,066
+[Troms](https://realhunt.co/homes/norway/troms) | 4 | €121,906
+[Agder](https://realhunt.co/homes/norway/agder) | 3 | €149,222
+Akershus | 1 | €149,222
+Østfold | 1 | €149,222
+[Nordland](https://realhunt.co/homes/norway/nordland) | 6 | €168,930
+[Trøndelag](https://realhunt.co/homes/norway/trondelag) | 18 | €173,622
+[Telemark](https://realhunt.co/homes/norway/telemark) | 15 | €183,008
+[Innlandet](https://realhunt.co/homes/norway/innlandet) | 21 | €184,884
 Heim | 1 | €186,609
 Levanger | 1 | €186,609
 Rauma | 1 | €187,547
 Vanylven | 1 | €195,986
 Askvoll | 1 | €210,990
 Hustadvika | 1 | €214,741
-Møre og Romsdal | 1 | €215,679
+[Buskerud](https://realhunt.co/homes/norway/buskerud) | 8 | €214,916
+Møre og Romsdal | 2 | €215,679
+Vestfold | 1 | €234,625
 
 ### Buying costs and rules for foreigners in Norway
 
@@ -131,7 +200,7 @@ Can buy freely
 
 Can foreigners buy? Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there.
 
-Taxes and fees add about 2.5 to 3% to the price: Document duty (dokumentavgift) of 2.5% of market value, a registration fee (tinglysingsgebyr) of NOK 545 for the deed and NOK 545 for any mortgage document; a flat in a housing cooperative (borettslag) has no document duty; the seller normally pays the agent. On the median home on this page (€149,647) that is €3,741 to €4,489, so €153,388 to €154,136 in all.
+Taxes and fees add about 2.5 to 3% to the price: Document duty (dokumentavgift) of 2.5% of market value, a registration fee (tinglysingsgebyr) of NOK 545 for the deed and NOK 545 for any mortgage document; a flat in a housing cooperative (borettslag) has no document duty; the seller normally pays the agent. On the median home on this page (€183,008) that is €4,575 to €5,490, so €187,583 to €188,498 in all.
 
 At the same percentages: on €40,000, €1,000 to €1,200; on €80,000, €2,000 to €2,400; on €150,000, €3,750 to €4,500.
 
@@ -143,17 +212,17 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 1 of the 15 listings gives no floor area, so its price per m² cannot be compared.
-- 1 of 15 is close to a motorway, a railway or an airport (high on our noise check).
-- 1 of 15 was added more than 60 days ago. Ask the agent whether it is still for sale before you plan a trip.
-- 1 of 15 shows an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on price (39/100 on average) and highest on extras (87/100).
+- 1 of the 90 listings gives no floor area, so its price per m² cannot be compared.
+- 1 of 90 is close to a motorway, a railway or an airport (high on our noise check).
+- 1 of 90 was added more than 60 days ago. Ask the agent whether it is still for sale before you plan a trip.
+- 1 of 90 shows an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on space (21/100 on average) and highest on buying costs (76/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Norway cost?
 
-Asking prices run from €65,431 to €215,679 across 15 homes. The median is €149,647, or €649/m².
+Asking prices run from €65,431 to €262,780 across 90 homes. The median is €183,008, or €2,672/m².
 
 #### What is the cheapest house for sale in Norway?
 
@@ -165,29 +234,35 @@ Yes. Anyone with the funds can buy property in Norway, and a built plot of up to
 
 #### What are the buying costs in Norway?
 
-About 2.5 to 3% on top of the price: Document duty (dokumentavgift) of 2.5% of market value, a registration fee (tinglysingsgebyr) of NOK 545 for the deed and NOK 545 for any mortgage document; a flat in a housing cooperative (borettslag) has no document duty; the seller normally pays the agent. On the median home on this page (€149,647) that is €3,741 to €4,489. General information, not tax advice.
+About 2.5 to 3% on top of the price: Document duty (dokumentavgift) of 2.5% of market value, a registration fee (tinglysingsgebyr) of NOK 545 for the deed and NOK 545 for any mortgage document; a flat in a housing cooperative (borettslag) has no document duty; the seller normally pays the agent. On the median home on this page (€183,008) that is €4,575 to €5,490. General information, not tax advice.
+
+#### Which region is cheapest in Norway?
+
+Among regions with at least 3 homes on RealHunt, Vestland has the lowest median price, €121,066 across 3 homes, and Buskerud the highest, €214,916.
 
 ### More searches in Norway
 
-By budget [Under €100,000 4](https://realhunt.co/homes/norway/under-100000) [Under €150,000 8](https://realhunt.co/homes/norway/under-150000) [Under €200,000 12](https://realhunt.co/homes/norway/under-200000)
+By budget [Under €100,000 8](https://realhunt.co/homes/norway/under-100000) [Under €150,000 32](https://realhunt.co/homes/norway/under-150000) [Under €200,000 60](https://realhunt.co/homes/norway/under-200000) [Under €300,000 90](https://realhunt.co/homes/norway/under-300000)
 
-By bedrooms [4+ bedrooms 9](https://realhunt.co/homes/norway/4-bedroom)
+By setting [By the sea 10](https://realhunt.co/homes/norway/by-the-sea) [Village houses 80](https://realhunt.co/homes/norway/village-houses)
 
-By region [Trøndelag 3](https://realhunt.co/homes/norway/trondelag)
+By bedrooms [2 bedrooms 25](https://realhunt.co/homes/norway/2-bedroom) [3 bedrooms 45](https://realhunt.co/homes/norway/3-bedroom) [4+ bedrooms 17](https://realhunt.co/homes/norway/4-bedroom)
 
-By feature [With a garden 8](https://realhunt.co/cheap-houses/with-garden-in-norway) [With a terrace 11](https://realhunt.co/cheap-houses/with-a-terrace-in-norway) [With land 6](https://realhunt.co/cheap-houses/with-land-in-norway) [With a fireplace 10](https://realhunt.co/cheap-houses/with-fireplace-in-norway) [With a garage 10](https://realhunt.co/cheap-houses/with-garage-in-norway) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-norway) [Near an airport 5](https://realhunt.co/cheap-houses/near-an-airport-in-norway)
+By region [Innlandet 21](https://realhunt.co/homes/norway/innlandet) [Trøndelag 18](https://realhunt.co/homes/norway/trondelag) [Telemark 15](https://realhunt.co/homes/norway/telemark) [Buskerud 8](https://realhunt.co/homes/norway/buskerud) [Nordland 6](https://realhunt.co/homes/norway/nordland) [Troms 4](https://realhunt.co/homes/norway/troms) [Agder 3](https://realhunt.co/homes/norway/agder) [Vestland 3](https://realhunt.co/homes/norway/vestland)
 
-Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-norway)
+By feature [Near a lake 18](https://realhunt.co/cheap-houses/near-a-lake-in-norway) [With a garden 16](https://realhunt.co/cheap-houses/with-garden-in-norway) [With a sauna 7](https://realhunt.co/cheap-houses/with-sauna-in-norway) [Cabins and cottages 75](https://realhunt.co/cheap-houses/cabins-and-cottages-in-norway) [With a terrace 76](https://realhunt.co/cheap-houses/with-a-terrace-in-norway) [With land 28](https://realhunt.co/cheap-houses/with-land-in-norway) [With a fireplace 29](https://realhunt.co/cheap-houses/with-fireplace-in-norway) [With a garage 22](https://realhunt.co/cheap-houses/with-garage-in-norway) [In the mountains 38](https://realhunt.co/cheap-houses/in-the-mountains-in-norway) [Near an airport 25](https://realhunt.co/cheap-houses/near-an-airport-in-norway) [Over 80 m² 28](https://realhunt.co/cheap-houses/over-80-sqm-in-norway) [Over 120 m² 17](https://realhunt.co/cheap-houses/over-120-sqm-in-norway)
 
-In pounds and dollars [Under £100,000 5](https://realhunt.co/cheap-houses/under-100000-pounds-in-norway)
+Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-norway) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-norway) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-norway)
 
-Neighbouring countries [Sweden 219](https://realhunt.co/homes/sweden) [Finland 23](https://realhunt.co/homes/finland)
+In pounds and dollars [Under £100,000 15](https://realhunt.co/cheap-houses/under-100000-pounds-in-norway) [Under $100,000 6](https://realhunt.co/cheap-houses/under-100000-dollars-in-norway)
 
-By country [United States 862](https://realhunt.co/homes/united-states) [Denmark 500](https://realhunt.co/homes/denmark) [France 354](https://realhunt.co/homes/france) [Sweden 219](https://realhunt.co/homes/sweden) [Spain 182](https://realhunt.co/homes/spain) [Greece 119](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 86](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+Neighbouring countries [Sweden 246](https://realhunt.co/homes/sweden) [Finland 34](https://realhunt.co/homes/finland)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 12 of these 15 homes were checked against the original listing in the last 30 days.
+By country [United States 798](https://realhunt.co/homes/united-states) [Denmark 486](https://realhunt.co/homes/denmark) [France 364](https://realhunt.co/homes/france) [Sweden 246](https://realhunt.co/homes/sweden) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Canada 75](https://realhunt.co/homes/canada) [Poland 64](https://realhunt.co/homes/poland) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Slovenia 18](https://realhunt.co/homes/slovenia) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-These listings come from finn.no (14), instagram.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 42 of these 90 homes were checked against the original listing in the last 30 days.
+
+These listings come from finn.no (89), instagram.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Norway](https://realhunt.co/alerts?country=Norway)[Filter and sort these homes](https://realhunt.co/?country=Norway#filters)[See these homes on the map](https://realhunt.co/map?country=Norway)
 
@@ -231,11 +306,11 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [€195,986 · Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045) · Syvde, Vanylven, Norway · score 90 · 314 m² · 5 bed
 - [€149,647 · Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · score 89 · 275 m² · 5 bed
 - [€98,973 · 1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · score 89 · 197 m² · 4 bed
+- [€103,235 · Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517) · Sørreisa, Troms, Norway · score 88 · 78 m² · 5 bed
 - [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
-- [€210,990 · 1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008) · Stongfjorden, Askvoll, Norway · score 87 · 354 m² · 5 bed
 
-[All 15 homes in Norway](https://realhunt.co/homes/norway)
+[All 90 homes in Norway](https://realhunt.co/homes/norway)
 
 [Costs, taxes and sources for Norway](https://realhunt.co/costs/norway) · [Buying-cost calculator for Norway](https://realhunt.co/buying-costs/norway) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -246,8 +321,8 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [Norway vs France](https://realhunt.co/countries/france-vs-norway)
 - [Norway vs Sweden](https://realhunt.co/countries/norway-vs-sweden)
 - [Norway vs Spain](https://realhunt.co/countries/norway-vs-spain)
-- [Norway vs Greece](https://realhunt.co/countries/greece-vs-norway)
 - [Norway vs Italy](https://realhunt.co/countries/italy-vs-norway)
+- [Norway vs Greece](https://realhunt.co/countries/greece-vs-norway)
 - [Norway vs Canada](https://realhunt.co/countries/canada-vs-norway)
 
 ### Sources
@@ -299,15 +374,15 @@ Rental profit is normally taxed at 22%, and the Tax Administration says its rent
 - [€195,986 · Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045) · Syvde, Vanylven, Norway · score 90 · 314 m² · 5 bed
 - [€149,647 · Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) · Malm, Steinkjer, Trøndelag · score 89 · 275 m² · 5 bed
 - [€98,973 · 1916 White Villa with Modern Interiors and Fjord Views in Høyanger](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3) · Høyanger, Sognefjord, Vestland · score 89 · 197 m² · 4 bed
+- [€103,235 · Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517) · Sørreisa, Troms, Norway · score 88 · 78 m² · 5 bed
 - [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
+- [€168,930 · South Facing Terrace and Garage House in Onøy](https://realhunt.co/deal/no-onoy-house-169k-666413) · Onøy, Nordland, Norway · score 87 · 176 m² · 5 bed
+- [€92,912 · Cabin with Large Terraces and Three Bedrooms in Beitstad](https://realhunt.co/deal/no-beitstad-cabin-93k-722693) · Beitstad, Trøndelag, Norway · score 87 · 60 m² · 3 bed
 - [€210,990 · 1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008) · Stongfjorden, Askvoll, Norway · score 87 · 354 m² · 5 bed
 - [€186,609 · Renovated Fjord House with Its Own Quay in Valsøyfjord](https://realhunt.co/deal/no-valsoybotn-house-187k-vf105) · Valsøybotn, Heim, Norway · score 87 · 237 m² · 4 bed
-- [€215,679 · Extended 335 m² Black House with Wraparound Veranda and Mountain Views in Surnadal](https://realhunt.co/deal/no-surnadal-house-216k-hv066) · Surnadal, Møre og Romsdal, Norway · score 86 · 335 m² · 4 bed
-- [€187,547 · Charming House with Fruit Garden and Mountain Views in Måndalen](https://realhunt.co/deal/no-mandalen-house-188k-bv101) · Måndalen, Rauma, Norway · score 86 · 247 m² · 4 bed
-- [€214,741 · Modernised Farmhouse with Barn and 7 Hectares near the Fjord in Lyngstad](https://realhunt.co/deal/no-lyngstad-farmhouse-215k-ly116) · Lyngstad, Hustadvika, Norway · score 86 · 331 m² · 4 bed
 
-[All 15 homes in Norway](https://realhunt.co/homes/norway)
+[All 90 homes in Norway](https://realhunt.co/homes/norway)
 
 [How to buy a home in Norway, step by step](https://realhunt.co/guide/norway)
 
@@ -319,7 +394,7 @@ Source: https://realhunt.co/data/countries/norway.md
 
 # Cheap homes in Norway: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 15 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 15 homes is €149,647 (€649 per m², from the 14 homes with a known size); the cheapest costs €65,431 and the most expensive €215,679. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
+On 27 December 2026, RealHunt lists 90 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 90 homes is €183,008 (€2,672 per m², from the 89 homes with a known size); the cheapest costs €65,431 and the most expensive €262,780. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/norway · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.pdf
@@ -328,12 +403,12 @@ Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 15 |
-| Median asking price | €149,647 |
-| Median price per m² | €649 (14 homes with a known size) |
-| Median size | 237 m² |
-| Cheapest and most expensive | €65,431 · €215,679 |
-| Median RealHunt score (70 to 98) | 86 |
+| Homes on RealHunt | 90 |
+| Median asking price | €183,008 |
+| Median price per m² | €2,672 (89 homes with a known size) |
+| Median size | 72 m² |
+| Cheapest and most expensive | €65,431 · €262,780 |
+| Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 2.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Anyone with the funds can buy property in Norway, and a built plot of up to 2 decares normally needs no concession (konsesjon) or self-declaration; owning property gives no right to live there. |
 | Yearly property tax | Some municipalities charge property tax (eiendomsskatt), at most 4 per mille of the value after a reduction of at least 30%, and some also give a basic deduction; many charge nothing. |
@@ -369,7 +444,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/norway
 
-## The 15 homes, best score first
+## The 90 homes, best score first
 
 ### Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde
 
@@ -403,6 +478,14 @@ A 1962 house of 162 m² close to the centre of Folldal, on a 1,061 m² plot with
 
 https://realhunt.co/deal/no-folldal-house-93k-st15
 
+### Cabin with Andsvatnet views, annex and boat garage in Sørreisa
+
+€103,235 · Sørreisa, Troms, Norway · 78 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-27
+
+The cabin has 78 m² of interior area, five bedrooms and a 4,763 m² plot, with a terrace of 89 m². The property also includes an annex, an outbuilding with an outdoor toilet and a boat garage. It overlooks Andsvatnet, and the listing mentions bathing and boating opportunities by the lake. Asking NOK 1,100,000, about €103,235 (about €1,324/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-sorreisa-cabin-103k-115517
+
 ### Well-Kept Family House with Large Garden and Two Terraces in Malm
 
 €121,595 · Malm, Steinkjer, Trøndelag · 188 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-23
@@ -410,6 +493,22 @@ https://realhunt.co/deal/no-folldal-house-93k-st15
 A well-kept 1960 house of 188 m² near the shore of the Beitstad fjord, on an 851 m² plot with a mature garden. Dark modern kitchen open to a wide living room with fireplace and heat pump, second lounge, three bedrooms and a white shower room upstairs, and a full cellar with laundry and workshop. Sunny terrace on the garden side, covered balcony, garage and paved yard. School, nursery and shops in Malm are a short walk away. There is no completion certificate on file at the municipality, so ask the agent about it. Asking NOK 1,290,000 (about €121,595, €647/m²); buying costs add 2.5% stamp duty.
 
 https://realhunt.co/deal/no-malm-house-122k-jv6
+
+### Cabin with Large Terraces and Three Bedrooms in Beitstad
+
+€92,912 · Beitstad, Trøndelag, Norway · 60 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-27
+
+This 60 m² cabin has three bedrooms and is set on an owned 936 m² plot. It has 74 m² of terrace and balcony area, an open-plan living room and kitchen, and a separate outbuilding with a shower cabin. The advert describes the property as well kept and notes solar-panel electricity, an aggregate and fishing and hiking opportunities nearby. Asking NOK 990,000, about €92,912 (about €1,549/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-beitstad-cabin-93k-722693
+
+### South Facing Terrace and Garage House in Onøy
+
+€168,930 · Onøy, Nordland, Norway · 176 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-27
+
+This 176 m² detached home has five bedrooms, two bathrooms and a 1,033 m² owned plot. Its two levels include an open living room and kitchen, a south-facing terrace, a west-facing balcony, an integrated garage and a separate outbuilding. The home is on Onøy, within walking distance of the local school, and has views and long hours of sunshine. Asking NOK 1,800,000, about €168,930 (about €960/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-onoy-house-169k-666413
 
 ### Renovated Fjord House with Its Own Quay in Valsøyfjord
 
@@ -467,6 +566,14 @@ A large black-painted wooden house from 1954, later extended to 335 m², with op
 
 https://realhunt.co/deal/no-surnadal-house-216k-hv066
 
+### Two Living Rooms and Mountain Trails Near a Cabin in Soknedal
+
+€112,620 · Soknedal, Trøndelag, Norway · 86 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-27
+
+Built in 2007, this 86 m² cabin has two bedrooms, a main living room and an additional living room on the loft. It stands on a 1,124 m² plot and has 105 m² of terrace space, a fireplace and two separate outbuildings for storage. Mains water and electricity are stated, and groomed ski trails start directly from the property. Asking NOK 1,200,000, about €112,620 (about €1,310/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-soknedal-cabin-113k-064945
+
 ### Yellow House with 2021 Kitchen and Mountain Views in Ibestad, Arctic Norway
 
 €121,906 · Ibestad, Troms, Norway · 158 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-26
@@ -474,6 +581,14 @@ https://realhunt.co/deal/no-surnadal-house-216k-hv066
 A cheerful yellow house from 1962, 158 m² over three floors, in the island municipality of Ibestad near Harstad, with mountain views. The new kitchen from 2021 has grey panelled fronts and modern appliances. The long living room has big windows and opens to a covered terrace, and there are four bedrooms and a basement sitting room with a fireplace. Heat pump, and a separate garage with a hobby room and storage. The bathroom, with bath and shower, is older in style. Owned plot of 1,003 m². Asking NOK 1,300,000 (about €121,900). The agent's condition report was not checked here, so read it before bidding. Buying costs add 2.5% stamp duty.
 
 https://realhunt.co/deal/no-hamnvik-house-122k-bv991
+
+### Cabin with Lake Views and Four Bedrooms in Tingvatn
+
+€124,351 · Tingvatn, Agder, Norway · 88 m² · 4 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This 88 m² cabin, built in 1977, has four bedrooms and a 500 m² leased plot. A 70 m² terrace overlooks Lake Loka, and the property has electricity, running water and approved drainage; walking routes, ski trails, a ski lift and bathing opportunities are nearby. Asking NOK 1,325,000, about €124,351 (about €1,413/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tingvatn-cabin-124k-046098
 
 ### Country House with Large Garden and Fjord Views on Ytterøya Island
 
@@ -483,6 +598,198 @@ A roomy house of 222 m², basement included, on the island of Ytterøya in the T
 
 https://realhunt.co/deal/no-ytteroya-house-187k-mb025
 
+### Renovated Spacious Cabin with Terrace in Bødalen
+
+€211,162 · Bødalen, Innlandet, Norway · 173 m² · 2 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This 173 m² cabin has two bedrooms, a bathroom, a separate toilet, living and dining areas, and a cellar with storage and a laundry room. It was renovated in 2026 and is described as well maintained. The 1,352 m² plot has garden areas, while a south-west-facing terrace and balcony make the most of the views. Asking NOK 2,250,000, about €211,162 (about €1,221/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-bodalen-cabin-211k-835130
+
+### Open mountain views from a secluded cabin in Fannrem
+
+€92,912 · Fannrem, Trøndelag, Norway · 66 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 66 m² cabin, built in 1995, has three bedrooms, a living room, kitchen, bathroom, toilet room, entrance and storage. It sits on a 2,000 m² plot and has electricity, with views towards Svorksjøan and the open mountain landscape. The advert describes a secluded, sunny setting close to nature. Asking NOK 990,000, about €92,912 (about €1,408/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-fannrem-cabin-93k-663743
+
+### Cabin with Lake Views and a Broad Terrace in Flatdal
+
+€98,542 · Flatdal, Telemark, Norway · 53 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 53 m² cabin has two bedrooms, a 599 m² owned plot and a 58 m² terrace overlooking Sundsbarmvatnet. It was built in 1969 and includes an annex for storage, a heat pump and a wood-burning stove; the roof was replaced in 2025 and windows in 2024–2026. Swimming, boating, fishing and walking opportunities are nearby. Asking NOK 1,050,000, about €98,542 (about €1,859/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-flatdal-cabin-99k-398014
+
+### Cabin in Fishing and Hiking Country beside Skipsfjorden in Vannareid
+
+€112,620 · Vannareid, Troms, Norway · 55 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 55 m² cabin, built in the early 1980s, has three bedrooms and an open-plan kitchen and living room. It has a south-facing veranda and a separate 20 m² annex. The 900 m² plot is in Skipsfjorden, an area noted for hiking, fishing, and grouse hunting. Asking NOK 1,200,000, about €112,620 (about €2,048/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-vannareid-cabin-113k-686440
+
+### Large Lakeside Plot with Boat Mooring at a Cabin in Osen
+
+€117,312 · Osen, Innlandet, Norway · 58 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 58 m² cabin has two bedrooms and sits on an owned 2,749 m² plot. The listing describes a 134 m² terrace, a boat mooring on Osensjøen, and a separate outbuilding with a storage room and toilet room. A nearby sandy beach is about a 15-minute drive away, and Furutangen ski centre and Trysil are also within driving distance. Asking NOK 1,250,000, about €117,312 (about €2,023/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-osen-cabin-117k-235053
+
+### Mountain Views and Sunny Terrace Cabin in Dalekvam
+
+€121,066 · Dalekvam, Vestland, Norway · 54 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 54 m² cabin has three bedrooms, a living room with an open-plan kitchen, and a toilet room. It sits on a 90 m² leased plot in Bergsdalen, about 12 minutes from Dale, with views across the valley and walking and fishing opportunities nearby. A partly covered 50 m² terrace includes an outdoor fireplace, and the property also has a separate shed. Asking NOK 1,290,000, about €121,066 (about €2,242/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-dalekvam-cabin-121k-191264
+
+### Cabin with lake views and a spacious terrace in Skonseng
+
+€126,698 · Skonseng, Nordland, Norway · 47 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 47 m² cabin from 2019 has two bedrooms, a bathroom and an open living area, plus two loft spaces reached by ladders. The 1,000 m² plot is by Langvatnet, and the terrace measures 38 m². The kitchen has a gas hob, oven and sink, while the bathroom has a gas incinerating toilet. A solar system was installed in 2024. Asking NOK 1,350,000, about €126,698 (about €2,696/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-skonseng-cabin-127k-116467
+
+### Mountain-view cabin with large terraces in Narvik
+
+€140,775 · Narvik, Nordland, Norway · 75 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 75 m² cabin has three bedrooms and a loft, with an open-ceiling living area and kitchen. Its large terrace extends around much of the cabin, and the property also includes a grill house and a storage outbuilding. The advert mentions a solar power system, wood-burning stoves in the living room and kitchen, and a location near hiking terrain, about five minutes by car from the national border. Asking NOK 1,500,000, about €140,775 (about €1,877/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-narvik-cabin-141k-403099
+
+### Cabin with Updated Bathroom, Garage and Garden Spaces in Skogbygda
+
+€149,222 · Skogbygda, Akershus, Norway · 56 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 56 m² cabin, built in 1960, has two bedrooms and sits on a 746 m² plot. The bathroom was upgraded in 2023 and the kitchen in 2018; features include a wood-burning stove, jacuzzi, garage and annex. The rural setting is near walking areas and a grocery shop, about 33 minutes from Jessheim. Asking NOK 1,590,000, about €149,222 (about €2,665/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-skogbygda-cabin-149k-325982
+
+### Cabin annex with sauna and mountain views above Pettersenvatnet in Narvik
+
+€150,160 · Narvik, Nordland, Norway · 61 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 61 m² cabin was built in 1954 and has two bedrooms, with a separate annex that includes a sauna and sitting room. The home was upgraded between 2022 and 2025, and its terrace connects the cabin, annex and outbuilding. It overlooks Pettersenvatnet and the surrounding mountains, with the lake and year-round walking terrain a short distance away. Asking NOK 1,600,000, about €150,160 (about €2,462/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-narvik-cabin-150k-325063
+
+### Cabin with Sea Views and Productive Garden in Molde
+
+€186,762 · Molde, Møre og Romsdal, Norway · 74 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 74 m² cabin was built in 1963 and has three bedrooms on a 650 m² plot, with a 16 m² terrace. The landscaped garden includes a greenhouse, kitchen garden, berry bushes and a small stream, while the home has a fireplace and sea views. The fjord and bathing spots are about 300 metres away on foot, and Molde centre is 10 km away. Asking NOK 1,990,000, about €186,762 (about €2,524/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-molde-cabin-187k-081998
+
+### House with Flat Garden, Sunny Terrace and Wood Stove in Verdal
+
+€233,686 · Verdal, Trøndelag, Norway · 159 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This 159 m² house has three bedrooms, a bright living room with a wood stove, and a separate kitchen with dining space. The 665 m² plot has a flat garden and terraces totalling about 34 m², plus a carport; schools, shops and walking areas are within walking distance according to the advert. Asking NOK 2,490,000, about €233,686 (about €1,470/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-verdal-house-234k-308869
+
+### Traditional mountain cabin with annex and highland views in Øvre Årdal
+
+€149,222 · Øvre Årdal, Vestland, Norway · 98 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+The advert lists 98 m² of interior area on a 1,001 m² plot, with three bedrooms in the main building and an open kitchen and living room. It describes the cabin as well kept, with traditional timber interiors, a fireplace and wood stove; a separate 21 m² outbuilding has a bedroom not approved for permanent residence. Asking NOK 1,590,000, about €149,222 (about €1,523/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-ovre-ardal-cabin-149k-642589
+
+### Cabin with Annex, Year-Round Water and Sheltered Natural Setting in Os
+
+€149,222 · Os, Innlandet, Norway · 66 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 66 m² cabin was built in 1956 and extended in 2013, with a separate annex and three bedrooms in the main cabin. The 710 m² fenced plot has a 53 m² terrace, and the property has electricity, year-round water, a wood-burning stove and a heat pump. The kitchen was upgraded in 2017 and the bathroom in 2018. Asking NOK 1,590,000, about €149,222 (about €2,261/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-os-cabin-149k-418124
+
+### Updated kitchen and terrace at a mountain cabin in Ljørdalen
+
+€167,992 · Ljørdalen, Innlandet, Norway · 66 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 66 m² cabin has two bedrooms, a bathroom, a separate toilet, and an open kitchen and living area. The advert describes it as well kept and notes a kitchen and terrace added in 2025, a wood stove, hot tub, views, and about 7 km to the Fulufjellet ski centre. Asking NOK 1,790,000, about €167,992 (about €2,545/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-ljordalen-cabin-168k-808950
+
+### Cabin with Lake Views, Annex and Large Plot in Lensvik
+
+€173,622 · Lensvik, Trøndelag, Norway · 66 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 66 m² cabin has two bedrooms, a bathroom and a 2,176 m² owned plot, with an annex providing additional space. Built in 2006 and extended in 2011, it has a kitchen and living room, a wood-burning stove, a heat pump and a 34 m² terrace. It overlooks Utnesvatnet and is a short distance from Lensvik’s grocery store and express boat quay. Asking NOK 1,850,000, about €173,622 (about €2,631/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-lensvik-cabin-174k-137446
+
+### Secluded mountain cabin beside the Minnilla in Rennebu
+
+€92,912 · Rennebu, Trøndelag, Norway · 54 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 54 m² cabin, built in 1976, has two bedrooms, a kitchen, living room, laundry room and storage. A 24 m² terrace provides outdoor space, and a separate 8 m² storage building is included. It sits in a quiet mountain and seter landscape near the Minnilla river, with hiking terrain in the surrounding area. Asking NOK 990,000, about €92,912 (about €1,721/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-rennebu-cabin-93k-502333
+
+### Cabin with mountain views and a separate outbuilding in Tydal
+
+€111,682 · Tydal, Trøndelag, Norway · 40 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 40 m² cabin has two bedrooms, a loft and space for at least six sleepers, with a 21 m² outbuilding for storage. The advert highlights views towards Sylan and Skardøra, nearby ski terrain and year-round road access. It also states that the cabin has electricity, water from a rainwater well, a wood-burning stove, and a terrace. Asking NOK 1,190,000, about €111,682 (about €2,792/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tydal-cabin-112k-134171
+
+### Well kept lakeside cabin with garage and garden in Eina
+
+€140,775 · Eina, Innlandet, Norway · 42 m² · 1 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 42 m² cabin has one bedroom, a bathroom and an open plan living room and kitchen, with a 32 m² terrace. It stands on an owned 1,216 m² plot near Blilisanden and Eina Fjord, with electricity and running water. The listing notes a bathroom added in 2022, newer windows, a garage and two additional storage rooms. Asking NOK 1,500,000, about €140,775 (about €3,352/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-eina-cabin-141k-854691
+
+### Cabin with lake views, boat rights and three bedrooms in Røros
+
+€140,775 · Røros, Trøndelag, Norway · 46 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 46 m² cabin from 1974 has three bedrooms, a bathroom with shower and washbasin, and a spacious combined living room and kitchen. The owned plot is 1,983 m², and an outhouse includes a woodshed and outdoor toilet. The property has electricity and running water, boat rights on Djupsjøen, and views of the lake. Røros centre is about 10 minutes away. Asking NOK 1,500,000, about €140,775 (about €3,060/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-roros-cabin-141k-173708
+
+### Cabin with Mountain Views and Terrace near the Beach in Bortelid
+
+€149,222 · Bortelid, Agder, Norway · 54 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 54 m² cabin has three bedrooms, a bathroom, a separate toilet and laundry room, and a living room with kitchen. The property also has a newer annex with a sitting room and sleeping alcove, an outdoor storage room and a large terrace. It offers mountain and ski slope views, with walking access to the ski area and a sandy beach. Asking NOK 1,590,000, about €149,222 (about €2,763/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-bortelid-cabin-149k-795962
+
+### Secluded cabin with lake access and broad terraces in Harstad
+
+€164,238 · Harstad, Troms, Norway · 58 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 58 m² cabin has two bedrooms, a living room, kitchen and a bathroom, with an additional outbuilding for storage. The 1,106 m² plot has about 50 m² of terrace space; the advert mentions a new kitchen from 2019, updated roof covering, windows and exterior doors, and nearby lakes and walking trails. Asking NOK 1,750,000, about €164,238 (about €2,832/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-harstad-cabin-164k-001406
+
+### Modern cabin, annex and mountain views in Glåmos
+
+€205,532 · Glåmos, Trøndelag, Norway · 74 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+The 74 m² cabin and separate 18 m² annex were built in 2015. The main cabin has three bedrooms, and the annex provides extra sleeping space and its own toilet; the advert lists four bedrooms overall. The 1,396 m² plot has a terrace, and the property has electricity, water and drainage, year-round road access and views from about 700 metres above sea level. Asking NOK 2,190,000, about €205,532 (about €2,777/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-glamos-cabin-206k-216006
+
+### Seafront cabin with three bedrooms in Lysøysundet
+
+€252,456 · Lysøysundet, Trøndelag, Norway · 92 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 92 m² cabin was built in 1950 and has three bedrooms, a 455 m² plot and 36 m² of terraces. It stands right by the sea on Lysøya, close to a small boat harbour, with views, a garden, a fireplace and mains water and electricity. The advert also notes a 2015 extension and ongoing improvements to several parts of the property. Asking NOK 2,690,000, about €252,456 (about €2,744/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-lysoysundet-cabin-252k-512778
+
 ### Hand-hewn 1941 log house in the heart of Telemark
 
 €65,431 · Bøgrend, Telemark, Norway · RealHunt score 81 · added 2026-09-23
@@ -490,3 +797,371 @@ https://realhunt.co/deal/no-ytteroya-house-187k-mb025
 The walls are hand-cut timber, the windows the original small-paned glass, much of the fitting original to the build. Two living rooms: one white and full of morning light, the other bare timber for catching the evening sun off the western peaks.
 
 https://realhunt.co/deal/DaYkWXMiFX4
+
+### Cabin with lake access for swimming and three bedrooms in Vråliosen
+
+€117,312 · Vråliosen, Telemark, Norway · 57 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 57 m² cabin has three bedrooms, a kitchen, a living room and a washing area. The 828 m² plot includes a 38 m² terrace, and the advert describes electricity, well water and a traditional outdoor toilet; a freshwater bathing and fishing spot is a few minutes’ walk away. Asking NOK 1,250,000, about €117,312 (about €2,058/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-vraliosen-cabin-117k-709058
+
+### Three-Bedroom Cabin with Mountain Views near Blefjell in Lampeland
+
+€139,836 · Lampeland, Buskerud, Norway · 50 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 50 m² cabin has three bedrooms, a bathroom, a living room and kitchen, plus two storage sheds and a separate toilet room. The advert describes it as well kept and notes electricity and water brought to the wall. Three terraces and a sheltered outdoor gathering place overlook the mountain scenery, with Blefjellheisen nearby. Asking NOK 1,490,000, about €139,836 (about €2,797/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-lampeland-cabin-140k-639723
+
+### Timber Cabin with Mountain Views and Ski Trails in Engerdal
+
+€168,930 · Engerdal, Innlandet, Norway · 63 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 63 m² cabin has three bedrooms, a bathroom, a kitchen, a dining room and a living room with an open ceiling and stone-clad fireplace. The 881 m² leased plot includes an 80 m² terrace, two storage sheds and a garage. It has public water and sewer connections, and ski trails are close by, with Sølen Alpine Centre a short drive away. Asking NOK 1,800,000, about €168,930 (about €2,681/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-engerdal-cabin-169k-196788
+
+### Renovated historic log cabin with terrace in Oppdal
+
+€186,762 · Oppdal, Trøndelag, Norway · 94 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 94 m² cabin dates from 1850 and has two bedrooms, a bathroom, a kitchen, a living room and a second sitting room across two floors. The advert says it has been renovated with modern facilities and includes a 23 m² terrace, a cellar room and a crawl space. It sits in rural surroundings north of Oppdal, with shops and public transport described as accessible. Asking NOK 1,990,000, about €186,762 (about €1,987/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-oppdal-cabin-187k-740951
+
+### Lake views and a spacious terrace at a mountain cabin in Selbu
+
+€211,162 · Selbu, Trøndelag, Norway · 75 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 75 m² cabin has two bedrooms, a sleeping loft and an annex with a bedroom, living room and provision for a bathroom. The 1,104 m² natural plot includes a 120 m² terrace, an outbuilding and views towards Lake Sørungen. Built in 2009, it has electricity, a heat pump and a wood-burning stove, and is reached by a year-round road. Asking NOK 2,250,000, about €211,162 (about €2,815/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-selbu-cabin-211k-629618
+
+### Traditional timber cabin beside ski trails in Mesnali
+
+€139,836 · Mesnali, Innlandet, Norway · 67 m² · 1 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 67 m² cabin has one bedroom, an entrance, living room, separate hearth room, kitchen and sanitary room. Visible timber walls, wooden floors, a masonry fireplace and a wood-burning stove feature in the interior; the 21 m² terrace faces southeast. A detached 12 m² outbuilding has two storage rooms and an outdoor toilet, and groomed ski trails are 296 metres away. Asking NOK 1,490,000, about €139,836 (about €2,087/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-mesnali-cabin-140k-455657
+
+### Cabin with Sunny Lake-View Terrace and Boat Berth in Vrådal
+
+€145,374 · Vrådal, Telemark, Norway · 52 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 52 m² cabin, built in 1983, has an open-plan living room and kitchen, two bedrooms and a toilet room. Its 1,000 m² natural plot includes a 71 m² terrace with an outdoor kitchen and views over Vråvatn. The kitchen and incinerating toilet date from 2023, and the property includes a registered boat berth. Asking NOK 1,549,000, about €145,374 (about €2,796/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-vradal-cabin-145k-091918
+
+### Cabin with a large sunny terrace on a wooded plot in Ørje
+
+€149,222 · Ørje, Østfold, Norway · 49 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 49 m² cabin has two bedrooms, a bathroom and a loft with additional sleeping or living space. It stands on a 1,617 m² natural plot surrounded by woodland and has a spacious terrace with several areas for sitting. The advert describes the cabin as well kept and regularly maintained, and lists a heat pump, wood stove and electric panel heaters. Asking NOK 1,590,000, about €149,222 (about €3,045/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-orje-cabin-149k-886477
+
+### Panoramic Lake Views from a Mountain Cabin in Hovet
+
+€159,545 · Hovet, Buskerud, Norway · 70 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 70 m² cabin has three bedrooms across the main house and an annex, plus a living and dining room, kitchen, bathroom and separate toilet. The 1,400 m² owned plot has panoramic views of Strandavatnet, Hallingskarvet and the surrounding mountains. The cabin has electricity, water and drainage; summer road access reaches the property, while winter parking is 150 metres away. Asking NOK 1,700,000, about €159,545 (about €2,279/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-hovet-cabin-160k-767903
+
+### Cabin with Mountain Views and Three Bedrooms in Svingvoll
+
+€159,545 · Svingvoll, Innlandet, Norway · 93 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 93 m² cabin has three bedrooms, a bathroom, a separate toilet room and an 843 m² owned plot. The living room has a fireplace insert, while the kitchen has a wood-burning stove; traditional finishes include pine floors and wood panelling. It sits in open mountain pastureland above Veslesetervannet, with views across the water, wooded hills and surrounding mountains. Asking NOK 1,700,000, about €159,545 (about €1,716/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-svingvoll-cabin-160k-770806
+
+### Sunny Terrace and Woodland Views at a Kept Cabin in Jordet
+
+€178,315 · Jordet, Innlandet, Norway · 55 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+The 55 m² cabin has two bedrooms, a bathroom with laundry facilities, and a living room with an open ceiling and wood-burning stove. Its 1,382 m² owned plot includes a terrace on two sides, a partly covered section, an outbuilding and an indoor storage room. The advert describes the cabin as well kept; prepared cross-country ski trails and walking routes are nearby, and Jordet shops are about 15 km away. Asking NOK 1,900,000, about €178,315 (about €3,242/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-jordet-cabin-178k-308609
+
+### Cabin with Lake and Mountain Views and Sunny Terrace in Nissedal
+
+€183,008 · Nissedal, Telemark, Norway · 66 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 66 m² cabin has three bedrooms, with an additional bedroom in the 20 m² annex, and an open-plan living and dining area. It has a 155 m² leased plot, a sunny terrace and connected water and drainage. The advert describes views over Lake Nisser and Hægefjell, and places Vrådal a 17-minute drive away. Asking NOK 1,950,000, about €183,008 (about €2,773/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-nissedal-cabin-183k-055227
+
+### Upgraded Cabin Retreat with a Large Terrace in Skonseng
+
+€197,085 · Skonseng, Nordland, Norway · 79 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 79 m² cabin has three bedrooms, a living room, kitchen and bathroom, with a 14 m² external storage building. The 1,192 m² plot is in a quiet, secluded mountain setting in Plurdalen. Terraces total about 41 m², and the advert notes a 2,000 W solar panel system, a 29 kW battery bank and a remote-controlled generator. Water is supplied by a gas water heater, cistern and pump. Asking NOK 2,100,000, about €197,085 (about €2,495/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-skonseng-cabin-197k-308919
+
+### Cabin by the Shore with a Spacious Terrace in Leirfjord
+
+€205,532 · Leirfjord, Nordland, Norway · 62 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 62 m² cabin has three bedrooms, a bathroom, and a terrace of about 70 m² overlooking the sea. The 116 m² plot has direct access to the shoreline, with swimming and fishing opportunities nearby. The listing says windows and doors were replaced in 2024. Asking NOK 2,190,000, about €205,532 (about €3,315/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-leirfjord-cabin-206k-666705
+
+### Cabin with four bedrooms, sauna and mountain views in Østby
+
+€206,470 · Østby, Innlandet, Norway · 76 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 76 m² cabin was built in 2001 and has four bedrooms, an open-plan living room and kitchen, and a wood-fired sauna. The 1,057 m² plot includes a terrace, an annex and several storage buildings. It is about 12 km from Østby, 31 km from Trysil centre and 15 minutes from Stöten ski area. Asking NOK 2,200,000, about €206,470 (about €2,717/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-ostby-cabin-206k-726552
+
+### Lake views and boat berth cabin in Søre Osen
+
+€215,855 · Søre Osen, Innlandet, Norway · 71 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 71 m² cabin has three bedrooms, a bathroom and an open living room and kitchen, with one bedroom in a separate annex. It sits on a 676 m² plot and has 66 m² of terrace space, a boat berth and access to a bathing beach by the lake. The advert also lists running water, electricity, a garden, parking and a fireplace. Asking NOK 2,300,000, about €215,855 (about €3,040/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-sore-osen-cabin-216k-931933
+
+### Cabin with Lake Views and 88 m² Veranda in Nissedal
+
+€158,606 · Nissedal, Telemark, Norway · 54 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 54 m² cabin has two bedrooms on an owned plot of 1,583 m², with an 88 m² west-facing veranda overlooking Lake Nisser. The 1976 home has a living room, kitchen, bathroom, new windows and a fireplace stove; the advert also mentions an upgraded bathroom and glass veranda railings. The listing describes a secluded setting amid natural surroundings. Asking NOK 1,690,000, about €158,606 (about €2,937/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-nissedal-cabin-159k-641670
+
+### Large Terrace and Three Bedrooms Near Ski Trails in a Cabin in Eggedal
+
+€177,376 · Eggedal, Buskerud, Norway · 74 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 74 m² cabin has three bedrooms and sleeps up to eight people inside, with ten sleeping places in total. It comes with a 1,432 m² leased plot, an 86 m² terrace and an outdoor shelter. Ski trails and fishing opportunities are nearby, while Eggedal centre, with shops and cafés, is within a reasonable drive. Asking NOK 1,890,000, about €177,376 (about €2,397/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-eggedal-cabin-177k-697730
+
+### Five bedroom mountain cabin with terraces in Ljosland
+
+€214,916 · Ljosland, Agder, Norway · 105 m² · 5 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This 105 m² cabin has five bedrooms, two bathrooms, a living room and kitchen, plus a loft lounge. It sits in mountain terrain with large terraces, a fireplace and water connected, and the listing highlights year round hiking, skiing, fishing and swimming opportunities nearby. Asking NOK 2,290,000, about €214,916 (about €2,047/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-ljosland-cabin-215k-203739
+
+### Log cabin with lake views and a spacious terrace in Notodden
+
+€258,088 · Notodden, Telemark, Norway · 85 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This well-kept 85 m² log cabin was built in 2009 and has two bedrooms, a bathroom and an open-plan living room and kitchen with a stove. It stands on a 1,509 m² plot and has a 40 m² terrace, views over Nystulvatnet, electricity and running water. The advert also mentions a car road to the property and hiking opportunities nearby. Asking NOK 2,750,000, about €258,088 (about €3,036/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-notodden-cabin-258k-293092
+
+### Cabin with Three Bedrooms and Sunny Terrace in Nissedal
+
+€183,008 · Nissedal, Telemark, Norway · 67 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 67 m² cabin, built in 2003, has three bedrooms, an open-plan living room and kitchen, and sleeping space for eight. The property includes a 1,124 m² plot and a 21 m² terrace, with a wood-burning stove and views. It is set in natural surroundings in the mountains, with opportunities for walks, swimming and skiing in the wider area. Asking NOK 1,950,000, about €183,008 (about €2,731/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-nissedal-cabin-183k-819667
+
+### Hand-hewn log cabin with sauna and outbuildings in Alvdal
+
+€184,884 · Alvdal, Innlandet, Norway · 61 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 61 m² log cabin has two bedrooms, a kitchen and living room, and a laundry room, set on a 1,001 m² plot. The property also includes a sauna, a shed and an outdoor toilet, with a 41 m² terrace and walking routes nearby in the mountain landscape. Asking NOK 1,970,000, about €184,884 (about €3,031/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-alvdal-cabin-185k-288670
+
+### Three bedroom cabin with annex near trails in Røros
+
+€186,762 · Røros, Trøndelag, Norway · 64 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 64 m² cabin has three bedrooms, a bathroom, a newer kitchen and a newer bathroom. It includes an annex with a sitting room and storage, plus 51 m² of terrace. The advert says electricity, water and drainage are connected, and Røros town centre is about 5 km away. Hiking areas are close by. Asking NOK 1,990,000, about €186,762 (about €2,918/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-roros-cabin-187k-150551
+
+### Sunny cabin with wide mountain views in Etnedal
+
+€220,548 · Etnedal, Innlandet, Norway · 93 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 93 m² cabin has three bedrooms, a bathroom, a separate toilet room, and an open living and kitchen area. It sits on a 1,396 m² owned plot and has several terraces, including a covered outdoor kitchen area, plus a separate storage shed. The advert says the cabin has been significantly upgraded and has electricity, running water, and drainage. Asking NOK 2,350,000, about €220,548 (about €2,371/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-etnedal-cabin-221k-924851
+
+### Cabin with Panoramic Mountain Views and Sauna in Østby
+
+€225,240 · Østby, Innlandet, Norway · 78 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 78 m² cabin has three bedrooms, an open-plan living room and kitchen, a bathroom with access to the sauna, and a separate toilet room. The south-facing terrace has a hot tub, and the advert describes views towards Trysilfjellet. Cross-country ski trails are 122 metres away, with water and electricity connected. Asking NOK 2,400,000, about €225,240 (about €2,888/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-ostby-cabin-225k-713027
+
+### Updated Timber Cabin with Large Terrace in Os
+
+€233,686 · Os, Innlandet, Norway · 68 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This 68 m² cabin has two bedrooms, a loft and six stated sleeping places, on an owned plot of 1,556 m². Its 47 m² terrace enjoys sun and views, and the cabin has a kitchen and wood stove updated in 2023. The advert describes hiking terrain just outside the door and ski-in, ski-out access to Røros Alpinsenter Hummelfjell. Asking NOK 2,490,000, about €233,686 (about €3,437/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-os-cabin-234k-052900
+
+### Cabin with sunny terrace and water and forest views in Nissedal
+
+€178,315 · Nissedal, Telemark, Norway · 58 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 58 m² cabin has three bedrooms, a living room, kitchen and bathroom on one floor, plus a loft reached by ladder. It has a 33 m² sunny terrace with views across the water and wooded terrain, and a wood-burning stove. The bathroom was upgraded in 2024/25, and the home has public water and sewage; ski trails are nearby. Asking NOK 1,900,000, about €178,315 (about €3,074/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-nissedal-cabin-178k-076477
+
+### Hardangervidda Mountain Views and Three Bedrooms in a Cabin in Tinn Austbygd
+
+€183,008 · Tinn Austbygd, Telemark, Norway · 66 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 66 m² mountain cabin at 1,167 metres has three bedrooms, an open-plan living room and kitchen, a storage room, and a separate toilet and changing room. A 19 m² terrace, fireplace, electricity, parking and views are listed. The setting is beside Hardangervidda, with hiking and fishing opportunities nearby. Asking NOK 1,950,000, about €183,008 (about €2,773/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tinn-austbygd-cabin-183k-932567
+
+### Prepared ski trails beside a mountain cabin in Stugudal
+
+€214,916 · Stugudal, Trøndelag, Norway · 65 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 65 m² cabin has three bedrooms, a modern kitchen and bathroom, and a 35 m² terrace. The 1,140 m² plot includes a separate 10 m² storage shed, and prepared ski trails pass right by the property. The listing describes mountain views, electricity, and mains water. Asking NOK 2,290,000, about €214,916 (about €3,306/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-stugudal-cabin-215k-819698
+
+### Cabin with a Large Terrace and Guest Annex in Veggli
+
+€214,916 · Veggli, Buskerud, Norway · 73 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 73 m² cabin has three bedrooms, a bathroom with shower and a 1,000 m² leased plot, plus a 16 m² annex with an additional furnished room. The main cabin also includes a living room and kitchen, and the outdoor terrace totals 91 m². Sundtjønn lake is nearby for swimming and fishing, and the area has marked ski trails and other walking routes. Asking NOK 2,290,000, about €214,916 (about €2,944/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-veggli-cabin-215k-183837
+
+### Cabin with Mountain Views and Three Bedrooms in Heggenes
+
+€159,545 · Heggenes, Innlandet, Norway · 55 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+The 55 m² cabin has three bedrooms, four rooms in total and sleeping space for seven. It stands on a 1,946 m² plot and has a 33 m² terrace, large windows and views over Rennsenn-vannet, Skaget and Rabalsmellen; the advert says many of the furnishings are included. Asking NOK 1,700,000, about €159,545 (about €2,901/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-heggenes-cabin-160k-544571
+
+### Two Bedrooms Near Stuggusjøen in a Cabin in Tydal
+
+€186,762 · Tydal, Trøndelag, Norway · 57 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 57 m² traditional cabin, built in 1988, is described as having two bedrooms and a living room and kitchen area of 25 m². It has a 35 m² terrace, running water, electricity and a tiled bathroom with underfloor heating. Stuggusjøen and local walking, fishing and hunting opportunities are nearby; parking is 20 metres from the cabin. Asking NOK 1,990,000, about €186,762 (about €3,277/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tydal-cabin-187k-039568
+
+### Sunny mountain cabin with sauna and terrace in Tuddal
+
+€206,470 · Tuddal, Telemark, Norway · 69 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 69 m² cabin has three bedrooms, a bathroom with a built-in sauna, a separate toilet room and an open-plan living room and kitchen. A large partly covered 51 m² terrace, a fireplace and an 8 m² outdoor storage room add useful space, while the 1,000 m² plot is about 1 km from Toskjærvannet and close to ski trails and walking routes. Asking NOK 2,200,000, about €206,470 (about €2,992/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tuddal-cabin-206k-140056
+
+### Large terrace and turf roof cabin in Svarstad
+
+€234,625 · Svarstad, Vestfold, Norway · 73 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 73 m² cabin was built in 1999 and has two bedrooms, a bathroom, an open-plan living room and kitchen, a loft and an indoor storage room. Its partly covered terrace measures about 41 m², and a separate outdoor shed provides additional storage. The advert describes nearby walking areas and a short distance to cross-country ski trails at Borgen Ski Centre. Asking NOK 2,500,000, about €234,625 (about €3,214/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-svarstad-cabin-235k-462987
+
+### Cabin with Three Outdoor Areas beside the Ski Centre in Gautefall
+
+€243,072 · Gautefall, Telemark, Norway · 87 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+Built in 2019, this 87 m² cabin has three bedrooms and a 302 m² plot. It offers three outdoor areas totalling 65 m², a wood-burning stove and a separate storage shed with a loft. The ski centre and prepared ski trails are nearby, and Gautefall Skilodge is within walking distance. Asking NOK 2,590,000, about €243,072 (about €2,794/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-gautefall-cabin-243k-599333
+
+### Modern cabin with three bedrooms and mountain views in Os
+
+€243,072 · Os, Innlandet, Norway · 77 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 77 m² cabin was built in 2020 and has three bedrooms, a bathroom, and an open plan living room and kitchen of 36 m². It has terraces on both sides, a sports storage room, electricity and running water. Hiking trails are accessible from the cabin, and the ski centre and cross country trails are nearby. Asking NOK 2,590,000, about €243,072 (about €3,157/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-os-cabin-243k-993897
+
+### Cabin with Mountain Views and Four Bedrooms in Engerdal
+
+€258,088 · Engerdal, Innlandet, Norway · 89 m² · 4 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 89 m² cabin, built in 2017, has four bedrooms and stands on a 1,541 m² natural plot. Features include a large partly covered terrace, garage, wood-fired hot tub, bore water, solar panels, generator and diesel heater. Prepared ski trails are about 40 metres from the terrace, with mountain views including Sølenfjellet. Asking NOK 2,750,000, about €258,088 (about €2,900/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-engerdal-cabin-258k-067970
+
+### Cabin with Panoramic Mountain Views and Ski Trails in Hol
+
+€192,392 · Hol, Buskerud, Norway · 72 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 72 m² mountain cabin, built in 2012, has two bedrooms and a 1,019 m² plot. Large windows frame views of Reineskarvet and Ålingsfjella, with prepared cross-country ski trails nearby; winter access is about four kilometres from the parking area by ski or snowmobile transport. Asking NOK 2,050,000, about €192,392 (about €2,672/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-hol-cabin-192k-823231
+
+### Lake and Mountain Views from a Secluded Cabin in Tuddal
+
+€258,088 · Tuddal, Telemark, Norway · 74 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 74 m² cabin has three bedrooms and a 46 m² partly covered veranda overlooking Toskjærvatn and the mountains. Its Kvik kitchen was installed in 2023 and has integrated appliances, while a fireplace provides heat. The property includes a 757 m² owned plot, public water and sewage, and an electric car charger; prepared ski trails and walking routes are nearby. Asking NOK 2,750,000, about €258,088 (about €3,488/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tuddal-cabin-258k-741859
+
+### Sunny terrace and ski trails beside this cabin in Drangedal
+
+€215,855 · Drangedal, Telemark, Norway · 63 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 63 m² cabin has three bedrooms, a bathroom, and an open-plan kitchen and living room with a fireplace. It has a 58 m² terrace, an outdoor storage room, mains water and electricity, and ski trails nearby, with Gautefall Alpine Centre and a hotel a short distance away. Asking NOK 2,300,000, about €215,855 (about €3,426/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-drangedal-cabin-216k-305134
+
+### Sheltered terraces and sauna cabin in Passebekk
+
+€248,702 · Passebekk, Buskerud, Norway · 71 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 71 m² cabin has three bedrooms, a bathroom and a sauna, with an open-plan living room and kitchen. It was built in 2003 and has a 108 m² terrace, electricity, and water and drainage connected. Set at the end of a quiet dead-end road, it is near outdoor activities and prepared ski trails about 150 metres away. Asking NOK 2,650,000, about €248,702 (about €3,503/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-passebekk-cabin-249k-595227
+
+### Cabin with Three Bedrooms and Powered Annex in Tuddal
+
+€252,456 · Tuddal, Telemark, Norway · 79 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 79 m² cabin has three bedrooms, a bathroom, a separate toilet room and an open kitchen, dining and living area. A 40 m² covered veranda, walkway and patio provide outdoor space, while the garden has lawn and a hedge. The advert states that the property has public water and sewage, a heat pump, electricity in the annex, and prepared ski trails nearby. Asking NOK 2,690,000, about €252,456 (about €3,196/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tuddal-cabin-252k-123205
+
+### Secluded Mountain Setting and Three Bedrooms in a Cabin in Eggedal
+
+€224,302 · Eggedal, Buskerud, Norway · 69 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
+
+The 69 m² cabin has three bedrooms, a living and dining room, a kitchen and a toilet room. The 901 m² plot includes 59 m² of terrace space, and the property has electricity, water from a drilled well, a septic tank and year-round road access; hiking terrain and a ski centre are nearby. Asking NOK 2,390,000, about €224,302 (about €3,251/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-eggedal-cabin-224k-581891
+
+### Cabin with Three Bedrooms and a Spacious Loft in Aust-Torpa
+
+€253,395 · Aust-Torpa, Innlandet, Norway · 77 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
+
+Built in 2020, this 77 m² cabin has three bedrooms, a bathroom and a spacious loft, with an open living and kitchen area. It stands on a 1,408 m² plot and has several terraces, large windows, high ceilings and an electric connection. The advert describes a bright interior with wood panelling and light wooden floors, surrounded by nature. Asking NOK 2,700,000, about €253,395 (about €3,291/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-aust-torpa-cabin-253k-758259
+
+### Ski-in ski-out cabin with sunny terrace in Gålå
+
+€187,700 · Gålå, Innlandet, Norway · 61 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+This 61 m² half of a semi-detached cabin has two bedrooms, a bathroom, a separate toilet room, and an open living area with kitchen and dining space. The living room opens onto an approximately 18 m² terrace. The cabin has ski-in, ski-out access to Gålå Alpine Centre, with cross-country trails starting nearby and 630 km of prepared routes in the area. Asking NOK 2,000,000, about €187,700 (about €3,077/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-gala-cabin-188k-884860
+
+### Mountain views and sunny terrace cabin in Uvdal
+
+€262,780 · Uvdal, Buskerud, Norway · 75 m² · 3 bedrooms · RealHunt score 71 · added 2026-12-27
+
+This 75 m² mountain cabin has three bedrooms, a bathroom, an open kitchen and living area, and a separate annex with a furnished room and three fixed beds. The approximately 50 m² terrace enjoys mountain views, and the property has electricity and running water. Cross-country skiing starts by the cabin, while the alpine slope is about six kilometres away. Asking NOK 2,800,000, about €262,780 (about €3,504/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-uvdal-cabin-263k-557062

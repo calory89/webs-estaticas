@@ -1,6 +1,6 @@
 # Casas baratas en Canadá: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 86 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 86 casas es de 127.100 € (857 € por m², calculado con las 86 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 227.770 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 75 casas en venta en Canadá, revisadas una a una por una persona. En Canadá, el precio de salida mediano de esas 75 casas es de 126.189 € (823 € por m², calculado con las 75 casas de superficie conocida); la más barata cuesta 54.029 € y la más cara, 227.770 €. Los impuestos y gastos de compra suman alrededor del 1,5–4% del precio de una casa en Canadá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/canada · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https://realhunt.co/data/countries/canada.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/canada.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 86 |
-| Precio de salida mediano | 127.100 € |
-| Precio mediano por m² | 857 € (86 casas de superficie conocida) |
+| Casas en RealHunt | 75 |
+| Precio de salida mediano | 126.189 € |
+| Precio mediano por m² | 823 € (75 casas de superficie conocida) |
 | Superficie mediana | 146 m² |
 | La más barata y la más cara | 54.029 € · 227.770 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -51,7 +51,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/canada
 
-## Las 86 casas, de mejor a peor nota
+## Las 75 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios actualizada en Glace Bay, Nueva Escocia
 
@@ -125,14 +125,6 @@ Una casa de una planta en un terreno grande de 2.858 m² en el área de Les Boul
 
 https://realhunt.co/es/deal/ca-metis-sur-mer-house-162k-j5n7
 
-### Casa de una sola planta con cuatro dormitorios en una parcela plana de 2.350 m² junto al río Saint-Sixte
-
-69.890 € · Ripon, Outaouais, Quebec · 98 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-12-18
-
-Una casa de una sola planta de aproximadamente 98 m² con cuatro dormitorios y un baño cerca de Ripon en la región de Outaouais de Quebec, en una parcela mayormente plana de aproximadamente 2.350 m² bordeada por el río Saint-Sixte y bosque. En el interior hay una cocina abierta renovada con una isla, suelos de laminado y un sótano sin terminar. La carretera 50 está a unos 15 minutos de distancia, con servicios y carreteras principales cerca. Se pide C$110.000 (aproximadamente 71.184 €), alrededor de 726 €/m².
-
-https://realhunt.co/es/deal/ca-ripon-house-71k-c3uu
-
 ### Casa actualizada con vistas al mar y cocina blanca en Garnish
 
 113.897 € · Garnish, Burin Peninsula, Newfoundland · 187 m² · 3 dormitorios · nota RealHunt 89 · añadida el 2026-12-24
@@ -156,14 +148,6 @@ https://realhunt.co/es/deal/ca-carbonear-house-182k-cb139
 62 m² (672 pies cuadrados), 2 dormitorios, 1 baño, construida en 1957. Precio: 89.900 C$. El anuncio menciona: ventanas actualizadas, cocina renovada, suelo laminado, sótano parcialmente acabado.
 
 https://realhunt.co/es/deal/bulyea-55842
-
-### Casa de 3 dormitorios junto al mar con tejado nuevo y cobertizo grande en Rivière-au-Tonnerre, Quebec
-
-62.901 € · Rivière-au-Tonnerre, Minganie-Basse-Côte-Nord · 85 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-11-29
-
-Esta casa de 85 m2 tiene 3 dormitorios y 2 baños, con la posibilidad de crear hasta 5 dormitorios. El techo se rehizo recientemente. La propiedad cuenta con un cobertizo grande, y dos cobertizos de almacenamiento exteriores están incluidos en la venta. Las tierras de la Corona se encuentran entre la propiedad y la orilla, lo que aporta privacidad y conservación del paisaje. La casa está ubicada en Sheldrake, cerca de Rivière-au-Tonnerre, en la Costa Norte. Incluye los accesorios de iluminación, cortinas, persianas, campana extractora, estufa, refrigerador, lavadora y secadora. Precio €62.901, unos €740/m².
-
-https://realhunt.co/es/deal/ca-riviere-au-tonnerre-seaside-house-new-roof-63k
 
 ### Casa de 2 dormitorios actualizada en Avonlea, Saskatchewan
 
@@ -220,14 +204,6 @@ https://realhunt.co/es/deal/ca-bishops-falls-house-98k-al013
 Esta casa renovada ha sido objeto de varias reformas recientes, incluida la cocina y el suelo de la planta baja. Ofrece 163 m² habitables distribuidos en 6 habitaciones, con 3 dormitorios, 1 baño y una cocina equipada de planta abierta. La parcela tiene 5.296 pies cuadrados de terreno, y la vivienda dispone de aire acondicionado. Una bomba de calor central nueva proporciona la calefacción, y la vivienda incluye aspirador central con accesorios, nevera, lavavajillas, placa de cocción, lavadora y secadora. Precio 127.654 €, unos 783 €/m².
 
 https://realhunt.co/es/deal/ca-saint-fabien-renovated-bright-house-heat-pump-128k
-
-### Casa de carácter de 1888 con vistas al puerto y jardín con estanque de carpas en Pictou, Nueva Escocia
-
-159.000 € · Pictou, Nova Scotia · 171 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-11-20
-
-Se pide C$249,900 (aproximadamente €159,000) por una casa de madera blanca de aproximadamente 171 m², construida en 1888 en el pueblo histórico preservado de Pictou, con vistas al puerto y a corta distancia del centro. Los grandes gastos ya están hechos: un tejado de metal más nuevo, una caldera de propano y algunas tuberías nuevas. En el interior hay ventanas altas, suelos de madera, una chimenea, molduras de corona original y una escalera curva, con tres dormitorios y un baño y medio. La veranda delantera da a la calle y el jardín trasero tiene un estanque de carpas y un gran granero. La cocina es antigua pero limpia.
-
-https://realhunt.co/es/deal/ca-pictou-ns-1888-house-harbour-views-koi-pond-250k
 
 ### Casa de época grande con 25 habitaciones y tres cocinas en una parcela de 2 acres en Nouvelle
 
@@ -293,14 +269,6 @@ Una casa de aproximadamente 194 m² en el corazón de Les Méchins, un pueblo en
 
 https://realhunt.co/es/deal/ca-les-mechins-house-109k-usi8
 
-### Casa flexible de cuatro dormitorios con un garaje de 20 por 30 pies en una parcela grande en Labrecque, Quebec
-
-116.767 € · Labrecque, Saguenay-Lac-Saint-Jean, Quebec · 166 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-22
-
-Una casa de aproximadamente 166 m² en Labrecque (Lac-Saint-Jean, Quebec) en una parcela de aproximadamente 1.150 m², con cuatro dormitorios y dos cuartos de baño y una distribución que puede seguir siendo una vivienda unifamiliar, convertirse en dos viviendas o albergar varias generaciones. Un garaje de 20 por 30 pies; algunas renovaciones pequeñas la harán suya. Precio solicitado aproximadamente 116.767 € (conversión Green-Acres de dólares canadienses), aproximadamente 703 €/m².
-
-https://realhunt.co/es/deal/ca-labrecque-house-117k-64oj
-
 ### Casa de estilo cottage con cocina nueva cerca de la orilla en Pictou, Nueva Escocia
 
 127.100 € · Pictou, Nova Scotia · 132 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-18
@@ -348,14 +316,6 @@ https://realhunt.co/es/deal/ca-les-mechins-house-122k-ldm9
 Casa de 1995 de buena construcción, de 253 m², sobre una colina y con un gran estanque unido a la propiedad. La planta principal tiene pasos en arco, cocina color crema con electrodomésticos de acero y un salón comedor abierto con chimenea y puertas correderas al balcón. Tres dormitorios y dos baños completos, con un dormitorio principal con baño y dos armarios. Abajo están el garaje doble, un taller y una estufa de leña. Rose Blanche es un pueblo costero apartado, en el extremo suroeste de Terranova. Precio: 195.000 C$ (unos 127.000 €).
 
 https://realhunt.co/es/deal/ca-rose-blanche-house-127k-rb140
-
-### Casa de carácter actualizada con estufa de leña y taller en Liverpool, Nueva Escocia
-
-140.000 € · Liverpool, Nova Scotia · 155 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-11-20
-
-Se pide C$220,000 (aproximadamente €140,000) por una casa de 1935 de aproximadamente 155 m², a pocos minutos del centro de Liverpool, un pueblo portuario en la costa sur de Nueva Escocia a unos 90 minutos de Halifax. La mayor parte del trabajo está hecho: suelos de madera original restaurados, cocina renovada con armarios personalizados, encimeras de madera y fregadero tipo granja de hierro fundido, paredes replasadas y pintadas, instalación eléctrica y tuberías actualizadas, canaletas nuevas y estufa de leña certificada en la sala de estar recientemente aislada. Hay un cuarto de baño con ducha en la planta baja, un nuevo medio baño arriba y un flexible diseño de dos dormitorios más uno. En el exterior hay un taller grande y una leñera bien surtida.
-
-https://realhunt.co/es/deal/ca-liverpool-ns-updated-character-house-workshop-220k
 
 ### Casa lista para entrar, reformada en 2019, con terrazas en Bay Roberts
 
@@ -428,14 +388,6 @@ https://realhunt.co/es/deal/ca-saint-casimir-house-128k-mrlj
 Una casa de varios pisos de aproximadamente 168 m² en 301 Rue Jeanne-d'Arc en el tranquilo barrio de Saint-Pierre de Alma (Lac-Saint-Jean, Quebec), a una manzana de la escuela primaria y cerca de la escuela secundaria, el CEGEP, restaurantes y el centro. Seis dormitorios amplios y dos baños. El tejado y una bomba de calor central fueron instalados recientemente y el trabajo principal está hecho; solo quedan algunos toques finales. Algunos muebles y herramientas pueden incluirse por negociación. Precio solicitado C$209.000 (aproximadamente €135.249), aproximadamente €805/m².
 
 https://realhunt.co/es/deal/ca-alma-house-135k-4dw6
-
-### Casa de cinco dormitorios renovada con piscina y vistas a las montañas cerca de la escuela en Clermont
-
-141.720 € · Clermont, Quebec · 140 m² · 5 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
-
-Una casa de dos pisos en 15 Rue du Parc en Clermont (Charlevoix, Quebec), extensamente renovada en años recientes, a distancia de la escuela, campo de juego e pista de patinaje. Todo el piso superior fue rehecho en 2022 con nuevos dormitorios, cuarto de ducha y nueva instalación eléctrica y sanitaria, llevándola a cinco dormitorios; cocina nueva y baño nuevo. Un patio vallado y de bajo mantenimiento con piscina y vistas a las montañas detrás. Precio solicitado 219.000 C$ (unos 141.720 €), unos 1.012 €/m².
-
-https://realhunt.co/es/deal/ca-clermont-house-142k-369f
 
 ### Casa familiar de cinco dormitorios con sótano, cerca de escuelas y a pie de la bahía en Gaspé
 
@@ -517,14 +469,6 @@ Una gran casa ancestral de más de 3.000 pies cuadrados (284 m²) en varios piso
 
 https://realhunt.co/es/deal/ca-saint-bruno-de-kamouraska-house-142k-vmjy
 
-### Casa de una sola planta con estufa de propano en una parcela nivelada orientada al sur cerca del Parque Gatineau en La Pêche
-
-142.302 € · La Pêche, Quebec · 132 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
-
-Una casa de dos dormitorios de una sola planta en 264 Chemin Cléo-Fournier en La Pêche (Quebec), en una parcela nivelada de 2.690 m² orientada al sur. Una distribución de planta abierta, grandes ventanas, una estufa de propano en el salón y un cuarto de baño completo con conexiones para lavadora, renovada a lo largo de los años. Wakefield está a 15 minutos, el Parque Gatineau y los lagos Philippe y La Pêche están cerca, y Gatineau está a unos 35 minutos. Pidiendo 219.900 CAD (aproximadamente 142.302 EUR), aproximadamente 1.078 EUR/m².
-
-https://realhunt.co/es/deal/ca-la-peche-house-142k-cl77
-
 ### Casa de dos plantas vacía con diez dormitorios cerca de todo en Dolbeau-Mistassini
 
 151.823 € · Dolbeau-Mistassini, Quebec · 241 m² · 10 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
@@ -589,14 +533,6 @@ Una casa de estilo canadiense en 304 Avenue Centrale Sud al final de una larga e
 
 https://realhunt.co/es/deal/ca-stratford-house-129k-qmee
 
-### Casa de una planta reformada con tres plazas de aparcamiento a cinco minutos de la carretera 20 en La Durantaye
-
-142.044 € · La Durantaye, Quebec · 138 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
-
-Una casa de una planta en 551 Rue du Piedmont en La Durantaye (Bellechasse, Quebec), disponible ahora y reformada: armarios nuevos, pintura y suelos nuevos, aislamiento de espacio de arrastre y ático y una ventana extra. Dos dormitorios, baño, una gran zona de almacenamiento en la parte trasera y tres plazas de aparcamiento, cerca de una escuela primaria y a cinco minutos de la carretera 20. Precio solicitado 219.500 C$ (unos 142.044 €), unos 1.029 €/m².
-
-https://realhunt.co/es/deal/ca-la-durantaye-house-142k-m7in
-
 ### Casa luminosa de cuatro dormitorios con bomba de calor, garaje doble y glorieta en Saint-Joseph-de-Coleraine
 
 149.281 € · Saint-Joseph-de-Coleraine, Quebec · 198 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -636,22 +572,6 @@ https://realhunt.co/es/deal/ca-saint-ambroise-lakefront-house-large-plot-179k
 Una casa de dos pisos luminosa en 357 Rue Notre-Dame Ouest en Cap-Chat, en la costa de Gaspé (Quebec), con cuatro dormitorios, dos baños, mucha luz natural y una bonita vista al río San Lorenzo, en una parcela de 1.234 m². El lavavajillas, luminarias y cortinas de ventanas están incluidos. Precio solicitado 279.000 C$ (unos 180.547 €), unos 976 €/m².
 
 https://realhunt.co/es/deal/ca-cap-chat-house-181k-jqnj
-
-### Casa histórica de cuatro dormitorios con techos de hojalata y jardines de flores en el centro de Summerside
-
-190.700 € · Summerside, Prince Edward Island · 156 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
-
-Se pide C$299.900 (aproximadamente €190.700). Una casa histórica de 156 m² en el Distrito de Patrimonio del Centro de Summerside, cerca de las tiendas, restaurantes y frente al agua. Conserva sus pisos de madera dura y blanda, moldura de abeto de Oregón, techos decorativos de hojalata y armarios empotrados. La planta principal tiene una sala de estar con una estufa de propano, un comedor formal, una gran cocina comedor, lavadero, dos dormitorios y una sala familiar con techo abovedado, una estufa de pellets y puertas al jardín que dan a la terraza trasera. En el piso superior hay dos dormitorios más y un cuarto de baño con una bañera con patas. Árboles maduros y jardines de flores la rodean. Impuesto sobre la propiedad C$2.218 al año.
-
-https://realhunt.co/es/deal/ca-summerside-pe-heritage-house-tin-ceilings-300k
-
-### Casa de cuatro dormitorios en aproximadamente cinco acres en Saint Andrews, Nuevo Brunswick
-
-190.700 € · Saint Andrews, New Brunswick · 150 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-11-18
-
-Se pide C$299,900 (aproximadamente €190,700) por una casa blanca de aproximadamente 150 m² en aproximadamente cinco acres en las afueras de Saint Andrews, una conocida ciudad resort costera en Nuevo Brunswick. Tiene cuatro dormitorios y dos baños completos, dos dormitorios en el nivel principal y dos abajo, un salón luminoso con suelos de madera, una cocina con armarios de madera y amplias terrazas. El terreno es principalmente césped y árboles, con un cobertizo de almacenamiento, y las fotos aéreas muestran la bahía a la distancia. Las tiendas del centro, restaurantes y la orilla están a minutos. Impuesto inmobiliario anual C$3,679.
-
-https://realhunt.co/es/deal/ca-saint-andrews-nb-four-bed-house-5-acres-300k
 
 ### Casa de campo con cuatro dormitorios y estufa de leña en 10,2 acres cerca de Tusket
 
@@ -708,14 +628,6 @@ https://realhunt.co/es/deal/ca-val-brillant-house-173k-n4ma
 Una casa amueblada de cuatro estaciones en 49 Tamarac Road en Gore (Laurentides, Quebec), en una parcela de 1.810 m², a unos una hora de Montreal. Tres dormitorios, un cuarto de baño, una veranda, un taller en el semisótano, cobertizos y aparcamiento para un autocaravana. Techo reciente y sistema séptico, y el vendedor ha mandado reconstruir parte de la cimentación frontal en hormigón con un dren francés. Acceso certificado por notario al Lago Solar, con su playa a un paseo. Pidiendo 275.000 C$ (unos 177.959 €), unos 1.280 €/m².
 
 https://realhunt.co/es/deal/ca-gore-house-178k-bsht
-
-### Casa adosada sin escalones con espacio para oficina en casa en Notre-Dame-du-Nord
-
-83.479 € · Notre-Dame-du-Nord, Témiscamingue, Quebec · 83 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-18
-
-Una casa adosada de aproximadamente 83 m² en el corazón de Notre-Dame-du-Nord, Témiscamingue, toda en un nivel sin escalones. Dos dormitorios, un baño y una habitación versátil con su propia entrada exterior que el corredor sugiere para una oficina en casa, en un lote pequeño de aproximadamente 410 m² con patio y cobertizo. El lavavajillas, deshumidificador, persianas, una pérgola y un cantero elevado se quedan; la estufa, nevera, lavadora y secadora se pueden comprar por separado. Precio solicitado C$129.000 (aproximadamente €83.479), aproximadamente €1.006/m².
-
-https://realhunt.co/es/deal/ca-notre-dame-du-nord-house-83k-cu0p
 
 ### Casa de 2 dormitorios con vistas al lago en Rimouski, Le Haut-Saint-Laurent
 

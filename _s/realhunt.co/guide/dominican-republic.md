@@ -32,11 +32,11 @@ Tax on rental income: Rent paid abroad to a non-resident is generally subject to
 - [€223,600 · Oceanfront 3-bed flat in Juan Dolio with wide Caribbean views](https://realhunt.co/deal/dr-juan-dolio-224k-441923) · Juan Dolio, San Pedro de Macorís · score 90 · 98 m² · 3 bed
 - [€187,800 · Furnished front-line flat in Juan Dolio with a sea-view balcony](https://realhunt.co/deal/dr-juan-dolio-188k-425359) · Juan Dolio, San Pedro de Macorís · score 89 · 82 m² · 2 bed
 - [€223,600 · Front-line beach flat in Juan Dolio with pool and jacuzzi](https://realhunt.co/deal/dr-juan-dolio-224k-447078) · Juan Dolio, San Pedro de Macorís · score 88 · 105 m² · 2 bed
+- [€214,917 · Private pool in a two-storey villa in Punta Cana](https://realhunt.co/deal/do-punta-cana-villa-215k-2730) · Punta Cana, La Altagracia, Dominican Republic · score 88 · 1507 m² · 3 bed
 - [€201,200 · Furnished beachfront flat on Playa Las Ballenas, Las Terrenas](https://realhunt.co/deal/dr-las-terrenas-201k-439030) · Las Terrenas, Samaná · score 87 · 2 bed
 - [€150,000 · Two-bedroom flat with a balcony and shared pool near Playa Dorada, Puerto Plata](https://realhunt.co/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k) · Puerto Plata, Puerto Plata · score 84 · 103 m² · 2 bed
-- [€470,400 · Five-bedroom colonial house with manicured grounds in Casilda, Santiago](https://realhunt.co/deal/live-supercasas-um525l) · Casilda, Santiago · score 81 · 507 m² · 5 bed
 
-[All 6 homes in the Dominican Republic](https://realhunt.co/homes/dominican-republic)
+[All 7 homes in the Dominican Republic](https://realhunt.co/homes/dominican-republic)
 
 [Costs, taxes and sources for Dominican Republic](https://realhunt.co/costs/dominican-republic) · [Buying-cost calculator for Dominican Republic](https://realhunt.co/buying-costs/dominican-republic) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -47,9 +47,9 @@ Tax on rental income: Rent paid abroad to a non-resident is generally subject to
 - [Dominican Republic vs France](https://realhunt.co/countries/dominican-republic-vs-france)
 - [Dominican Republic vs Sweden](https://realhunt.co/countries/dominican-republic-vs-sweden)
 - [Dominican Republic vs Spain](https://realhunt.co/countries/dominican-republic-vs-spain)
-- [Dominican Republic vs Greece](https://realhunt.co/countries/dominican-republic-vs-greece)
 - [Dominican Republic vs Italy](https://realhunt.co/countries/dominican-republic-vs-italy)
-- [Dominican Republic vs Canada](https://realhunt.co/countries/canada-vs-dominican-republic)
+- [Dominican Republic vs Greece](https://realhunt.co/countries/dominican-republic-vs-greece)
+- [Dominican Republic vs Norway](https://realhunt.co/countries/dominican-republic-vs-norway)
 
 ### Sources
 

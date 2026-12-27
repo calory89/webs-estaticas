@@ -1,6 +1,6 @@
 # Cheap homes in Bolivia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 20 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 20 homes is €61,309 (€314 per m², from the 18 homes with a known size); the cheapest costs €39,811 and the most expensive €92,115.
+On 27 December 2026, RealHunt lists 18 homes for sale in Bolivia, each one checked by a person. In Bolivia, the median asking price of those 18 homes is €59,717 (€314 per m², from the 16 homes with a known size); the cheapest costs €39,811 and the most expensive €85,667.
 
 Source: RealHunt, https://realhunt.co/homes/bolivia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 20 |
-| Median asking price | €61,309 |
-| Median price per m² | €314 (18 homes with a known size) |
+| Homes on RealHunt | 18 |
+| Median asking price | €59,717 |
+| Median price per m² | €314 (16 homes with a known size) |
 | Median size | 205 m² |
-| Cheapest and most expensive | €39,811 · €92,115 |
+| Cheapest and most expensive | €39,811 · €85,667 |
 | Median RealHunt score (70 to 98) | 90 |
 | Date of these figures | 27 December 2026 |
 
-## The 20 homes, best score first
+## The 18 homes, best score first
 
 ### New 3-bedroom house with suite, walk-in closet and balcony in Urb. Andalucía, east Santa Cruz
 
@@ -90,22 +90,6 @@ https://realhunt.co/deal/bo-lujan-house-60k-0255
 A house with 220 m² built on a 450 m² plot in Condominio Akualand Guapay, north Santa Cruz, with 3 bedrooms (1 en suite), a living-dining room, a large kitchen, a guest bathroom, a wide gallery, a large back patio and parking for 2 cars. Photos show a modern kitchen island. Asking US$64,500 (about €59,717), about €271/m².
 
 https://realhunt.co/deal/bo-akualand-guapay-house-60k-7167
-
-### New 4-bedroom house with garden and barbecue near the 6th ring, south Santa Cruz
-
-€92,115 · Av. Santos Dumont, 6th ring, Santa Cruz de la Sierra · 160 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-03
-
-A new house, never lived in, of 160 m² on a 210 m² plot on Av. Santos Dumont. Downstairs: hall, living and dining room, a large kitchen with granite worktops, a storeroom, a bedroom or study, a guest bathroom, a gallery with stainless-steel barbecue, a large back garden with lawn and a garage for 2 cars. Upstairs: a main suite with bathroom, walk-in closet and balcony, 2 more bedrooms with built-in wardrobes, a shared bathroom and a TV room. Asking US$100,000 (about €92,115, €576/m²).
-
-https://realhunt.co/deal/bo-av-santos-dumont-house-92k-9898
-
-### Casa quinta with 500 m² built on 600 m² in La Guardia
-
-€63,698 · Las Palmas, La Guardia · 500 m² · 2 bedrooms · RealHunt score 89 · added 2026-12-14
-
-A casa quinta in Barrio Las Palmas on the road to the mirador in La Guardia, with 500 m² built on 600 m² of land: 2 bedrooms, a large kitchen, living-dining room, barbecue, a 224 m² covered garage and wide galleries. The agent says the price is 15% below the valuation. Asking US$68,800 (about €63,698), about €127/m².
-
-https://realhunt.co/deal/bo-las-palmas-house-64k-8851
 
 ### 3-bedroom house with a master suite on a 450 m² plot in Akualand
 

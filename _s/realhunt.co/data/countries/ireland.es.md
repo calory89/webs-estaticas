@@ -1,6 +1,6 @@
 # Casas baratas en Irlanda: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 4 casas en venta en Irlanda, revisadas una a una por una persona. En Irlanda, el precio de salida mediano de esas 4 casas es de 230.000 € (2.255 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 170.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 2,5–3,5% del precio de una casa en Irlanda (cifras de 2026). Con 4 casas la muestra es pequeña, así que la mediana de Irlanda es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 5 casas en venta en Irlanda, revisadas una a una por una persona. En Irlanda, el precio de salida mediano de esas 5 casas es de 220.000 € (1.901 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 170.000 € y la más cara, 230.000 €. Los impuestos y gastos de compra suman alrededor del 2,5–3,5% del precio de una casa en Irlanda (cifras de 2026). Con 5 casas la muestra es pequeña, así que la mediana de Irlanda es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/ireland · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/ireland.json · PDF: https://realhunt.co/data/countries/ireland.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/ireland.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 4 (muestra pequeña) |
-| Precio de salida mediano | 230.000 € |
-| Precio mediano por m² | 2.255 € (4 casas de superficie conocida) |
+| Casas en RealHunt | 5 (muestra pequeña) |
+| Precio de salida mediano | 220.000 € |
+| Precio mediano por m² | 1.901 € (5 casas de superficie conocida) |
 | Superficie mediana | 102 m² |
 | La más barata y la más cara | 170.000 € · 230.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 80 |
@@ -31,7 +31,7 @@ Fuentes:
 - https://www.revenue.ie/en/property/local-property-tax/valuing-your-property/valuation-bands-rates.aspx
 - https://www.globalpropertyguide.com/Europe/Ireland/buying-guide
 
-## Las 4 casas, de mejor a peor nota
+## Las 5 casas, de mejor a peor nota
 
 ### Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo
 
@@ -56,6 +56,14 @@ https://realhunt.co/es/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k
 Un apartamento de tres dormitorios de 121 m² por 230.000 euros, vendido completamente amueblado, con un amarre privado en el puerto incluido. Orientado al sureste con vistas abiertas sobre el puerto, la vía fluvial Shannon-Erne y Sheemore Hill, desde un gran balcón delantero y una terraza privada en la azotea. El edificio tiene ascensor y parking privado, y las tiendas, bares y cafés del pueblo están a corta distancia a pie. Calefacción central de gas y certificación energética B. Las fotos muestran un salón comedor luminoso con grandes ventanales, una cocina independiente con isla y cuartos de baño ordenados. La cuota de servicio para 2026 es de 2.022,95 euros.
 
 https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k
+
+### Vistas a los montes Ox y casa de campo en Cloongoonagh
+
+175.000 € · Cloongoonagh, Sligo, Ireland · 131 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de campo independiente tiene tres dormitorios, un salón, una cocina con zona de comedor, un cuarto de servicio y un baño con aseo. Cuenta con 131 m² de superficie y unos 4.047 m² de terreno, además de vistas a los montes Ox y al paisaje ondulado. El anuncio indica que dispone de agua corriente, electricidad, wifi y fosa séptica. Piden 175.000 € (unos 1.336 €/m²).
+
+https://realhunt.co/es/deal/ie-cloongoonagh-cottage-175k-2747
 
 ### Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, Waterford
 

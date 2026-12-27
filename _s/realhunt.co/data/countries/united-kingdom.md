@@ -1,6 +1,6 @@
 # Cheap homes in the United Kingdom: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 20 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 20 homes is €95,449 (€1,150 per m², from the 20 homes with a known size); the cheapest costs €53,797 and the most expensive €198,400. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
+On 27 December 2026, RealHunt lists 19 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 19 homes is €95,449 (€1,063 per m², from the 19 homes with a known size); the cheapest costs €53,797 and the most expensive €209,058. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: htt
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 20 |
+| Homes on RealHunt | 19 |
 | Median asking price | €95,449 |
-| Median price per m² | €1,150 (20 homes with a known size) |
+| Median price per m² | €1,063 (19 homes with a known size) |
 | Median size | 85 m² |
-| Cheapest and most expensive | €53,797 · €198,400 |
+| Cheapest and most expensive | €53,797 · €209,058 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-kingdom
 
-## The 20 homes, best score first
+## The 19 homes, best score first
 
 ### Three-bedroom terraced house with an attic room in Shildon
 
@@ -146,14 +146,6 @@ A two-bedroom terrace house in Peterlee, County Durham, within reach of the town
 
 https://realhunt.co/deal/gb-peterlee-townhouse-72k-40eb
 
-### Two-bedroom mid-terrace house with a rear yard close to the centre of Bishop Auckland
-
-€89,661 · Bishop Auckland, County Durham · 78 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-18
-
-A two-bedroom mid-terrace house of about 78 m² on Queens Road in Bishop Auckland, County Durham, a short walk from the town centre and sold with no onward chain. An entrance hall, a living room, a dining room and a kitchen on the ground floor; a main bedroom, a second bedroom and a family bathroom upstairs; gas central heating. Street parking at the front and a low-maintenance yard at the back with a gate to the lane. The A688 leads to the A1(M), with buses and trains to Darlington, Durham and Newcastle. Asking £75,000 (about €89,661), about €1,150/m².
-
-https://realhunt.co/deal/gb-bishop-auckland-house-90k-pf54
-
 ### Furnished two-bedroom house with Moray Firth sea views in the harbour town of Macduff
 
 €126,500 · Macduff, Aberdeenshire · 70 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-18
@@ -186,14 +178,6 @@ A spacious three-bedroom ground-floor flat of about 88 m² at 25 Roslin Crescent
 
 https://realhunt.co/deal/gb-rothesay-flat-102k-hkaa
 
-### Renovated two-bedroom end terrace with garage in historic Greyabbey, Northern Ireland
-
-€195,400 · Greyabbey, Northern Ireland · 80 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
-
-Asking £169,950 (about €195,400) for an 80 m² end-terrace house in the heart of historic Greyabbey, comprehensively renovated within the last five years. Downstairs there is a bright open-plan living and dining room, a modern kitchen with integrated appliances and a WC. Upstairs are two double bedrooms, the main one with an en suite, plus a family shower room. A substantial garage and workshop sits behind the house, with street parking in front. It is turnkey and sold as a home or holiday base; it is run as a holiday let at present. Rates £1,299 a year.
-
-https://realhunt.co/deal/uk-greyabbey-renovated-end-terrace-garage-170k
-
 ### Two-bedroom cottage with a garage and double driveway in the village of Cockfield
 
 €119,549 · Cockfield, County Durham · 85 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-18
@@ -209,3 +193,11 @@ https://realhunt.co/deal/gb-cockfield-cottage-120k-0urb
 A traditional terraced cottage in the centre of Whithorn, in the far south-west of Scotland. 67 m² with two well-proportioned bedrooms, a living room with a wood-burning stove and a recently refurbished modern kitchen. Behind the house, steps lead up to a large enclosed garden with a kept lawn, mature planting, a raised paved sitting area, a greenhouse and a generous outbuilding. Freehold, mains water and sewerage, electric heating. Asking offers over £105,000 (about €121,000), around €1,800/m². Council tax band A, the lowest band.
 
 https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
+
+### Refurbished Cottage with Log Burner in Filey
+
+€209,058 · Filey, Yorkshire, United Kingdom · 70 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This detached two-bedroom holiday cottage has 70 m² of accommodation, including an open-plan living and dining area, a fitted kitchen and a downstairs WC. Refurbished in 2022, it has a log burner and French doors opening onto a rear patio, with the coastline close by. Asking GBP 175,000, about €209,058 (about €2,987/m²).
+
+https://realhunt.co/deal/uk-filey-cottage-209k-2542

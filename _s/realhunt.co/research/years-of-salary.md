@@ -2,7 +2,7 @@
 
 The median home on RealHunt costs 1.5 years of average net pay in Germany and 8 in the Netherlands, among the 11 countries with at least 10 homes and Eurostat earnings data. In Germany that is a median asking price of €55,000 against net earnings of €36,535 a year.
 
-Prices: 1,789 homes on RealHunt, 27 December 2026. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
+Prices: 1,747 homes on RealHunt, 27 December 2026. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
 
 Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.csv
 
@@ -10,22 +10,21 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/years-o
 
 | Country | Years of net pay | Median asking price | Net earnings a year (2025) | Homes |
 | --- | --- | --- | --- | --- |
-| Germany | 1.5 | €55,000 | €36,535 | 21 |
-| Sweden | 1.8 | €69,006 | €38,950 | 219 |
-| Denmark | 1.9 | €86,400 | €45,430 | 500 |
-| Bulgaria | 3.4 | €48,500 | €14,450 | 25 |
-| Italy | 3.5 | €98,000 | €27,788 | 125 |
-| France | 3.6 | €115,000 | €32,346 | 412 |
-| Poland | 3.8 | €71,971 | €19,086 | 75 |
-| Spain | 4.6 | €125,000 | €27,041 | 200 |
-| Greece | 5.6 | €120,000 | €21,498 | 138 |
-| Portugal | 6.5 | €139,000 | €21,449 | 51 |
-| Cyprus (small sample) | 6.6 | €187,000 | €28,340 | 5 |
+| Germany | 1.5 | €55,000 | €36,535 | 19 |
+| Sweden | 1.9 | €73,780 | €38,950 | 246 |
+| Denmark | 2 | €89,100 | €45,430 | 486 |
+| Bulgaria | 3.6 | €52,000 | €14,450 | 25 |
+| France | 3.6 | €117,000 | €32,346 | 365 |
+| Poland | 3.8 | €71,971 | €19,086 | 64 |
+| Italy | 4 | €111,111 | €27,788 | 137 |
+| Spain | 5.2 | €139,950 | €27,041 | 214 |
+| Greece | 5.6 | €120,000 | €21,498 | 128 |
+| Portugal | 6.7 | €142,900 | €21,449 | 45 |
 | Netherlands | 8 | €325,000 | €40,793 | 18 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,292 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,218 chosen listings (44% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Years = median asking price ÷ annual net earnings. It ignores taxes and fees of the purchase, interest and living costs: it is a yardstick to compare countries, not the time needed to save for a home.
 - Earnings are national averages for 2025; homes are where RealHunt has found them, often in cheaper regions than the national average. Countries Eurostat does not publish for that year (Norway, Switzerland, the United Kingdom, the United States, Japan and others) are left out.

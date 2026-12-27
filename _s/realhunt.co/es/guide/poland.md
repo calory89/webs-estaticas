@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 - [57.120 € · Piso de 127 m² con cuatro estancias, logia y despensa en Bytom](https://realhunt.co/es/deal/pl-bytom-57k-186977) · Bytom, Silesia · nota 96 · 127 m² · 3 dorm.
 - [60.547 € · Piso luminoso de 78 m² con cuatro estancias en Sosnowiec, sin comisión](https://realhunt.co/es/deal/pl-sosnowiec-61k-790712) · Sosnowiec, Silesia · nota 94 · 78 m² · 3 dorm.
 - [53.693 € · Piso dúplex con jardín propio y garaje en Jędrzejów](https://realhunt.co/es/deal/pl-jedrzejow-54k-977114) · Jędrzejów, Świętokrzyskie · nota 93 · 65 m² · 3 dorm.
-- [68.316 € · Ático de diseño con vigas de madera y aire acondicionado en Bytom](https://realhunt.co/es/deal/pl-bytom-68k-687710) · Śródmieście, Bytom · nota 93 · 74 m² · 3 dorm.
 - [27.127 € · Casa de pueblo de ladrillo rojo en una parcela de 3.900 m² cerca de Namysłów](https://realhunt.co/es/deal/pl-wilkow-house-27k-asfc) · Wilków, Namysłów · nota 93 · 200 m²
 - [36.351 € · Casa de 280 m² con 8 habitaciones en una parcela de 905 m² en Koziegłowy central](https://realhunt.co/es/deal/pl-koziegowy-house-36k-zgte) · Koziegłowy, Silesia · nota 93 · 280 m²
+- [49.707 € · Casa adosada bien mantenida con jardín y chimenea en Rumia, Pomerania](https://realhunt.co/es/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · nota 93 · 100 m²
 
-[Las 75 casas en Polonia](https://realhunt.co/es/homes/poland)
+[Las 64 casas en Polonia](https://realhunt.co/es/homes/poland)
 
 [Gastos, impuestos y fuentes de Polonia](https://realhunt.co/es/costs/poland) · [Calculadora de gastos de compra para Polonia](https://realhunt.co/es/buying-costs/poland) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -47,9 +47,9 @@ Impuesto sobre los ingresos por alquiler: Los alquileres de particulares tributa
 - [Polonia vs Francia](https://realhunt.co/es/countries/france-vs-poland)
 - [Polonia vs Suecia](https://realhunt.co/es/countries/poland-vs-sweden)
 - [Polonia vs España](https://realhunt.co/es/countries/poland-vs-spain)
-- [Polonia vs Grecia](https://realhunt.co/es/countries/greece-vs-poland)
 - [Polonia vs Italia](https://realhunt.co/es/countries/italy-vs-poland)
-- [Polonia vs Canadá](https://realhunt.co/es/countries/canada-vs-poland)
+- [Polonia vs Grecia](https://realhunt.co/es/countries/greece-vs-poland)
+- [Polonia vs Noruega](https://realhunt.co/es/countries/norway-vs-poland)
 
 ### Fuentes
 

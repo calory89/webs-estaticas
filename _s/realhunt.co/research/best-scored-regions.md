@@ -1,6 +1,6 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 138 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Løkken, Denmark (93, median price €46,917); Silesia, Poland (93, median price €60,547).
+Among the 144 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Santa Cruz de la Sierra, Bolivia (93, median price €69,086); Løkken, Denmark (93, median price €46,917).
 
 The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 27 December 2026.
 
@@ -11,150 +11,156 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Region | Country | Homes | Median score | Best score | Median price | Median €/m² |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hjørring | Denmark | 5 | 94 | 95 | €33,499 | €256 |
+| Santa Cruz de la Sierra | Bolivia | 6 | 93 | 94 | €69,086 | €418 |
 | Løkken | Denmark | 5 | 93 | 94 | €46,917 | €279 |
 | Silesia | Poland | 5 | 93 | 96 | €60,547 | €450 |
 | Fjerritslev | Denmark | 7 | 92 | 95 | €36,863 | €210 |
-| Santa Cruz de la Sierra | Bolivia | 7 | 92 | 94 | €69,086 | €418 |
 | Tjele | Denmark | 5 | 92 | 93 | €50,268 | €270 |
 | Nabeul | Tunisia | 5 | 91 | 93 | €75,786 | €429 |
 | Spøttrup | Denmark | 5 | 91 | 96 | €52,949 | €303 |
-| South Jutland | Denmark | 19 | 90 | 95 | €106,500 | €697 |
-| Roslev | Denmark | 8 | 90 | 94 | €60,322 | €314 |
+| Roslev | Denmark | 7 | 90 | 94 | €60,322 | €314 |
 | Djerba | Tunisia | 6 | 90 | 93 | €135,438 | €542 |
-| Puy-de-Dôme | France | 6 | 90 | 91 | €67,840 | €429 |
-| North Jutland | Denmark | 89 | 89 | 98 | €99,900 | €635 |
-| West Jutland | Denmark | 62 | 89 | 96 | €105,200 | €723 |
-| Gauteng | South Africa | 26 | 89 | 92 | €59,049 | €293 |
-| Funen | Denmark | 19 | 89 | 94 | €93,100 | €717 |
+| South Jutland | Denmark | 20 | 89 | 94 | €106,500 | €697 |
+| North Jutland | Denmark | 87 | 88 | 98 | €100,400 | €681 |
+| West Jutland | Denmark | 69 | 88 | 96 | €106,500 | €736 |
+| Funen | Denmark | 24 | 88 | 94 | €93,200 | €737 |
 | Amsterdam | Netherlands | 18 | 88 | 94 | €325,000 | €4,286 |
 | Newfoundland | Canada | 13 | 88 | 90 | €123,400 | €642 |
 | Vidin | Bulgaria | 9 | 88 | 91 | €45,000 | €253 |
+| Calabria | Italy | 6 | 88 | 93 | €30,000 | €700 |
+| Nova Scotia | Canada | 6 | 88 | 94 | €90,400 | €771 |
 | La Chorrera | Panama | 5 | 88 | 90 | €80,098 | €353 |
-| Crete | Greece | 51 | 87 | 93 | €110,000 | €994 |
-| East Jutland | Denmark | 19 | 87 | 94 | €119,900 | €729 |
+| Crete | Greece | 46 | 87 | 93 | €105,000 | €978 |
+| Gauteng | South Africa | 25 | 87 | 92 | €69,607 | €295 |
+| East Jutland | Denmark | 19 | 87 | 94 | €120,500 | €729 |
+| Haute-Vienne | France | 10 | 87 | 91 | €99,999 | €667 |
 | West and South Zealand | Denmark | 10 | 87 | 91 | €113,200 | €810 |
-| Laconia | Greece | 9 | 87 | 91 | €93,000 | €808 |
 | Santa Cruz | Bolivia | 9 | 87 | 91 | €59,717 | €279 |
 | Kalmar | Sweden | 8 | 87 | 90 | €60,326 | €464 |
-| Nova Scotia | Canada | 8 | 87 | 94 | €124,000 | €903 |
-| São Paulo | Brazil | 8 | 87 | 93 | €51,841 | €341 |
-| Calabria | Italy | 7 | 87 | 93 | €30,000 | €700 |
+| Laconia | Greece | 8 | 87 | 91 | €97,000 | €808 |
 | Norrbotten | Sweden | 7 | 87 | 93 | €51,646 | €441 |
-| Valencia | Spain | 6 | 87 | 90 | €145,000 | €1,225 |
-| Guarda | Portugal | 5 | 87 | 93 | €135,000 | €841 |
-| Podlaskie | Poland | 5 | 87 | 88 | €71,971 | €1,087 |
-| Wakayama | Japan | 5 | 87 | 89 | €34,960 | n/a |
-| Granada | Spain | 20 | 86 | 94 | €99,000 | €892 |
-| Almería | Spain | 19 | 86 | 95 | €98,000 | €756 |
-| Vienne | France | 16 | 86 | 92 | €109,000 | €970 |
-| County Durham | United Kingdom | 10 | 86 | 91 | €83,684 | €1,049 |
+| Guarda | Portugal | 5 | 87 | 88 | €142,900 | €1,162 |
+| Almería | Spain | 21 | 86 | 95 | €109,000 | €756 |
+| Vienne | France | 15 | 86 | 92 | €109,000 | €988 |
 | Lapland | Finland | 10 | 86 | 92 | €49,000 | €495 |
 | West Virginia | United States | 10 | 86 | 95 | €121,357 | €798 |
+| County Durham | United Kingdom | 9 | 86 | 91 | €71,729 | €897 |
 | Ariège | France | 8 | 86 | 87 | €107,000 | €574 |
-| Aveyron | France | 8 | 86 | 91 | €75,000 | €625 |
-| Mbour | Senegal | 8 | 86 | 93 | €237,700 | €993 |
 | North Dakota | United States | 8 | 86 | 90 | €213,939 | €899 |
-| Achaea | Greece | 6 | 86 | 87 | €180,000 | €1,553 |
-| Jämtland | Sweden | 6 | 86 | 87 | €65,100 | €620 |
+| Mbour | Senegal | 7 | 86 | 93 | €230,200 | €891 |
 | Los Santos | Panama | 6 | 86 | 90 | €124,597 | €546 |
+| Arcadia | Greece | 5 | 86 | 87 | €150,000 | €930 |
+| Jämtland | Sweden | 5 | 86 | 87 | €65,100 | €599 |
 | Pathum Thani | Thailand | 5 | 86 | 87 | €44,287 | €287 |
-| South Savo | Finland | 5 | 86 | 88 | €49,000 | €414 |
-| New York | United States | 91 | 85 | 91 | €130,792 | €792 |
-| Pennsylvania | United States | 86 | 85 | 94 | €104,634 | €699 |
-| Michigan | United States | 38 | 85 | 93 | €163,397 | €907 |
-| Dalarna | Sweden | 25 | 85 | 89 | €73,780 | €631 |
-| Värmland | Sweden | 19 | 85 | 90 | €60,000 | €544 |
-| Lot-et-Garonne | France | 16 | 85 | 91 | €128,400 | €901 |
-| Kalmar County | Sweden | 15 | 85 | 88 | €69,006 | €596 |
-| Haute-Vienne | France | 14 | 85 | 92 | €98,975 | €667 |
+| Viseu | Portugal | 5 | 86 | 92 | €140,000 | €809 |
+| New York | United States | 86 | 85 | 91 | €130,792 | €793 |
+| Pennsylvania | United States | 79 | 85 | 93 | €104,634 | €697 |
+| Michigan | United States | 35 | 85 | 93 | €163,397 | €903 |
+| Granada | Spain | 22 | 85 | 94 | €99,500 | €892 |
+| Kalmar County | Sweden | 18 | 85 | 88 | €73,780 | €620 |
+| Lot-et-Garonne | France | 14 | 85 | 91 | €128,400 | €1,006 |
 | Västerbotten | Sweden | 14 | 85 | 92 | €56,420 | €476 |
-| Kronoberg | Sweden | 12 | 85 | 88 | €78,120 | €576 |
+| São Paulo | Brazil | 13 | 85 | 93 | €76,142 | €353 |
 | Ohio | United States | 12 | 85 | 95 | €163,490 | €997 |
-| Maine | United States | 10 | 85 | 87 | €219,544 | €980 |
 | Nebraska | United States | 10 | 85 | 87 | €186,753 | €906 |
-| Västernorrland | Sweden | 8 | 85 | 90 | €68,000 | €580 |
-| Lorraine | France | 7 | 85 | 89 | €110,000 | €735 |
-| Andalusia | Spain | 6 | 85 | 88 | €135,000 | €854 |
+| Maine | United States | 8 | 85 | 87 | €224,122 | €980 |
+| Aveyron | France | 7 | 85 | 91 | €69,900 | €625 |
+| Västernorrland | Sweden | 7 | 85 | 90 | €68,000 | €573 |
 | Guayaquil | Ecuador | 6 | 85 | 93 | €56,223 | €402 |
-| Abruzzo | Italy | 5 | 85 | 87 | €59,000 | €556 |
-| Illinois | United States | 138 | 84 | 93 | €182,175 | €871 |
-| Quebec | Canada | 52 | 84 | 93 | €129,425 | €857 |
-| Oklahoma | United States | 40 | 84 | 91 | €166,293 | €880 |
+| Achaea | Greece | 5 | 85 | 86 | €180,000 | €1,553 |
+| Andalusia | Spain | 5 | 85 | 88 | €135,000 | €854 |
+| Lolland | Denmark | 5 | 85 | 88 | €83,800 | €921 |
+| Illinois | United States | 106 | 84 | 91 | €154,055 | €827 |
+| Quebec | Canada | 46 | 84 | 93 | €129,425 | €838 |
 | Alabama | United States | 28 | 84 | 91 | €209,174 | €979 |
-| Florida | United States | 28 | 84 | 88 | €255,400 | €2,160 |
-| Indiana | United States | 24 | 84 | 91 | €144,635 | €803 |
+| Dalarna | Sweden | 25 | 84 | 89 | €77,000 | €634 |
 | Niigata | Japan | 24 | 84 | 90 | €74,729 | €349 |
 | Virginia | United States | 23 | 84 | 93 | €223,300 | €1,001 |
-| Murcia | Spain | 22 | 84 | 88 | €99,950 | €1,283 |
-| Dordogne | France | 18 | 84 | 87 | €139,000 | €1,006 |
-| Wisconsin | United States | 16 | 84 | 90 | €214,780 | €1,077 |
-| Gävleborg | Sweden | 13 | 84 | 95 | €72,000 | €628 |
-| Mississippi | United States | 11 | 84 | 93 | €190,303 | €907 |
+| Indiana | United States | 21 | 84 | 91 | €126,028 | €796 |
+| Värmland | Sweden | 21 | 84 | 90 | €65,100 | €571 |
+| Florida | United States | 19 | 84 | 88 | €255,400 | €2,057 |
+| Gävleborg | Sweden | 15 | 84 | 95 | €69,006 | €618 |
+| Kronoberg | Sweden | 13 | 84 | 88 | €77,686 | €610 |
 | Missouri | United States | 11 | 84 | 89 | €185,912 | €832 |
-| Creuse | France | 10 | 84 | 89 | €99,000 | €1,146 |
+| Mississippi | United States | 10 | 84 | 93 | €211,043 | €915 |
 | Poitou-Charentes | France | 10 | 84 | 86 | €123,050 | €979 |
-| Iowa | United States | 9 | 84 | 89 | €137,503 | €893 |
 | Gers | France | 8 | 84 | 86 | €144,000 | €794 |
 | Haute-Marne | France | 7 | 84 | 88 | €59,000 | €750 |
-| Piedmont | Italy | 6 | 84 | 88 | €140,000 | €1,167 |
-| Samut Prakan | Thailand | 6 | 84 | 85 | €64,699 | €294 |
-| South Carolina | United States | 6 | 84 | 85 | €232,623 | €946 |
-| Sinaloa | Mexico | 5 | 84 | 86 | €97,100 | €1,391 |
-| Louisiana | United States | 64 | 83 | 94 | €184,978 | €871 |
+| Iowa | United States | 7 | 84 | 87 | €168,161 | €893 |
+| Nordland | Norway | 6 | 84 | 87 | €168,930 | €2,495 |
+| Creuse | France | 5 | 84 | 89 | €99,000 | €1,222 |
+| South Carolina | United States | 5 | 84 | 85 | €232,623 | €930 |
+| South Savo | Finland | 5 | 84 | 88 | €65,000 | €458 |
 | Texas | United States | 64 | 83 | 88 | €216,741 | €981 |
-| Kansas | United States | 51 | 83 | 89 | €177,410 | €836 |
-| Alicante | Spain | 41 | 83 | 91 | €140,000 | €1,490 |
-| Arkansas | United States | 39 | 83 | 89 | €182,100 | €887 |
-| Charente | France | 36 | 83 | 89 | €120,000 | €1,020 |
-| Minnesota | United States | 36 | 83 | 92 | €200,766 | €982 |
-| Västra Götaland | Sweden | 35 | 83 | 87 | €77,686 | €657 |
-| Nonthaburi | Thailand | 14 | 83 | 85 | €50,655 | €375 |
-| Allier | France | 12 | 83 | 88 | €119,000 | €872 |
+| Louisiana | United States | 61 | 83 | 93 | €177,504 | €869 |
+| Kansas | United States | 48 | 83 | 89 | €185,445 | €853 |
+| Oklahoma | United States | 39 | 83 | 91 | €158,726 | €880 |
+| Arkansas | United States | 38 | 83 | 89 | €182,100 | €887 |
+| Minnesota | United States | 33 | 83 | 92 | €196,188 | €950 |
+| Murcia | Spain | 27 | 83 | 88 | €135,000 | €1,617 |
+| Dordogne | France | 18 | 83 | 87 | €139,500 | €1,116 |
+| Wisconsin | United States | 12 | 83 | 86 | €214,780 | €1,048 |
 | Deux-Sèvres | France | 11 | 83 | 88 | €124,800 | €981 |
-| Kentucky | United States | 11 | 83 | 88 | €185,912 | €934 |
-| Aude | France | 10 | 83 | 84 | €99,000 | €1,130 |
-| Málaga | Spain | 10 | 83 | 92 | €125,000 | €1,339 |
-| Jönköping County | Sweden | 9 | 83 | 86 | €73,780 | €661 |
-| North West | South Africa | 9 | 83 | 87 | €42,567 | €245 |
-| Alentejo | Portugal | 8 | 83 | 84 | €155,000 | €1,274 |
-| Skåne | Sweden | 8 | 83 | 88 | €82,000 | €624 |
-| Indre | France | 7 | 83 | 88 | €115,000 | €765 |
-| Magnesia | Greece | 7 | 83 | 86 | €195,000 | €1,731 |
+| Kentucky | United States | 10 | 83 | 88 | €205,437 | €934 |
+| Málaga | Spain | 10 | 83 | 92 | €125,000 | €1,491 |
+| North West | South Africa | 10 | 83 | 87 | €52,414 | €262 |
+| Valencia | Spain | 10 | 83 | 89 | €169,000 | €1,467 |
+| Allier | France | 9 | 83 | 88 | €119,000 | €737 |
+| Aude | France | 8 | 83 | 84 | €98,000 | €923 |
 | Fuerteventura | Spain | 6 | 83 | 85 | €185,000 | €3,051 |
-| Limousin | France | 6 | 83 | 91 | €99,000 | €1,125 |
 | Lower Silesia | Poland | 6 | 83 | 87 | €79,618 | €1,077 |
 | Côte-d'Or | France | 5 | 83 | 85 | €49,000 | €400 |
+| Limousin | France | 5 | 83 | 91 | €98,000 | €1,091 |
 | Mayenne | France | 5 | 83 | 87 | €127,000 | €1,040 |
-| Languedoc | France | 20 | 82 | 87 | €117,000 | €1,083 |
+| Samut Prakan | Thailand | 5 | 83 | 85 | €51,642 | €291 |
+| Tarragona | Spain | 5 | 83 | 86 | €97,900 | €1,579 |
+| Charente | France | 33 | 82 | 89 | €125,000 | €1,020 |
+| Trøndelag | Norway | 18 | 82 | 89 | €173,622 | €2,631 |
+| Languedoc | France | 15 | 82 | 87 | €115,000 | €1,083 |
+| Nonthaburi | Thailand | 12 | 82 | 85 | €50,655 | €381 |
+| Jönköping County | Sweden | 11 | 82 | 86 | €86,366 | €697 |
 | Madrid | Spain | 9 | 82 | 87 | €169,000 | €1,432 |
-| Georgia | United States | 8 | 82 | 87 | €191,517 | €980 |
-| Cher | France | 7 | 82 | 83 | €65,000 | €542 |
+| Cher | France | 8 | 82 | 83 | €92,500 | €565 |
+| Magnesia | Greece | 8 | 82 | 86 | €220,000 | €2,049 |
+| Georgia | United States | 7 | 82 | 87 | €191,517 | €980 |
+| Piedmont | Italy | 7 | 82 | 88 | €140,000 | €1,167 |
 | Indre-et-Loire | France | 6 | 82 | 86 | €148,400 | €1,150 |
-| Charente-Maritime | France | 5 | 82 | 86 | €137,000 | €1,028 |
 | Quito | Ecuador | 5 | 82 | 90 | €75,837 | €566 |
-| Burgundy | France | 24 | 81 | 86 | €123,000 | €914 |
-| Tuscany | Italy | 23 | 81 | 89 | €140,000 | €1,252 |
-| Brittany | France | 14 | 81 | 88 | €129,000 | €1,200 |
-| Chemnitz | Germany | 12 | 81 | 87 | €55,000 | €976 |
-| Umbria | Italy | 12 | 81 | 89 | €130,000 | €1,193 |
+| Alicante | Spain | 45 | 81 | 91 | €159,900 | €1,892 |
+| Västra Götaland | Sweden | 44 | 81 | 87 | €86,800 | €713 |
+| Tuscany | Italy | 20 | 81 | 87 | €158,000 | €1,252 |
+| Burgundy | France | 17 | 81 | 84 | €123,000 | €914 |
+| Brittany | France | 13 | 81 | 88 | €129,000 | €1,200 |
+| Umbria | Italy | 13 | 81 | 89 | €130,000 | €1,345 |
+| Chemnitz | Germany | 11 | 81 | 84 | €55,000 | €976 |
+| Indre | France | 9 | 81 | 88 | €115,000 | €898 |
 | Tenerife | Spain | 9 | 81 | 84 | €196,000 | €2,873 |
-| Corrèze | France | 8 | 81 | 90 | €130,800 | €1,133 |
-| Rio de Janeiro | Brazil | 8 | 81 | 88 | €183,354 | €1,504 |
-| Sardinia | Italy | 8 | 81 | 84 | €155,000 | €1,490 |
-| Lazio | Italy | 7 | 81 | 89 | €20,000 | €520 |
-| Östergötland | Sweden | 5 | 81 | 87 | €86,366 | €725 |
-| Vendée | France | 5 | 81 | 85 | €139,750 | €973 |
+| Lazio | Italy | 8 | 81 | 89 | €64,000 | €571 |
+| Skåne | Sweden | 7 | 81 | 88 | €93,823 | €805 |
+| Corrèze | France | 6 | 81 | 83 | €130,800 | €1,217 |
+| Vendée | France | 6 | 81 | 85 | €143,750 | €1,075 |
+| Western Cape | South Africa | 6 | 81 | 87 | €181,712 | €939 |
+| Hautes-Pyrénées | France | 5 | 81 | 88 | €147,000 | €767 |
+| Innlandet | Norway | 21 | 80 | 88 | €184,884 | €2,888 |
+| Sardinia | Italy | 10 | 80 | 84 | €158,000 | €1,860 |
+| Alentejo | Portugal | 8 | 80 | 83 | €165,000 | €1,292 |
+| Gironde | France | 5 | 80 | 83 | €133,000 | €1,279 |
+| Massa and Carrara | Italy | 5 | 80 | 82 | €160,000 | €1,136 |
 | Örebro County | Sweden | 5 | 80 | 88 | €60,326 | €815 |
-| Copenhagen | Denmark | 50 | 79 | 84 | €788,766 | €8,977 |
+| Copenhagen | Denmark | 47 | 79 | 84 | €788,766 | €8,876 |
+| Östergötland | Sweden | 12 | 79 | 87 | €129,122 | €1,113 |
+| Telemark | Norway | 15 | 78 | 84 | €183,008 | €2,937 |
 | Valais | Switzerland | 7 | 78 | 85 | €59,300 | €2,372 |
-| Liguria | Italy | 5 | 77 | 78 | €170,000 | €2,329 |
+| Rio de Janeiro | Brazil | 14 | 77 | 88 | €183,354 | €1,528 |
+| Buskerud | Norway | 8 | 77 | 81 | €214,916 | €2,944 |
+| Lucca | Italy | 5 | 76 | 86 | €145,000 | €1,824 |
 
 ## Method and limits
 
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,292 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,218 chosen listings (44% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

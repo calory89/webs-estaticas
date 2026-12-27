@@ -1,6 +1,6 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 125 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 125 homes is €98,000 (€1,000 per m², from the 107 homes with a known size); the cheapest costs €12,000 and the most expensive €220,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 27 December 2026, RealHunt lists 137 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 137 homes is €111,111 (€1,136 per m², from the 119 homes with a known size); the cheapest costs €12,000 and the most expensive €250,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/italy · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 125 |
-| Median asking price | €98,000 |
-| Median price per m² | €1,000 (107 homes with a known size) |
-| Median size | 100 m² |
-| Cheapest and most expensive | €12,000 · €220,000 |
-| Median RealHunt score (70 to 98) | 82 |
+| Homes on RealHunt | 137 |
+| Median asking price | €111,111 |
+| Median price per m² | €1,136 (119 homes with a known size) |
+| Median size | 97 m² |
+| Cheapest and most expensive | €12,000 · €250,000 |
+| Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
 | Can foreigners buy? | Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify). |
 | Yearly property tax | IMU 0.4-1.06% on second homes (on cadastral value). |
@@ -43,7 +43,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/italy
 
-## The 125 homes, best score first
+## The 137 homes, best score first
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
@@ -84,14 +84,6 @@ https://realhunt.co/deal/DcoUnwBDDxF
 This detached house in San Venanzo is in good condition. It is arranged over two floors and has three bedrooms, two bathrooms, a spacious living room, a kitchenette and a study. It has a terrace, a balcony, a traditional fireplace, a detached garage, a small outbuilding and about 3,500 sqm of private land, partly woodland. The home has independent LPG heating, and Orvieto is 20 km away. Asking €85,000, about €512/m².
 
 https://realhunt.co/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k
-
-### Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany
-
-€105,000 · Piteglio, Tuscany · 260 m² · 6 bedrooms · RealHunt score 89 · added 2026-11-28
-
-This farmhouse is in good condition and offers a solid base for furnishing and using it to your own taste. It extends over three floors with six bedrooms, two bathrooms, a separate kitchen and a living area of 260 m2. Outdoor and extra features include a garden, a terrace, a fireplace, a cellar and about 3,500 sqm of adjoining land. The property sits a few kilometres from Garfagnana and Abetone, on the border with the province of Lucca. Asking €105,000, about €404/m².
-
-https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k
 
 ### Whitewashed house 25 minutes from the beach
 
@@ -149,14 +141,6 @@ https://realhunt.co/deal/Dc32k2tDKLf
 
 https://realhunt.co/deal/falconara-albanese-41000
 
-### Move-in ready 2-bedroom townhouse with balconies and cellar in Alanno, Abruzzo
-
-€59,000 · Alanno, Abruzzo · 110 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-28
-
-This move-in ready townhouse is in good condition and can be lived in immediately. It offers 110 square metres with two bedrooms, a study, one bathroom, a kitchen, a dining area, a living room and a second small kitchen. Both bedrooms have private balconies, and a separate entrance leads to a spacious cellar. The home has gas-fired central heating, is located in a central village position and is less than 30 minutes by car from the Adriatic beaches. Asking €59,000, about €536/m².
-
-https://realhunt.co/deal/it-alanno-ready-townhouse-balconies-cellar-village-59k
-
 ### Four-bedroom village house with a 570 m² garden in Castel di Ieri
 
 €70,000 · Castel di Ieri, L'Aquila · 193 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-18
@@ -172,14 +156,6 @@ https://realhunt.co/deal/it-castel-di-ieri-house-70k-ne83
 This detached house in Torrita di Siena offers 188 square metres of living space over two levels. The home has a spacious kitchen, a bright living room, three bedrooms and one bathroom. Outside there is a private garden of 1,500 square metres and a panoramic balcony with views of the countryside. The basement holds two large garages, a cellar, storage rooms and the heating system. It is a few steps from the historic centre, with local services close by. Asking €89,000, about €473/m².
 
 https://realhunt.co/deal/it-torrita-di-siena-detached-house-garden-views-89k
-
-### Renovated detached house with garden and solar panels in Carpignano Salentino, Apulia
-
-€150,000 · Carpignano Salentino, Apulia · 225 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-27
-
-Fully renovated detached house of about 225 m² with a completely renovated roof and latest-generation systems. It has a living room overlooking the garden, an eat-in kitchen, a year-round veranda and two modern bathrooms. Solar panels provide hot water, and a state-of-the-art heating and cooling system gives year-round comfort. The private plot of about 280 m² includes a garden and a garage/storage area, with indoor parking. The beaches of Salento are a few kilometers away. Asking €150,000, about €667/m².
-
-https://realhunt.co/deal/it-carpignano-salentino-renovated-house-solar-panels-garden-150k
 
 ### Modern 3-bedroom villa with panoramic terraces and garden in Civitaquana, Abruzzo
 
@@ -252,6 +228,14 @@ https://realhunt.co/deal/lake-como-plesio-89000
 A former barn turned into a home in the small hamlet of Viorno, about 2 km from Castellino Tanaro in the hills of Cuneo province. The advert lists the work done: new roof in 2010, all wiring renewed, plumbing replaced in 2015, modern double-glazed windows, new shutters, replastered walls and a new terrace in 2019. About 180 m2 with a dining room and open kitchen, TV room, two bedrooms and two bathrooms, plus a tavern with fireplace, two cellars and a garage. Wood stoves, no central heating. Described as in excellent condition and ready to move in, at roughly 640 euros per m2.
 
 https://realhunt.co/deal/it-piedmont-castellino-tanaro-renovated-hill-house-115k
+
+### Private Garden and Mountain Views at a Villa in San Ginesio
+
+€140,000 · San Ginesio, Macerata, Italy · 354 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This semi-detached villa has 354 m² of living space, four bedrooms and two bathrooms, and is described as being in good overall condition. It was built in the early 2000s and has a private garden of about 1,050 m², a covered porch, terrace, cellar and garage. The setting is in the Sibillini Mountains, near hiking routes and the Bolognola ski slopes; the Adriatic beaches are about an hour away. Asking €140,000 (about €395/m²).
+
+https://realhunt.co/deal/it-san-ginesio-villa-140k-2020
 
 ### Stone house with a swimming pool in a Tuscan village
 
@@ -365,14 +349,6 @@ Studio · 1 bathroom · 5 min to the beach · 1 hour 57 min to Palermo Airport.
 
 https://realhunt.co/deal/DcyzSIdjOz6
 
-### Three-bedroom seaside house with a paved courtyard in Torremezzo di Falconara, Calabria
-
-€85,000 · Torremezzo, Falconara Albanese, Calabria · 101 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-18
-
-A semi-detached house of 101 m² in Torremezzo, the seaside part of Falconara Albanese on the Tyrrhenian coast of Calabria. The advert gives its condition as excellent: four rooms on the ground floor with a separate fitted kitchen, three bedrooms and two bathrooms. Outside there is a covered veranda with room for a table and armchairs, a large paved courtyard with a garden corner, and a bedroom annex with a timber ceiling. The photos show it furnished and well kept, with tiled floors and wooden shutters. Asking €85,000, about €840/m². Energy class G.
-
-https://realhunt.co/deal/it-calabria-torremezzo-three-bed-courtyard-85k
-
 ### House free on three sides with a panoramic terrace and a 34 m² garage in medieval Rigomagno
 
 €100,000 · Rigomagno, Sinalunga, Siena · 161 m² · 2 bedrooms · RealHunt score 84 · added 2026-12-20
@@ -453,14 +429,6 @@ A large house in the mountain village of Secinaro, made by joining three small f
 
 https://realhunt.co/deal/it-abruzzo-secinaro-four-bed-guest-flat-95k
 
-### Renovated stone house with a fireplace in the Monte Amiata woods at Selva, Santa Fiora
-
-€99,000 · Selva, Santa Fiora (Tuscany) · 120 m² · 3 bedrooms · RealHunt score 83 · added 2026-11-21
-
-An old stone house with its own entrance in Selva, a small hamlet of Santa Fiora at about 750 m in the chestnut and beech woods of Monte Amiata in southern Tuscany. It has been fully redone, with a new hydro-pellet heating system, new bathrooms, new wiring and new windows. About 120 m² on three levels: a cellar and garage on the ground floor, then a large kitchen under timber beams, a living room with a fireplace, two double bedrooms and a bathroom, and a third attic bedroom with a small bathroom on top. A plot of about 1,000 m² close by can be used for parking and a garden.
-
-https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
-
 ### Renovated stone townhouse with a fireplace and valley views in the hill village of Sorana
 
 €109,000 · Sorana, Pescia, Pistoia · 150 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
@@ -468,6 +436,14 @@ https://realhunt.co/deal/it-santa-fiora-renovated-stone-house-monte-amiata-99k
 A renovated townhouse of about 150 m² with exposed stone walls in the historic centre of Sorana, a quiet hill village in the Svizzera Pesciatina a few kilometres from Pescia (Tuscany). Two floors above the street and two below: a porch, a living room with a fireplace, an eat-in kitchen with a second entrance, three bedrooms, two bathrooms, air conditioning, a terrace with views over the wooded valley and a cellar that works as a garage for a scooter. The house is a walk of about 250 to 300 m from the top car park of the village. Asking €109,000, about €727/m².
 
 https://realhunt.co/deal/it-sorana-townhouse-109k-kpag
+
+### Farmhouse with fenced garden, covered terrace and country views in Montaldo Scarampi
+
+€120,000 · Montaldo Scarampi, Asti, Italy · 160 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This farmhouse offers 160 m² over two floors, with three bedrooms, two bathrooms, a kitchen and a living room with a wood-burning fireplace. The advert describes it as well maintained and immediately ready to enjoy, with the roof redone about six years ago. It also has a fenced garden, covered terrace, cellar, garage and approximately 3,400 m² of grounds. Asking €120,000 (about €750/m²).
+
+https://realhunt.co/deal/it-montaldo-scarampi-farmhouse-120k-2054
 
 ### Historic 3-bedroom townhouse with fireplace and views in Lari, Tuscany
 
@@ -525,14 +501,6 @@ A stone house within the walls of the small medieval castle of Gaglietole, near 
 
 https://realhunt.co/deal/it-umbria-collazzone-castle-stone-house-125k
 
-### Renovated 1790 townhouse with garden and hill views in Ruota, near Lucca
-
-€130,000 · Ruota, Capannori, Tuscany · 95 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
-
-A detached stone townhouse from 1790 in the small hill village of Ruota, completely renovated in 2015, with views over the hills and the Compitese plain. About 95 m2 on three floors: open kitchen and living room with a big fireplace, then a double and a twin bedroom, a study corner and a shower room with skylight, and a cellar room with a rock wall that opens onto the enclosed private garden. No condominium fees, an owned parking space in front of the garden, and papers in order according to the advert. Lucca is 20 to 30 minutes away and Pisa airport about 45.
-
-https://realhunt.co/deal/it-tuscany-capannori-ruota-townhouse-garden-130k
-
 ### Renovated period flat with vaulted ceilings in central Acqui Terme, Piedmont
 
 €140,000 · Acqui Terme, Piedmont · 120 m² · 2 bedrooms · RealHunt score 82 · added 2026-11-20
@@ -549,6 +517,14 @@ A 127 m² terraced house free on three sides in the centre of Cutigliano, a few 
 
 https://realhunt.co/deal/it-tuscany-cutigliano-ski-house-159k
 
+### Restored stone home with Alpine views in Casola in Lunigiana
+
+€160,000 · Casola in Lunigiana, Massa and Carrara, Italy · 230 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This restored stone house dates to 1674 and has 230 m² arranged over three levels. It includes three bedrooms, two bathrooms, four cellars and a terrace, with panoramic views over the Apuan Alps; the car can be parked about 100 metres away. Asking €160,000 (about €696/m²).
+
+https://realhunt.co/deal/it-casola-in-lunigiana-house-160k-158462
+
 ### Renovated Lake Como flat with a lake-view balcony, 100 m from the shore
 
 €195,000 · Gravedona ed Uniti, Lake Como, Lombardy · 80 m² · 1 bedrooms · RealHunt score 82 · added 2026-10-30
@@ -556,6 +532,14 @@ https://realhunt.co/deal/it-tuscany-cutigliano-ski-house-159k
 An 80 m² top-floor flat in an old palazzo in Gravedona, 100 m from the Lake Como promenade. Fully renovated in 2022 (wiring, roof, boiler) and sold with made-to-measure furniture: open kitchen with island, living room with a balcony looking over the rooftops to the lake and the mountains, one large bedroom that sleeps up to 5, shower room. Asking €195,000, about €2,438/m².
 
 https://realhunt.co/deal/it-lake-como-gravedona-lake-view-195k
+
+### Large Garden, Fireplace and Garage at Villa del Monte in Smerillo
+
+€200,000 · Smerillo, Fermo, Italy · 393 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+Built in 1977, this three-storey villa has 393 m² of gross area, four bedrooms and two bathrooms. The layout includes two kitchens, a living room, a lounge with a fireplace and an attic described as habitable. A 1,750 m² garden surrounds the property, and the villa also has a terrace and a garage with a utility area. Asking €200,000 (about €509/m²).
+
+https://realhunt.co/deal/it-smerillo-villa-200k-2018
 
 ### Move-in-ready 3-bedroom apartment with garden and panoramic views in Cascio, Tuscany
 
@@ -589,14 +573,6 @@ Stone house for €45,000 in Tuscany, Italy 65 m² · 2 beds · 1 bath · cellar
 
 https://realhunt.co/deal/DclJGYkDf8l
 
-### Two-level town house with a fireplace and a balcony in the old centre of Alanno, Abruzzo
-
-€49,000 · Alanno, Pescara · 108 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-20
-
-A town house of about 108 m² on two levels in the historic centre of Alanno (Pescara, Abruzzo). A large living room with a fireplace, a kitchen with a balcony and a bathroom downstairs; two bedrooms and a second bathroom upstairs. It needs some renovation, including part of the roof, which is why it is cheap. Asking €49,000, about €454/m².
-
-https://realhunt.co/deal/it-alanno-house-49k-a7tw
-
 ### Rustic stone house with courtyard, balcony and several outbuildings
 
 €64,000 · Colfelice, Frosinone, Lazio, Italy · RealHunt score 81 · added 2026-09-23
@@ -621,13 +597,13 @@ A two-storey flat of 80 m² in the stone village of Parzanica, 750 metres up and
 
 https://realhunt.co/deal/it-lake-iseo-parzanica-beamed-duplex-100k
 
-### Renovated stone house with two independent apartments near beaches in Petacciato, Molise
+### Renovated trullo and villa with pool near Ostuni
 
-€119,000 · Petacciato, Molise · 100 m² · 2 bedrooms · RealHunt score 81 · added 2026-11-27
+€111,111 · Ostuni, Brindisi, Italy · 108 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
 
-Renovated traditional stone house with two independent apartments, each with its own private entrance. The first-floor apartment of 35 m2 is an open-plan space with exposed stone walls, a kitchenette, a sleeping area and a modern bathroom. The 70 m2 upper apartment has a fully equipped kitchen, a lounge, a bar area, a balcony, and a third-floor bedroom with en-suite bathroom. The property has electric heating and air conditioning, and the Blue Flag beaches of the Adriatic coast are 5 minutes away. Asking €119,000, about €1,190/m².
+The renovated property combines a trullo with a separate villa, together offering three bedrooms and three bathrooms. It has a 40 m² pool, a porch, a maintained garden and around 7,000 m² of land with olive and fruit trees. Asking €111,111 (about €1,029/m²).
 
-https://realhunt.co/deal/it-petacciato-renovated-stone-house-independent-apartments-119k
+https://realhunt.co/deal/it-ostuni-villa-111k-819206
 
 ### Red-brick terraced house of 157 m² with three bedrooms in Acquaviva, Montepulciano
 
@@ -652,6 +628,14 @@ https://realhunt.co/deal/it-citta-di-castello-country-house-enclosed-garden-130k
 Completely renovated tower house of 120 m2 over four levels in the historic centre of Sinalunga. The ground floor has an entrance hall, living room, reading corner and small kitchen, while the first floor adds a kitchen, a large living room and a bathroom. The second floor has two double bedrooms, one with a walk-in closet and a bathroom, and the attic is used as a study. The home has panoramic views and is near the Ciro Pinsuti Theater. Asking €140,000, about €1,167/m².
 
 https://realhunt.co/deal/it-sinalunga-renovated-tower-house-panoramic-view-140k
+
+### Villa with private garden and communal pool by the Sibillini in Montefortino
+
+€140,000 · Montefortino, Marche, Italy · 160 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 160 m² villa has six rooms and two bedrooms, and is set in a holiday village with a communal swimming pool. It has a private garden and a countryside setting among the hills of Marche, at the foot of the Sibillini Mountains; Amandola is a few kilometres away and the Adriatic coast is about 70 km away. Asking €140,000 (about €875/m²).
+
+https://realhunt.co/deal/it-montefortino-villa-140k-2013
 
 ### Bright three-floor house with terraces facing Lake Omodeo in Soddì, Sardinia
 
@@ -684,6 +668,14 @@ https://realhunt.co/deal/it-umbria-citta-della-pieve-orchard-160k
 A recently renovated single-storey country house on the hills around Arpino, within walking distance of the historic town. The photos show new bathrooms, white walls, wood floors and a large covered porch with a beamed wooden roof looking over olive trees and mountains. It has a fireplace, a pellet stove, air conditioning, new double glazing and metal shutters, plus a cellar. The garden around the house is fenced and gated, and the plot of about 11,751 m2 is planted with olives. About 147 m2 for 180,000 euros, under 1,250 euros per m2.
 
 https://realhunt.co/deal/it-lazio-arpino-renovated-country-house-olive-grove-180k
+
+### Panoramic Hill Views and Olive Grove Farmhouse in Sant'Angelo in Pontano
+
+€200,000 · Sant'Angelo in Pontano, Macerata, Italy · 300 m² · 5 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This detached country house has 300 m² of interior space, five bedrooms and two bathrooms across a main apartment and a separate lower-floor apartment. Its 7,310 m² plot includes olive and fruit trees, and the property also has an outbuilding and 54 m² of storage or garage space. The house has panoramic views of the surrounding hills and the Sibillini Mountains. Asking €200,000 (about €667/m²).
+
+https://realhunt.co/deal/it-sant-angelo-in-pontano-farmhouse-200k-2015
 
 ### Colorful one-bedroom apartment with attic and balcony
 
@@ -733,21 +725,13 @@ A stone townhouse of about 110 m² on three levels in the medieval centre of Mon
 
 https://realhunt.co/deal/it-montecatini-val-di-cecina-stone-townhouse-centre-100k
 
-### Renovated stone house with terrace in medieval Arcidosso, Monte Amiata
+### Restored stone home with views and terrace in Fivizzano
 
-€115,000 · Arcidosso, Grosseto, Tuscany · 100 m² · 2 bedrooms · RealHunt score 80 · added 2026-11-20
+€110,000 · Fivizzano, Massa and Carrara, Italy · 120 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
 
-A fully renovated house with its own front door in the medieval centre of Arcidosso, a lively hill town on the slopes of Monte Amiata in southern Tuscany. Inside are exposed stone walls, beamed ceilings and terracotta floors: a large living room with kitchen corner and fireplace, a study, a bathroom and a usable terrace on the lower level, then a double bedroom, a small second bedroom and a second bathroom above. Heating runs on mains gas, and it is sold furnished and ready to live in. About 100 m2 for 115,000 euros.
+This restored stone house offers 120 m² of accommodation, with three bedrooms and one bathroom. The first floor has an entrance loggia, kitchen, living room and terrace, while a cellar is on the ground floor. It has central heating, a pellet-burning stove and a new insulated roof, and is 1.5 km from a medieval town with amenities. Asking €110,000 (about €917/m²).
 
-https://realhunt.co/deal/it-tuscany-arcidosso-stone-house-terrace-115k
-
-### Four-level town house ready to live in at Collesano, in the Madonie hills near Cefalù
-
-€115,000 · Collesano, Sicily · 200 m² · 4 bedrooms · RealHunt score 80 · added 2026-11-18
-
-A terraced house on four levels in the centre of Collesano, a town inside the Madonie Park near Cefalù. The advert describes it as bright, in excellent condition and ready to live in at once. Two big storerooms with two toilets on the ground floor, two large rooms and a bathroom on the first, a bedroom, a master bedroom and a bathroom on the second, and on top a kitchen and living room under timber ceilings with a balcony facing the mountains. The agent gives about 220 m² in the text and 200 m² in the details. Asking €115,000, under €600/m².
-
-https://realhunt.co/deal/it-sicily-collesano-madonie-four-bed-house-115k
+https://realhunt.co/deal/it-fivizzano-house-110k-158406
 
 ### Renovated one-bedroom country house on 4,000 m² of land near Francavilla Fontana, Puglia
 
@@ -773,13 +757,21 @@ Built in 2000 and in good condition, this end-of-terrace villa offers about 154 
 
 https://realhunt.co/deal/it-montefollonico-end-terrace-villa-garden-views-178k
 
-### 2-bedroom rustic cottage with garden and private pool in Coreglia Antelminelli, Lucca
+### Three-bedroom home with private garden in central Invorio
 
-€100,000 · Coreglia Antelminelli, Lucca · 77 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-10
+€219,000 · Invorio, Novara, Italy · 210 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
 
-This 77 m² rustic cottage has 4 rooms and 2 bedrooms. It has a well-maintained, level garden, a private swimming pool and a plot of approximately 600 m². The property is ready to move into and has previously been rented to holidaymakers. The nearest village, with a grocery shop, pharmacy and other amenities, is a few minutes away by car. Asking €100,000, about €1,299/m².
+This two-level home has three bedrooms, a bathroom with a bathtub and a separate service bathroom. It is described as being in good condition and has a private garden. Asking €219,000 (about €1,043/m²).
 
-https://realhunt.co/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-100k
+https://realhunt.co/deal/it-invorio-house-219k-872757
+
+### Two-Apartment House with Valley Views near Bagnone
+
+€250,000 · Bagnone, Massa and Carrara, Italy · 220 m² · 5 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 220 m² detached house is divided into two apartments, with five bedrooms, two bathrooms and a fireplace. The property includes a garden, terrace, balcony, cellar and garage, and is about 3 km from a medieval village with amenities. Asking €250,000 (about €1,136/m²).
+
+https://realhunt.co/deal/it-bagnone-house-250k-158373
 
 ### 1-bedroom restored trullo house with courtyard in Ostuni, Brindisi
 
@@ -788,6 +780,14 @@ https://realhunt.co/deal/it-coreglia-antelminelli-rustic-cottage-private-pool-10
 This furnished trullo has a large living room, kitchen, a double-bed alcove and a smaller alcove with a sofa bed. It has one bathroom with a shower and a pellet stove for use in winter. The property includes a courtyard and about 5,000 m² of land. Asking €110,000, about €1,375/m².
 
 https://realhunt.co/deal/it-ostuni-restored-trullo-courtyard-house-110k
+
+### Restored stone house with valley views and garden
+
+€115,000 · Fivizzano, Massa and Carrara, Italy · 90 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This restored stone house has two double bedrooms, a living room with an open-plan kitchen and a fireplace. Its 100 m² courtyard-garden includes a jacuzzi, and the house overlooks the surrounding valleys from 730 metres above sea level. Asking €115,000 (about €1,278/m²).
+
+https://realhunt.co/deal/it-fivizzano-house-115k-158376
 
 ### Detached town house with three en-suite bedrooms in old Iglesias, Sardinia
 
@@ -821,13 +821,13 @@ This stone farmhouse has a 117 sqm living floor with two bedrooms, one bathroom,
 
 https://realhunt.co/deal/it-montegabbione-stone-farmhouse-olive-grove-hills-220k
 
-### Ground-floor flat with a 225 m2 south-facing garden in Savignone, Liguria
+### Garden, veranda and fireplace in Grondona countryside home
 
-€104,000 · Savignone, Genoa, Liguria · 75 m² · 2 bedrooms · RealHunt score 78 · added 2026-11-20
+€85,000 · Grondona, Piedmont, Italy · 60 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
 
-A private sale of a 75 m2 flat with its own entrance in a nine-unit building in Savignone, a green village in the hills behind Genoa, 600 m from the main square. The best part is a south-facing garden of 225 m2 with a vine pergola and mountain views, plus a covered 14 m2 veranda. Inside are a large living room, a kitchenette, a double bedroom, a bathroom and a second room for a bedroom or study. Described as in excellent condition, with its own heating, and mostly furnished. The seller says management fees are low but gives no figure.
+This independent 60 m² home in Località Sasso is described as being in good condition and ready to live in. The advert lists two bedrooms and one bathroom, along with a veranda with fireplace, dining room and kitchenette. A garden surrounds the house, and a portico and outdoor dining area provide additional spaces outside. Asking €85,000 (about €1,417/m²).
 
-https://realhunt.co/deal/it-liguria-savignone-garden-flat-mountain-views-104k
+https://realhunt.co/deal/it-grondona-farmhouse-85k-2078
 
 ### Restored brick house with courtyard in the old centre of Amandola, Le Marche
 
@@ -861,14 +861,6 @@ Built in 1940 and completely renovated, this two-level independent house has two
 
 https://realhunt.co/deal/it-ostuni-renovated-terrace-views-house-170k
 
-### 2-bedroom villa with garden in Avetrana, Taranto
-
-€175,000 · Avetrana, Taranto · 100 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-10
-
-This 100 m² villa has two bedrooms, two bathrooms, a living room with a fireplace and an open kitchen. A 300 m² garden with ornamental plants and fruit trees surrounds the home on three sides. Built in 2006, it is in good condition and is 5 km from the beaches of Salento. Asking €175,000, about €1,750/m².
-
-https://realhunt.co/deal/it-avetrana-villa-garden-salento-175k
-
 ### Furnished 2-bedroom townhouse with garden and pool in Trinità d'Agultu e Vignola, Sardinia
 
 €199,000 · Trinità d'Agultu e Vignola, Sardinia · 85 m² · 2 bedrooms · RealHunt score 78 · added 2026-11-27
@@ -876,6 +868,14 @@ https://realhunt.co/deal/it-avetrana-villa-garden-salento-175k
 This fully furnished end-terraced house has two bedrooms, one with an en-suite bathroom, and two bathrooms in total. The living room includes a kitchenette and opens onto a veranda overlooking the garden and the granite rocks of Gallura. Both bedrooms have direct access to the backyard courtyard. The property includes a private parking space and use of a communal swimming pool. It is located in Costa Paradiso on the north coast of Gallura. Asking €199,000, about €2,341/m².
 
 https://realhunt.co/deal/it-trinita-d-agultu-e-vignola-furnished-terraced-garden-pool-199k
+
+### Five-bedroom house with garden, garage and attic
+
+€250,000 · Massanzago, Padua, Italy · 208 m² · 5 bedrooms · RealHunt score 78 · added 2026-12-27
+
+The house has five bedrooms, four bathrooms and an attic, with a large eat-in kitchen and a separate dining room. It also includes a garden, garage, courtyard and wine cellar. Asking €250,000 (about €1,202/m²).
+
+https://realhunt.co/deal/it-massanzago-house-250k-754000
 
 ### House in Ventimiglia di Sicilia, Palermo
 
@@ -909,6 +909,14 @@ A recently renovated home of 58 m² in the medieval centre of Rosignano Marittim
 
 https://realhunt.co/deal/it-rosignano-marittimo-sea-view-village-flat-125k
 
+### Renovated rustic house with two hectares near Coreglia
+
+€155,000 · Coreglia Antelminelli, Lucca, Italy · 85 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+The recently renovated house has two bedrooms, a stone fireplace and a panoramic terrace. The property includes two cellars and approximately two hectares of land with olive trees. Asking €155,000 (about €1,824/m²).
+
+https://realhunt.co/deal/it-coreglia-antelminelli-farmhouse-155k-717383
+
 ### Sea-view flat with two balconies near the Aregai marina in Cipressa, Liguria
 
 €170,000 · Cipressa, Imperia, Liguria · 73 m² · 1 bedrooms · RealHunt score 77 · added 2026-11-18
@@ -925,6 +933,14 @@ A top-floor flat of about 80 m² in a period building in Pairola, a quiet olive-
 
 https://realhunt.co/deal/it-pairola-renovated-flat-sea-view-terrace-175k
 
+### House with Three Bathrooms and Garden in Narni
+
+€175,000 · Narni, Umbria, Italy · 127 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This semi-detached home has 127 m², six rooms, three bedrooms and three bathrooms, with a kitchenette and individual heating. The listed features include a garden, fireplace, cellar and single garage. The advert describes the property as being in good condition and locates it in the Ponte San Lorenzo neighbourhood of Narni. Asking €175,000 (about €1,378/m²).
+
+https://realhunt.co/deal/it-narni-house-175k-2038
+
 ### Newly renovated two-bed flat with sea-view terrace in Castellaro, Liguria
 
 €197,000 · Castellaro, Imperia, Liguria · 76 m² · 2 bedrooms · RealHunt score 77 · added 2026-11-20
@@ -940,6 +956,14 @@ https://realhunt.co/deal/it-liguria-castellaro-renovated-sea-view-flat-no-fees-1
 This country house has two bright bedrooms and a spacious eat-in kitchen with a traditional putagè. The home has gas-fired central heating. Outside there is a pergola, a veranda with a pizza oven, and a storage room beside it. The grounds include approximately 7,000 sqm of adjacent land, of which 5,000 sqm are Moscato vineyards and the rest is garden and fruit orchard. Canelli's centre is only minutes away. Asking €140,000, about €1,687/m².
 
 https://realhunt.co/deal/it-canelli-vineyard-country-home-pergola-140k
+
+### Renovated townhouse with valley views in Coreglia Antelminelli
+
+€145,000 · Coreglia Antelminelli, Lucca, Italy · 100 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This renovated 100 m² townhouse has two bedrooms and two private bathrooms over three levels. The bright living room has a fireplace, and the kitchen is newly fitted; the advert also describes a walk-in wardrobe, insulated roof and wood-fuelled central heating. Windows from the living room and a bedroom look across the valley. Asking €145,000 (about €1,450/m²).
+
+https://realhunt.co/deal/it-coreglia-antelminelli-townhouse-145k-199062
 
 ### Renovated townhouse with fireplace and valley views in Raggiolo, Tuscany
 
@@ -981,6 +1005,14 @@ This townhouse over four floors offers 110 m2 of living space, with three bedroo
 
 https://realhunt.co/deal/it-gavorrano-renovated-townhouse-fireplace-terrace-215k
 
+### Trulli and Stone Home with Pool and Valley Views
+
+€250,000 · Ostuni, Brindisi, Italy · 130 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This country property combines three trulli cones with a stone extension, offering two bedrooms, two bathrooms and a living room with fireplace. The 10,000 m² plot includes a pool and a multi-level covered patio overlooking the valley; solar panels and LPG or pellet heating are also mentioned. Asking €250,000 (about €1,923/m²).
+
+https://realhunt.co/deal/it-ostuni-farmhouse-250k-211980
+
 ### Vaulted stone home with terrace in Cisternino's old town
 
 €65,000 · Cisternino, Apulia · 45 m² · 1 bedrooms · RealHunt score 75 · added 2026-10-05
@@ -1013,6 +1045,14 @@ A recently renovated house on three levels with its own entrance, in a small med
 
 https://realhunt.co/deal/it-umbria-spoleto-la-torretta-restored-hamlet-house-155k
 
+### Sunny hillside home with two bathrooms and garden in Carrara
+
+€165,000 · Carrara, Massa, Italy · 130 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 130 m² home has four rooms, two bedrooms and two bathrooms, and is located on the hillside above Carrara, about five minutes from the city centre. Its living area includes an eat-in kitchen and a living room with a wood-burning stove. Outside, there is private usable space and a small vegetable garden; the upper floor also has separate access. Asking €165,000 (about €1,269/m²).
+
+https://realhunt.co/deal/it-carrara-house-165k-2056
+
 ### House with garden in Borgorose, Rieti
 
 €49,000 · Borgorose, Rieti, Italy · 71 m² · RealHunt score 74 · added 2026-09-22
@@ -1021,6 +1061,22 @@ https://realhunt.co/deal/it-umbria-spoleto-la-torretta-restored-hamlet-house-155
 
 https://realhunt.co/deal/borgorose-49000
 
+### Two-bedroom village house with valley views in Barga
+
+€130,000 · Barga, Lucca, Italy · 55 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This two-level home has a fitted kitchen, two bedrooms and a paved patio. Its outdoor spaces include a panoramic terrace, balcony and adjacent land. Asking €130,000 (about €2,364/m²).
+
+https://realhunt.co/deal/it-barga-house-130k-529485
+
+### Renovated hillside home with olive grove in Casaprota
+
+€159,000 · Casaprota, Lazio, Italy · 85 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This renovated country house has 85 m² over two levels, with two double bedrooms, a bathroom and a living area with a fitted kitchen and ducted fireplace. The estate covers approximately 48,000 m² and includes 600 productive olive trees and a field of 1,300 lavender plants. It occupies a private hilltop position, 2 km from the Via Salaria junction. Asking €159,000 (about €1,871/m²).
+
+https://realhunt.co/deal/it-casaprota-farmhouse-159k-2069
+
 ### Townhouse with private garden and communal pool in Sassetta, Tuscany
 
 €179,000 · Sassetta, Tuscany · 60 m² · 2 bedrooms · RealHunt score 74 · added 2026-11-27
@@ -1028,6 +1084,14 @@ https://realhunt.co/deal/borgorose-49000
 End-of-terrace house of 60 m2 with two bedrooms and one bathroom in a secluded residential village. The living area has an open kitchen, and the loft on the upper floor overlooking the living room holds a second bedroom. Each ground floor room opens onto a large private garden. Residents can use a communal pool, and the property includes a private parking space. The Terme di Sassetta are nearby, reached on foot through woods and vineyards. Asking €179,000, about €2,983/m².
 
 https://realhunt.co/deal/it-sassetta-end-terrace-garden-communal-pool-179k
+
+### Two-bedroom terraced home near Sardinian beaches in San Teodoro
+
+€220,000 · San Teodoro, Sardinia, Italy · 77 m² · 2 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This 77 m² terraced house has two bedrooms and is arranged over two levels in Straulas, a residential area of San Teodoro. Shops, bars, restaurants and other daily services are accessible nearby, while the centre of San Teodoro is a short drive away. Several beaches, including La Cinta and Cala Brandinchi, are also reachable within minutes. Asking €220,000 (about €2,857/m²).
+
+https://realhunt.co/deal/it-san-teodoro-townhouse-220k-08471
 
 ### Little stone farmhouse with terrace in an Umbrian village
 
@@ -1044,3 +1108,35 @@ https://realhunt.co/deal/DcndWlcGwtG
 Stone village house in a small quiet hamlet This charming 3-bedroom village house sits in a quiet little hamlet surrounded by idyllic countryside, with warm country character that feels perfectly at home in the setting.
 
 https://realhunt.co/deal/DcLIqCsHD3H
+
+### Panoramic cathedral terrace apartment in Noto
+
+€180,000 · Noto, Sicily, Italy · 88 m² · 2 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This 88 m² first-floor apartment is in Noto’s historic centre and is described as being in excellent condition and ready to live in. It has a living room with kitchen, two bedrooms and two bathrooms, including an en-suite bathroom. An internal staircase leads to a panoramic terrace with views of Noto Cathedral. Asking €180,000 (about €2,045/m²).
+
+https://realhunt.co/deal/it-noto-flat-180k-2070
+
+### Townhouse with Private Fenced Outdoor Space near Beaches in San Teodoro
+
+€199,000 · San Teodoro, Sardinia, Italy · 67 m² · 2 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This 67 m² first-floor townhouse has four rooms and two bedrooms, with a private entrance and a fenced outdoor area on the ground floor. It is in Lu Fraili, a few minutes from San Teodoro by car, and the beaches of Lu Impostu, Cala Brandinchi and La Cinta are a short drive away. Asking €199,000 (about €2,970/m²).
+
+https://realhunt.co/deal/it-san-teodoro-townhouse-199k-2004
+
+### Restored Stone House with Garden and Apuan Alps Views
+
+€215,000 · Fivizzano, Massa and Carrara, Italy · 90 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This restored detached stone house has three bedrooms, two bathrooms and a courtyard with a garden. It offers panoramic views of the Apuan Alps and is about 4 km from a medieval town with amenities. Asking €215,000 (about €2,389/m²).
+
+https://realhunt.co/deal/it-fivizzano-house-215k-639539
+
+### Renovated trulli house with two bedrooms and 7,500 m² of land in Martina Franca
+
+€195,000 · Martina Franca, Taranto, Italy · 70 m² · 2 bedrooms · RealHunt score 72 · added 2026-12-27
+
+These recently renovated trulli and lamie are described as move-in ready, with two bedrooms, two full bathrooms and a living area with kitchenette. The enclosed property includes about 7,500 m² of land and a paved courtyard with a shaded area. Asking €195,000 (about €2,786/m²).
+
+https://realhunt.co/deal/it-martina-franca-house-195k-719348

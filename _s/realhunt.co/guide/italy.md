@@ -33,9 +33,9 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [€29,000 · Holiday flat with a big sea-view terrace and garden in Calabria](https://realhunt.co/deal/it-falconara-torremezzo-sea-terrace-29k-942544) · Torremezzo, Falconara Albanese, Calabria · score 91 · 55 m² · 1 bed
 - [€12,000 · Stone house in a hill town 55 min from Rome](https://realhunt.co/deal/DcoUnwBDDxF) · Lazio, Italy · score 89 · 1 bed
 - [€85,000 · In good condition 3-bedroom house with terrace and land in San Venanzo, Umbria](https://realhunt.co/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbria · score 89 · 166 m² · 3 bed
-- [€105,000 · Good condition 6-bedroom farmhouse with garden, terrace and fireplace in Piteglio, Tuscany](https://realhunt.co/deal/it-piteglio-farmhouse-garden-terrace-fireplace-105k) · Piteglio, Tuscany · score 89 · 260 m² · 6 bed
+- [€30,000 · Furnished seaside flat a few steps from the beach at Acqualadrone, Messina](https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356) · Acqualadrone, Messina, Sicily · score 88 · 40 m² · 1 bed
 
-[All 125 homes in Italy](https://realhunt.co/homes/italy)
+[All 137 homes in Italy](https://realhunt.co/homes/italy)
 
 [Costs, taxes and sources for Italy](https://realhunt.co/costs/italy) · [Buying-cost calculator for Italy](https://realhunt.co/buying-costs/italy) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -47,8 +47,8 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [Italy vs Sweden](https://realhunt.co/countries/italy-vs-sweden)
 - [Italy vs Spain](https://realhunt.co/countries/italy-vs-spain)
 - [Italy vs Greece](https://realhunt.co/countries/greece-vs-italy)
+- [Italy vs Norway](https://realhunt.co/countries/italy-vs-norway)
 - [Italy vs Canada](https://realhunt.co/countries/canada-vs-italy)
-- [Italy vs Poland](https://realhunt.co/countries/italy-vs-poland)
 
 ### Sources
 

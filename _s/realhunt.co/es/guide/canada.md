@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: A los no residentes se les retiene el 
 - [76.721 € · Casa de 3 dormitorios con garaje adosado cerca del lago Schryer, Montpellier](https://realhunt.co/es/deal/ca-montpellier-house-77k-e76s) · Montpellier, Quebec · nota 91 · 214 m² · 3 dorm.
 - [185.115 € · Casa de ladrillo de 4 dormitorios con jardín y vistas al lago en Chambord, Saguenay–Lac-Saint-Jean](https://realhunt.co/es/deal/ca-chambord-brick-house-lake-views-185k) · Chambord, Saguenay–Lac-Saint-Jean · nota 91 · 1258 m² · 4 dorm.
 
-[Las 86 casas en Canadá](https://realhunt.co/es/homes/canada)
+[Las 75 casas en Canadá](https://realhunt.co/es/homes/canada)
 
 [Gastos, impuestos y fuentes de Canadá](https://realhunt.co/es/costs/canada) · [Calculadora de gastos de compra para Canadá](https://realhunt.co/es/buying-costs/canada) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -47,9 +47,9 @@ Impuesto sobre los ingresos por alquiler: A los no residentes se les retiene el 
 - [Canadá vs Francia](https://realhunt.co/es/countries/canada-vs-france)
 - [Canadá vs Suecia](https://realhunt.co/es/countries/canada-vs-sweden)
 - [Canadá vs España](https://realhunt.co/es/countries/canada-vs-spain)
-- [Canadá vs Grecia](https://realhunt.co/es/countries/canada-vs-greece)
 - [Canadá vs Italia](https://realhunt.co/es/countries/canada-vs-italy)
-- [Canadá vs Polonia](https://realhunt.co/es/countries/canada-vs-poland)
+- [Canadá vs Grecia](https://realhunt.co/es/countries/canada-vs-greece)
+- [Canadá vs Noruega](https://realhunt.co/es/countries/canada-vs-norway)
 
 ### Fuentes
 

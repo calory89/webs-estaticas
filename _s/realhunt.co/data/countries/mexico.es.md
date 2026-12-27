@@ -1,6 +1,6 @@
 # Casas baratas en México: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 12 casas en venta en México, revisadas una a una por una persona. En México, el precio de salida mediano de esas 12 casas es de 98.621 € (1.354 € por m², calculado con las 12 casas de superficie conocida); la más barata cuesta 50.575 € y la más cara, 216.600 €. Los impuestos y gastos de compra suman alrededor del 3,5–8% del precio de una casa en México (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 9 casas en venta en México, revisadas una a una por una persona. En México, el precio de salida mediano de esas 9 casas es de 143.000 € (1.388 € por m², calculado con las 9 casas de superficie conocida); la más barata cuesta 50.575 € y la más cara, 216.600 €. Los impuestos y gastos de compra suman alrededor del 3,5–8% del precio de una casa en México (cifras de 2026). Con 9 casas la muestra es pequeña, así que la mediana de México es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/mexico · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/mexico.json · PDF: https://realhunt.co/data/countries/mexico.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/mexico.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 12 |
-| Precio de salida mediano | 98.621 € |
-| Precio mediano por m² | 1.354 € (12 casas de superficie conocida) |
-| Superficie mediana | 78 m² |
+| Casas en RealHunt | 9 (muestra pequeña) |
+| Precio de salida mediano | 143.000 € |
+| Precio mediano por m² | 1.388 € (9 casas de superficie conocida) |
+| Superficie mediana | 75 m² |
 | La más barata y la más cara | 50.575 € · 216.600 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| Nota RealHunt mediana (de 70 a 98) | 85 |
 | Impuestos y gastos de compra | 3,5–8% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, pero en la Zona Restringida (dentro de 50 km de la costa o 100 km de fronteras, que cubre Tulum y Playa del Carmen) solo mediante un fideicomiso bancario o una empresa mexicana; propiedad directa en otros lugares. |
 | Impuesto anual sobre la vivienda | Predial municipal, fijado localmente sobre el valor catastral; suele ser bajo, a menudo menos que las cuotas de comunidad (HOA). |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/mexico
 
-## Las 12 casas, de mejor a peor nota
+## Las 9 casas, de mejor a peor nota
 
 ### Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco
 
@@ -58,14 +58,6 @@ Guía completa: https://realhunt.co/es/guide/mexico
 
 https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575
 
-### Casa de 2 dormitorios en Tonalá, Jalisco
-
-70.805 € · Tonalá, Jalisco · 65 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-09-23
-
-65 m², 2 dormitorios. Precio: 1.400.000 MXN. El anuncio menciona: jardín, aparcamiento.
-
-https://realhunt.co/es/deal/tonala-70805
-
 ### Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago Chapala en El Tepehuaje
 
 195.300 € · El Tepehuaje, Tuxcueca, Jalisco · 245 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-11-20
@@ -74,14 +66,6 @@ Se pide MX$4.080.000 (aproximadamente €195.300). Una casa de 8 años de antig�
 
 https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m
 
-### Piso de 3 dormitorios en Cuautlancingo, Puebla
-
-68.984 € · Cuautlancingo, Puebla · 78 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-09-23
-
-78 m², 3 dormitorios, 2 baños. Precio: 1.364.000 MXN. El anuncio menciona: piscina, urbanización cerrada, con seguridad, aparcamiento.
-
-https://realhunt.co/es/deal/cuautlancingo-68984
-
 ### Piso de 2 dormitorios en Mazatlán, Sinaloa
 
 83.298 € · Mazatlán, Sinaloa · 60 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-09-23
@@ -89,14 +73,6 @@ https://realhunt.co/es/deal/cuautlancingo-68984
 60 m², 2 dormitorios. Precio: 1.647.032 MXN. El anuncio menciona: piscina, urbanización cerrada, con seguridad, aparcamiento, obra nueva.
 
 https://realhunt.co/es/deal/mazatlan-83298
-
-### Piso de 2 dormitorios en Mazatlán, Sinaloa
-
-98.621 € · Mazatlán, Sinaloa · 89 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-09-23
-
-Apartamento de 89 m² con dos dormitorios y dos baños en Mazatlán, Sinaloa. Precio: 1.950.000 MXN, unos 98.600 € (aproximadamente 1.110 €/m²).
-
-https://realhunt.co/es/deal/mazatlan-98621
 
 ### Casa colonial con piscina y jardín en Barrio de Santiago, centro de Mérida
 

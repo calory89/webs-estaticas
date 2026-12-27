@@ -176,10 +176,10 @@ This two-level log summer house has three bedrooms and can be used year-round. T
 
 https://realhunt.co/deal/ee-pihlaspea-log-cottage-near-beach-229k
 
-### 2-bedroom renovated log house with enclosed yard in Rakvere, Lääne-Viru County
+### Remodeled home on a generous plot in Tallinn
 
-€179,000 · Rakvere, Lääne-Viru County · 91 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-10
+€220,000 · Tallinn, Harjumaa, Estonia · 118 m² · RealHunt score 75 · added 2026-12-27
 
-This renovated log house has an open-plan kitchen and living room, two separate bedrooms, and a walk-in wardrobe with a utility area. The enclosed yard covers 717 m², and a 70.7 m² log outbuilding provides storage space. Heating is provided by an air-to-water heat pump, with a stove and wood-burning cooker for support. The town centre, schools, kindergartens, hospital, parks, and sports facilities are within walking distance. Asking €179,000, about €1,967/m².
+This 1947 two-storey semi-detached home has 118 m² of living area and four rooms on a 1,924 m² plot in the Nõmme district. The advert describes the home as remodeled and notes a balcony, while listing an air-source heat pump for heating. Asking €220,000 (about €1,864/m²).
 
-https://realhunt.co/deal/ee-rakvere-renovated-log-house-yard-179k
+https://realhunt.co/deal/ee-tallinn-townhouse-220k-893

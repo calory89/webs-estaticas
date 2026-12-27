@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado en el extranjero a 
 - [223.600 € · Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al Caribe](https://realhunt.co/es/deal/dr-juan-dolio-224k-441923) · Juan Dolio, San Pedro de Macorís · nota 90 · 98 m² · 3 dorm.
 - [187.800 € · Piso amueblado en primera línea en Juan Dolio con balcón con vistas al mar](https://realhunt.co/es/deal/dr-juan-dolio-188k-425359) · Juan Dolio, San Pedro de Macorís · nota 89 · 82 m² · 2 dorm.
 - [223.600 € · Piso en primera línea de playa en Juan Dolio con piscina y jacuzzi](https://realhunt.co/es/deal/dr-juan-dolio-224k-447078) · Juan Dolio, San Pedro de Macorís · nota 88 · 105 m² · 2 dorm.
+- [214.917 € · Piscina privada en villa de dos plantas en Punta Cana](https://realhunt.co/es/deal/do-punta-cana-villa-215k-2730) · Punta Cana, La Altagracia, República Dominicana · nota 88 · 1507 m² · 3 dorm.
 - [201.200 € · Piso amueblado frente al mar en Playa Las Ballenas, Las Terrenas](https://realhunt.co/es/deal/dr-las-terrenas-201k-439030) · Las Terrenas, Samaná · nota 87 · 2 dorm.
 - [150.000 € · Piso de dos dormitorios con balcón y piscina compartida cerca de Playa Dorada, Puerto Plata](https://realhunt.co/es/deal/do-puerto-plata-two-bed-flat-pool-near-playa-dorada-165k) · Puerto Plata, Puerto Plata · nota 84 · 103 m² · 2 dorm.
-- [470.400 € · Casa colonial de cinco dormitorios con jardines cuidados en Casilda, Santiago](https://realhunt.co/es/deal/live-supercasas-um525l) · Casilda, Santiago · nota 81 · 507 m² · 5 dorm.
 
-[Las 6 casas en la República Dominicana](https://realhunt.co/es/homes/dominican-republic)
+[Las 7 casas en la República Dominicana](https://realhunt.co/es/homes/dominican-republic)
 
 [Gastos, impuestos y fuentes de República Dominicana](https://realhunt.co/es/costs/dominican-republic) · [Calculadora de gastos de compra para República Dominicana](https://realhunt.co/es/buying-costs/dominican-republic) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -47,9 +47,9 @@ Impuesto sobre los ingresos por alquiler: El alquiler pagado en el extranjero a 
 - [República Dominicana vs Francia](https://realhunt.co/es/countries/dominican-republic-vs-france)
 - [República Dominicana vs Suecia](https://realhunt.co/es/countries/dominican-republic-vs-sweden)
 - [República Dominicana vs España](https://realhunt.co/es/countries/dominican-republic-vs-spain)
-- [República Dominicana vs Grecia](https://realhunt.co/es/countries/dominican-republic-vs-greece)
 - [República Dominicana vs Italia](https://realhunt.co/es/countries/dominican-republic-vs-italy)
-- [República Dominicana vs Canadá](https://realhunt.co/es/countries/canada-vs-dominican-republic)
+- [República Dominicana vs Grecia](https://realhunt.co/es/countries/dominican-republic-vs-greece)
+- [República Dominicana vs Noruega](https://realhunt.co/es/countries/dominican-republic-vs-norway)
 
 ### Fuentes
 

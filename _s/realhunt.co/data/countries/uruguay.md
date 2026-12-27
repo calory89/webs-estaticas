@@ -1,6 +1,6 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 17 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 17 homes is €107,436 (€547 per m², from the 17 homes with a known size); the cheapest costs €23,489 and the most expensive €186,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 27 December 2026, RealHunt lists 12 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 12 homes is €107,436 (€547 per m², from the 12 homes with a known size); the cheapest costs €40,039 and the most expensive €180,300. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 17 |
+| Homes on RealHunt | 12 |
 | Median asking price | €107,436 |
-| Median price per m² | €547 (17 homes with a known size) |
-| Median size | 173 m² |
-| Cheapest and most expensive | €23,489 · €186,300 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median price per m² | €547 (12 homes with a known size) |
+| Median size | 183 m² |
+| Cheapest and most expensive | €40,039 · €180,300 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
 | Date of these figures | 27 December 2026 |
@@ -29,7 +29,7 @@ Sources:
 - https://www.gub.uy/direccion-general-impositiva/comunicacion/publicaciones/impuesto-trasmisiones-patrimoniales-itp
 - https://www.globalpropertyguide.com/Latin-America/Uruguay/Buying-Guide
 
-## The 17 homes, best score first
+## The 12 homes, best score first
 
 ### 2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones
 
@@ -39,14 +39,6 @@ This property is a cabin and studio on a 495 m² plot in Piedras de Afilar, Cane
 
 https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k
 
-### House two blocks from the bridge in Carmelo
-
-€23,489 · Carmelo, Colonia · 175 m² · 1 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A house built in 1990 on Avenida Democracia in the east of Carmelo, two blocks from the bridge and a few steps from Avenida Rodó, with 175 m² covered and 75 m² of open land. Photos show a colourful mural, a wood stove and a tiled patio. Asking US$25,370 (about €23,489), about €134/m².
-
-https://realhunt.co/deal/uy-carmelo-house-23k-0776
-
 ### 3-bedroom house with a wood stove on a 302 m² plot in Rivera
 
 €40,039 · Lagos del Norte, Rivera · 150 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
@@ -54,14 +46,6 @@ https://realhunt.co/deal/uy-carmelo-house-23k-0776
 A spacious 150 m² house on a 302 m² plot in Lagos del Norte, Rivera, with a large living room, a dining room with a wood-burning stove and integrated kitchen, 3 bedrooms, a bathroom, a storage room and a second bathroom. Photos show tiled floors, wooden ceilings and a brick fireplace. Asking €40,039, about €267/m².
 
 https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l
-
-### Three houses on one 1,050 m² plot in Pando
-
-€62,902 · Pando, Canelones · 196 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A single 1,050 m² plot in Pando with 196 m² built across three independent homes and an extra building to finish, in a quiet setting with open views of nature. Photos show a green lawn, colourful living rooms and a wood-beamed kitchen. Asking US$67,940 (about €62,902), about €321/m².
-
-https://realhunt.co/deal/uy-pando-house-63k-1623
 
 ### 5-bedroom house on 1,225 m², a block from the sea in Pajas Blancas
 
@@ -111,14 +95,6 @@ A well-maintained two-storey, cabin-style house of 150 m² on an 800 m² plot in
 
 https://realhunt.co/deal/uy-costa-azul-house-131k-ca150
 
-### Brick chalet with three bedrooms one block from the beach in La Aguada, La Paloma
-
-€150,300 · La Aguada, La Paloma, Rocha · 100 m² · 3 bedrooms · RealHunt score 85 · added 2026-11-20
-
-Asking US$165,000 (about €150,300). A solidly built single-storey chalet of exposed brick in La Aguada, next to La Paloma, one block from the beach, less than 100 m from the sea and with a sea view listed in the advert. 100 m² on a 450 m² corner plot facing two streets, with gardens front and back. A bright living and dining room with big windows is partly open to the kitchen, and a corridor leads to three bedrooms with built-in shelves and two refurbished shower rooms with glass screens. There is a garage, a tiled patio and a covered barbecue. Listed in good condition, built more than 30 years ago.
-
-https://realhunt.co/deal/uy-la-aguada-brick-chalet-one-block-from-beach-165k
-
 ### Timber-ceiling house with fireplace and barbecue under 100 m from the sea, Playa Grande
 
 €180,300 · Playa Grande, Piriápolis, Maldonado · 115 m² · 2 bedrooms · RealHunt score 85 · added 2026-11-20
@@ -134,22 +110,6 @@ https://realhunt.co/deal/uy-piriapolis-playa-grande-house-near-sea-198k
 A house with a separate flat at the back in the Rivera Chico neighbourhood of Rivera, the Uruguayan border city, at Monseñor Vera and Vitalina Modernell. The main house has a living and dining room, two bedrooms, a large kitchen, a bathroom and a big back yard with a barbecue; the flat has a living room with kitchen, a bedroom, a bathroom and side and rear patios. Bank financing is accepted. Asking US$115,000 (about €107,436), about €659/m².
 
 https://realhunt.co/deal/uy-rivera-house-107k-575o
-
-### Recently built three-bed house three blocks from the beach in La Paloma, Rocha
-
-€150,300 · La Paloma, Rocha · 90 m² · 3 bedrooms · RealHunt score 82 · added 2026-11-20
-
-Asking US$165,000 (about €150,300). A recently built single-storey house, 1 to 8 years old and listed in excellent condition, on a quiet street in the Playa Serena area of La Paloma, about 300 m from the beach. It has a bright open living, dining and kitchen space, three bedrooms (one en suite) and a second full bathroom. Outside there is a timber deck with a covered barbecue, a fully fenced 510 m² garden among pines and a parking space. Sold directly by the owner, and the photos show a clean, modern finish throughout.
-
-https://realhunt.co/deal/uy-la-paloma-new-house-three-blocks-from-beach-165k
-
-### Three-bedroom house with a barbecue patio near the rambla in Colonia del Sacramento
-
-€186,300 · Colonia del Sacramento, Colonia · 113 m² · 3 bedrooms · RealHunt score 82 · added 2026-11-18
-
-Asking US$205,000 (about €186,300) for a single-storey brick house of 113 m² on a 475 m² plot in Colonia del Sacramento, the old Portuguese riverside town facing Buenos Aires. The advert puts it 300 metres from the Rambla Costanera and a short distance from the old town. It has three bedrooms, two full bathrooms, a modern kitchen open to the living and dining room, air conditioning in the living room and main bedroom, a garage and a private patio with a built-in barbecue. The back garden is large and green. It is described as in excellent condition and ready to live in.
-
-https://realhunt.co/deal/uy-colonia-del-sacramento-three-bed-house-near-rambla-205k
 
 ### 3-bedroom house with garden and views of Villa Serrana in Lavalleja
 

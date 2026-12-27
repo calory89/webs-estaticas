@@ -1,6 +1,6 @@
 # Casas baratas en Panamá: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 34 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 34 casas es de 95.603 € (504 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 56.647 € y la más cara, 155.322 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 37 casas en venta en Panamá, revisadas una a una por una persona. En Panamá, el precio de salida mediano de esas 37 casas es de 111.196 € (528 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 56.647 € y la más cara, 214.917 €. Los impuestos y gastos de compra suman alrededor del 2–4% del precio de una casa en Panamá (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/panama · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/panama.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 34 |
-| Precio de salida mediano | 95.603 € |
-| Precio mediano por m² | 504 € (31 casas de superficie conocida) |
+| Casas en RealHunt | 37 |
+| Precio de salida mediano | 111.196 € |
+| Precio mediano por m² | 528 € (31 casas de superficie conocida) |
 | Superficie mediana | 210 m² |
-| La más barata y la más cara | 56.647 € · 155.322 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
+| La más barata y la más cara | 56.647 € · 214.917 € |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 2–4% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. La constitución de Panamá da a los extranjeros casi el mismo derecho a la propiedad que a los ciudadanos, y no hace falta residencia; hay límites en algunas zonas rurales e indígenas. |
 | Impuesto anual sobre la vivienda | Impuesto progresivo sobre el valor registrado. Una vivienda principal registrada no paga nada por los primeros 120.000 US$, un 0,5% desde ahí hasta 700.000 US$ y un 0,7% por encima; los demás inmuebles pagan tipos más altos, hasta un 1% aproximadamente. |
@@ -33,15 +33,7 @@ Fuentes:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## Las 34 casas, de mejor a peor nota
-
-### Casa de 3 dormitorios lista para entrar a vivir con terraza cubierta y jardín en David, Chiriquí
-
-90.139 € · David, Chiriquí · 179 m² · 3 dormitorios · nota RealHunt 95 · añadida el 2026-11-28
-
-Esta casa lista para entrar a vivir tiene tres dormitorios, dos baños y cuartos de servicio. La terraza cubierta recorre la parte trasera de la vivienda y da a un jardín ajardinado con césped. La parcela tiene 450 metros cuadrados, unos 0,11 acres, y está totalmente vallada. Un carport doble, aire acondicionado y ventiladores de techo completan la casa, que se encuentra en una calle residencial tranquila de David. Precio 90.139 €, unos 504 €/m².
-
-https://realhunt.co/es/deal/pa-david-ready-house-covered-terrace-carport-90k
+## Las 37 casas, de mejor a peor nota
 
 ### Casa de 2 dormitorios con patio grande en una comunidad tranquila en Las Cumbres, Ciudad de Panamá
 
@@ -251,14 +243,6 @@ Una casa unifamiliar de 163,5 m² construida en una parcela plana y totalmente v
 
 https://realhunt.co/es/deal/pa-las-cumbres-house-125k-2ira
 
-### Casa adosada de 2 dormitorios con piscina de inmersión y jardín en Pedasí, península de Azuero
-
-155.322 € · Pedasí, Azuero Peninsula · 105 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
-
-Esta casa adosada lista para entrar a vivir tiene 2 dormitorios y 2 baños. La zona de estar diáfana conecta con un espacio exterior privado con terraza cubierta, jardines tropicales y piscina de inmersión. La vivienda está a pocos minutos del centro de Pedasí y de playas cercanas. Precio 155.322 €, unos 1.479 €/m².
-
-https://realhunt.co/es/deal/pa-pedasi-townhouse-plunge-pool-garden-155k
-
 ### Casa de 2 dormitorios con terraza en 1.361 m² de terreno verde en Altos de Cerro Azul
 
 80.098 € · Altos de Cerro Azul, Panamá · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
@@ -283,6 +267,14 @@ Una casa de playa desapegada amueblada de 150 m² en un terreno de 250 m² en La
 
 https://realhunt.co/es/deal/pa-las-guias-house-117k-v7ai
 
+### Piscina privada y casa de invitados cerca de la playa de Punta Chame
+
+205.572 € · Chame, Panamá Oeste, Panama · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+El anuncio describe una casa de cuatro dormitorios en una parcela de 624 m², con cuatro baños y una casa de invitados independiente de un dormitorio. Entre sus características figuran una piscina privada, terraza, zona de barbacoa, trastero y depósito de reserva de agua. Está en una comunidad residencial junto a la carretera principal de Punta Chame, a pocos metros de la playa. Piden 220.000 USD, unos 205.572 €.
+
+https://realhunt.co/es/deal/pa-chame-house-206k-2621
+
 ### Casa con tres dormitorios y dos cuartos de baño en una zona solicitada de Nuevo Arraiján
 
 56.647 € · Nuevo Arraiján, Panama · 92 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
@@ -299,6 +291,14 @@ Una casa con 183 m² construidos en un lote de 250 m² en Altos del Campo, La Ch
 
 https://realhunt.co/es/deal/pa-la-chorrera-house-130k-7gi5
 
+### Casa de montaña renovada cerca de Cuatro Chorros en Las Minas
+
+111.196 € · Las Minas, Chiriquí, Panama · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa se renovó por completo en 2023 y tiene dos dormitorios y dos baños completos, incluido un dormitorio principal con vestidor y baño privado. El segundo dormitorio se utiliza actualmente como sala de ejercicio y la vivienda también dispone de un pequeño despacho. Está a 20 minutos en coche de Gualaca y a menos de una hora de David y Boquete. Piden 119.000 USD, unos 111.196 €.
+
+https://realhunt.co/es/deal/pa-las-minas-house-111k-2617
+
 ### Casa con tres dormitorios y tres cuartos de baño, bar y árboles frutales en Mirador del Bosque, Guararé
 
 124.597 € · Guararé, Los Santos · 190 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-20
@@ -306,3 +306,27 @@ https://realhunt.co/es/deal/pa-la-chorrera-house-130k-7gi5
 Una casa de 190 m² en una parcela de 375 m² en Residencial Mirador del Bosque, Guararé (Los Santos, Panamá). Tres dormitorios luminosos, tres cuartos de baño completos, una sala de estar abierta, comedor y cocina, un lavadero cerrado, una terraza trasera para hamacas, un bar interior, un tanque de reserva de agua y estacionamiento para dos autos, con limoneros, papayas, guanábanas y plataneros. El desarrollo tiene áreas sociales y una cancha de deportes. Pidiendo US$140.000 (aproximadamente €130.792), aproximadamente €688/m².
 
 https://realhunt.co/es/deal/pa-guarare-house-131k-svki
+
+### Casa con suelos de madera y amplia parcela vallada en Puerto Armuelles
+
+163.524 € · Puerto Armuelles, Chiriquí, Panama · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta vivienda de dos dormitorios y dos baños cuenta con suelos originales de madera noble, contraventanas, puertas de madera hechas a medida y una zona de despacho. En la planta baja hay un amplio taller junto a espacio habitable adicional. La parcela vallada tiene 2.000 m² y está en la zona de Las Palmas de Puerto Armuelles, cerca del final de una carretera. Piden 175.000 USD, unos 163.524 €.
+
+https://realhunt.co/es/deal/pa-puerto-armuelles-house-164k-2613
+
+### Casa amueblada de montaña con jardines maduros en Palmira
+
+214.917 € · Palmira, Chiriquí, Panama · 170 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de una sola planta, de 170 m², tiene dos dormitorios, dos baños y una parcela llana y vallada de 1.000 m². El anuncio describe una vivienda amueblada con salón y comedor, cocina con acabados de alta calidad, jardines maduros y vistas a la montaña. Se construyó en 2018 y está a pocos minutos del centro de Boquete, cerca de restaurantes, tiendas y servicios. Piden 230.000 USD, unos 214.917 € (unos 1.264 €/m²).
+
+https://realhunt.co/es/deal/pa-palmira-house-215k-2607
+
+### Villa amueblada de tres dormitorios con terrazas cubiertas en Penonomé
+
+121.475 € · Penonomé, Coclé, Panama · 75 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta villa amueblada tiene tres dormitorios, dos baños y una superficie construida declarada de 74,50 m², incluidas las zonas abiertas cubiertas. Su distribución comprende salón, comedor y cocina diáfanos, zona de lavandería, terraza delantera y terraza trasera cubierta. El complejo cerrado cuenta con piscina para residentes, zona de barbacoa y acceso vigilado. Piden 130.000 USD, unos 121.475 € (unos 1.620 €/m²).
+
+https://realhunt.co/es/deal/pa-penonome-villa-121k-2609

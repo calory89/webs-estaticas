@@ -46,9 +46,9 @@ Tax on rental income: Non-residents pay tax on net Swiss rental income at ordina
 - [Switzerland vs France](https://realhunt.co/countries/france-vs-switzerland)
 - [Switzerland vs Sweden](https://realhunt.co/countries/sweden-vs-switzerland)
 - [Switzerland vs Spain](https://realhunt.co/countries/spain-vs-switzerland)
-- [Switzerland vs Greece](https://realhunt.co/countries/greece-vs-switzerland)
 - [Switzerland vs Italy](https://realhunt.co/countries/italy-vs-switzerland)
-- [Switzerland vs Canada](https://realhunt.co/countries/canada-vs-switzerland)
+- [Switzerland vs Greece](https://realhunt.co/countries/greece-vs-switzerland)
+- [Switzerland vs Norway](https://realhunt.co/countries/norway-vs-switzerland)
 
 ### Sources
 

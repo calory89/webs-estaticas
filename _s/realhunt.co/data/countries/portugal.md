@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 51 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 51 homes is €139,000 (€1,162 per m², from the 51 homes with a known size); the cheapest costs €41,000 and the most expensive €230,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 27 December 2026, RealHunt lists 45 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 45 homes is €142,900 (€1,162 per m², from the 45 homes with a known size); the cheapest costs €41,000 and the most expensive €250,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 51 |
-| Median asking price | €139,000 |
-| Median price per m² | €1,162 (51 homes with a known size) |
-| Median size | 120 m² |
-| Cheapest and most expensive | €41,000 · €230,000 |
+| Homes on RealHunt | 45 |
+| Median asking price | €142,900 |
+| Median price per m² | €1,162 (45 homes with a known size) |
+| Median size | 121 m² |
+| Cheapest and most expensive | €41,000 · €250,000 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
@@ -44,15 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 51 homes, best score first
-
-### In good condition 4-bedroom house with garden, garages and open views in Freineda, Guarda
-
-€112,500 · Freineda, Guarda · 418 m² · 4 bedrooms · RealHunt score 93 · added 2026-11-28
-
-Detached 4-bedroom house in good condition, with 1,565.87 m² of land. The ground floor has a furnished kitchen/living room, a bedroom, a bathroom and 2 garages. The first floor has a furnished kitchen, living room, 3 bedrooms, a fireplace room, a large terrace and a balcony. Outdoor features include a garden with fruit trees, a patio with barbecue, a well and open views. Central heating runs on oil, and Vilar Formoso is 8 km away. Asking €112,500, about €269/m².
-
-https://realhunt.co/deal/pt-freineda-detached-house-fireplace-garden-views-112k
+## The 45 homes, best score first
 
 ### Fully renovated stone house with terrace and outbuilding in Tabuaço, Douro
 
@@ -102,14 +94,6 @@ A three-storey 4-bedroom house of 350 m² with an independent annex for renovati
 
 https://realhunt.co/deal/pt-nogueira-do-cravo-house-78k-hzue
 
-### Detached five-bedroom house with garden, garage and central heating in Brunhoso, Mogadouro
-
-€125,000 · Brunhoso, Mogadouro, Bragança · 170 m² · 5 bedrooms · RealHunt score 90 · added 2026-11-14
-
-A detached house open on all four sides in the quiet village of Brunhoso. The ground floor has a good garage, a laundry, a shower room and the boiler for the central heating, plus a garden with a barbecue area and a borehole. The first floor has a fitted kitchen with an open fireplace and a balcony, a living room and a dining room. Asking €125,000, about €735/m².
-
-https://realhunt.co/deal/pt-brunhoso-125k-258088
-
 ### Two stone houses with a courtyard in a mountain village near Miranda do Corvo
 
 €45,000 · Vila Nova, Miranda do Corvo · 250 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-14
@@ -141,14 +125,6 @@ https://realhunt.co/deal/pt-aldeias-move-in-ready-house-fireplace-92k
 A typical single-storey Alentejo house in Penilhos, about 20 km from Mértola and 25 km from Castro Verde. Recently rehabilitated keeping the original features: traditional wooden interior doors, reed ceilings and an Alentejo kitchen. Living room, kitchen, two bedrooms and two bathrooms, in good condition. Easy access and parking in the street. Asking €68,500, about €913/m².
 
 https://realhunt.co/deal/pt-mertola-68k-313027
-
-### Detached country house with a fireplace and four rustic plots near the Gresso boardwalks
-
-€84,900 · Junqueira, Vale de Cambra · 154 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-20
-
-A detached two-storey country house of 154 m² in a quiet rural spot of Junqueira, Vale de Cambra (Aveiro, Portugal), ten minutes from the Gresso river boardwalks. Upstairs an open-plan kitchen with a fireplace, an oven and a mezzanine, three bedrooms and a bathroom; downstairs the entrance and plenty of storage and laundry space. A garage, a store, outbuildings for a summer kitchen and four rustic plots included. It needs remodelling (energy rating F). Asking €84,900, about €551/m².
-
-https://realhunt.co/deal/pt-vale-de-cambra-house-85k-msqf
 
 ### Fully remodelled Alentejo village house with wooden ceilings in Chança, Alter do Chão
 
@@ -222,14 +198,6 @@ A bright yellow-and-blue two-storey house in Brunhoso, 8 km from Mogadouro: a li
 
 https://realhunt.co/deal/pt-mogadouro-48k-19109522
 
-### Traditional 3-bedroom house with garden and two annexes in São Miguel do Pinheiro, Alentejo
-
-€125,000 · São Miguel do Pinheiro, Alentejo · 100 m² · 3 bedrooms · RealHunt score 84 · added 2026-11-28
-
-This traditional 3-bedroom house sits in the small hamlet of Roncão, São Miguel do Pinheiro, in a quiet rural setting. The main house has a sitting room, three bedrooms and one bathroom. Two annexes, each with its own fireplace, are currently used as kitchens and offer flexibility for outdoor cooking, storage or a guest area. The garden has open views of the countryside, and the land measures 2,691 sq ft. Martim Longo is about 15 minutes away by car, and Mértola is within 30 minutes. Asking €125,000, about €1,250/m².
-
-https://realhunt.co/deal/pt-sao-miguel-do-pinheiro-traditional-house-annexes-fireplaces-125k
-
 ### Renovated 2-bedroom house with balcony and wood-burning stove in Candal, Viseu, Beira Alta
 
 €160,000 · Candal, Viseu, Beira Alta · 131 m² · 2 bedrooms · RealHunt score 84 · added 2026-11-27
@@ -270,14 +238,6 @@ This townhouse on two floors sits in the historic centre of Estremoz, two minute
 
 https://realhunt.co/deal/pt-estremoz-historic-centre-townhouse-land-115k
 
-### Renovated two-bedroom house with air conditioning in the historic quarter of Estremoz
-
-€150,000 · Estremoz, Évora · 110 m² · 2 bedrooms · RealHunt score 83 · added 2026-11-14
-
-A two-bedroom house in the historic quarter of Estremoz, renovated with respect for its original lines. Recent work on the roof and new window frames, and air conditioning in four rooms for the Alentejo summer and winter. Ready to move into. Asking €150,000, about €1,364/m².
-
-https://realhunt.co/deal/pt-estremoz-150k-259126
-
 ### Well maintained 3-bedroom house with garden and fireplace in Salvada, Alentejo
 
 €154,000 · Salvada, Alentejo · 141 m² · 3 bedrooms · RealHunt score 83 · added 2026-11-28
@@ -301,38 +261,6 @@ https://realhunt.co/deal/pt-macao-145k-270445
 This recently rebuilt house has three en-suite bedrooms, including one with a walk-in wardrobe, plus a guest bathroom. Its open-plan living area is complemented by a second sitting room and a panoramic terrace. It also has parking for one vehicle and storage with an electrical connection ready for electric vehicle charging. Asking €230,000, about €1,075/m².
 
 https://realhunt.co/deal/pt-martianas-rebuilt-house-panoramic-terrace-230k
-
-### Two-house property with 3 bedrooms and land in Meixedo e Padornelos, Trás-os-Montes
-
-€139,000 · Meixedo e Padornelos, Trás-os-Montes · 110 m² · 3 bedrooms · RealHunt score 81 · added 2026-11-28
-
-The property comprises two separate houses on one plot: a 2-bedroom house and a 1-bedroom house. The 2-bedroom house has a living and dining room, a kitchen, two bedrooms and a full bathroom. The 1-bedroom house has an open-plan kitchen, one bedroom, a full bathroom and a laundry room. The 2,153 sq ft plot suits one family living in one house while renting the other, two families, or investment. It is 400 metres from the health centre, pharmacies and shops. Asking €139,000, about €1,264/m².
-
-https://realhunt.co/deal/pt-meixedo-e-padornelos-two-houses-plot-investment-139k
-
-### Renovated 4-bedroom house with terrace in Celorico da Beira, Beira Interior
-
-€160,000 · Celorico da Beira, Beira Interior · 108 m² · 4 bedrooms · RealHunt score 81 · added 2026-11-28
-
-This renovated house in the historic centre of Celorico da Beira is divided into two apartments with independent entrances. The first floor has an entrance hall, a furnished and equipped kitchen, a living room, two bedrooms, one en suite, and a bathroom. The ground floor has an open-plan furnished and equipped kitchen and living room, two bedrooms and a bathroom. It has a 43 m² terrace and 463 sq ft of land. Double-glazed windows, interior shutters, new appliances and electric water heaters are included. Asking €160,000, about €1,481/m².
-
-https://realhunt.co/deal/pt-celorico-da-beira-renovated-house-terrace-historic-centre-160k
-
-### Renovated detached house with open hill views in the eastern Algarve, near Alcoutim
-
-€130,000 · Alcoutim e Pereiro, Alcoutim, Faro · 77 m² · 2 bedrooms · RealHunt score 80 · added 2026-11-18
-
-A detached single-storey house with a new tiled roof and an Algarve chimney at the edge of a small hill village, about 15 km from Alcoutim. Recently renovated and ready to move into: 77 m² with an open kitchen and living room, white units with dark worktops and built-in appliances, a bedroom plus a second room, and a shower room with glass bricks. Open views over the hills of the eastern Algarve. The advert puts Mértola and Vila Real de Santo António around 30 km away. Asking €130,000, about €1,690/m², low for a finished house in the Algarve.
-
-https://realhunt.co/deal/pt-algarve-alcoutim-renovated-hill-house-130k
-
-### Fully renovated three-storey village house in Peso, Covilhã, below Serra da Estrela
-
-€150,000 · Peso, Covilhã, Castelo Branco · 86 m² · 2 bedrooms · RealHunt score 80 · added 2026-11-14
-
-A fully renovated townhouse in the centre of Peso, close to shops and services. Open-plan kitchen and living room with a guest WC on the ground floor, a bright bedroom on the first floor, and a second bedroom with a full bathroom on the top floor. PVC double-glazed windows throughout. Asking €150,000, about €1,744/m².
-
-https://realhunt.co/deal/pt-covilha-peso-150k-280003
 
 ### Detached house with guest studio and fireplace in Espírito Santo, Alentejo
 
@@ -414,6 +342,14 @@ This single-storey cottage has three bedrooms, two living areas and a functional
 
 https://realhunt.co/deal/pt-rego-da-murta-country-cottage-olive-trees-155k
 
+### Townhouse with Equipped Kitchen, Suite and Garage in Sarzeda
+
+€160,000 · Sarzeda, Viseu, Portugal · 121 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This semi-detached townhouse has 121 m², with one suite and a closet, a spacious fully equipped kitchen, a living room and two bathrooms. It also has a pantry, a garage and two entrances. The advert states that central heating is available in every room and that the windows are double-glazed with thermal break. Asking €160,000 (about €1,322/m²).
+
+https://realhunt.co/deal/pt-sarzeda-townhouse-160k-2161
+
 ### Traditional single-story house with private patio and land in Baleizão, Alentejo
 
 €179,000 · Baleizão, Alentejo · 83 m² · 3 bedrooms · RealHunt score 77 · added 2026-11-27
@@ -430,21 +366,13 @@ The single-storey home has 3 bedrooms, 3 bathrooms, a living room with a firepla
 
 https://realhunt.co/deal/pt-pisco-farmhouse-olive-grove-fruit-trees-200k
 
-### Fully restored granite house with a private garden in Bravães, Ponte da Barca
+### Alentejo House with Pool and Olive Trees
 
-€156,000 · Bravães, Ponte da Barca, Viana do Castelo · 74 m² · 2 bedrooms · RealHunt score 76 · added 2026-11-18
+€199,000 · Reguengos de Monsaraz, Évora District, Portugal · 137 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
 
-A traditional Minho house in Bravães, a few minutes from the centre of Ponte da Barca, restored from top to bottom with a completely new roof. The works kept the exposed granite walls and the stone window seats and added a white fitted kitchen, pine ceilings, new floors and two bathrooms. Two bedrooms plus an extra room that can serve as an office, 74 m² in all, and a walled private garden with lawn. Good sun and quick access to the IC28 towards Viana do Castelo, Braga and Galicia. Built in 1937, energy certificate E. Asking €156,000.
+This furnished and equipped single-storey house has two bedrooms, two living rooms and an equipped kitchen. Outside, it has a porch, a swimming pool, olive and fruit trees, a well and space for leisure or cultivation. Asking €199,000 (about €1,453/m²).
 
-https://realhunt.co/deal/pt-minho-bravaes-restored-stone-house-156k
-
-### Villa with leisure area and parking space in Valhascos, Santarém
-
-€185,000 · Valhascos, Santarém · 139 m² · 2 bedrooms · RealHunt score 76 · added 2026-11-28
-
-This villa in Valhascos, Santarém offers 139 square metres of living area. It has 2 bedrooms, 2 bathrooms, an independent laundry, a technical room and a leisure area for family or friends gatherings. There is 1 parking space and room to build a garage. The village is quiet, 5 minutes from Sardoal and 15 minutes from Abrantes, with quick access to the highway. Asking €185,000, about €1,331/m².
-
-https://realhunt.co/deal/pt-valhascos-villa-leisure-area-parking-185k
+https://realhunt.co/deal/pt-reguengos-de-monsaraz-house-199k-295771
 
 ### Renovated villa with river views and garden in Alcoutim, Algarve
 
@@ -453,3 +381,27 @@ https://realhunt.co/deal/pt-valhascos-villa-leisure-area-parking-185k
 Fully renovated traditional villa over two floors, with its original design respected. The ground floor has a living room with fireplace and air conditioning, plus an independent kitchen with hob, dishwasher and refrigerator. Upstairs, the single bedroom has a shower bathroom and a private terrace for enjoying the river views. The wooded garden has two independent accesses and a water well. The villa is about 15 minutes from Alcoutim and 30 minutes from Vila Real de Santo António. Asking €199,900, about €2,856/m².
 
 https://realhunt.co/deal/pt-alcoutim-renovated-villa-river-views-garden-199k
+
+### Renovated Three-Bedroom House with Mountain Views
+
+€250,000 · Figueiró dos Vinhos, Leiria District, Portugal · 119 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+Renovated in early 2025, the house has three bedrooms, two bathrooms and a terrace with mountain views. Its garden includes fruit trees, and the property also has a garage, external storage and reversible air conditioning. Asking €250,000 (about €2,101/m²).
+
+https://realhunt.co/deal/pt-figueiro-dos-vinhos-house-250k-547824
+
+### Restored stone farmhouse with a saltwater pool in Vale de Madeira
+
+€161,800 · Vale de Madeira, Guarda, Portugal · 59 m² · RealHunt score 74 · added 2026-12-27
+
+This restored stone farmhouse has 59.4 m² of interior space and sits on a 2,992 m² rural plot near Alto do Palurdo. The advert describes quality finishes and an open-plan interior, and mentions a saltwater pool, privacy and a stream bordering the property. Pinhel is five minutes away, and the property lies on the Camino de Santiago route. Asking €161,800 (about €2,742/m²).
+
+https://realhunt.co/deal/pt-vale-de-madeira-farmhouse-162k-2096
+
+### House with stone fireplace and village views in Alcaria dos Javazes
+
+€195,000 · Alcaria dos Javazes, Alentejo, Portugal · 88 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This single-storey village house has 88 m² of living space on a 200 m² plot, with three bedrooms. Its traditional details include whitewashed walls, tiled corridors with arches, beamed ceilings and a stone fireplace in the living and dining area. Mértola, with shops, restaurants and everyday amenities, is about 20 minutes away by car. Asking €195,000 (about €2,216/m²).
+
+https://realhunt.co/deal/pt-alcaria-dos-javazes-house-195k-2162

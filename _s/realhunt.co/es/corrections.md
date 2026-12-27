@@ -13,14 +13,14 @@ El precio de salida en RealHunt cambió en estas casas: la revisión nocturna le
 Fecha | Casa | Antes | Después
 19 de noviembre de 2026 | [La histórica Savage House: casa victoriana blanca con porche de encaje](https://realhunt.co/es/deal/us-north-carolina-victorian-170k) | 151.000 € | 153.900 €
 19 de noviembre de 2026 | [A-frame bien cuidada en 1 hectárea en la península superior de Michigan](https://realhunt.co/es/deal/us-michigan-a-frame-2-5-acres-160k) | 142.200 € | 173.100 €
-19 de noviembre de 2026 | [Casa a la orilla del río en French Island con vistas al Penobscot](https://realhunt.co/es/deal/us-maine-old-town-riverfront-185k) | 164.400 € | 159.400 €
+19 de noviembre de 2026 | Casa a la orilla del río en French Island con vistas al Penobscot | 164.400 € | 159.400 €
 19 de noviembre de 2026 | [Casa con jardín, pérgola y garaje junto a la frontera de Canadá](https://realhunt.co/es/deal/us-madawaska-79k-677888) | 79.300 € | 77.300 €
-19 de noviembre de 2026 | [Casita azul de 1907 con techos altos y cocina nueva](https://realhunt.co/es/deal/us-freeport-83k-605154) | 83.700 € | 79.200 €
+19 de noviembre de 2026 | Casita azul de 1907 con techos altos y cocina nueva | 83.700 € | 79.200 €
 19 de noviembre de 2026 | [Cabaña rústica moderna en los Ozarks, a minutos del río](https://realhunt.co/es/deal/us-dora-84k-329130) | 84.500 € | 86.500 €
-19 de noviembre de 2026 | [Casa de granja con tejado holandés, cubierta metálica y bomba de calor en Maine](https://realhunt.co/es/deal/us-ashland-89k-672054) | 89.000 € | 72.800 €
+19 de noviembre de 2026 | Casa de granja con tejado holandés, cubierta metálica y bomba de calor en Maine | 89.000 € | 72.800 €
 19 de noviembre de 2026 | [Casa de campo en los Adirondacks con 4 hectáreas de bosque otoñal](https://realhunt.co/es/deal/us-adirondacks-farmhouse-10-acres-179k) | 159.100 € | 163.100 €
 19 de noviembre de 2026 | Casa de 2 dormitorios lista para entrar a vivir en Marion, Indiana | 87.150 € | 118.300 €
-19 de noviembre de 2026 | [Apartamento reformado sin dormitorio en Little River, Carolina del Sur](https://realhunt.co/es/deal/little-river-92471) | 92.471 € | 88.800 €
+19 de noviembre de 2026 | Apartamento reformado sin dormitorio en Little River, Carolina del Sur | 92.471 € | 88.800 €
 19 de noviembre de 2026 | [Casa de tres dormitorios en lo alto de una colina, con dos chimeneas y terraza panorámica a la montaña](https://realhunt.co/es/deal/DdLhHoAESiS) | 90.000 € | 85.000 €
 14 de noviembre de 2026 | ['La Casa Felice': casa de 2 dormitorios en un pueblo de colina de Umbría por 48.000 €](https://realhunt.co/es/deal/it-san-venanzo-48k-knitz9) | 48.000 € | 43.500 €
 30 de octubre de 2026 | [Bourmont, Haute-Marne](https://realhunt.co/es/deal/fr-bourmont-60k-q27mnf) | 60.000 € | 55.000 €

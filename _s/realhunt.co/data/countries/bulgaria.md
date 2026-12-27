@@ -1,6 +1,6 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 25 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 25 homes is €48,500 (€475 per m², from the 25 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+On 27 December 2026, RealHunt lists 25 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 25 homes is €52,000 (€479 per m², from the 25 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
@@ -10,8 +10,8 @@ Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://r
 | Fact | Value |
 | --- | --- |
 | Homes on RealHunt | 25 |
-| Median asking price | €48,500 |
-| Median price per m² | €475 (25 homes with a known size) |
+| Median asking price | €52,000 |
+| Median price per m² | €479 (25 homes with a known size) |
 | Median size | 110 m² |
 | Cheapest and most expensive | €20,450 · €160,000 |
 | Median RealHunt score (70 to 98) | 88 |
@@ -230,14 +230,6 @@ A well-kept, structurally sound single-storey brick house of 90 m² on a quiet s
 
 https://realhunt.co/deal/bg-pisarevo-house-26k-og5w
 
-### Insulated village house with a covered terrace facing the Balkan Mountains near Sevlievo
-
-€42,500 · near Sevlievo, Gabrovo · 95 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
-
-A two-storey house with a built-up area of 95 m² near the centre of a quiet village 13 km from Sevlievo (Bulgaria), on a 740 m² garden with a stone wall, a well and a tap. An open living room, dining area and kitchen and a bathroom downstairs; two bedrooms, a bright hall and a covered terrace with views of the Balkan Mountains and Botev Peak upstairs. A renovated, insulated façade and new wiring and plumbing; a 66 m² two-storey outbuilding and a 26 m² shelter come with it. Asking €42,500, about €447/m².
-
-https://realhunt.co/deal/bg-sevlievo-house-42k-1ssb
-
 ### Furnished two-floor house with a 2,400 m² lawn and a garage 2 km from the Danube in Kovachitsa
 
 €57,000 · Kovachitsa, Montana · 120 m² · 1 bedrooms · RealHunt score 80 · added 2026-12-20
@@ -245,3 +237,11 @@ https://realhunt.co/deal/bg-sevlievo-house-42k-1ssb
 A furnished two-storey house with a built-up area of 120 m² in Kovachitsa, 7 km from Lom and 2 km from the Danube (north-west Bulgaria), ready to live in. An entrance hall, a kitchen, a living room and a bathroom downstairs; an outside staircase up to a hall, a bedroom, a study and a bathroom with a tub. A level 2,400 m² garden of lawn and thuja and a garage. Asking €57,000, about €475/m².
 
 https://realhunt.co/deal/bg-kovachitsa-house-57k-cc18
+
+### House with Panoramic Hill Views and Enclosed Garden in Gradishte
+
+€65,000 · Gradishte, Gabrovo, Bulgaria · 108 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This two-storey village house has 108 m² of built area, three bedrooms and five rooms. Its 1,600 m² garden is level, sunny and enclosed by stone walls, with outbuildings and panoramic views of green hills. The advert also notes new plumbing and electrical installations, a renovated roof and new gutters. Asking €65,000 (about €602/m²).
+
+https://realhunt.co/deal/bg-gradishte-house-65k-2485

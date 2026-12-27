@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 57 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 57 casas es de 49.120 € (334 € por m², calculado con las 57 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 139.500 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 51 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 51 casas es de 48.645 € (338 € por m², calculado con las 51 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 217.724 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 57 |
-| Precio de salida mediano | 49.120 € |
-| Precio mediano por m² | 334 € (57 casas de superficie conocida) |
+| Casas en RealHunt | 51 |
+| Precio de salida mediano | 48.645 € |
+| Precio mediano por m² | 338 € (51 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
-| La más barata y la más cara | 15.065 € · 139.500 € |
-| Nota RealHunt mediana (de 70 a 98) | 84 |
+| La más barata y la más cara | 15.065 € · 217.724 € |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Solo pisos, y dentro de una cuota. Un extranjero puede ser dueño pleno de un piso en un condominio a su nombre, siempre que los propietarios extranjeros no pasen del 49% de la superficie del edificio y el dinero llegue del extranjero (con formulario de cambio de divisas desde 50.000 US$). Los extranjeros no pueden ser dueños de suelo, así que una casa se tiene mediante un arrendamiento inscrito del terreno (hasta 30 años) u otro derecho inscrito. |
 | Impuesto anual sobre la vivienda | Impuesto sobre terrenos y edificios sobre el valor oficial de tasación, con tipos según el uso: una vivienda que no es la residencia principal registrada del dueño paga desde el 0,02%, y el suelo comercial o sin uso paga más, hasta el 1,2%. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## Las 57 casas, de mejor a peor nota
+## Las 51 casas, de mejor a peor nota
 
 ### Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai
 
@@ -42,14 +42,6 @@ Fuentes:
 Una casa independiente de una sola planta con 300 m² de área utilizable en Khua Mung, Saraphi, Chiang Mai, en una parcela de aproximadamente 437 m², con 2 dormitorios y un cuarto de baño. Las fotos muestran un acceso vallado, un jardín, una gran área exterior cubierta y habitaciones espaciosas con baldosas. Precio solicitado 24.089 €, aproximadamente 80 €/m².
 
 https://realhunt.co/es/deal/th-khua-mung-house-24k-pdfv
-
-### Casa de 2 plantas en Na Yai Am, Chanthaburi
-
-26.431 € · Na Yai Am, Chanthaburi · 348 m² · 2 dormitorios · nota RealHunt 94 · añadida el 2026-12-06
-
-Una casa adosada de dos plantas en el proyecto Ua-Athorn Na Yai Am en la provincia de Chanthaburi, con 2 dormitorios, 1 cuarto de baño, cocina, salón y aparcamiento para un coche, en una parcela de 6 × 29 m. Las fotos muestran una casa recién pintada con un porche cubierto y habitaciones limpias con azulejos. Se piden 26.431 €, aproximadamente 76 €/m².
-
-https://realhunt.co/es/deal/th-na-yai-am-house-26k-5ep2
 
 ### Casa de 3 dormitorios lista para entrar a vivir con jardín y aparcamiento en Saraphi, Chiang Mai
 
@@ -107,14 +99,6 @@ Una casa unifamiliar de una planta con unos 180 m² de espacio utilizable en una
 
 https://realhunt.co/es/deal/th-khlong-luang-house-44k-co3d
 
-### Casa adosada de tres plantas recientemente reformada con cuatro dormitorios en Sinsap Nakorn Garden, Bang Khae
-
-56.611 € · Nong Khaem, Bangkok · 200 m² · 4 dormitorios · nota RealHunt 87 · añadida el 2026-12-20
-
-Una casa adosada de tres plantas de 200 m² en una parcela de 19,8 square wah (79 m²) en la urbanización Sinsap Nakorn Garden, Nong Khaem (oeste de Bangkok), recientemente reformada y lista para entrar a vivir. Cuatro dormitorios, tres baños, sala de estar, cocina y plaza de aparcamiento, cerca de la autopista Kanchanaphisek, el mercado Kalpapruek y The Mall Bang Khae. Se pide 2.100.000 baht (aproximadamente 56.611 €), aproximadamente 283 €/m².
-
-https://realhunt.co/es/deal/th-bangkok-townhouse-57k-apt1
-
 ### Casa adosada esquinera totalmente reformada de 196 m² con cocina ampliada en Pruksa Ville 79, Pathum Thani
 
 54.078 € · Pruksa Ville 79, Pathum Thani · 196 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -138,14 +122,6 @@ https://realhunt.co/es/deal/th-bangkok-townhouse-64k-zwa2
 Una casa adosada totalmente amueblada de 220 m² en Si Racha (Chon Buri, en la costa del golfo entre Bangkok y Pattaya), con cuatro dormitorios, dos baños y balcón. La urbanización tiene jardín, gimnasio, piscina, cámaras de seguridad y vigilancia 24 horas. Se pide aproximadamente 68.712 € (conversión de Green-Acres de baht), aproximadamente 312 €/m².
 
 https://realhunt.co/es/deal/th-si-racha-townhouse-69k-8va5
-
-### Apartamento de dos dormitorios renovado con piscina y gimnasio cerca del Night Bazaar de Chiang Mai
-
-76.700 € · Chang Khlan, Chiang Mai · 62 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-18
-
-Un apartamento de 62 m² con dos dormitorios y dos cuartos de baño en la 2ª planta de Tree Boutique Resort, un edificio de 77 unidades completado en 2017 en Chang Khlan, a pie del Night Bazaar. El anuncio dice que fue completamente renovado y se vende completamente amueblado, con balcón. El edificio tiene piscina, gimnasio, jardín, aparcamiento y seguridad 24 horas. Listado bajo la cuota de propiedad absoluta extranjera. Precio solicitado US$84.300 (aproximadamente €76.700), alrededor de €1.240/m². La cuota común mensual no está claramente indicada en el anuncio, así que pregunte al vendedor.
-
-https://realhunt.co/es/deal/th-chiang-mai-2-bed-pool-condo-77k-5379536
 
 ### Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit
 
@@ -235,30 +211,6 @@ Una casa adosada de dos pisos de 90 m² en un terreno de 16 vatios cuadrados en 
 
 https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-30k-cflg
 
-### Casa urbana de dos plantas recientemente renovada en Manawadee Green Park, Bang Bua Thong
-
-42.651 € · Bang Bua Thong, Nonthaburi · 120 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
-
-Una casa urbana de dos plantas recientemente renovada de 120 m² en un lote de 16 square wah (64 m²) en Manawadee Green Park en Ban Kluay-Sai Noi Road (Bang Bua Thong, Nonthaburi), parcialmente amueblada. Dos dormitorios, dos cuartos de baño y una plaza de aparcamiento, cerca del Hospital Sai Noi y Big C Rattanathibet. Se pide aproximadamente 42.651 euros (conversión de Green-Acres de baht), aproximadamente 355 euros/m².
-
-https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-43k-8g0w
-
-### Casa adosada de tres pisos de 200 m² fuera de Ramkhamhaeng 124 cerca de la futura línea Orange
-
-59.303 € · Ramkhamhaeng 124, Bangkok · 200 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
-
-Una casa adosada de tres pisos de 200 m² en una parcela de 17 metros cuadrados tailandeses (68 m²) en Kedsri 2, Ramkhamhaeng 124 (Saphan Sung, este de Bangkok), a 150 m de Ramkhamhaeng Road y cerca de la autopista y la futura línea Orange. Cuatro dormitorios, tres baños, salón, cocina y plaza de aparcamiento, adecuada para vivienda u oficina en casa. Precio solicitado 2.200.000 baht (unos 59.303 €), unos 297 €/m².
-
-https://realhunt.co/es/deal/th-bangkok-townhouse-59k-4wco
-
-### Casa de pueblo de tres plantas de 220 m² junto a Sukhumvit 115 cerca de BTS Pu Chao, Samut Prakan
-
-64.699 € · Thepharak, Samut Prakan · 220 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
-
-Una casa de pueblo de tres plantas de 220 m² en una parcela de 16 square wah (64 m²) en Ban Chu Charoen, junto a Sukhumvit 115 en Thepharak (Samut Prakan, sureste de Bangkok), cerca de BTS Pu Chao y a 30 m de Big C. Tres dormitorios y tres baños, sin amueblar; Imperial Samrong está a 2 km de distancia. Precio solicitado unos 64.699 € (conversión Green-Acres de baht), unos 294 €/m².
-
-https://realhunt.co/es/deal/th-samut-prakan-townhouse-65k-8d3b
-
 ### Casa familiar espaciosa con cuatro dormitorios cerca del parque industrial Rojana en Bang Pa-in
 
 68.220 € · Bang Pa-in, Ayutthaya · 260 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-20
@@ -274,14 +226,6 @@ https://realhunt.co/es/deal/th-bang-pa-in-house-68k-lu03
 Una casa adosada de tres plantas con 360 m² de espacio útil en una parcela de 29 square wah (116 m²) en Soi Tiwanon 43 (Mueang Nonthaburi, norte de Bangkok), con cuatro dormitorios, tres baños y aparcamiento para dos vehículos. Los gastos de transferencia se dividen al 50/50. Se pide 3.690.000 baht (aproximadamente 99.862 €), aproximadamente 277 €/m².
 
 https://realhunt.co/es/deal/th-nonthaburi-townhouse-100k-vz0u
-
-### Condominio de dos dormitorios 85 m² con vistas a la piscina cerca de la playa Khao Takiab, Hua Hin
-
-139.500 € · Khao Takiab, Hua Hin, Prachuap Khiri Khan · 85 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-20
-
-Un condominio de 85,3 m² con dos dormitorios y dos cuartos de baño en la 6ª planta de The Seacraze, un edificio bajo de 2012 a corta distancia de la playa Khao Takiab en Hua Hin. Un patio tiene vistas a la gran piscina y el apartamento se vende amueblado. El complejo tiene piscina, gimnasio, sala infantil, acceso con tarjeta, circuito cerrado de televisión y seguridad 24 horas. La unidad se ofrece bajo la cuota de extranjero, por lo que un extranjero puede serla propietario en dominio absoluto. Pidiendo 5.200.000 baht (aproximadamente 139.500 euros), aproximadamente 1.640 euros/m². Mantenimiento: 45 baht por m² al mes (aproximadamente 3.840 baht o 103 euros). Gastos de transferencia compartidos 50/50.
-
-https://realhunt.co/es/deal/th-hua-hin-seacraze-two-bed-pool-view-condo-140k
 
 ### Townhouse de dos plantas nueva en la urbanización Makmai-Chai Nam junto al río Pa Sak, Saraburi
 
@@ -322,14 +266,6 @@ https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-46k-xk36
 Una casa unifamiliar de una planta en una parcela de 74,3 metros cuadrados (aproximadamente 297 m²) en Phra That Bang Phuan, Mueang Nong Khai (noreste de Tailandia, junto al Mekong), con aproximadamente 150 m² de espacio habitable según el anuncio. Construida por el propietario para vivir y lista para entrar: dos dormitorios, dos baños y aparcamiento para dos coches, con tres aires acondicionados, dos calentadores de agua, encimera de cocina, armarios, camas y ventiladores incluidos. En una carretera asfaltada en la aldea, cerca de la escuela y el templo; Wat Phra That Bang Phuan está a 5 km. Se pide 1.860.000 baht (aproximadamente 50.947 euros), aproximadamente 340 euros/m².
 
 https://realhunt.co/es/deal/th-nong-khai-house-51k-43pa
-
-### Casa de una sola planta recientemente renovada en Baan Kritsada Nakhon 10, Bang Bua Thong
-
-50.950 € · Bang Bua Thong, Nonthaburi · 140 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
-
-Una casa de una sola planta recientemente renovada de 140 m² en una parcela de 20 square wah (80 m²) en Baan Kritsada Nakhon 10 cerca de Rattanathibet Road (Bang Bua Thong, Nonthaburi), parcialmente amueblada. Tres dormitorios, un cuarto de baño y una plaza de aparcamiento, cerca de Big C y Lotus Bang Yai. Pidiendo aproximadamente 50.950 EUR (conversión de Green-Acres de baht), aproximadamente 364 EUR/m².
-
-https://realhunt.co/es/deal/th-bang-bua-thong-house-51k-0bip
 
 ### Casa esquinera de dos pisos de 280 m² en un terreno de 276 m² con estacionamiento para seis cerca de BTS, Samut Prakan
 
@@ -490,3 +426,19 @@ https://realhunt.co/es/deal/th-samut-prakan-townhouse-52k-7xgp
 Una casa adosada de dos pisos al final de hilera en la urbanización Laphawan 1 en Bang Bua Thong, Nonthaburi, con 130 m² de espacio útil en 30 square wah (aproximadamente 120 m²) de terreno, orientada al este. Dos dormitorios, dos baños, una sala de estar, una cocina, una zona separada de lavado y secado en la parte trasera, aparcamiento para dos coches, tres aires acondicionados nuevos y un calentador de agua; un parque y una zona de juegos en la urbanización, un mercado fresco en la entrada y servicio de furgoneta a The Mall Ngamwongwan y Pinklao. Precio solicitado 1.890.000 baht (aproximadamente 51.576 €), aproximadamente 397 €/m².
 
 https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-52k-hxcu
+
+### Casa amueblada con cuatro baños y piscina en Bang Lamung
+
+217.724 € · Bang Lamung, Chon Buri, Thailand · 400 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa totalmente amueblada tiene 400 m² de superficie habitable, tres dormitorios y cuatro baños, en una parcela de 40 m² según el anuncio. Entre sus prestaciones figuran una piscina, frigorífico, cocina y televisor; la vivienda está en el distrito de Bang Lamung. Piden 7.900.000 THB, unos 217.724 € (unos 544 €/m²).
+
+https://realhunt.co/es/deal/th-bang-lamung-house-218k-2431
+
+### Casa amueblada de tres dormitorios y tres baños en Hua Hin
+
+99.216 € · Hua Hin, Prachuap Khiri Khan, Thailand · 204 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa totalmente amueblada tiene 204 m² de superficie habitable, tres dormitorios y tres baños. También cuenta con una parcela de 232 m² y, según el anuncio, está en el popular distrito de Hua Hin. No se indica la fecha de construcción ni se ofrecen más detalles sobre el estado de la vivienda. Piden 3.600.000 THB, unos 99.216 € (unos 486 €/m²).
+
+https://realhunt.co/es/deal/th-hua-hin-house-99k-2435

@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 15 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 15 casas es de 75.000 € (480 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 32.000 € y la más cara, 164.900 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 15 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 15 casas es de 76.000 € (480 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 32.000 € y la más cara, 170.000 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -10,10 +10,10 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 15 |
-| Precio de salida mediano | 75.000 € |
+| Precio de salida mediano | 76.000 € |
 | Precio mediano por m² | 480 € (15 casas de superficie conocida) |
 | Superficie mediana | 165 m² |
-| La más barata y la más cara | 32.000 € · 164.900 € |
+| La más barata y la más cara | 32.000 € · 170.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 1–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana. |
@@ -75,14 +75,6 @@ https://realhunt.co/es/deal/ro-masloc-well-maintained-house-garden-cellar-89k
 Una casa de 198 m² con 4 habitaciones incluidos 3 dormitorios en Valea lui Mihai, Bihor, en una generosa parcela de 1.802 m² con espacio para un jardín, construcciones auxiliares o un garaje, cerca de una carretera pavimentada. Necesita renovación. Las fotos muestran estufas de azulejos, suelos de madera, techos altos y una puerta de madera al patio. Se piden €50.000, aproximadamente €253/m².
 
 https://realhunt.co/es/deal/ro-valea-lui-mihai-house-50k-eu3k
-
-### Casa de 3 dormitorios lista para entrar con garaje y lago en Lechința, condado de Mureș
-
-73.500 € · Lechința, Mureș County · 100 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-11-29
-
-Esta casa de 1970 tiene acabados de estilo clásico y está lista para entrar a vivir. Ofrece 100 m² de superficie útil con 3 dormitorios, 1 baño y 1 cocina. La parcela de 5.800 m² tiene un gran potencial para el paisajismo e incluye dependencias auxiliares. Un garaje proporciona aparcamiento y hay un lago cerca. Dispone de agua, alcantarillado, electricidad, gas e internet, y la propiedad está en la calle Main de Lechința. Precio €73.500, unos €735/m².
-
-https://realhunt.co/es/deal/ro-lechinta-classic-house-lake-garage-74k
 
 ### Casa renovada de 3 dormitorios con terraza y garaje en Săbăreni, Giurgiu
 
@@ -155,3 +147,11 @@ https://realhunt.co/es/deal/ro-ardeoani-house-95k-nit6
 Una casa de unos 150 m² útiles en una parcela de 1.450 m² en Ghizdaru (condado de Giurgiu, Rumanía), vendida amueblada y equipada. Tres dormitorios, salón, baño y cocina; tejado metálico Lindab, aislamiento externo y calefacción de pellets. Un garaje, un cobertizo de almacenamiento, una glorieta, una bodega y un patio grande. Precio solicitado 80.000 €, unos 533 €/m².
 
 https://realhunt.co/es/deal/ro-ghizdaru-house-80k-ee17
+
+### Casa con estructura de madera y dos baños en Siminoc
+
+170.000 € · Siminoc, Constanța, Romania · 104 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa con estructura de madera tiene 104 m² y cuenta con salón, cocina con comedor, dos dormitorios, dos vestidores y dos baños, uno de ellos en suite. También dispone de recibidor y cuarto de servicio. La parcela de 795 m² ofrece espacio exterior, y el anuncio describe paredes aisladas y aislamiento en el ático destinados a favorecer la eficiencia energética y el confort térmico. Piden 170.000 € (unos 1.635 €/m²).
+
+https://realhunt.co/es/deal/ro-siminoc-house-170k-2588

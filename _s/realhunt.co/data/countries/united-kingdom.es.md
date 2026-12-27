@@ -1,6 +1,6 @@
 # Casas baratas en el Reino Unido: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 20 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 20 casas es de 95.449 € (1.150 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 198.400 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 19 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 19 casas es de 95.449 € (1.063 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 209.058 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 20 |
+| Casas en RealHunt | 19 |
 | Precio de salida mediano | 95.449 € |
-| Precio mediano por m² | 1.150 € (20 casas de superficie conocida) |
+| Precio mediano por m² | 1.063 € (19 casas de superficie conocida) |
 | Superficie mediana | 85 m² |
-| La más barata y la más cara | 53.797 € · 198.400 € |
+| La más barata y la más cara | 53.797 € · 209.058 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí. |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-kingdom
 
-## Las 20 casas, de mejor a peor nota
+## Las 19 casas, de mejor a peor nota
 
 ### Casa adosada de tres dormitorios con habitación abuhardillada en Shildon
 
@@ -146,14 +146,6 @@ Una casa adosada de dos dormitorios en Peterlee, County Durham, dentro del alcan
 
 https://realhunt.co/es/deal/gb-peterlee-townhouse-72k-40eb
 
-### Casa adosada central de dos dormitorios con patio trasero cerca del centro de Bishop Auckland
-
-89.661 € · Bishop Auckland, County Durham · 78 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-18
-
-Una casa adosada central de dos dormitorios de aproximadamente 78 m² en Queens Road en Bishop Auckland, Condado de Durham, a corta distancia a pie del centro de la ciudad y vendida sin cadena de ventas posterior. Un recibidor de entrada, una sala de estar, un comedor y una cocina en la planta baja; un dormitorio principal, un segundo dormitorio y un cuarto de baño familiar en la planta superior; calefacción central de gas. Aparcamiento en la calle al frente y un patio bajo mantenimiento en la parte trasera con puerta al callejón. La carretera A688 lleva a la A1(M), con autobuses y trenes a Darlington, Durham y Newcastle. Precio solicitado 75.000 £ (aproximadamente 89.661 €), aproximadamente 1.150 €/m².
-
-https://realhunt.co/es/deal/gb-bishop-auckland-house-90k-pf54
-
 ### Casa de dos dormitorios amueblada con vistas al fiordo de Moray en la ciudad portuaria de Macduff
 
 126.500 € · Macduff, Aberdeenshire · 70 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-11-18
@@ -186,14 +178,6 @@ Un espacioso piso en planta baja de tres dormitorios de aproximadamente 88 m² e
 
 https://realhunt.co/es/deal/gb-rothesay-flat-102k-hkaa
 
-### Casa adosada de dos dormitorios renovada con garaje en el histórico Greyabbey, Irlanda del Norte
-
-195.400 € · Greyabbey, Northern Ireland · 80 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-11-20
-
-Se pide £169,950 (aproximadamente €195,400) por una casa adosada de 80 m² en el corazón del histórico Greyabbey, completamente renovada en los últimos cinco años. En la planta baja hay un salón comedor de planta abierta luminoso, una cocina moderna con electrodomésticos integrados y un WC. En la planta superior hay dos dormitorios dobles, el principal con baño en suite, más un cuarto de baño familiar. Un garaje y taller sustancial se sitúan detrás de la casa, con aparcamiento en la calle al frente. Es llave en mano y se vende como vivienda o base de vacaciones; actualmente se gestiona como alquiler vacacional. Contribuciones £1,299 al año.
-
-https://realhunt.co/es/deal/uk-greyabbey-renovated-end-terrace-garage-170k
-
 ### Cottage de dos dormitorios con garaje y entrada doble en la aldea de Cockfield
 
 119.549 € · Cockfield, County Durham · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-18
@@ -209,3 +193,11 @@ https://realhunt.co/es/deal/gb-cockfield-cottage-120k-0urb
 Una cottage terraced tradicional en el centro de Whithorn, en el extremo más al suroeste de Escocia. 67 m² con dos dormitorios bien proporcionados, una sala de estar con una estufa de leña y una cocina moderna recientemente reformada. Detrás de la casa, unos escalones suben a un gran jardín cerrado con césped cuidado, plantas maduras, un área de estar pavimentada elevada, un invernadero y un generoso anexo. Propiedad absoluta, agua corriente y alcantarillado de la red, calefacción eléctrica. Pidiendo ofertas superiores a 105.000 £ (aproximadamente 121.000 €), alrededor de 1.800 €/m². Banda A del impuesto municipal, la banda más baja.
 
 https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k
+
+### Casa rural reformada con estufa de leña en Filey
+
+209.058 € · Filey, Yorkshire, United Kingdom · 70 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa rural independiente de dos dormitorios tiene 70 m², con una zona diáfana de estar y comedor, cocina equipada y aseo en la planta baja. Reformada en 2022, cuenta con una estufa de leña y puertas francesas que dan a un patio trasero, y la costa está cerca. Piden 175.000 GBP, unos 209.058 € (unos 2.987 €/m²).
+
+https://realhunt.co/es/deal/uk-filey-cottage-209k-2542

@@ -176,10 +176,10 @@ Esta casa de verano de troncos y dos niveles tiene tres dormitorios y se puede u
 
 https://realhunt.co/es/deal/ee-pihlaspea-log-cottage-near-beach-229k
 
-### Casa de troncos renovada de 2 dormitorios con patio cerrado en Rakvere, condado de Lääne-Viru
+### Casa reformada en una amplia parcela en Tallinn
 
-179.000 € · Rakvere, Lääne-Viru County · 91 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-10
+220.000 € · Tallinn, Harjumaa, Estonia · 118 m² · nota RealHunt 75 · añadida el 2026-12-27
 
-Esta casa de troncos renovada tiene una cocina y sala de estar de concepto abierto, dos dormitorios independientes y un vestidor con zona de servicio. El patio cerrado tiene 717 m² y un edificio auxiliar de troncos de 70,7 m² ofrece espacio de almacenamiento. La calefacción funciona con una bomba de calor aire-agua, con el apoyo de una estufa y una cocina de leña. El centro, las escuelas, las guarderías, el hospital, los parques y las instalaciones deportivas están a poca distancia a pie. Precio 179.000 €, unos 1.967 €/m².
+Esta vivienda pareada de dos plantas, construida en 1947, tiene 118 m² de superficie habitable y cuatro estancias, en una parcela de 1.924 m² en el distrito de Nõmme. El anuncio indica que está reformada y menciona un balcón, además de una bomba de calor de aire para la calefacción. Piden 220.000 € (unos 1.864 €/m²).
 
-https://realhunt.co/es/deal/ee-rakvere-renovated-log-house-yard-179k
+https://realhunt.co/es/deal/ee-tallinn-townhouse-220k-893

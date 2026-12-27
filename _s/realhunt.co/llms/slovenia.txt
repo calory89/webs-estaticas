@@ -1,6 +1,6 @@
 # RealHunt: Slovenia
 
-> Homes for sale in Slovenia on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 15 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Slovenia on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 18 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -8,62 +8,66 @@ Source: https://realhunt.co/homes/slovenia
 
 ## Houses for sale in Slovenia
 
-List last changed 20 December 2026. Jump to the homes
+List last changed 27 December 2026. Jump to the homes
 
-14 homes from €29,000 median €112,000
+18 homes from €29,000 median €130,000
 
 ### Three picks from this list
 
-- [Best score€29,000Hilltop house with vineyard viewsGorenjski Vrh, Zavrč196 m² · €148/m² · 20 days on RealHunt](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y)
-- [Cheapest€49,0001906 semi-detached house with a terrace and wood-fired heatingPodvelka, Drava Valley153 m² · 2 bed · €320/m² · 20 days on RealHunt](https://realhunt.co/deal/si-podvelka-house-49k-73qe)
-- [Most space for the money€59,000Spacious 1700s semi-detached village housePodkraj, Ajdovščina195 m² · 3 bed · €303/m² · 20 days on RealHunt](https://realhunt.co/deal/si-podkraj-house-59k-3t2t)
+- [Best score€29,000Hilltop house with vineyard viewsGorenjski Vrh, Zavrč196 m² · €148/m² · 21 days on RealHunt](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y)
+- [Cheapest€49,0001906 semi-detached house with a terrace and wood-fired heatingPodvelka, Drava Valley153 m² · 2 bed · €320/m² · 21 days on RealHunt](https://realhunt.co/deal/si-podvelka-house-49k-73qe)
+- [Most space for the money€59,000Spacious 1700s semi-detached village housePodkraj, Ajdovščina195 m² · 3 bed · €303/m² · 21 days on RealHunt](https://realhunt.co/deal/si-podkraj-house-59k-3t2t)
 
-RealHunt lists 14 houses for sale in Slovenia today, priced from €29,000 to €229,000. The cheapest costs €29,000: [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y), in Gorenjski Vrh (196 m²). The median price is €112,000 (€915/m²), against €106,500 (€783/m²) for the 3292 homes on RealHunt in 46 countries.
+RealHunt lists 18 houses for sale in Slovenia today, priced from €29,000 to €229,000. The cheapest costs €29,000: [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y), in Gorenjski Vrh (196 m²). The median price is €130,000 (€1,040/m²), against €113,000 (€809/m²) for the 3218 homes on RealHunt in 45 countries.
 
 Homes
-14
+18
 
 From
 [€29,000](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y)
 
 Median price
-€112,000
+€130,000
 
 Median per m²
-€915/m²
+€1,040/m²
 
 Median size
-143 m²
+139 m²
 
 Top score
 95
 
-Data of 26 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
-### The 14 homes, best score first
+### The 18 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Slovenia)
 
-- [Score 95€29,000Hilltop house with vineyard viewsGorenjski Vrh, Zavrč196 m² · €148/m² · 20 days on RealHuntA house of about 196 m² on a 268 m² plot on a hilltop in Gorenjski Vrh, Zavrč, with open views over terraced vineyards and forest.](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y)
-- [Score 92€49,0001906 semi-detached house with a terrace and wood-fired heatingPodvelka, Drava Valley153 m² · 2 bed · €320/m² · 20 days on RealHuntA semi-detached house unit of 153 m² built in 1906 in Podvelka, on a 255 m² plot, occupied until recently, with 4 rooms including 2 bedrooms and…](https://realhunt.co/deal/si-podvelka-house-49k-73qe)
-- [Score 91€59,000Spacious 1700s semi-detached village housePodkraj, Ajdovščina195 m² · 3 bed · €303/m² · 20 days on RealHuntA spacious semi-detached house of 194.8 m² net, built in 1700, in the village of Podkraj, Ajdovščina, with 4 rooms including 3 bedrooms on a large…](https://realhunt.co/deal/si-podkraj-house-59k-3t2t)
-- [Score 91€140,000Well maintained detached house with garden and fireplaceSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 28 days on RealHuntThis well maintained detached house, built in 1989, stands on a 1,015 m² plot in a quiet hilly setting.](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
-- [Score 90€55,000Stone house with an outbuilding and yard in the hill village of LigLig, Kanal ob Soči139 m² · €396/m² · 20 days on RealHuntA detached stone house of 139 m² net floor area with its own farm building and yard in Lig, in the hills above the Soča valley near Kanal.](https://realhunt.co/deal/si-lig-house-55k-wbv2)
-- [Score 90€118,000Well maintained 1-bedroom house with garage and views in Podturn, SloveniaPodturn129 m² · 1 bed · €915/m² · 27 days on RealHuntThis detached house, built in 1974, sits on a 2,111 m² plot beneath Boč with open views and privacy.](https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k)
-- [Score 89€149,900Renovated 3-bedroom house with garden and viewsLenart, Slovenske gorice143 m² · 3 bed · €1,048/m² · 27 days on RealHuntThis detached house, built in 1980, had its façade, roof, PVC double-glazed windows and interior installations renovated in 2010.](https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k)
-- [Score 87€229,000Renovated two-flat house with a vineyard and vaulted wine cellarGornja Radgona, Pomurska204 m² · 6 bed · €1,123/m² · 35 days on RealHuntA house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their…](https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
-- [Score 85New€112,000Wooden holiday house with a barn in the hills of HotavljeHotavlje, Gorenja Vas206 m² · €544/m² · 12 days on RealHuntA weekend house of 206 m² on a 430 m² plot in Hotavlje near Gorenja Vas, with a separate wooden barn.](https://realhunt.co/deal/si-hotavlje-house-112k-12e8)
-- [Score 84New€51,000Old wine cottage with a vineyard and a wine cellar on a hilltop beside the Vinarium tower, LendavaLendavske Gorice, Lendava78 m² · 1 bed · €654/m² · 6 days on RealHuntAn older wooden and rammed-earth wine cottage of 78 m² on a hilltop in the Lendava Hills (north-east Slovenia), with views over Lendava and the…](https://realhunt.co/deal/si-lendava-house-51k-3awh)
-- [Score 82New€105,000101 m² home with a covered courtyard in Koritnica, near TolminKoritnica, Tolmin101 m² · €1,040/m² · 12 days on RealHuntA 101 m² home set up as a separate property in a duplex house in a quiet spot in Koritnica near Tolmin, with a covered courtyard and garden shed…](https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo)
-- [Score 82€105,000Restored Prekmurje farmhouse with antique furniture in Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 bed · €1,346/m² · 35 days on RealHuntA traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully…](https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
-- [Score 79€219,000Modern semi-detached house with terraceRanče, Rače–Fram136 m² · €1,610/m² · 16 days on RealHuntThis completed and furnished home was first occupied in 2022 and has 136.10 m² of living area.](https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k)
-- [Score 77€159,0001-bedroom A-frame cottage with river viewsRadlje ob Dravi, Koroška86 m² · 1 bed · €1,849/m² · 16 days on RealHuntThis 86 m² cottage has an open-plan living area, one attic sleeping space and a separate bathroom.](https://realhunt.co/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k)
+- [Score 95€29,000Hilltop house with vineyard viewsGorenjski Vrh, Zavrč196 m² · €148/m² · 21 days on RealHuntA house of about 196 m² on a 268 m² plot on a hilltop in Gorenjski Vrh, Zavrč, with open views over terraced vineyards and forest.](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y)
+- [Score 92€49,0001906 semi-detached house with a terrace and wood-fired heatingPodvelka, Drava Valley153 m² · 2 bed · €320/m² · 21 days on RealHuntA semi-detached house unit of 153 m² built in 1906 in Podvelka, on a 255 m² plot, occupied until recently, with 4 rooms including 2 bedrooms and…](https://realhunt.co/deal/si-podvelka-house-49k-73qe)
+- [Score 91€59,000Spacious 1700s semi-detached village housePodkraj, Ajdovščina195 m² · 3 bed · €303/m² · 21 days on RealHuntA spacious semi-detached house of 194.8 m² net, built in 1700, in the village of Podkraj, Ajdovščina, with 4 rooms including 3 bedrooms on a large…](https://realhunt.co/deal/si-podkraj-house-59k-3t2t)
+- [Score 91€140,000Well maintained detached house with garden and fireplaceSpodnji Ivanjci, Pomurje178 m² · 2 bed · €787/m² · 29 days on RealHuntThis well maintained detached house, built in 1989, stands on a 1,015 m² plot in a quiet hilly setting.](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k)
+- [Score 90€55,000Stone house with an outbuilding and yard in the hill village of LigLig, Kanal ob Soči139 m² · €396/m² · 21 days on RealHuntA detached stone house of 139 m² net floor area with its own farm building and yard in Lig, in the hills above the Soča valley near Kanal.](https://realhunt.co/deal/si-lig-house-55k-wbv2)
+- [Score 90€118,000Well maintained 1-bedroom house with garage and views in Podturn, SloveniaPodturn129 m² · 1 bed · €915/m² · 28 days on RealHuntThis detached house, built in 1974, sits on a 2,111 m² plot beneath Boč with open views and privacy.](https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k)
+- [Score 89€149,900Renovated 3-bedroom house with garden and viewsLenart, Slovenske gorice143 m² · 3 bed · €1,048/m² · 28 days on RealHuntThis detached house, built in 1980, had its façade, roof, PVC double-glazed windows and interior installations renovated in 2010.](https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k)
+- [Score 87€229,000Renovated two-flat house with a vineyard and vaulted wine cellarGornja Radgona, Pomurska204 m² · 6 bed · €1,123/m² · 36 days on RealHuntA house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their…](https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
+- [Score 85New€112,000Wooden holiday house with a barn in the hills of HotavljeHotavlje, Gorenja Vas206 m² · €544/m² · 13 days on RealHuntA weekend house of 206 m² on a 430 m² plot in Hotavlje near Gorenja Vas, with a separate wooden barn.](https://realhunt.co/deal/si-hotavlje-house-112k-12e8)
+- [Score 84New€51,000Old wine cottage with a vineyard and a wine cellar on a hilltop beside the Vinarium tower, LendavaLendavske Gorice, Lendava78 m² · 1 bed · €654/m² · 7 days on RealHuntAn older wooden and rammed-earth wine cottage of 78 m² on a hilltop in the Lendava Hills (north-east Slovenia), with views over Lendava and the…](https://realhunt.co/deal/si-lendava-house-51k-3awh)
+- [Score 83New€159,000Sunny Hilltop Home with Two OutbuildingsPrecetinci236 m² · 5 bed · €674/m² · Added todayThis spacious country house is set on a hill in Precetinci, near Mala Nedelja, in the Slovenske gorice.](https://realhunt.co/deal/si-precetinci-farmhouse-159k-2565)
+- [Score 82New€105,000101 m² home with a covered courtyard in Koritnica, near TolminKoritnica, Tolmin101 m² · €1,040/m² · 13 days on RealHuntA 101 m² home set up as a separate property in a duplex house in a quiet spot in Koritnica near Tolmin, with a covered courtyard and garden shed…](https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo)
+- [Score 82€105,000Restored Prekmurje farmhouse with antique furniture in Ivanjševci, GoričkoIvanjševci, Moravske Toplice (Goričko)78 m² · 1 bed · €1,346/m² · 36 days on RealHuntA traditional Prekmurje house from about 1900 in the quiet village of Ivanjševci in the Goričko hills, close to the Hungarian border, carefully…](https://realhunt.co/deal/si-ivanjsevci-restored-prekmurje-house-goricko-105k)
+- [Score 79€219,000Modern semi-detached house with terraceRanče, Rače–Fram136 m² · €1,610/m² · 17 days on RealHuntThis completed and furnished home was first occupied in 2022 and has 136.10 m² of living area.](https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k)
+- [Score 77New€149,900Detached home with extensive grounds and balconyRadenci, Pomurje84 m² · 3 bed · €1,785/m² · Added todayThis detached rustic house in Radenci has 84 m² of usable area and three bedrooms, with additional rooms and a basement.](https://realhunt.co/deal/si-radenci-house-150k-2576)
+- [Score 77New€189,000Fenced Garden Plot and Single Level HomeMajšperk90 m² · 2 bed · €2,100/m² · Added todayThis well-maintained prefabricated house has 90 m² on one level, with two bedrooms, a bathroom, a separate toilet and an open living area…](https://realhunt.co/deal/si-majsperk-house-189k-2583)
+- [Score 77€159,0001-bedroom A-frame cottage with river viewsRadlje ob Dravi, Koroška86 m² · 1 bed · €1,849/m² · 17 days on RealHuntThis 86 m² cottage has an open-plan living area, one attic sleeping space and a separate bathroom.](https://realhunt.co/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k)
+- [Score 76New€130,000House with Fenced 1,900 m² Plot near Town CentreGornja Radgona, Pomurska79 m² · 1 bed · €1,646/m² · Added todayThe 79 m² house has one bedroom and a conservatory, and sits on approximately 1,900 m² of fenced land.](https://realhunt.co/deal/si-gornja-radgona-house-130k-2558)
 
-### Compare the 14 homes, cheapest first
+### Compare the 18 homes, cheapest first
 
-Median price per m² of this list: €915/m².
+Median price per m² of this list: €1,040/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y) | Gorenjski Vrh, Zavrč | €29,000 | 196 m² | €148/m² | · | 95 | 6 Dec 2026
@@ -75,26 +79,30 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [101 m² home with a covered courtyard in Koritnica, near Tolmin](https://realhunt.co/deal/si-koritnica-apartment-105k-ymvo) | Koritnica, Tolmin | €105,000 | 101 m² | €1,040/m² | · | 82 | 14 Dec 2026
 [Wooden holiday house with a barn in the hills of Hotavlje](https://realhunt.co/deal/si-hotavlje-house-112k-12e8) | Hotavlje, Gorenja Vas | €112,000 | 206 m² | €544/m² | · | 85 | 14 Dec 2026
 [Well maintained 1-bedroom house with garage and views in Podturn, Slovenia](https://realhunt.co/deal/si-podturn-well-maintained-house-views-118k) | Podturn | €118,000 | 129 m² | €915/m² | 1 | 90 | 29 Nov 2026
+[House with Fenced 1,900 m² Plot near Town Centre in Gornja Radgona](https://realhunt.co/deal/si-gornja-radgona-house-130k-2558) | Gornja Radgona, Pomurska | €130,000 | 79 m² | €1,646/m² | 1 | 76 | 27 Dec 2026
 [Well maintained detached house with garden and fireplace in Spodnji Ivanjci, Pomurje](https://realhunt.co/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k) | Spodnji Ivanjci, Pomurje | €140,000 | 178 m² | €787/m² | 2 | 91 | 28 Nov 2026
 [Renovated 3-bedroom house with garden and views in Lenart, Slovenske gorice](https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k) | Lenart, Slovenske gorice | €149,900 | 143 m² | €1,048/m² | 3 | 89 | 29 Nov 2026
+[Detached home with extensive grounds and balcony in Radenci](https://realhunt.co/deal/si-radenci-house-150k-2576) | Radenci, Pomurje | €149,900 | 84 m² | €1,785/m² | 3 | 77 | 27 Dec 2026
+[Sunny Hilltop Home with Two Outbuildings in Precetinci](https://realhunt.co/deal/si-precetinci-farmhouse-159k-2565) | Precetinci | €159,000 | 236 m² | €674/m² | 5 | 83 | 27 Dec 2026
 [1-bedroom A-frame cottage with river views in Radlje ob Dravi, Koroška](https://realhunt.co/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k) | Radlje ob Dravi, Koroška | €159,000 | 86 m² | €1,849/m² | 1 | 77 | 10 Dec 2026
+[Fenced Garden Plot and Single Level Home in Majšperk](https://realhunt.co/deal/si-majsperk-house-189k-2583) | Majšperk | €189,000 | 90 m² | €2,100/m² | 2 | 77 | 27 Dec 2026
 [Modern semi-detached house with terrace in Ranče, Rače–Fram](https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k) | Ranče, Rače–Fram | €219,000 | 136 m² | €1,610/m² | · | 79 | 10 Dec 2026
 [Renovated two-flat house with a vineyard and vaulted wine cellar near Gornja Radgona](https://realhunt.co/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k) | Gornja Radgona, Pomurska | €229,000 | 204 m² | €1,123/m² | 6 | 87 | 21 Nov 2026
 
-### The 14 homes in numbers
+### The 18 homes in numbers
 
-- Size: half of them have 143 m² or more. The largest has 206 m²: [Wooden holiday house with a barn in the hills of Hotavlje](https://realhunt.co/deal/si-hotavlje-house-112k-12e8).
-- Bedrooms: 4 with 1 bedroom, 2 with 2, 2 with 3, 1 with 4 or more; 5 listings do not say.
-- Type: 1 apartment and 12 houses.
-- Setting: 12 in villages.
-- Where: Ajdovščina (1), Drava Valley (1), Gorenja Vas (1), Kanal ob Soči (1), Koroška (1), Lendava (1).
-- Extras named in the listings: 9 with a garden, 10 with a terrace, 6 with a garage, 3 with a fireplace.
-- Scores: 77 to 95 out of 98. The best rated: [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y).
-- Newest, added 20 December 2026: [Old wine cottage with a vineyard and a wine cellar on a hilltop beside the Vinarium tower, Lendava](https://realhunt.co/deal/si-lendava-house-51k-3awh). 12 of these homes were added in the last 30 days.
+- Size: half of them have 139 m² or more. The largest has 236 m²: [Sunny Hilltop Home with Two Outbuildings in Precetinci](https://realhunt.co/deal/si-precetinci-farmhouse-159k-2565).
+- Bedrooms: 5 with 1 bedroom, 3 with 2, 3 with 3, 2 with 4 or more; 5 listings do not say.
+- Type: 1 apartment and 16 houses.
+- Setting: 14 in villages, 2 in towns.
+- Where: Pomurje (2), Pomurska (2), Ajdovščina (1), Drava Valley (1), Gorenja Vas (1), Kanal ob Soči (1).
+- Extras named in the listings: 10 with a garden, 12 with a terrace, 6 with a garage, 3 with a fireplace.
+- Scores: 76 to 95 out of 98. The best rated: [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y).
+- Newest, added 27 December 2026: [Sunny Hilltop Home with Two Outbuildings in Precetinci](https://realhunt.co/deal/si-precetinci-farmhouse-159k-2565). 16 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €29,000 to €59,000, 5 homes with a median of 153 m², most often 1 bedroom; from €105,000 to €118,000, 4 homes with a median of 129 m², most often 1 bedroom; from €140,000 to €229,000, 5 homes with a median of 143 m², most often 1 bedroom.
+Split into three groups of the same size by asking price: from €29,000 to €105,000, 6 homes with a median of 153 m², most often 1 bedroom; from €105,000 to €149,900, 6 homes with a median of 143 m², most often 1 bedroom; from €149,900 to €229,000, 6 homes with a median of 136 m², most often 1 bedroom.
 
 ### Median price by region in Slovenia
 
@@ -108,11 +116,13 @@ Moravske Toplice (Goričko) | 1 | €105,000
 Tolmin | 1 | €105,000
 Gorenja Vas | 1 | €112,000
 Podturn | 1 | €118,000
-Pomurje | 1 | €140,000
+Pomurje | 2 | €149,900
 Slovenske gorice | 1 | €149,900
 Koroška | 1 | €159,000
+Precetinci | 1 | €159,000
+Majšperk | 1 | €189,000
 Rače–Fram | 1 | €219,000
-Pomurska | 1 | €229,000
+Pomurska | 2 | €229,000
 
 ### Buying costs and rules for foreigners in Slovenia
 
@@ -126,13 +136,13 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- As a group these homes score lowest on price (54/100 on average) and highest on distance to an airport (92/100).
+- As a group these homes score lowest on price (48/100 on average) and highest on distance to an airport (93/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Slovenia cost?
 
-Asking prices run from €29,000 to €229,000 across 14 homes. The median is €112,000, or €915/m².
+Asking prices run from €29,000 to €229,000 across 18 homes. The median is €130,000, or €1,040/m².
 
 #### What is the cheapest house for sale in Slovenia?
 
@@ -144,23 +154,25 @@ Yes for citizens of EU, EEA and OECD countries (such as the United States, the U
 
 ### More searches in Slovenia
 
-By budget [Under €80,000 5](https://realhunt.co/homes/slovenia/under-80000) [Under €150,000 11](https://realhunt.co/homes/slovenia/under-150000)
+By budget [Under €80,000 5](https://realhunt.co/homes/slovenia/under-80000) [Under €150,000 13](https://realhunt.co/homes/slovenia/under-150000) [Under €200,000 16](https://realhunt.co/homes/slovenia/under-200000)
 
-By setting [Village houses 12](https://realhunt.co/homes/slovenia/village-houses)
+By setting [Village houses 14](https://realhunt.co/homes/slovenia/village-houses)
 
-By type [Houses 12](https://realhunt.co/homes/slovenia/houses)
+By type [Houses 16](https://realhunt.co/homes/slovenia/houses)
 
-By feature [With a garden 9](https://realhunt.co/cheap-houses/with-garden-in-slovenia) [With a terrace 10](https://realhunt.co/cheap-houses/with-a-terrace-in-slovenia) [With land 5](https://realhunt.co/cheap-houses/with-land-in-slovenia) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-slovenia) [With a garage 6](https://realhunt.co/cheap-houses/with-garage-in-slovenia) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-slovenia) [Near an airport 8](https://realhunt.co/cheap-houses/near-an-airport-in-slovenia) [Under €500/m² 4](https://realhunt.co/cheap-houses/under-500-per-sqm-in-slovenia) [Score 90+ 6](https://realhunt.co/cheap-houses/score-90-plus-in-slovenia) [New this month 12](https://realhunt.co/cheap-houses/new-this-month-in-slovenia) [Over 80 m² 12](https://realhunt.co/cheap-houses/over-80-sqm-in-slovenia) [Over 120 m² 10](https://realhunt.co/cheap-houses/over-120-sqm-in-slovenia)
+By bedrooms [1 bedroom 5](https://realhunt.co/homes/slovenia/1-bedroom)
+
+By feature [With a garden 10](https://realhunt.co/cheap-houses/with-garden-in-slovenia) [With a terrace 12](https://realhunt.co/cheap-houses/with-a-terrace-in-slovenia) [With land 8](https://realhunt.co/cheap-houses/with-land-in-slovenia) [With a fireplace 3](https://realhunt.co/cheap-houses/with-fireplace-in-slovenia) [With a garage 6](https://realhunt.co/cheap-houses/with-garage-in-slovenia) [Olive trees or vines 4](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-slovenia) [Near an airport 9](https://realhunt.co/cheap-houses/near-an-airport-in-slovenia) [Under €500/m² 4](https://realhunt.co/cheap-houses/under-500-per-sqm-in-slovenia) [Score 90+ 6](https://realhunt.co/cheap-houses/score-90-plus-in-slovenia) [New this month 16](https://realhunt.co/cheap-houses/new-this-month-in-slovenia) [Over 80 m² 15](https://realhunt.co/cheap-houses/over-80-sqm-in-slovenia) [Over 120 m² 11](https://realhunt.co/cheap-houses/over-120-sqm-in-slovenia)
 
 Rankings [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-slovenia)
 
 In pounds and dollars [Under £100,000 9](https://realhunt.co/cheap-houses/under-100000-pounds-in-slovenia)
 
-By country [United States 862](https://realhunt.co/homes/united-states) [Denmark 500](https://realhunt.co/homes/denmark) [France 354](https://realhunt.co/homes/france) [Sweden 219](https://realhunt.co/homes/sweden) [Spain 182](https://realhunt.co/homes/spain) [Greece 119](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 86](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Norway 15](https://realhunt.co/homes/norway) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 798](https://realhunt.co/homes/united-states) [Denmark 486](https://realhunt.co/homes/denmark) [France 364](https://realhunt.co/homes/france) [Sweden 246](https://realhunt.co/homes/sweden) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Norway 90](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [Poland 64](https://realhunt.co/homes/poland) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 14 of these 14 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 14 of these 18 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (10), bolha.com (2), green-acres.es (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (10), si.green-acres.com (4), bolha.com (2), green-acres.es (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Slovenia](https://realhunt.co/alerts?country=Slovenia)[Filter and sort these homes](https://realhunt.co/?country=Slovenia#filters)[See these homes on the map](https://realhunt.co/map?country=Slovenia)
 
@@ -172,7 +184,7 @@ Source: https://realhunt.co/data/countries/slovenia.md
 
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 15 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 15 homes is €105,000 (€787 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 27 December 2026, RealHunt lists 18 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 18 homes is €130,000 (€1,040 per m², from the 18 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -181,12 +193,12 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 15 |
-| Median asking price | €105,000 |
-| Median price per m² | €787 (15 homes with a known size) |
-| Median size | 143 m² |
+| Homes on RealHunt | 18 |
+| Median asking price | €130,000 |
+| Median price per m² | €1,040 (18 homes with a known size) |
+| Median size | 139 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median RealHunt score (70 to 98) | 85 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
 | Date of these figures | 27 December 2026 |
@@ -204,7 +216,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 15 homes, best score first
+## The 18 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -286,13 +298,13 @@ An older wooden and rammed-earth wine cottage of 78 m² on a hilltop in the Lend
 
 https://realhunt.co/deal/si-lendava-house-51k-3awh
 
-### Family house with a garden in Jagršče, near Cerkno
+### Sunny Hilltop Home with Two Outbuildings in Precetinci
 
-€81,000 · Jagršče, Cerkno · 144 m² · RealHunt score 83 · added 2026-12-14
+€159,000 · Precetinci, Slovenia · 236 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-27
 
-A 144 m² house on a 422 m² plot in Jagršče near Cerkno, with a kitchen, living room and extra room downstairs and three rooms plus an open space upstairs, a front garden and a small store behind. It needs renovation. Photos show a classic house on a quiet hillside lane. Asking €81,000, about €562/m².
+This spacious country house is set on a hill in Precetinci, near Mala Nedelja, in the Slovenske gorice. The advert lists five bedrooms and a total plot of 7,174 m², with two outbuildings included in the property. It describes a sunny position and peaceful rural surroundings, but does not provide further details about the house's room layout or condition. Asking €159,000 (about €674/m²).
 
-https://realhunt.co/deal/si-jagrsce-house-81k-p0zc
+https://realhunt.co/deal/si-precetinci-farmhouse-159k-2565
 
 ### 101 m² home with a covered courtyard in Koritnica, near Tolmin
 
@@ -318,6 +330,14 @@ This completed and furnished home was first occupied in 2022 and has 136.10 m² 
 
 https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k
 
+### Detached home with extensive grounds and balcony in Radenci
+
+€149,900 · Radenci, Pomurje, Slovenia · 84 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This detached rustic house in Radenci has 84 m² of usable area and three bedrooms, with additional rooms and a basement. Its adjoining plot measures 10,321 m², and the house has a balcony overlooking the surrounding area. The advert describes a peaceful location with natural light and a pleasant atmosphere throughout the year. Asking €149,900 (about €1,785/m²).
+
+https://realhunt.co/deal/si-radenci-house-150k-2576
+
 ### 1-bedroom A-frame cottage with river views in Radlje ob Dravi, Koroška
 
 €159,000 · Radlje ob Dravi, Koroška · 86 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
@@ -325,3 +345,19 @@ https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k
 This 86 m² cottage has an open-plan living area, one attic sleeping space and a separate bathroom. Its outdoor spaces include a balcony, loggia, terrace and lawn, with two parking spaces. The home has panoramic river views and combines electric central heating with a solid-fuel stove. Asking €159,000, about €1,849/m².
 
 https://realhunt.co/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k
+
+### Fenced Garden Plot and Single Level Home in Majšperk
+
+€189,000 · Majšperk, Slovenia · 90 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This well-maintained prefabricated house has 90 m² on one level, with two bedrooms, a bathroom, a separate toilet and an open living area connecting the kitchen, dining room and lounge. The fenced 1,000 m² plot includes a landscaped vegetable garden, and the living area opens onto a terrace. A small cellar and an outside-entry utility room provide additional storage. Asking €189,000 (about €2,100/m²).
+
+https://realhunt.co/deal/si-majsperk-house-189k-2583
+
+### House with Fenced 1,900 m² Plot near Town Centre in Gornja Radgona
+
+€130,000 · Gornja Radgona, Pomurska, Slovenia · 79 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+
+The 79 m² house has one bedroom and a conservatory, and sits on approximately 1,900 m² of fenced land. It is in a peaceful location about a five-minute walk from Gornja Radgona town centre, and the advert notes the option to build a new house while keeping the existing one. Asking €130,000 (about €1,646/m²).
+
+https://realhunt.co/deal/si-gornja-radgona-house-130k-2558

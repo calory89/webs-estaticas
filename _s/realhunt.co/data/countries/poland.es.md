@@ -1,6 +1,6 @@
 # Casas baratas en Polonia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 75 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 75 casas es de 71.971 € (776 € por m², calculado con las 75 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 64 casas en venta en Polonia, revisadas una a una por una persona. En Polonia, el precio de salida mediano de esas 64 casas es de 71.971 € (684 € por m², calculado con las 64 casas de superficie conocida); la más barata cuesta 26.722 € y la más cara, 226.337 €. Los impuestos y gastos de compra suman alrededor del 2,5–4% del precio de una casa en Polonia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/poland · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/poland.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 75 |
+| Casas en RealHunt | 64 |
 | Precio de salida mediano | 71.971 € |
-| Precio mediano por m² | 776 € (75 casas de superficie conocida) |
-| Superficie mediana | 110 m² |
+| Precio mediano por m² | 684 € (64 casas de superficie conocida) |
+| Superficie mediana | 127 m² |
 | La más barata y la más cara | 26.722 € · 226.337 € |
 | Nota RealHunt mediana (de 70 a 98) | 86 |
 | Impuestos y gastos de compra | 2,5–4% del precio (cifras de 2026) |
@@ -45,7 +45,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/poland
 
-## Las 75 casas, de mejor a peor nota
+## Las 64 casas, de mejor a peor nota
 
 ### Piso de 127 m² con cuatro estancias, logia y despensa en Bytom
 
@@ -94,14 +94,6 @@ https://realhunt.co/es/deal/pl-rumia-well-maintained-house-garden-fireplace-50k
 Un dúplex de 65 m² que se vive como una casa: planta baja y otra bajo cubierta, jardín propio, garaje y caseta. Suelos nuevos, armarios empotrados y baño moderno con ducha. Precio 235.000 zł (unos 53.693 €). A unos 825 €/m² está aproximadamente un 47% por debajo de la mediana de pisos en venta en Jędrzejów (6.805 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-jedrzejow-54k-977114
-
-### Ático de diseño con vigas de madera y aire acondicionado en Bytom
-
-68.316 € · Śródmieście, Bytom · 74 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-10-13
-
-74 m² bajo cubierta de un edificio en el centro de Bytom, con patio cerrado con portón: salón con cocina abierta, dormitorios, baño en negro y vigas de madera originales. Se vende totalmente amueblado y con aire acondicionado; el tejado se rehízo hace dos años. Precio 299.000 zł (unos 68.316 €). A unos 921 €/m² está aproximadamente un 16% por debajo de la mediana de pisos en venta en Bytom (4.783 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-bytom-68k-687710
 
 ### Casa de ladrillo en el campo en 1.900 m² junto a campos abiertos en Masuria
 
@@ -191,14 +183,6 @@ Una casa independiente de dos plantas construida en 1982 con materiales duradero
 
 https://realhunt.co/es/deal/pl-winiary-house-59k-30h8
 
-### Dúplex restaurado con ladrillo visto y vigas en Ostróda
-
-68.316 € · Ostróda, Warmia-Masuria · 60 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-10-13
-
-88 m² de suelo (60 m² útiles) en dos plantas en un edificio restaurado de solo seis viviendas en el centro de Ostróda: cocina azul marino, ladrillo visto, vigas de madera, ventanas de tejado y trastero de 16 m². Reforma integral, se vende amueblado. Ostróda es un pueblo de lagos. Precio 299.000 zł (unos 68.316 €). A unos 1.139 €/m² está aproximadamente un 25% por debajo de la mediana de pisos en venta en Ostróda (6.606 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-ostroda-68k-805099
-
 ### Amplio piso de 89 m² con suelos de madera en Wałbrzych
 
 72.885 € · Stary Zdrój, Wałbrzych · 89 m² · 3 dormitorios · nota RealHunt 90 · añadida el 2026-10-13
@@ -214,14 +198,6 @@ https://realhunt.co/es/deal/pl-walbrzych-73k-831228
 La zona de vivienda está bien mantenida y lista para entrar a vivir, y las habitaciones de la primera planta se encuentran en buen estado. La casa tiene una superficie construida de unos 240 m², con cuatro habitaciones, una cocina, un baño, un amplio vestíbulo y una cocina y un baño adicionales en la planta baja. Una gran terraza cubierta da acceso a la zona de vivienda. Una sección independiente con entrada propia cuenta con tres habitaciones y un baño, y puede usarse como oficina, punto de servicio o adaptarse para uso residencial. Hay dos naves de garaje y taller, una de ellas con foso de inspección, un patio pavimentado con entrada separada y un sistema fotovoltaico de 9 kW que abastece toda la propiedad. La parcela mide unos 4.700 m², y unas 6,9 hectáreas de terreno contiguo pueden adquirirse por separado. Precio €226.337, unos €943/m².
 
 https://realhunt.co/es/deal/pl-majdan-borowski-home-business-workshop-226k
-
-### Piso de cuatro estancias con balcón y trastero en Bielsk Podlaski
-
-55.978 € · Bielsk Podlaski, Podlaskie · 61 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-10-13
-
-60,6 m² en la 4ª planta de un bloque aislado en la calle Ogrodowa: salón con balcón, tres habitaciones, cocina independiente, baño con bañera, aseo aparte y trastero de 5 m². Doble orientación y luminoso; los acabados son antiguos pero funcionan. Precio 245.000 zł (unos 55.978 €). A unos 924 €/m² está aproximadamente un 27% por debajo de la mediana de pisos en venta en Bielsk Podlaski (5.521 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-bielsk-podlaski-56k-483418
 
 ### Parte de un palacio de preguerra con 2 hectáreas de terreno en Bronowo
 
@@ -279,30 +255,6 @@ Una casa independiente de dos plantas de aproximadamente 200 m² en el pueblo de
 
 https://realhunt.co/es/deal/pl-lutynka-house-57k-vplf
 
-### Piso de cuatro estancias con balcón en un bloque aislado de Bielsk Podlaski
-
-67.402 € · Bielsk Podlaski, Podlaskie · 62 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-13
-
-62 m² en la 4ª planta: salón con balcón, tres habitaciones independientes, cocina totalmente equipada y baño con ducha, más trastero. Doble orientación y luminoso, en un edificio con aislamiento nuevo. Comunidad unos 507 zł al mes. Precio 295.000 zł (unos 67.402 €). A unos 1.084 €/m² está aproximadamente un 14% por debajo de la mediana de pisos en venta en Bielsk Podlaski (5.521 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-bielsk-podlaski-67k-382768
-
-### Reforma a estrenar, cuatro estancias con vistas sobre Brodnica
-
-67.402 € · Brodnica, Kuyavia-Pomerania · 57 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-13
-
-57 m² en 4ª planta, reformado entero este año con todas las instalaciones nuevas, así que es como un piso nuevo: cuatro estancias, cocina luminosa y baño nuevo con ducha. Vistas sobre Brodnica, cerca de colegios y tiendas; la comunidad incluye calefacción y agua. Precio 295.000 zł (unos 67.402 €). A unos 1.182 €/m² está aproximadamente un 20% por debajo de la mediana de pisos en venta en Brodnica (6.500 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-brodnica-67k-064762
-
-### Piso de cuatro estancias con balcón y ascensor en Gniezno
-
-75.398 € · Winiary, Gniezno · 63 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-13
-
-63 m² en la 4ª planta de un edificio con ascensor en Osiedle Piastowskie: cuatro estancias, cocina independiente luminosa, baño, aseo y balcón. Tarima y azulejos en todo el piso, listo para vivir. Precio 330.000 zł (unos 75.398 €). A unos 1.197 €/m² está aproximadamente un 29% por debajo de la mediana de pisos en venta en Gniezno (7.384 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-gniezno-75k-933649
-
 ### Piso con carácter en un edificio de ladrillo de los años 30 en el centro de Hajnówka
 
 75.398 € · Hajnówka, Podlaskie · 77 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-13
@@ -359,14 +311,6 @@ https://realhunt.co/es/deal/pl-dobra-house-68k-62rl
 
 https://realhunt.co/es/deal/pl-radomsko-68k-641050
 
-### Piso de 77 m² con cuatro estancias y cocina moderna en Przasnysz
-
-72.885 € · Przasnysz, Masovia · 77 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-13
-
-77 m² en la 4ª planta con buena distribución: salón grande, tres habitaciones más, cocina moderna equipada y baño. En buen estado, cerca de colegios, tiendas y el centro. Precio 319.000 zł (unos 72.885 €). Unos 947 €/m².
-
-https://realhunt.co/es/deal/pl-przasnysz-73k-780590
-
 ### Casa de los años 60 adosada con garaje y parcela cercada en la calle Traugutta en Myszków
 
 74.098 € · Myszków, Silesia · 171 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -374,14 +318,6 @@ https://realhunt.co/es/deal/pl-przasnysz-73k-780590
 Una casa adosada de 171 m² útiles en una parcela cercada de 327 m² en la calle Traugutta, en una parte tranquila de Myszków (Silesia, Polonia) con buenos enlaces de transporte. Tres niveles (sótano, planta baja elevada y primer piso) con cinco habitaciones, una cocina separada, dos cuartos de baño con inodoros, un ático y un balcón, más un garaje independiente. Construida en los años 60 con ladrillo y bloque; la calefacción es una estufa de carbón, las aguas residuales van a una fosa séptica y las instalaciones de agua, electricidad y gas necesitan ser reemplazadas, con gas ya en la casa. Algunas habitaciones necesitan renovación, otras están utilizables tal como están. Pidiendo alrededor de €74.098 (conversión Green-Acres de złoty), unos €433/m².
 
 https://realhunt.co/es/deal/pl-myszkow-house-74k-xbcd
-
-### Piso de 75 m² recién terminado en la plaza mayor de Dębica
-
-79.968 € · Dębica, Subcarpathia · 75 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-13
-
-75 m² en la 4ª planta de un edificio en la Plaza Mayor (Główny Rynek): tres dormitorios (12, 16 y 9 m²), salón de 32 m² con cocina abierta, vestidor y baño nuevo tipo mármol. Además hay un desván que se podría convertir en espacio habitable. Precio 350.000 zł (unos 79.968 €). A unos 1.066 €/m² está aproximadamente un 31% por debajo de la mediana de pisos en venta en Dębica (6.732 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-debica-80k-628111
 
 ### Casa de 5 dormitorios con jardín ajardinado en Krzywopłoty, meseta de Cracovia-Częstochowa
 
@@ -430,22 +366,6 @@ https://realhunt.co/es/deal/pl-warmatowice-house-68k-x1f3
 62 m² en la última planta (4ª): cuatro estancias, cocina independiente, baño y aseo, y trastero. La agencia lo anuncia listo para entrar a vivir y el precio es negociable. Precio 319.000 zł (unos 72.885 €). A unos 1.168 €/m² está aproximadamente un 3% por debajo de la mediana de pisos en venta en Jarocin (5.270 zł/m², muestra de Morizon, octubre de 2026).
 
 https://realhunt.co/es/deal/pl-jarocin-73k-877413
-
-### Tres dormitorios y salón recién reformados junto a Manufaktura en Łódź
-
-76.084 € · Polesie, Łódź · 47 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-13
-
-47 m² en la 3ª planta de un edificio rehabilitado junto a Manufaktura y la plaza Hallera: tres habitaciones independientes y zona de estar, cocina equipada y baño moderno con ducha. Electricidad y fontanería nuevas. Precio 333.000 zł (unos 76.084 €). A unos 1.619 €/m² está aproximadamente un 12% por debajo de la mediana de pisos en venta en Łódź (8.011 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-lodz-76k-708515
-
-### Cuatro estancias reformadas con techos de 3,3 m en el centro de Łódź
-
-77.455 € · Stare Polesie, Łódź · 47 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-13
-
-46,7 m² en la 3ª planta de un edificio de 1910 bien cuidado en Polesie: tres habitaciones independientes, comedor, cocina nueva y baño moderno con ducha de obra. Reforma integral, techos altos, a 8 km del aeropuerto de Łódź. Algunas fotos son decoración virtual. Precio 339.000 zł (unos 77.455 €). A unos 1.657 €/m² está aproximadamente un 9% por debajo de la mediana de pisos en venta en Łódź (8.011 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-lodz-77k-629717
 
 ### Piso familiar de 72 m² con balcón listo para vivir en Olecko
 
@@ -550,14 +470,6 @@ https://realhunt.co/es/deal/pl-ostrowiec-swietokrzyski-77k-057950
 Una casa adosada de una sola planta de aproximadamente 100 m² en una calle tranquila de casas adosadas en Poręba cerca de Zawiercie (Silesia, Polonia). Tres habitaciones grandes, una cocina, un baño, un pasillo y un porche de entrada, un sótano completo y una buhardilla alta en toda la casa que podría convertirse en más habitaciones, además un garaje grande y alto. Electricidad trifásica, agua, calefacción central de gas y una fosa séptica en una parcela completamente cercada de 970 m². Necesita reformas. Precio de salida aproximadamente €77.701 (conversión de Green-Acres de złoty), aproximadamente €777/m².
 
 https://realhunt.co/es/deal/pl-poreba-house-78k-v0nb
-
-### Piso de cuatro estancias totalmente amueblado con gas en Namysłów
-
-79.740 € · Namysłów, Opole · 56 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-10-13
-
-55,5 m² en planta baja en la calle Pocztowa, acabados de buen nivel: cuatro habitaciones, cocina blanca equipada y baño con ducha y lavadora. Se vende totalmente equipado (ahora con dos camas por habitación para alquiler a trabajadores), calefacción de gas y comunidad baja. Precio 349.000 zł (unos 79.740 €). A unos 1.437 €/m² está aproximadamente un 6% por debajo de la mediana de pisos en venta en Namysłów (6.704 zł/m², muestra de Morizon, octubre de 2026).
-
-https://realhunt.co/es/deal/pl-namyslow-80k-909104
 
 ### Casa de ladrillo y piedra con sótano y edificios anexos en 5.576 m² cerca de los lagos Pogoria
 

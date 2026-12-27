@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 28 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 28 casas es de 63.182 € (347 € por m², calculado con las 27 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 226.586 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 38 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 38 casas es de 138.349 € (488 € por m², calculado con las 37 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 225.026 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 28 |
-| Precio de salida mediano | 63.182 € |
-| Precio mediano por m² | 347 € (27 casas de superficie conocida) |
-| Superficie mediana | 170 m² |
-| La más barata y la más cara | 16.139 € · 226.586 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| Casas en RealHunt | 38 |
+| Precio de salida mediano | 138.349 € |
+| Precio mediano por m² | 488 € (37 casas de superficie conocida) |
+| Superficie mediana | 167 m² |
+| La más barata y la más cara | 16.139 € · 225.026 € |
+| Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 28 casas, de mejor a peor nota
+## Las 38 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con veranda larga cerca de Pipa Beach
 
@@ -147,6 +147,14 @@ Dos casas en una parcela de 400 m² en el barrio Germano de Santana de Parnaíba
 
 https://realhunt.co/es/deal/br-santana-de-parnaiba-house-63k-axve
 
+### Casa de campo con gran jardín y piscina en una amplia finca en Mairiporã
+
+190.244 € · Mairiporã, São Paulo, Brazil · 410 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+La propiedad tiene 410 m² construidos en una parcela de 2.268 m², con tres dormitorios en la casa principal y una vivienda independiente para el encargado. Cuenta con piscina, jardín, chimenea, salón de fiestas, zonas de barbacoa y aparcamiento cubierto para dos vehículos. El anuncio también menciona árboles frutales, dos pozos y suministro de agua de Sabesp, y la sitúa a 1 km de la autopista Fernão Dias. Piden 1.150.000 BRL, unos 190.244 € (unos 464 €/m²).
+
+https://realhunt.co/es/deal/br-mairipora-farmhouse-190k-2507
+
 ### Dos casas amuebladas en una parcela con sala de fiestas y aparcamiento para seis en Pirapora do Bom Jesus
 
 48.601 € · Pirapora do Bom Jesus, São Paulo · 140 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
@@ -162,14 +170,6 @@ https://realhunt.co/es/deal/br-pirapora-do-bom-jesus-house-49k-0t6t
 Una casa adosada de 223 m² en una parcela de 220 m² en Bady Bassitt (São Paulo, Brasil). Tres dormitorios, incluyendo una suite principal con vestidor, tres cuartos de baño, una sala de estar con dos áreas, una cocina, un comedor, un estudio, una zona de ocio con barbacoa y armarios empotrados, y aparcamiento en garaje para seis coches. Pidiendo unos 76.142 € (conversión de Green-Acres de reales), unos 341 €/m².
 
 https://realhunt.co/es/deal/br-bady-bassitt-house-76k-twyd
-
-### Casa de 4 dormitorios con piscina y vistas al mar en Porto Seguro, Bahia
-
-226.586 € · Porto Seguro, Bahia · 250 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
-
-La casa tiene 250 m² construidos, con salón, cocina con armarios empotrados y cuatro dormitorios. Su zona de ocio incluye un balcón gourmet, barbacoa y piscina. El mirador del condominio tiene vistas al mar y la casa dispone de dos plazas de aparcamiento cubiertas. Precio 226.586 €, unos 906 €/m².
-
-https://realhunt.co/es/deal/br-porto-seguro-house-pool-sea-views-227k
 
 ### Casa de una planta con tres dormitorios y zona de barbacoa en Jardim Primavera, Bady Bassitt
 
@@ -195,6 +195,22 @@ La casa cuenta con cuatro suites, dos salones y una cocina funcional. Los salone
 
 https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-170k
 
+### Casa reformada con jardín cerca del centro comercial en Cotia
+
+147.233 € · Cotia, São Paulo, Brazil · 122 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa de 122 m² tiene un dormitorio, dos baños y dos plazas de aparcamiento en una parcela inclinada de 440 m². El anuncio la describe como totalmente equipada y reformada, en un condominio cerrado junto al centro comercial Shopping Granja Vianna, con acceso a la vía de circunvalación Mário Covas. La parcela cuenta con jardín con césped, zonas pavimentadas y escaleras que conectan cuatro niveles. Piden 890.000 BRL, unos 147.233 € (unos 1.207 €/m²).
+
+https://realhunt.co/es/deal/br-cotia-house-147k-2512
+
+### Jardín con árboles frutales y lago comunitario en Cotia
+
+215.059 € · Cotia, São Paulo, Brazil · 183 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa de una sola planta, de 183 m², tiene tres dormitorios, uno de ellos en suite, tres baños y aparcamiento para dos coches. Se encuentra en una parcela de 508 m² con jardín ajardinado, vegetación consolidada y árboles frutales, dentro de una comunidad cerrada con lago y seguridad las 24 horas. Piden 1.300.000 BRL, unos 215.059 € (unos 1.175 €/m²).
+
+https://realhunt.co/es/deal/br-cotia-house-215k-2520
+
 ### Casa de 2 dormitorios con piscina, veranda y jardín en Araruama
 
 27.394 € · Boa Perna, Araruama, Rio de Janeiro · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-14
@@ -202,6 +218,14 @@ https://realhunt.co/es/deal/br-armacao-dos-buzios-house-backyard-beach-buzios-17
 Una casa con piscina privada y una gran zona exterior en Boa Perna, Araruama, estado de Rio de Janeiro. Sala, 2 dormitorios, cocina, un baño completo y un baño exterior, una veranda, un jardín y estacionamiento abierto para 3 coches. Se acepta financiación bancaria. Se pide €27.394.
 
 https://realhunt.co/es/deal/br-boa-perna-house-27k-crae
+
+### Casa con piscina comunitaria y tres dormitorios en Carapicuíba
+
+211.170 € · Carapicuíba, São Paulo, Brazil · 183 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de Santa Lúcia tiene 183 m² construidos en una parcela de 344 m². Dispone de tres dormitorios, uno de ellos en suite, tres baños y tres plazas de aparcamiento. El anuncio también menciona una piscina comunitaria y una zona de juegos cubierta en el área común, y describe la calle como apartada. Piden 211.170 € (unos 1.154 €/m²).
+
+https://realhunt.co/es/deal/br-carapicuiba-house-211k-2500
 
 ### Casa de 3 dormitorios con terraza privada en Armação dos Búzios, Rio de Janeiro
 
@@ -219,6 +243,22 @@ Una casa de 4 dormitorios bellamente decorada en una comunidad privada en el bar
 
 https://realhunt.co/es/deal/br-cabral-house-149k-cwf6
 
+### Casa de una planta con piscina y jardín en Cotia
+
+162.121 € · Cotia, São Paulo, Brazil · 126 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de una planta tiene 126 m² construidos en una parcela de 251 m² y tres dormitorios, uno de ellos en suite con vestidor. La vivienda se describe como soleada, luminosa y bien ventilada, y cuenta con jardín. El condominio tiene acceso controlado, seguridad las 24 horas, piscinas, zonas de barbacoa, gimnasio y parque infantil. Piden 980.000 BRL, unos 162.121 € (unos 1.287 €/m²).
+
+https://realhunt.co/es/deal/br-cotia-house-162k-2504
+
+### Casa con piscina y tres dormitorios con baño en suite en Armação dos Búzios
+
+213.405 € · Armação dos Búzios, Rio de Janeiro, Brazil · 200 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta casa de reciente construcción tiene 200 m², tres dormitorios en suite, una cocina comunicada con las zonas de comedor y estar, y aparcamiento para dos vehículos. La parcela de 450 m² incluye césped, piscina, veranda y pérgola. La vivienda está en una comunidad cerrada con seguridad las 24 horas; el anuncio también menciona un lavadero y un aseo de cortesía. Piden 1.290.000 BRL, unos 213.405 € (unos 1.067 €/m²).
+
+https://realhunt.co/es/deal/br-armacao-dos-buzios-house-213k-2514
+
 ### Villa amueblada de 3 dormitorios con terraza y vistas al verde en Tibau do Sul, Rio Grande do Norte
 
 224.100 € · Tibau do Sul, Rio Grande do Norte · 180 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-10
@@ -226,6 +266,14 @@ https://realhunt.co/es/deal/br-cabral-house-149k-cwf6
 Esta villa amueblada tiene 3 dormitorios, incluidos 2 en suite, y 3 baños. Cuenta con una amplia terraza con vistas al verde y un balcón. El condominio arbolado tiene 2 áreas de ocio, y la vivienda está a 1 km del centro de Pipa. Precio 224.100 €, unos 1.245 €/m².
 
 https://realhunt.co/es/deal/br-tibau-do-sul-furnished-villa-green-views-224k
+
+### Casa con cuatro dormitorios y piscina cerca de la playa de Manguinhos en Armação dos Búzios
+
+175.356 € · Armação dos Búzios, Rio de Janeiro, Brazil · 138 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de 138 m² en un condominio tiene cuatro dormitorios, uno en suite y otro en un altillo, además de un salón comunicado con la cocina. Cuenta con un baño compartido, lavadero cubierto y dos plazas de aparcamiento. Los residentes tienen acceso a piscinas para adultos y niños, pistas deportivas y otras zonas comunes de ocio; la playa de Manguinhos está a pocos minutos. Piden 1.060.000 BRL, unos 175.356 € (unos 1.271 €/m²).
+
+https://realhunt.co/es/deal/br-armacao-dos-buzios-house-175k-2515
 
 ### Casa de 2 dormitorios con jardín y piscina en São José, Búzios
 
@@ -251,6 +299,30 @@ Esta casa de nueva construcción tiene 3 dormitorios, uno de ellos en suite, y u
 
 https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k
 
+### Casa en un entorno tranquilo cerca de la playa de Manguinhos en Armação dos Búzios
+
+162.121 € · Armação dos Búzios, Rio de Janeiro, Brazil · 90 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa en condominio de 90 m² tiene dos dormitorios, uno principal con balcón, además de una habitación contigua que puede utilizarse como tercer dormitorio o despacho. El anuncio describe un salón con dos ambientes, cocina abierta, dos baños y zona de servicio. Está en un barrio residencial tranquilo, cerca de tiendas y de la playa de Manguinhos. Piden 980.000 BRL, unos 162.121 € (unos 1.801 €/m²).
+
+https://realhunt.co/es/deal/br-armacao-dos-buzios-house-162k-2502
+
+### Casa con tres dormitorios con baño privado cerca de la playa de Geribá en Armação dos Búzios
+
+195.207 € · Armação dos Búzios, Rio de Janeiro, Brazil · 91 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa de 91 m² tiene tres dormitorios en suite, un aseo de cortesía, un salón conectado con la cocina, un balcón y una zona de servicio. El anuncio indica que está totalmente reformada y lista para entrar a vivir. Se encuentra a 400 metros de la playa de Geribá y el condominio cuenta con piscina y campo de fútbol. Piden 1.180.000 BRL, unos 195.207 € (unos 2.145 €/m²).
+
+https://realhunt.co/es/deal/br-armacao-dos-buzios-house-195k-2505
+
+### Tres dormitorios con baño en una casa de una urbanización cerrada en Armação dos Búzios
+
+196.862 € · Armação dos Búzios, Rio de Janeiro, Brazil · 120 m² · 4 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa de 120 m² tiene cuatro dormitorios, tres de ellos en suite, y se describe como totalmente reformada y lista para entrar a vivir. Cuenta con salón conectado a una cocina americana, balcón, zona de servicio y plaza de aparcamiento, en una comunidad cerrada de la zona de Bosque de Geribá. Piden 1.190.000 BRL, unos 196.862 € (unos 1.641 €/m²).
+
+https://realhunt.co/es/deal/br-armacao-dos-buzios-house-197k-2501
+
 ### Casa de 3 dormitorios cerca de la playa de Geribá en Armação dos Búzios, Rio de Janeiro
 
 191.688 € · Armação dos Búzios, Rio de Janeiro · 95 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-10
@@ -258,3 +330,11 @@ https://realhunt.co/es/deal/br-armacao-dos-buzios-new-house-private-pool-134k
 La casa tiene 3 dormitorios, salón, cocina abierta y 1 baño. Entre sus espacios exteriores hay una veranda, una zona gourmet y un área de servicio. Está a 400 metros de la playa de Geribá y dispone de 1 plaza de aparcamiento. El condominio cuenta con piscina y campo de fútbol. Precio 186.124 €, unos 1.959 €/m².
 
 https://realhunt.co/es/deal/br-armacao-dos-buzios-house-near-geriba-beach-186k
+
+### Casa con jardín y porche a 350 metros de la playa de Geribá en Armação dos Búzios
+
+211.750 € · Armação dos Búzios, Rio de Janeiro, Brazil · 100 m² · 4 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa de 100 m² tiene cuatro dormitorios y tres baños, incluido un dormitorio en suite en la planta superior. La planta baja cuenta con un porche con vistas a un pequeño jardín privado, salón conectado con la cocina, otra zona de estar y un dormitorio. El condominio tiene 32 casas y la vivienda está a unos 350 metros de la playa de Geribá. Piden 1.280.000 BRL, unos 211.750 € (unos 2.118 €/m²).
+
+https://realhunt.co/es/deal/br-armacao-dos-buzios-house-212k-2503

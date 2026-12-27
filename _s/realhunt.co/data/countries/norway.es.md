@@ -1,6 +1,6 @@
 # Casas baratas en Noruega: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 15 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 15 casas es de 149.647 € (649 € por m², calculado con las 14 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 215.679 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 90 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 90 casas es de 183.008 € (2.672 € por m², calculado con las 89 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 262.780 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 15 |
-| Precio de salida mediano | 149.647 € |
-| Precio mediano por m² | 649 € (14 casas de superficie conocida) |
-| Superficie mediana | 237 m² |
-| La más barata y la más cara | 65.431 € · 215.679 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| Casas en RealHunt | 90 |
+| Precio de salida mediano | 183.008 € |
+| Precio mediano por m² | 2.672 € (89 casas de superficie conocida) |
+| Superficie mediana | 72 m² |
+| La más barata y la más cara | 65.431 € · 262.780 € |
+| Nota RealHunt mediana (de 70 a 98) | 81 |
 | Impuestos y gastos de compra | 2,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Cualquiera con los fondos puede comprar una propiedad en Noruega, y una parcela construida de hasta 2 decáreas normalmente no necesita concesión (konsesjon) ni autodeclaración; ser propietario de una propiedad no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Algunos municipios cobran impuesto sobre la propiedad (eiendomsskatt), como máximo el 4 por mil del valor tras una reducción de al menos el 30%, y algunos aplican además una deducción básica; muchos no cobran nada. |
@@ -50,7 +50,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/norway
 
-## Las 15 casas, de mejor a peor nota
+## Las 90 casas, de mejor a peor nota
 
 ### Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde
 
@@ -84,6 +84,14 @@ Casa de 1962 y 162 m² junto al centro de Folldal, en una parcela de 1.061 m² c
 
 https://realhunt.co/es/deal/no-folldal-house-93k-st15
 
+### Cabaña con vistas al Andsvatnet, anexo y garaje para barco en Sørreisa
+
+103.235 € · Sørreisa, Troms, Norway · 78 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-27
+
+La cabaña tiene 78 m² de superficie interior, cinco dormitorios y una parcela de 4.763 m², además de una terraza de 89 m². La propiedad también incluye un anexo, un cobertizo con aseo exterior y un garaje para barco. Tiene vistas al Andsvatnet y el anuncio menciona posibilidades de baño y navegación en el lago. Piden 1.100.000 NOK, unos 103.235 € (unos 1.324 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-sorreisa-cabin-103k-115517
+
 ### Casa familiar bien cuidada con gran jardín y dos terrazas en Malm
 
 121.595 € · Malm, Steinkjer, Trøndelag · 188 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-23
@@ -91,6 +99,22 @@ https://realhunt.co/es/deal/no-folldal-house-93k-st15
 Casa de 1960 bien cuidada, de 188 m², cerca de la orilla del fiordo Beitstad, en una parcela de 851 m² con jardín maduro. Cocina moderna oscura abierta a un salón amplio con chimenea y bomba de calor, segunda sala, tres dormitorios y baño blanco con ducha arriba, y sótano completo con lavadero y taller. Terraza soleada hacia el jardín, balcón cubierto, garaje y patio asfaltado. Colegio, guardería y tiendas de Malm a un paseo. El ayuntamiento no tiene certificado de fin de obra, así que conviene preguntarlo a la agencia. Precio: 1.290.000 NOK (unos 121.595 €, 647 €/m²); los gastos de compra suman un 2,5 % de impuesto.
 
 https://realhunt.co/es/deal/no-malm-house-122k-jv6
+
+### Cabaña con amplias terrazas y tres dormitorios en Beitstad
+
+92.912 € · Beitstad, Trøndelag, Norway · 60 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Esta cabaña de 60 m² tiene tres dormitorios y se encuentra en una parcela en propiedad de 936 m². Cuenta con 74 m² de terrazas y balcones, salón y cocina diáfanos y un edificio auxiliar independiente con cabina de ducha. El anuncio la describe como bien cuidada y menciona electricidad de paneles solares, un generador y posibilidades cercanas para pescar y hacer senderismo. Piden 990.000 NOK, unos 92.912 € (unos 1.549 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-beitstad-cabin-93k-722693
+
+### Casa con terraza al sur y garaje en Onøy
+
+168.930 € · Onøy, Nordland, Norway · 176 m² · 5 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Esta casa independiente de 176 m² cuenta con cinco dormitorios, dos baños y una parcela en propiedad de 1.033 m². Sus dos plantas incluyen un salón y cocina diáfanos, una terraza orientada al sur, un balcón orientado al oeste, un garaje integrado y un edificio auxiliar independiente. Está en Onøy, a poca distancia a pie de la escuela local, y disfruta de vistas y muchas horas de sol. Piden 1.800.000 NOK, unos 168.930 € (unos 960 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-onoy-house-169k-666413
 
 ### Casa renovada junto al fiordo con muelle propio en Valsøyfjord
 
@@ -148,6 +172,14 @@ Gran casa de madera negra de 1954, ampliada después hasta 335 m², con vistas a
 
 https://realhunt.co/es/deal/no-surnadal-house-216k-hv066
 
+### Dos salones y rutas de montaña junto a una cabaña en Soknedal
+
+112.620 € · Soknedal, Trøndelag, Norway · 86 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Construida en 2007, esta cabaña de 86 m² tiene dos dormitorios, un salón principal y otro salón adicional en el altillo. Se encuentra en una parcela de 1.124 m² y cuenta con 105 m² de terrazas, chimenea y dos dependencias independientes para almacenaje. Dispone de agua y electricidad de red, y las pistas de esquí acondicionadas comienzan junto a la propiedad. Piden 1.200.000 NOK, unos 112.620 € (unos 1.310 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-soknedal-cabin-113k-064945
+
 ### Casa amarilla con cocina de 2021 y vistas a las montañas en Ibestad, Noruega ártica
 
 121.906 € · Ibestad, Troms, Norway · 158 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-26
@@ -155,6 +187,14 @@ https://realhunt.co/es/deal/no-surnadal-house-216k-hv066
 Alegre casa amarilla de 1962, 158 m² en tres plantas, en el municipio insular de Ibestad, cerca de Harstad, con vistas a las montañas. La cocina nueva de 2021 tiene frentes grises y electrodomésticos modernos. El salón, alargado y con ventanales, sale a una terraza cubierta; hay cuatro dormitorios y una sala con chimenea en el sótano. Bomba de calor y garaje independiente con cuarto de aficiones y trastero. El baño, con bañera y ducha, es de estilo más antiguo. Parcela propia de 1.003 m². Precio: 1.300.000 NOK (unos 121.900 €). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar. Los gastos suman un 2,5 % de impuesto.
 
 https://realhunt.co/es/deal/no-hamnvik-house-122k-bv991
+
+### Cabaña con vistas al lago y cuatro dormitorios en Tingvatn
+
+124.351 € · Tingvatn, Agder, Norway · 88 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta cabaña de 88 m², construida en 1977, tiene cuatro dormitorios y una parcela arrendada de 500 m². Una terraza de 70 m² da al lago Loka, y la propiedad dispone de electricidad, agua corriente y saneamiento aprobado; hay rutas de senderismo, pistas de esquí, un remonte y lugares para bañarse en las proximidades. Piden 1.325.000 NOK, unos 124.351 € (unos 1.413 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tingvatn-cabin-124k-046098
 
 ### Casa de campo con gran jardín y vistas al fiordo en la isla de Ytterøya
 
@@ -164,6 +204,198 @@ Casa amplia de 222 m², sótano incluido, en la isla de Ytterøya, en el Trondhe
 
 https://realhunt.co/es/deal/no-ytteroya-house-187k-mb025
 
+### Cabaña amplia renovada con terraza en Bødalen
+
+211.162 € · Bødalen, Innlandet, Norway · 173 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta cabaña de 173 m² tiene dos dormitorios, un baño, un aseo independiente, zonas de estar y comedor, y un sótano con espacio de almacenaje y cuarto de lavado. Fue renovada en 2026 y se describe como bien cuidada. La parcela de 1.352 m² cuenta con zonas ajardinadas, y una terraza orientada al suroeste y un balcón permiten disfrutar de las vistas. Piden 2.250.000 NOK, unos 211.162 € (unos 1.221 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-bodalen-cabin-211k-835130
+
+### Vistas abiertas a la montaña desde una cabaña aislada en Fannrem
+
+92.912 € · Fannrem, Trøndelag, Norway · 66 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 66 m², construida en 1995, cuenta con tres dormitorios, salón, cocina, baño, aseo, entrada y trastero. Se encuentra en una parcela de 2.000 m² y dispone de electricidad, con vistas a Svorksjøan y al paisaje abierto de montaña. El anuncio describe un entorno soleado y aislado, en contacto con la naturaleza. Piden 990.000 NOK, unos 92.912 € (unos 1.408 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-fannrem-cabin-93k-663743
+
+### Cabaña con vistas al lago y amplia terraza en Flatdal
+
+98.542 € · Flatdal, Telemark, Norway · 53 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 53 m² tiene dos dormitorios, una parcela en propiedad de 599 m² y una terraza de 58 m² con vistas al lago Sundsbarmvatnet. Se construyó en 1969 e incluye un anexo para almacenaje, una bomba de calor y una estufa de leña; el tejado se sustituyó en 2025 y las ventanas entre 2024 y 2026. Hay cerca opciones para nadar, navegar, pescar y hacer senderismo. Piden 1.050.000 NOK, unos 98.542 € (unos 1.859 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-flatdal-cabin-99k-398014
+
+### Cabaña en una zona ideal para la pesca y el senderismo junto al fiordo Skipsfjorden, en Vannareid
+
+112.620 € · Vannareid, Troms, Norway · 55 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña, construida a principios de los años ochenta, tiene 55 m², tres dormitorios y cocina abierta al salón. Cuenta con una terraza orientada al sur y un anexo independiente de 20 m². La parcela de 900 m² está en Skipsfjorden, una zona conocida por sus rutas de senderismo, pesca y caza de perdices. Piden 1.200.000 NOK, unos 112.620 € (unos 2.048 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-vannareid-cabin-113k-686440
+
+### Amplia parcela junto al lago con amarre para barco en una cabaña en Osen
+
+117.312 € · Osen, Innlandet, Norway · 58 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 58 m² tiene dos dormitorios y se encuentra en una parcela propia de 2.749 m². El anuncio indica que cuenta con una terraza de 134 m², un amarre para barco en Osensjøen y una dependencia separada con trastero y aseo. Hay una playa de arena a unos 15 minutos en coche, y los centros de esquí de Furutangen y Trysil también están a distancia en coche. Piden 1.250.000 NOK, unos 117.312 € (unos 2.023 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-osen-cabin-117k-235053
+
+### Cabaña con vistas a la montaña y terraza soleada en Dalekvam
+
+121.066 € · Dalekvam, Vestland, Norway · 54 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 54 m² tiene tres dormitorios, un salón con cocina abierta y un aseo. Se encuentra en una parcela arrendada de 90 m² en Bergsdalen, a unos 12 minutos de Dale, con vistas al valle y rutas de senderismo y pesca en las inmediaciones. La terraza de 50 m², parcialmente cubierta, incluye una chimenea exterior, y la propiedad también cuenta con un cobertizo independiente. Piden 1.290.000 NOK, unos 121.066 € (unos 2.242 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-dalekvam-cabin-121k-191264
+
+### Cabaña con vistas al lago y amplia terraza en Skonseng
+
+126.698 € · Skonseng, Nordland, Norway · 47 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 47 m², construida en 2019, tiene dos dormitorios, un baño y una zona de estar diáfana, además de dos altillos a los que se accede por escaleras. La parcela de 1.000 m² está junto a Langvatnet y la terraza mide 38 m². La cocina cuenta con placa de gas, horno y fregadero, y el baño tiene un inodoro incinerador de gas. En 2024 se instaló un sistema solar. Piden 1.350.000 NOK, unos 126.698 € (unos 2.696 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-skonseng-cabin-127k-116467
+
+### Cabaña con vistas a la montaña y amplias terrazas en Narvik
+
+140.775 € · Narvik, Nordland, Norway · 75 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 75 m² tiene tres dormitorios y un altillo, además de una zona de salón y cocina con techo abierto. La amplia terraza rodea buena parte de la cabaña, y la propiedad también incluye una caseta para barbacoas y un cobertizo de almacenamiento. El anuncio menciona un sistema de energía solar, estufas de leña en el salón y la cocina, y una ubicación cerca de rutas de senderismo, a unos cinco minutos en coche de la frontera nacional. Piden 1.500.000 NOK, unos 140.775 € (unos 1.877 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-narvik-cabin-141k-403099
+
+### Cabaña con baño renovado, garaje y zonas ajardinadas en Skogbygda
+
+149.222 € · Skogbygda, Akershus, Norway · 56 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 56 m², construida en 1960, tiene dos dormitorios y se encuentra en una parcela de 746 m². El baño se renovó en 2023 y la cocina en 2018; cuenta con estufa de leña, jacuzzi, garaje y anexo. Está en un entorno rural cerca de zonas para pasear y de una tienda de alimentación, a unos 33 minutos de Jessheim. Piden 1.590.000 NOK, unos 149.222 € (unos 2.665 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-skogbygda-cabin-149k-325982
+
+### Cabaña anexa con sauna y vistas a la montaña sobre Pettersenvatnet en Narvik
+
+150.160 € · Narvik, Nordland, Norway · 61 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 61 m² se construyó en 1954 y tiene dos dormitorios, además de un anexo independiente con sauna y sala de estar. La vivienda se mejoró entre 2022 y 2025, y la terraza conecta la cabaña, el anexo y la dependencia. Tiene vistas a Pettersenvatnet y a las montañas circundantes, con el lago y rutas para caminar durante todo el año a poca distancia. Piden 1.600.000 NOK, unos 150.160 € (unos 2.462 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-narvik-cabin-150k-325063
+
+### Cabaña con vistas al mar y jardín productivo en Molde
+
+186.762 € · Molde, Møre og Romsdal, Norway · 74 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta cabaña de 74 m² se construyó en 1963 y tiene tres dormitorios en una parcela de 650 m², además de una terraza de 16 m². El jardín acondicionado incluye invernadero, huerto, arbustos de bayas y un pequeño arroyo; la vivienda también cuenta con chimenea y vistas al mar. El fiordo y las zonas de baño están a unos 300 metros a pie, y el centro de Molde queda a 10 km. Piden 1.990.000 NOK, unos 186.762 € (unos 2.524 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-molde-cabin-187k-081998
+
+### Casa con jardín llano, terraza soleada y estufa de leña en Verdal
+
+233.686 € · Verdal, Trøndelag, Norway · 159 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa de 159 m² tiene tres dormitorios, un salón luminoso con estufa de leña y una cocina independiente con espacio para comer. La parcela de 665 m² cuenta con un jardín llano y terrazas de unos 34 m² en total, además de una cochera; según el anuncio, hay colegios, tiendas y zonas para pasear a poca distancia a pie. Piden 2.490.000 NOK, unos 233.686 € (unos 1.470 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-verdal-house-234k-308869
+
+### Cabaña tradicional de montaña con anexo y vistas alpinas en Øvre Årdal
+
+149.222 € · Øvre Årdal, Vestland, Norway · 98 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+El anuncio indica 98 m² de superficie interior en una parcela de 1.001 m², con tres dormitorios en el edificio principal y cocina y salón diáfanos. Describe la cabaña como bien cuidada, con interiores tradicionales de madera, chimenea y estufa de leña; un anexo independiente de 21 m² tiene un dormitorio no autorizado para residencia permanente. Piden 1.590.000 NOK, unos 149.222 € (unos 1.523 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-ovre-ardal-cabin-149k-642589
+
+### Cabaña con anexo, agua todo el año y entorno natural resguardado en Os
+
+149.222 € · Os, Innlandet, Norway · 66 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta cabaña de 66 m² se construyó en 1956 y se amplió en 2013; cuenta con un anexo independiente y tres dormitorios en la vivienda principal. La parcela vallada de 710 m² tiene una terraza de 53 m², y la propiedad dispone de electricidad, agua todo el año, estufa de leña y bomba de calor. La cocina se mejoró en 2017 y el baño en 2018. Piden 1.590.000 NOK, unos 149.222 € (unos 2.261 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-os-cabin-149k-418124
+
+### Cocina renovada y terraza en una cabaña de montaña en Ljørdalen
+
+167.992 € · Ljørdalen, Innlandet, Norway · 66 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta cabaña de 66 m² tiene dos dormitorios, un baño, un aseo independiente y una zona diáfana de cocina y salón. El anuncio la describe como bien cuidada y destaca la cocina y la terraza instaladas en 2025, una estufa de leña, una bañera de hidromasaje, vistas y unos 7 km hasta la estación de esquí de Fulufjellet. Piden 1.790.000 NOK, unos 167.992 € (unos 2.545 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-ljordalen-cabin-168k-808950
+
+### Cabaña con vistas al lago, anexo y gran parcela en Lensvik
+
+173.622 € · Lensvik, Trøndelag, Norway · 66 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta cabaña de 66 m² tiene dos dormitorios, un baño y una parcela en propiedad de 2.176 m², además de un anexo que aporta espacio adicional. Construida en 2006 y ampliada en 2011, cuenta con cocina y salón, una estufa de leña, una bomba de calor y una terraza de 34 m². Tiene vistas a Utnesvatnet y está a poca distancia de la tienda de comestibles y el muelle de lanchas rápidas de Lensvik. Piden 1.850.000 NOK, unos 173.622 € (unos 2.631 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-lensvik-cabin-174k-137446
+
+### Cabaña apartada junto al río Minnilla en Rennebu
+
+92.912 € · Rennebu, Trøndelag, Norway · 54 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 54 m², construida en 1976, tiene dos dormitorios, cocina, salón, lavadero y espacio de almacenamiento. Cuenta con una terraza de 24 m² y un cobertizo independiente de 8 m². Está situada en un tranquilo paisaje de montaña y pastos de verano, cerca del río Minnilla y de rutas de senderismo por los alrededores. Piden 990.000 NOK, unos 92.912 € (unos 1.721 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-rennebu-cabin-93k-502333
+
+### Cabaña con vistas a la montaña y anexo independiente en Tydal
+
+111.682 € · Tydal, Trøndelag, Norway · 40 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 40 m² tiene dos dormitorios, un altillo y capacidad para al menos seis personas, además de un anexo de 21 m² para almacenaje. El anuncio destaca las vistas hacia Sylan y Skardøra, la proximidad a zonas de esquí y el acceso por carretera durante todo el año. También indica que dispone de electricidad, agua de un pozo de recogida de lluvia, estufa de leña y terraza. Piden 1.190.000 NOK, unos 111.682 € (unos 2.792 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tydal-cabin-112k-134171
+
+### Cabaña junto al lago bien cuidada con garaje y jardín en Eina
+
+140.775 € · Eina, Innlandet, Norway · 42 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 42 m² tiene un dormitorio, un baño y un salón con cocina abierta, además de una terraza de 32 m². Está situada en una parcela propia de 1.216 m² cerca de Blilisanden y del fiordo de Eina, y dispone de electricidad y agua corriente. El anuncio indica que el baño se instaló en 2022 y que cuenta con ventanas más recientes, garaje y dos trasteros adicionales. Piden 1.500.000 NOK, unos 140.775 € (unos 3.352 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-eina-cabin-141k-854691
+
+### Cabaña con vistas al lago, derecho de amarre y tres dormitorios en Røros
+
+140.775 € · Røros, Trøndelag, Norway · 46 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 46 m², construida en 1974, tiene tres dormitorios, un baño con ducha y lavabo, y un amplio salón con cocina integrada. La parcela en propiedad mide 1.983 m² y hay una construcción auxiliar con leñera y aseo exterior. La vivienda dispone de electricidad y agua corriente, derechos de amarre en Djupsjøen y vistas al lago. El centro de Røros está a unos 10 minutos. Piden 1.500.000 NOK, unos 140.775 € (unos 3.060 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-roros-cabin-141k-173708
+
+### Cabaña con vistas a la montaña y terraza cerca de la playa en Bortelid
+
+149.222 € · Bortelid, Agder, Norway · 54 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 54 m² tiene tres dormitorios, un baño, un aseo independiente con zona de lavandería y salón con cocina. La propiedad cuenta además con un anexo más reciente con sala de estar y alcoba para dormir, un trastero exterior y una amplia terraza. Tiene vistas a la montaña y a las pistas de esquí, y se puede ir andando a la estación de esquí y a una playa de arena. Piden 1.590.000 NOK, unos 149.222 € (unos 2.763 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-bortelid-cabin-149k-795962
+
+### Cabaña apartada con lago cercano y amplias terrazas en Harstad
+
+164.238 € · Harstad, Troms, Norway · 58 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 58 m² tiene dos dormitorios, salón, cocina y baño, además de una construcción auxiliar para almacenaje. La parcela de 1.106 m² cuenta con unos 50 m² de terraza; el anuncio menciona una cocina nueva de 2019, cubierta del tejado, ventanas y puertas exteriores renovadas, y lagos y rutas para caminar en las proximidades. Piden 1.750.000 NOK, unos 164.238 € (unos 2.832 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-harstad-cabin-164k-001406
+
+### Cabaña moderna, anexo y vistas a la montaña en Glåmos
+
+205.532 € · Glåmos, Trøndelag, Norway · 74 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+La cabaña de 74 m² y el anexo independiente de 18 m² se construyeron en 2015. La cabaña principal tiene tres dormitorios, y el anexo ofrece espacio adicional para dormir y su propio aseo; el anuncio indica cuatro dormitorios en total. La parcela de 1.396 m² cuenta con terraza, y la propiedad tiene electricidad, agua y desagüe, acceso por carretera todo el año y vistas desde unos 700 metros de altitud. Piden 2.190.000 NOK, unos 205.532 € (unos 2.777 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-glamos-cabin-206k-216006
+
+### Cabaña junto al mar con tres dormitorios en Lysøysundet
+
+252.456 € · Lysøysundet, Trøndelag, Norway · 92 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña de 92 m² se construyó en 1950 y tiene tres dormitorios, una parcela de 455 m² y terrazas de 36 m². Está junto al mar, en Lysøya, cerca de un pequeño puerto deportivo, y cuenta con vistas, jardín, chimenea, agua y electricidad de red. El anuncio también menciona una ampliación de 2015 y mejoras realizadas en varias partes de la propiedad. Piden 2.690.000 NOK, unos 252.456 € (unos 2.744 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-lysoysundet-cabin-252k-512778
+
 ### Casa de troncos de 1941 tallada a mano en pleno Telemark
 
 65.431 € · Bøgrend, Telemark, Norway · nota RealHunt 81 · añadida el 2026-09-23
@@ -171,3 +403,371 @@ https://realhunt.co/es/deal/no-ytteroya-house-187k-mb025
 Las paredes son de madera cortada a mano, las ventanas conservan el cristal original de cuarterones y gran parte de los acabados son los de la construcción original. Dos salones: uno blanco y lleno de luz por la mañana, y otro de madera vista para pillar el sol de la tarde que cae tras los picos del oeste.
 
 https://realhunt.co/es/deal/DaYkWXMiFX4
+
+### Cabaña con acceso al lago para bañarse y tres dormitorios en Vråliosen
+
+117.312 € · Vråliosen, Telemark, Norway · 57 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta cabaña de 57 m² tiene tres dormitorios, cocina, salón y zona de lavado. La parcela de 828 m² cuenta con una terraza de 38 m², y el anuncio indica que dispone de electricidad, agua de pozo y un retrete exterior tradicional; se tarda unos minutos andando hasta una zona de agua dulce para bañarse y pescar. Piden 1.250.000 NOK, unos 117.312 € (unos 2.058 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-vraliosen-cabin-117k-709058
+
+### Cabaña de tres dormitorios con vistas a la montaña cerca de Blefjell, en Lampeland
+
+139.836 € · Lampeland, Buskerud, Norway · 50 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta cabaña de 50 m² tiene tres dormitorios, un baño, salón y cocina, además de dos cobertizos de almacenaje y un aseo independiente. El anuncio la describe como bien cuidada e indica que dispone de electricidad y agua hasta la pared. Tres terrazas y un refugio exterior para reunirse ofrecen vistas al paisaje de montaña, y Blefjellheisen está cerca. Piden 1.490.000 NOK, unos 139.836 € (unos 2.797 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-lampeland-cabin-140k-639723
+
+### Cabaña de madera con vistas a la montaña y pistas de esquí en Engerdal
+
+168.930 € · Engerdal, Innlandet, Norway · 63 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta cabaña de 63 m² tiene tres dormitorios, un baño, cocina, comedor y salón con techo abierto y chimenea revestida de piedra. La parcela arrendada de 881 m² cuenta con una terraza de 80 m², dos cobertizos y un garaje. Dispone de conexión a la red pública de agua y alcantarillado, y tiene pistas de esquí cerca; el centro alpino de Sølen está a poca distancia en coche. Piden 1.800.000 NOK, unos 168.930 € (unos 2.681 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-engerdal-cabin-169k-196788
+
+### Cabaña histórica de troncos renovada con terraza en Oppdal
+
+186.762 € · Oppdal, Trøndelag, Norway · 94 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta cabaña de 94 m² data de 1850 y cuenta con dos dormitorios, un baño, cocina, salón y una segunda sala de estar distribuidos en dos plantas. El anuncio indica que ha sido renovada con instalaciones modernas y que incluye una terraza de 23 m², una estancia en el sótano y un espacio bajo el suelo. Está en un entorno rural al norte de Oppdal, con tiendas y transporte público descritos como accesibles. Piden 1.990.000 NOK, unos 186.762 € (unos 1.987 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-oppdal-cabin-187k-740951
+
+### Vistas al lago y amplia terraza en una cabaña de montaña en Selbu
+
+211.162 € · Selbu, Trøndelag, Norway · 75 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta cabaña de 75 m² cuenta con dos dormitorios, un altillo para dormir y un anexo con dormitorio, salón y preinstalación para baño. La parcela natural de 1.104 m² incluye una terraza de 120 m², un cobertizo y vistas al lago Sørungen. Construida en 2009, dispone de electricidad, bomba de calor y estufa de leña, y se accede por una carretera abierta todo el año. Piden 2.250.000 NOK, unos 211.162 € (unos 2.815 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-selbu-cabin-211k-629618
+
+### Cabaña tradicional de madera junto a pistas de esquí en Mesnali
+
+139.836 € · Mesnali, Innlandet, Norway · 67 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 67 m² tiene un dormitorio, recibidor, salón, sala independiente con chimenea, cocina y cuarto sanitario. El interior cuenta con paredes de madera vista, suelos de madera, una chimenea de obra y una estufa de leña; la terraza de 21 m² está orientada al sureste. Un anexo independiente de 12 m² dispone de dos trasteros y un aseo exterior, y las pistas de esquí preparadas están a 296 metros. Piden 1.490.000 NOK, unos 139.836 € (unos 2.087 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-mesnali-cabin-140k-455657
+
+### Cabaña con terraza soleada con vistas al lago y amarre en Vrådal
+
+145.374 € · Vrådal, Telemark, Norway · 52 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 52 m², construida en 1983, dispone de salón y cocina diáfanos, dos dormitorios y un aseo. Su parcela natural de 1.000 m² incluye una terraza de 71 m² con cocina exterior y vistas a Vråvatn. La cocina y el inodoro incinerador son de 2023, y la propiedad incluye un amarre de barco inscrito. Piden 1.549.000 NOK, unos 145.374 € (unos 2.796 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-vradal-cabin-145k-091918
+
+### Cabaña con una amplia terraza soleada en una parcela arbolada en Ørje
+
+149.222 € · Ørje, Østfold, Norway · 49 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 49 m² tiene dos dormitorios, un baño y un altillo con espacio adicional para dormir o estar. Se encuentra en una parcela natural de 1.617 m² rodeada de bosque y cuenta con una amplia terraza con varias zonas para sentarse. El anuncio describe la cabaña como bien cuidada y mantenida con regularidad, y menciona una bomba de calor, estufa de leña y radiadores eléctricos. Piden 1.590.000 NOK, unos 149.222 € (unos 3.045 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-orje-cabin-149k-886477
+
+### Vistas panorámicas al lago desde una cabaña de montaña en Hovet
+
+159.545 € · Hovet, Buskerud, Norway · 70 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 70 m² tiene tres dormitorios repartidos entre la casa principal y un anexo, además de salón comedor, cocina, baño y aseo independiente. La parcela propia de 1.400 m² ofrece vistas panorámicas a Strandavatnet, Hallingskarvet y las montañas circundantes. La cabaña dispone de electricidad, agua y desagüe; en verano se llega en coche hasta la propiedad y el aparcamiento de invierno está a 150 metros. Piden 1.700.000 NOK, unos 159.545 € (unos 2.279 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-hovet-cabin-160k-767903
+
+### Cabaña con vistas a la montaña y tres dormitorios en Svingvoll
+
+159.545 € · Svingvoll, Innlandet, Norway · 93 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 93 m² cuenta con tres dormitorios, un baño, un aseo independiente y una parcela en propiedad de 843 m². El salón tiene una chimenea con cassette y la cocina una estufa de leña; los acabados tradicionales incluyen suelos de pino y revestimientos de madera. Se encuentra en un paisaje de pastos de montaña abiertos sobre Veslesetervannet, con vistas al lago, las colinas boscosas y las montañas de alrededor. Piden 1.700.000 NOK, unos 159.545 € (unos 1.716 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-svingvoll-cabin-160k-770806
+
+### Terraza soleada y vistas al bosque en una cabaña cuidada en Jordet
+
+178.315 € · Jordet, Innlandet, Norway · 55 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+La cabaña de 55 m² tiene dos dormitorios, un baño con zona de lavandería y un salón con techo abierto y estufa de leña. Su parcela propia de 1.382 m² incluye una terraza en dos lados, una zona parcialmente cubierta, un anexo y un trastero interior. El anuncio la describe como bien cuidada; hay pistas preparadas de esquí de fondo y rutas de senderismo cerca, y las tiendas de Jordet están a unos 15 km. Piden 1.900.000 NOK, unos 178.315 € (unos 3.242 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-jordet-cabin-178k-308609
+
+### Cabaña con vistas al lago y la montaña y terraza soleada en Nissedal
+
+183.008 € · Nissedal, Telemark, Norway · 66 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 66 m² tiene tres dormitorios, además de otro dormitorio en el anexo de 20 m², y una zona diáfana de salón y comedor. Está en una parcela arrendada de 155 m², cuenta con una terraza soleada y dispone de agua y desagüe conectados. El anuncio describe vistas al lago Nisser y a Hægefjell, y sitúa Vrådal a 17 minutos en coche. Piden 1.950.000 NOK, unos 183.008 € (unos 2.773 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-nissedal-cabin-183k-055227
+
+### Cabaña de montaña renovada con amplia terraza en Skonseng
+
+197.085 € · Skonseng, Nordland, Norway · 79 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 79 m² tiene tres dormitorios, salón, cocina y baño, además de una construcción auxiliar de 14 m² para almacenamiento. La parcela de 1.192 m² se encuentra en un entorno de montaña tranquilo y apartado en Plurdalen. Las terrazas suman unos 41 m². El anuncio indica un sistema de paneles solares de 2.000 W, una batería de 29 kW y un generador con control remoto. El agua se suministra mediante calentador de gas, cisterna y bomba. Piden 2.100.000 NOK, unos 197.085 € (unos 2.495 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-skonseng-cabin-197k-308919
+
+### Cabaña junto al mar con una amplia terraza en Leirfjord
+
+205.532 € · Leirfjord, Nordland, Norway · 62 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 62 m² tiene tres dormitorios, un baño y una terraza de unos 70 m² con vistas al mar. La parcela de 116 m² tiene acceso directo a la costa, con opciones para bañarse y pescar cerca. El anuncio indica que las ventanas y puertas se sustituyeron en 2024. Piden 2.190.000 NOK, unos 205.532 € (unos 3.315 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-leirfjord-cabin-206k-666705
+
+### Cabaña con cuatro dormitorios, sauna y vistas a la montaña en Østby
+
+206.470 € · Østby, Innlandet, Norway · 76 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 76 m² se construyó en 2001 y cuenta con cuatro dormitorios, salón con cocina abierta y sauna de leña. La parcela de 1.057 m² incluye una terraza, un anexo y varios cobertizos. Está a unos 12 km de Østby, a 31 km del centro de Trysil y a 15 minutos de la estación de esquí de Stöten. Piden 2.200.000 NOK, unos 206.470 € (unos 2.717 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-ostby-cabin-206k-726552
+
+### Vistas al lago y amarre para barco en Søre Osen
+
+215.855 € · Søre Osen, Innlandet, Norway · 71 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de 71 m² tiene tres dormitorios, un baño y un salón con cocina abierta; uno de los dormitorios está en un anexo independiente. Se encuentra en una parcela de 676 m² y cuenta con 66 m² de terrazas, amarre para barco y acceso a una zona de baño junto al lago. El anuncio también indica agua corriente, electricidad, jardín, aparcamiento y chimenea. Piden 2.300.000 NOK, unos 215.855 € (unos 3.040 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-sore-osen-cabin-216k-931933
+
+### Cabaña con vistas al lago y veranda de 88 m² en Nissedal
+
+158.606 € · Nissedal, Telemark, Norway · 54 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta cabaña de 54 m² tiene dos dormitorios en una parcela en propiedad de 1.583 m² y una veranda orientada al oeste de 88 m² con vistas al lago Nisser. La vivienda, construida en 1976, cuenta con salón, cocina, baño, ventanas nuevas y estufa de leña; el anuncio también menciona un baño renovado y barandillas de cristal en la veranda. Se describe un entorno apartado y natural. Piden 1.690.000 NOK, unos 158.606 € (unos 2.937 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-nissedal-cabin-159k-641670
+
+### Gran terraza y tres dormitorios junto a pistas de esquí en una cabaña en Eggedal
+
+177.376 € · Eggedal, Buskerud, Norway · 74 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta cabaña de 74 m² tiene tres dormitorios y capacidad para dormir ocho personas dentro, con diez plazas en total. Cuenta con una parcela arrendada de 1.432 m², una terraza de 86 m² y un refugio exterior. Hay pistas de esquí y posibilidades de pesca en las inmediaciones, y el centro de Eggedal, con tiendas y cafeterías, está a una distancia razonable en coche. Piden 1.890.000 NOK, unos 177.376 € (unos 2.397 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-eggedal-cabin-177k-697730
+
+### Cabaña de montaña con cinco dormitorios y terrazas en Ljosland
+
+214.916 € · Ljosland, Agder, Norway · 105 m² · 5 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta cabaña de 105 m² cuenta con cinco dormitorios, dos baños, salón y cocina, además de una sala de estar en el altillo. Está situada en un entorno de montaña y dispone de amplias terrazas, chimenea y agua corriente; el anuncio destaca la cercanía de rutas de senderismo, esquí, pesca y zonas de baño durante todo el año. Piden 2.290.000 NOK, unos 214.916 € (unos 2.047 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-ljosland-cabin-215k-203739
+
+### Cabaña de troncos con vistas al lago y amplia terraza en Notodden
+
+258.088 € · Notodden, Telemark, Norway · 85 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta cabaña de troncos bien conservada, de 85 m², se construyó en 2009 y tiene dos dormitorios, un baño y un salón con cocina diáfanos y estufa. Está en una parcela de 1.509 m² y cuenta con una terraza de 40 m², vistas a Nystulvatnet, electricidad y agua corriente. El anuncio también menciona acceso por carretera y rutas de senderismo en las proximidades. Piden 2.750.000 NOK, unos 258.088 € (unos 3.036 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-notodden-cabin-258k-293092
+
+### Cabaña con tres dormitorios y terraza soleada en Nissedal
+
+183.008 € · Nissedal, Telemark, Norway · 67 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña de 67 m², construida en 2003, tiene tres dormitorios, salón y cocina diáfanos, y capacidad para dormir ocho personas. La propiedad incluye una parcela de 1.124 m² y una terraza de 21 m², además de estufa de leña y vistas. Se encuentra en un entorno natural de montaña, con opciones para pasear, bañarse y esquiar en la zona. Piden 1.950.000 NOK, unos 183.008 € (unos 2.731 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-nissedal-cabin-183k-819667
+
+### Cabaña de troncos tallados a mano con sauna y anexos en Alvdal
+
+184.884 € · Alvdal, Innlandet, Norway · 61 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña de troncos de 61 m² tiene dos dormitorios, cocina y salón, y un cuarto de lavandería, en una parcela de 1.001 m². La propiedad también incluye una sauna, un cobertizo y un aseo exterior, además de una terraza de 41 m² y rutas para caminar en el paisaje montañoso cercano. Piden 1.970.000 NOK, unos 184.884 € (unos 3.031 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-alvdal-cabin-185k-288670
+
+### Cabaña de tres dormitorios con anexo y rutas en Røros
+
+186.762 € · Røros, Trøndelag, Norway · 64 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña de 64 m² tiene tres dormitorios, un baño, cocina más reciente y baño más reciente. Incluye un anexo con sala de estar y trastero, además de 51 m² de terraza. El anuncio indica que dispone de electricidad, agua y desagüe, y que el centro de Røros está a unos 5 km. Hay rutas de senderismo cerca. Piden 1.990.000 NOK, unos 186.762 € (unos 2.918 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-roros-cabin-187k-150551
+
+### Cabaña soleada con amplias vistas a la montaña en Etnedal
+
+220.548 € · Etnedal, Innlandet, Norway · 93 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña de 93 m² tiene tres dormitorios, un baño, un aseo independiente y una zona diáfana de salón y cocina. Se encuentra en una parcela propia de 1.396 m² y cuenta con varias terrazas, incluida una zona exterior cubierta con cocina, además de un cobertizo independiente. El anuncio indica que la cabaña se ha mejorado considerablemente y dispone de electricidad, agua corriente y desagüe. Piden 2.350.000 NOK, unos 220.548 € (unos 2.371 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-etnedal-cabin-221k-924851
+
+### Cabaña con vistas panorámicas a la montaña y sauna en Østby
+
+225.240 € · Østby, Innlandet, Norway · 78 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña de 78 m² tiene tres dormitorios, salón y cocina diáfanos, un baño con acceso a la sauna y un aseo independiente. La terraza orientada al sur cuenta con una bañera de hidromasaje, y el anuncio describe vistas hacia Trysilfjellet. Las pistas de esquí de fondo están a 122 metros y dispone de agua y electricidad. Piden 2.400.000 NOK, unos 225.240 € (unos 2.888 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-ostby-cabin-225k-713027
+
+### Cabaña de madera actualizada con amplia terraza en Os
+
+233.686 € · Os, Innlandet, Norway · 68 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña de 68 m² tiene dos dormitorios, un altillo y seis plazas para dormir, en una parcela en propiedad de 1.556 m². Su terraza de 47 m² disfruta de sol y vistas, y la cocina y la estufa de leña se actualizaron en 2023. El anuncio señala que hay rutas de senderismo justo a la puerta y acceso directo a las pistas de Røros Alpinsenter Hummelfjell. Piden 2.490.000 NOK, unos 233.686 € (unos 3.437 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-os-cabin-234k-052900
+
+### Cabaña con terraza soleada y vistas al agua y al bosque en Nissedal
+
+178.315 € · Nissedal, Telemark, Norway · 58 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta cabaña de 58 m² tiene tres dormitorios, salón, cocina y baño en una sola planta, además de un altillo al que se accede por una escalera. Cuenta con una terraza soleada de 33 m² con vistas al agua y al terreno arbolado, y una estufa de leña. El baño se actualizó en 2024/25 y la vivienda dispone de agua y alcantarillado públicos; hay pistas de esquí cerca. Piden 1.900.000 NOK, unos 178.315 € (unos 3.074 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-nissedal-cabin-178k-076477
+
+### Vistas a Hardangervidda y tres dormitorios en una cabaña en Tinn Austbygd
+
+183.008 € · Tinn Austbygd, Telemark, Norway · 66 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta cabaña de montaña de 66 m², situada a 1.167 metros de altitud, tiene tres dormitorios, salón y cocina diáfanos, un trastero y espacios separados para el aseo y para cambiarse. Se indican una terraza de 19 m², chimenea, electricidad, aparcamiento y vistas. Está junto a Hardangervidda, con rutas de senderismo y posibilidades de pesca en las inmediaciones. Piden 1.950.000 NOK, unos 183.008 € (unos 2.773 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tinn-austbygd-cabin-183k-932567
+
+### Pistas de esquí preparadas junto a una cabaña de montaña en Stugudal
+
+214.916 € · Stugudal, Trøndelag, Norway · 65 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta cabaña de 65 m² tiene tres dormitorios, cocina y baño modernos, y una terraza de 35 m². La parcela de 1.140 m² incluye un cobertizo independiente de 10 m², y las pistas de esquí preparadas pasan junto a la propiedad. El anuncio menciona vistas a la montaña, electricidad y agua corriente. Piden 2.290.000 NOK, unos 214.916 € (unos 3.306 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-stugudal-cabin-215k-819698
+
+### Cabaña con amplia terraza y anexo para invitados en Veggli
+
+214.916 € · Veggli, Buskerud, Norway · 73 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta cabaña de 73 m² tiene tres dormitorios, un baño con ducha y una parcela arrendada de 1.000 m², además de un anexo de 16 m² con una habitación amueblada adicional. La cabaña principal también cuenta con salón y cocina, y la terraza exterior suma 91 m². El lago Sundtjønn está cerca para bañarse y pescar, y la zona dispone de rutas de esquí señalizadas y otros senderos. Piden 2.290.000 NOK, unos 214.916 € (unos 2.944 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-veggli-cabin-215k-183837
+
+### Cabaña con vistas a la montaña y tres dormitorios en Heggenes
+
+159.545 € · Heggenes, Innlandet, Norway · 55 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+La cabaña de 55 m² tiene tres dormitorios, cuatro estancias en total y capacidad para dormir siete personas. Se encuentra en una parcela de 1.946 m² y cuenta con una terraza de 33 m², grandes ventanales y vistas a Rennsenn-vannet, Skaget y Rabalsmellen; el anuncio indica que se incluyen muchos muebles. Piden 1.700.000 NOK, unos 159.545 € (unos 2.901 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-heggenes-cabin-160k-544571
+
+### Dos dormitorios junto a Stuggusjøen en una cabaña en Tydal
+
+186.762 € · Tydal, Trøndelag, Norway · 57 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta cabaña tradicional de 57 m², construida en 1988, se describe con dos dormitorios y una zona de salón y cocina de 25 m². Tiene una terraza de 35 m², agua corriente, electricidad y un baño alicatado con suelo radiante. Stuggusjøen y las rutas locales para caminar, pescar y cazar están cerca; el aparcamiento queda a 20 metros de la cabaña. Piden 1.990.000 NOK, unos 186.762 € (unos 3.277 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tydal-cabin-187k-039568
+
+### Cabaña de montaña soleada con sauna y terraza en Tuddal
+
+206.470 € · Tuddal, Telemark, Norway · 69 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta cabaña de 69 m² tiene tres dormitorios, un baño con sauna integrada, un aseo independiente y un salón abierto a la cocina. Una amplia terraza parcialmente cubierta de 51 m², una chimenea y un trastero exterior de 8 m² aportan espacio útil; la parcela de 1.000 m² está a aproximadamente 1 km de Toskjærvannet y cerca de pistas de esquí y rutas de senderismo. Piden 2.200.000 NOK, unos 206.470 € (unos 2.992 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tuddal-cabin-206k-140056
+
+### Cabaña con gran terraza y techo de césped en Svarstad
+
+234.625 € · Svarstad, Vestfold, Norway · 73 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta cabaña de 73 m² se construyó en 1999 y tiene dos dormitorios, un baño, salón y cocina diáfanos, un altillo y un trastero interior. Su terraza, parcialmente cubierta, mide unos 41 m², y un cobertizo independiente ofrece espacio adicional de almacenaje. El anuncio menciona zonas de paseo cercanas y poca distancia hasta las pistas de esquí de fondo del centro de esquí de Borgen. Piden 2.500.000 NOK, unos 234.625 € (unos 3.214 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-svarstad-cabin-235k-462987
+
+### Cabaña con tres espacios exteriores junto al centro de esquí en Gautefall
+
+243.072 € · Gautefall, Telemark, Norway · 87 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Construida en 2019, esta cabaña de 87 m² tiene tres dormitorios y una parcela de 302 m². Cuenta con tres espacios exteriores que suman 65 m², una estufa de leña y un cobertizo independiente con altillo. El centro de esquí y las pistas preparadas están cerca, y se puede ir andando al Gautefall Skilodge. Piden 2.590.000 NOK, unos 243.072 € (unos 2.794 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-gautefall-cabin-243k-599333
+
+### Cabaña moderna con tres dormitorios y vistas a la montaña en Os
+
+243.072 € · Os, Innlandet, Norway · 77 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta cabaña de 77 m² se construyó en 2020 y cuenta con tres dormitorios, un baño y un salón con cocina abierta de 36 m². Tiene terrazas a ambos lados, un trastero para material deportivo, electricidad y agua corriente. Desde la cabaña se accede a rutas de senderismo, y el centro de esquí y las pistas de esquí de fondo están cerca. Piden 2.590.000 NOK, unos 243.072 € (unos 3.157 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-os-cabin-243k-993897
+
+### Cabaña con vistas a la montaña y cuatro dormitorios en Engerdal
+
+258.088 € · Engerdal, Innlandet, Norway · 89 m² · 4 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta cabaña de 89 m², construida en 2017, tiene cuatro dormitorios y se encuentra en una parcela natural de 1.541 m². Cuenta con una amplia terraza parcialmente cubierta, garaje, bañera de hidromasaje de leña, agua de pozo, paneles solares, generador y calefactor diésel. Las pistas de esquí preparadas están a unos 40 metros de la terraza y hay vistas a la montaña, incluido Sølenfjellet. Piden 2.750.000 NOK, unos 258.088 € (unos 2.900 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-engerdal-cabin-258k-067970
+
+### Cabaña con vistas panorámicas a la montaña y pistas de esquí en Hol
+
+192.392 € · Hol, Buskerud, Norway · 72 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta cabaña de montaña de 72 m², construida en 2012, tiene dos dormitorios y una parcela de 1.019 m². Los grandes ventanales enmarcan las vistas a Reineskarvet y Ålingsfjella, y hay pistas preparadas de esquí de fondo cerca; en invierno se accede desde el aparcamiento, situado a unos cuatro kilómetros, en esquí o con transporte en moto de nieve. Piden 2.050.000 NOK, unos 192.392 € (unos 2.672 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-hol-cabin-192k-823231
+
+### Vistas al lago y a la montaña desde una cabaña apartada en Tuddal
+
+258.088 € · Tuddal, Telemark, Norway · 74 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta cabaña de 74 m² tiene tres dormitorios y una veranda parcialmente cubierta de 46 m² con vistas a Toskjærvatn y a las montañas. Su cocina Kvik se instaló en 2023 y cuenta con electrodomésticos integrados; una chimenea proporciona calor. La propiedad incluye una parcela en propiedad de 757 m², agua y alcantarillado públicos y un cargador para coche eléctrico; hay pistas de esquí preparadas y rutas de senderismo cerca. Piden 2.750.000 NOK, unos 258.088 € (unos 3.488 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tuddal-cabin-258k-741859
+
+### Terraza soleada y pistas de esquí junto a esta cabaña en Drangedal
+
+215.855 € · Drangedal, Telemark, Norway · 63 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta cabaña de 63 m² tiene tres dormitorios, un baño y una cocina abierta al salón con chimenea. Cuenta con una terraza de 58 m², un trastero exterior, agua corriente y electricidad, y pistas de esquí cerca; el centro de esquí alpino de Gautefall y un hotel están a poca distancia. Piden 2.300.000 NOK, unos 215.855 € (unos 3.426 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-drangedal-cabin-216k-305134
+
+### Terrazas resguardadas y sauna en una cabaña de Passebekk
+
+248.702 € · Passebekk, Buskerud, Norway · 71 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta cabaña de 71 m² tiene tres dormitorios, un baño y una sauna, además de salón y cocina diáfanos. Se construyó en 2003 y cuenta con una terraza de 108 m², electricidad y conexiones de agua y desagüe. Está al final de una calle tranquila sin salida, cerca de actividades al aire libre y de pistas de esquí preparadas a unos 150 metros. Piden 2.650.000 NOK, unos 248.702 € (unos 3.503 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-passebekk-cabin-249k-595227
+
+### Cabaña con tres dormitorios y anexo con electricidad en Tuddal
+
+252.456 € · Tuddal, Telemark, Norway · 79 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta cabaña de 79 m² tiene tres dormitorios, un baño, un aseo independiente y una zona diáfana de cocina, comedor y salón. Una veranda cubierta, un pasillo exterior y un patio suman 40 m² de espacio al aire libre; el jardín tiene césped y seto. El anuncio indica que la propiedad dispone de agua y alcantarillado públicos, bomba de calor, electricidad en el anexo y pistas de esquí preparadas cerca. Piden 2.690.000 NOK, unos 252.456 € (unos 3.196 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tuddal-cabin-252k-123205
+
+### Entorno de montaña apartado y tres dormitorios en una cabaña en Eggedal
+
+224.302 € · Eggedal, Buskerud, Norway · 69 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+La cabaña de 69 m² tiene tres dormitorios, salón-comedor, cocina y un aseo. La parcela de 901 m² cuenta con 59 m² de terrazas, y la propiedad dispone de electricidad, agua de un pozo perforado, fosa séptica y acceso por carretera durante todo el año; hay rutas de montaña y una estación de esquí cerca. Piden 2.390.000 NOK, unos 224.302 € (unos 3.251 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-eggedal-cabin-224k-581891
+
+### Cabaña con tres dormitorios y una amplia buhardilla en Aust-Torpa
+
+253.395 € · Aust-Torpa, Innlandet, Norway · 77 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Construida en 2020, esta cabaña de 77 m² tiene tres dormitorios, un baño y una amplia buhardilla, además de una zona diáfana de salón y cocina. Se encuentra en una parcela de 1.408 m² y cuenta con varias terrazas, grandes ventanales, techos altos y conexión eléctrica. El anuncio describe un interior luminoso con paneles de madera y suelos de madera clara, rodeado de naturaleza. Piden 2.700.000 NOK, unos 253.395 € (unos 3.291 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-aust-torpa-cabin-253k-758259
+
+### Cabaña a pie de pistas con terraza soleada en Gålå
+
+187.700 € · Gålå, Innlandet, Norway · 61 m² · 2 dormitorios · nota RealHunt 72 · añadida el 2026-12-27
+
+Esta mitad de una cabaña pareada, de 61 m², tiene dos dormitorios, un baño, un aseo independiente y una zona diáfana de salón, cocina y comedor. El salón da a una terraza de unos 18 m². La cabaña ofrece acceso directo a las pistas del centro alpino de Gålå; las rutas de esquí de fondo empiezan cerca y hay 630 km de recorridos preparados en la zona. Piden 2.000.000 NOK, unos 187.700 € (unos 3.077 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-gala-cabin-188k-884860
+
+### Cabaña con vistas a la montaña y terraza soleada en Uvdal
+
+262.780 € · Uvdal, Buskerud, Norway · 75 m² · 3 dormitorios · nota RealHunt 71 · añadida el 2026-12-27
+
+Esta cabaña de montaña de 75 m² tiene tres dormitorios, un baño, cocina abierta al salón y un anexo con una habitación amueblada y tres camas fijas. La terraza, de unos 50 m², disfruta de vistas a la montaña, y la propiedad cuenta con electricidad y agua corriente. Las rutas de esquí de fondo empiezan junto a la cabaña y la pista de esquí alpino está a unos seis kilómetros. Piden 2.800.000 NOK, unos 262.780 € (unos 3.504 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-uvdal-cabin-263k-557062

@@ -1,8 +1,8 @@
 # Precio de salida mediano de una casa barata, por país (2026)
 
-Entre los 31 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Sudáfrica (262 €/m²), Bolivia (314 €/m²) y Tailandia (334 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Bulgaria (48.500 €) y Finlandia (49.000 €).
+Entre los 30 países con al menos 10 casas de superficie conocida en RealHunt, el precio de salida mediano por metro cuadrado más bajo está en Sudáfrica (276 €/m²), Bolivia (314 €/m²) y Tailandia (338 €/m²), y el más alto en los Países Bajos (4.286 €/m²). El precio de salida mediano más bajo está en Tailandia (48.645 €) y Bulgaria (52.000 €).
 
-Medianas de 3.292 anuncios en 46 países, revisados uno a uno por una persona, a 27 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
+Medianas de 3.218 anuncios en 45 países, revisados uno a uno por una persona, a 27 de diciembre de 2026. Describen las casas baratas y listas para vivir que publica RealHunt, no todo el mercado de cada país.
 
 Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.es.csv
 
@@ -10,56 +10,55 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | País | Casas | Precio mediano | Mediana €/m² | Casas con superficie | Superficie mediana | La más barata | La más cara | Regiones | Nota mediana |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sudáfrica | 61 | 53.008 € | 262 € | 60 | 236 m² | 21.997 € | 227.255 € | 17 | 85 |
-| Letonia (muestra pequeña) | 9 | 80.000 € | 301 € | 9 | 239 m² | 30.000 € | 225.000 € | 8 | 87 |
-| Bolivia | 20 | 61.309 € | 314 € | 18 | 205 m² | 39.811 € | 92.115 € | 6 | 90 |
-| Tailandia | 57 | 49.120 € | 334 € | 57 | 140 m² | 15.065 € | 139.500 € | 25 | 84 |
-| Japón | 52 | 62.560 € | 340 € | 37 | 195 m² | 7.400 € | 125.400 € | 18 | 85 |
-| Brasil | 28 | 63.182 € | 347 € | 27 | 170 m² | 16.139 € | 226.586 € | 12 | 86 |
-| Colombia (muestra pequeña) | 9 | 77.252 € | 368 € | 9 | 158 m² | 37.421 € | 203.500 € | 8 | 92 |
+| Sudáfrica | 58 | 59.328 € | 276 € | 55 | 236 m² | 21.997 € | 227.255 € | 14 | 85 |
+| Letonia (muestra pequeña) | 8 | 120.000 € | 301 € | 8 | 246 m² | 30.000 € | 225.000 € | 7 | 87 |
+| Bolivia | 18 | 59.717 € | 314 € | 16 | 205 m² | 39.811 € | 85.667 € | 5 | 90 |
+| Tailandia | 51 | 48.645 € | 338 € | 51 | 140 m² | 15.065 € | 217.724 € | 24 | 83 |
+| Japón | 46 | 64.361 € | 349 € | 31 | 211 m² | 11.380 € | 125.187 € | 14 | 84 |
+| Colombia (muestra pequeña) | 5 | 72.291 € | 368 € | 5 | 190 m² | 37.421 € | 165.200 € | 5 | 92 |
 | Estonia | 17 | 75.000 € | 401 € | 17 | 130 m² | 29.000 € | 229.000 € | 16 | 86 |
 | Nicaragua (muestra pequeña) | 3 | 76.011 € | 418 € | 3 | 170 m² | 71.063 € | 128.325 € | 1 | 91 |
-| Finlandia | 25 | 49.000 € | 458 € | 25 | 116 m² | 25.000 € | 134.000 € | 11 | 87 |
 | Paraguay (muestra pequeña) | 3 | 80.264 € | 464 € | 3 | 140 m² | 49.618 € | 87.562 € | 3 | 90 |
-| Bulgaria | 25 | 48.500 € | 475 € | 25 | 110 m² | 20.450 € | 160.000 € | 11 | 88 |
-| Rumanía | 15 | 75.000 € | 480 € | 15 | 165 m² | 32.000 € | 164.900 € | 11 | 88 |
-| Panamá | 34 | 95.603 € | 504 € | 31 | 210 m² | 56.647 € | 155.322 € | 19 | 85 |
+| Bulgaria | 25 | 52.000 € | 479 € | 25 | 110 m² | 20.450 € | 160.000 € | 11 | 88 |
+| Rumanía | 15 | 76.000 € | 480 € | 15 | 165 m² | 32.000 € | 170.000 € | 11 | 88 |
+| Brasil | 38 | 138.349 € | 488 € | 37 | 167 m² | 16.139 € | 225.026 € | 11 | 83 |
 | Túnez | 14 | 102.734 € | 505 € | 13 | 240 m² | 25.159 € | 205.486 € | 5 | 90 |
-| Dinamarca | 500 | 86.400 € | 517 € | 498 | 155 m² | 17.158 € | 2.742.952 € | 136 | 89 |
 | Serbia (muestra pequeña) | 8 | 86.000 € | 527 € | 8 | 193 m² | 50.000 € | 189.000 € | 7 | 90 |
+| Panamá | 37 | 111.196 € | 528 € | 31 | 210 m² | 56.647 € | 214.917 € | 18 | 83 |
 | Ecuador | 18 | 68.380 € | 542 € | 18 | 140 m² | 41.052 € | 132.023 € | 6 | 84 |
-| Uruguay | 17 | 107.436 € | 547 € | 17 | 173 m² | 23.489 € | 186.300 € | 7 | 87 |
-| Suecia | 219 | 69.006 € | 608 € | 201 | 115 m² | 17.283 € | 178.900 € | 36 | 84 |
+| Dinamarca | 486 | 89.100 € | 546 € | 484 | 155 m² | 17.158 € | 2.742.952 € | 127 | 89 |
+| Uruguay | 12 | 107.436 € | 547 € | 12 | 183 m² | 40.039 € | 180.300 € | 7 | 88 |
+| Finlandia | 34 | 89.000 € | 590 € | 34 | 120 m² | 25.000 € | 247.000 € | 16 | 85 |
 | Chile (muestra pequeña) | 7 | 94.292 € | 615 € | 7 | 160 m² | 63.980 € | 210.220 € | 6 | 86 |
-| Noruega | 15 | 149.647 € | 649 € | 14 | 237 m² | 65.431 € | 215.679 € | 13 | 86 |
+| Suecia | 246 | 73.780 € | 637 € | 228 | 114 m² | 17.283 € | 231.530 € | 37 | 84 |
+| Polonia | 64 | 71.971 € | 684 € | 64 | 127 m² | 26.722 € | 226.337 € | 47 | 86 |
 | Argentina (muestra pequeña) | 7 | 112.428 € | 760 € | 7 | 120 m² | 71.063 € | 186.896 € | 4 | 84 |
-| Polonia | 75 | 71.971 € | 776 € | 75 | 110 m² | 26.722 € | 226.337 € | 51 | 86 |
-| Eslovenia | 15 | 105.000 € | 787 € | 15 | 143 m² | 29.000 € | 229.000 € | 15 | 87 |
-| Croacia (muestra pequeña) | 4 | 110.000 € | 792 € | 4 | 153 m² | 25.000 € | 125.000 € | 2 | 88 |
-| Senegal | 11 | 205.200 € | 804 € | 11 | 240 m² | 115.000 € | 245.000 € | 3 | 87 |
-| Canadá | 86 | 127.100 € | 857 € | 86 | 146 m² | 54.029 € | 227.770 € | 12 | 84 |
-| Estados Unidos | 884 | 172.833 € | 881 € | 884 | 190 m² | 30.090 € | 1.007.610 € | 36 | 84 |
-| Turquía (muestra pequeña) | 4 | 179.000 € | 881 € | 4 | 210 m² | 160.000 € | 185.000 € | 1 | 90 |
-| Francia | 412 | 115.000 € | 962 € | 409 | 117 m² | 28.000 € | 227.000 € | 79 | 83 |
-| Alemania | 21 | 55.000 € | 976 € | 21 | 56 m² | 40.000 € | 219.000 € | 10 | 80 |
+| Senegal | 10 | 205.200 € | 804 € | 10 | 248 m² | 115.000 € | 245.000 € | 3 | 87 |
+| Canadá | 75 | 126.189 € | 823 € | 75 | 146 m² | 54.029 € | 227.770 € | 10 | 84 |
+| Estados Unidos | 798 | 168.161 € | 870 € | 798 | 191 m² | 30.090 € | 880.077 € | 33 | 84 |
+| Francia | 365 | 117.000 € | 981 € | 362 | 117 m² | 28.000 € | 250.000 € | 74 | 82 |
 | Austria (muestra pequeña) | 3 | 149.000 € | 993 € | 3 | 150 m² | 139.000 € | 197.000 € | 2 | 84 |
-| Italia | 125 | 98.000 € | 1.000 € | 107 | 100 m² | 12.000 € | 220.000 € | 39 | 82 |
-| España | 200 | 125.000 € | 1.097 € | 197 | 111 m² | 39.000 € | 348.000 € | 47 | 84 |
-| Bélgica (muestra pequeña) | 4 | 249.000 € | 1.131 € | 4 | 199 m² | 99.000 € | 249.900 € | 3 | 85 |
-| Reino Unido | 20 | 95.449 € | 1.150 € | 20 | 85 m² | 53.797 € | 198.400 € | 9 | 86 |
-| Portugal | 51 | 139.000 € | 1.162 € | 51 | 120 m² | 41.000 € | 230.000 € | 31 | 83 |
-| Grecia | 138 | 120.000 € | 1.216 € | 137 | 104 m² | 38.000 € | 230.000 € | 41 | 86 |
-| México | 12 | 98.621 € | 1.354 € | 12 | 78 m² | 50.575 € | 216.600 € | 5 | 86 |
+| Eslovenia | 18 | 130.000 € | 1.040 € | 18 | 139 m² | 29.000 € | 229.000 € | 16 | 85 |
+| Alemania | 19 | 55.000 € | 1.053 € | 19 | 56 m² | 40.000 € | 219.000 € | 9 | 80 |
+| Reino Unido | 19 | 95.449 € | 1.063 € | 19 | 85 m² | 53.797 € | 209.058 € | 10 | 86 |
+| Bélgica (muestra pequeña) | 3 | 199.000 € | 1.131 € | 3 | 176 m² | 99.000 € | 249.900 € | 2 | 83 |
+| Italia | 137 | 111.111 € | 1.136 € | 119 | 97 m² | 12.000 € | 250.000 € | 43 | 81 |
+| Portugal | 45 | 142.900 € | 1.162 € | 45 | 121 m² | 41.000 € | 250.000 € | 26 | 83 |
+| Grecia | 128 | 120.000 € | 1.222 € | 127 | 104 m² | 38.000 € | 230.000 € | 37 | 86 |
+| España | 214 | 139.950 € | 1.227 € | 210 | 104 m² | 39.000 € | 348.000 € | 44 | 84 |
+| México (muestra pequeña) | 9 | 143.000 € | 1.388 € | 9 | 75 m² | 50.575 € | 216.600 € | 4 | 85 |
 | República Checa (muestra pequeña) | 3 | 159.600 € | 1.464 € | 3 | 109 m² | 130.900 € | 179.700 € | 3 | 84 |
-| República Dominicana (muestra pequeña) | 6 | 223.600 € | 2.130 € | 5 | 103 m² | 150.000 € | 470.400 € | 4 | 88 |
-| Irlanda (muestra pequeña) | 4 | 230.000 € | 2.255 € | 4 | 102 m² | 170.000 € | 230.000 € | 4 | 80 |
+| Costa Rica (muestra pequeña) | 3 | 177.930 € | 1.609 € | 3 | 120 m² | 127.081 € | 215.400 € | 1 | 79 |
+| Irlanda (muestra pequeña) | 5 | 220.000 € | 1.901 € | 5 | 102 m² | 170.000 € | 230.000 € | 5 | 80 |
+| República Dominicana (muestra pequeña) | 7 | 214.917 € | 2.130 € | 6 | 105 m² | 150.000 € | 470.400 € | 5 | 88 |
 | Suiza | 10 | 70.100 € | 2.337 € | 10 | 40 m² | 32.300 € | 88.400 € | 4 | 82 |
-| Chipre (muestra pequeña) | 5 | 187.000 € | 2.527 € | 5 | 84 m² | 130.000 € | 470.000 € | 4 | 84 |
+| Chipre (muestra pequeña) | 3 | 187.000 € | 2.527 € | 3 | 85 m² | 130.000 € | 470.000 € | 2 | 84 |
+| Noruega | 90 | 183.008 € | 2.672 € | 89 | 72 m² | 65.431 € | 262.780 € | 19 | 81 |
 | Países Bajos | 18 | 325.000 € | 4.286 € | 18 | 74 m² | 299.000 € | 339.500 € | 1 | 88 |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.292 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.218 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 - Los países con menos de 10 casas aparecen marcados como muestra pequeña; con menos de 3 no se publican.

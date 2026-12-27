@@ -1,6 +1,6 @@
 # Cheap homes in Japan: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 52 homes for sale in Japan, each one checked by a person. In Japan, the median asking price of those 52 homes is €62,560 (€340 per m², from the 37 homes with a known size); the cheapest costs €7,400 and the most expensive €125,400. Taxes and fees add about 6–9% to the price of a home in Japan (figures as of 2026).
+On 27 December 2026, RealHunt lists 46 homes for sale in Japan, each one checked by a person. In Japan, the median asking price of those 46 homes is €64,361 (€349 per m², from the 31 homes with a known size); the cheapest costs €11,380 and the most expensive €125,187. Taxes and fees add about 6–9% to the price of a home in Japan (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/japan · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/japan.json · PDF: https://realhunt.co/data/countries/japan.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/japan.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 52 |
-| Median asking price | €62,560 |
-| Median price per m² | €340 (37 homes with a known size) |
-| Median size | 195 m² |
-| Cheapest and most expensive | €7,400 · €125,400 |
-| Median RealHunt score (70 to 98) | 85 |
+| Homes on RealHunt | 46 |
+| Median asking price | €64,361 |
+| Median price per m² | €349 (31 homes with a known size) |
+| Median size | 211 m² |
+| Cheapest and most expensive | €11,380 · €125,187 |
+| Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 6–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy freehold land and homes on the same terms as Japanese citizens, even on a tourist visa, though buying does not give a visa or residency. |
 | Yearly property tax | Fixed asset tax is 1.4% of the government's assessed value, plus city planning tax of up to 0.3% in urban areas, and small residential plots get a lower tax base. |
@@ -49,31 +49,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/japan
 
-## The 52 homes, best score first
-
-### Ready-to-live forest villa with two balconies near Lake Misasa, Nagano
-
-€15,930 · Misasa, Saku, Nagano · 106 m² · 3 bedrooms · RealHunt score 94 · added 2026-11-02
-
-A 1991 villa of 106 m² with 3 rooms on a 897 m² freehold plot in the Misasa holiday estate, 330 m from Lake Misasa and 25 minutes by car from Sakudaira bullet-train station. Bright living room opening onto a balcony in the larches, two floors that work as separate units. Ready to move in; estate fee ¥12,000 a year for residents. Asking ¥2.8 million, about €15,900.
-
-https://realhunt.co/deal/jp-saku-forest-villa-16k-837899
-
-### Mountain chalet with a wood stove and a loft in the Hida forest
-
-€7,400 · Shokawa, Takayama, Gifu · 94 m² · 2 bedrooms · RealHunt score 93 · added 2026-11-02
-
-A 1992 two-storey chalet of 93 m² on a 558 m² freehold plot in a managed holiday-home estate in Shokawa, Takayama (Gifu). Double-height living room with a wood stove and an open loft, fitted kitchen, a tatami bedroom, and it is sold with what is inside. Estate fee about ¥11,000 a month. Asking ¥1.3 million, about €7,400.
-
-https://realhunt.co/deal/jp-takayama-shokawa-chalet-7k-179056
-
-### Mountain cabin with hot-spring water on tap, a big deck and a far sea view in Izu
-
-€10,240 · Amagi Kogen, Ito, Shizuoka · 66 m² · 2 bedrooms · RealHunt score 91 · added 2026-11-02
-
-A single-storey 1982 cabin of 66 m² on a 1,587 m² freehold plot at 880 m in the Amagi Kogen woods above Ito, on the Izu peninsula. Wood-lined living room with a stove, a sunroom and a wide wooden deck looking through the trees to Mount Komuro and the sea. Hot-spring water is already piped into the house (about ¥9,100 a month). Asking ¥1.8 million, about €10,200.
-
-https://realhunt.co/deal/jp-izu-amagi-cabin-onsen-10k-835694
+## The 46 homes, best score first
 
 ### Cedar-lined forest cabin renovated in 2023, with a deck and a big loft room
 
@@ -98,14 +74,6 @@ https://realhunt.co/deal/jp-gifu-renovated-house-19k-991953
 Built in 1977, this charming single-storey wooden home features a spacious 6DK layout with five Japanese-style rooms and one Western bedroom, providing 141㎡ of living space on a generous 430㎡ lot.
 
 https://realhunt.co/deal/DbbD15oDKLz
-
-### Wood-lined holiday home in a seaside estate with a pool and tennis courts, Wakayama
-
-€19,910 · Inami, Wakayama · 70 m² · 2 bedrooms · RealHunt score 89 · added 2026-11-02
-
-A 1996 two-storey holiday home of 70 m² in the Kinosato estate in Inami, Wakayama, popular with sea anglers. Wood-lined living-kitchen with big windows over the hills, a tatami room, and parking. The estate pool and tennis courts are 70 m away and the coast is a short drive. Asking ¥3.5 million, about €19,900.
-
-https://realhunt.co/deal/jp-inami-seaside-villa-20k-503430
 
 ### Furnished log cabin on stilts with a deck in the Hida forest
 
@@ -443,14 +411,6 @@ A two-storey wooden house finished in December 2004 in Moroiso, on the Misaki si
 
 https://realhunt.co/deal/jp-miura-misaki-four-bed-house-2004-80k
 
-### Modern three-bedroom house from 2015 with a double-height living room in Yakumo, Matsue
-
-€125,400 · Yakumo-cho Hiyoshi, Matsue, Shimane · 96 m² · 3 bedrooms · RealHunt score 77 · added 2026-11-20
-
-Asking ¥21,990,000 (about €125,400). A two-storey wooden house finished in January 2015 in Yakumo-cho Hiyoshi, a quiet residential area in the green hills south of Matsue, the castle city of Shimane. 96 m² with a bright living, dining and kitchen room of about 20 tatami under a double-height ceiling, a modern fitted kitchen, a bathroom with a window and three bedrooms upstairs, on a 168 m² freehold plot with a lawn garden and parking for three cars. The house is empty and sold directly by the owning company, which is refreshing it now. JR Iya station is 7.2 km away.
-
-https://realhunt.co/deal/jp-matsue-yakumo-modern-2015-house-garden-125k
-
 ### Mt. Fuji cabin with sauna deck, cold plunge and a guest cabin
 
 €44,160 · Fujikawaguchiko, Yamanashi, Japan · RealHunt score 75 · added 2026-09-23
@@ -458,11 +418,3 @@ https://realhunt.co/deal/jp-matsue-yakumo-modern-2015-house-garden-125k
 A cabin at the foot of Mt. Fuji with a deck built for sauna nights, for $48,000. It sits in a quiet highland cabin community in Fujikawaguchiko, Yamanashi, with cool summers, real winters and Mt. Fuji on the other side of the trees.
 
 https://realhunt.co/deal/DdL76VHCMsm
-
-### Refreshed three-bedroom house from 2009 with parking for two in Nasushiobara, Tochigi
-
-€104,600 · Higashi-Mishima, Nasushiobara, Tochigi · 98 m² · 3 bedrooms · RealHunt score 75 · added 2026-11-20
-
-A two-storey wooden house built in July 2009 in Higashi-Mishima, Nasushiobara, in northern Tochigi. 97.9 m² with three bedrooms and a living, dining and kitchen room, balconies on both floors and storage in every room, on a 192 m² freehold plot with parking for two cars. The seller has just renewed the wallpaper, cleaned the kitchen and bathrooms and changed the locks, and the empty house can be handed over at once. A primary school is 600 m away and a supermarket 450 m. The buyer must fit a new water heater. Asking ¥18,290,000 (about €104,600).
-
-https://realhunt.co/deal/jp-nasushiobara-refreshed-2009-house-105k

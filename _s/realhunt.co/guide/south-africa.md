@@ -32,11 +32,11 @@ Tax on rental income: Rental profit is added to your other South African income 
 - [€41,764 · 3-bedroom house with fruit garden and views over Rocky Drift in White River](https://realhunt.co/deal/za-kingsview-house-42k-kmtg) · Kingsview, White River, Mpumalanga · score 95 · 175 m² · 3 bed
 - [€42,947 · Modern 2-bedroom townhouse with patio and complex pool in Radiokop, Roodepoort](https://realhunt.co/deal/za-belvedere-complex-townhouse-43k-mps9) · Belvedere complex, Radiokop, Roodepoort · score 94 · 126 m² · 2 bed
 - [€58,148 · Well-kept 3-bedroom house with a garden and pool in Geluksdal, Brakpan](https://realhunt.co/deal/za-brakpan-house-58k-hqb2) · Geluksdal, Brakpan, Gauteng · score 92 · 331 m² · 3 bed
-- [€35,305 · 3-bedroom house with a pool, solar panels and a home office in Carletonville](https://realhunt.co/deal/za-carletonville-house-35k-2hb5) · Carletonville, Gauteng · score 92 · 395 m² · 3 bed
 - [€42,781 · 2-bedroom house with fireplace, double garage and outside rooms in Tsakane, Brakpan](https://realhunt.co/deal/za-tsakane-ext-5-house-43k-cgbr) · Tsakane Ext 5, Brakpan, Gauteng · score 92 · 141 m² · 2 bed
 - [€51,600 · 3-bedroom house with a pool and entertainment area in Boksburg](https://realhunt.co/deal/za-boksburg-house-52k-7mhe) · Boksburg, Gauteng · score 91 · 300 m² · 3 bed
+- [€59,847 · Well-maintained 4-bedroom house with a covered patio and four garages in Struisbult, Springs](https://realhunt.co/deal/za-springs-house-60k-cco0) · Struisbult, Springs, Gauteng · score 91 · 303 m² · 4 bed
 
-[All 61 homes in South Africa](https://realhunt.co/homes/south-africa)
+[All 58 homes in South Africa](https://realhunt.co/homes/south-africa)
 
 [Costs, taxes and sources for South Africa](https://realhunt.co/costs/south-africa) · [Buying-cost calculator for South Africa](https://realhunt.co/buying-costs/south-africa) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -47,9 +47,9 @@ Tax on rental income: Rental profit is added to your other South African income 
 - [South Africa vs France](https://realhunt.co/countries/france-vs-south-africa)
 - [South Africa vs Sweden](https://realhunt.co/countries/south-africa-vs-sweden)
 - [South Africa vs Spain](https://realhunt.co/countries/south-africa-vs-spain)
-- [South Africa vs Greece](https://realhunt.co/countries/greece-vs-south-africa)
 - [South Africa vs Italy](https://realhunt.co/countries/italy-vs-south-africa)
-- [South Africa vs Canada](https://realhunt.co/countries/canada-vs-south-africa)
+- [South Africa vs Greece](https://realhunt.co/countries/greece-vs-south-africa)
+- [South Africa vs Norway](https://realhunt.co/countries/norway-vs-south-africa)
 
 ### Sources
 

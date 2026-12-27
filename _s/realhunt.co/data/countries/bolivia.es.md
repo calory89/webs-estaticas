@@ -1,6 +1,6 @@
 # Casas baratas en Bolivia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 20 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 20 casas es de 61.309 € (314 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 39.811 € y la más cara, 92.115 €.
+A 27 de diciembre de 2026, RealHunt publica 18 casas en venta en Bolivia, revisadas una a una por una persona. En Bolivia, el precio de salida mediano de esas 18 casas es de 59.717 € (314 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 39.811 € y la más cara, 85.667 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bolivia · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https://realhunt.co/data/countries/bolivia.es.pdf
@@ -9,15 +9,15 @@ También en JSON: https://realhunt.co/data/countries/bolivia.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 20 |
-| Precio de salida mediano | 61.309 € |
-| Precio mediano por m² | 314 € (18 casas de superficie conocida) |
+| Casas en RealHunt | 18 |
+| Precio de salida mediano | 59.717 € |
+| Precio mediano por m² | 314 € (16 casas de superficie conocida) |
 | Superficie mediana | 205 m² |
-| La más barata y la más cara | 39.811 € · 92.115 € |
+| La más barata y la más cara | 39.811 € · 85.667 € |
 | Nota RealHunt mediana (de 70 a 98) | 90 |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
 
-## Las 20 casas, de mejor a peor nota
+## Las 18 casas, de mejor a peor nota
 
 ### Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz
 
@@ -90,22 +90,6 @@ https://realhunt.co/es/deal/bo-lujan-house-60k-0255
 Una casa con 220 m² construidos en una parcela de 450 m² en Condominio Akualand Guapay, norte de Santa Cruz, con 3 dormitorios (1 en suite), salón-comedor, cocina grande, cuarto de baño de invitados, galería amplia, patio trasero grande y aparcamiento para 2 coches. Las fotos muestran una cocina moderna con isla. Se piden US$ 64.500 (aproximadamente 59.717 €), aproximadamente 271 €/m².
 
 https://realhunt.co/es/deal/bo-akualand-guapay-house-60k-7167
-
-### Casa nueva de 4 dormitorios con jardín y barbacoa cerca del 6.º anillo, sur Santa Cruz
-
-92.115 € · Av. Santos Dumont, 6th ring, Santa Cruz de la Sierra · 160 m² · 4 dormitorios · nota RealHunt 90 · añadida el 2026-12-03
-
-Una casa nueva, nunca habitada, de 160 m² en una parcela de 210 m² en Av. Santos Dumont. Planta baja: hall, sala de estar y comedor, una cocina grande con encimera de granito, un trastero, un dormitorio o estudio, un baño de cortesía, una galería con barbacoa de acero inoxidable, un amplio jardín trasero con césped y un garaje para 2 coches. Planta alta: una suite principal con baño, vestidor y balcón, 2 dormitorios más con armarios empotrados, un baño compartido y una sala de televisión. Se pide US$100.000 (aproximadamente €92.115, €576/m²).
-
-https://realhunt.co/es/deal/bo-av-santos-dumont-house-92k-9898
-
-### Casa quinta con 500 m² construidos en 600 m² en La Guardia
-
-63.698 € · Las Palmas, La Guardia · 500 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-12-14
-
-Una casa quinta en Barrio Las Palmas en el camino al mirador en La Guardia, con 500 m² construidos en 600 m² de terreno: 2 dormitorios, una cocina grande, sala-comedor, asador, un garaje cubierto de 224 m² y galerías amplias. El agente dice que el precio es un 15% inferior a la tasación. Pidiendo US$68,800 (aproximadamente €63,698), aproximadamente €127/m².
-
-https://realhunt.co/es/deal/bo-las-palmas-house-64k-8851
 
 ### Casa de 3 dormitorios con suite principal en parcela de 450 m² en Akualand
 

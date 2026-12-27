@@ -1,6 +1,6 @@
 # Casas baratas en Japón: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 52 casas en venta en Japón, revisadas una a una por una persona. En Japón, el precio de salida mediano de esas 52 casas es de 62.560 € (340 € por m², calculado con las 37 casas de superficie conocida); la más barata cuesta 7.400 € y la más cara, 125.400 €. Los impuestos y gastos de compra suman alrededor del 6–9% del precio de una casa en Japón (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 46 casas en venta en Japón, revisadas una a una por una persona. En Japón, el precio de salida mediano de esas 46 casas es de 64.361 € (349 € por m², calculado con las 31 casas de superficie conocida); la más barata cuesta 11.380 € y la más cara, 125.187 €. Los impuestos y gastos de compra suman alrededor del 6–9% del precio de una casa en Japón (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/japan · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/japan.json · PDF: https://realhunt.co/data/countries/japan.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/japan.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 52 |
-| Precio de salida mediano | 62.560 € |
-| Precio mediano por m² | 340 € (37 casas de superficie conocida) |
-| Superficie mediana | 195 m² |
-| La más barata y la más cara | 7.400 € · 125.400 € |
-| Nota RealHunt mediana (de 70 a 98) | 85 |
+| Casas en RealHunt | 46 |
+| Precio de salida mediano | 64.361 € |
+| Precio mediano por m² | 349 € (31 casas de superficie conocida) |
+| Superficie mediana | 211 m² |
+| La más barata y la más cara | 11.380 € · 125.187 € |
+| Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 6–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar tierra y viviendas en propiedad absoluta en los mismos términos que los ciudadanos japoneses, incluso con un visado de turista, aunque la compra no da visado ni residencia. |
 | Impuesto anual sobre la vivienda | El impuesto sobre bienes inmuebles (fixed asset tax) es del 1,4% del valor tasado por la Administración, más el impuesto de urbanismo de hasta el 0,3% en zonas urbanas, y las parcelas residenciales pequeñas tienen una base imponible reducida. |
@@ -49,31 +49,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/japan
 
-## Las 52 casas, de mejor a peor nota
-
-### Villa forestal lista para vivir con dos balcones cerca del lago Misasa, Nagano
-
-15.930 € · Misasa, Saku, Nagano · 106 m² · 3 dormitorios · nota RealHunt 94 · añadida el 2026-11-02
-
-Una villa de 1991 de 106 m² con 3 habitaciones en una parcela de 897 m² en propiedad en la urbanización de vacaciones Misasa, a 330 m del lago Misasa y a 25 minutos en coche de la estación de tren bala de Sakudaira. Sala de estar luminosa que se abre a un balcón entre los alerce, dos plantas que funcionan como unidades separadas. Lista para mudarse; cuota de urbanización ¥12.000 anuales para residentes. Precio de venta ¥2,8 millones, aproximadamente €15.900.
-
-https://realhunt.co/es/deal/jp-saku-forest-villa-16k-837899
-
-### Chalet de montaña con estufa de leña y altillo en el bosque de Hida
-
-7.400 € · Shokawa, Takayama, Gifu · 94 m² · 2 dormitorios · nota RealHunt 93 · añadida el 2026-11-02
-
-Un chalet de dos plantas de 1992 de 93 m² en una parcela de 558 m² en propiedad absoluta en una urbanización de casas de vacaciones gestionada en Shokawa, Takayama (Gifu). Salón de doble altura con una estufa de leña y un altillo abierto, cocina equipada, un dormitorio de tatami, y se vende con lo que hay dentro. Cuota de urbanización aproximadamente ¥11.000 al mes. Precio de salida ¥1.3 millones, aproximadamente €7.400.
-
-https://realhunt.co/es/deal/jp-takayama-shokawa-chalet-7k-179056
-
-### Cabaña de montaña con agua de aguas termales en el grifo, una gran plataforma y vistas lejanas al mar en Izu
-
-10.240 € · Amagi Kogen, Ito, Shizuoka · 66 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-11-02
-
-Una cabaña de una sola planta de 1982 de 66 m² en una parcela de 1.587 m² en propiedad absoluta a 880 m en el bosque de Amagi Kogen sobre Ito, en la península de Izu. Salón revestido de madera con una estufa, una sala de invierno y una amplia plataforma de madera con vistas a través de los árboles al Monte Komuro y al mar. El agua de aguas termales ya está canalizada en la casa (aproximadamente ¥9.100 al mes). Precio de salida ¥1.8 millones, aproximadamente €10.200.
-
-https://realhunt.co/es/deal/jp-izu-amagi-cabin-onsen-10k-835694
+## Las 46 casas, de mejor a peor nota
 
 ### Cabaña forestal revestida de cedro renovada en 2023, con una plataforma y una gran habitación de altillo
 
@@ -98,14 +74,6 @@ https://realhunt.co/es/deal/jp-gifu-renovated-house-19k-991953
 Construida en 1977, esta casa de madera de una planta con encanto tiene una amplia distribución 6DK con cinco habitaciones de estilo japonés y un dormitorio occidental, con 141㎡ de superficie habitable en una parcela generosa de 430㎡.
 
 https://realhunt.co/es/deal/DbbD15oDKLz
-
-### Casa de vacaciones forrada de madera en una urbanización costera con piscina y pistas de tenis, Wakayama
-
-19.910 € · Inami, Wakayama · 70 m² · 2 dormitorios · nota RealHunt 89 · añadida el 2026-11-02
-
-Una casa de vacaciones de dos plantas de 1996 de 70 m² en la urbanización Kinosato en Inami, Wakayama, popular entre pescadores de mar. Sala-cocina forrada de madera con grandes ventanas sobre las colinas, una habitación de tatami y aparcamiento. La piscina de la urbanización y las pistas de tenis están a 70 m y la costa está a corta distancia en coche. Precio de venta ¥3,5 millones, aproximadamente €19.900.
-
-https://realhunt.co/es/deal/jp-inami-seaside-villa-20k-503430
 
 ### Cabaña de troncos amueblada sobre pilotes con terraza en el bosque de Hida
 
@@ -443,14 +411,6 @@ Una casa de madera de dos plantas terminada en diciembre de 2004 en Moroiso, en 
 
 https://realhunt.co/es/deal/jp-miura-misaki-four-bed-house-2004-80k
 
-### Casa moderna de tres dormitorios de 2015 con sala de doble altura en Yakumo, Matsue
-
-125.400 € · Yakumo-cho Hiyoshi, Matsue, Shimane · 96 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-11-20
-
-Se pide ¥21.990.000 (aproximadamente €125.400). Una casa de madera de dos plantas terminada en enero de 2015 en Yakumo-cho Hiyoshi, un área residencial tranquila en las colinas verdes al sur de Matsue, la ciudad castillo de Shimane. 96 m² con una sala, comedor y cocina luminosos de aproximadamente 20 tatami bajo un techo de doble altura, una cocina moderna equipada, un cuarto de baño con ventana y tres dormitorios en el piso superior, en una parcela de 168 m² en propiedad absoluta con jardín con césped y aparcamiento para tres coches. La casa está vacía y se vende directamente por la empresa propietaria, que actualmente la está renovando. La estación de JR Iya está a 7,2 km de distancia.
-
-https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k
-
 ### Cabaña en el monte Fuji con terraza para sauna, baño de agua fría y cabaña de invitados
 
 44.160 € · Fujikawaguchiko, Yamanashi, Japan · nota RealHunt 75 · añadida el 2026-09-23
@@ -458,11 +418,3 @@ https://realhunt.co/es/deal/jp-matsue-yakumo-modern-2015-house-garden-125k
 Una cabaña a los pies del monte Fuji con una terraza pensada para noches de sauna, por 48.000 $. Está en una tranquila comunidad de cabañas en las tierras altas de Fujikawaguchiko, Yamanashi, con veranos frescos, inviernos de verdad y el monte Fuji al otro lado de los árboles.
 
 https://realhunt.co/es/deal/DdL76VHCMsm
-
-### Casa de tres dormitorios renovada de 2009 con aparcamiento para dos en Nasushiobara, Tochigi
-
-104.600 € · Higashi-Mishima, Nasushiobara, Tochigi · 98 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-11-20
-
-Una casa de madera de dos plantas construida en julio de 2009 en Higashi-Mishima, Nasushiobara, en el norte de Tochigi. 97,9 m² con tres dormitorios y una zona de salón, comedor y cocina, balcones en ambas plantas y almacenamiento en cada habitación, en una parcela de 192 m² en dominio absoluto con aparcamiento para dos coches. El vendedor acaba de renovar el papel pintado, limpiar la cocina y los cuartos de baño y cambiar las cerraduras, y la casa vacía puede ser entregada inmediatamente. Una escuela primaria está a 600 m y un supermercado a 450 m. El comprador debe instalar un nuevo calentador de agua. Pidiendo 18.290.000 yenes (aproximadamente 104.600 euros).
-
-https://realhunt.co/es/deal/jp-nasushiobara-refreshed-2009-house-105k

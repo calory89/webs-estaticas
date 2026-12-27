@@ -1,6 +1,6 @@
 # Casas baratas en Bulgaria: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 25 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 25 casas es de 48.500 € (475 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 25 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 25 casas es de 52.000 € (479 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bulgaria · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.es.pdf
@@ -10,8 +10,8 @@ También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https
 | Dato | Valor |
 | --- | --- |
 | Casas en RealHunt | 25 |
-| Precio de salida mediano | 48.500 € |
-| Precio mediano por m² | 475 € (25 casas de superficie conocida) |
+| Precio de salida mediano | 52.000 € |
+| Precio mediano por m² | 479 € (25 casas de superficie conocida) |
 | Superficie mediana | 110 m² |
 | La más barata y la más cara | 20.450 € · 160.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
@@ -230,14 +230,6 @@ Una casa de ladrillo de planta única bien mantenida y estructuralmente sólida 
 
 https://realhunt.co/es/deal/bg-pisarevo-house-26k-og5w
 
-### Casa de aldea aislada con terraza cubierta frente a las montañas de los Balcanes cerca de Sevlievo
-
-42.500 € · near Sevlievo, Gabrovo · 95 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
-
-Una casa de dos plantas con una superficie construida de 95 m² cerca del centro de una aldea tranquila a 13 km de Sevlievo (Bulgaria), en un jardín de 740 m² con muro de piedra, pozo y grifo. Una sala de estar abierta, comedor y cocina y un baño en la planta baja; dos dormitorios, un vestíbulo luminoso y una terraza cubierta con vistas a las montañas de los Balcanes y el Pico de Botev en la planta alta. Una fachada renovada y aislada y cableado y tuberías nuevos; un edificio auxiliar de dos plantas de 66 m² y un refugio de 26 m² vienen incluidos. Se pide 42.500 euros, aproximadamente 447 euros/m².
-
-https://realhunt.co/es/deal/bg-sevlievo-house-42k-1ssb
-
 ### Casa de dos plantas amueblada con jardín de césped de 2.400 m² y garaje a 2 km del Danubio en Kovachitsa
 
 57.000 € · Kovachitsa, Montana · 120 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-12-20
@@ -245,3 +237,11 @@ https://realhunt.co/es/deal/bg-sevlievo-house-42k-1ssb
 Una casa de dos plantas amueblada con una superficie construida de 120 m² en Kovachitsa, a 7 km de Lom y 2 km del Danubio (noroeste de Bulgaria), lista para vivir. Un hall de entrada, una cocina, un salón y un cuarto de baño en la planta baja; una escalera exterior que sube a un hall, un dormitorio, un despacho y un cuarto de baño con bañera. Un jardín de césped llano de 2.400 m² con thuyas y un garaje. Precio solicitado 57.000€, unos 475€/m².
 
 https://realhunt.co/es/deal/bg-kovachitsa-house-57k-cc18
+
+### Casa con vistas panorámicas a las colinas y jardín cerrado en Gradishte
+
+65.000 € · Gradishte, Gabrovo, Bulgaria · 108 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de pueblo de dos plantas tiene 108 m² construidos, tres dormitorios y cinco habitaciones. Su jardín de 1.600 m² es llano, soleado y está cerrado por muros de piedra; también cuenta con dependencias y vistas panorámicas a colinas verdes. El anuncio menciona además nuevas instalaciones de fontanería y electricidad, tejado renovado y canalones nuevos. Piden 65.000 € (unos 602 €/m²).
+
+https://realhunt.co/es/deal/bg-gradishte-house-65k-2485

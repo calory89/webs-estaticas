@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 200 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 200 casas es de 125.000 € (1.097 € por m², calculado con las 197 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 214 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 214 casas es de 139.950 € (1.227 € por m², calculado con las 210 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 200 |
-| Precio de salida mediano | 125.000 € |
-| Precio mediano por m² | 1.097 € (197 casas de superficie conocida) |
-| Superficie mediana | 111 m² |
+| Casas en RealHunt | 214 |
+| Precio de salida mediano | 139.950 € |
+| Precio mediano por m² | 1.227 € (210 casas de superficie conocida) |
+| Superficie mediana | 104 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/spain
 
-## Las 200 casas, de mejor a peor nota
+## Las 214 casas, de mejor a peor nota
 
 ### Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería
 
@@ -208,14 +208,6 @@ https://realhunt.co/es/deal/es-parres-90k-15042
 
 https://realhunt.co/es/deal/es-el-valle-93k-84294
 
-### Chalet de montaña con piscina, dos dormitorios en suite y grandes vistas
-
-125.000 € · Villar del Arzobispo, Valencia · 198 m² · 2 dormitorios · nota RealHunt 90 · añadida el 2026-10-07
-
-Chalet de una planta en la montaña, a 6 minutos de Villar del Arzobispo, con privacidad y vistas bonitas: salón comedor de 35-40 m², dos dormitorios cada uno con su baño, aire acondicionado, piscina privada, jardín y aparcamiento. Camino asfaltado salvo los últimos 300 metros de pista. 198 m² construidos.
-
-https://realhunt.co/es/deal/es-villar-del-arzobispo-125k-092921
-
 ### Casa de 1 dormitorio con terraza en Gualchos
 
 85.000 € · Gualchos, Granada, Spain · 93 m² · 1 dormitorios · nota RealHunt 89 · añadida el 2026-10-01
@@ -296,14 +288,6 @@ https://realhunt.co/es/deal/es-terque-79k-93348
 
 https://realhunt.co/es/deal/es-castalla-85k-41639
 
-### Casa adosada de cinco dormitorios con anexo de invitados independiente en Archena
-
-89.000 € · Archena, Murcia · 229 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-12-18
-
-Una casa de 229 m² en una parcela de 191 m² en Archena, la ciudad balnearia en el río Segura a unos 20 km de Murcia, con fachadas frontal y trasera para luz a través de la casa. Cinco dormitorios, dos baños completos, una sala de estar con chimenea, una terraza exterior y, en el fondo de la parcela, una pequeña vivienda separada para familia, invitados o alquiler. Las habitaciones están vacías y anticuadas, así que prepárese para actualizarla a su gusto. Se pide 89,000 €, aproximadamente 389 €/m².
-
-https://realhunt.co/es/deal/es-archena-townhouse-89k-68fj
-
 ### Casa de 2 dormitorios con piscina en Alhama de Granada
 
 99.000 € · Alhama de Granada, Granada, Spain · 111 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-10-01
@@ -336,14 +320,6 @@ Casa baja en Madrigueras, a 20 minutos de Albacete, reformada hace unos cuatro a
 
 https://realhunt.co/es/deal/es-madrigueras-139k-939136
 
-### Casona reformada integralmente en 2025 con acabados premium en Jijona
-
-149.000 € · Jijona / Xixona, Alicante (about 25 min from Alicante) · 232 m² · 4 dormitorios · nota RealHunt 88 · añadida el 2026-10-14
-
-Casona de 232 m² junto a la calle principal de Jijona, reformada por completo en 2025 con nivel premium y a estrenar: fontanería y electricidad nuevas, tejado cambiado con una gran claraboya que llena de luz la escalera, ventanas de PVC con doble acristalamiento, suelos porcelánicos efecto mármol y balcones de forja negra. Siete niveles: cocina-comedor con vinoteca y trastero, salón-comedor, cuatro dormitorios y dos baños completos, uno con bañera exenta. Orientación este, a un paso del Parque del Barranco, la nueva biblioteca y un parking público. Alicante queda a unos 25 minutos en coche. Precio 149.000 €, unos 642 €/m².
-
-https://realhunt.co/es/deal/es-jijona-renovated-149k-189102956
-
 ### Casa de pueblo de cinco dormitorios para entrar a vivir con azotea y placas solares
 
 149.950 € · Hondón de los Frailes, Alicante (about 25 min from Elche) · 180 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-10-14
@@ -375,14 +351,6 @@ https://realhunt.co/es/deal/es-montefrio-59k-97906
 70.000 € por 133 m² y 3 dormitorios en Colomera (Granada), unos 526 €/m². Con terraza y garaje. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-colomera-70k-21488
-
-### Apartamento de 2 dormitorios con vistas al mar en Cartagena
-
-79.900 € · Cartagena, Murcia, Spain · 56 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-10-01
-
-79.900 € por 56 m² y 2 dormitorios en Cartagena (Murcia), unos 1.427 €/m². A unos 500 m del mar. Con vistas al mar. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-cartagena-79k-19964
 
 ### Casa reformada de 2 dormitorios con jardín, terraza y garaje en Morla de la Valdería, León
 
@@ -456,14 +424,6 @@ Casa independiente de una planta en parcela vallada, a 40 minutos de Madrid: por
 
 https://realhunt.co/es/deal/es-estremera-180k-760516
 
-### Casa de 1 dormitorio con patio en Arcos de la Frontera
-
-52.000 € · Arcos de la Frontera, Cádiz, Spain · 45 m² · 1 dormitorios · nota RealHunt 86 · añadida el 2026-10-01
-
-52.000 € por 45 m² y 1 dormitorio en Arcos de la Frontera (Cádiz), unos 1.156 €/m². A unos 40 km de la costa (en línea recta). Con patio. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-arcos-de-la-frontera-52k-51177
-
 ### Casa de pueblo de 1850 lista para vivir con cinco dormitorios y terraza en El Pinell de Brai
 
 65.000 € · El Pinell de Brai, Tarragona · 138 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -471,38 +431,6 @@ https://realhunt.co/es/deal/es-arcos-de-la-frontera-52k-51177
 Una casa de pueblo construida en 1850 en el centro de El Pinell de Brai (Tarragona), 138 m² en tres plantas y lista para vivir, con la estructura y el tejado en muy buen estado. Una entrada con un sótano, un cuarto de baño completo y un trastero; una cocina rústica separada y un dormitorio doble en la primera planta; dos dormitorios y un aseo en la segunda; y dos dormitorios más y la terraza en la parte superior. Un pueblo vitivinícola en la Terra Alta, cerca del Ebro. Pidiendo €65.000, unos €471/m².
 
 https://realhunt.co/es/deal/es-el-pinell-de-brai-house-65k-2ym1
-
-### Casa adosada con antiguo bar, patio y solárium en la azotea en Tolox, Málaga, Andalucía
-
-76.000 € · Tolox, Málaga, Andalusia · 119 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
-
-Esta casa adosada en Tolox es una vivienda amplia de 119 m² repartida en varias plantas. Tiene 2 dormitorios y 2 baños, además de salón, cocina, lavadero y una zona en planta baja que antes era un bar, con una pequeña cocina y aseos. Entre sus espacios exteriores hay un patio y un gran solárium en la azotea con vistas al pueblo. La vivienda tiene entrada independiente y está en el centro del pueblo termal. Precio 76.000 €, unos 639 €/m².
-
-https://realhunt.co/es/deal/es-tolox-townhouse-bar-roof-solarium-patio-76k
-
-### Casa de 4 dormitorios con terraza en Cehegín
-
-79.900 € · Cehegín, Murcia, Spain · 200 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-10-01
-
-79.900 € por 200 m² y 4 dormitorios en Cehegín (Murcia), unos 400 €/m². Con terraza. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-cehegin-79k-37859
-
-### Casa totalmente reformada de 4 dormitorios con balcón y terreno en Villanueva de las Torres, Granada
-
-115.000 € · Villanueva de las Torres, Granada · 178 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-11-28
-
-Esta casa totalmente reformada combina la arquitectura tradicional local con acabados modernos. Tiene cuatro dormitorios, un baño, zonas de estar luminosas y una cocina independiente totalmente equipada. Entre sus extras destacan un balcón privado, 958 sq ft de terreno, aire acondicionado, control climático individual e internet por fibra óptica. La casa se encuentra en un pueblo tranquilo con restaurantes, colegio, farmacia y supermercados, a pocos minutos de Guadix y a menos de una hora de Granada. Precio 115.000 €, unos 646 €/m².
-
-https://realhunt.co/es/deal/es-villanueva-de-las-torres-renovated-house-balcony-air-conditioning-115k
-
-### Casa renovada de 3 dormitorios con patio y garaje en Ayoó de Vidriales, Zamora
-
-120.000 € · Ayoó de Vidriales, Zamora · 169 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-11-29
-
-La casa ha sido reformada por completo, con nuevas paredes, suelos, ventanas y puertas. Está amueblada, cuenta con una cocina totalmente equipada y está lista para entrar a vivir. La vivienda de 169 metros cuadrados construidos tiene tres dormitorios, un despacho, dos baños (uno con ducha y otro con bañera), dos despensas y un cuarto de calderas. La calefacción es de gasoil. Un amplio patio privado trasero ofrece espacio para comer, descansar y hacer barbacoas, y se incluye un garaje. La casa se encuentra en una calle residencial tranquila con todos los servicios cerca, en Ayoó de Vidriales, Zamora. Precio €120.000, unos €710/m².
-
-https://realhunt.co/es/deal/es-ayoo-de-vidriales-renovated-village-house-120k
 
 ### Casa de pueblo con vigas de madera y terraza cubierta en Jijona, Alicante
 
@@ -536,14 +464,6 @@ https://realhunt.co/es/deal/es-pinoso-townhouse-142k-udnz
 
 https://realhunt.co/es/deal/es-santomera-penthouse-145k-161987047
 
-### Piso amplio de 150 m² y tres dormitorios con ascensor y garaje en Bigastro
-
-145.000 € · Central Bigastro, Alicante (about 25 min from Murcia) · 150 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-14
-
-Piso amplio de 150 m² en el corazón de Bigastro, cerca de comercios, colegios y zonas verdes: salón con salida a balcón, zona de comedor, cocina moderna en madera oscura con placa de gas y horno integrado, tres dormitorios grandes con armarios empotrados y dos baños completos, uno en suite con bañera. Aire acondicionado, lavadero, ascensor y plaza de garaje. Bien cuidado y listo para entrar a vivir. Orihuela está al lado y Murcia a unos 25 minutos. Precio 145.000 €, unos 967 €/m².
-
-https://realhunt.co/es/deal/es-bigastro-150m2-145k-190315743
-
 ### Casa señorial en el pueblo de 360 m² con azulejos hidráulicos originales y gran escalera en Santa Fe de Mondújar
 
 145.000 € · Santa Fe de Mondújar, Almería · 361 m² · 6 dormitorios · nota RealHunt 86 · añadida el 2026-12-20
@@ -567,6 +487,14 @@ https://realhunt.co/es/deal/es-casinos-169k-742027
 Un piso de 104 m² con dos dormitorios en Veneziola, entre el Mar Menor y el Mediterráneo, con una terraza privada frente al mar y sus puestas de sol. Aire acondicionado, armarios empotrados, cocina separada, ascensor, plaza de aparcamiento incluida, y un complejo con piscina, pista de pádel y jardines. Precio de venta €179.900.
 
 https://realhunt.co/es/deal/es-la-manga-veneziola-sea-view-pool-180k
+
+### Casa de campo renovada con piscina y terreno en Zurgena
+
+199.900 € · Zurgena, Almería, Spain · 294 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-27
+
+Esta casa de campo completamente renovada tiene 294 m², cuatro dormitorios, cuatro baños, una cocina grande, un porche acristalado y varias zonas de estar. La parcela de 3.014 m² incluye una piscina de 12 por 4 metros, jardines, un taller y vistas al campo; la costa cerca de Mojácar está a 35 o 40 minutos en coche. Piden 199.900 € (unos 680 €/m²).
+
+https://realhunt.co/es/deal/es-zurgena-farmhouse-200k-221453
 
 ### Casa de campo amueblada de 4 dormitorios con piscina y terreno en Tabernas, Almería
 
@@ -608,14 +536,6 @@ https://realhunt.co/es/deal/es-archez-75k-ni4va0
 
 https://realhunt.co/es/deal/es-puerto-serrano-75k-12088
 
-### Casa de 4 dormitorios en Flix
-
-80.000 € · Flix, Tarragona, Spain · 152 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-10-01
-
-80.000 € por 152 m² y 4 dormitorios en Flix (Tarragona), unos 526 €/m². Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-flix-80k-33800
-
 ### Casa pareada de 2 dormitorios con chimenea en Polaciones
 
 80.000 € · Polaciones, Cantabria, Spain · 86 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-10-01
@@ -656,14 +576,6 @@ https://realhunt.co/es/deal/es-sant-jaume-d-enveja-91k-15282
 
 https://realhunt.co/es/deal/es-el-ejido-98k-28806
 
-### Casa de pueblo reformada de seis dormitorios con chimenea y tres baños en el corazón de Arbuniel
-
-105.000 € · Arbuniel, Cambil, Jaén · 171 m² · 6 dormitorios · nota RealHunt 85 · añadida el 2026-12-20
-
-Una casa de pueblo reformada en tres plantas en el corazón de Arbuniel (Cambil, Jaén), en las colinas olivareras al sur de Jaén, conservando su carácter original con toques modernos. Planta baja: una amplia cocina, una sala de estar con chimenea, un vestidor y dos baños; primer piso: un dormitorio principal con balcón propio, un segundo dormitorio con baño en suite, una sala de estar y un patio; segundo piso: cuatro dormitorios más, dos de ellos en la buhardilla. Suelos de parqué y aire acondicionado. Precio de salida €105.000, aproximadamente €614/m².
-
-https://realhunt.co/es/deal/es-arbuniel-townhouse-105k-6jqn
-
 ### Piso en primera línea del Mar Menor con licencia turística
 
 116.500 € · Los Urrutias, Cartagena, Murcia · 70 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-10-30
@@ -679,6 +591,14 @@ https://realhunt.co/es/deal/es-los-urrutias-beachfront-tourist-licence-116k
 Una casa de pueblo muy grande de 215 m² en tres plantas en Cortes de la Frontera (Málaga), con vistas al valle del río Guadiaro en la Serranía de Ronda. Seis dormitorios y tres cuartos de baño, una cocina de concepto abierto equipada, una terraza, un balcón y un pequeño jardín; el agente sugiere que podría dividirse en tres apartamentos separados. Ronda está a unos 30 minutos de distancia. Pidiendo €125.000, unos €581/m².
 
 https://realhunt.co/es/deal/es-cortes-de-la-frontera-house-125k-y6a4
+
+### Casa con cinco dormitorios y jardín ajardinado en Tózar
+
+125.000 € · Tózar, Granada, Spain · 203 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
+
+Esta casa de pueblo de dos plantas tiene 203 m² construidos, cinco dormitorios dobles, dos baños y un aseo independiente. Su parcela de 438 m² incluye un jardín ajardinado de más de 400 m² con bar, jacuzzi, pérgola y zona de comedor; la vivienda también cuenta con garaje, aparcamiento privado, cocina equipada y estufa de leña. Piden 125.000 € (unos 616 €/m²).
+
+https://realhunt.co/es/deal/es-tozar-townhouse-125k-013065
 
 ### Casa de pueblo de seis dormitorios con horno de piedra, dos salones y garaje en Macisvenda
 
@@ -896,14 +816,6 @@ Una casa cueva hecha de tres cuevas conectadas, más de 500 m² en total, en una
 
 https://realhunt.co/es/deal/es-benamaurel-house-130k-na9t
 
-### Casa cueva renovada de 3 dormitorios con patio y terraza en Castilléjar, Granada
-
-129.950 € · Castilléjar, Granada · 140 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
-
-La casa cueva ha sido renovada conservando sus paredes naturales de cueva, sus techos abovedados y sus vigas de madera. Incluye una sala de estar con una habitación contigua, una cocina con trastero y dos baños modernos con duchas a ras de suelo. Un amplio patio cerrado ofrece espacio para aparcar y para una terraza o un jardín, además de un túnel de cueva de unos 18 metros para un taller o un estudio. Castilléjar está a 5 a 10 minutos en coche y Granada a unas 1 hora y 40 minutos. Precio 129.950 €, unos 928 €/m².
-
-https://realhunt.co/es/deal/es-castillejar-cave-house-renovated-courtyard-129k
-
 ### Casa de campo de 3 dormitorios con vistas a la montaña, jardín y chimenea en Barinas, Murcia
 
 133.500 € · Barinas, Murcia · 116 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-28
@@ -968,14 +880,6 @@ Una casa de 145 m² en el pueblo de Ricabo, dentro del Parque Natural Las Ubiña
 
 https://realhunt.co/es/deal/es-asturias-quiros-ricabo-mountain-house-180k
 
-### Casa de pueblo con piscina privada y terraza cubierta en Monòver, Alicante
-
-164.995 € · Monòver, Alicante · 176 m² · 6 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
-
-Casa de pueblo espaciosa con seis dormitorios y tres baños, con salón-comedor, comedor independiente y cocina equipada. Una terraza cubierta da al amplio patio con piscina privada. La vivienda dispone de calefacción central de gasoil, agua de red y electricidad, además de garaje, cuarto de lavado y cuarto de caldera y almacenaje. Está a 1 minuto a pie de un restaurante, una bodega y un taller de reparación de coches, y Monòver y Pinoso se encuentran a menos de 10 minutos en coche. Precio 164.995 €, unos 937 €/m².
-
-https://realhunt.co/es/deal/es-monover-spacious-village-house-pool-164k
-
 ### Casa adosada con patio interior, garaje y jardines privados en Cañada de la Leña, Murcia
 
 165.000 € · Cañada de la Leña, Murcia · 163 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
@@ -991,14 +895,6 @@ https://realhunt.co/es/deal/es-canada-de-la-lena-courtyard-townhouse-garage-gard
 Bajo amueblado en el residencial La Caleta, en Parque Holandés: 2 dormitorios, salón con cocina abierta y terraza frente a la piscina comunitaria. Incluye plaza de garaje y trastero en el sótano. Corralejo y sus playas quedan a pocos minutos en coche.
 
 https://realhunt.co/es/deal/es-la-caleta-170k-006586
-
-### Cortijo con piscina, vistas y chimenea en Huércal-Overa, Almería
-
-175.000 € · Huércal-Overa, Almería · 152 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-11-27
-
-Este cortijo tiene dos dormitorios, un baño con ducha y 152 m2 de superficie habitable. La cocina y el salón forman una única zona diáfana con chimenea, y en la fachada principal hay una amplia terraza cubierta. Junto a la casa se encuentra una piscina privada, en una parcela completamente llana y vallada con amplias vistas al paisaje. Huércal-Overa está a 10 minutos en coche, y los últimos 200 metros se recorren por una pista de tierra bien mantenida. La vivienda cuenta con agua de red y electricidad solar. Precio 175.000 €, unos 1.151 €/m².
-
-https://realhunt.co/es/deal/es-huercal-overa-farmhouse-pool-views-fireplace-175k
 
 ### Apartamento con vistas al mar junto al puerto deportivo, con terraza en esquina y piscina climatizada
 
@@ -1039,14 +935,6 @@ https://realhunt.co/es/deal/es-amposta-97k-10966
 Construida en 1972, esta casa independiente de una sola planta está en buen estado general. Tiene 83 m² construidos, 3 dormitorios, una cocina independiente totalmente equipada con despensa y un baño completo. El jardín privado incluye una pequeña caseta y un pozo en funcionamiento, y el garaje cuenta con barra y barbacoa. La vivienda dispone de calefacción individual por radiadores con suministro de combustible, además de internet por fibra óptica. El pueblo tiene bar, tienda, farmacia y piscinas. Precio 99.000 €, unos 961 €/m².
 
 https://realhunt.co/es/deal/es-matanza-detached-single-storey-garden-garage-99k
-
-### Apartamento de 1 dormitorio con piscina en Catral
-
-99.000 € · Catral, Alicante, Spain · 57 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-10-01
-
-99.000 € por 57 m² y 1 dormitorio en Catral (Alicante), unos 1.737 €/m². A unos 16 km de la costa (en línea recta). Con piscina y terraza. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-catral-99k-61991
 
 ### Apartamento de 1 dormitorio con piscina en Torrevieja
 
@@ -1104,14 +992,6 @@ Casa de pueblo de 1925 restaurada en 1995 y en perfecto estado: vigas de madera 
 
 https://realhunt.co/es/deal/es-villa-del-prado-169k-315730
 
-### Casa rural de 7 dormitorios con piscina privada en Calasparra, Murcia
-
-170.000 € · Calasparra, Murcia · 250 m² · 7 dormitorios · nota RealHunt 83 · añadida el 2026-12-10
-
-La vivienda ofrece más de 250 m² de superficie habitable y siete dormitorios. La parcela tiene más de 1.000 m² e incluye una gran piscina privada. Cuenta con un salón diáfano de 80 m² diseñado con estilo de bar. Está situada cerca de Calasparra. Precio 170.000 €, unos 680 €/m².
-
-https://realhunt.co/es/deal/es-calasparra-country-house-private-pool-170k
-
 ### Casa de 1920 en la plaza mayor de Corpa con cuatro dormitorios y terraza
 
 173.000 € · Corpa, Madrid · 145 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-10-07
@@ -1120,13 +1000,13 @@ Casa de pueblo de 1920 en el corazón de Corpa, junto al Ayuntamiento y el palac
 
 https://realhunt.co/es/deal/es-corpa-173k-599473
 
-### Adosado reformado con solárium en la azotea y vistas al mar en Torrevieja, Costa Blanca, Alicante
+### Villa con seis dormitorios, amplia parcela y garaje en Cádiar
 
-189.000 € · Torrevieja, Costa Blanca, Alicante · 120 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-11-27
+180.000 € · Cádiar, Granada, Spain · 238 m² · 6 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
 
-Adosado totalmente reformado y orientado al sur, con 120 m2 de superficie habitable repartidos en dos plantas y una azotea. Tiene tres dormitorios, dos baños, una terraza delantera, una terraza privada junto al dormitorio principal y un solárium privado en la azotea. Se vende totalmente amueblada y equipada, con vistas a la laguna salada de La Mata, al parque natural y al mar Mediterráneo. Paradas de autobús urbano, tiendas y restaurantes están a pocos minutos. Precio 189.000 €, unos 1.575 €/m².
+Esta villa independiente ofrece 238 m² construidos, seis dormitorios, dos baños y dos cocinas independientes en una parcela de 1.741 m². Construida en 2011, se describe en buen estado general y se vende completamente amueblada. Entre sus características figuran garaje privado, terraza, jardín y chimenea. Piden 180.000 € (unos 756 €/m²).
 
-https://realhunt.co/es/deal/es-torrevieja-renovated-townhouse-roof-solarium-views-189k
+https://realhunt.co/es/deal/es-cadiar-villa-180k-813254
 
 ### Apartamento amueblado en un complejo ajardinado con gran piscina, tenis y vistas al mar
 
@@ -1135,6 +1015,14 @@ https://realhunt.co/es/deal/es-torrevieja-renovated-townhouse-roof-solarium-view
 Apartamento amueblado de un dormitorio en un complejo muy cuidado de la zona del Botánico, en el Puerto de la Cruz, entre palmeras y jardines tropicales, con gran piscina, pista de tenis, zona infantil, conserje y ascensor. Dormitorio y salón dan a un balcón con vistas a los jardines y al mar. El Puerto de la Cruz tiene un clima suave de primavera todo el año.
 
 https://realhunt.co/es/deal/es-puerto-de-la-cruz-215k-003905
+
+### Villa junto al río con piscina y dos apartamentos de invitados
+
+225.000 € · Villalonga, Valencia, Spain · 323 m² · 6 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta villa de seis dormitorios cuenta con piscina privada, jardín y varias terrazas, además de aparcamiento para tres coches y paneles solares. Incluye un estudio de dos dormitorios y ofrece vistas al río Serpis y a las montañas de alrededor. Piden 225.000 € (unos 697 €/m²).
+
+https://realhunt.co/es/deal/es-villalonga-villa-225k-474149
 
 ### Ático reformado integralmente con terraza al sol sobre las piscinas
 
@@ -1200,6 +1088,14 @@ https://realhunt.co/es/deal/es-roses-97k-57061
 
 https://realhunt.co/es/deal/es-garrucha-98k-95417
 
+### Casa adosada con terraza privada en la azotea y vistas a la montaña en Tabernas
+
+109.000 € · Tabernas, Almería, Spain · 90 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa adosada de 90 m² tiene dos dormitorios, dos baños y una parcela de 100 m². El anuncio indica que ha sido reformada recientemente, está amueblada y lista para entrar a vivir, con una zona de estar diáfana, aire acondicionado y una terraza privada en la azotea. La plaza del pueblo y la iglesia histórica están a unos 200 metros, con tiendas, cafeterías y otros servicios cerca. Piden 109.000 € (unos 1.211 €/m²).
+
+https://realhunt.co/es/deal/es-tabernas-townhouse-109k-603102
+
 ### Casa de pueblo de cinco dormitorios con chimenea, terraza con barbacoa y garaje para dos coches en La Garapacha, Fortuna
 
 119.000 € · Fortuna, Murcia · 128 m² · 5 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -1207,14 +1103,6 @@ https://realhunt.co/es/deal/es-garrucha-98k-95417
 Una casa de pueblo de 128 m² en dos plantas en una parcela de 319 m² en La Garapacha (Fortuna, Murcia), a los pies de las montañas. Un salón principal, un segundo salón con chimenea, una sala de juegos u oficina, una cocina grande con despensa, un cuarto de ducha y un cuarto de baño con bañera, cinco dormitorios, una gran veranda, una terraza con barbacoa, un patio trasero con espacio para una piscina y un garaje cerrado para dos coches. Necesita reforma. Se pide €119.000, unos €930/m².
 
 https://realhunt.co/es/deal/es-fortuna-house-119k-idwr
-
-### Casa de pueblo grande de 1960 con patio y sótano de almacenamiento en el centro de Colmenar
-
-125.000 € · Colmenar, Málaga · 165 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
-
-Una casa de pueblo grande de 1960 en el centro de Colmenar, en las colinas de la Axarquía aproximadamente 35 minutos de Málaga, con 165 m² de espacio habitable (aproximadamente 195 m² construido) en una parcela de 80 m². Un área de estar abierta, dos habitaciones más, una oficina o biblioteca y una cocina que da a un patio grande en la planta baja; cuatro dormitorios en la planta alta con espacio para otro baño; un gran área de almacenamiento abajo. Cerca de escuelas, tiendas y farmacia. Necesita renovación para ser cómoda, por eso es económica. Precio solicitado €125,000, aproximadamente €758/m².
-
-https://realhunt.co/es/deal/es-colmenar-house-125k-lr4h
 
 ### Casa reformada con vigas de madera y terraza en Hondón de los Frailes, Costa Blanca, Alicante
 
@@ -1240,6 +1128,14 @@ Piso de 134 m² en primera planta, luminoso y totalmente exterior, a pocos metro
 
 https://realhunt.co/es/deal/es-chinchon-165k-004043
 
+### Casa adosada reformada en Sucina con piscina y solárium
+
+169.950 € · Sucina, Murcia, Spain · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa adosada reformada tiene dos dormitorios, un jardín privado con piscina y un solárium de aproximadamente 80 m². Está a poca distancia a pie del centro de Sucina, y desde la terraza se ven las montañas y, a lo lejos, el mar. Piden 169.950 €.
+
+https://realhunt.co/es/deal/es-sucina-townhouse-170k-265179
+
 ### Casa en el bosque con terraza de 45 m², jacuzzi y chimenea
 
 179.000 € · Sant Joan de Mediona, Barcelona · 115 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-10-07
@@ -1263,6 +1159,22 @@ https://realhunt.co/es/deal/es-caleta-de-fuste-180k-465927
 Piso de 85 m² en Cumbre del Sol, Benitachell, entre Jávea y Moraira, con vistas abiertas al valle de Moraira: dos dormitorios, salón comedor luminoso con cocina americana, terraza de 15 m² parcialmente cubierta, aire acondicionado, calefacción y plaza de garaje. Construido en 2007, en buen estado. Dos piscinas tipo laguna, amplios jardines y club social; la Cala Llebeig está a 700 m.
 
 https://realhunt.co/es/deal/es-cumbre-del-sol-190k-503985
+
+### Casa adosada con azotea de dos niveles y vistas al mar y la montaña en Gualchos
+
+225.000 € · Gualchos, Granada, Spain · 194 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa de pueblo restaurada tiene 194 m², tres dormitorios y dos baños, además de un aseo y un salón de entrada o estudio. Su amplia azotea de dos niveles ofrece vistas de 360 grados al mar, las montañas y el pueblo. La casa cuenta con chimenea y trastero en el sótano, y la playa está a 7 km. Piden 225.000 € (unos 1.160 €/m²).
+
+https://realhunt.co/es/deal/es-gualchos-townhouse-225k-917616
+
+### Villa en Ontinyent con parcela de 4.912 m² y vistas a la montaña
+
+230.000 € · Ontinyent, Valencia, Spain · 266 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+La villa de dos plantas ofrece 266 m² construidos, cuatro dormitorios y dos zonas de estar, una de ellas con chimenea. La amplia parcela cuenta con jardines, árboles y terrazas cubiertas en ambas plantas. Piden 230.000 € (unos 865 €/m²).
+
+https://realhunt.co/es/deal/es-ontinyent-villa-230k-245304
 
 ### Bungalow reformado en primera línea de playa con terraza en esquina y chimenea
 
@@ -1320,14 +1232,6 @@ Un estudio luminoso de 29 m² en el complejo cerrado Torresol 2, con balcón cer
 
 https://realhunt.co/es/deal/es-torrevieja-torresol-studio-pool-99k
 
-### Casa de 1 dormitorio con terraza en Torrevieja
-
-99.900 € · Torrevieja, Alicante, Spain · 48 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-10-01
-
-99.900 € por 48 m² y 1 dormitorio en Torrevieja (Alicante), unos 2.081 €/m². A unos 4 km de la costa (en línea recta). Con terraza. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-torrevieja-99k-92433
-
 ### Casa de pueblo de montaña de cuatro dormitorios con 444 m² de graneros y establos en Cabrillanes
 
 115.000 € · Cabrillanes, León · 139 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-20
@@ -1360,6 +1264,14 @@ Construida en 2010, la casa de 66 m² se reparte en dos plantas y está en excel
 
 https://realhunt.co/es/deal/es-el-ronquillo-turnkey-furnished-house-garden-pool-125k
 
+### Casa adosada con vistas al río y amplias terrazas en Blanca
+
+135.000 € · Blanca, Murcia, Spain · 110 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa adosada modernizada de 110 m² tiene tres dormitorios, cocina equipada, salón comedor y un baño. Su parcela en esquina de 86 m² incluye una entrada con muro, una amplia terraza delantera, un balcón y otra terraza grande, con vistas elevadas al río, al pueblo y a las montañas; las tiendas y los servicios cotidianos están a unos cinco minutos a pie. Piden 135.000 € (unos 1.227 €/m²).
+
+https://realhunt.co/es/deal/es-blanca-townhouse-135k-172149
+
 ### Casa adosada de 3 dormitorios con terraza y estufa de pellets en Casas del Señor, Alicante
 
 149.000 € · Casas del Señor, Alicante · 100 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
@@ -1367,6 +1279,14 @@ https://realhunt.co/es/deal/es-el-ronquillo-turnkey-furnished-house-garden-pool-
 La casa adosada tiene 3 dormitorios, 2 baños y 100 m2 de superficie habitable, con ventanas de doble acristalamiento en el salón. Cada habitación dispone de aire acondicionado, y una estufa de pellets proporciona calor en los meses más fríos. La terraza cuenta con un mini bar, y la propiedad incluye 807 pies cuadrados de terreno. Los mejores restaurantes de la zona están a 5 minutos andando. Monóvar y Pinoso, con todos los servicios, están a unos 7 minutos, y el aeropuerto de Alicante y las playas, a unos 40 minutos. Precio 149.000 €, unos 1.490 €/m².
 
 https://realhunt.co/es/deal/es-casas-del-senor-modern-townhouse-terrace-pellet-heating-149k
+
+### Cortijo restaurado con piscina cubierta y bancales de olivos
+
+150.000 € · Huéneja, Granada, Spain · 113 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Este cortijo restaurado tiene cuatro dormitorios, una chimenea y una piscina cubierta de aproximadamente 6 por 10 metros. La parcela de 3.253 m² incluye olivos, garaje, dependencias y dos cuevas de almacenamiento. Piden 150.000 € (unos 1.327 €/m²).
+
+https://realhunt.co/es/deal/es-hueneja-farmhouse-150k-190868
 
 ### Casa adosada reformada con chimenea y vistas a la montaña en Cortes de la Frontera, Málaga
 
@@ -1408,29 +1328,21 @@ Esta casa adosada tiene dos dormitorios, salón, comedor y una bodega grande con
 
 https://realhunt.co/es/deal/es-sayalonga-townhouse-roof-terrace-village-views-199k
 
-### Bungaló reformado y amueblado de 2 dormitorios con terraza en Orihuela, Costa Blanca, Alicante
+### Tres plantas, chimeneas y piscina en una casa en Cehegín
 
-199.000 € · Orihuela, Costa Blanca, Alicante · 85 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
+247.000 € · Cehegín, Murcia, Spain · 250 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
 
-Bungaló de planta baja reformado y amueblado, listo para entrar a vivir. Tiene 2 dormitorios con armarios empotrados, un baño moderno con ducha de obra y mampara, y una cocina equipada con lavadora y lavavajillas. En el exterior hay porche de entrada con toldos, una amplia terraza con vistas a un jardín comunitario cuidado, y un trastero exterior. Supermercados, centros comerciales, campos de golf y La Zenia Boulevard están a distancia caminable, y las playas de Orihuela Costa están a poca distancia. Precio 199.000 €, unos 2.341 €/m².
+El anuncio describe una vivienda de 250 m² en una parcela de 2.500 m², con cuatro dormitorios y tres baños. Cuenta con cocina equipada, salón con chimenea, buhardilla con otra chimenea, balcón, una gran terraza y patio con lavadero. La propiedad también dispone de garaje con dos puertas automáticas y piscina. Piden 247.000 € (unos 988 €/m²).
 
-https://realhunt.co/es/deal/es-orihuela-renovated-furnished-bungalow-terrace-199k
+https://realhunt.co/es/deal/es-cehegin-house-247k-486978
 
-### Casa de madera de 1 dormitorio con terraza, vistas y terreno en Lorca, Murcia
+### Villa rural amueblada con piscina y chimenea en Caudete
 
-127.000 € · Lorca, Murcia · 99 m² · 1 dormitorios · nota RealHunt 80 · añadida el 2026-11-28
+165.000 € · Caudete, Albacete, Spain · 126 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
 
-Esta casa de madera ofrece 99 m² de superficie habitable, un dormitorio y un baño. Incluye una cocina totalmente equipada, salón y comedor separados, y una galería cerrada y una terraza. El terreno de 4,5 hectáreas ofrece vistas panorámicas desde cada rincón. La vivienda cuenta con paneles solares, calefacción de gas butano y una conexión de agua actual con la propiedad vecina. Está a 10 minutos de El Consejero y a 25 minutos del centro de Lorca. Precio 127.000 €, unos 1.283 €/m².
+Esta villa amueblada de 126 m² tiene tres dormitorios dobles y un baño con ducha, en una parcela totalmente vallada de 1.894 m². Entre sus características hay una piscina desmontable de 15.000 litros, una zona de barbacoa cerrada y un salón con chimenea abierta. El anuncio indica que está lista para entrar a vivir y que tiene conexión a la red de agua y electricidad, con buen acceso a Caudete y a las principales autovías. Piden 165.000 € (unos 1.310 €/m²).
 
-https://realhunt.co/es/deal/es-lorca-wooden-countryside-house-terrace-views-127k
-
-### Bungalow renovado de 3 dormitorios con terrazas y solárium en Torrevieja, Costa Blanca, Alicante
-
-140.000 € · Torrevieja, Costa Blanca, Alicante · 60 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-11-27
-
-Bungalow de una planta totalmente reformado y amueblado, con 3 dormitorios y 1 baño con ducha a ras de suelo y aseo independiente. El salón luminoso tiene aire acondicionado y la cocina abierta está totalmente equipada. El exterior incluye 2 terrazas y un solárium privado amplio con muebles de exterior, con espacio para un jacuzzi. Los paneles solares con inversor ya están instalados, y se incluyen 2 bicicletas y equipamiento de playa. La playa y el centro de Torrevieja están a 2 km, en la zona de La Torreta II. Precio 140.000 €, unos 2.333 €/m².
-
-https://realhunt.co/es/deal/es-torrevieja-renovated-furnished-bungalow-solarium-140k
+https://realhunt.co/es/deal/es-caudete-villa-165k-895798
 
 ### Dúplex moderno de 2009 en plena sierra oeste, para entrar a vivir
 
@@ -1455,14 +1367,6 @@ https://realhunt.co/es/deal/es-teruel-alcala-de-la-selva-duplex-mountain-terrace
 Un apartamento moderno en la planta superior de 29 m² (27 m² útiles) en Puerto Naos, en la costa oeste soleada de La Palma (Islas Canarias), con una terraza solar privada de aproximadamente 29 m² con vistas sobre los tejados al Atlántico. Salón con cocina integrada, un dormitorio con armarios empotrados y un baño, todos abiertos a la terraza con tumbonas y mesa de comedor. En buen estado y amueblado; el paseo marítimo, la playa, restaurantes y tiendas están a poca distancia a pie y el aeropuerto de La Palma está a aproximadamente 45 minutos en coche. Tercera planta, sin ascensor. Precio de salida €178.000; el comprador paga una comisión de agencia del 3% más el 7% de IGIC.
 
 https://realhunt.co/es/deal/es-la-palma-puerto-naos-penthouse-terrace-178k-660889
-
-### Casa adosada con terrazas y jardín en Elche, Costa Blanca, Alicante
-
-179.000 € · Elche, Costa Blanca, Alicante · 62 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-11-27
-
-Esta casa adosada está en muy buen estado y no tiene vecinos que la miren. Ofrece un amplio salón, cocina abierta, dos dormitorios con armarios empotrados y un baño. Hay aire acondicionado en el salón y en el dormitorio principal. Varias terrazas dan sol o sombra según la hora, y árboles bien cuidados la rodean, como palmeras y olivos. Está en una zona residencial a 3 km de las playas de La Marina y tiene cochera cubierta para un vehículo. Precio 179.000 €, unos 2.887 €/m².
-
-https://realhunt.co/es/deal/es-elche-townhouse-terraces-garden-calm-179k
 
 ### Adosado con piscina climatizada y salvaescaleras en Playa Flamenca, Costa Blanca, Alicante
 
@@ -1496,13 +1400,13 @@ Apartamento luminoso en planta alta en una de las zonas más buscadas de Corrale
 
 https://realhunt.co/es/deal/es-corralejo-200k-385108
 
-### Casa de 3 dormitorios con bajo construido y placas solares en Benejúzar, Costa Blanca, Alicante
+### Casa de campo reformada con piscina y parcela de 7.479 m²
 
-205.000 € · Benejúzar, Costa Blanca, Alicante · 88 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-11-27
+215.000 € · Muro d’Alcoi, Alicante, Spain · 182 m² · 5 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
 
-La casa tiene tres dormitorios, un baño reformado y un salón abierto con estufa de leña. El amplio bajo construido ofrece habitaciones adicionales, un despacho, almacenaje y un aseo extra. Incluye seis placas solares con almacenamiento en batería, ventanas de doble acristalamiento, aparcamiento privado y un cobertizo de jardín, además de acceso a una piscina comunitaria cercana. Está a poca distancia a pie de Vistabella Golf y a unos 20 minutos en coche de las playas de la Costa Blanca. Precio 205.000 €, unos 2.330 €/m².
+Reformada en 2022, esta casa de cinco dormitorios cuenta con 182 m² y piscina privada. La parcela agrícola de 7.479 m² incluye una terraza de 31 m² y una segunda construcción de buen tamaño con posibilidad de conversión, sujeta a permisos. Piden 215.000 € (unos 1.181 €/m²).
 
-https://realhunt.co/es/deal/es-benejuzar-underbuild-solar-panels-wood-burner-205k
+https://realhunt.co/es/deal/es-muro-dalcoi-farmhouse-215k-573911
 
 ### Dúplex de dos dormitorios con jardín privado y piscina compartida en Costa de Antigua
 
@@ -1528,6 +1432,38 @@ Apartamento en el complejo Chasna, en Costa del Silencio, reformado en 2025 con 
 
 https://realhunt.co/es/deal/es-costa-del-silencio-199k-024468
 
+### Villa con piscina privada y amplia parcela cerca de Pioz, en Loranca de Tajuña
+
+205.000 € · Loranca de Tajuña, Guadalajara, Spain · 182 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta vivienda independiente tiene 182 m² construidos en una parcela de 523 m² y data de 1999. Cuenta con tres dormitorios, cocina independiente, salón, comedor separado y un baño con ducha. Está en la urbanización El Olmillo, en Loranca de Tajuña, cerca de Pioz, y la parcela incluye una piscina privada. Piden 205.000 € (unos 1.126 €/m²).
+
+https://realhunt.co/es/deal/es-loranca-de-tajuna-villa-205k-2281
+
+### Finca con terraza bajo castaño y piscina en Lanjarón
+
+210.000 € · Lanjarón, Granada, Spain · 165 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta finca de 165 m² tiene tres dormitorios y un baño, y cuenta con una parcela de 9.000 m² dividida en dos terrenos contiguos. Un castaño adulto da sombra a la terraza exterior, junto a una piscina, y el terreno incluye árboles frutales productivos. El anuncio menciona energía solar, agua de riego y depósitos de almacenamiento; se accede por un camino rural y el entorno ofrece vistas a la montaña. Piden 210.000 € (unos 1.273 €/m²).
+
+https://realhunt.co/es/deal/es-lanjaron-farmhouse-210k-250040
+
+### Casa rural renovada con piscina climatizada en Sax
+
+245.000 € · Sax, Alicante, Spain · 120 m² · 2 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa rural completamente renovada de 120 m² tiene dos dormitorios, dos baños, un salón amplio y una cocina. La parcela vallada de 8.486 m² incluye olivos, piscina, zona de barbacoa, dos terrazas cubiertas y un cobertizo grande. Dispone de agua, electricidad, internet, calefacción central y aire acondicionado; está a menos de 2 km de Sax y a unos 30 minutos de Alicante, el aeropuerto y la playa. Piden 245.000 € (unos 2.042 €/m²).
+
+https://realhunt.co/es/deal/es-sax-farmhouse-245k-263748
+
+### Villa de cuatro dormitorios con piscina privada y vistas al mar
+
+250.000 € · Oliva, Valencia, Spain · 168 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta villa amueblada dispone de cuatro dormitorios, piscina privada y varias terrazas, entre ellas una cubierta y una amplia terraza en la azotea. Tiene vistas abiertas al parque natural y al mar, y el anuncio indica que está a cinco minutos en coche de Oliva y de la playa. Piden 250.000 € (unos 1.488 €/m²).
+
+https://realhunt.co/es/deal/es-oliva-villa-250k-783797
+
 ### Casa de campo de 1 dormitorio en Biar
 
 85.000 € · Biar, Alicante, Spain · 63 m² · 1 dormitorios · nota RealHunt 78 · añadida el 2026-10-01
@@ -1536,13 +1472,21 @@ https://realhunt.co/es/deal/es-costa-del-silencio-199k-024468
 
 https://realhunt.co/es/deal/es-biar-85k-66151
 
-### Adosado reformado de 3 dormitorios con jardín y trastero en Torrevieja, Costa Blanca, Alicante
+### Casa adosada con tres dormitorios y dos terrazas en Sucina
 
-194.950 € · Torrevieja, Costa Blanca, Alicante · 91 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-11-27
+150.000 € · Sucina, Murcia, Spain · 90 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
 
-Este adosado de 3 dormitorios y 2 baños en Los Balcones, Torrevieja, ofrece 91 m2 de superficie habitable. Los tres dormitorios y el baño familiar están completamente reformados. Tiene jardín delantero y un jardín trasero soleado para comer al aire libre. Un amplio trastero ofrece espacio para bicicletas, maletas y muebles de exterior. La parcela tiene 1.432 sq ft de terreno. Precio 194.950 €, unos 2.142 €/m².
+Esta vivienda de 90 m² tiene tres dormitorios dobles y dos baños distribuidos en dos plantas. El salón comedor da a una terraza, mientras que el tercer dormitorio tiene salida a una terraza privada en la azotea con vistas al pueblo. El anuncio también incluye piscina comunitaria, plaza de aparcamiento subterránea asignada, trastero y acceso a pie a los servicios del pueblo y a la plaza de la iglesia. Piden 150.000 € (unos 1.667 €/m²).
 
-https://realhunt.co/es/deal/es-torrevieja-renovated-townhouse-garden-storeroom-194k
+https://realhunt.co/es/deal/es-sucina-townhouse-150k-112150
+
+### Vivienda orientada al suroeste con vistas a la Laguna Rosa en Torrevieja
+
+159.900 € · Torrevieja, Alicante, Spain · 71 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de una sola planta, totalmente renovada, está en El Chaparral y tiene 71 m², dos dormitorios, un baño y una habitación adicional utilizada como despacho. Cuenta con un patio de unos 23 m², con espacio para comer y sentarse. Está orientada al suroeste y tiene vistas a la Laguna Rosa. El anuncio la presenta como vivienda o inversión. Piden 159.900 € (unos 2.252 €/m²).
+
+https://realhunt.co/es/deal/es-torrevieja-bungalow-160k-2292
 
 ### Casa de pueblo de 4 dormitorios con patio y vistas a la montaña en Almáchar, Málaga
 
@@ -1552,6 +1496,14 @@ Esta casa de pueblo de varias plantas tiene cuatro dormitorios, incluida una hab
 
 https://realhunt.co/es/deal/es-almachar-village-house-patio-mountain-views-199k
 
+### Villa con dos apartamentos, piscina comunitaria y vistas al mar
+
+220.000 € · Oliva, Valencia, Spain · 127 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta villa independiente dispone de dos apartamentos separados: una vivienda principal de dos dormitorios y otro apartamento de un dormitorio. La piscina se comparte con otras cuatro propiedades; además, cuenta con balcones, plaza de aparcamiento y vistas lejanas al mar. Piden 220.000 € (unos 1.732 €/m²).
+
+https://realhunt.co/es/deal/es-oliva-villa-220k-490032
+
 ### Villa de 3 dormitorios con espacio exterior y vistas al mar en Orihuela, Alicante
 
 225.260 € · Orihuela, Alicante · 95 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
@@ -1560,13 +1512,21 @@ Esta villa independiente cuenta con 3 dormitorios, 2 baños y aproximadamente 95
 
 https://realhunt.co/es/deal/es-orihuela-villa-private-plot-sea-views-225k
 
-### Apartamento de un dormitorio con terraza soleada, piscina compartida y vistas al mar en Almuñécar
+### Playa a pie y jardín privado en Playa Flamenca
 
-149.000 € · Almuñécar, Granada · 45 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-11-18
+249.950 € · Playa Flamenca, Alicante, Spain · 83 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
 
-Un apartamento de 45 m² en Los Pinos, una zona residencial en la ladera de Almuñécar en la Costa Tropical, en un pequeño complejo blanco de solo cinco viviendas. Un dormitorio, un baño, una cocina abierta detrás de un arco de ladrillo y una sala de estar con aire acondicionado que se abre a una amplia terraza de baldosas. A pocos pasos están la piscina compartida y un área de barbacoa cubierta, ambas con vistas directas al Mediterráneo y la costa. Suelos de barro cocido, se vende vacío y limpio. El precio ha sido rebajado aproximadamente un 10% a 149.000 €. Las cuotas de comunidad no se indican en el anuncio.
+Esta villa independiente de 83 m² tiene tres dormitorios, dos baños y una parcela de 135 m². Cuenta con varias zonas privadas para sentarse al aire libre, jardines consolidados, una cochera cubierta y acceso a una piscina comunitaria; el anuncio indica que la cocina independiente y los dos baños están reformados. La playa está a unos 20 minutos a pie y Zenia Boulevard queda a poca distancia andando. Piden 249.950 € (unos 3.011 €/m²).
 
-https://realhunt.co/es/deal/es-almunecar-los-pinos-sea-view-pool-flat-149k
+https://realhunt.co/es/deal/es-playa-flamenca-villa-250k-167368
+
+### Vivienda renovada con piscina y paneles solares en La Pobla del Duc
+
+155.000 € · La Pobla del Duc, Valencia, Spain · 67 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Construida en 1997 y totalmente renovada, esta casa de 67 m² tiene un dormitorio, cocina, baño y salón con chimenea. Se encuentra en una parcela de suelo rústico de 699 m² con jardín y terraza, e incluye una piscina privada plegable. El anuncio indica que está lista para entrar a vivir sin necesidad de más obras. Piden 155.000 € (unos 2.313 €/m²).
+
+https://realhunt.co/es/deal/es-la-pobla-del-duc-house-155k-2302
 
 ### Piso reformado hace menos de un año en el centro de Aranjuez
 
@@ -1592,6 +1552,14 @@ Chalet independiente construido en 2025 y casi sin usar, en la urbanización Cos
 
 https://realhunt.co/es/deal/es-san-martin-de-valdeiglesias-175k-710397
 
+### Finca con olivares y piscina privada en Flix
+
+185.000 € · Flix, Tarragona, Spain · 108 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta finca de 108 m² tiene dos dormitorios, un baño, cocina equipada y sala de estar con estufa de leña. La propiedad de 37.000 m² incluye olivares, piscina privada, garaje, terrazas con sombra, pozo propio y electricidad de la red. Está a 4 km de Flix y ofrece vistas a la montaña y al campo. Piden 185.000 € (unos 1.713 €/m²).
+
+https://realhunt.co/es/deal/es-flix-farmhouse-185k-121076
+
 ### Piso de última planta renovado frente al océano y el Teide en Mesa del Mar, Tenerife
 
 185.980 € · Mesa del Mar, Tacoronte, Tenerife · 51 m² · 1 dormitorios · nota RealHunt 77 · añadida el 2026-11-20
@@ -1607,6 +1575,22 @@ https://realhunt.co/es/deal/es-tenerife-mesa-del-mar-penthouse-ocean-teide-view-
 La casa adosada está en muy buen estado y lista para entrar a vivir sin necesidad de reformas, ya que sus propietarios la han cuidado con esmero. Tiene tres plantas, con salón-comedor, cocina abierta y aseo de cortesía en la planta baja. Dos dormitorios con armarios empotrados y balcón propio se encuentran en la primera planta, mientras que el tercer dormitorio, con baño en suite, da acceso a una terraza privada en la planta superior. Un garaje privado conecta directamente con la vivienda, y el anuncio indica piscina y jardín. Precio 215.000 €, unos 2.688 €/m².
 
 https://realhunt.co/es/deal/es-orihuela-townhouse-private-garage-terraces-pool-215k
+
+### Villa con solárium privado en la azotea y acceso a la piscina en Cabo Roig
+
+220.000 € · Cabo Roig, Alicante, Spain · 79 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa cuádruple de 79 m² tiene dos dormitorios dobles, dos baños y una parcela de 123 m², con varias zonas exteriores, una terraza cubierta de entrada y un solárium privado en la azotea con vistas lejanas al mar. También ofrece aparcamiento privado fuera de la vía pública y acceso a una piscina comunitaria y jardines ajardinados; hay tiendas, bares y restaurantes cerca, y las playas están a poca distancia en coche. Piden 220.000 € (unos 2.785 €/m²).
+
+https://realhunt.co/es/deal/es-cabo-roig-villa-220k-167011
+
+### Villa con piscina privada y mar cercano en El Carmolí
+
+249.900 € · El Carmolí, Murcia, Spain · 90 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta villa de 90 m² tiene dos dormitorios y dos baños en una parcela de 300 m². El anuncio indica que ha sido completamente reformada y está lista para entrar a vivir; cuenta con veranda, piscina privada, trasteros y aparcamiento para dos coches. Está en un pueblo junto a Los Alcázares, a 800 metros del mar. Piden 249.900 € (unos 2.777 €/m²).
+
+https://realhunt.co/es/deal/es-el-carmoli-villa-250k-154542
 
 ### Casa de campo de 1 dormitorio con chimenea en O Saviñao
 
@@ -1624,6 +1608,22 @@ La casa adosada tiene 60 m2 habitables, dos dormitorios dobles y un baño famili
 
 https://realhunt.co/es/deal/es-tolox-rooftop-solarium-jacuzzi-courtyard-149k
 
+### Adosado de dos dormitorios en Camposol con piscina y solárium
+
+165.000 € · Camposol, Mazarrón, Murcia, Spain · 60 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Este adosado de 60 m² se describe como en excelente estado y listo para entrar a vivir. Cuenta con patio privado, solárium en la azotea y acceso a una amplia piscina cercana. Piden 165.000 € (unos 2.750 €/m²).
+
+https://realhunt.co/es/deal/es-camposol-townhouse-165k-911049
+
+### Bungalow reformado con jardín y solárium en la azotea
+
+169.000 € · Orihuela Costa, Alicante, Spain · 65 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Este bungalow reformado cuenta con una zona de estar diáfana, cocina equipada y varios espacios exteriores, como patio privado, terraza y jardín. El solárium de la azotea tiene pérgola, espacio de almacenaje integrado y zona de barbacoa; hay tiendas, bares y restaurantes a poca distancia a pie. Piden 169.000 € (unos 2.600 €/m²).
+
+https://realhunt.co/es/deal/es-orihuela-costa-house-169k-175389
+
 ### Casa de pueblo renovada con piscina propia en Benijófar, Costa Blanca
 
 195.000 € · Benijófar, Alicante · 66 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-11-20
@@ -1639,6 +1639,118 @@ https://realhunt.co/es/deal/es-benijofar-renovated-village-house-private-pool-19
 Esta casa adosada orientada al oeste tiene dos dormitorios dobles, un baño familiar con suelo radiante y un aseo de invitados en la planta baja. El salón cuenta con un comedor independiente y la amplia cocina incluye una zona de lavadero. Una terraza acristalada en la fachada principal y una terraza privada exterior permiten comer o relajarse al aire libre. Se accede a cuatro piscinas comunitarias y a jardines bien cuidados, dentro de una urbanización privada en las afueras de Cabo Roig. La superficie habitable es de 75 m2 sobre un terreno de 1.076 sq ft. Precio 209.995 €, unos 2.800 €/m².
 
 https://realhunt.co/es/deal/es-cabo-roig-townhouse-communal-pools-private-terrace-209k
+
+### Vivienda esquinera orientada al sur con amplia terraza en Torrevieja
+
+215.000 € · Torrevieja, Alicante, Spain · 77 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Este bungalow esquinero amueblado y equipado, en planta baja, tiene 77 m², tres dormitorios y dos baños. Incluye salón comedor, cocina abierta con lavadero, aire acondicionado y una terraza en planta baja de 218 m². Los residentes pueden utilizar la piscina y el jardín comunitarios. Hay comercios cerca y el mar está a 3,5 km. Piden 215.000 € (unos 2.792 €/m²).
+
+https://realhunt.co/es/deal/es-torrevieja-bungalow-215k-2295
+
+### Villa de dos dormitorios en Torrevieja con jardín y piscina comunitaria
+
+218.000 € · Torrevieja, Alicante, Spain · 55 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta villa independiente tiene una parcela de 225 m², dos baños y un solárium en la azotea con vistas a las lagunas saladas de Torrevieja. La playa está a 2 km y la urbanización cuenta con piscina comunitaria. Piden 218.000 € (unos 3.964 €/m²).
+
+https://realhunt.co/es/deal/es-torrevieja-villa-218k-345012
+
+### Adosado con jardín privado y solárium en la azotea
+
+239.900 € · San Miguel de Salinas, Alicante, Spain · 124 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Este adosado de dos dormitorios tiene un jardín privado de 44 m², un balcón y un solárium en la azotea con trastero. La comunidad dispone de piscina y jardines, y la vivienda incluye aparcamiento subterráneo. Piden 239.900 € (unos 1.935 €/m²).
+
+https://realhunt.co/es/deal/es-san-miguel-de-salinas-townhouse-240k-684496
+
+### Casa adosada amueblada con solárium privado en San Javier
+
+179.995 € · San Javier, Murcia, Spain · 72 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa adosada de 72 m² tiene dos dormitorios, un baño, un luminoso salón comedor, cocina equipada y lavadero. Se ofrece amueblada y lista para entrar a vivir, y cuenta con aire acondicionado, calefacción, patio delantero, terraza cubierta y solárium privado. Hay tiendas, supermercados y restaurantes cerca. Piden 179.995 € (unos 2.500 €/m²).
+
+https://realhunt.co/es/deal/es-san-javier-townhouse-180k-2319
+
+### Casa rural con frutales en terrazas y piscina en El Borge
+
+190.000 € · El Borge, Málaga, Spain · 89 m² · 1 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+La casa rural de 89 m² tiene un dormitorio, un baño y una cocina abierta al salón comedor. La parcela de 3.500 m² incluye frutales, terrazas, una zona de barbacoa y piscina, además de un porche en la entrada. La vivienda dispone de electricidad de red y agua de pozo; está a 2,5 km de El Borge y a 25 km de Torre del Mar. Piden 190.000 € (unos 2.135 €/m²).
+
+https://realhunt.co/es/deal/es-el-borge-farmhouse-190k-173250
+
+### Casa rural con alojamiento independiente y pozo privado
+
+225.000 € · L'Ampolla, Tarragona, Spain · 100 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+La propiedad combina una vivienda principal de unos 70 m² con una casa de invitados independiente de 30 m², equipada con dos dormitorios, baño y cocina. Cuenta con un pozo privado de 230 metros de profundidad, electricidad de red, aire acondicionado y chimenea; el anuncio la sitúa a 10 minutos de las playas de L'Ampolla. Piden 225.000 € (unos 2.250 €/m²).
+
+https://realhunt.co/es/deal/es-l-ampolla-farmhouse-225k-923476
+
+### Piso dúplex orientado al sur con piscina comunitaria en La Sella
+
+227.500 € · La Sella, Alicante, Spain · 102 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Este dúplex de 102 m² tiene dos dormitorios, dos baños y una terraza cubierta con vistas a los jardines comunitarios. Los residentes pueden utilizar la piscina comunitaria y el aparcamiento exterior; la vivienda cuenta con aire acondicionado, estufa y trastero. Piden 227.500 € (unos 2.230 €/m²).
+
+https://realhunt.co/es/deal/es-la-sella-apartment-228k-467677
+
+### Villa modernizada en Camposol con piscina privada y parcela de 350 m²
+
+229.995 € · Camposol, Mazarrón, Murcia, Spain · 60 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta villa independiente cuenta con dos dormitorios, un baño renovado y una piscina privada rodeada de terrazas pavimentadas. También dispone de solárium en la azotea, aparcamiento dentro de la parcela y un sótano utilizado como trastero. Piden 229.995 € (unos 3.833 €/m²).
+
+https://realhunt.co/es/deal/es-camposol-villa-230k-185977
+
+### Casa adosada con jardín orientado al sur y piscina en Orihuela
+
+219.000 € · Orihuela, Alicante, Spain · 75 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa adosada en esquina de 75 m² tiene tres dormitorios y dos baños, distribuidos en dos plantas y un garaje en el sótano. La planta baja incluye salón comedor diáfano, cocina, aseo y terraza cubierta. En el exterior hay un jardín orientado al sur, zonas pavimentadas y barbacoa; la urbanización también cuenta con piscina comunitaria y zonas ajardinadas. Piden 219.000 € (unos 2.920 €/m²).
+
+https://realhunt.co/es/deal/es-orihuela-townhouse-219k-2320
+
+### Casa adosada con jardín privado y terraza en la azotea con vistas al mar en Mojácar
+
+250.000 € · Mojácar, Almería, Spain · 68 m² · 2 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa de pueblo de 68 m², construida en 1965, tiene dos dormitorios y un baño, además de vigas de madera tradicionales, suelos de cerámica y chimenea. Un jardín privado y una terraza en la azotea con bancos y mesas de obra ofrecen espacio exterior y vistas hacia el Mediterráneo y las montañas cercanas; la vivienda está en el corazón de Mojácar Pueblo. Piden 250.000 € (unos 3.676 €/m²).
+
+https://realhunt.co/es/deal/es-mojacar-townhouse-250k-004849
+
+### Casa rural con vistas a la montaña y cabaña independiente
+
+200.000 € · Morata, Lorca, Murcia, Spain · 86 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+La casa rural tiene tres dormitorios, un baño y una amplia terraza delantera con vistas a las montañas y al campo. El anuncio también menciona una cabaña de madera independiente, un recurso natural de agua y orientación sur. Piden 200.000 € (unos 2.326 €/m²).
+
+https://realhunt.co/es/deal/es-morata-farmhouse-200k-674799
+
+### Villa en Camposol con piscina privada, solárium y dos baños
+
+224.995 € · Camposol, Mazarrón, Murcia, Spain · 84 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta villa de 84 m² dispone de dos dormitorios, dos baños y aire acondicionado en los dormitorios y el salón. En el exterior hay piscina privada con terrazas para tomar el sol, solárium en la azotea y acceso para aparcar dos coches. Piden 224.995 € (unos 2.679 €/m²).
+
+https://realhunt.co/es/deal/es-camposol-villa-225k-648097
+
+### Casa adosada en un entorno tranquilo con jardín y piscina comunitaria en Dénia
+
+225.000 € · Dénia, Alicante, Spain · 70 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta casa adosada de 70 m² tiene dos dormitorios, dos baños y una parcela de 50 m², con aparcamiento en la parcela y piscina comunitaria. El anuncio indica las fechas de construcción 1990 y 2024, describe el estado como muy bueno y señala que se incluye el mobiliario. Entre sus características hay dos terrazas descubiertas, jardín, aire acondicionado frío y calor, estufa de leña y muy buenas vistas. Piden 225.000 € (unos 3.214 €/m²).
+
+https://realhunt.co/es/deal/es-denia-townhouse-225k-424598
+
+### Villa orientada al sur en La Florida con jardín y aparcamiento
+
+240.000 € · La Florida, Orihuela, Alicante, Spain · 73 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta villa de una sola planta tiene 73 m² construidos, dos dormitorios y una parcela privada de 201 m². Se vende amueblada y con aire acondicionado, terraza y plaza de aparcamiento privada. Piden 240.000 € (unos 3.288 €/m²).
+
+https://realhunt.co/es/deal/es-la-florida-villa-240k-292720
 
 ### Amplio duplex con ladrillo visto en el centro de Madrid
 

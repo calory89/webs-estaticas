@@ -1,6 +1,6 @@
 # Cheap homes in Senegal: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 11 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 11 homes is €205,200 (€804 per m², from the 11 homes with a known size); the cheapest costs €115,000 and the most expensive €245,000.
+On 27 December 2026, RealHunt lists 10 homes for sale in Senegal, each one checked by a person. In Senegal, the median asking price of those 10 homes is €205,200 (€804 per m², from the 10 homes with a known size); the cheapest costs €115,000 and the most expensive €245,000.
 
 Source: RealHunt, https://realhunt.co/homes/senegal · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://realhunt.co/data/countries/senegal.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/senegal.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 11 |
+| Homes on RealHunt | 10 |
 | Median asking price | €205,200 |
-| Median price per m² | €804 (11 homes with a known size) |
-| Median size | 240 m² |
+| Median price per m² | €804 (10 homes with a known size) |
+| Median size | 248 m² |
 | Cheapest and most expensive | €115,000 · €245,000 |
 | Median RealHunt score (70 to 98) | 87 |
 | Date of these figures | 27 December 2026 |
 
-## The 11 homes, best score first
+## The 10 homes, best score first
 
 ### 4-bedroom villa that can be two homes, in Somone
 
@@ -90,14 +90,6 @@ https://realhunt.co/deal/sn-saly-villa-245k-feu1
 A two-storey 210 m² villa with a pool in a gated community in Saly, within walking distance of the Jacques Prévert French school. Photos show a tiled terrace around the pool, marble-look floors and large fitted wardrobes. Asking €230,200, about €1,096/m².
 
 https://realhunt.co/deal/sn-saly-portudal-villa-230k-m1td
-
-### 4-bedroom single-storey villa with a pool on 1,672 m² in Ngaring Bambara
-
-€237,700 · Ngaring Bambara, Mbour · 220 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-14
-
-An elegant 220 m² villa on a 1,672 m² plot near Saly, with 4 bedrooms that each have their own shower room, a bright living room and a large covered lounge outside. Photos show a pool set in a lawn and clean contemporary finishes. Asking €237,700, about €1,080/m².
-
-https://realhunt.co/deal/sn-ngaring-bambara-villa-238k-272k
 
 ### 3-bedroom villa with a pool in Saly Vélingara
 

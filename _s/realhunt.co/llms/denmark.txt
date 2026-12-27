@@ -1,6 +1,6 @@
 # RealHunt: Denmark
 
-> Homes for sale in Denmark on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 500 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Denmark on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 486 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -8,33 +8,33 @@ Source: https://realhunt.co/homes/denmark
 
 ## Houses for sale in Denmark
 
-List last changed 25 December 2026. Jump to the homes
+List last changed 27 December 2026. Jump to the homes
 
-500 homes from €17,158 median €86,400
+486 homes from €17,158 median €89,100
 
 ### Three picks from this list
 
-- [Best score€66,400Fjord-view villa with a big garden in Thy for €66kHurup, Thy115 m² · 4 bed · €577/m² · 82 days on RealHunt](https://realhunt.co/deal/dk-hurup-66k-a04f4a)
-- [Cheapest€17,158Low-priced 1902 house with a sunroom and gardenLystrup, Allingåbro114 m² · 3 bed · €151/m² · 20 days on RealHunt](https://realhunt.co/deal/dk-lystrup-house-17k-765c)
-- [Most space for the money€26,6761935 red-brick villa with 217 m² and a 100 m² basementUggerby, Hjørring217 m² · 5 bed · €123/m² · 20 days on RealHunt](https://realhunt.co/deal/dk-uggerby-house-27k-b363)
+- [Best score€66,400Fjord-view villa with a big garden in Thy for €66kHurup, Thy115 m² · 4 bed · €577/m² · 83 days on RealHunt](https://realhunt.co/deal/dk-hurup-66k-a04f4a)
+- [Cheapest€17,158Low-priced 1902 house with a sunroom and gardenLystrup, Allingåbro114 m² · 3 bed · €151/m² · 21 days on RealHunt](https://realhunt.co/deal/dk-lystrup-house-17k-765c)
+- [Most space for the money€26,6761935 red-brick villa with 217 m² and a 100 m² basementUggerby, Hjørring217 m² · 5 bed · €123/m² · 21 days on RealHunt](https://realhunt.co/deal/dk-uggerby-house-27k-b363)
 
-RealHunt lists 500 houses for sale in Denmark today, priced from €17,158 to €2,742,952. The cheapest costs €17,158: [Low-priced 1902 house with a sunroom and garden in Lystrup](https://realhunt.co/deal/dk-lystrup-house-17k-765c), in Lystrup (114 m², 3 bedrooms). The median price is €86,400 (€517/m²), against €106,500 (€783/m²) for the 3292 homes on RealHunt in 46 countries.
+RealHunt lists 486 houses for sale in Denmark today, priced from €17,158 to €2,742,952. The cheapest costs €17,158: [Low-priced 1902 house with a sunroom and garden in Lystrup](https://realhunt.co/deal/dk-lystrup-house-17k-765c), in Lystrup (114 m², 3 bedrooms). The median price is €89,100 (€546/m²), against €113,000 (€809/m²) for the 3218 homes on RealHunt in 45 countries.
 Can you buy here? Read this first
 Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there.
 
 [Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Denmark
 
 Homes
-500
+486
 
 From
 [€17,158](https://realhunt.co/deal/dk-lystrup-house-17k-765c)
 
 Median price
-€86,400
+€89,100
 
 Median per m²
-€517/m²
+€546/m²
 
 Median size
 155 m²
@@ -48,69 +48,65 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 26 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
-### The 30 best of 500, by score
+### The 30 best of 486, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/denmark/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Denmark)
 
-- [Score 96€66,400Fjord-view villa with a big garden in Thy for €66kHurup, Thy115 m² · 4 bed · €577/m² · 82 days on RealHunt115 m² with three bedrooms on a 758 m² plot looking over open country and the Limfjord, near Hurup in Thy.](https://realhunt.co/deal/dk-hurup-66k-a04f4a)
-- [Score 95€52,900Well-maintained 3-bedroom house with terrace and garageJestrup, West Jutland124 m² · 3 bed · €427/m² · 26 days on RealHuntThis well-maintained villa from 1902 has a garden laid out like a park and a large south-facing tiled terrace.](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k)
-- [Score 94€46,2471916 country villa of 178 m² on a 1,520 m² plot near BalleGlatved, Balle178 m² · 3 bed · €260/m² · 20 days on RealHuntA partly modernised villa from 1916 about 1 km outside Balle, which has a grocer, and 4 km from Rosmus school and childcare.](https://realhunt.co/deal/dk-glatved-house-46k-23f0)
-- [Score 94€77,000Renovated 4-bedroom house with cellarVestervig, North Jutland262 m² · 4 bed · €294/m² · 26 days on RealHuntBuilt in 1910, this well maintained villa is described as move-in ready.](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k)
-- [Score 94€46,917Solid 216 m² red-brick house with open field viewsGrønning, Roslev216 m² · 5 bed · €217/m² · 20 days on RealHuntA solid red-brick villa from 1943 in the small village of Grønning, facing open fields and under ten minutes by car from Skive.](https://realhunt.co/deal/dk-gronning-house-47k-44e5)
-- [Score 94€59,651Former farm on 15,254 m², 8 km from Løkken's beachesGølstrup, Løkken291 m² · 7 bed · €205/m² · 20 days on RealHuntA former farm with 291 m² of living space on a 15,254 m² plot just 8 km from the seaside town of Løkken and its white sandy beaches, with a…](https://realhunt.co/deal/dk-golstrup-farmhouse-60k-b90a)
-- [Score 93€46,247Villa with a small workshop and walled garden in Borris near Skjern ÅBorris, Skjern170 m² · 4 bed · €272/m² · 20 days on RealHuntA centrally placed villa of 170 m² in Borris with a small workshop and a lovely enclosed garden, close to the Skjern Å nature area, with a living…](https://realhunt.co/deal/dk-borris-house-46k-11ae)
-- [Score 93€66,354Family villa with six rooms, two bathrooms and viewsBrønderslev229 m² · 6 bed · €290/m² · 20 days on RealHuntA well-planned family villa of 229 m² on Bjergbakvej outside Brønderslev, with six rooms, two bathrooms, large living rooms and a big garden in…](https://realhunt.co/deal/dk-bronderslev-house-66k-ddc1)
-- [Score 93€39,544183 m² villa on an 845 m² plotOddense, Spøttrup183 m² · 5 bed · €216/m² · 20 days on RealHuntA villa of 183 m² over one and a half floors in Oddense, Salling, with a kitchen-diner and an L-shaped living room that could be opened into one…](https://realhunt.co/deal/dk-oddense-house-40k-1c97)
-- [Score 93€65,013Farm with 3.1 hectares of fields and woodland and a renovated top floor near TjelePederstrup, Tjele241 m² · 7 bed · €270/m² · 20 days on RealHuntA country property of 241 m² in beautiful surroundings in Pederstrup near Tjele, with 3.1 hectares of land: about 1.5 hectares of fields by the…](https://realhunt.co/deal/dk-pederstrup-farmhouse-65k-0199)
-- [Score 93€26,139148 m² farmhouse on a 5,140 m² plot 1 km from the Limfjord near RoslevNørrevejle, Roslev148 m² · 4 bed · €177/m² · 20 days on RealHuntA country house in Nørrevejle near Roslev, surrounded by open fields and only a kilometre from the fjord, with 148 m² of living space on a 5,140…](https://realhunt.co/deal/dk-norrevejle-farmhouse-26k-3d1c)
-- [Score 93€52,900Well-maintained 2-bedroom house with garden and garageRamsing, West Jutland105 m² · 2 bed · €504/m² · 26 days on RealHuntBuilt in 1837 and modernized over time, this 1½-storey house is move-in ready and kept in very good condition.](https://realhunt.co/deal/dk-ramsing-renovated-house-garden-garage-53k)
-- [Score 93€52,900Well-maintained 4-bedroom house with garden and terracesStrandby, North Jutland110 m² · 4 bed · €481/m² · 26 days on RealHuntThis villa was built in 1937 and is well maintained, so a buyer can move in without major preparation.](https://realhunt.co/deal/dk-strandby-villa-garden-terraces-53k)
-- [Score 93€79,700Well-kept 3-bedroom house with garage and viewsRedsted, North Jutland160 m² · 3 bed · €498/m² · 26 days on RealHuntThis well-kept single-storey yellow brick villa was built in 1979 and has an energy label C.](https://realhunt.co/deal/dk-redsted-single-storey-villa-garage-80k)
-- [Score 93€93,566Renovated 1905 former village shop, now a 360 m² family house in Karup near SæbyKarup, Sæby360 m² · 5 bed · €260/m² · 20 days on RealHuntBuilt in 1905 as a grocer's shop with a home above it, this house in Karup near Sæby has since been fully renovated with respect for its history.](https://realhunt.co/deal/dk-karup-house-94k-ac77)
-- [Score 93€66,354Four-winged 1666 half-timbered farmhouse on almost a hectare on HelnæsHelnæs, Ebberup344 m² · 14 bed · €193/m² · 20 days on RealHuntA four-winged half-timbered farmhouse that has stood on Helnæs, south-west Funen, since 1666, on almost one hectare of land beside rolling fields…](https://realhunt.co/deal/dk-helnaes-farmhouse-66k-3fa6)
-- [Score 93€60,322199 m² house surrounded by fields in Grønhøj near KarupGrønhøj, Karup J199 m² · 3 bed · €303/m² · 20 days on RealHuntA house of 199 m² from 1936, extended in 1974, in the village of Grønhøj near Karup, surrounded by open fields on three sides, on a plot of about…](https://realhunt.co/deal/dk-gronhoj-house-60k-9286)
-- [Score 93€66,354Country property of 271 m² with an integrated garage on 3,669 m²Bylderup-Bov271 m² · 7 bed · €245/m² · 20 days on RealHuntA roomy, versatile property of 272 m² on two floors with a 57 m² integrated garage on Hejselvej near Bylderup-Bov, on a large 3,669 m² plot with…](https://realhunt.co/deal/dk-bylderup-bov-farmhouse-66k-2860)
-- [Score 93€43,566Two-family villa of 215 m² to renovateHammershøj, Tjele215 m² · 6 bed · €203/m² · 20 days on RealHuntA two-family property of 215 m² from 1900 in Hammershøj near Tjele, with a flexible layout, several bathrooms and good natural light, ready for a…](https://realhunt.co/deal/dk-hammershoj-house-44k-d722)
-- [Score 93€63,673Yellow-brick villa with six rooms, two bathrooms and a workshop near LøkkenSdr Rubjerg, Løkken210 m² · 6 bed · €303/m² · 20 days on RealHuntA roomy yellow-brick villa of 210 m² on Løkkensvej near Løkken, with six bedrooms, a well-kept kitchen-diner, two bathrooms, a utility room, a…](https://realhunt.co/deal/dk-sdr-rubjerg-house-64k-933c)
-- [Score 92€93,200151 m² single-storey villa on a 2,500 m² plot, 12 min from BillundHinnum, Grindsted151 m² · 4 bed · €617/m² · 76 days on RealHuntA single-storey villa with 151 m² of living space and 5 rooms in Hinnum, just outside Grindsted, on a big 2,500 m² plot with nature, peace and…](https://realhunt.co/deal/dk-grindsted-93k-0855d5)
-- [Score 92€39,544Country villa with field views on a 1,853 m² plot in Nørre NæråNr Nærå, Otterup130 m² · 4 bed · €304/m² · 20 days on RealHuntA country villa of 130 m² from 1912 in Nørre Nærå, north Funen, with peaceful surroundings and wide views over open fields, on a large 1,853 m²…](https://realhunt.co/deal/dk-nr-naeraa-house-40k-f5a6)
-- [Score 92€23,45898 m² 1905 house with field views near the fjordGrinderslev, Roslev98 m² · 2 bed · €239/m² · 20 days on RealHuntA small villa from 1905 in Grinderslev near Roslev, among open fields and close to the fjord, two minutes by car from Breum with its schools…](https://realhunt.co/deal/dk-grinderslev-house-23k-145e)
-- [Score 92€33,512180 m² white house with green views and an extra plotMorup Mølle, Bedsted Thy180 m² · 3 bed · €186/m² · 20 days on RealHuntA 1½-storey villa with white painted walls in the centre of Morup Mølle in Thy, with history going back to 1922, 180 m² of living space and an…](https://realhunt.co/deal/dk-morup-molle-house-34k-2332)
-- [Score 92€52,949184 m² villa with a farmyard feel on 5,682 m²Bladstrup, Otterup184 m² · 2 bed · €288/m² · 20 days on RealHuntA villa of 184 m² with a rural setting and a 5,682 m² plot in Bladstrup on north Funen, with buildings around a quiet farmyard, a kitchen, a…](https://realhunt.co/deal/dk-bladstrup-house-53k-4d9c)
-- [Score 92€39,544148 m² villa with a garage and new sewer connectionVorning, Tjele148 m² · 4 bed · €267/m² · 20 days on RealHuntA villa of 148 m² with a good layout in Vorning near Tjele, recently given a separate sewer connection, with a garage and a garden; larger…](https://realhunt.co/deal/dk-vorning-house-40k-68cf)
-- [Score 92€52,949Well-kept 1925 villa with open country views near LemvigHove, Lemvig175 m² · 4 bed · €303/m² · 20 days on RealHuntA villa from 1925 with 175 m² of living space on two floors and a 37 m² cellar on Houlindvej near Lemvig, on a 1,549 m² plot with an unbroken view…](https://realhunt.co/deal/dk-hove-house-53k-6f12)
-- [Score 92€30,161144 m² villa on a 1,792 m² plot near RandersLindbj-Tvede, Randers NØ144 m² · 3 bed · €209/m² · 20 days on RealHuntA villa of 144 m² from 1900 on an impressive 1,792 m² plot in Lindbjerg-Tvede near Randers, for a buyer ready for a full modernisation.](https://realhunt.co/deal/dk-lindbj-tvede-house-30k-2e7d)
-- [Score 92€64,2091913 brick house of 190 m² with a greenhouse garden in Ålsø near GrenaaÅlsø, Grenaa190 m² · 4 bed · €338/m² · 20 days on RealHuntA brick villa from 1913 on Ellebjergvej in Ålsø, near Grenaa on Djursland, with 190 m² of living space on a 729 m² plot.](https://realhunt.co/deal/dk-aalso-house-64k-2879)
-- [Score 92€40,080Secluded 257 m² property on 3,727 m² among fields outside SnedstedSnedsted257 m² · 5 bed · €156/m² · 20 days on RealHuntA large property of 257 m² standing on its own among open fields at the end of a private gravel road just outside Snedsted in Thy, on a 3,727 m²…](https://realhunt.co/deal/dk-snedsted-house-40k-22e9)
+- [Score 96€66,400Fjord-view villa with a big garden in Thy for €66kHurup, Thy115 m² · 4 bed · €577/m² · 83 days on RealHunt115 m² with three bedrooms on a 758 m² plot looking over open country and the Limfjord, near Hurup in Thy.](https://realhunt.co/deal/dk-hurup-66k-a04f4a)
+- [Score 95€52,900Well-maintained 3-bedroom house with terrace and garageJestrup, West Jutland124 m² · 3 bed · €427/m² · 27 days on RealHuntThis well-maintained villa from 1902 has a garden laid out like a park and a large south-facing tiled terrace.](https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k)
+- [Score 94€46,2471916 country villa of 178 m² on a 1,520 m² plot near BalleGlatved, Balle178 m² · 3 bed · €260/m² · 21 days on RealHuntA partly modernised villa from 1916 about 1 km outside Balle, which has a grocer, and 4 km from Rosmus school and childcare.](https://realhunt.co/deal/dk-glatved-house-46k-23f0)
+- [Score 94€77,000Renovated 4-bedroom house with cellarVestervig, North Jutland262 m² · 4 bed · €294/m² · 27 days on RealHuntBuilt in 1910, this well maintained villa is described as move-in ready.](https://realhunt.co/deal/dk-vestervig-renovated-villa-centre-77k)
+- [Score 94€46,917Solid 216 m² red-brick house with open field viewsGrønning, Roslev216 m² · 5 bed · €217/m² · 21 days on RealHuntA solid red-brick villa from 1943 in the small village of Grønning, facing open fields and under ten minutes by car from Skive.](https://realhunt.co/deal/dk-gronning-house-47k-44e5)
+- [Score 94€59,651Former farm on 15,254 m², 8 km from Løkken's beachesGølstrup, Løkken291 m² · 7 bed · €205/m² · 21 days on RealHuntA former farm with 291 m² of living space on a 15,254 m² plot just 8 km from the seaside town of Løkken and its white sandy beaches, with a…](https://realhunt.co/deal/dk-golstrup-farmhouse-60k-b90a)
+- [Score 93€66,354Family villa with six rooms, two bathrooms and viewsBrønderslev229 m² · 6 bed · €290/m² · 21 days on RealHuntA well-planned family villa of 229 m² on Bjergbakvej outside Brønderslev, with six rooms, two bathrooms, large living rooms and a big garden in…](https://realhunt.co/deal/dk-bronderslev-house-66k-ddc1)
+- [Score 93€39,544183 m² villa on an 845 m² plotOddense, Spøttrup183 m² · 5 bed · €216/m² · 21 days on RealHuntA villa of 183 m² over one and a half floors in Oddense, Salling, with a kitchen-diner and an L-shaped living room that could be opened into one…](https://realhunt.co/deal/dk-oddense-house-40k-1c97)
+- [Score 93€65,013Farm with 3.1 hectares of fields and woodland and a renovated top floor near TjelePederstrup, Tjele241 m² · 7 bed · €270/m² · 21 days on RealHuntA country property of 241 m² in beautiful surroundings in Pederstrup near Tjele, with 3.1 hectares of land: about 1.5 hectares of fields by the…](https://realhunt.co/deal/dk-pederstrup-farmhouse-65k-0199)
+- [Score 93€26,139148 m² farmhouse on a 5,140 m² plot 1 km from the Limfjord near RoslevNørrevejle, Roslev148 m² · 4 bed · €177/m² · 21 days on RealHuntA country house in Nørrevejle near Roslev, surrounded by open fields and only a kilometre from the fjord, with 148 m² of living space on a 5,140…](https://realhunt.co/deal/dk-norrevejle-farmhouse-26k-3d1c)
+- [Score 93€52,900Well-maintained 2-bedroom house with garden and garageRamsing, West Jutland105 m² · 2 bed · €504/m² · 27 days on RealHuntBuilt in 1837 and modernized over time, this 1½-storey house is move-in ready and kept in very good condition.](https://realhunt.co/deal/dk-ramsing-renovated-house-garden-garage-53k)
+- [Score 93€52,900Well-maintained 4-bedroom house with garden and terracesStrandby, North Jutland110 m² · 4 bed · €481/m² · 27 days on RealHuntThis villa was built in 1937 and is well maintained, so a buyer can move in without major preparation.](https://realhunt.co/deal/dk-strandby-villa-garden-terraces-53k)
+- [Score 93€79,700Well-kept 3-bedroom house with garage and viewsRedsted, North Jutland160 m² · 3 bed · €498/m² · 27 days on RealHuntThis well-kept single-storey yellow brick villa was built in 1979 and has an energy label C.](https://realhunt.co/deal/dk-redsted-single-storey-villa-garage-80k)
+- [Score 93€93,566Renovated 1905 former village shop, now a 360 m² family house in Karup near SæbyKarup, Sæby360 m² · 5 bed · €260/m² · 21 days on RealHuntBuilt in 1905 as a grocer's shop with a home above it, this house in Karup near Sæby has since been fully renovated with respect for its history.](https://realhunt.co/deal/dk-karup-house-94k-ac77)
+- [Score 93€66,354Four-winged 1666 half-timbered farmhouse on almost a hectare on HelnæsHelnæs, Ebberup344 m² · 14 bed · €193/m² · 21 days on RealHuntA four-winged half-timbered farmhouse that has stood on Helnæs, south-west Funen, since 1666, on almost one hectare of land beside rolling fields…](https://realhunt.co/deal/dk-helnaes-farmhouse-66k-3fa6)
+- [Score 93€60,322199 m² house surrounded by fields in Grønhøj near KarupGrønhøj, Karup J199 m² · 3 bed · €303/m² · 21 days on RealHuntA house of 199 m² from 1936, extended in 1974, in the village of Grønhøj near Karup, surrounded by open fields on three sides, on a plot of about…](https://realhunt.co/deal/dk-gronhoj-house-60k-9286)
+- [Score 93€66,354Country property of 271 m² with an integrated garage on 3,669 m²Bylderup-Bov271 m² · 7 bed · €245/m² · 21 days on RealHuntA roomy, versatile property of 272 m² on two floors with a 57 m² integrated garage on Hejselvej near Bylderup-Bov, on a large 3,669 m² plot with…](https://realhunt.co/deal/dk-bylderup-bov-farmhouse-66k-2860)
+- [Score 93€43,566Two-family villa of 215 m² to renovateHammershøj, Tjele215 m² · 6 bed · €203/m² · 21 days on RealHuntA two-family property of 215 m² from 1900 in Hammershøj near Tjele, with a flexible layout, several bathrooms and good natural light, ready for a…](https://realhunt.co/deal/dk-hammershoj-house-44k-d722)
+- [Score 93€63,673Yellow-brick villa with six rooms, two bathrooms and a workshop near LøkkenSdr Rubjerg, Løkken210 m² · 6 bed · €303/m² · 21 days on RealHuntA roomy yellow-brick villa of 210 m² on Løkkensvej near Løkken, with six bedrooms, a well-kept kitchen-diner, two bathrooms, a utility room, a…](https://realhunt.co/deal/dk-sdr-rubjerg-house-64k-933c)
+- [Score 92€33,512180 m² white house with green views and an extra plotMorup Mølle, Bedsted Thy180 m² · 3 bed · €186/m² · 21 days on RealHuntA 1½-storey villa with white painted walls in the centre of Morup Mølle in Thy, with history going back to 1922, 180 m² of living space and an…](https://realhunt.co/deal/dk-morup-molle-house-34k-2332)
+- [Score 92€52,949184 m² villa with a farmyard feel on 5,682 m²Bladstrup, Otterup184 m² · 2 bed · €288/m² · 21 days on RealHuntA villa of 184 m² with a rural setting and a 5,682 m² plot in Bladstrup on north Funen, with buildings around a quiet farmyard, a kitchen, a…](https://realhunt.co/deal/dk-bladstrup-house-53k-4d9c)
+- [Score 92€39,544148 m² villa with a garage and new sewer connectionVorning, Tjele148 m² · 4 bed · €267/m² · 21 days on RealHuntA villa of 148 m² with a good layout in Vorning near Tjele, recently given a separate sewer connection, with a garage and a garden; larger…](https://realhunt.co/deal/dk-vorning-house-40k-68cf)
+- [Score 92€30,161144 m² villa on a 1,792 m² plot near RandersLindbj-Tvede, Randers NØ144 m² · 3 bed · €209/m² · 21 days on RealHuntA villa of 144 m² from 1900 on an impressive 1,792 m² plot in Lindbjerg-Tvede near Randers, for a buyer ready for a full modernisation.](https://realhunt.co/deal/dk-lindbj-tvede-house-30k-2e7d)
+- [Score 92€64,2091913 brick house of 190 m² with a greenhouse garden in Ålsø near GrenaaÅlsø, Grenaa190 m² · 4 bed · €338/m² · 21 days on RealHuntA brick villa from 1913 on Ellebjergvej in Ålsø, near Grenaa on Djursland, with 190 m² of living space on a 729 m² plot.](https://realhunt.co/deal/dk-aalso-house-64k-2879)
+- [Score 92€40,080Secluded 257 m² property on 3,727 m² among fields outside SnedstedSnedsted257 m² · 5 bed · €156/m² · 21 days on RealHuntA large property of 257 m² standing on its own among open fields at the end of a private gravel road just outside Snedsted in Thy, on a 3,727 m²…](https://realhunt.co/deal/dk-snedsted-house-40k-22e9)
+- [Score 92€52,949186 m² house with a big basement in the village of ThorshøjThorshøj, Østervrå186 m² · 6 bed · €285/m² · 21 days on RealHuntA roomy villa of 186 m² in the quiet village of Thorshøj, a few kilometres from the shops in Østervrå, with a good layout, a large basement and a…](https://realhunt.co/deal/dk-thorshoj-house-53k-4fcb)
+- [Score 92€33,3781946 yellow-brick villa with five bedrooms and a 109 m² basementVognsild, Aars159 m² · 6 bed · €210/m² · 21 days on RealHuntA villa of 159 m² built in 1946 in yellow brick in quiet, green surroundings in Vognsild near Aars, with five bedrooms, two bathrooms, a kitchen…](https://realhunt.co/deal/dk-vognsild-house-33k-90b8)
+- [Score 92New€53,333Red-brick house with a double garage and field views near VardeHorne, Varde132 m² · €404/m² · 14 days on RealHuntA bright, well-kept red-brick house of 132 m² from 1936 in Horne near Varde, with open fields all around, a sunny garden, a greenhouse with a…](https://realhunt.co/deal/dk-horne-house-53k-0464)
+- [Score 92€26,139155 m² country house with field views towards Thise church near VråEm, Vrå155 m² · 2 bed · €169/m² · 21 days on RealHuntA roomy house of 155 m² on Holtevej between Vrå and Brønderslev, with open fields around it and a view that reaches Thise church.](https://realhunt.co/deal/dk-em-house-26k-43b1)
+- [Score 92€93,100Well maintained 3-bedroom house with garden and garageIngstrup, North Jutland144 m² · 3 bed · €647/m² · 27 days on RealHuntBuilt in 1980 and extended in 1991 with a spacious addition of two rooms, the house is described as well maintained, solid and ready to move into.](https://realhunt.co/deal/dk-ingstrup-well-maintained-house-garage-93k)
 
-Showing the 30 best-scored of 500 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 486 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 30 cheapest of 500
+### Compare the 30 cheapest of 486
 
-Median price per m² of this list: €517/m².
+Median price per m² of this list: €546/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Low-priced 1902 house with a sunroom and garden in Lystrup](https://realhunt.co/deal/dk-lystrup-house-17k-765c) | Lystrup, Allingåbro | €17,158 | 114 m² | €151/m² | 3 | 93 | 6 Dec 2026
-[98 m² 1905 house with field views near the fjord in Grinderslev](https://realhunt.co/deal/dk-grinderslev-house-23k-145e) | Grinderslev, Roslev | €23,458 | 98 m² | €239/m² | 2 | 92 | 6 Dec 2026
 [155 m² country house with field views towards Thise church near Vrå](https://realhunt.co/deal/dk-em-house-26k-43b1) | Em, Vrå | €26,139 | 155 m² | €169/m² | 2 | 92 | 6 Dec 2026
 [148 m² farmhouse on a 5,140 m² plot 1 km from the Limfjord near Roslev](https://realhunt.co/deal/dk-norrevejle-farmhouse-26k-3d1c) | Nørrevejle, Roslev | €26,139 | 148 m² | €177/m² | 4 | 93 | 6 Dec 2026
-[Single-storey villa with country views in Vandborg](https://realhunt.co/deal/dk-vandborg-house-26k-788d) | Vandborg, Lemvig | €26,139 | 110 m² | €238/m² | 2 | 91 | 6 Dec 2026
 [Red-brick villa in the middle of Havbro](https://realhunt.co/deal/dk-havbro-house-27k-4cb8) | Havbro, Aars | €26,542 | 123 m² | €216/m² | 4 | 90 | 6 Dec 2026
 [Large 213 m² 1957 house with a sunroom on a 2,258 m² plot near Fjerritslev](https://realhunt.co/deal/dk-trekroner-house-27k-8da7) | Trekroner, Fjerritslev | €26,542 | 213 m² | €125/m² | 6 | 93 | 6 Dec 2026
 [Roomy 214 m² house with large living rooms in Gøttrup near Fjerritslev](https://realhunt.co/deal/dk-gottrup-house-27k-df30) | Gøttrup, Fjerritslev | €26,676 | 214 m² | €125/m² | 5 | 94 | 6 Dec 2026
 [Charming 170 m² 1935 house in Korsholm near Fjerritslev](https://realhunt.co/deal/dk-korsholm-house-27k-0f10) | Korsholm, Fjerritslev | €26,676 | 170 m² | €157/m² | 5 | 92 | 6 Dec 2026
 [Thatched 1820 cottage of 96 m² outside Turup on Funen, to renovate](https://realhunt.co/deal/dk-turup-cottage-27k-9a8d) | Turup, Assens | €26,676 | 96 m² | €278/m² | 3 | 87 | 14 Dec 2026
 [1935 red-brick villa with 217 m² and a 100 m² basement in Uggerby](https://realhunt.co/deal/dk-uggerby-house-27k-b363) | Uggerby, Hjørring | €26,676 | 217 m² | €123/m² | 5 | 95 | 6 Dec 2026
-[4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland](https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k) | Vester Thorup, North Jutland | €26,700 | 123 m² | €217/m² | 4 | 91 | 30 Nov 2026
 [Move-in-ready house with field views 10 minutes from Hjørring](https://realhunt.co/deal/dk-haestrup-stationsby-house-30k-b971) | Hæstrup Stationsby, Hjørring | €30,161 | 118 m² | €256/m² | 2 | 94 | 6 Dec 2026
 [Roomy 180 m² villa between Hjørring and Løkken in Hundelev](https://realhunt.co/deal/dk-hundelev-house-30k-e4fd) | Hundelev, Løkken | €30,161 | 180 m² | €168/m² | 3 | 93 | 6 Dec 2026
 [144 m² villa on a 1,792 m² plot near Randers](https://realhunt.co/deal/dk-lindbj-tvede-house-30k-2e7d) | Lindbj-Tvede, Randers NØ | €30,161 | 144 m² | €209/m² | 3 | 92 | 6 Dec 2026
 [House with wide field views five minutes from Aars](https://realhunt.co/deal/dk-sondrup-house-30k-8869) | Sondrup, Aars | €30,161 | 126 m² | €239/m² | 4 | 91 | 6 Dec 2026
-[1948 villa with a garden in the village of Stenvad](https://realhunt.co/deal/dk-stenvad-house-33k-ba34) | Stenvad, Ørum Djurs | €32,842 | 119 m² | €276/m² | 2 | 91 | 6 Dec 2026
 [Red-brick house with a big garden and vegetable plot in Agersted](https://realhunt.co/deal/dk-agersted-house-33k-1617) | Agersted, Dronninglund | €33,244 | 124 m² | €268/m² | 2 | 91 | 6 Dec 2026
 [Former mission house mid-renovation in central Gedsted](https://realhunt.co/deal/dk-gedsted-house-33k-4b0c) | Gedsted | €33,244 | 195 m² | €170/m² | 2 | 93 | 6 Dec 2026
 [1946 yellow-brick villa with five bedrooms and a 109 m² basement in Vognsild](https://realhunt.co/deal/dk-vognsild-house-33k-90b8) | Vognsild, Aars | €33,378 | 159 m² | €210/m² | 6 | 92 | 6 Dec 2026
@@ -124,29 +120,32 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Low-priced house with a wood stove and small garden in Sønder Rubjerg](https://realhunt.co/deal/dk-sdr-rubjerg-house-37k-4917) | Sdr Rubjerg, Løkken | €36,863 | 132 m² | €279/m² | 2 | 92 | 6 Dec 2026
 [1907 villa of 155 m² with a 50 m² garage near the Limfjord in Torslev](https://realhunt.co/deal/dk-torslev-house-37k-1b24) | Torslev, Brovst | €36,863 | 155 m² | €238/m² | 4 | 94 | 6 Dec 2026
 [150 m² house with five rooms and field views near Nakskov](https://realhunt.co/deal/dk-dannemare-house-40k-0501) | Dannemare, Lolland | €39,531 | 150 m² | €264/m² | 5 | 88 | 14 Dec 2026
+[Single-storey house with a brick garage and a big garden near Horslunde](https://realhunt.co/deal/dk-horslunde-house-40k-0277) | Horslunde, Lolland | €39,531 | 119 m² | €332/m² | 2 | 87 | 14 Dec 2026
+[Bright 1931 house with plank floors at the edge of the forest in Jerslev](https://realhunt.co/deal/dk-jerslev-house-40k-0326) | Jerslev, North Jutland | €39,531 | 161 m² | €246/m² | 3 | 90 | 13 Dec 2026
+[110 m² house on a 2,155 m² plot by the Himmerland trail near Skals](https://realhunt.co/deal/dk-skringstrup-house-40k-0162) | Skringstrup, Skals | €39,531 | 110 m² | €359/m² | 2 | 86 | 14 Dec 2026
+[Country property with a horse stable on an 8,549 m² plot in Bøvling](https://realhunt.co/deal/dk-bovling-farmhouse-40k-4ab5) | Bøvling, Bøvlingbjerg | €39,544 | 157 m² | €252/m² | 4 | 90 | 6 Dec 2026
 
-### The 500 homes in numbers
+### The 486 homes in numbers
 
 - Size: half of them have 155 m² or more. The largest has 440 m²: [The old school in Faster with 440 m² of living space](https://realhunt.co/deal/dk-faster-house-80k-ceca).
-- Bedrooms: 16 with 1 bedroom, 62 with 2, 128 with 3, 274 with 4 or more; 20 listings do not say.
-- Type: 45 apartments and 446 houses.
-- Setting: 18 by the sea, 360 in villages, 57 in towns.
-- Where: North Jutland (89), West Jutland (62), Copenhagen (50), East Jutland (19), Funen (19), South Jutland (19).
-- Lowest median price: Aars, €30,161 across 3 homes. Highest: Copenhagen, €788,766 across 50.
-- Extras named in the listings: 282 with a garden, 159 with a terrace, 157 with a garage, 2 with a pool, 54 with a fireplace, 2 with a sauna.
+- Bedrooms: 15 with 1 bedroom, 58 with 2, 119 with 3, 256 with 4 or more; 38 listings do not say.
+- Type: 42 apartments and 430 houses.
+- Setting: 16 by the sea, 351 in villages, 58 in towns.
+- Where: North Jutland (87), West Jutland (69), Copenhagen (47), Funen (24), South Jutland (20), East Jutland (19).
+- Lowest median price: Aars, €30,161 across 3 homes. Highest: Copenhagen, €788,766 across 47.
+- Extras named in the listings: 273 with a garden, 162 with a terrace, 158 with a garage, 2 with a pool, 53 with a fireplace, 2 with a sauna.
 - Scores: 76 to 98 out of 98. The best rated: [Fjord-view villa with a big garden in Thy for €66k](https://realhunt.co/deal/dk-hurup-66k-a04f4a).
-- Newest, added 25 December 2026: [Modernised Six-Bedroom Villa with Open Field Views near Thy National Park](https://realhunt.co/deal/dk-vestervig-villa-133k-pg010). 454 of these homes were added in the last 30 days.
+- Newest, added 27 December 2026: [Fjord views and a sheltered garden villa in Brovst](https://realhunt.co/deal/dk-brovst-villa-87k-952). 452 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €17,158 to €66,354, 167 homes with a median of 159 m², most often 4 or more bedrooms; from €66,354 to €100,400, 166 homes with a median of 160 m², most often 3 bedrooms; from €100,500 to €2,742,952, 167 homes with a median of 145 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €17,158 to €66,400, 162 homes with a median of 160 m², most often 4 or more bedrooms; from €66,890 to €106,500, 162 homes with a median of 157 m², most often 3 bedrooms; from €106,500 to €2,742,952, 162 homes with a median of 148 m², most often 3 bedrooms.
 
 ### Median price by region in Denmark
 
 Region | Homes | Median price
 Allingåbro | 1 | €17,158
 [Aars](https://realhunt.co/homes/denmark/aars) | 3 | €30,161
-Ørum Djurs | 1 | €32,842
 [Hjørring](https://realhunt.co/homes/denmark/hjorring) | 5 | €33,499
 Sønderjylland | 1 | €35,400
 Bredebro | 1 | €35,523
@@ -157,12 +156,9 @@ Skals | 1 | €39,531
 Jerslev J | 2 | €39,544
 Bøvlingbjerg | 1 | €39,544
 Dannemare | 1 | €39,544
-Nørager | 1 | €39,544
 Vinderup | 1 | €39,544
-[Lolland](https://realhunt.co/homes/denmark/lolland) | 4 | €43,551
 Randers NV | 1 | €43,566
 Himmerland | 1 | €46,231
-[Skjern](https://realhunt.co/homes/denmark/skjern) | 3 | €46,247
 Balle | 1 | €46,247
 Gislev | 1 | €46,247
 Haarby | 1 | €46,247
@@ -173,17 +169,13 @@ Ulfborg | 1 | €49,598
 Klovborg | 1 | €50,268
 Tranekær | 1 | €50,268
 [Spøttrup](https://realhunt.co/homes/denmark/spottrup) | 5 | €52,949
-[Hobro](https://realhunt.co/homes/denmark/hobro) | 4 | €52,949
-[Lemvig](https://realhunt.co/homes/denmark/lemvig) | 4 | €52,949
 [Nykøbing M](https://realhunt.co/homes/denmark/nykobing-m) | 3 | €52,949
-[Otterup](https://realhunt.co/homes/denmark/otterup) | 3 | €52,949
 Østervrå | 2 | €52,949
 Søndersø | 2 | €52,949
 Thisted | 2 | €52,949
 Pandrup | 1 | €52,949
 Varde | 1 | €53,333
 Dronninglund | 2 | €56,971
-Hjallerup | 1 | €56,971
 Saltum | 1 | €56,971
 [Skive](https://realhunt.co/homes/denmark/skive) | 3 | €59,651
 Erslev | 2 | €59,651
@@ -192,21 +184,24 @@ Harndrup | 1 | €59,651
 Holsted | 1 | €59,651
 Vojens | 1 | €59,651
 Vejle | 1 | €60,302
-[Roslev](https://realhunt.co/homes/denmark/roslev) | 8 | €60,322
+[Roslev](https://realhunt.co/homes/denmark/roslev) | 7 | €60,322
 Assens | 2 | €60,322
 Bedsted Thy | 2 | €60,322
+Tarm | 1 | €63,003
 Gedsted | 2 | €63,673
 Karby | 1 | €63,673
 Kolding | 1 | €63,673
+Skærbæk | 1 | €63,673
 Vissenbjerg | 1 | €63,673
 [Brønderslev](https://realhunt.co/homes/denmark/bronderslev) | 3 | €66,354
 Ebberup | 2 | €66,354
+Hobro | 2 | €66,354
 Højer | 2 | €66,354
 Karup J | 2 | €66,354
 Nibe | 2 | €66,354
 Ølgod | 2 | €66,354
 Øster Assels | 2 | €66,354
-Skærbæk | 2 | €66,354
+Otterup | 2 | €66,354
 Ærø | 1 | €66,354
 Ansager | 1 | €66,354
 Bælum | 1 | €66,354
@@ -218,28 +213,28 @@ Redsted M | 1 | €66,354
 Rudkøbing | 1 | €66,354
 Toftlund | 1 | €66,354
 Viborg | 1 | €66,354
-[Thy](https://realhunt.co/homes/denmark/thy) | 3 | €66,400
+Thy | 2 | €66,400
 Randers NØ | 2 | €66,890
 [Grenaa](https://realhunt.co/homes/denmark/grenaa) | 4 | €73,056
+Lemvig | 2 | €73,056
 Sørvad | 1 | €73,056
 Struer | 1 | €73,056
 [Vrå](https://realhunt.co/homes/denmark/vra) | 4 | €77,052
-Tarm | 2 | €77,078
 Gjerlev J | 1 | €77,078
 Thyholm | 1 | €78,418
 Læsø | 2 | €79,732
 Gråsten | 1 | €79,732
-[Løgstør](https://realhunt.co/homes/denmark/logstor) | 3 | €79,759
-Aarup | 2 | €79,759
 Bogense | 2 | €79,759
 Brande | 2 | €79,759
 Broby | 2 | €79,759
+Løgstør | 2 | €79,759
+Skjern | 2 | €79,759
 Snedsted | 2 | €79,759
+Aarup | 1 | €79,759
 Agerskov | 1 | €79,759
 Bjerringbro | 1 | €79,759
 Brædstrup | 1 | €79,759
 Gadbjerg | 1 | €79,759
-Horslunde | 1 | €79,759
 Jelling | 1 | €79,759
 Lintrup | 1 | €79,759
 Rødding | 1 | €79,759
@@ -248,38 +243,34 @@ Sulsted | 1 | €79,759
 Sydals | 1 | €79,759
 Videbæk | 1 | €79,759
 Vejen | 2 | €82,800
+[Lolland](https://realhunt.co/homes/denmark/lolland) | 5 | €83,800
 [Falster](https://realhunt.co/homes/denmark/falster) | 4 | €83,800
 the Ringsted area | 1 | €86,300
 Suldrup | 1 | €86,461
-West Zealand | 1 | €87,000
 Sjællands Odde | 1 | €87,100
 Tistrup | 1 | €90,483
-Munke Bjergby | 1 | €93,000
-[Funen](https://realhunt.co/homes/denmark/funen) | 19 | €93,100
 Spjald | 2 | €93,164
 Faaborg | 1 | €93,164
 Ringe | 1 | €93,164
 Tinglev | 1 | €93,164
+[Funen](https://realhunt.co/homes/denmark/funen) | 24 | €93,200
 [Central Jutland](https://realhunt.co/homes/denmark/central-jutland) | 3 | €93,200
-[Mors](https://realhunt.co/homes/denmark/mors) | 3 | €93,200
-Grindsted | 1 | €93,200
-the Vordingborg area | 1 | €93,200
-Stevns | 1 | €93,200
+Mors | 2 | €93,200
 Agerbæk | 1 | €93,566
 Sæby | 1 | €93,566
-Nordborg | 2 | €93,700
-[North Jutland](https://realhunt.co/homes/denmark/north-jutland) | 89 | €99,900
-the Skælskør area | 2 | €99,900
+the Skælskør area | 1 | €93,600
 the Slagelse area | 1 | €99,900
-[West Jutland](https://realhunt.co/homes/denmark/west-jutland) | 62 | €105,200
+[North Jutland](https://realhunt.co/homes/denmark/north-jutland) | 87 | €100,400
 Jutland | 4 | €106,346
-[South Jutland](https://realhunt.co/homes/denmark/south-jutland) | 19 | €106,500
+[West Jutland](https://realhunt.co/homes/denmark/west-jutland) | 69 | €106,500
+[South Jutland](https://realhunt.co/homes/denmark/south-jutland) | 20 | €106,500
 Ebeltoft | 2 | €106,568
 [West and South Zealand](https://realhunt.co/homes/denmark/west-and-south-zealand) | 10 | €113,200
-[East Jutland](https://realhunt.co/homes/denmark/east-jutland) | 19 | €119,900
+[East Jutland](https://realhunt.co/homes/denmark/east-jutland) | 19 | €120,500
 Als | 1 | €146,492
 the Høng area | 1 | €160,000
-[Copenhagen](https://realhunt.co/homes/denmark/copenhagen) | 50 | €788,766
+Bornholm | 2 | €226,774
+[Copenhagen](https://realhunt.co/homes/denmark/copenhagen) | 47 | €788,766
 
 ### Buying costs and rules for foreigners in Denmark
 
@@ -289,7 +280,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Taxes and fees add about 1.5 to 3% to the price: Registration fee on the deed (tinglysningsafgift) of DKK 1,850 plus 0.6% of the price, about 1% for a buyer's lawyer, and, if you borrow, a mortgage registration fee of DKK 1,825 plus 1.25% of the loan; the seller normally pays the agent. On the median home on this page (€86,400) that is €1,296 to €2,592, so €87,696 to €88,992 in all.
+Taxes and fees add about 1.5 to 3% to the price: Registration fee on the deed (tinglysningsafgift) of DKK 1,850 plus 0.6% of the price, about 1% for a buyer's lawyer, and, if you borrow, a mortgage registration fee of DKK 1,825 plus 1.25% of the loan; the seller normally pays the agent. On the median home on this page (€89,100) that is €1,337 to €2,673, so €90,437 to €91,773 in all.
 
 At the same percentages: on €40,000, €600 to €1,200; on €80,000, €1,200 to €2,400; on €150,000, €2,250 to €4,500.
 
@@ -301,19 +292,19 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 2 of the 500 listings give no floor area, so their price per m² cannot be compared.
-- 50 listings state a monthly community fee, from 1954 DKK to 17600 DKK. Add it to your yearly costs.
-- 2 of 500 sit where our rough flood check reads medium or high. Each home page links the official flood map.
-- 3 of 500 are close to a motorway, a railway or an airport (high on our noise check).
-- 45 of 500 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- 1 of 500 shows an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on price (58/100 on average) and highest on buying costs (92/100).
+- 2 of the 486 listings give no floor area, so their price per m² cannot be compared.
+- 47 listings state a monthly community fee, from 1954 DKK to 17600 DKK. Add it to your yearly costs.
+- 2 of 486 sit where our rough flood check reads medium or high. Each home page links the official flood map.
+- 3 of 486 are close to a motorway, a railway or an airport (high on our noise check).
+- 33 of 486 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- 1 of 486 shows an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on price (56/100 on average) and highest on buying costs (92/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Denmark cost?
 
-Asking prices run from €17,158 to €2,742,952 across 500 homes. The median is €86,400, or €517/m².
+Asking prices run from €17,158 to €2,742,952 across 486 homes. The median is €89,100, or €546/m².
 
 #### What is the cheapest house for sale in Denmark?
 
@@ -325,7 +316,7 @@ Without Danish domicile or 5 years of past residence you need permission from th
 
 #### What are the buying costs in Denmark?
 
-About 1.5 to 3% on top of the price: Registration fee on the deed (tinglysningsafgift) of DKK 1,850 plus 0.6% of the price, about 1% for a buyer's lawyer, and, if you borrow, a mortgage registration fee of DKK 1,825 plus 1.25% of the loan; the seller normally pays the agent. On the median home on this page (€86,400) that is €1,296 to €2,592. General information, not tax advice.
+About 1.5 to 3% on top of the price: Registration fee on the deed (tinglysningsafgift) of DKK 1,850 plus 0.6% of the price, about 1% for a buyer's lawyer, and, if you borrow, a mortgage registration fee of DKK 1,825 plus 1.25% of the loan; the seller normally pays the agent. On the median home on this page (€89,100) that is €1,337 to €2,673. General information, not tax advice.
 
 #### Which region is cheapest in Denmark?
 
@@ -333,33 +324,35 @@ Among regions with at least 3 homes on RealHunt, Aars has the lowest median pric
 
 ### More searches in Denmark
 
-By budget [Under €30,000 12](https://realhunt.co/homes/denmark/under-30000) [Under €40,000 46](https://realhunt.co/homes/denmark/under-40000) [Under €50,000 71](https://realhunt.co/homes/denmark/under-50000) [Under €60,000 122](https://realhunt.co/homes/denmark/under-60000) [Under €80,000 237](https://realhunt.co/homes/denmark/under-80000) [Under €100,000 330](https://realhunt.co/homes/denmark/under-100000) [Under €150,000 449](https://realhunt.co/homes/denmark/under-150000)
+By budget [Under €30,000 9](https://realhunt.co/homes/denmark/under-30000) [Under €40,000 40](https://realhunt.co/homes/denmark/under-40000) [Under €50,000 62](https://realhunt.co/homes/denmark/under-50000) [Under €60,000 108](https://realhunt.co/homes/denmark/under-60000) [Under €80,000 220](https://realhunt.co/homes/denmark/under-80000) [Under €100,000 300](https://realhunt.co/homes/denmark/under-100000) [Under €150,000 418](https://realhunt.co/homes/denmark/under-150000)
 
-By setting [By the sea 18](https://realhunt.co/homes/denmark/by-the-sea) [Village houses 360](https://realhunt.co/homes/denmark/village-houses) [In town 57](https://realhunt.co/homes/denmark/in-town)
+By setting [By the sea 16](https://realhunt.co/homes/denmark/by-the-sea) [Village houses 351](https://realhunt.co/homes/denmark/village-houses) [In town 58](https://realhunt.co/homes/denmark/in-town)
 
-By bedrooms [1 bedroom 16](https://realhunt.co/homes/denmark/1-bedroom) [2 bedrooms 62](https://realhunt.co/homes/denmark/2-bedroom) [3 bedrooms 128](https://realhunt.co/homes/denmark/3-bedroom) [4+ bedrooms 274](https://realhunt.co/homes/denmark/4-bedroom)
+By type [Apartments 42](https://realhunt.co/homes/denmark/apartments)
 
-By region [North Jutland 89](https://realhunt.co/homes/denmark/north-jutland) [West Jutland 62](https://realhunt.co/homes/denmark/west-jutland) [Copenhagen 50](https://realhunt.co/homes/denmark/copenhagen) [East Jutland 19](https://realhunt.co/homes/denmark/east-jutland) [Funen 19](https://realhunt.co/homes/denmark/funen) [South Jutland 19](https://realhunt.co/homes/denmark/south-jutland) [West and South Zealand 10](https://realhunt.co/homes/denmark/west-and-south-zealand) [Roslev 8](https://realhunt.co/homes/denmark/roslev) [Fjerritslev 7](https://realhunt.co/homes/denmark/fjerritslev) [Hjørring 5](https://realhunt.co/homes/denmark/hjorring) [Løkken 5](https://realhunt.co/homes/denmark/lokken) [Spøttrup 5](https://realhunt.co/homes/denmark/spottrup) [Tjele 5](https://realhunt.co/homes/denmark/tjele) [Falster 4](https://realhunt.co/homes/denmark/falster) [Grenaa 4](https://realhunt.co/homes/denmark/grenaa) [Hobro 4](https://realhunt.co/homes/denmark/hobro) [Lemvig 4](https://realhunt.co/homes/denmark/lemvig) [Lolland 4](https://realhunt.co/homes/denmark/lolland) [Vrå 4](https://realhunt.co/homes/denmark/vra) [Aars 3](https://realhunt.co/homes/denmark/aars) [Brønderslev 3](https://realhunt.co/homes/denmark/bronderslev) [Brovst 3](https://realhunt.co/homes/denmark/brovst) [Central Jutland 3](https://realhunt.co/homes/denmark/central-jutland) [Løgstør 3](https://realhunt.co/homes/denmark/logstor)
+By bedrooms [1 bedroom 15](https://realhunt.co/homes/denmark/1-bedroom) [2 bedrooms 58](https://realhunt.co/homes/denmark/2-bedroom) [3 bedrooms 119](https://realhunt.co/homes/denmark/3-bedroom) [4+ bedrooms 256](https://realhunt.co/homes/denmark/4-bedroom)
 
-By area [Jutland 202](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 8](https://realhunt.co/homes/denmark/lolland-falster)
+By region [North Jutland 87](https://realhunt.co/homes/denmark/north-jutland) [West Jutland 69](https://realhunt.co/homes/denmark/west-jutland) [Copenhagen 47](https://realhunt.co/homes/denmark/copenhagen) [Funen 24](https://realhunt.co/homes/denmark/funen) [South Jutland 20](https://realhunt.co/homes/denmark/south-jutland) [East Jutland 19](https://realhunt.co/homes/denmark/east-jutland) [West and South Zealand 10](https://realhunt.co/homes/denmark/west-and-south-zealand) [Fjerritslev 7](https://realhunt.co/homes/denmark/fjerritslev) [Roslev 7](https://realhunt.co/homes/denmark/roslev) [Hjørring 5](https://realhunt.co/homes/denmark/hjorring) [Løkken 5](https://realhunt.co/homes/denmark/lokken) [Lolland 5](https://realhunt.co/homes/denmark/lolland) [Spøttrup 5](https://realhunt.co/homes/denmark/spottrup) [Tjele 5](https://realhunt.co/homes/denmark/tjele) [Falster 4](https://realhunt.co/homes/denmark/falster) [Grenaa 4](https://realhunt.co/homes/denmark/grenaa) [Vrå 4](https://realhunt.co/homes/denmark/vra) [Aars 3](https://realhunt.co/homes/denmark/aars) [Brønderslev 3](https://realhunt.co/homes/denmark/bronderslev) [Brovst 3](https://realhunt.co/homes/denmark/brovst) [Central Jutland 3](https://realhunt.co/homes/denmark/central-jutland) [Nykøbing M 3](https://realhunt.co/homes/denmark/nykobing-m) [Skive 3](https://realhunt.co/homes/denmark/skive)
 
-By feature [Near a lake 3](https://realhunt.co/cheap-houses/near-a-lake-in-denmark) [With a garden 282](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Stone houses 7](https://realhunt.co/cheap-houses/stone-houses-in-denmark) [Cabins and cottages 5](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 159](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 114](https://realhunt.co/cheap-houses/turnkey-in-denmark) [To renovate 17](https://realhunt.co/cheap-houses/to-renovate-in-denmark) [With land 154](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 54](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 157](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 36](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 10](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 200](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 239](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 245](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this week 15](https://realhunt.co/cheap-houses/new-this-week-in-denmark) [Single-storey 37](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 58](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 31](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Unusual buildings 5](https://realhunt.co/cheap-houses/unusual-buildings-in-denmark) [Fibre internet 6](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 393](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark)
+By area [Jutland 205](https://realhunt.co/homes/denmark/jutland) [Lolland and Falster 9](https://realhunt.co/homes/denmark/lolland-falster)
+
+By feature [Near a lake 3](https://realhunt.co/cheap-houses/near-a-lake-in-denmark) [With a garden 273](https://realhunt.co/cheap-houses/with-garden-in-denmark) [Stone houses 7](https://realhunt.co/cheap-houses/stone-houses-in-denmark) [Cabins and cottages 5](https://realhunt.co/cheap-houses/cabins-and-cottages-in-denmark) [With a terrace 162](https://realhunt.co/cheap-houses/with-a-terrace-in-denmark) [Move-in ready 113](https://realhunt.co/cheap-houses/turnkey-in-denmark) [To renovate 14](https://realhunt.co/cheap-houses/to-renovate-in-denmark) [With land 151](https://realhunt.co/cheap-houses/with-land-in-denmark) [With a fireplace 53](https://realhunt.co/cheap-houses/with-fireplace-in-denmark) [With a garage 158](https://realhunt.co/cheap-houses/with-garage-in-denmark) [On an island 43](https://realhunt.co/cheap-houses/on-an-island-in-denmark) [Olive trees or vines 8](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-denmark) [Near an airport 201](https://realhunt.co/cheap-houses/near-an-airport-in-denmark) [Under €500/m² 219](https://realhunt.co/cheap-houses/under-500-per-sqm-in-denmark) [Score 90+ 222](https://realhunt.co/cheap-houses/score-90-plus-in-denmark) [New this week 44](https://realhunt.co/cheap-houses/new-this-week-in-denmark) [Single-storey 34](https://realhunt.co/cheap-houses/single-storey-in-denmark) [Period features 59](https://realhunt.co/cheap-houses/with-period-features-in-denmark) [Quiet location 21](https://realhunt.co/cheap-houses/quiet-location-in-denmark) [Unusual buildings 5](https://realhunt.co/cheap-houses/unusual-buildings-in-denmark) [Fibre internet 6](https://realhunt.co/cheap-houses/with-fibre-internet-in-denmark) [Over 120 m² 388](https://realhunt.co/cheap-houses/over-120-sqm-in-denmark)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-denmark) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-denmark)
 
-By feature and budget [With a garden under €100,000 196](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 65](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark) [Village houses under €50,000 59](https://realhunt.co/cheap-houses/village-houses-under-50000-in-denmark) [With a garden under €50,000 41](https://realhunt.co/cheap-houses/with-garden-under-50000-in-denmark) [Village houses under €30,000 9](https://realhunt.co/cheap-houses/village-houses-under-30000-in-denmark)
+By feature and budget [With a garden under €100,000 185](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 60](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark) [Village houses under €50,000 53](https://realhunt.co/cheap-houses/village-houses-under-50000-in-denmark) [With a garden under €50,000 35](https://realhunt.co/cheap-houses/with-garden-under-50000-in-denmark) [By the sea under €100,000 14](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-denmark)
 
-In pounds and dollars [Under £100,000 395](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark)
+In pounds and dollars [Under £100,000 360](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark)
 
-Near a city [Near Copenhagen 73](https://realhunt.co/cheap-houses/near-copenhagen) [Near Aarhus 172](https://realhunt.co/cheap-houses/near-aarhus) [Near Gothenburg 15](https://realhunt.co/cheap-houses/near-gothenburg)
+Near a city [Near Copenhagen 64](https://realhunt.co/cheap-houses/near-copenhagen) [Near Aarhus 168](https://realhunt.co/cheap-houses/near-aarhus) [Near Gothenburg 22](https://realhunt.co/cheap-houses/near-gothenburg)
 
-Neighbouring countries [Germany 20](https://realhunt.co/homes/germany) [Sweden 219](https://realhunt.co/homes/sweden)
+Neighbouring countries [Germany 19](https://realhunt.co/homes/germany) [Sweden 246](https://realhunt.co/homes/sweden)
 
-By country [United States 862](https://realhunt.co/homes/united-states) [France 354](https://realhunt.co/homes/france) [Sweden 219](https://realhunt.co/homes/sweden) [Spain 182](https://realhunt.co/homes/spain) [Greece 119](https://realhunt.co/homes/greece) [Italy 113](https://realhunt.co/homes/italy) [Canada 86](https://realhunt.co/homes/canada) [Poland 75](https://realhunt.co/homes/poland) [Thailand 54](https://realhunt.co/homes/thailand) [South Africa 52](https://realhunt.co/homes/south-africa) [Japan 51](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Panama 32](https://realhunt.co/homes/panama) [Brazil 27](https://realhunt.co/homes/brazil) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [Finland 23](https://realhunt.co/homes/finland) [Bolivia 20](https://realhunt.co/homes/bolivia) [Germany 20](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Ecuador 18](https://realhunt.co/homes/ecuador) [United Kingdom 18](https://realhunt.co/homes/united-kingdom) [Estonia 17](https://realhunt.co/homes/estonia) [Uruguay 17](https://realhunt.co/homes/uruguay) [Norway 15](https://realhunt.co/homes/norway) [Slovenia 14](https://realhunt.co/homes/slovenia) [Romania 14](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Mexico 12](https://realhunt.co/homes/mexico) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Colombia 9](https://realhunt.co/homes/colombia) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Argentina 7](https://realhunt.co/homes/argentina) [Dominican Republic 6](https://realhunt.co/homes/dominican-republic) [Belgium 4](https://realhunt.co/homes/belgium) [Ireland 4](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria)
+By country [United States 798](https://realhunt.co/homes/united-states) [France 364](https://realhunt.co/homes/france) [Sweden 246](https://realhunt.co/homes/sweden) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Norway 90](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [Poland 64](https://realhunt.co/homes/poland) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Slovenia 18](https://realhunt.co/homes/slovenia) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 190 of these 500 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 168 of these 486 homes were checked against the original listing in the last 30 days.
 
-These listings come from boligsiden.dk (425), estate.dk (73), boliga.dk (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from boligsiden.dk (415), estate.dk (69), boliga.dk (2). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Denmark](https://realhunt.co/alerts?country=Denmark)[Filter and sort these homes](https://realhunt.co/?country=Denmark#filters)[See these homes on the map](https://realhunt.co/map?country=Denmark)
 
@@ -407,7 +400,7 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€52,949 · Well-kept 244 m² villa with three living rooms in central Balling](https://realhunt.co/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · score 96 · 244 m² · 7 bed
 - [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
 
-[All 500 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 486 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -417,10 +410,10 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [Denmark vs France](https://realhunt.co/countries/denmark-vs-france)
 - [Denmark vs Sweden](https://realhunt.co/countries/denmark-vs-sweden)
 - [Denmark vs Spain](https://realhunt.co/countries/denmark-vs-spain)
-- [Denmark vs Greece](https://realhunt.co/countries/denmark-vs-greece)
 - [Denmark vs Italy](https://realhunt.co/countries/denmark-vs-italy)
+- [Denmark vs Greece](https://realhunt.co/countries/denmark-vs-greece)
+- [Denmark vs Norway](https://realhunt.co/countries/denmark-vs-norway)
 - [Denmark vs Canada](https://realhunt.co/countries/canada-vs-denmark)
-- [Denmark vs Poland](https://realhunt.co/countries/denmark-vs-poland)
 
 ### Sources
 
@@ -489,7 +482,7 @@ A non-resident who rents out a Danish home is taxed in Denmark on the profit und
 - [€46,247 · 220 m² farmhouse on a 9,200 m² plot outside Fjerritslev](https://realhunt.co/deal/dk-aalegaardsmark-farmhouse-46k-9769) · Ålegårdsmark, Fjerritslev · score 95 · 220 m² · 4 bed
 - [€66,300 · Well-maintained 5-bedroom house with views and garage in Nørre Nissum, West Jutland](https://realhunt.co/deal/dk-norre-nissum-villa-views-garage-66k) · Nørre Nissum, West Jutland · score 95 · 185 m² · 5 bed
 
-[All 500 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 486 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [How to buy a home in Denmark, step by step](https://realhunt.co/guide/denmark)
 
@@ -501,7 +494,7 @@ Source: https://realhunt.co/data/countries/denmark.md
 
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 500 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 500 homes is €86,400 (€517 per m², from the 498 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 27 December 2026, RealHunt lists 486 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 486 homes is €89,100 (€546 per m², from the 484 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/denmark · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
@@ -510,9 +503,9 @@ Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 500 |
-| Median asking price | €86,400 |
-| Median price per m² | €517 (498 homes with a known size) |
+| Homes on RealHunt | 486 |
+| Median asking price | €89,100 |
+| Median price per m² | €546 (484 homes with a known size) |
 | Median size | 155 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
 | Median RealHunt score (70 to 98) | 89 |
@@ -552,7 +545,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 500 homes, best score first
+## The 486 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -641,14 +634,6 @@ https://realhunt.co/deal/dk-jestrup-renovated-villa-garden-53k
 This well-maintained villa from 1974 has a classic red brick facade and a large roof. The house has 5 bedrooms and 185 m2 of living space, along with a large sunroom. A paved driveway leads to a garage. The 1991 m2 plot offers an open view over the surrounding landscape. The energy label is D. It is located in Nørre Nissum in West Jutland, Denmark. Asking DKK 495,000 (about €66,300), about €358/m².
 
 https://realhunt.co/deal/dk-norre-nissum-villa-views-garage-66k
-
-### Renovated 4-bedroom house with garden and terrace in Ølgod, South Jutland
-
-€79,700 · Ølgod, South Jutland · 165 m² · 4 bedrooms · RealHunt score 95 · added 2026-11-30
-
-The house has been renovated on an ongoing basis and is presented as move-in ready, built in 1928 with energy label D. The ground floor has a bright kitchen with a dining area open to a living room with stucco and a ceiling rose, plus a bathroom, a hall and an extra room with French doors that can serve as an office or spare room. The first floor has a bedroom, another room, a bathroom and a spacious living room with access to the terrace. The dry basement offers several usable rooms and a further bathroom, suited to hobbies, storage or a home office. The west-facing garden on a 308 m2 plot has space for a trampoline and sandpit and a dining nook, and the driveway fits two cars. The house is within a few minutes' walk of school, daycare, shops, the train station and the town square, with lakes nearby, and it has separate sewer connection and a preservation designation that keeps the facade in its original style. Asking DKK 595,000 (about €79,700), about €483/m².
-
-https://realhunt.co/deal/dk-olgod-renovated-townhouse-garden-80k
 
 ### Roomy 214 m² house with large living rooms in Gøttrup near Fjerritslev
 
@@ -857,14 +842,6 @@ https://realhunt.co/deal/dk-jerslev-j-house-40k-1738
 A two-family property of 215 m² from 1900 in Hammershøj near Tjele, with a flexible layout, several bathrooms and good natural light, ready for a renovation. Photos show a red-brick house, a new kitchen and bright rooms with a wood stove. Asking DKK 325,000 (about €43,566), about €203/m².
 
 https://realhunt.co/deal/dk-hammershoj-house-44k-d722
-
-### Villa with a small workshop and walled garden in Borris near Skjern Å
-
-€46,247 · Borris, Skjern · 170 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
-
-A centrally placed villa of 170 m² in Borris with a small workshop and a lovely enclosed garden, close to the Skjern Å nature area, with a living room, a kitchen with a dining area and a view of the garden, a bedroom and a utility room downstairs, on an 844 m² plot. Photos show a yellow house, a big lawn and bright, furnished rooms. Asking DKK 345,000 (about €46,247), about €272/m².
-
-https://realhunt.co/deal/dk-borris-house-46k-11ae
 
 ### Country house of 175 m² with a 1998 roof on 1,941 m² in Vigerslev
 
@@ -1082,14 +1059,6 @@ Built in 1912, the house has been maintained and renovated over time and is move
 
 https://realhunt.co/deal/dk-rakkeby-renovated-rural-house-outbuildings-92k
 
-### Bright 130 m² villa with a big garden in Døjringe, Mid-Zealand
-
-€93,000 · Døjringe, Munke Bjergby (about 60 min from Copenhagen) · 130 m² · 3 bedrooms · RealHunt score 93 · added 2026-10-14
-
-A 130 m² villa in the small village of Døjringe near Sorø: light living rooms with lots of windows, a simple white kitchen, a study corner with garden views, a roomy entrance hall and a large garden with fruit trees, vegetable beds and a greenhouse. Lived in and ready to use, with room to make it your own. Sorø lake and the motorway to Copenhagen are close by. Asking 695,000 DKK (about €93,000), about €715/m².
-
-https://realhunt.co/deal/dk-munke-bjergby-93k-1947
-
 ### Well-kept 3-bedroom house with garden and terrace in Krejbjerg, West Jutland
 
 €93,100 · Krejbjerg, West Jutland · 165 m² · 3 bedrooms · RealHunt score 93 · added 2026-11-30
@@ -1145,14 +1114,6 @@ https://realhunt.co/deal/dk-vrensted-modernised-house-garden-100k
 This brick house was built in 1974 and is well maintained, with eaves and gutters replaced as recently as 2019. The kitchen and open living area were renovated around 2005, and the bathroom on the ground floor has been modernized with underfloor heating. The ground floor has a large entrance, a bedroom with plenty of wardrobe space, and a corner living room filled with natural light. Upstairs there are four more bedrooms, one with a walk-in closet, plus a second bathroom and a corner room with a balcony walkway and views. The plot is 960 m2 with a closed garden, a south-facing tiled terrace, a west-facing terrace, a pond with fish, a garage and an outbuilding. The house sits on a quiet, closed residential road in the centre of Roslev, close to shops, a school, daycare, a pizzeria and a pharmacy. The energy label is C. Asking DKK 850,000 (about €113,900), about €414/m².
 
 https://realhunt.co/deal/dk-roslev-brick-house-garden-114k
-
-### 98 m² 1905 house with field views near the fjord in Grinderslev
-
-€23,458 · Grinderslev, Roslev · 98 m² · 2 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A small villa from 1905 in Grinderslev near Roslev, among open fields and close to the fjord, two minutes by car from Breum with its schools, childcare and shops. It has 98 m² on a 690 m² plot and is ready for modernising. Photos show a yellow house with a garden, a checkerboard kitchen floor and a dining room with wood ceilings. Asking DKK 175,000 (about €23,458), about €239/m².
-
-https://realhunt.co/deal/dk-grinderslev-house-23k-145e
 
 ### 155 m² country house with field views towards Thise church near Vrå
 
@@ -1210,14 +1171,6 @@ A well-kept house from 1907 in Bejstrup near Fjerritslev that was once the villa
 
 https://realhunt.co/deal/dk-bejstrup-house-37k-3817
 
-### Country villa with field views on a 1,853 m² plot in Nørre Nærå
-
-€39,544 · Nr Nærå, Otterup · 130 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A country villa of 130 m² from 1912 in Nørre Nærå, north Funen, with peaceful surroundings and wide views over open fields, on a large 1,853 m² plot with room for a garden and hobbies. It needs a thorough renovation. Photos show a red-brick house with an outbuilding, a hedge and a wood stove in the living room. Asking DKK 295,000 (about €39,544), about €304/m².
-
-https://realhunt.co/deal/dk-nr-naeraa-house-40k-f5a6
-
 ### 148 m² villa with a garage and new sewer connection in Vorning
 
 €39,544 · Vorning, Tjele · 148 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -1249,14 +1202,6 @@ https://realhunt.co/deal/dk-ebberup-farmhouse-50k-739e
 A villa of 184 m² with a rural setting and a 5,682 m² plot in Bladstrup on north Funen, with buildings around a quiet farmyard, a kitchen, a bathroom, two bedrooms, a dining room and a large living room. Photos show red outbuildings, a garden with fruit trees and a wooden kitchen with a brick hearth. Asking DKK 395,000 (about €52,949), about €288/m².
 
 https://realhunt.co/deal/dk-bladstrup-house-53k-4d9c
-
-### Well-kept 1925 villa with open country views near Lemvig
-
-€52,949 · Hove, Lemvig · 175 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A villa from 1925 with 175 m² of living space on two floors and a 37 m² cellar on Houlindvej near Lemvig, on a 1,549 m² plot with an unbroken view of the surrounding landscape, with four bedrooms. Photos show a red-brick house on a hill and a kitchen with a big window. Asking DKK 395,000 (about €52,949), about €303/m².
-
-https://realhunt.co/deal/dk-hove-house-53k-6f12
 
 ### Country house on 6,430 m² with outbuildings near the Limfjord in Attrup
 
@@ -1314,14 +1259,6 @@ A large country villa on Veggerbyvej near Nibe, with a big main house, a worksho
 
 https://realhunt.co/deal/dk-veggerby-house-66k-ccce
 
-### 1890 house with two flats and a large garden in Gasse
-
-€66,354 · Øster Gasse, Skærbæk · 238 m² · 7 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A house built in 1890 and extended in 1994 in Øster Gasse near Skærbæk, with 238 m² of living space split into two flats and a 20 m² sunroom, on a 3,368 m² plot with a large mature garden and lawn and a 30 m² garage. Photos show a white house with flowering rhododendrons and a bright garden room. Asking DKK 495,000 (about €66,354), about €279/m².
-
-https://realhunt.co/deal/dk-oster-gasse-house-66k-2c6e
-
 ### 262 m² L-shaped villa with 1980s character in Sillerslev on Mors
 
 €66,354 · Sillerslev, Øster Assels · 262 m² · 6 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -1337,14 +1274,6 @@ https://realhunt.co/deal/dk-sillerslev-house-66k-7d56
 A villa of 190 m² on two floors in the village of Tvede, Randers NØ, with four bedrooms, a bright kitchen that leads to a dining room, and a large living room with a balcony overlooking the countryside, on a 2,021 m² plot. Randers centre is an easy drive away. Photos show a white house with a garage, a well-equipped workshop and a mature garden with fruit trees. Asking DKK 499,000 (about €66,890), about €352/m².
 
 https://realhunt.co/deal/dk-tvede-house-67k-e648
-
-### Well-kept 187 m² house with field views in Lyne near Tarm
-
-€77,078 · Lyne, Tarm · 187 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A well-kept villa of 187 m² on Glibstrupvej in Lyne, with peaceful views over the fields, close to Tarm and a short drive to Varde and Esbjerg, on a 1,170 m² plot. Photos show a large lawn with open fields, a modern grey kitchen, a bright living room and a covered garden terrace. Asking DKK 575,000 (about €77,078), about €412/m².
-
-https://realhunt.co/deal/dk-lyne-house-77k-8b75
 
 ### Move-in ready 5-bedroom house with garden in Skjellerup, North Jutland
 
@@ -1402,14 +1331,6 @@ This well-maintained single-storey villa was built in 1973 and has an energy lab
 
 https://realhunt.co/deal/dk-jegindo-fjord-view-villa-garden-86k
 
-### Well-maintained 3-bedroom house with river nearby in Bindslev, North Jutland
-
-€86,400 · Bindslev, North Jutland · 175 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-30
-
-Built in 1978, this 175 m2 villa is well maintained and comes with very good condition reports. It has 3 bedrooms and sits on a plot of 1055 m2 at the end of a quiet dead-end road in Bindslev, with forest as a neighbour. The energy label is C. Schools, daycare, sports facilities and shops are a short distance away. The nature around Uggerby Å and the old watermill offers walks, runs and outdoor life all year round. Asking DKK 645,000 (about €86,400), about €494/m².
-
-https://realhunt.co/deal/dk-bindslev-well-maintained-house-86k
-
 ### Renovated 3-bedroom house with garden and terrace in Ulbjerg, West Jutland
 
 €87,100 · Ulbjerg, West Jutland · 114 m² · 3 bedrooms · RealHunt score 92 · added 2026-11-30
@@ -1450,14 +1371,6 @@ A characterful home with high ceilings and 211 m² in Frøslev on Mors, on a 1,0
 
 https://realhunt.co/deal/dk-froslev-93k-c03bb2
 
-### 151 m² single-storey villa on a 2,500 m² plot, 12 min from Billund
-
-€93,200 · Hinnum, Grindsted (12 min to Billund) · 151 m² · 4 bedrooms · RealHunt score 92 · added 2026-10-11
-
-A single-storey villa with 151 m² of living space and 5 rooms in Hinnum, just outside Grindsted, on a big 2,500 m² plot with nature, peace and quiet all around. Kitchen-diner, utility room and a straightforward layout. The price was just cut to 695,000 kr., about half the price per m² of homes in the 7200 area. Billund, LEGOLAND and Billund Airport are about 12 minutes by car.
-
-https://realhunt.co/deal/dk-grindsted-93k-0855d5
-
 ### 330 m² property with two separate homes, renovated in 2015, in Agerbæk
 
 €93,566 · Agerbæk · 330 m² · 7 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -1482,22 +1395,6 @@ The house, built in 1925, has been continuously renovated and is very well maint
 
 https://realhunt.co/deal/dk-heltborg-renovated-house-garage-116k
 
-### Single-storey villa with country views in Vandborg
-
-€26,139 · Vandborg, Lemvig · 110 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-06
-
-An older villa of 110 m² on one floor from 1953 in Vandborg near Lemvig, with open views of the surrounding countryside, outbuildings and a 934 m² plot; it needs modernising. Photos show a white house, open fields and a large wooden kitchen. Asking DKK 195,000 (about €26,139), about €238/m².
-
-https://realhunt.co/deal/dk-vandborg-house-26k-788d
-
-### 4-bedroom country house to renovate with outbuildings near Thorup Strand, North Jutland
-
-€26,700 · Vester Thorup, North Jutland · 123 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-30
-
-Yellow country house from 1932 on Thorup Strandvej in Vester Thorup, just inland from the fishing village of Thorup Strand on the North Sea. It has 123 m2 of living space with 5 rooms, 1 bathroom and a large kitchen, plus a 6 m2 cellar. The plot is 5,000 m2, half a hectare, with several outbuildings, a barn and a greenhouse. The energy label is G and the advert sells it as a house to put your own mark on, so count on renovation work. It can be a year-round home or a base near the coast. Fjerritslev, the nearest town, is in Jammerbugt municipality. Asking DKK 199,000 (about €26,700), about €217/m².
-
-https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k
-
 ### House with wide field views five minutes from Aars
 
 €30,161 · Sondrup, Aars · 126 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
@@ -1505,14 +1402,6 @@ https://realhunt.co/deal/dk-vester-thorup-country-house-outbuildings-27k
 A house of 126 m² among open fields in Sondrup, five minutes by car from Aars and 4.5 km from the school in Hornum, on a 919 m² plot, waiting for a caring hand and a new owner. Photos show a blue-grey house, bright rooms with a wood stove and an open kitchen. Asking DKK 225,000 (about €30,161), about €239/m².
 
 https://realhunt.co/deal/dk-sondrup-house-30k-8869
-
-### 1948 villa with a garden in the village of Stenvad
-
-€32,842 · Stenvad, Ørum Djurs · 119 m² · 2 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A classic villa of 119 m² from 1948 on a manageable 590 m² plot in the quiet village of Stenvad on Djursland, with a large living room along the front and the bedrooms upstairs. Photos show a yellow-brick house with a red roof among green trees and a furnished living room. Asking DKK 245,000 (about €32,842), about €276/m².
-
-https://realhunt.co/deal/dk-stenvad-house-33k-ba34
 
 ### Red-brick house with a big garden and vegetable plot in Agersted
 
@@ -1545,14 +1434,6 @@ https://realhunt.co/deal/Dc4LcqwjPZX
 An older town house from 1877 on Søndergade in the centre of Glamsbjerg on Funen, with red walls, small-paned windows, old details and a big green garden with a paved courtyard, on a 763 m² plot. It has 143 m² over two floors. Photos show the red house, a curved staircase, a light wood kitchen and the courtyard. Asking DKK 295,000 (about €39,544), about €277/m².
 
 https://realhunt.co/deal/dk-glamsbjerg-townhouse-40k-8fa0
-
-### Roomy house with a 100 m² basement and a work space on 4,310 m² near Nørager
-
-€39,544 · Grynderup, Nørager · 166 m² · 7 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A property on Bratbjergvej in Grynderup near Nørager with 144 m² on the ground floor, 72 m² upstairs, a 100 m² basement and a 50 m² work space, on a large 4,310 m² plot. The layout includes two kitchens, which makes it easy to split. Photos show a red-brick house with a second building, a wood kitchen and a bright sunroom-style dining room. Asking DKK 295,000 (about €39,544), about €238/m².
-
-https://realhunt.co/deal/dk-grynderup-house-40k-b141
 
 ### Villa with nature views and a 90 m² basement in Gundersted near Nibe
 
@@ -1842,14 +1723,6 @@ This villa built in 1953 has been renovated on an ongoing basis and presents nea
 
 https://realhunt.co/deal/dk-ejsing-renovated-house-views-90k
 
-### Move-in ready 5-bedroom house with park nearby in Aalestrup, North Jutland
-
-€93,100 · Aalestrup, North Jutland · 180 m² · 5 bedrooms · RealHunt score 91 · added 2026-11-30
-
-This brick villa from 1952 is move-in ready, according to the advert. The house has five bedrooms and 180 m2 of living space, on a plot of 661 m2. It has an energy label D. It sits in a quiet, popular villa area with a short distance to school, daycare, shops and Rosenparken. The neighbourhood offers green areas and an active club life for leisure and social activities, suited to couples and families. Asking DKK 695,000 (about €93,100), about €517/m².
-
-https://realhunt.co/deal/dk-aalestrup-move-in-ready-villa-93k
-
 ### Well-maintained 4-bedroom house with fireplace and plot in Sommersted, South Jutland
 
 €93,100 · Sommersted, South Jutland · 163 m² · 4 bedrooms · RealHunt score 91 · added 2026-11-30
@@ -1873,14 +1746,6 @@ https://realhunt.co/deal/dk-nakskov-well-maintained-villa-carport-93k
 Built in 1949, this well maintained villa has a classic brick style, a black roof and attractive windows. It is a functional villa located centrally in Kollemorten with a short distance to nature. The plot measures 905 m2 and includes a large green garden with room for play, a greenhouse and terrace areas, screened by a hedge on 3 sides. The living area is 139 m2 spread over 1.5 floors, plus a 5 m2 cellar. The ground floor has an entrance, a bright kitchen with good dining space and a view over the garden, and a large living room. Asking DKK 695,000 (about €93,100), about €670/m².
 
 https://realhunt.co/deal/dk-kollemorten-well-maintained-villa-garden-93k
-
-### 246 m² house with a renovated ground floor and views near Nordborg
-
-€93,700 · Havnbjerg, Nordborg · 246 m² · 6 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A house of 246 m² in Havnbjerg near Nordborg on Als, with a fully renovated ground floor (new kitchen, bathroom and utility room) and new triple-glazed windows throughout, on a 1,111 m² plot with a view over green countryside. The first floor is ready for renovation and the house is prepared for splitting into two homes. Photos show the house in a green garden and a brand-new white kitchen. Asking DKK 699,000 (about €93,700), about €381/m².
-
-https://realhunt.co/deal/dk-havnbjerg-house-94k-3321
 
 ### Well-maintained 4-bedroom house with garden and land in Jebjerg, West Jutland
 
@@ -1921,14 +1786,6 @@ https://realhunt.co/deal/dk-bedsted-thy-renovated-villa-garage-100k
 This villa was built in 1956 and has energy label C. It is move-in ready and has been modernised over time, including a new kitchen. The layout offers good living rooms and a usable cellar. The plot covers 1873 m2, with plenty of space for outdoor life, play and relaxation. A large workshop suits space-demanding hobbies, and the living area is 185 m2. Asking DKK 745,000 (about €99,800), about €539/m².
 
 https://realhunt.co/deal/dk-ullits-villa-workshop-garden-100k
-
-### 186 m² energy-A villa with open views on the island of Mors
-
-€99,900 · Flade, Mors · 186 m² · 4 bedrooms · RealHunt score 91 · added 2026-10-05
-
-A modernised villa of 186 m² on a 1,424 m² plot in Flade on Mors, the island in the Limfjord, looking over open fields. Energy label A2010, four bedrooms and a designer kitchen; the village has a green, a playground and some of Denmark's best nature around it. Listed at DKK 745,000. EU citizens who move to Denmark can buy freely; others need permission from the Ministry of Justice.
-
-https://realhunt.co/deal/dk-flade-99k-566f97
 
 ### Well-maintained 4-bedroom house with sunroom and garage in Mammen, West Jutland
 
@@ -2066,14 +1923,6 @@ A classic thatched property of 167 m² from 1893 in Gislev on Funen, in beautifu
 
 https://realhunt.co/deal/dk-gislev-house-46k-4aac
 
-### Small 120 m² house with a workshop and machine shed by open fields in Troestrup
-
-€46,917 · Troestrup, Hobro · 120 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A small, cosy house in Troestrup near Hobro, facing open fields with a closed garden, plus a workshop and machine shed, on a 1,354 m² plot. The living room has been fully renovated with extra insulation in floor and walls, while the dining room keeps its original details. Photos show a red-brick house with a white outbuilding and a country kitchen. Asking DKK 350,000 (about €46,917), about €391/m².
-
-https://realhunt.co/deal/dk-troestrup-house-47k-9ec8
-
 ### 160 m² house with solar panels near Tjele Langsø
 
 €50,268 · Nr Vinge, Tjele · 160 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -2098,14 +1947,6 @@ A large single-storey house of 193 m² in Sperring near Thisted, at the end of a
 
 https://realhunt.co/deal/dk-sperring-house-53k-0466
 
-### Four-winged country property on 4,100 m² near Løgstør
-
-€52,949 · Salling, Løgstør · 158 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A classic four-winged country property with 158 m² of living space on Aarsvej near Løgstør, in quiet green surroundings, on a 4,100 m² plot, close to the town's shops, schools and harbour. Photos show a long yellow farmhouse, a white kitchen and a bright dining room. Asking DKK 395,000 (about €52,949), about €335/m².
-
-https://realhunt.co/deal/dk-salling-farmhouse-53k-a0d3
-
 ### 1911 house of 150 m² with a wood stove and a large workshop in Lihme
 
 €52,949 · Lihme, Spøttrup · 150 m² · 4 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -2122,14 +1963,6 @@ A well-kept villa from 1971 in Kjeldbjerg near Skive, in original condition, wit
 
 https://realhunt.co/deal/dk-kjeldbjerg-house-53k-0a10
 
-### 156 m² country house on a 4,507 m² plot with fruit trees near Hjallerup
-
-€56,971 · Hjallerup · 156 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A low-priced country property near Hjallerup and the North Jutland motorway, on a large, sheltered 4,507 m² plot with many old trees and fruit trees. The 1½-storey house has 156 m² and two bathrooms. Photos show a white house in a green garden, a hall with a wooden chest and a classic kitchen. Asking DKK 425,000 (about €56,971), about €365/m².
-
-https://realhunt.co/deal/dk-hjallerup-house-57k-c68e
-
 ### Move-in ready 140 m² brick house with energy label B in Øster Assels
 
 €56,971 · Øster Assels · 140 m² · 3 bedrooms · RealHunt score 90 · added 2026-12-06
@@ -2137,14 +1970,6 @@ https://realhunt.co/deal/dk-hjallerup-house-57k-c68e
 A bright, move-in ready brick villa of 140 m² from 1974 on a quiet road in Øster Assels on Mors, largely renovated in 2021 with new ceilings, floors, walls and fittings, and energy label B. The roofs on the garage and covered terrace were replaced in 2026. Photos show a yellow-brick house, a garden and a new light-wood kitchen. Asking DKK 425,000 (about €56,971), about €407/m².
 
 https://realhunt.co/deal/dk-oster-assels-house-57k-9fed
-
-### Thatched 165 m² country house near Frøbjerg Bavnehøj in Orte
-
-€59,651 · Orte, Aarup · 165 m² · 5 bedrooms · RealHunt score 90 · added 2026-12-06
-
-A house of 165 m² in the quiet village of Orte on Funen, close to Frøbjerg Bavnehøj with its woods, paths and viewpoints, and near Tommerup Stationsby. It sits on a 950 m² plot. Photos show a thatched house with a red-painted wing, views over rolling fields and a white kitchen. Asking DKK 445,000 (about €59,651), about €362/m².
-
-https://realhunt.co/deal/dk-orte-house-60k-3913
 
 ### Former village school turned 192 m² house on 5,843 m² near Thorum
 
@@ -2338,14 +2163,6 @@ A charming, well-kept 101 m² house in Brenderup on Funen, updated over the year
 
 https://realhunt.co/deal/dk-brenderup-79k-f64a6f
 
-### Villa among rolling hills near the beach at Øster Hurup
-
-€80,300 · Skelund, North Jutland · 136 m² · 4 bedrooms · RealHunt score 90 · added 2026-10-05
-
-A cosy 136 m² villa from 1981 with four bedrooms in Skelund, a short drive from the sandy beach and holiday town of Øster Hurup. Rolling countryside and the Korup stream around it, with a village café and tennis club in town. Listed at DKK 599,000. EU citizens who move to Denmark can buy freely; others need permission from the Ministry of Justice.
-
-https://realhunt.co/deal/dk-skelund-80k-e23be1
-
 ### Well-maintained 4-bedroom house with sunroom and plot in Femø, West and South Zealand
 
 €80,300 · Femø, West and South Zealand · 149 m² · 4 bedrooms · RealHunt score 90 · added 2026-11-30
@@ -2490,14 +2307,6 @@ A large villa of 229 m² from 1979 in the quiet village of Rimsø near Grenaa, m
 
 https://realhunt.co/deal/dk-rimso-house-111k-87f3
 
-### Renovated 3-bedroom house with garden and terrace in Billum, South Jutland
-
-€113,600 · Billum, South Jutland · 145 m² · 3 bedrooms · RealHunt score 90 · added 2026-11-30
-
-This 145 m2 villa from 1932 has been renovated and is presented in neat, move-in ready condition. The ground floor has an open kitchen and living area connected to the lounge and dining room, plus one room and a bathroom. Two more rooms on the first floor can be used as bedrooms, children's rooms or a home office. The home has an air-to-water heat pump, the main roof has been painted and the felt on the flat roof has been replaced. The 1186 m2 plot has room for a garden, terrace, play area, kitchen garden or lawn, and Billum offers daily shopping, a free school and is a short distance from Varde and the Vesterhavet coast. Asking DKK 848,000 (about €113,600), about €783/m².
-
-https://realhunt.co/deal/dk-billum-renovated-house-garden-114k
-
 ### Well-maintained 7-bedroom house with commercial space and carport in Rødding, West Jutland
 
 €113,900 · Rødding, West Jutland · 267 m² · 7 bedrooms · RealHunt score 90 · added 2026-11-30
@@ -2513,14 +2322,6 @@ https://realhunt.co/deal/dk-rodding-modernised-house-carport-114k
 Built in 1901 and move-in ready, the house combines original charm with a modernized, functional kitchen connected to a practical utility room. The home spreads over three levels: 132 m2 on the ground floor, 90 m2 on the first floor and a 50 m2 basement with its own entrance, which can be set up for a business. A ground-floor office, a large bright living room and a separate dining room give plenty of space for family life and working from home, and the property also includes a hobby or business room. The plot measures 756 m2 with a large, enclosed, grassy garden, two paved terraces, several outbuildings and a double garage. Aarhus is a short distance away, with public transport to Aarhus, Randers and Grenaa, and Midtdjurs Friskole (grades 0 to 9), a kindergarten and a nursery are in the town. Djurs Sommerland, Lübker Golf Resort and nature areas are nearby. Asking DKK 998,000 (about €133,700), about €602/m².
 
 https://realhunt.co/deal/dk-nimtofte-modernized-house-garden-134k
-
-### 1939 yellow-brick house with a wood stove and two balconies in Nakskov
-
-€43,551 · Nakskov, Lolland · 144 m² · 4 bedrooms · RealHunt score 89 · added 2026-12-14
-
-A yellow-brick house from 1939 of 144 m² on several floors on a 500 m² plot in Nakskov, Lolland. The ground floor has a living room with a wood stove and a balcony, a kitchen over the garden and a bedroom; upstairs there are three rooms, one with a balcony, and a small toilet; the cellar has three more rooms, a utility room and a toilet. Asking 325,000 kr (about €43,551), about €302/m².
-
-https://realhunt.co/deal/dk-nakskov-house-44k-0497
 
 ### 1912 house with a big garden 200 m from the shop in Gedsted
 
@@ -2666,14 +2467,6 @@ The villa was built in 1924 and has been totally modernised and continuously mai
 
 https://realhunt.co/deal/dk-halvrimmen-modernised-house-garage-106k
 
-### Well-maintained 3-bedroom house with garden and garage in Farsø, North Jutland
-
-€106,500 · Farsø, North Jutland · 130 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-30
-
-This well-maintained villa was built in 1978 and has an energy label C. It offers 130 m² of living space with a central open area where the kitchen and dining section connect, plus a large living room with big windows and direct access to the terrace and garden. The home includes a large bedroom, a spacious office that can be turned into an extra room with few changes, a large bathroom and a utility room with its own entrance. The plot measures 874 m² and includes a garage with room for a car, workshop and storage. The house sits in a quiet area of villas that is well suited to families, with paths leading to schools, daycare, leisure activities and shops, and the centre of Farsø is a short distance away. Asking DKK 795,000 (about €106,500), about €819/m².
-
-https://realhunt.co/deal/dk-farso-family-house-garage-106k
-
 ### Well-maintained 3-bedroom house with garage and outbuildings in Kærby, East Jutland
 
 €106,500 · Kærby, East Jutland · 142 m² · 3 bedrooms · RealHunt score 89 · added 2026-11-30
@@ -2713,22 +2506,6 @@ https://realhunt.co/deal/dk-koldby-renovated-house-garage-113k
 Built in 1976 and later extended, this well-kept villa offers 149 m² of living space. The layout is well used and includes a bedroom and two further rooms alongside a large open living room. Glass panels facing the garden bring in plenty of light and open up the room. The loft in the extension reaches up to the ridge, giving an airy feel and plenty of space for a family. A covered terrace and a carport complete the property, which sits on an 805 m² plot in Ræhr. Asking DKK 845,000 (about €113,200), about €760/m².
 
 https://realhunt.co/deal/dk-raehr-extended-villa-terrace-113k
-
-### Well-maintained 5-bedroom house with land in Serritslev, North Jutland
-
-€113,900 · Serritslev, North Jutland · 201 m² · 5 bedrooms · RealHunt score 89 · added 2026-11-30
-
-This family house was built in 1969 and is kept in well-maintained condition. It is made of yellow brick, most windows were replaced in 2016, and the kitchen is of more recent date. The home has 5 bedrooms and 201 m2 of floor space, and the plot measures 700 m2. It stands on a quiet villa road with a short distance to the town school and sports hall. The energy label is D. Asking DKK 850,000 (about €113,900), about €567/m².
-
-https://realhunt.co/deal/dk-serritslev-well-maintained-family-house-114k
-
-### Well-maintained 4-bedroom house with garage and views in Overlade, North Jutland
-
-€117,200 · Overlade, North Jutland · 200 m² · 4 bedrooms · RealHunt score 89 · added 2026-11-30
-
-This well-maintained family villa was built in 1964 and has an energy label of C. It offers 200 square metres of living space, suited to a large family or to extra rooms for a hobby, a home office or guests. The living room and dining area have large windows that bring in plenty of light and views over open fields. The plot measures 981 square metres and includes a garden and a large garage. The home is located in Overlade in North Jutland, Denmark. Asking DKK 875,000 (about €117,200), about €586/m².
-
-https://realhunt.co/deal/dk-overlade-family-villa-garage-garden-117k
 
 ### Renovated 5-bedroom house with terrace and garden in Hvidbjerg, West Jutland
 
@@ -2833,14 +2610,6 @@ https://realhunt.co/deal/dk-klovborg-house-50k-4b38
 The former post office in Sejerslev on Mors, set on a rise in the centre of the village with a good view, within walking distance of a grocer with fresh bread, a free school, a sports hall and a café. It has 165 m² with several bedrooms and good living rooms on a 1,490 m² plot, and can be used as a family home or a holiday house. Photos show a yellow-brick house, a curved staircase and a black and white kitchen. Asking DKK 395,000 (about €52,949), about €321/m².
 
 https://realhunt.co/deal/dk-sejerslev-house-53k-d5eb
-
-### 154 m² family house with a sunroom and two bathrooms in Hvornum
-
-€52,949 · Hvornum, Hobro · 154 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-14
-
-A family villa of 154 m² on Gadegårdsvej in Hvornum near Hobro, with four bedrooms, two bathrooms, a kitchen open to a large family room and living room, and an 18 m² sunroom facing the garden, on a 763 m² plot. Photos show a single-storey house among green fields, a wooden kitchen and a long bright living space. Asking DKK 395,000 (about €52,949), about €344/m².
-
-https://realhunt.co/deal/dk-hvornum-house-53k-5e54
 
 ### 1905 house of 150 m² with two living rooms in Hyllested near Ebeltoft
 
@@ -3034,6 +2803,14 @@ The house is move-in ready and has been continuously modernised since it was bui
 
 https://realhunt.co/deal/dk-lomborg-renovated-house-garden-86k
 
+### Fjord views and a sheltered garden villa in Brovst
+
+€86,964 · Brovst, North Jutland, Denmark · 133 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-27
+
+This 133 m² home, built in 1907 and modernised over time, has two bedrooms, one bathroom and exposed beams. Its 654 m² plot includes a sheltered garden, several terraces and an outbuilding of 35 m². The Limfjord is within walking distance, and Aalborg is about a 30-minute drive away. Asking DKK 650,000, about €86,964 (about €654/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-brovst-villa-87k-952
+
 ### Renovated 3-bedroom house with garden and garage in Nakskov, West and South Zealand
 
 €93,100 · Nakskov, West and South Zealand · 111 m² · 3 bedrooms · RealHunt score 88 · added 2026-11-30
@@ -3226,6 +3003,14 @@ A single-storey house of about 150 m² plus a 20 m² sunroom on Baunevej in Sand
 
 https://realhunt.co/deal/dk-sandager-house-60k-360a
 
+### Large garden and covered terrace in a Turup villa
+
+€72,916 · Turup, Funen, Denmark · 126 m² · 2 bedrooms · RealHunt score 87 · added 2026-12-27
+
+This 126 m² villa has a kitchen and dining area, living room, utility room, bathroom and two upstairs bedrooms. The 1,385 m² plot includes a large garden, a covered terrace, a workshop, a shed and a carport. District heating has recently been installed. Turup is 6 km from Assens, and Aborg Strand is 6.5 km away. Asking DKK 545,000, about €72,916 (about €579/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-turup-villa-73k-957
+
 ### 158 m² house with a big garage and basement in Ølby near Struer
 
 €73,056 · Ølby, Struer · 158 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-14
@@ -3282,14 +3067,6 @@ A 200 m² house in the village of Kværs, 10 minutes from Gråsten and 15 from t
 
 https://realhunt.co/deal/dk-kvaers-house-80k-0508
 
-### 1775 thatched farmhouse of 202 m² on 5.7 hectares near Holm on Als
-
-€79,759 · Holm, Nordborg · 202 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-14
-
-A classic farm from 1775 at Holm near Nordborg on Als, surrounded by open fields, with 202 m² over two floors and two bathrooms on 56,884 m² of land, with room for animals or hobbies. Nordborg's shops, school and childcare are a short drive away. Photos show a long white thatched farmhouse, a large wood-ceilinged living room and a long dining room. Asking DKK 595,000 (about €79,759), about €395/m².
-
-https://realhunt.co/deal/dk-holm-farmhouse-80k-8bfd
-
 ### Former dairy manager's house of 166 m² in central Barde
 
 €79,759 · Barde, Videbæk · 166 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-14
@@ -3322,14 +3099,6 @@ A well-kept, move-in ready villa from 1970 in Rakkeby, on the island of Mors, wi
 
 https://realhunt.co/deal/dk-rakkeby-villa-80k-ra6170
 
-### Well-kept villa with energy label C and an updated kitchen
-
-€87,000 · Ruds Vedby, West Zealand · 88 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-11
-
-A well-maintained villa 4 minutes from Ruds Vedby, on an 847 m² plot sheltered by tall trees. Inside: an updated kitchen, nice living rooms and three bedrooms over two floors; energy label C. School, nursery, shops and the train station are close. 649,000 kr. is about 89% of its public valuation. Copenhagen is about 1 h 19 by car.
-
-https://realhunt.co/deal/dk-ruds-vedby-87k-30051e
-
 ### 171 m² country house with field and meadow views near Tistrup
 
 €90,483 · Tistrup · 171 m² · 5 bedrooms · RealHunt score 87 · added 2026-12-14
@@ -3337,14 +3106,6 @@ https://realhunt.co/deal/dk-ruds-vedby-87k-30051e
 A solid villa on Tistrup Kirkevej, surrounded by fields and meadow with a big sky, but only a short way from shops and school in Tistrup. It has 171 m² on a 1,345 m² plot with a glazed terrace and a greenhouse. Photos show a red-brick house, a sunny garden and a wooden kitchen with field views. Asking DKK 675,000 (about €90,483), about €529/m².
 
 https://realhunt.co/deal/dk-tistrup-house-90k-bccc
-
-### Energy-label A townhouse with solar panels and a battery
-
-€93,200 · Stenum, North Jutland · 120 m² · 2 bedrooms · RealHunt score 87 · added 2026-10-05
-
-A modernised 1½-storey house of 120 m² in Stenum, near Brønderslev, rated A2010 for energy. Heat pump, solar panels with a battery pack and new windows from 2018, so running costs are very low. Small easy garden, ready to move in. Listed at DKK 695,000. EU citizens who move to Denmark can buy freely; others need permission from the Ministry of Justice.
-
-https://realhunt.co/deal/dk-stenum-93k-79ad4a
 
 ### Townhouse with garden 15 minutes from Aalborg
 
@@ -3354,17 +3115,209 @@ A well-planned 88 m² terraced house with carport in the village of Vaarst, clos
 
 https://realhunt.co/deal/dk-vaarst-93k-925500
 
-### Move-in-ready villa with views of fields and Lyderslev Church
+### Well-Maintained 5-bedroom house with land in Vejrum, West Jutland
 
-€93,200 · Lyderslev, Stevns · 87 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-11
+€99,800 · Vejrum, West Jutland · 117 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-30
 
-A move-in-ready villa in Lyderslev on Stevns with three bedrooms, a living room and kitchen together as the heart of the house, and open views over the fields to Lyderslev Church. Quiet village setting, 87 m² on a 279 m² plot that is easy to look after. 695,000 kr., about a third below the price per m² of the Store Heddinge area. Copenhagen is about 1 h 13 by car.
+This well-maintained, move-in ready house was built in 1932 and keeps its classic architectural style, combined with modern improvements. The 117 square metres are spread over two floors, and the ground floor includes a bright kitchen. The property has an energy label C and sits on a plot of 918 square metres. It is located in the local community of Vejrumstad. Asking DKK 745,000 (about €99,800), about €853/m².
 
-https://realhunt.co/deal/dk-lyderslev-93k-15b047
+https://realhunt.co/deal/dk-vejrum-well-maintained-house-100k
 
-### Solid red-brick villa with wide field views, 78 min from Copenhagen
+### Big Brick Family House with a Fenced Garden in Breum
 
-€93,200 · Klarskov, near Vordingborg · 98 m² · 4 bedrooms · RealHunt score 87 · added 2026-10-11
+€99,866 · Breum, Central Jutland · 242 m² · 6 bedrooms · RealHunt score 87 · added 2026-12-22
+
+A 242 m² red-brick house from 1938 in the village of Breum, on a 797 m² plot. Bright living and dining room with wooden floors, a modern wood-tone kitchen, six bedrooms, a shower room upstairs and a guest toilet. The large fenced back garden has a terrace, barbecue area and pavilion. School, shops and the sports hall are within walking distance. Asking 745,000 DKK, about €99,866 (about €413/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-breum-villa-100k-sy8242
+
+### Renovated 3-bedroom house with garden and garage in Tårs, North Jutland
+
+€100,500 · Tårs, North Jutland · 113 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This town house was built in 1928 and has been renovated throughout in keeping with its original style. Quality materials were used across the renovation. The roof is a black glazed tile roof from 2008, and the windows are mahogany with glazing bars. New plumbing and electrical installations have been fitted, a separate sewer connection has been made, and the facade has been renovated. The home offers 113 m2 of living space and 3 bedrooms on a 395 m2 plot with a closed garden and a garage. Asking DKK 750,000 (about €100,500), about €889/m².
+
+https://realhunt.co/deal/dk-taars-renovated-town-house-garden-100k
+
+### Renovated 5-bedroom house with garden and carport in Fåborg, South Jutland
+
+€102,500 · Fåborg, South Jutland · 147 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This renovated house of 147 m² was built in 1934 and is move-in ready, with an energy label C. The open kitchen and living room form the main family space, with room for cooking, homework and evenings together. The ground floor has a bedroom, an entrance hall, a laundry room and a spacious bathroom. The first floor has a room used as a lounge and three further bedrooms. The 696 m² plot includes a closed garden set back from the road, and there is also a carport. Shops and good bus connections are in Fåborg, and Varde, Esbjerg and Grindsted are a short distance away. Asking DKK 765,000 (about €102,500), about €697/m².
+
+https://realhunt.co/deal/dk-faaborg-renovated-house-garden-102k
+
+### Well-maintained 4-bedroom house with terrace and views in Klinkby, West Jutland
+
+€102,500 · Klinkby, West Jutland · 147 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This single-storey house was built in 1979 and has 147 m² of living space on one level. It has been renovated over time, with a roof from 2013, windows from 1999, maintenance-free eaves, and a replaced kitchen with good storage and work surface. The house has four rooms that can serve as children's bedrooms, an office or a hobby room, plus two bathrooms, one of which has been renovated. The bright living room has room for both a sofa area and a dining table and opens onto the terrace, and the layout connects the shared rooms well with the private ones. The 848 m² corner plot has a manageable garden, good terrace areas, a carport and a small outbuilding, with views over open fields. Lemvig, with shopping, culture and leisure options, is a short distance away, and Alt-I-Et Friskolen is in the village. Asking DKK 765,000 (about €102,500), about €697/m².
+
+https://realhunt.co/deal/dk-klinkby-renovated-house-corner-plot-102k
+
+### Renovated 4-bedroom house with cellar and land in Bækmarksbro, West Jutland
+
+€106,500 · Bækmarksbro, West Jutland · 124 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This two-storey villa was built in 1947 and has an energy label C. The house has been renovated and modernised over time and is move-in ready, with windows and doors replaced in 2022 on the ground floor and in the basement. The 124 square metre home has a usable cellar that is dry and suitable for storage, a hobby room, a workshop or a home gym. The property sits on a plot of 591 square metres. The advert describes the location as child-friendly. Asking DKK 795,000 (about €106,500), about €859/m².
+
+https://realhunt.co/deal/dk-baekmarksbro-renovated-villa-cellar-106k
+
+### Well-maintained 4-bedroom house with views and garage in Tapsøre, South Jutland
+
+€106,500 · Tapsøre, South Jutland · 123 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This well-maintained villa was built in 1923 and offers 123 m² of living space. The property has a large plot of 929 m² and views over open fields. Solar panels and a large garage are included. The home is in a peaceful location in Tapsøre, and the energy label is C. The advert notes that the property has been kept up on an ongoing basis, with some recent updates. Asking DKK 795,000 (about €106,500), about €866/m².
+
+https://realhunt.co/deal/dk-tapsore-villa-views-solar-garage-106k
+
+### Bright 3-bedroom house with land and outbuildings in Nørreballe, West and South Zealand
+
+€106,500 · Nørreballe, West and South Zealand · 139 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This well-laid-out villa from 1936 has 139 m² of living space over two floors and a plot of 876 m². The home is described as bright and well maintained, with a functional layout. The ground floor has a spacious living room with large windows that let in plenty of light, plus room for both a sofa area and a dining area. The kitchen has wooden fittings and good cupboard space. The property includes a carport and an outbuilding, and it has an energy label of C. Asking DKK 795,000 (about €106,500), about €766/m².
+
+https://realhunt.co/deal/dk-norreballe-bright-villa-carport-106k
+
+### Renovated 4-bedroom house with underfloor heating and multi-purpose room in Ramme, West Jutland
+
+€106,500 · Ramme, West Jutland · 132 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This single-storey villa was totally renovated indoors in 2012 and offers 132 m2 of living space. Underfloor heating runs throughout the home, and a heat recovery ventilation system is installed. A large utility room has space for a washing machine and tumble dryer, and there is a large multi-purpose room. The plot measures 802 m2, and the house was built in 1961 with energy label C. It sits centrally in town, with the grocery shop close by and the school within a short walk. Asking DKK 795,000 (about €106,500), about €807/m².
+
+https://realhunt.co/deal/dk-ramme-renovated-villa-underfloor-heating-106k
+
+### Well-maintained 4-bedroom house with garage and garden in Jerup, North Jutland
+
+€106,500 · Jerup, North Jutland · 125 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This well-maintained villa was built in 1940 and renovated in 2008, combining modern comfort with classic charm. The home offers 125 square metres of living space across four spacious rooms that allow flexible layouts. It sits on a plot of 757 square metres with a large garage and a lovely garden. The energy label is C. The property is located in Jerup in the North Jutland region of Denmark. Asking DKK 795,000 (about €106,500), about €852/m².
+
+https://realhunt.co/deal/dk-jerup-renovated-villa-garden-106k
+
+### Well-kept 5-bedroom house with garden and views in Hørdum, North Jutland
+
+€106,500 · Hørdum, North Jutland · 160 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-30
+
+Built in 1964 and well maintained, with plastic windows and a roof replaced in 2014. Solar panels help reduce energy use, and the energy label is C. The house has a large bright living room with partial underfloor heating, a kitchen with light cabinets, and two bathrooms. There is a large bedroom with built-in wardrobes and three good children's rooms. The 1173 m2 plot has a pleasant garden with views over the surrounding open fields. The house is in Hørdum, a station town with a school, daycare, sports facilities and active clubs, and Koldby and Thisted are a short drive away. Asking DKK 795,000 (about €106,500), about €666/m².
+
+https://realhunt.co/deal/dk-hordum-well-kept-family-house-views-106k
+
+### Well-kept 6-bedroom house with garden in Balle, East Jutland
+
+€106,900 · Balle, East Jutland · 163 m² · 6 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This well-kept family villa was built in 1974 and has an energy label C. The roof has just been repainted. The layout is good and there is plenty of room for family life. A large, enclosed garden sits on a plot of 1004 m2 in a quiet residential area near Åvangen in Balle. The closed residential area has turning circles where children can cycle and play. Asking DKK 798,000 (about €106,900), about €656/m².
+
+https://realhunt.co/deal/dk-balle-family-villa-garden-107k
+
+### Renovated 5-bedroom house with garden in Skelund, North Jutland
+
+€113,200 · Skelund, North Jutland · 182 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This charming townhouse from 1914 combines classic character with a pleasant closed garden. It was fully renovated in 2003 with respect for the original style, and its fine details still shape the atmosphere of the home. Inside, bright and inviting living rooms receive plenty of daylight. The main living area has room for both a dining space and cosy sitting areas. The home offers 5 bedrooms and 182 square metres of living space on a 632 square metre plot. It has an energy label B. Asking DKK 845,000 (about €113,200), about €622/m².
+
+https://realhunt.co/deal/dk-skelund-renovated-townhouse-garden-113k
+
+### Renovated 4-bedroom house with terrace and garage in Broballe, South Jutland
+
+€113,900 · Broballe, South Jutland · 120 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+Built in 1962, this home has been renovated over time and is move-in ready. A kitchen with good cupboard space was installed in 2024, along with an efficient air-to-water heat pump and upgraded electrical installations, giving an energy label of C. The roof was replaced about 15 years ago and remains in good condition. The house offers 120 m2 of living area, an 80 m2 cellar and 4 bedrooms on an 800 m2 plot. Outside, a large, newer timber terrace, a garage with an electric door and a workshop add to the property. The home lies between Mjels Sø and Bundsø, surrounded by open fields, and is within reach of Nordborg. Asking DKK 850,000 (about €113,900), about €949/m².
+
+https://realhunt.co/deal/dk-broballe-renovated-house-terrace-114k
+
+### Renovated 3-bedroom house with land in Tim, West Jutland
+
+€117,200 · Tim, West Jutland · 152 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+The villa was built in 1907 and combines classic villa character with modern comfort. The kitchen and bathroom have been recently renovated, and the home has further modern updates. The 152 square metre home has three bedrooms and bright living rooms with good daylight. The plot measures 2,123 square metres and includes outdoor areas. The energy label is C. The home is located in Tim, West Jutland, Denmark. Asking DKK 875,000 (about €117,200), about €771/m².
+
+https://realhunt.co/deal/dk-tim-renovated-villa-plot-117k
+
+### Well-kept 4-bedroom house with garden and fireplace in Breum, West Jutland
+
+€117,200 · Breum, West Jutland · 176 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This single-storey house from 1973 has an energy label C and 176 m2 of living space across 4 rooms, with a bright kitchen and small dining area, a utility room and an entrance hall. The large corner living room has a fireplace with an insert, and the house has a guest toilet and a bathroom. The well-kept garden has a terrace with an outdoor fireplace, shrubs, perennials and raised beds on a plot of 723 m2. The house sits on a dead-end street with no through traffic, and the monastery church is within walking distance. The school with upper grades and a sports hall is close by, and Breum has a grocery store, a flower shop and an active club life. Asking DKK 875,000 (about €117,200), about €666/m².
+
+https://realhunt.co/deal/dk-breum-single-storey-house-garden-117k
+
+### Move-in ready 3-bedroom house with garden and garage in Als, North Jutland
+
+€117,900 · Als, North Jutland · 132 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This single storey villa of 132 m2 was built in 1971 and is well maintained and move-in ready. It has an energy label C and sits on an 800 m2 plot. The garden offers several terrace areas, and there is a garage. The home opens from an entrance hall with space for outerwear into a corner living room that receives light from several sides. It is located centrally in Als, close to everyday amenities. Asking DKK 880,000 (about €117,900), about €893/m².
+
+https://realhunt.co/deal/dk-als-single-storey-villa-garden-118k
+
+### Well-maintained 2-bedroom house with period charm in Bur, West Jutland
+
+€119,900 · Bur, West Jutland · 152 m² · 2 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This red brick villa was built in 1930 and is well maintained. It was once the station master's villa in Bur, giving it a distinctive history. The house has been continuously modernised over time. The entrance has been renovated with plaster ceilings and built-in spotlights. The home offers 152 m2 of living space on a plot of 1125 m2, with an energy label of C. Asking DKK 895,000 (about €119,900), about €789/m².
+
+https://realhunt.co/deal/dk-bur-historic-brick-villa-120k
+
+### Well-maintained 3-bedroom house with garden and terrace in Skive, West Jutland
+
+€119,900 · Skive, West Jutland · 114 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+Built in 1937 as a master builder's villa, the house looks well kept and keeps original details, and the concrete roof was added in 2007. The 114 m² of living space spans two floors, with a kitchen open to a spacious living area with large windows, two cozy living rooms, and a terrace. Upstairs there is a large bright room with a view over the area, one further room and a bathroom, and the basement adds 70 m² with a laundry room, a workshop, a bathroom and a guest room. The 695 m² plot has a south-facing private garden with fruit trees and berry bushes, a sheltered terrace, and a carport beside the house. The home is a short distance from everyday services in Skive. Asking DKK 895,000 (about €119,900), about €1,052/m².
+
+https://realhunt.co/deal/dk-skive-classic-villa-garden-120k
+
+### Well-kept 3-bedroom house with terrace and garage in Glyngøre, West Jutland
+
+€119,900 · Glyngøre, West Jutland · 138 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This well-kept house was built in 1952 and is move-in ready, with an energy label of C. The open kitchen and living area has direct access to the terraces, which get sun from morning to evening, and the split-level living room adds character. Large windows bring plenty of daylight and connect the interior with the green surroundings. The home has three bedrooms, one bathroom, a laundry room and a cellar with usable rooms for hobbies, storage or a home office. The 1348 m2 plot is planted with greenery and has a lawn and a large terrace, and a garage is included. Asking DKK 895,000 (about €119,900), about €869/m².
+
+https://realhunt.co/deal/dk-glyngore-well-kept-villa-terrace-120k
+
+### Well maintained 3-bedroom house with garden and land in Hanstholm, North Jutland
+
+€119,900 · Hanstholm, North Jutland · 156 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This well maintained house was built in 1966 and extended in 1987. It offers 156 m2 of living area on a plot of 806 m2 and carries energy label C. The layout includes a kitchen with dining space alongside the bedrooms. The garden faces south-west directly onto the path system and a green area. The property sits at the end of the road in a very private position at the lower end of Floravænget. A path network links the town with the school, the sports facilities at Hanstholm Hallerne, the shops and the shopping centre. Asking DKK 895,000 (about €119,900), about €769/m².
+
+https://realhunt.co/deal/dk-hanstholm-well-maintained-house-garden-120k
+
+### Renovated 4-bedroom house with harbour proximity in Nykøbing M, North Jutland
+
+€119,900 · Nykøbing M, North Jutland · 140 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This renovated town house from 1840 sits in the older part of Nykøbing, close to the centre and the harbour. It was recently refreshed and thoroughly renovated on both floors, so everything is untouched and you would be the first to use it. The home offers 140 m2 of living space, 4 bedrooms and 1 bathroom on a plot of 567 m2. Within a few hundred metres you will find the Fiskerbyen area, green spaces, the harbour and the pedestrian street. A walk along the fjord leads towards Østre strand. The energy label is C. Asking DKK 895,000 (about €119,900), about €856/m².
+
+https://realhunt.co/deal/dk-nykobing-m-renovated-town-house-harbour-120k
+
+### Modernised 5-bedroom house with covered terrace in Grenaa, East Jutland
+
+€119,900 · Grenaa, East Jutland · 189 m² · 5 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This modernised townhouse is ready to move into and was built in 1845 with an energy label C. It has 5 bedrooms and 189 m2 of living space on a plot of 151 m2. A covered terrace gives an outdoor place to sit all year. The home sits centrally in Grenaa, a popular area in the heart of town. Shops, specialty stores, cafés and other town centre services are within walking distance or a short bike ride away. Asking DKK 895,000 (about €119,900), about €634/m².
+
+https://realhunt.co/deal/dk-grenaa-modernised-townhouse-covered-terrace-120k
+
+### Renovated 4-bedroom house with terrace and garden in Ørsted, East Jutland
+
+€126,600 · Ørsted, East Jutland · 135 m² · 4 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This light single-storey villa from 1961 was renovated and modernised, with new windows, doors and roof fitted in 2011, and it holds energy label C. The 135 m2 home has four bedrooms, including a large one of about 15 m2, plus a bathroom with a shower niche. An open kitchen-dining area connects to the living room, which is separated only by a wall with an arched opening. The living room opens onto a terrace enclosed by a sheltering wall, creating a sunny courtyard. The 810 m2 plot in the south of town has stone-built flower beds, a paved area leading to a 19 m2 outbuilding or workshop, and a brick carport of about 20 m2. Asking DKK 945,000 (about €126,600), about €938/m².
+
+https://realhunt.co/deal/dk-orsted-renovated-villa-courtyard-127k
+
+### Move-in ready modernized 6-bedroom house with garden in Lem, West Jutland
+
+€128,600 · Lem, West Jutland · 158 m² · 6 bedrooms · RealHunt score 87 · added 2026-11-30
+
+This modernized house was built in 1909 and is ready to move into. The layout is well planned, with bright and functional rooms that suit couples and families. The home offers 158 m2 of living space, 6 bedrooms and a plot of 807 m2 with a garden. The ground floor has an entrance, a bathroom and a practical utility room with its own entrance. It is located centrally in Lem, close to everyday amenities. The energy label is C. Asking DKK 960,000 (about €128,600), about €814/m².
+
+https://realhunt.co/deal/dk-lem-modernized-villa-garden-129k
+
+### Well-maintained 3-bedroom house with east-facing balcony in Fjellerup, Funen
+
+€133,300 · Fjellerup, Funen · 174 m² · 3 bedrooms · RealHunt score 87 · added 2026-11-30
 
 
 (cut here: the full list is in the data file above)

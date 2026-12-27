@@ -1,6 +1,6 @@
 # Cheap homes in Latvia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 9 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 9 homes is €80,000 (€301 per m², from the 9 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 9 homes this is a small sample, so the median for Latvia is a rough guide.
+On 27 December 2026, RealHunt lists 8 homes for sale in Latvia, each one checked by a person. In Latvia, the median asking price of those 8 homes is €120,000 (€301 per m², from the 8 homes with a known size); the cheapest costs €30,000 and the most expensive €225,000. With 8 homes this is a small sample, so the median for Latvia is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/latvia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://realhunt.co/data/countries/latvia.pdf
@@ -9,15 +9,15 @@ Also as JSON: https://realhunt.co/data/countries/latvia.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 9 (small sample) |
-| Median asking price | €80,000 |
-| Median price per m² | €301 (9 homes with a known size) |
-| Median size | 239 m² |
+| Homes on RealHunt | 8 (small sample) |
+| Median asking price | €120,000 |
+| Median price per m² | €301 (8 homes with a known size) |
+| Median size | 246 m² |
 | Cheapest and most expensive | €30,000 · €225,000 |
 | Median RealHunt score (70 to 98) | 87 |
 | Date of these figures | 27 December 2026 |
 
-## The 9 homes, best score first
+## The 8 homes, best score first
 
 ### 10-room brick house with 6,400 m² of land by the forest in Staicele
 
@@ -34,14 +34,6 @@ https://realhunt.co/deal/lv-staicele-house-49k-idhj
 A historic two-storey masonry house of 162 m² in Jaunsabile, Sabile, laid out as five flats, on 800 m² of land, sold together with a 1,630 m² free building plot that already has foundations for two outbuildings. The Abava river bathing spot is about 400 m away. Photos show a bright garden and simple, clean rooms. Asking €30,000, about €185/m².
 
 https://realhunt.co/deal/lv-jaunsabile-house-30k-62vj
-
-### House with sauna and garage near the Gauja river and the sea, with trains to Riga
-
-€80,000 · Gauja, Carnikava, near Riga · 151 m² · RealHunt score 90 · added 2026-12-03
-
-A 151 m² house in Gauja village near Carnikava: a 1990 house with a new part added in 2007, a garage and a sauna. The Gauja river and the sea are close, and the railway station gives easy access to Riga. A quiet place in nature. Asking €80,000, about €530/m².
-
-https://realhunt.co/deal/lv-gauja-house-80k-35jh
 
 ### Brick holiday lodge with a sauna and its own beach on the Daugava
 

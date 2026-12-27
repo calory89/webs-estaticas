@@ -1,6 +1,6 @@
 # Casas baratas en Alemania: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 21 casas en venta en Alemania, revisadas una a una por una persona. En Alemania, el precio de salida mediano de esas 21 casas es de 55.000 € (976 € por m², calculado con las 21 casas de superficie conocida); la más barata cuesta 40.000 € y la más cara, 219.000 €. Los impuestos y gastos de compra suman alrededor del 5–8,5% del precio de una casa en Alemania (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 19 casas en venta en Alemania, revisadas una a una por una persona. En Alemania, el precio de salida mediano de esas 19 casas es de 55.000 € (1.053 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 40.000 € y la más cara, 219.000 €. Los impuestos y gastos de compra suman alrededor del 5–8,5% del precio de una casa en Alemania (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/germany · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/germany.json · PDF: https://realhunt.co/data/countries/germany.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/germany.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 21 |
+| Casas en RealHunt | 19 |
 | Precio de salida mediano | 55.000 € |
-| Precio mediano por m² | 976 € (21 casas de superficie conocida) |
+| Precio mediano por m² | 1.053 € (19 casas de superficie conocida) |
 | Superficie mediana | 56 m² |
 | La más barata y la más cara | 40.000 € · 219.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 80 |
@@ -47,15 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/germany
 
-## Las 21 casas, de mejor a peor nota
-
-### Ático soleado con balcón por 40.000 € en Chemnitz
-
-40.000 € · Ebersdorf, Chemnitz · 54 m² · 1 dormitorios · nota RealHunt 87 · añadida el 2026-10-13
-
-54 m² bajo cubierta en un edificio de los años 30 bien cuidado, a 4,4 km del centro: recibidor, salón, dormitorio, baño con luz natural y bañera, y cocina con salida a un balcón sobre un patio tranquilo. Tarima y azulejo; la comunidad tiene que renovar el suelo del balcón. Precio 40.000 €. unos 742 €/m².
-
-https://realhunt.co/es/deal/de-chemnitz-40k-931045
+## Las 19 casas, de mejor a peor nota
 
 ### Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-Gablenz
 
@@ -136,14 +128,6 @@ https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k
 40,8 m² en la 2ª planta de un edificio de 1998 en Sonnenberg, de particular y sin comisión: estancia luminosa con tres ventanas en distintas orientaciones, cocina, baño alicatado, tarima y calefacción central de gas. Tiendas y colegios al lado. Precio 40.000 €. unos 980 €/m².
 
 https://realhunt.co/es/deal/de-chemnitz-40k-587336
-
-### Casa de entramado de madera de 1880 con 190 m² en la Rhön
-
-87.000 € · Mehmels, Rhön · 190 m² · nota RealHunt 80 · añadida el 2026-12-14
-
-Una casa de entramado de madera en pie desde 1880 en Mehmels, en la Vorderrhön, con aproximadamente 190 m² de espacio habitable en dos plantas, seis habitaciones y una parcela de 605 m². Necesita renovación, con calefacción de fuel en funcionamiento. Las fotos muestran un pueblo bonito y campos abiertos. Se pide €87.000, aproximadamente €458/m².
-
-https://realhunt.co/es/deal/de-mehmels-house-87k-q0si
 
 ### Estudio reformado con balcón grande y ascensor en Krefeld
 

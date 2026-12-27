@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 75 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 75 homes is €71,971 (€776 per m², from the 75 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 27 December 2026, RealHunt lists 64 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 64 homes is €71,971 (€684 per m², from the 64 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 75 |
+| Homes on RealHunt | 64 |
 | Median asking price | €71,971 |
-| Median price per m² | €776 (75 homes with a known size) |
-| Median size | 110 m² |
+| Median price per m² | €684 (64 homes with a known size) |
+| Median size | 127 m² |
 | Cheapest and most expensive | €26,722 · €226,337 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 75 homes, best score first
+## The 64 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -94,14 +94,6 @@ https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k
 A 65 m² two-level flat that lives like a house: ground floor plus an upper floor under the roof, its own garden, a garage and an outbuilding. New floors, fitted wardrobes and a modern shower room. Asking 235,000 zł (about €53,693). At about €825/m² it is roughly 47% below the median asking price for flats in Jędrzejów (6,805 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-jedrzejow-54k-977114
-
-### Designer attic flat with wooden beams and air conditioning in Bytom
-
-€68,316 · Śródmieście, Bytom · 74 m² · 3 bedrooms · RealHunt score 93 · added 2026-10-13
-
-74 m² under the roof of a townhouse in central Bytom, behind a gated courtyard: an open living room and kitchen, bedrooms, a black-tiled bathroom and original wooden beams. Sold fully furnished with air conditioning; the roof was redone two years ago. Asking 299,000 zł (about €68,316). At about €921/m² it is roughly 16% below the median asking price for flats in Bytom (4,783 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-bytom-68k-687710
 
 ### Brick country house on 1,900 m² by open fields in Masuria
 
@@ -191,14 +183,6 @@ A detached two-storey house built in 1982 from durable materials in Winiary near
 
 https://realhunt.co/deal/pl-winiary-house-59k-30h8
 
-### Restored two-level loft with brick walls and beams in Ostróda
-
-€68,316 · Ostróda, Warmia-Masuria · 60 m² · 3 bedrooms · RealHunt score 90 · added 2026-10-13
-
-88 m² of floor space (60 m² official) on two levels in a restored townhouse with just six flats, in the centre of Ostróda: a navy kitchen, exposed brick, wooden beams, skylights and a 16 m² cellar. Full renovation, sold furnished. Ostróda is a lake town. Asking 299,000 zł (about €68,316). At about €1,139/m² it is roughly 25% below the median asking price for flats in Ostróda (6,606 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-ostroda-68k-805099
-
 ### Spacious 89 m² townhouse flat with wood floors in Wałbrzych
 
 €72,885 · Stary Zdrój, Wałbrzych · 89 m² · 3 bedrooms · RealHunt score 90 · added 2026-10-13
@@ -214,14 +198,6 @@ https://realhunt.co/deal/pl-walbrzych-73k-831228
 The living area is well maintained and ready to move into, and the first floor rooms are presented in good condition. The house has about 240 m² of building area, with four rooms, a kitchen, a bathroom, a hall, and an additional kitchen and bathroom on the ground floor. A large covered terrace adjoins the living area. A separate section with its own entrance has three rooms and a bathroom and can be used as an office, a service outlet or adapted for residential use. There are two garage and workshop rooms, one with an inspection pit, a paved yard with a separate entrance, and a 9 kW photovoltaic system supplying the whole property. The plot is approximately 4,700 m², and about 6.9 hectares of adjacent land can be bought separately. Asking €226,337, about €943/m².
 
 https://realhunt.co/deal/pl-majdan-borowski-home-business-workshop-226k
-
-### Four-room flat with a balcony and cellar in Bielsk Podlaski
-
-€55,978 · Bielsk Podlaski, Podlaskie · 61 m² · 3 bedrooms · RealHunt score 88 · added 2026-10-13
-
-60.6 m² on the 4th floor of an insulated block on Ogrodowa street: a living room with a balcony, three rooms, a separate kitchen, a bathroom with a bath, a separate WC and a 5 m² cellar. Dual-aspect and bright; the finishes are older but in working order. Asking 245,000 zł (about €55,978). At about €924/m² it is roughly 27% below the median asking price for flats in Bielsk Podlaski (5,521 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-bielsk-podlaski-56k-483418
 
 ### Part of a pre-war palace with 2 hectares of land in Bronowo
 
@@ -279,30 +255,6 @@ A detached two-storey house of about 200 m² in the village of Lutynka, between 
 
 https://realhunt.co/deal/pl-lutynka-house-57k-vplf
 
-### Four-room flat with a balcony in an insulated block in Bielsk Podlaski
-
-€67,402 · Bielsk Podlaski, Podlaskie · 62 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-13
-
-62 m² on the 4th floor: a living room with a balcony, three separate rooms, a fully fitted kitchen and a shower room, plus a cellar. Dual-aspect and bright, in a building with new insulation. Service charge about 507 zł a month. Asking 295,000 zł (about €67,402). At about €1,084/m² it is roughly 14% below the median asking price for flats in Bielsk Podlaski (5,521 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-bielsk-podlaski-67k-382768
-
-### Brand-new renovation, four rooms with a view over Brodnica
-
-€67,402 · Brodnica, Kuyavia-Pomerania · 57 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-13
-
-57 m² on the 4th floor, fully renovated this year with all installations replaced, so it is like a new flat: four rooms, a bright kitchen and a new shower room. Views over Brodnica, close to schools and shops; the service charge includes heating and water. Asking 295,000 zł (about €67,402). At about €1,182/m² it is roughly 20% below the median asking price for flats in Brodnica (6,500 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-brodnica-67k-064762
-
-### Four-room flat with a balcony and lift in Gniezno
-
-€75,398 · Winiary, Gniezno · 63 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-13
-
-63 m² on the 4th floor of a building with a lift on Osiedle Piastowskie: four rooms, a separate bright kitchen, bathroom, WC and a balcony. Laminate floors and tiles throughout, ready to live in. Asking 330,000 zł (about €75,398). At about €1,197/m² it is roughly 29% below the median asking price for flats in Gniezno (7,384 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-gniezno-75k-933649
-
 ### Character flat in a 1930s brick townhouse in central Hajnówka
 
 €75,398 · Hajnówka, Podlaskie · 77 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-13
@@ -359,14 +311,6 @@ https://realhunt.co/deal/pl-dobra-house-68k-62rl
 
 https://realhunt.co/deal/pl-radomsko-68k-641050
 
-### 77 m² four-room flat with a modern kitchen in Przasnysz
-
-€72,885 · Przasnysz, Masovia · 77 m² · 3 bedrooms · RealHunt score 86 · added 2026-10-13
-
-77 m² on the 4th floor, with a well-planned layout: a large living room, three more rooms, a modern fitted kitchen and a bathroom. Kept in good condition, close to schools, shops and the town centre. Asking 319,000 zł (about €72,885). About €947/m².
-
-https://realhunt.co/deal/pl-przasnysz-73k-780590
-
 ### Semi-detached 1960s house with a garage and a fenced plot on Traugutta Street in Myszków
 
 €74,098 · Myszków, Silesia · 171 m² · 3 bedrooms · RealHunt score 86 · added 2026-12-20
@@ -374,14 +318,6 @@ https://realhunt.co/deal/pl-przasnysz-73k-780590
 A semi-detached house of 171 m² usable on a fenced 327 m² plot on Traugutta Street, in a quiet part of Myszków (Silesia, Poland) with good transport links. Three levels (basement, raised ground floor and first floor) with five rooms, a separate kitchen, two bathrooms with toilets, an attic and a balcony, plus a detached garage. Built in the 1960s of brick and block; heating is a coal stove, sewage goes to a septic tank and the water, power and gas installations need replacing, with gas already at the house. Some rooms need renovating, others are usable as they are. Asking about €74,098 (Green-Acres conversion from złoty), about €433/m².
 
 https://realhunt.co/deal/pl-myszkow-house-74k-xbcd
-
-### Newly finished 75 m² flat on the main square of Dębica
-
-€79,968 · Dębica, Subcarpathia · 75 m² · 3 bedrooms · RealHunt score 86 · added 2026-10-13
-
-75 m² on the 4th floor of a townhouse on the Główny Rynek: three bedrooms (12, 16 and 9 m²), a 32 m² living room with open kitchen, a walk-in wardrobe and a new marble-look bathroom. There is also an attic that could become extra living space. Asking 350,000 zł (about €79,968). At about €1,066/m² it is roughly 31% below the median asking price for flats in Dębica (6,732 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-debica-80k-628111
 
 ### 5-bedroom house with landscaped garden in Krzywopłoty, Kraków-Częstochowa Upland
 
@@ -430,22 +366,6 @@ https://realhunt.co/deal/pl-warmatowice-house-68k-x1f3
 62 m² on the top (4th) floor: four rooms, a separate kitchen, bathroom and WC, plus a cellar. The agent lists it as ready to move in, and the price is open to negotiation. Asking 319,000 zł (about €72,885). At about €1,168/m² it is roughly 3% below the median asking price for flats in Jarocin (5,270 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-jarocin-73k-877413
-
-### Just-renovated three bedrooms plus living room near Manufaktura in Łódź
-
-€76,084 · Polesie, Łódź · 47 m² · 3 bedrooms · RealHunt score 84 · added 2026-10-13
-
-47 m² on the 3rd floor of a revitalised townhouse near Manufaktura and Plac Hallera: three separate rooms and a living area, a fitted kitchen and a modern shower room. All wiring and plumbing replaced. Asking 333,000 zł (about €76,084). At about €1,619/m² it is roughly 12% below the median asking price for flats in Łódź (8,011 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-lodz-76k-708515
-
-### Fully renovated four rooms with 3.3 m ceilings in central Łódź
-
-€77,455 · Stare Polesie, Łódź · 47 m² · 3 bedrooms · RealHunt score 84 · added 2026-10-13
-
-46.7 m² on the 3rd floor of a well-kept 1910 townhouse in Polesie: three separate rooms, a dining room, a new kitchen and a modern bathroom with a walk-in shower. Full renovation, high ceilings, 8 km from Łódź airport. Some photos are virtual staging. Asking 339,000 zł (about €77,455). At about €1,657/m² it is roughly 9% below the median asking price for flats in Łódź (8,011 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-lodz-77k-629717
 
 ### Ready-to-live 72 m² family flat with a balcony in Olecko
 
@@ -550,14 +470,6 @@ https://realhunt.co/deal/pl-ostrowiec-swietokrzyski-77k-057950
 A detached single-storey house of about 100 m² in a quiet street of detached houses in Poręba near Zawiercie (Silesia, Poland). Three large rooms, a kitchen, a bathroom, a hall and an entrance porch, a full basement and a high attic over the whole house that could become more rooms, plus a large high garage. Three-phase electricity, water, gas central heating and a septic tank on a fully fenced 970 m² plot. It needs renovating. Asking about €77,701 (Green-Acres conversion from złoty), about €777/m².
 
 https://realhunt.co/deal/pl-poreba-house-78k-v0nb
-
-### Fully furnished four-room flat with gas heating in Namysłów
-
-€79,740 · Namysłów, Opole · 56 m² · 3 bedrooms · RealHunt score 82 · added 2026-10-13
-
-55.5 m² on the ground floor of Pocztowa street, finished to a high standard: four rooms, a white fitted kitchen and a shower room with a washing machine. Sold fully equipped (currently set up with two beds per room for worker rental), gas heating and a low service charge. Asking 349,000 zł (about €79,740). At about €1,437/m² it is roughly 6% below the median asking price for flats in Namysłów (6,704 zł/m², Morizon sample, October 2026).
-
-https://realhunt.co/deal/pl-namyslow-80k-909104
 
 ### Brick and stone house with a basement and outbuildings on 5,576 m² near the Pogoria lakes
 

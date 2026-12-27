@@ -1,6 +1,6 @@
 # Cheap homes in the Dominican Republic: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 6 homes for sale in the Dominican Republic, each one checked by a person. In the Dominican Republic, the median asking price of those 6 homes is €223,600 (€2,130 per m², from the 5 homes with a known size); the cheapest costs €150,000 and the most expensive €470,400. Taxes and fees add about 4.25–7% to the price of a home in the Dominican Republic (figures as of 2026). With 6 homes this is a small sample, so the median for the Dominican Republic is a rough guide.
+On 27 December 2026, RealHunt lists 7 homes for sale in the Dominican Republic, each one checked by a person. In the Dominican Republic, the median asking price of those 7 homes is €214,917 (€2,130 per m², from the 6 homes with a known size); the cheapest costs €150,000 and the most expensive €470,400. Taxes and fees add about 4.25–7% to the price of a home in the Dominican Republic (figures as of 2026). With 7 homes this is a small sample, so the median for the Dominican Republic is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/dominican-republic · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/dominican-republic.json · PDF: https://realhunt.co/data/countries/dominican-republic.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/dominican-republic.json · PDF:
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 6 (small sample) |
-| Median asking price | €223,600 |
-| Median price per m² | €2,130 (5 homes with a known size) |
-| Median size | 103 m² |
+| Homes on RealHunt | 7 (small sample) |
+| Median asking price | €214,917 |
+| Median price per m² | €2,130 (6 homes with a known size) |
+| Median size | 105 m² |
 | Cheapest and most expensive | €150,000 · €470,400 |
 | Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 4.25–7% of the price (as of 2026) |
@@ -46,7 +46,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/dominican-republic
 
-## The 6 homes, best score first
+## The 7 homes, best score first
 
 ### Oceanfront 3-bed flat in Juan Dolio with wide Caribbean views
 
@@ -63,6 +63,14 @@ https://realhunt.co/deal/dr-juan-dolio-224k-441923
 A 2023 apartment on the front line of Juan Dolio beach with direct beach access, sold furnished and ready to move in. 82 m² on the first floor with lift: 2 bedrooms, each with its own bathroom and walk-in closet, living and dining room, kitchen with breakfast bar, laundry area and one parking space. The balcony looks along the whole Juan Dolio coastline. Air conditioning, generator, water tank and 24-hour security. Asking US$210,000 (about €187,800).
 
 https://realhunt.co/deal/dr-juan-dolio-188k-425359
+
+### Private pool in a two-storey villa in Punta Cana
+
+€214,917 · Punta Cana, La Altagracia, Dominican Republic · 1507 m² · 3 bedrooms · RealHunt score 88 · added 2026-12-27
+
+This two-storey villa in the secure Primaveral II community has three bedrooms and two bathrooms. The advert describes it as move-in ready and highlights its private pool and modern design. Downtown Punta Cana is five minutes away. The listing gives a living area of 16,221 square feet and a plot of 30,139 square feet. Asking USD 230,000, about €214,917 (about €143/m²).
+
+https://realhunt.co/deal/do-punta-cana-villa-215k-2730
 
 ### Front-line beach flat in Juan Dolio with pool and jacuzzi
 

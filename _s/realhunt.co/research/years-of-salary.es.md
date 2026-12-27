@@ -2,7 +2,7 @@
 
 La casa mediana de RealHunt cuesta 1,5 años de sueldo neto medio en Alemania y 8 en los Países Bajos, entre los 11 países con al menos 10 casas y datos de salarios de Eurostat. En Alemania es un precio de salida mediano de 55.000 € frente a un sueldo neto de 36.535 € al año.
 
-Precios: 1.789 casas de RealHunt, a 27 de diciembre de 2026. Sueldos: Eurostat, ganancia neta anual de una persona sola sin hijos con el salario medio, 2025. Son casas baratas elegidas por una persona, no la vivienda media de cada país.
+Precios: 1.747 casas de RealHunt, a 27 de diciembre de 2026. Sueldos: Eurostat, ganancia neta anual de una persona sola sin hijos con el salario medio, 2025. Son casas baratas elegidas por una persona, no la vivienda media de cada país.
 
 Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.es.csv
 
@@ -10,22 +10,21 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | País | Años de sueldo neto | Precio de salida mediano | Sueldo neto anual (2025) | Casas |
 | --- | --- | --- | --- | --- |
-| Alemania | 1,5 | 55.000 € | 36.535 € | 21 |
-| Suecia | 1,8 | 69.006 € | 38.950 € | 219 |
-| Dinamarca | 1,9 | 86.400 € | 45.430 € | 500 |
-| Bulgaria | 3,4 | 48.500 € | 14.450 € | 25 |
-| Italia | 3,5 | 98.000 € | 27.788 € | 125 |
-| Francia | 3,6 | 115.000 € | 32.346 € | 412 |
-| Polonia | 3,8 | 71.971 € | 19.086 € | 75 |
-| España | 4,6 | 125.000 € | 27.041 € | 200 |
-| Grecia | 5,6 | 120.000 € | 21.498 € | 138 |
-| Portugal | 6,5 | 139.000 € | 21.449 € | 51 |
-| Chipre (muestra pequeña) | 6,6 | 187.000 € | 28.340 € | 5 |
+| Alemania | 1,5 | 55.000 € | 36.535 € | 19 |
+| Suecia | 1,9 | 73.780 € | 38.950 € | 246 |
+| Dinamarca | 2 | 89.100 € | 45.430 € | 486 |
+| Bulgaria | 3,6 | 52.000 € | 14.450 € | 25 |
+| Francia | 3,6 | 117.000 € | 32.346 € | 365 |
+| Polonia | 3,8 | 71.971 € | 19.086 € | 64 |
+| Italia | 4 | 111.111 € | 27.788 € | 137 |
+| España | 5,2 | 139.950 € | 27.041 € | 214 |
+| Grecia | 5,6 | 120.000 € | 21.498 € | 128 |
+| Portugal | 6,7 | 142.900 € | 21.449 € | 45 |
 | Países Bajos | 8 | 325.000 € | 40.793 € | 18 |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.292 anuncios escogidos (el 47% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.218 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Años = precio de salida mediano ÷ sueldo neto anual. No tiene en cuenta los impuestos y gastos de la compra, los intereses ni el coste de vida: es una vara para comparar países, no el tiempo que hace falta para ahorrar una casa.
 - Los sueldos son medias nacionales de 2025; las casas están donde RealHunt las ha encontrado, a menudo en regiones más baratas que la media del país. No aparecen los países que Eurostat no publica para ese año (Noruega, Suiza, Reino Unido, Estados Unidos, Japón y otros).

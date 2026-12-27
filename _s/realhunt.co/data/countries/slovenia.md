@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 15 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 15 homes is €105,000 (€787 per m², from the 15 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 27 December 2026, RealHunt lists 18 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 18 homes is €130,000 (€1,040 per m², from the 18 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 15 |
-| Median asking price | €105,000 |
-| Median price per m² | €787 (15 homes with a known size) |
-| Median size | 143 m² |
+| Homes on RealHunt | 18 |
+| Median asking price | €130,000 |
+| Median price per m² | €1,040 (18 homes with a known size) |
+| Median size | 139 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
-| Median RealHunt score (70 to 98) | 87 |
+| Median RealHunt score (70 to 98) | 85 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
 | Date of these figures | 27 December 2026 |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 15 homes, best score first
+## The 18 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -114,13 +114,13 @@ An older wooden and rammed-earth wine cottage of 78 m² on a hilltop in the Lend
 
 https://realhunt.co/deal/si-lendava-house-51k-3awh
 
-### Family house with a garden in Jagršče, near Cerkno
+### Sunny Hilltop Home with Two Outbuildings in Precetinci
 
-€81,000 · Jagršče, Cerkno · 144 m² · RealHunt score 83 · added 2026-12-14
+€159,000 · Precetinci, Slovenia · 236 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-27
 
-A 144 m² house on a 422 m² plot in Jagršče near Cerkno, with a kitchen, living room and extra room downstairs and three rooms plus an open space upstairs, a front garden and a small store behind. It needs renovation. Photos show a classic house on a quiet hillside lane. Asking €81,000, about €562/m².
+This spacious country house is set on a hill in Precetinci, near Mala Nedelja, in the Slovenske gorice. The advert lists five bedrooms and a total plot of 7,174 m², with two outbuildings included in the property. It describes a sunny position and peaceful rural surroundings, but does not provide further details about the house's room layout or condition. Asking €159,000 (about €674/m²).
 
-https://realhunt.co/deal/si-jagrsce-house-81k-p0zc
+https://realhunt.co/deal/si-precetinci-farmhouse-159k-2565
 
 ### 101 m² home with a covered courtyard in Koritnica, near Tolmin
 
@@ -146,6 +146,14 @@ This completed and furnished home was first occupied in 2022 and has 136.10 m² 
 
 https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k
 
+### Detached home with extensive grounds and balcony in Radenci
+
+€149,900 · Radenci, Pomurje, Slovenia · 84 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This detached rustic house in Radenci has 84 m² of usable area and three bedrooms, with additional rooms and a basement. Its adjoining plot measures 10,321 m², and the house has a balcony overlooking the surrounding area. The advert describes a peaceful location with natural light and a pleasant atmosphere throughout the year. Asking €149,900 (about €1,785/m²).
+
+https://realhunt.co/deal/si-radenci-house-150k-2576
+
 ### 1-bedroom A-frame cottage with river views in Radlje ob Dravi, Koroška
 
 €159,000 · Radlje ob Dravi, Koroška · 86 m² · 1 bedrooms · RealHunt score 77 · added 2026-12-10
@@ -153,3 +161,19 @@ https://realhunt.co/deal/si-rance-modern-semi-detached-house-terrace-219k
 This 86 m² cottage has an open-plan living area, one attic sleeping space and a separate bathroom. Its outdoor spaces include a balcony, loggia, terrace and lawn, with two parking spaces. The home has panoramic river views and combines electric central heating with a solid-fuel stove. Asking €159,000, about €1,849/m².
 
 https://realhunt.co/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k
+
+### Fenced Garden Plot and Single Level Home in Majšperk
+
+€189,000 · Majšperk, Slovenia · 90 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This well-maintained prefabricated house has 90 m² on one level, with two bedrooms, a bathroom, a separate toilet and an open living area connecting the kitchen, dining room and lounge. The fenced 1,000 m² plot includes a landscaped vegetable garden, and the living area opens onto a terrace. A small cellar and an outside-entry utility room provide additional storage. Asking €189,000 (about €2,100/m²).
+
+https://realhunt.co/deal/si-majsperk-house-189k-2583
+
+### House with Fenced 1,900 m² Plot near Town Centre in Gornja Radgona
+
+€130,000 · Gornja Radgona, Pomurska, Slovenia · 79 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+
+The 79 m² house has one bedroom and a conservatory, and sits on approximately 1,900 m² of fenced land. It is in a peaceful location about a five-minute walk from Gornja Radgona town centre, and the advert notes the option to build a new house while keeping the existing one. Asking €130,000 (about €1,646/m²).
+
+https://realhunt.co/deal/si-gornja-radgona-house-130k-2558

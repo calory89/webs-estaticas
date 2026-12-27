@@ -1,6 +1,6 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 34 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 34 homes is €95,603 (€504 per m², from the 31 homes with a known size); the cheapest costs €56,647 and the most expensive €155,322. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 27 December 2026, RealHunt lists 37 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 37 homes is €111,196 (€528 per m², from the 31 homes with a known size); the cheapest costs €56,647 and the most expensive €214,917. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/panama · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 34 |
-| Median asking price | €95,603 |
-| Median price per m² | €504 (31 homes with a known size) |
+| Homes on RealHunt | 37 |
+| Median asking price | €111,196 |
+| Median price per m² | €528 (31 homes with a known size) |
 | Median size | 210 m² |
-| Cheapest and most expensive | €56,647 · €155,322 |
-| Median RealHunt score (70 to 98) | 85 |
+| Cheapest and most expensive | €56,647 · €214,917 |
+| Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
 | Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%. |
@@ -33,15 +33,7 @@ Sources:
 - https://www.avenidabalboa.com/en/buying-apartment-panama-guide
 - https://www.expatfocus.com/panama/guide/panama-selling-property
 
-## The 34 homes, best score first
-
-### Move-in ready 3-bedroom house with covered terrace and garden in David, Chiriquí
-
-€90,139 · David, Chiriquí · 179 m² · 3 bedrooms · RealHunt score 95 · added 2026-11-28
-
-This move-in ready house has three bedrooms, two bathrooms and service quarters. The covered terrace runs across the back of the home and overlooks a landscaped garden with a grassy yard. The plot covers 450 square meters, or about 0.11 acres, and is fully fenced. A double carport, air conditioning and ceiling fans complete the home, which sits on a quiet residential street in David. Asking €90,139, about €504/m².
-
-https://realhunt.co/deal/pa-david-ready-house-covered-terrace-carport-90k
+## The 37 homes, best score first
 
 ### 2-bedroom house with a big patio in a quiet community in Las Cumbres, Panama City
 
@@ -251,14 +243,6 @@ A single-family house of 163.5 m² built on a flat, fully walled 337 m² plot in
 
 https://realhunt.co/deal/pa-las-cumbres-house-125k-2ira
 
-### 2-bedroom townhouse with plunge pool and garden in Pedasí, Azuero Peninsula
-
-€155,322 · Pedasí, Azuero Peninsula · 105 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-10
-
-This move-in-ready townhouse has 2 bedrooms and 2 bathrooms. Its open-concept living area connects to a private outdoor space with a shaded terrace, tropical landscaping and a plunge pool. The home is minutes from Pedasí town center and nearby beaches. Asking €155,322, about €1,479/m².
-
-https://realhunt.co/deal/pa-pedasi-townhouse-plunge-pool-garden-155k
-
 ### 2-bedroom house with terrace on 1,361 m² of green land in Altos de Cerro Azul
 
 €80,098 · Altos de Cerro Azul, Panamá · 2 bedrooms · RealHunt score 81 · added 2026-12-14
@@ -283,6 +267,14 @@ A furnished detached beach house of 150 m² on a 250 m² plot at Las Guías (Ant
 
 https://realhunt.co/deal/pa-las-guias-house-117k-v7ai
 
+### Private pool and guest house near Punta Chame beach
+
+€205,572 · Chame, Panamá Oeste, Panama · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+The advert describes a four-bedroom house on a 624 m² plot, with four bathrooms and a separate one-bedroom guest house. Features include a private pool, terrace, barbecue area, storage room and reserve water tank. It is in a residential community on the main road to Punta Chame, a few metres from the beach. Asking USD 220,000, about €205,572.
+
+https://realhunt.co/deal/pa-chame-house-206k-2621
+
 ### Three-bedroom house with two bathrooms in a sought-after part of Nuevo Arraiján
 
 €56,647 · Nuevo Arraiján, Panama · 92 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-20
@@ -299,6 +291,14 @@ A house with 183 m² built on a 250 m² lot in Altos del Campo, La Chorrera (Pan
 
 https://realhunt.co/deal/pa-la-chorrera-house-130k-7gi5
 
+### Renovated mountain home near Cuatro Chorros in Las Minas
+
+€111,196 · Las Minas, Chiriquí, Panama · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This house was completely renovated in 2023 and has two bedrooms and two full bathrooms, including a main bedroom with a walk-in wardrobe and private bathroom. The second bedroom is currently used as a fitness room, and the home also has a small office. It is a 20-minute drive from Gualaca and less than an hour from David and Boquete. Asking USD 119,000, about €111,196.
+
+https://realhunt.co/deal/pa-las-minas-house-111k-2617
+
 ### Three-bedroom house with three bathrooms, a bar and fruit trees in Mirador del Bosque, Guararé
 
 €124,597 · Guararé, Los Santos · 190 m² · 3 bedrooms · RealHunt score 79 · added 2026-12-20
@@ -306,3 +306,27 @@ https://realhunt.co/deal/pa-la-chorrera-house-130k-7gi5
 A house of 190 m² on a 375 m² lot in Residencial Mirador del Bosque, Guararé (Los Santos, Panama). Three bright bedrooms, three full bathrooms, an open living room, dining room and kitchen, an enclosed laundry, a rear terrace for hammocks, an indoor bar, a water reserve tank and parking for two cars, with lemon, papaya, soursop and banana trees. The development has social areas and a sports court. Asking US$140,000 (about €130,792), about €688/m².
 
 https://realhunt.co/deal/pa-guarare-house-131k-svki
+
+### House with Wood Floors and a Spacious Fenced Plot in Puerto Armuelles
+
+€163,524 · Puerto Armuelles, Chiriquí, Panama · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This two-bedroom, two-bathroom home has original hardwood floors and shutters, custom-crafted wood doors, and an office area. Downstairs, a large workshop is paired with additional living space. The fenced plot covers 2,000 m² in the Las Palmas area of Puerto Armuelles, near the end of a road. Asking USD 175,000, about €163,524.
+
+https://realhunt.co/deal/pa-puerto-armuelles-house-164k-2613
+
+### Furnished Mountain Home with Mature Gardens in Palmira
+
+€214,917 · Palmira, Chiriquí, Panama · 170 m² · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This single-level 170 m² home has two bedrooms, two bathrooms and a flat, fenced 1,000 m² plot. The advert describes a furnished interior with living and dining areas, a kitchen with high-end finishes, mature gardens and mountain views. It was built in 2018 and is a few minutes from downtown Boquete, with restaurants, shops and services nearby. Asking USD 230,000, about €214,917 (about €1,264/m²).
+
+https://realhunt.co/deal/pa-palmira-house-215k-2607
+
+### Furnished Three-Bedroom Villa with Covered Terraces in Penonomé
+
+€121,475 · Penonomé, Coclé, Panama · 75 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This furnished villa has three bedrooms, two bathrooms and a reported construction area of 74.50 m², including covered open areas. Its layout includes an open-plan living, dining and kitchen area, a laundry area, a front terrace and a covered rear terrace. The gated complex has a residents’ pool, barbecue area and security gate. Asking USD 130,000, about €121,475 (about €1,620/m²).
+
+https://realhunt.co/deal/pa-penonome-villa-121k-2609

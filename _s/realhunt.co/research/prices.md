@@ -1,8 +1,8 @@
 # Median asking price of a cheap home, by country (2026)
 
-Among the 31 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€262/m²), Bolivia (€314/m²), Thailand (€334/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Bulgaria (€48,500) and Finland (€49,000).
+Among the 30 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in South Africa (€276/m²), Bolivia (€314/m²), Thailand (€338/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Thailand (€48,645) and Bulgaria (€52,000).
 
-Medians of 3,292 listings in 46 countries, each checked by a person, on 27 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 3,218 listings in 45 countries, each checked by a person, on 27 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
 Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
@@ -10,56 +10,55 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 
 | Country | Homes | Median price | Median €/m² | Homes with size | Median size | Cheapest | Most expensive | Regions | Median score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| South Africa | 61 | €53,008 | €262 | 60 | 236 m² | €21,997 | €227,255 | 17 | 85 |
-| Latvia (small sample) | 9 | €80,000 | €301 | 9 | 239 m² | €30,000 | €225,000 | 8 | 87 |
-| Bolivia | 20 | €61,309 | €314 | 18 | 205 m² | €39,811 | €92,115 | 6 | 90 |
-| Thailand | 57 | €49,120 | €334 | 57 | 140 m² | €15,065 | €139,500 | 25 | 84 |
-| Japan | 52 | €62,560 | €340 | 37 | 195 m² | €7,400 | €125,400 | 18 | 85 |
-| Brazil | 28 | €63,182 | €347 | 27 | 170 m² | €16,139 | €226,586 | 12 | 86 |
-| Colombia (small sample) | 9 | €77,252 | €368 | 9 | 158 m² | €37,421 | €203,500 | 8 | 92 |
+| South Africa | 58 | €59,328 | €276 | 55 | 236 m² | €21,997 | €227,255 | 14 | 85 |
+| Latvia (small sample) | 8 | €120,000 | €301 | 8 | 246 m² | €30,000 | €225,000 | 7 | 87 |
+| Bolivia | 18 | €59,717 | €314 | 16 | 205 m² | €39,811 | €85,667 | 5 | 90 |
+| Thailand | 51 | €48,645 | €338 | 51 | 140 m² | €15,065 | €217,724 | 24 | 83 |
+| Japan | 46 | €64,361 | €349 | 31 | 211 m² | €11,380 | €125,187 | 14 | 84 |
+| Colombia (small sample) | 5 | €72,291 | €368 | 5 | 190 m² | €37,421 | €165,200 | 5 | 92 |
 | Estonia | 17 | €75,000 | €401 | 17 | 130 m² | €29,000 | €229,000 | 16 | 86 |
 | Nicaragua (small sample) | 3 | €76,011 | €418 | 3 | 170 m² | €71,063 | €128,325 | 1 | 91 |
-| Finland | 25 | €49,000 | €458 | 25 | 116 m² | €25,000 | €134,000 | 11 | 87 |
 | Paraguay (small sample) | 3 | €80,264 | €464 | 3 | 140 m² | €49,618 | €87,562 | 3 | 90 |
-| Bulgaria | 25 | €48,500 | €475 | 25 | 110 m² | €20,450 | €160,000 | 11 | 88 |
-| Romania | 15 | €75,000 | €480 | 15 | 165 m² | €32,000 | €164,900 | 11 | 88 |
-| Panama | 34 | €95,603 | €504 | 31 | 210 m² | €56,647 | €155,322 | 19 | 85 |
+| Bulgaria | 25 | €52,000 | €479 | 25 | 110 m² | €20,450 | €160,000 | 11 | 88 |
+| Romania | 15 | €76,000 | €480 | 15 | 165 m² | €32,000 | €170,000 | 11 | 88 |
+| Brazil | 38 | €138,349 | €488 | 37 | 167 m² | €16,139 | €225,026 | 11 | 83 |
 | Tunisia | 14 | €102,734 | €505 | 13 | 240 m² | €25,159 | €205,486 | 5 | 90 |
-| Denmark | 500 | €86,400 | €517 | 498 | 155 m² | €17,158 | €2,742,952 | 136 | 89 |
 | Serbia (small sample) | 8 | €86,000 | €527 | 8 | 193 m² | €50,000 | €189,000 | 7 | 90 |
+| Panama | 37 | €111,196 | €528 | 31 | 210 m² | €56,647 | €214,917 | 18 | 83 |
 | Ecuador | 18 | €68,380 | €542 | 18 | 140 m² | €41,052 | €132,023 | 6 | 84 |
-| Uruguay | 17 | €107,436 | €547 | 17 | 173 m² | €23,489 | €186,300 | 7 | 87 |
-| Sweden | 219 | €69,006 | €608 | 201 | 115 m² | €17,283 | €178,900 | 36 | 84 |
+| Denmark | 486 | €89,100 | €546 | 484 | 155 m² | €17,158 | €2,742,952 | 127 | 89 |
+| Uruguay | 12 | €107,436 | €547 | 12 | 183 m² | €40,039 | €180,300 | 7 | 88 |
+| Finland | 34 | €89,000 | €590 | 34 | 120 m² | €25,000 | €247,000 | 16 | 85 |
 | Chile (small sample) | 7 | €94,292 | €615 | 7 | 160 m² | €63,980 | €210,220 | 6 | 86 |
-| Norway | 15 | €149,647 | €649 | 14 | 237 m² | €65,431 | €215,679 | 13 | 86 |
+| Sweden | 246 | €73,780 | €637 | 228 | 114 m² | €17,283 | €231,530 | 37 | 84 |
+| Poland | 64 | €71,971 | €684 | 64 | 127 m² | €26,722 | €226,337 | 47 | 86 |
 | Argentina (small sample) | 7 | €112,428 | €760 | 7 | 120 m² | €71,063 | €186,896 | 4 | 84 |
-| Poland | 75 | €71,971 | €776 | 75 | 110 m² | €26,722 | €226,337 | 51 | 86 |
-| Slovenia | 15 | €105,000 | €787 | 15 | 143 m² | €29,000 | €229,000 | 15 | 87 |
-| Croatia (small sample) | 4 | €110,000 | €792 | 4 | 153 m² | €25,000 | €125,000 | 2 | 88 |
-| Senegal | 11 | €205,200 | €804 | 11 | 240 m² | €115,000 | €245,000 | 3 | 87 |
-| Canada | 86 | €127,100 | €857 | 86 | 146 m² | €54,029 | €227,770 | 12 | 84 |
-| United States | 884 | €172,833 | €881 | 884 | 190 m² | €30,090 | €1,007,610 | 36 | 84 |
-| Turkey (small sample) | 4 | €179,000 | €881 | 4 | 210 m² | €160,000 | €185,000 | 1 | 90 |
-| France | 412 | €115,000 | €962 | 409 | 117 m² | €28,000 | €227,000 | 79 | 83 |
-| Germany | 21 | €55,000 | €976 | 21 | 56 m² | €40,000 | €219,000 | 10 | 80 |
+| Senegal | 10 | €205,200 | €804 | 10 | 248 m² | €115,000 | €245,000 | 3 | 87 |
+| Canada | 75 | €126,189 | €823 | 75 | 146 m² | €54,029 | €227,770 | 10 | 84 |
+| United States | 798 | €168,161 | €870 | 798 | 191 m² | €30,090 | €880,077 | 33 | 84 |
+| France | 365 | €117,000 | €981 | 362 | 117 m² | €28,000 | €250,000 | 74 | 82 |
 | Austria (small sample) | 3 | €149,000 | €993 | 3 | 150 m² | €139,000 | €197,000 | 2 | 84 |
-| Italy | 125 | €98,000 | €1,000 | 107 | 100 m² | €12,000 | €220,000 | 39 | 82 |
-| Spain | 200 | €125,000 | €1,097 | 197 | 111 m² | €39,000 | €348,000 | 47 | 84 |
-| Belgium (small sample) | 4 | €249,000 | €1,131 | 4 | 199 m² | €99,000 | €249,900 | 3 | 85 |
-| United Kingdom | 20 | €95,449 | €1,150 | 20 | 85 m² | €53,797 | €198,400 | 9 | 86 |
-| Portugal | 51 | €139,000 | €1,162 | 51 | 120 m² | €41,000 | €230,000 | 31 | 83 |
-| Greece | 138 | €120,000 | €1,216 | 137 | 104 m² | €38,000 | €230,000 | 41 | 86 |
-| Mexico | 12 | €98,621 | €1,354 | 12 | 78 m² | €50,575 | €216,600 | 5 | 86 |
+| Slovenia | 18 | €130,000 | €1,040 | 18 | 139 m² | €29,000 | €229,000 | 16 | 85 |
+| Germany | 19 | €55,000 | €1,053 | 19 | 56 m² | €40,000 | €219,000 | 9 | 80 |
+| United Kingdom | 19 | €95,449 | €1,063 | 19 | 85 m² | €53,797 | €209,058 | 10 | 86 |
+| Belgium (small sample) | 3 | €199,000 | €1,131 | 3 | 176 m² | €99,000 | €249,900 | 2 | 83 |
+| Italy | 137 | €111,111 | €1,136 | 119 | 97 m² | €12,000 | €250,000 | 43 | 81 |
+| Portugal | 45 | €142,900 | €1,162 | 45 | 121 m² | €41,000 | €250,000 | 26 | 83 |
+| Greece | 128 | €120,000 | €1,222 | 127 | 104 m² | €38,000 | €230,000 | 37 | 86 |
+| Spain | 214 | €139,950 | €1,227 | 210 | 104 m² | €39,000 | €348,000 | 44 | 84 |
+| Mexico (small sample) | 9 | €143,000 | €1,388 | 9 | 75 m² | €50,575 | €216,600 | 4 | 85 |
 | Czech Republic (small sample) | 3 | €159,600 | €1,464 | 3 | 109 m² | €130,900 | €179,700 | 3 | 84 |
-| Dominican Republic (small sample) | 6 | €223,600 | €2,130 | 5 | 103 m² | €150,000 | €470,400 | 4 | 88 |
-| Ireland (small sample) | 4 | €230,000 | €2,255 | 4 | 102 m² | €170,000 | €230,000 | 4 | 80 |
+| Costa Rica (small sample) | 3 | €177,930 | €1,609 | 3 | 120 m² | €127,081 | €215,400 | 1 | 79 |
+| Ireland (small sample) | 5 | €220,000 | €1,901 | 5 | 102 m² | €170,000 | €230,000 | 5 | 80 |
+| Dominican Republic (small sample) | 7 | €214,917 | €2,130 | 6 | 105 m² | €150,000 | €470,400 | 5 | 88 |
 | Switzerland | 10 | €70,100 | €2,337 | 10 | 40 m² | €32,300 | €88,400 | 4 | 82 |
-| Cyprus (small sample) | 5 | €187,000 | €2,527 | 5 | 84 m² | €130,000 | €470,000 | 4 | 84 |
+| Cyprus (small sample) | 3 | €187,000 | €2,527 | 3 | 85 m² | €130,000 | €470,000 | 2 | 84 |
+| Norway | 90 | €183,008 | €2,672 | 89 | 72 m² | €65,431 | €262,780 | 19 | 81 |
 | Netherlands | 18 | €325,000 | €4,286 | 18 | 74 m² | €299,000 | €339,500 | 1 | 88 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,292 chosen listings (47% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 3,218 chosen listings (44% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

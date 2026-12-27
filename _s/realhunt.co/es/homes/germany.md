@@ -1,4 +1,4 @@
-Título: Pisos en venta en Alemania (20, desde 40.000 €) · RealHunt
+Título: Pisos en venta en Alemania (19, desde 40.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/germany
 Actualizado: 2026-12-27
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,18 +7,18 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
-20 viviendas desde 40.000 € mediana 55.000 €
+19 viviendas desde 40.000 € mediana 55.000 €
 
 ### Tres de esta lista
 
-- [Mejor nota40.000 €Ático soleado con balcón por 40.000 € en ChemnitzEbersdorf, Chemnitz54 m² · 1 dorm. · 741 €/m² · 74 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-40k-931045)
-- [La más barata40.000 €Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisiónSonnenberg, Chemnitz41 m² · 976 €/m² · 74 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
-- [Más metros por el dineroNueva89.000 €Casa aislada de 144 m² en tres niveles en la Selva NegraRuhla, Turingia144 m² · 1 dorm. · 618 €/m² · 6 días en RealHunt](https://realhunt.co/es/deal/de-ruhla-house-89k-wi1a)
+- [Mejor nota55.000 €Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-GablenzGablenz, Chemnitz65 m² · 1 dorm. · 846 €/m² · 75 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-55k-462680)
+- [La más barata40.000 €Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisiónSonnenberg, Chemnitz41 m² · 976 €/m² · 75 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
+- [Más metros por el dineroNueva89.000 €Casa aislada de 144 m² en tres niveles en la Selva NegraRuhla, Turingia144 m² · 1 dorm. · 618 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/de-ruhla-house-89k-wi1a)
 
-RealHunt tiene hoy 20 pisos en venta en Alemania, con precios de 40.000 € a 219.000 €. La más barata cuesta 40.000 €: [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336), en Sonnenberg (41 m²). El precio mediano es de 55.000 € (1.053 €/m²), frente a 106.500 € (783 €/m²) de las 3292 viviendas de RealHunt en 46 países.
+RealHunt tiene hoy 19 pisos en venta en Alemania, con precios de 40.000 € a 219.000 €. La más barata cuesta 40.000 €: [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336), en Sonnenberg (41 m²). El precio mediano es de 55.000 € (1.053 €/m²), frente a 113.000 € (809 €/m²) de las 3218 viviendas de RealHunt en 45 países.
 
 Viviendas
-20
+19
 
 Desde
 [40.000 €](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
@@ -33,7 +33,7 @@ Tamaño mediano
 56 m²
 
 Mejor nota
-87
+84
 
 Gastos de compra
 5–8.5%
@@ -41,42 +41,40 @@ Gastos de compra
 Compradores extranjeros
 Compra libre
 
-Datos del 26 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 27 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
-### Las 20 viviendas, de mejor a peor nota
+### Las 19 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Germany)
 
-- [Nota 8740.000 €Ático soleado con balcón por 40.000 € en ChemnitzEbersdorf, Chemnitz54 m² · 1 dorm. · 741 €/m² · 74 días en RealHuntCuota de comunidad no indicada54 m² bajo cubierta en un edificio de los años 30 bien cuidado, a 4,4 km del centro: recibidor, salón, dormitorio, baño con luz natural y bañera…](https://realhunt.co/es/deal/de-chemnitz-40k-931045)
-- [Nota 8455.000 €Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-GablenzGablenz, Chemnitz65 m² · 1 dorm. · 846 €/m² · 74 días en RealHuntCuota de comunidad no indicadaUn ático amplio de dos habitaciones en un edificio rehabilitado en una calle tranquila: tarima, salón luminoso con ventanas de tejado, baño con…](https://realhunt.co/es/deal/de-chemnitz-55k-462680)
-- [Nota 8455.000 €Piso de tres habitaciones y 71 m² con suelos nuevos, a 10 km de SaarbrückenFischbach, Quierschied71 m² · 2 dorm. · 775 €/m² · 74 días en RealHuntCuota de comunidad no indicada71,3 m² en la 1ª planta de un edificio de cuatro viviendas en Fischbach: salón grande, dormitorio, habitación infantil o despacho, cocina, baño…](https://realhunt.co/es/deal/de-quierschied-55k-581809)
-- [Nota 8355.000 €Piso de época reformado por completo con balcón al surSonnenberg, Chemnitz66 m² · 1 dorm. · 833 €/m² · 74 días en RealHuntCuota de comunidad no indicada65,8 m² en la 3ª planta de un edificio de 1900: techos altos, suelos nuevos, cocina equipada, baño con bañera y balcón grande al sur sobre el patio.](https://realhunt.co/es/deal/de-chemnitz-55k-893563)
-- [Nota 8250.000 €Piso de tres habitaciones listo para entrar, con logia sobre el parque, en ChemnitzHelbersdorf, Chemnitz56 m² · 2 dorm. · 893 €/m² · 74 días en RealHuntCuota de comunidad no indicada55,8 m² en la 5ª planta de un edificio de 1987 rehabilitado, junto al parque de la ciudad: tres habitaciones, baño con bañera y logia al sureste…](https://realhunt.co/es/deal/de-chemnitz-50k-950618)
-- [Nota 8250.000 €Piso de tres habitaciones con balcón a zona verde, sin comisiónMarkersdorf, Chemnitz57 m² · 2 dorm. · 877 €/m² · 74 días en RealHuntCuota de comunidad no indicada57 m² en 3ª planta de un bloque rehabilitado en 1994/95: salón con zona de comedor, dormitorio doble, habitación infantil, baño con bañera y…](https://realhunt.co/es/deal/de-chemnitz-50k-484380)
-- [Nota 8145.000 €Estudio modernista con ascensor, cocina equipada y plaza cubierta en ChemnitzAltchemnitz, Chemnitz41 m² · 1.098 €/m² · 74 días en RealHuntCuota de comunidad no indicada41 m² en la 2ª planta de un edificio modernista de ladrillo con ascensor y jardín: estancia luminosa, cocina equipada, baño con luz natural y…](https://realhunt.co/es/deal/de-chemnitz-45k-168857)
-- [Nota 8155.000 €Piso de tres habitaciones modernizado con balcón a zona verde en ChemnitzMarkersdorf, Chemnitz57 m² · 2 dorm. · 965 €/m² · 74 días en RealHuntCuota de comunidad no indicada57 m² en 3ª planta, modernizado por completo en 2016: baño y tuberías nuevas, electricidad nueva, puertas más anchas y nuevas, tarima y cocina…](https://realhunt.co/es/deal/de-chemnitz-55k-650355)
-- [Nota 81Nueva89.000 €Casa aislada de 144 m² en tres niveles en la Selva NegraRuhla, Turingia144 m² · 1 dorm. · 618 €/m² · 6 días en RealHuntUna casa aislada con 144 m² de espacio habitable en una parcela de 450 m² en Ruhla, en la Selva Negra (Wartburgkreis, Alemania), tranquila pero…](https://realhunt.co/es/deal/de-ruhla-house-89k-wi1a)
-- [Nota 81Nueva219.000 €Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado SuperiorWaidhaus, Upper Palatinate315 m² · 695 €/m² · 12 días en RealHuntUna casa de 315 m² con 10 habitaciones en una parcela de 906 m² en la histórica villa de mercado de Waidhaus, en las colinas onduladas del Bosque…](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k)
-- [Nota 8040.000 €Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisiónSonnenberg, Chemnitz41 m² · 976 €/m² · 74 días en RealHuntCuota de comunidad no indicada40,8 m² en la 2ª planta de un edificio de 1998 en Sonnenberg, de particular y sin comisión: estancia luminosa con tres ventanas en distintas…](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
-- [Nota 7850.000 €Estudio reformado con balcón grande y ascensor en KrefeldInrath, Krefeld30 m² · 1.667 €/m² · 74 días en RealHuntCuota de comunidad no indicada30 m² en la 3ª planta de un edificio con ascensor: estancia luminosa con salida a un balcón grande, baño nuevo con ducha, suelos nuevos y trastero.](https://realhunt.co/es/deal/de-krefeld-50k-993543)
-- [Nota 7850.000 €Piso amueblado en un edificio histórico de 1890 en el Kaßberg, ChemnitzKaßberg, Chemnitz41 m² · 1.220 €/m² · 74 días en RealHuntCuota de comunidad no indicada41 m² en la 3ª planta del edificio protegido de Gerhart-Hauptmann-Platz 1, uno de los pocos de la plaza que sobrevivieron a la guerra, restaurado…](https://realhunt.co/es/deal/de-chemnitz-50k-826803)
-- [Nota 7755.000 €Piso de dos habitaciones en un edificio de época de ladrillo rojo en Chemnitz-AltendorfAltendorf, Chemnitz51 m² · 1 dorm. · 1.078 €/m² · 74 días en RealHuntCuota de comunidad no indicada51,4 m² en la 1ª planta de un edificio de época bien cuidado: salón y dormitorio con tarima, cocina alicatada y baño con bañera, más trastero.](https://realhunt.co/es/deal/de-chemnitz-55k-074122)
-- [Nota 77199.000 €Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de FlensburgWassersleben, Schleswig-Holstein60 m² · 2 dorm. · 3.317 €/m² · 36 días en RealHuntCuota de comunidad no indicadaUn piso de tres habitaciones de aproximadamente 60 m² a pocos pasos de la playa y del fiordo de Flensburg.](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k)
-- [Nota 7660.000 €Piso de dos habitaciones con balcón y plaza de garaje en ChemnitzEbersdorf, Chemnitz57 m² · 1 dorm. · 1.053 €/m² · 74 días en RealHuntCuota de comunidad no indicada56,6 m² en la 2ª planta de un edificio de 1996: salón luminoso con balcón, dormitorio, cocina equipada y baño con ducha, más trastero y plaza…](https://realhunt.co/es/deal/de-chemnitz-60k-885916)
-- [Nota 7555.000 €Estudio luminoso reformado en un edificio de época en el Kaßberg, ChemnitzKaßberg, Chemnitz38 m² · 1.447 €/m² · 74 días en RealHuntCuota de comunidad no indicada38 m² en la 4ª planta de un edificio cuidado en el Kaßberg, el barrio antiguo más bonito de Chemnitz: una estancia grande con ventanales, suelos…](https://realhunt.co/es/deal/de-chemnitz-55k-536019)
-- [Nota 7260.000 €Estudio amueblado con reforma de diseño en Magdeburgo, sin comisiónSudenburg, Magdeburg39 m² · 1.538 €/m² · 74 días en RealHuntCuota de comunidad no indicada39 m² en planta baja de un edificio interior tranquilo, con reforma de diseño en 2021 y todavía como nuevo: cocina equipada de gama alta (nevera…](https://realhunt.co/es/deal/de-magdeburg-60k-478460)
-- [Nota 7260.000 €Estudio con balcón a los árboles en Bremen-Kattenesch, vacíoKattenesch, Bremen34 m² · 1.765 €/m² · 74 días en RealHuntCuota de comunidad no indicada34 m² en la 1ª planta en Kattenesch, al sur de Bremen: estancia luminosa con balcón a zona verde, cocina pequeña, baño y recibidor.](https://realhunt.co/es/deal/de-bremen-60k-206993)
-- [Nota 7160.000 €Estudio modernizado con cocina nueva junto al centro de GelsenkirchenAltstadt, Gelsenkirchen30 m² · 2.000 €/m² · 74 días en RealHuntCuota de comunidad no indicada30 m² en planta baja, a pocos minutos a pie del centro: cocina equipada de hace pocos años (placa, horno, nevera y lavadora), suelos renovados…](https://realhunt.co/es/deal/de-gelsenkirchen-60k-424740)
+- [Nota 8455.000 €Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-GablenzGablenz, Chemnitz65 m² · 1 dorm. · 846 €/m² · 75 días en RealHuntCuota de comunidad no indicadaUn ático amplio de dos habitaciones en un edificio rehabilitado en una calle tranquila: tarima, salón luminoso con ventanas de tejado, baño con…](https://realhunt.co/es/deal/de-chemnitz-55k-462680)
+- [Nota 8455.000 €Piso de tres habitaciones y 71 m² con suelos nuevos, a 10 km de SaarbrückenFischbach, Quierschied71 m² · 2 dorm. · 775 €/m² · 75 días en RealHuntCuota de comunidad no indicada71,3 m² en la 1ª planta de un edificio de cuatro viviendas en Fischbach: salón grande, dormitorio, habitación infantil o despacho, cocina, baño…](https://realhunt.co/es/deal/de-quierschied-55k-581809)
+- [Nota 8355.000 €Piso de época reformado por completo con balcón al surSonnenberg, Chemnitz66 m² · 1 dorm. · 833 €/m² · 75 días en RealHuntCuota de comunidad no indicada65,8 m² en la 3ª planta de un edificio de 1900: techos altos, suelos nuevos, cocina equipada, baño con bañera y balcón grande al sur sobre el patio.](https://realhunt.co/es/deal/de-chemnitz-55k-893563)
+- [Nota 8250.000 €Piso de tres habitaciones listo para entrar, con logia sobre el parque, en ChemnitzHelbersdorf, Chemnitz56 m² · 2 dorm. · 893 €/m² · 75 días en RealHuntCuota de comunidad no indicada55,8 m² en la 5ª planta de un edificio de 1987 rehabilitado, junto al parque de la ciudad: tres habitaciones, baño con bañera y logia al sureste…](https://realhunt.co/es/deal/de-chemnitz-50k-950618)
+- [Nota 8250.000 €Piso de tres habitaciones con balcón a zona verde, sin comisiónMarkersdorf, Chemnitz57 m² · 2 dorm. · 877 €/m² · 75 días en RealHuntCuota de comunidad no indicada57 m² en 3ª planta de un bloque rehabilitado en 1994/95: salón con zona de comedor, dormitorio doble, habitación infantil, baño con bañera y…](https://realhunt.co/es/deal/de-chemnitz-50k-484380)
+- [Nota 8145.000 €Estudio modernista con ascensor, cocina equipada y plaza cubierta en ChemnitzAltchemnitz, Chemnitz41 m² · 1.098 €/m² · 75 días en RealHuntCuota de comunidad no indicada41 m² en la 2ª planta de un edificio modernista de ladrillo con ascensor y jardín: estancia luminosa, cocina equipada, baño con luz natural y…](https://realhunt.co/es/deal/de-chemnitz-45k-168857)
+- [Nota 8155.000 €Piso de tres habitaciones modernizado con balcón a zona verde en ChemnitzMarkersdorf, Chemnitz57 m² · 2 dorm. · 965 €/m² · 75 días en RealHuntCuota de comunidad no indicada57 m² en 3ª planta, modernizado por completo en 2016: baño y tuberías nuevas, electricidad nueva, puertas más anchas y nuevas, tarima y cocina…](https://realhunt.co/es/deal/de-chemnitz-55k-650355)
+- [Nota 81Nueva89.000 €Casa aislada de 144 m² en tres niveles en la Selva NegraRuhla, Turingia144 m² · 1 dorm. · 618 €/m² · 7 días en RealHuntUna casa aislada con 144 m² de espacio habitable en una parcela de 450 m² en Ruhla, en la Selva Negra (Wartburgkreis, Alemania), tranquila pero…](https://realhunt.co/es/deal/de-ruhla-house-89k-wi1a)
+- [Nota 81Nueva219.000 €Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado SuperiorWaidhaus, Upper Palatinate315 m² · 695 €/m² · 13 días en RealHuntUna casa de 315 m² con 10 habitaciones en una parcela de 906 m² en la histórica villa de mercado de Waidhaus, en las colinas onduladas del Bosque…](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k)
+- [Nota 8040.000 €Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisiónSonnenberg, Chemnitz41 m² · 976 €/m² · 75 días en RealHuntCuota de comunidad no indicada40,8 m² en la 2ª planta de un edificio de 1998 en Sonnenberg, de particular y sin comisión: estancia luminosa con tres ventanas en distintas…](https://realhunt.co/es/deal/de-chemnitz-40k-587336)
+- [Nota 7850.000 €Estudio reformado con balcón grande y ascensor en KrefeldInrath, Krefeld30 m² · 1.667 €/m² · 75 días en RealHuntCuota de comunidad no indicada30 m² en la 3ª planta de un edificio con ascensor: estancia luminosa con salida a un balcón grande, baño nuevo con ducha, suelos nuevos y trastero.](https://realhunt.co/es/deal/de-krefeld-50k-993543)
+- [Nota 7850.000 €Piso amueblado en un edificio histórico de 1890 en el Kaßberg, ChemnitzKaßberg, Chemnitz41 m² · 1.220 €/m² · 75 días en RealHuntCuota de comunidad no indicada41 m² en la 3ª planta del edificio protegido de Gerhart-Hauptmann-Platz 1, uno de los pocos de la plaza que sobrevivieron a la guerra, restaurado…](https://realhunt.co/es/deal/de-chemnitz-50k-826803)
+- [Nota 7755.000 €Piso de dos habitaciones en un edificio de época de ladrillo rojo en Chemnitz-AltendorfAltendorf, Chemnitz51 m² · 1 dorm. · 1.078 €/m² · 75 días en RealHuntCuota de comunidad no indicada51,4 m² en la 1ª planta de un edificio de época bien cuidado: salón y dormitorio con tarima, cocina alicatada y baño con bañera, más trastero.](https://realhunt.co/es/deal/de-chemnitz-55k-074122)
+- [Nota 77199.000 €Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de FlensburgWassersleben, Schleswig-Holstein60 m² · 2 dorm. · 3.317 €/m² · 37 días en RealHuntCuota de comunidad no indicadaUn piso de tres habitaciones de aproximadamente 60 m² a pocos pasos de la playa y del fiordo de Flensburg.](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k)
+- [Nota 7660.000 €Piso de dos habitaciones con balcón y plaza de garaje en ChemnitzEbersdorf, Chemnitz57 m² · 1 dorm. · 1.053 €/m² · 75 días en RealHuntCuota de comunidad no indicada56,6 m² en la 2ª planta de un edificio de 1996: salón luminoso con balcón, dormitorio, cocina equipada y baño con ducha, más trastero y plaza…](https://realhunt.co/es/deal/de-chemnitz-60k-885916)
+- [Nota 7555.000 €Estudio luminoso reformado en un edificio de época en el Kaßberg, ChemnitzKaßberg, Chemnitz38 m² · 1.447 €/m² · 75 días en RealHuntCuota de comunidad no indicada38 m² en la 4ª planta de un edificio cuidado en el Kaßberg, el barrio antiguo más bonito de Chemnitz: una estancia grande con ventanales, suelos…](https://realhunt.co/es/deal/de-chemnitz-55k-536019)
+- [Nota 7260.000 €Estudio amueblado con reforma de diseño en Magdeburgo, sin comisiónSudenburg, Magdeburg39 m² · 1.538 €/m² · 75 días en RealHuntCuota de comunidad no indicada39 m² en planta baja de un edificio interior tranquilo, con reforma de diseño en 2021 y todavía como nuevo: cocina equipada de gama alta (nevera…](https://realhunt.co/es/deal/de-magdeburg-60k-478460)
+- [Nota 7260.000 €Estudio con balcón a los árboles en Bremen-Kattenesch, vacíoKattenesch, Bremen34 m² · 1.765 €/m² · 75 días en RealHuntCuota de comunidad no indicada34 m² en la 1ª planta en Kattenesch, al sur de Bremen: estancia luminosa con balcón a zona verde, cocina pequeña, baño y recibidor.](https://realhunt.co/es/deal/de-bremen-60k-206993)
+- [Nota 7160.000 €Estudio modernizado con cocina nueva junto al centro de GelsenkirchenAltstadt, Gelsenkirchen30 m² · 2.000 €/m² · 75 días en RealHuntCuota de comunidad no indicada30 m² en planta baja, a pocos minutos a pie del centro: cocina equipada de hace pocos años (placa, horno, nevera y lavadora), suelos renovados…](https://realhunt.co/es/deal/de-gelsenkirchen-60k-424740)
 
-### Compara las 20 viviendas, de más barata a más cara
+### Compara las 19 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 1.053 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Estudio vacío y listo para entrar por 40.000 € en Chemnitz, sin comisión](https://realhunt.co/es/deal/de-chemnitz-40k-587336) | Sonnenberg, Chemnitz | 40.000 € | 41 m² | 976 €/m² | · | 80 | 13 oct 2026
-[Ático soleado con balcón por 40.000 € en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-40k-931045) | Ebersdorf, Chemnitz | 40.000 € | 54 m² | 741 €/m² | 1 | 87 | 13 oct 2026
 [Estudio modernista con ascensor, cocina equipada y plaza cubierta en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-45k-168857) | Altchemnitz, Chemnitz | 45.000 € | 41 m² | 1.098 €/m² | · | 81 | 13 oct 2026
 [Piso de tres habitaciones con balcón a zona verde, sin comisión](https://realhunt.co/es/deal/de-chemnitz-50k-484380) | Markersdorf, Chemnitz | 50.000 € | 57 m² | 877 €/m² | 2 | 82 | 13 oct 2026
 [Piso amueblado en un edificio histórico de 1890 en el Kaßberg, Chemnitz](https://realhunt.co/es/deal/de-chemnitz-50k-826803) | Kaßberg, Chemnitz | 50.000 € | 41 m² | 1.220 €/m² | · | 78 | 13 oct 2026
@@ -96,22 +94,26 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Apartamento a nivel del jardín con terraza sur a pasos de la playa en el fiordo de Flensburg](https://realhunt.co/es/deal/de-wassersleben-flensburg-fjord-beach-flat-terrace-199k) | Wassersleben, Schleswig-Holstein | 199.000 € | 60 m² | 3.317 €/m² | 2 | 77 | 20 nov 2026
 [Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k) | Waidhaus, Upper Palatinate | 219.000 € | 315 m² | 695 €/m² | · | 81 | 14 dic 2026
 
-### Las 20 viviendas en cifras
+### Las 19 viviendas en cifras
 
 - Tamaño: la mitad tiene 56 m² o más. La más grande tiene 315 m²: [Casa de 10 habitaciones con paneles solares en Waidhaus, Palatinado Superior](https://realhunt.co/es/deal/de-waidhaus-house-219k-8s2k).
-- Dormitorios: 6 con 1 dormitorio, 5 con 2; 9 anuncios no lo indican.
-- Tipo: 18 pisos y 2 casas.
-- Entorno: 1 junto al mar, 2 en pueblos, 17 en ciudad.
-- Dónde: Chemnitz (12), Bremen (1), Gelsenkirchen (1), Krefeld (1), Magdeburg (1), Quierschied (1).
-- Extras que mencionan los anuncios: 7 con jardín, 9 con terraza, 4 con garaje.
-- Notas: de 71 a 87 sobre 98. La de mejor nota: [Ático soleado con balcón por 40.000 € en Chemnitz](https://realhunt.co/es/deal/de-chemnitz-40k-931045).
+- Dormitorios: 5 con 1 dormitorio, 5 con 2; 9 anuncios no lo indican.
+- Tipo: 17 pisos y 2 casas.
+- Entorno: 1 junto al mar, 2 en pueblos, 16 en ciudad.
+- Dónde: Chemnitz (11), Bremen (1), Gelsenkirchen (1), Krefeld (1), Magdeburg (1), Quierschied (1).
+- Extras que mencionan los anuncios: 6 con jardín, 8 con terraza, 4 con garaje.
+- Notas: de 71 a 84 sobre 98. La de mejor nota: [Ático de 65 m² con ventanas de tejado y balcón en Chemnitz-Gablenz](https://realhunt.co/es/deal/de-chemnitz-55k-462680).
 - La más reciente, añadida el 20 de diciembre de 2026: [Casa aislada de 144 m² en tres niveles en la Selva Negra en Ruhla](https://realhunt.co/es/deal/de-ruhla-house-89k-wi1a). 2 de estas viviendas se añadieron en los últimos 30 días.
+
+### Qué compra tu dinero aquí
+
+Divididas por precio en tres grupos del mismo tamaño: de 40.000 € a 50.000 €, 6 viviendas con una mediana de 41 m², casi siempre con 2 dormitorios; de 55.000 € a 60.000 €, 7 viviendas con una mediana de 57 m², casi siempre con 1 dormitorio; de 60.000 € a 219.000 €, 6 viviendas con una mediana de 60 m², casi siempre con 1 dormitorio.
 
 ### Precio mediano por región en Alemania
 
 Región | Viviendas | Precio mediano
 Krefeld | 1 | 50.000 €
-[Chemnitz](https://realhunt.co/es/homes/germany/chemnitz) | 12 | 55.000 €
+[Chemnitz](https://realhunt.co/es/homes/germany/chemnitz) | 11 | 55.000 €
 Quierschied | 1 | 55.000 €
 Bremen | 1 | 60.000 €
 Gelsenkirchen | 1 | 60.000 €
@@ -142,16 +144,16 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 18 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
-- 2 de 20 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 17 de 20 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- 17 están en un edificio o una urbanización con gastos comunes, pero el anuncio no dice la cuota: pídela por escrito.
+- 2 de 19 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 16 de 19 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
 - En conjunto, estas viviendas puntúan más bajo en gastos de compra (20/100 de media) y más alto en estado para entrar a vivir (83/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta un piso en venta en Alemania?
 
-Los precios de venta van de 40.000 € a 219.000 € entre 20 viviendas. La mediana es de 55.000 € (1.053 €/m²).
+Los precios de venta van de 40.000 € a 219.000 € entre 19 viviendas. La mediana es de 55.000 € (1.053 €/m²).
 
 #### ¿Cuál es el piso más barato en venta en Alemania?
 
@@ -167,27 +169,27 @@ Alrededor de un 5 a 8,5 % además del precio: Impuesto sobre transmisiones inmo
 
 ### Más búsquedas en Alemania
 
-Por presupuesto [Menos de 50.000 € 7](https://realhunt.co/es/homes/germany/under-50000) [Menos de 80.000 € 17](https://realhunt.co/es/homes/germany/under-80000)
+Por presupuesto [Menos de 50.000 € 6](https://realhunt.co/es/homes/germany/under-50000) [Menos de 80.000 € 16](https://realhunt.co/es/homes/germany/under-80000)
 
-Por dormitorios [1 dormitorio 6](https://realhunt.co/es/homes/germany/1-bedroom) [2 dormitorios 5](https://realhunt.co/es/homes/germany/2-bedroom)
+Por dormitorios [1 dormitorio 5](https://realhunt.co/es/homes/germany/1-bedroom) [2 dormitorios 5](https://realhunt.co/es/homes/germany/2-bedroom)
 
-Por región [Chemnitz 12](https://realhunt.co/es/homes/germany/chemnitz)
+Por región [Chemnitz 11](https://realhunt.co/es/homes/germany/chemnitz)
 
-Por zona [Sajonia, Sajonia-Anhalt y Turingia 14](https://realhunt.co/es/homes/germany/eastern-germany)
+Por zona [Sajonia, Sajonia-Anhalt y Turingia 13](https://realhunt.co/es/homes/germany/eastern-germany)
 
-Por característica [Con jardín 7](https://realhunt.co/es/cheap-houses/with-garden-in-germany) [Con terraza 9](https://realhunt.co/es/cheap-houses/with-a-terrace-in-germany) [Para entrar a vivir 3](https://realhunt.co/es/cheap-houses/turnkey-in-germany) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-germany) [Cerca de un aeropuerto 4](https://realhunt.co/es/cheap-houses/near-an-airport-in-germany) [Elementos de época 4](https://realhunt.co/es/cheap-houses/with-period-features-in-germany)
+Por característica [Con jardín 6](https://realhunt.co/es/cheap-houses/with-garden-in-germany) [Con terraza 8](https://realhunt.co/es/cheap-houses/with-a-terrace-in-germany) [Para entrar a vivir 3](https://realhunt.co/es/cheap-houses/turnkey-in-germany) [Con garaje 4](https://realhunt.co/es/cheap-houses/with-garage-in-germany) [Cerca de un aeropuerto 4](https://realhunt.co/es/cheap-houses/near-an-airport-in-germany) [Elementos de época 4](https://realhunt.co/es/cheap-houses/with-period-features-in-germany)
 
 Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-germany)
 
-En libras y en dólares [Menos de 50.000 libras 13](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-germany)
+En libras y en dólares [Menos de 50.000 libras 12](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-germany)
 
-Países vecinos [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Francia 354](https://realhunt.co/es/homes/france) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Austria 3](https://realhunt.co/es/homes/austria) [Polonia 75](https://realhunt.co/es/homes/poland) [Dinamarca 500](https://realhunt.co/es/homes/denmark)
+Países vecinos [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Francia 364](https://realhunt.co/es/homes/france) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Austria 3](https://realhunt.co/es/homes/austria) [Polonia 64](https://realhunt.co/es/homes/poland) [Dinamarca 486](https://realhunt.co/es/homes/denmark)
 
-Por país [Estados Unidos 862](https://realhunt.co/es/homes/united-states) [Dinamarca 500](https://realhunt.co/es/homes/denmark) [Francia 354](https://realhunt.co/es/homes/france) [Suecia 219](https://realhunt.co/es/homes/sweden) [España 182](https://realhunt.co/es/homes/spain) [Grecia 119](https://realhunt.co/es/homes/greece) [Italia 113](https://realhunt.co/es/homes/italy) [Canadá 86](https://realhunt.co/es/homes/canada) [Polonia 75](https://realhunt.co/es/homes/poland) [Tailandia 54](https://realhunt.co/es/homes/thailand) [Sudáfrica 52](https://realhunt.co/es/homes/south-africa) [Japón 51](https://realhunt.co/es/homes/japan) [Portugal 45](https://realhunt.co/es/homes/portugal) [Panamá 32](https://realhunt.co/es/homes/panama) [Brasil 27](https://realhunt.co/es/homes/brazil) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Finlandia 23](https://realhunt.co/es/homes/finland) [Bolivia 20](https://realhunt.co/es/homes/bolivia) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Reino Unido 18](https://realhunt.co/es/homes/united-kingdom) [Estonia 17](https://realhunt.co/es/homes/estonia) [Uruguay 17](https://realhunt.co/es/homes/uruguay) [Noruega 15](https://realhunt.co/es/homes/norway) [Eslovenia 14](https://realhunt.co/es/homes/slovenia) [Rumanía 14](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [México 12](https://realhunt.co/es/homes/mexico) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [Colombia 9](https://realhunt.co/es/homes/colombia) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [Argentina 7](https://realhunt.co/es/homes/argentina) [República Dominicana 6](https://realhunt.co/es/homes/dominican-republic) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Irlanda 4](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria)
+Por país [Estados Unidos 798](https://realhunt.co/es/homes/united-states) [Dinamarca 486](https://realhunt.co/es/homes/denmark) [Francia 364](https://realhunt.co/es/homes/france) [Suecia 246](https://realhunt.co/es/homes/sweden) [España 214](https://realhunt.co/es/homes/spain) [Italia 137](https://realhunt.co/es/homes/italy) [Grecia 128](https://realhunt.co/es/homes/greece) [Noruega 90](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Polonia 64](https://realhunt.co/es/homes/poland) [Sudáfrica 58](https://realhunt.co/es/homes/south-africa) [Tailandia 51](https://realhunt.co/es/homes/thailand) [Japón 46](https://realhunt.co/es/homes/japan) [Portugal 45](https://realhunt.co/es/homes/portugal) [Brasil 38](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Finlandia 34](https://realhunt.co/es/homes/finland) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Eslovenia 18](https://realhunt.co/es/homes/slovenia) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Rumanía 15](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 20 de estas 20 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 19 de estas 19 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de kleinanzeigen.de (17), green-acres.fr (3). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de kleinanzeigen.de (16), green-acres.fr (3). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Alemania](https://realhunt.co/es/alerts?country=Germany)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Germany#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Germany)
 

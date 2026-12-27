@@ -46,9 +46,9 @@ Impuesto sobre los ingresos por alquiler: Los ingresos por alquiler tributan al 
 - [Estonia vs Francia](https://realhunt.co/es/countries/estonia-vs-france)
 - [Estonia vs Suecia](https://realhunt.co/es/countries/estonia-vs-sweden)
 - [Estonia vs España](https://realhunt.co/es/countries/estonia-vs-spain)
-- [Estonia vs Grecia](https://realhunt.co/es/countries/estonia-vs-greece)
 - [Estonia vs Italia](https://realhunt.co/es/countries/estonia-vs-italy)
-- [Estonia vs Canadá](https://realhunt.co/es/countries/canada-vs-estonia)
+- [Estonia vs Grecia](https://realhunt.co/es/countries/estonia-vs-greece)
+- [Estonia vs Noruega](https://realhunt.co/es/countries/estonia-vs-norway)
 
 ### Fuentes
 

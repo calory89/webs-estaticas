@@ -1,6 +1,6 @@
 # Cheap homes in Germany: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 21 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 21 homes is €55,000 (€976 per m², from the 21 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
+On 27 December 2026, RealHunt lists 19 homes for sale in Germany, each one checked by a person. In Germany, the median asking price of those 19 homes is €55,000 (€1,053 per m², from the 19 homes with a known size); the cheapest costs €40,000 and the most expensive €219,000. Taxes and fees add about 5–8.5% to the price of a home in Germany (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/germany · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/germany.json · PDF: https://realhunt.co/data/countries/germany.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/germany.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 21 |
+| Homes on RealHunt | 19 |
 | Median asking price | €55,000 |
-| Median price per m² | €976 (21 homes with a known size) |
+| Median price per m² | €1,053 (19 homes with a known size) |
 | Median size | 56 m² |
 | Cheapest and most expensive | €40,000 · €219,000 |
 | Median RealHunt score (70 to 98) | 80 |
@@ -47,15 +47,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/germany
 
-## The 21 homes, best score first
-
-### Sunny attic flat with a balcony for €40,000 in Chemnitz
-
-€40,000 · Ebersdorf, Chemnitz · 54 m² · 1 bedrooms · RealHunt score 87 · added 2026-10-13
-
-54 m² under the roof of a well-kept 1930s building, 4.4 km from the centre: a hallway, a living room, a bedroom, a daylight bathroom with a bath and a kitchen opening onto a balcony over a quiet courtyard. Laminate and tiles; the balcony decking is due to be replaced by the owners' association. Asking €40,000, about €742/m².
-
-https://realhunt.co/deal/de-chemnitz-40k-931045
+## The 19 homes, best score first
 
 ### 65 m² attic flat with skylights and a balcony in Chemnitz-Gablenz
 
@@ -136,14 +128,6 @@ https://realhunt.co/deal/de-waidhaus-house-219k-8s2k
 40.8 m² on the 2nd floor of a 1998 building in Sonnenberg, sold privately with no commission: a bright room with three windows facing different ways, a kitchen, a tiled bathroom, laminate floors and gas central heating. Shops and schools next door. Asking €40,000, about €980/m².
 
 https://realhunt.co/deal/de-chemnitz-40k-587336
-
-### Half-timbered 1880 house with 190 m² in the Rhön
-
-€87,000 · Mehmels, Rhön · 190 m² · RealHunt score 80 · added 2026-12-14
-
-A half-timbered house standing since 1880 in Mehmels, in the Vorderrhön, with about 190 m² of living space over two floors, six rooms and a 605 m² plot. It needs renovation, with working oil heating. Photos show a pretty village and open countryside. Asking €87,000, about €458/m².
-
-https://realhunt.co/deal/de-mehmels-house-87k-q0si
 
 ### Renovated studio with a big balcony and lift in Krefeld
 

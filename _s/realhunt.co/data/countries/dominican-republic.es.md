@@ -1,6 +1,6 @@
 # Casas baratas en la República Dominicana: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 6 casas en venta en la República Dominicana, revisadas una a una por una persona. En la República Dominicana, el precio de salida mediano de esas 6 casas es de 223.600 € (2.130 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 150.000 € y la más cara, 470.400 €. Los impuestos y gastos de compra suman alrededor del 4,25–7% del precio de una casa en la República Dominicana (cifras de 2026). Con 6 casas la muestra es pequeña, así que la mediana de la República Dominicana es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 7 casas en venta en la República Dominicana, revisadas una a una por una persona. En la República Dominicana, el precio de salida mediano de esas 7 casas es de 214.917 € (2.130 € por m², calculado con las 6 casas de superficie conocida); la más barata cuesta 150.000 € y la más cara, 470.400 €. Los impuestos y gastos de compra suman alrededor del 4,25–7% del precio de una casa en la República Dominicana (cifras de 2026). Con 7 casas la muestra es pequeña, así que la mediana de la República Dominicana es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/dominican-republic · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/dominican-republic.json · PDF: https://realhunt.co/data/countries/dominican-republic.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/dominican-republic.json · 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 6 (muestra pequeña) |
-| Precio de salida mediano | 223.600 € |
-| Precio mediano por m² | 2.130 € (5 casas de superficie conocida) |
-| Superficie mediana | 103 m² |
+| Casas en RealHunt | 7 (muestra pequeña) |
+| Precio de salida mediano | 214.917 € |
+| Precio mediano por m² | 2.130 € (6 casas de superficie conocida) |
+| Superficie mediana | 105 m² |
 | La más barata y la más cara | 150.000 € · 470.400 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 4,25–7% del precio (cifras de 2026) |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/dominican-republic
 
-## Las 6 casas, de mejor a peor nota
+## Las 7 casas, de mejor a peor nota
 
 ### Piso de 3 dormitorios frente al mar en Juan Dolio con vistas abiertas al Caribe
 
@@ -63,6 +63,14 @@ https://realhunt.co/es/deal/dr-juan-dolio-224k-441923
 Apartamento de 2023 en primera línea de la playa de Juan Dolio con acceso directo a la playa, amueblado y listo para entrar. 82 m² en primera planta con ascensor: 2 dormitorios, cada uno con su baño y vestidor, salón-comedor, cocina con desayunador, zona de lavado y una plaza de parking. Desde el balcón se ve toda la costa de Juan Dolio. Aire acondicionado, planta eléctrica, cisterna y seguridad 24 horas. Piden 210.000 US$ (unos 187.800 €).
 
 https://realhunt.co/es/deal/dr-juan-dolio-188k-425359
+
+### Piscina privada en villa de dos plantas en Punta Cana
+
+214.917 € · Punta Cana, La Altagracia, Dominican Republic · 1507 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-12-27
+
+Esta villa de dos plantas en la urbanización segura Primaveral II tiene tres dormitorios y dos baños. El anuncio indica que está lista para entrar a vivir y destaca su piscina privada y diseño moderno. El centro de Punta Cana está a cinco minutos. La superficie habitable indicada es de 16.221 pies cuadrados y la parcela mide 30.139 pies cuadrados. Piden 230.000 USD, unos 214.917 € (unos 143 €/m²).
+
+https://realhunt.co/es/deal/do-punta-cana-villa-215k-2730
 
 ### Piso en primera línea de playa en Juan Dolio con piscina y jacuzzi
 

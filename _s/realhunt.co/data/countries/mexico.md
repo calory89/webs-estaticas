@@ -1,6 +1,6 @@
 # Cheap homes in Mexico: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 12 homes for sale in Mexico, each one checked by a person. In Mexico, the median asking price of those 12 homes is €98,621 (€1,354 per m², from the 12 homes with a known size); the cheapest costs €50,575 and the most expensive €216,600. Taxes and fees add about 3.5–8% to the price of a home in Mexico (figures as of 2026).
+On 27 December 2026, RealHunt lists 9 homes for sale in Mexico, each one checked by a person. In Mexico, the median asking price of those 9 homes is €143,000 (€1,388 per m², from the 9 homes with a known size); the cheapest costs €50,575 and the most expensive €216,600. Taxes and fees add about 3.5–8% to the price of a home in Mexico (figures as of 2026). With 9 homes this is a small sample, so the median for Mexico is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/mexico · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/mexico.json · PDF: https://realhunt.co/data/countries/mexico.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/mexico.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 12 |
-| Median asking price | €98,621 |
-| Median price per m² | €1,354 (12 homes with a known size) |
-| Median size | 78 m² |
+| Homes on RealHunt | 9 (small sample) |
+| Median asking price | €143,000 |
+| Median price per m² | €1,388 (9 homes with a known size) |
+| Median size | 75 m² |
 | Cheapest and most expensive | €50,575 · €216,600 |
-| Median RealHunt score (70 to 98) | 86 |
+| Median RealHunt score (70 to 98) | 85 |
 | Taxes and fees to buy | 3.5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes, but in the Restricted Zone (within 50 km of the coast or 100 km of borders, which covers Tulum and Playa del Carmen) only through a fideicomiso bank trust or a Mexican company; direct ownership elsewhere. |
 | Yearly property tax | Municipal predial, set locally on cadastral value; usually small, often less than HOA fees. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/mexico
 
-## The 12 homes, best score first
+## The 9 homes, best score first
 
 ### 2-bed apartment in San Pedro Tlaquepaque, Jalisco
 
@@ -58,14 +58,6 @@ Full guide: https://realhunt.co/guide/mexico
 
 https://realhunt.co/deal/san-pedro-tlaquepaque-50575
 
-### 2-bed house in Tonalá, Jalisco
-
-€70,805 · Tonalá, Jalisco · 65 m² · 2 bedrooms · RealHunt score 89 · added 2026-09-23
-
-65 m², 2 bed. Asking MXN 1,400,000. The listing mentions: garden, parking.
-
-https://realhunt.co/deal/tonala-70805
-
 ### Five-bed stone and brick house with a Lake Chapala view terrace in El Tepehuaje
 
 €195,300 · El Tepehuaje, Tuxcueca, Jalisco · 245 m² · 5 bedrooms · RealHunt score 88 · added 2026-11-20
@@ -74,14 +66,6 @@ Asking MX$4,080,000 (about €195,300). An 8-year-old house of 245 m² on a 514 
 
 https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m
 
-### 3-bed apartment in Cuautlancingo, Puebla
-
-€68,984 · Cuautlancingo, Puebla · 78 m² · 3 bedrooms · RealHunt score 87 · added 2026-09-23
-
-78 m², 3 bed, 2 bath. Asking MXN 1,364,000. The listing mentions: pool, gated, with security, parking.
-
-https://realhunt.co/deal/cuautlancingo-68984
-
 ### 2-bed apartment in Mazatlán, Sinaloa
 
 €83,298 · Mazatlán, Sinaloa · 60 m² · 2 bedrooms · RealHunt score 86 · added 2026-09-23
@@ -89,14 +73,6 @@ https://realhunt.co/deal/cuautlancingo-68984
 60 m², 2 bed. Asking MXN 1,647,032. The listing mentions: pool, gated, with security, parking, new build.
 
 https://realhunt.co/deal/mazatlan-83298
-
-### 2-bed apartment in Mazatlán, Sinaloa
-
-€98,621 · Mazatlán, Sinaloa · 89 m² · 2 bedrooms · RealHunt score 86 · added 2026-09-23
-
-An 89 m² apartment with two bedrooms and two bathrooms in Mazatlán, Sinaloa. Asking MXN 1,950,000, about €98,600 (roughly €1,110/m²).
-
-https://realhunt.co/deal/mazatlan-98621
 
 ### Colonial house with a pool and garden in Barrio de Santiago, Mérida centre
 
