@@ -36,7 +36,7 @@ Tax on rental income: Rental profit is added to your other South African income 
 - [€51,600 · 3-bedroom house with a pool and entertainment area in Boksburg](https://realhunt.co/deal/za-boksburg-house-52k-7mhe) · Boksburg, Gauteng · score 91 · 300 m² · 3 bed
 - [€59,847 · Well-maintained 4-bedroom house with a covered patio and four garages in Struisbult, Springs](https://realhunt.co/deal/za-springs-house-60k-cco0) · Struisbult, Springs, Gauteng · score 91 · 303 m² · 4 bed
 
-[All 58 homes in South Africa](https://realhunt.co/homes/south-africa)
+[All 66 homes in South Africa](https://realhunt.co/homes/south-africa)
 
 [Costs, taxes and sources for South Africa](https://realhunt.co/costs/south-africa) · [Buying-cost calculator for South Africa](https://realhunt.co/buying-costs/south-africa) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

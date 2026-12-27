@@ -1,6 +1,6 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 38 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 38 homes is €138,349 (€488 per m², from the 37 homes with a known size); the cheapest costs €16,139 and the most expensive €225,026. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 27 December 2026, RealHunt lists 39 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 39 homes is €138,349 (€591 per m², from the 38 homes with a known size); the cheapest costs €16,139 and the most expensive €225,026. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/brazil · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 38 |
+| Homes on RealHunt | 39 |
 | Median asking price | €138,349 |
-| Median price per m² | €488 (37 homes with a known size) |
-| Median size | 167 m² |
+| Median price per m² | €591 (38 homes with a known size) |
+| Median size | 169 m² |
 | Cheapest and most expensive | €16,139 · €225,026 |
 | Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
@@ -33,7 +33,7 @@ Sources:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## The 38 homes, best score first
+## The 39 homes, best score first
 
 ### 3-bedroom house with a long veranda near Pipa Beach
 
@@ -170,6 +170,14 @@ https://realhunt.co/deal/br-pirapora-do-bom-jesus-house-49k-0t6t
 A semi-detached house of 223 m² on a 220 m² plot in Bady Bassitt (São Paulo, Brazil). Three bedrooms, including a master suite with a walk-in closet, three bathrooms, a living room with two areas, a kitchen, a dining room, a study, a leisure area with a barbecue and built-in cupboards, and garage parking for six cars. Asking about €76,142 (Green-Acres conversion from reais), about €341/m².
 
 https://realhunt.co/deal/br-bady-bassitt-house-76k-twyd
+
+### Single-Storey House with Pool and Fireplace in Cotia
+
+€213,405 · Cotia, São Paulo, Brazil · 361 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This single-storey home has 361 m² of living space, three bedrooms and a 572 m² plot. It is in a gated community with 24-hour security and features a pool, garden and fireplace. Asking BRL 1,290,000, about €213,405 (about €591/m²).
+
+https://realhunt.co/deal/br-cotia-house-213k-6379
 
 ### Single-storey three-bedroom house with a barbecue area in Jardim Primavera, Bady Bassitt
 

@@ -1,6 +1,6 @@
 # Casas baratas en Eslovenia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 18 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 18 casas es de 130.000 € (1.040 € por m², calculado con las 18 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
+A 27 de diciembre de 2026, RealHunt publica 20 casas en venta en Eslovenia, revisadas una a una por una persona. En Eslovenia, el precio de salida mediano de esas 20 casas es de 139.000 € (1.040 € por m², calculado con las 20 casas de superficie conocida); la más barata cuesta 29.000 € y la más cara, 229.000 €.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/slovenia · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 18 |
-| Precio de salida mediano | 130.000 € |
-| Precio mediano por m² | 1.040 € (18 casas de superficie conocida) |
+| Casas en RealHunt | 20 |
+| Precio de salida mediano | 139.000 € |
+| Precio mediano por m² | 1.040 € (20 casas de superficie conocida) |
 | Superficie mediana | 139 m² |
 | La más barata y la más cara | 29.000 € · 229.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
@@ -32,7 +32,7 @@ Fuentes:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## Las 18 casas, de mejor a peor nota
+## Las 20 casas, de mejor a peor nota
 
 ### Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč
 
@@ -90,9 +90,17 @@ Esta casa independiente, construida en 1980, tiene la fachada, el tejado, las ve
 
 https://realhunt.co/es/deal/si-lenart-renovated-detached-house-garden-150k
 
+### Casa adosada de 1600 con tres dormitorios y parcela de 411 m² en Col
+
+139.000 € · Col, Goriška, Slovenia · 291 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-12-27
+
+Esta casa adosada de 291 m² se construyó en 1600 y se reformó alrededor de 1970. Está en un barrio tranquilo, en una parcela de 411 m², y los servicios se encuentran a 8 km. Piden 139.000 € (unos 478 €/m²).
+
+https://realhunt.co/es/deal/si-col-townhouse-139k-6419
+
 ### Casa de dos pisos renovada con viña y bodega abovedada cerca de Gornja Radgona
 
-229.000 € · Gornja Radgona, Pomurska · 204 m² · 6 dormitorios · nota RealHunt 87 · añadida el 2026-11-21
+229.000 € · Gornja Radgona, Pomurje · 204 m² · 6 dormitorios · nota RealHunt 87 · añadida el 2026-11-21
 
 Una casa de 204 m² en 6.117 m² de terreno, a cinco minutos en coche del centro de Gornja Radgona, dividida en dos pisos separados de cuatro habitaciones con sus propias entradas, cada uno con una cocina, sala de estar, tres dormitorios y un cuarto de baño. Ha sido renovada a lo largo de los años con nuevas instalaciones eléctricas y de fontanería, ventanas de calidad, tejado de tejas nuevo, fachada aislada, bomba de calor, ventilación con recuperación de calor, aire acondicionado e internet de fibra; clase energética B1. Debajo hay una bodega abovedada con control climático, y afuera un edificio auxiliar de 73,5 m² con un garaje, un huerto, parterres elevados y aproximadamente 200 vides blancas. Se vende completamente amueblado, con permisos de construcción y uso.
 
@@ -172,8 +180,16 @@ https://realhunt.co/es/deal/si-majsperk-house-189k-2583
 
 ### Casa con parcela vallada de 1.900 m² cerca del centro en Gornja Radgona
 
-130.000 € · Gornja Radgona, Pomurska, Slovenia · 79 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+130.000 € · Gornja Radgona, Pomurje, Slovenia · 79 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
 
 La casa tiene 79 m², un dormitorio y un invernadero, y se encuentra en una parcela vallada de unos 1.900 m². Está en una zona tranquila, a unos cinco minutos a pie del centro de Gornja Radgona, y el anuncio señala que existe la opción de construir una casa nueva conservando la actual. Piden 130.000 € (unos 1.646 €/m²).
 
 https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558
+
+### Casa junto al bosque con balcón y terraza cubierta en Hoče
+
+209.900 € · Hoče, Styria, Slovenia · 127 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa independiente está a unos 10 minutos en coche de Maribor y se encuentra en una parcela vallada de 748 m² junto a un bosque y un arroyo. Tiene tres dormitorios, un balcón y una terraza cubierta. Piden 209.900 € (unos 1.653 €/m²).
+
+https://realhunt.co/es/deal/si-hoce-house-210k-6427

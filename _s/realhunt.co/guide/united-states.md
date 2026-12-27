@@ -32,11 +32,11 @@ Tax on rental income: By default a non-resident pays 30% of gross rent (or a low
 - [€150,535 · Move-in ready remodeled house with fireplace and wraparound porch in Cleveland, Ohio](https://realhunt.co/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k) · Cleveland, Ohio · score 95 · 255 m² · 3 bed
 - [€82,875 · Move-in ready 2-bed house in Chapmanville, West Virginia](https://realhunt.co/deal/chapmanville-82875) · Chapmanville, West Virginia · score 95 · 176 m² · 2 bed
 - [€78,426 · Updated 3-bed house in Huntington, West Virginia](https://realhunt.co/deal/huntington-78426) · Huntington, West Virginia · score 95 · 150 m² · 3 bed
-- [€41,200 · 1940 Craftsman bungalow with a garage apartment in Shreveport](https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd) · Highland Stoner Hill, Shreveport, Louisiana · score 93 · 189 m² · 3 bed
-- [€46,292 · Spacious 4-bedroom house with two offices and a porch in Shreveport](https://realhunt.co/deal/us-shreveport-house-46k-wney) · Swanyea, Shreveport, Louisiana · score 93 · 211 m² · 4 bed
 - [€30,090 · Move-in-ready 3-bedroom house with a private backyard in Johnstown](https://realhunt.co/deal/us-johnstown-house-30k-dnjt) · 11th Ward, Johnstown, Pennsylvania · score 93 · 134 m² · 3 bed
+- [€55,549 · 1941 brick house with 5 bedrooms and stained-glass windows in Johnstown](https://realhunt.co/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pennsylvania · score 93 · 242 m² · 5 bed
+- [€46,199 · 4-bedroom house with a fireplace in Oak Forest, Jackson](https://realhunt.co/deal/us-jackson-house-46k-13hg) · Oak Forest, Jackson, Mississippi · score 93 · 167 m² · 4 bed
 
-[All 798 homes in the United States](https://realhunt.co/homes/united-states)
+[All 791 homes in the United States](https://realhunt.co/homes/united-states)
 
 [Costs, taxes and sources for United States](https://realhunt.co/costs/united-states) · [Buying-cost calculator for United States](https://realhunt.co/buying-costs/united-states) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

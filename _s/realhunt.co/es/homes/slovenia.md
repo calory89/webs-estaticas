@@ -1,4 +1,4 @@
-Título: Casas en venta en Eslovenia (18, desde 29.000 €) · RealHunt
+Título: Casas en venta en Eslovenia (20, desde 29.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/slovenia
 Actualizado: 2026-12-27
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
-18 viviendas desde 29.000 € mediana 130.000 €
+20 viviendas desde 29.000 € mediana 139.000 €
 
 ### Tres de esta lista
 
@@ -15,16 +15,16 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 - [La más barata49.000 €Casa adosada de 1906 con terraza y calefacción por estufa de leñaPodvelka, Drava Valley153 m² · 2 dorm. · 320 €/m² · 21 días en RealHunt](https://realhunt.co/es/deal/si-podvelka-house-49k-73qe)
 - [Más metros por el dinero59.000 €Amplia casa adosada de pueblo de 1700Podkraj, Ajdovščina195 m² · 3 dorm. · 303 €/m² · 21 días en RealHunt](https://realhunt.co/es/deal/si-podkraj-house-59k-3t2t)
 
-RealHunt tiene hoy 18 casas en venta en Eslovenia, con precios de 29.000 € a 229.000 €. La más barata cuesta 29.000 €: [Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y), en Gorenjski Vrh (196 m²). El precio mediano es de 130.000 € (1.040 €/m²), frente a 112.406 € (808 €/m²) de las 3232 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 20 casas en venta en Eslovenia, con precios de 29.000 € a 229.000 €. La más barata cuesta 29.000 €: [Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y), en Gorenjski Vrh (196 m²). El precio mediano es de 139.000 € (1.040 €/m²), frente a 117.246 € (827 €/m²) de las 3376 viviendas de RealHunt en 45 países.
 
 Viviendas
-18
+20
 
 Desde
 [29.000 €](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y)
 
 Precio mediano
-130.000 €
+139.000 €
 
 Mediana por m²
 1.040 €/m²
@@ -39,7 +39,7 @@ Datos del 27 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 18 viviendas, de mejor a peor nota
+### Las 20 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Slovenia)
 
@@ -50,7 +50,8 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 9055.000 €Casa de piedra con edificio agrícola y jardín en la aldea de LigLig, Kanal ob Soči139 m² · 396 €/m² · 21 días en RealHuntUna casa de piedra independiente de 139 m² de superficie útil con su propio edificio agrícola y jardín en Lig, en las colinas sobre el valle de…](https://realhunt.co/es/deal/si-lig-house-55k-wbv2)
 - [Nota 90118.000 €Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, EsloveniaPodturn129 m² · 1 dorm. · 915 €/m² · 28 días en RealHuntEsta casa independiente, construida en 1974, se encuentra en una parcela de 2.111 m² bajo el Boč, con vistas abiertas y privacidad.](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k)
 - [Nota 89149.900 €Casa renovada de 3 dormitorios con jardín y vistasLenart, Slovenske gorice143 m² · 3 dorm. · 1.048 €/m² · 28 días en RealHuntEsta casa independiente, construida en 1980, tiene la fachada, el tejado, las ventanas de PVC de doble acristalamiento y las instalaciones…](https://realhunt.co/es/deal/si-lenart-renovated-detached-house-garden-150k)
-- [Nota 87229.000 €Casa de dos pisos renovada con viña y bodega abovedadaGornja Radgona, Pomurska204 m² · 6 dorm. · 1.123 €/m² · 36 días en RealHuntUna casa de 204 m² en 6.117 m² de terreno, a cinco minutos en coche del centro de Gornja Radgona, dividida en dos pisos separados de cuatro…](https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
+- [Nota 87Nueva139.000 €Casa adosada de 1600 con tres dormitorios y parcela de 411 m²Col, Goriška291 m² · 3 dorm. · 478 €/m² · Añadida hoyEsta casa adosada de 291 m² se construyó en 1600 y se reformó alrededor de 1970.](https://realhunt.co/es/deal/si-col-townhouse-139k-6419)
+- [Nota 87229.000 €Casa de dos pisos renovada con viña y bodega abovedadaGornja Radgona, Pomurje204 m² · 6 dorm. · 1.123 €/m² · 36 días en RealHuntUna casa de 204 m² en 6.117 m² de terreno, a cinco minutos en coche del centro de Gornja Radgona, dividida en dos pisos separados de cuatro…](https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k)
 - [Nota 85Nueva112.000 €Casa de madera para vacaciones con granero en las colinas de HotavljeHotavlje, Gorenja Vas206 m² · 544 €/m² · 13 días en RealHuntUna casa de fin de semana de 206 m² en una parcela de 430 m² en Hotavlje cerca de Gorenja Vas, con un granero de madera independiente.](https://realhunt.co/es/deal/si-hotavlje-house-112k-12e8)
 - [Nota 84Nueva51.000 €Antigua casita de viña con viñedo y bodega en la cima de una colina junto a la torre Vinarium, LendavaLendavske Gorice, Lendava78 m² · 1 dorm. · 654 €/m² · 7 días en RealHuntUna antigua casita de viña de madera y tierra apisonada de 78 m² en la cima de una colina en las colinas de Lendava (noreste de Eslovenia), con…](https://realhunt.co/es/deal/si-lendava-house-51k-3awh)
 - [Nota 83Nueva159.000 €Casa soleada en una colina con dos anexosPrecetinci236 m² · 5 dorm. · 674 €/m² · Añadida hoyEsta espaciosa casa de campo está situada en una colina de Precetinci, cerca de Mala Nedelja, en Slovenske gorice.](https://realhunt.co/es/deal/si-precetinci-farmhouse-159k-2565)
@@ -60,9 +61,10 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 77Nueva149.900 €Casa independiente con gran parcela y balcónRadenci, Pomurje84 m² · 3 dorm. · 1.785 €/m² · Añadida hoyEsta casa rústica independiente en Radenci tiene 84 m² útiles, tres dormitorios, habitaciones adicionales y sótano.](https://realhunt.co/es/deal/si-radenci-house-150k-2576)
 - [Nota 77Nueva189.000 €Parcela ajardinada y casa en una plantaMajšperk90 m² · 2 dorm. · 2.100 €/m² · Añadida hoyEsta casa prefabricada bien mantenida tiene 90 m² en una sola planta, con dos dormitorios, un baño, un aseo independiente y una zona de estar…](https://realhunt.co/es/deal/si-majsperk-house-189k-2583)
 - [Nota 77159.000 €Casa rural en A con 1 dormitorio y vistas al ríoRadlje ob Dravi, Koroška86 m² · 1 dorm. · 1.849 €/m² · 17 días en RealHuntEsta casa rural de 86 m² cuenta con una zona de estar diáfana, un espacio para dormir en el ático y un baño independiente.](https://realhunt.co/es/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k)
-- [Nota 76Nueva130.000 €Casa con parcela vallada de 1.900 m² cerca del centroGornja Radgona, Pomurska79 m² · 1 dorm. · 1.646 €/m² · Añadida hoyLa casa tiene 79 m², un dormitorio y un invernadero, y se encuentra en una parcela vallada de unos 1.900 m².](https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558)
+- [Nota 76Nueva209.900 €Casa junto al bosque con balcón y terraza cubiertaHoče, Styria127 m² · 3 dorm. · 1.653 €/m² · Añadida hoyEsta casa independiente está a unos 10 minutos en coche de Maribor y se encuentra en una parcela vallada de 748 m² junto a un bosque y un arroyo.](https://realhunt.co/es/deal/si-hoce-house-210k-6427)
+- [Nota 76Nueva130.000 €Casa con parcela vallada de 1.900 m² cerca del centroGornja Radgona, Pomurje79 m² · 1 dorm. · 1.646 €/m² · Añadida hoyLa casa tiene 79 m², un dormitorio y un invernadero, y se encuentra en una parcela vallada de unos 1.900 m².](https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558)
 
-### Compara las 18 viviendas, de más barata a más cara
+### Compara las 20 viviendas, de más barata a más cara
 
 Precio mediano por m² de esta lista: 1.040 €/m².
 
@@ -76,30 +78,32 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Vivienda de 101 m² con patio cubierto en Koritnica, cerca de Tolmin](https://realhunt.co/es/deal/si-koritnica-apartment-105k-ymvo) | Koritnica, Tolmin | 105.000 € | 101 m² | 1.040 €/m² | · | 82 | 14 dic 2026
 [Casa de madera para vacaciones con granero en las colinas de Hotavlje](https://realhunt.co/es/deal/si-hotavlje-house-112k-12e8) | Hotavlje, Gorenja Vas | 112.000 € | 206 m² | 544 €/m² | · | 85 | 14 dic 2026
 [Casa de 1 dormitorio bien mantenida con garaje y vistas en Podturn, Eslovenia](https://realhunt.co/es/deal/si-podturn-well-maintained-house-views-118k) | Podturn | 118.000 € | 129 m² | 915 €/m² | 1 | 90 | 29 nov 2026
-[Casa con parcela vallada de 1.900 m² cerca del centro en Gornja Radgona](https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558) | Gornja Radgona, Pomurska | 130.000 € | 79 m² | 1.646 €/m² | 1 | 76 | 27 dic 2026
+[Casa con parcela vallada de 1.900 m² cerca del centro en Gornja Radgona](https://realhunt.co/es/deal/si-gornja-radgona-house-130k-2558) | Gornja Radgona, Pomurje | 130.000 € | 79 m² | 1.646 €/m² | 1 | 76 | 27 dic 2026
+[Casa adosada de 1600 con tres dormitorios y parcela de 411 m² en Col](https://realhunt.co/es/deal/si-col-townhouse-139k-6419) | Col, Goriška | 139.000 € | 291 m² | 478 €/m² | 3 | 87 | 27 dic 2026
 [Casa independiente bien mantenida con jardín y chimenea en Spodnji Ivanjci, Pomurje](https://realhunt.co/es/deal/si-spodnji-ivanjci-well-maintained-house-garden-fireplace-140k) | Spodnji Ivanjci, Pomurje | 140.000 € | 178 m² | 787 €/m² | 2 | 91 | 28 nov 2026
 [Casa renovada de 3 dormitorios con jardín y vistas en Lenart, Slovenske gorice](https://realhunt.co/es/deal/si-lenart-renovated-detached-house-garden-150k) | Lenart, Slovenske gorice | 149.900 € | 143 m² | 1.048 €/m² | 3 | 89 | 29 nov 2026
 [Casa independiente con gran parcela y balcón en Radenci](https://realhunt.co/es/deal/si-radenci-house-150k-2576) | Radenci, Pomurje | 149.900 € | 84 m² | 1.785 €/m² | 3 | 77 | 27 dic 2026
 [Casa soleada en una colina con dos anexos en Precetinci](https://realhunt.co/es/deal/si-precetinci-farmhouse-159k-2565) | Precetinci | 159.000 € | 236 m² | 674 €/m² | 5 | 83 | 27 dic 2026
 [Casa rural en A con 1 dormitorio y vistas al río en Radlje ob Dravi, Koroška](https://realhunt.co/es/deal/si-radlje-ob-dravi-a-frame-cottage-river-views-159k) | Radlje ob Dravi, Koroška | 159.000 € | 86 m² | 1.849 €/m² | 1 | 77 | 10 dic 2026
 [Parcela ajardinada y casa en una planta en Majšperk](https://realhunt.co/es/deal/si-majsperk-house-189k-2583) | Majšperk | 189.000 € | 90 m² | 2.100 €/m² | 2 | 77 | 27 dic 2026
+[Casa junto al bosque con balcón y terraza cubierta en Hoče](https://realhunt.co/es/deal/si-hoce-house-210k-6427) | Hoče, Styria | 209.900 € | 127 m² | 1.653 €/m² | 3 | 76 | 27 dic 2026
 [Casa pareada moderna con terraza en Ranče, Rače–Fram](https://realhunt.co/es/deal/si-rance-modern-semi-detached-house-terrace-219k) | Ranče, Rače–Fram | 219.000 € | 136 m² | 1.610 €/m² | · | 79 | 10 dic 2026
-[Casa de dos pisos renovada con viña y bodega abovedada cerca de Gornja Radgona](https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k) | Gornja Radgona, Pomurska | 229.000 € | 204 m² | 1.123 €/m² | 6 | 87 | 21 nov 2026
+[Casa de dos pisos renovada con viña y bodega abovedada cerca de Gornja Radgona](https://realhunt.co/es/deal/si-gornja-radgona-renovated-two-flat-house-vineyard-229k) | Gornja Radgona, Pomurje | 229.000 € | 204 m² | 1.123 €/m² | 6 | 87 | 21 nov 2026
 
-### Las 18 viviendas en cifras
+### Las 20 viviendas en cifras
 
-- Tamaño: la mitad tiene 139 m² o más. La más grande tiene 236 m²: [Casa soleada en una colina con dos anexos en Precetinci](https://realhunt.co/es/deal/si-precetinci-farmhouse-159k-2565).
-- Dormitorios: 5 con 1 dormitorio, 3 con 2, 3 con 3, 2 con 4 o más; 5 anuncios no lo indican.
-- Tipo: 1 piso y 16 casas.
-- Entorno: 14 en pueblos, 2 en ciudad.
-- Dónde: Pomurje (2), Pomurska (2), Ajdovščina (1), Drava Valley (1), Gorenja Vas (1), Kanal ob Soči (1).
-- Extras que mencionan los anuncios: 10 con jardín, 12 con terraza, 6 con garaje, 3 con chimenea.
+- Tamaño: la mitad tiene 139 m² o más. La más grande tiene 291 m²: [Casa adosada de 1600 con tres dormitorios y parcela de 411 m² en Col](https://realhunt.co/es/deal/si-col-townhouse-139k-6419).
+- Dormitorios: 5 con 1 dormitorio, 3 con 2, 5 con 3, 2 con 4 o más; 5 anuncios no lo indican.
+- Tipo: 1 piso y 18 casas.
+- Entorno: 16 en pueblos, 2 en ciudad.
+- Dónde: Pomurje (4), Ajdovščina (1), Drava Valley (1), Gorenja Vas (1), Goriška (1), Kanal ob Soči (1).
+- Extras que mencionan los anuncios: 10 con jardín, 13 con terraza, 6 con garaje, 3 con chimenea.
 - Notas: de 76 a 95 sobre 98. La de mejor nota: [Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y).
-- La más reciente, añadida el 27 de diciembre de 2026: [Casa soleada en una colina con dos anexos en Precetinci](https://realhunt.co/es/deal/si-precetinci-farmhouse-159k-2565). 16 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 27 de diciembre de 2026: [Casa adosada de 1600 con tres dormitorios y parcela de 411 m² en Col](https://realhunt.co/es/deal/si-col-townhouse-139k-6419). 18 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 29.000 € a 105.000 €, 6 viviendas con una mediana de 153 m², casi siempre con 1 dormitorio; de 105.000 € a 149.900 €, 6 viviendas con una mediana de 143 m², casi siempre con 1 dormitorio; de 149.900 € a 229.000 €, 6 viviendas con una mediana de 136 m², casi siempre con 1 dormitorio.
+Divididas por precio en tres grupos del mismo tamaño: de 29.000 € a 105.000 €, 7 viviendas con una mediana de 139 m², casi siempre con 1 dormitorio; de 112.000 € a 149.900 €, 6 viviendas con una mediana de 178 m², casi siempre con 1 dormitorio; de 149.900 € a 229.000 €, 7 viviendas con una mediana de 127 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Eslovenia
 
@@ -113,13 +117,14 @@ Moravske Toplice (Goričko) | 1 | 105.000 €
 Tolmin | 1 | 105.000 €
 Gorenja Vas | 1 | 112.000 €
 Podturn | 1 | 118.000 €
-Pomurje | 2 | 149.900 €
+Goriška | 1 | 139.000 €
+[Pomurje](https://realhunt.co/es/homes/slovenia/pomurje) | 4 | 149.900 €
 Slovenske gorice | 1 | 149.900 €
 Koroška | 1 | 159.000 €
 Precetinci | 1 | 159.000 €
 Majšperk | 1 | 189.000 €
+Styria | 1 | 209.900 €
 Rače–Fram | 1 | 219.000 €
-Pomurska | 2 | 229.000 €
 
 ### Gastos de compra y normas para extranjeros en Eslovenia
 
@@ -133,13 +138,13 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- En conjunto, estas viviendas puntúan más bajo en precio (48/100 de media) y más alto en cercanía a un aeropuerto (93/100).
+- En conjunto, estas viviendas puntúan más bajo en precio (46/100 de media) y más alto en cercanía a un aeropuerto (93/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Eslovenia?
 
-Los precios de venta van de 29.000 € a 229.000 € entre 18 viviendas. La mediana es de 130.000 € (1.040 €/m²).
+Los precios de venta van de 29.000 € a 229.000 € entre 20 viviendas. La mediana es de 139.000 € (1.040 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Eslovenia?
 
@@ -151,25 +156,25 @@ Sí para los ciudadanos de países de la UE, del EEE y de la OCDE (como Estados 
 
 ### Más búsquedas en Eslovenia
 
-Por presupuesto [Menos de 80.000 € 5](https://realhunt.co/es/homes/slovenia/under-80000) [Menos de 150.000 € 13](https://realhunt.co/es/homes/slovenia/under-150000) [Menos de 200.000 € 16](https://realhunt.co/es/homes/slovenia/under-200000)
+Por presupuesto [Menos de 80.000 € 5](https://realhunt.co/es/homes/slovenia/under-80000) [Menos de 150.000 € 14](https://realhunt.co/es/homes/slovenia/under-150000) [Menos de 200.000 € 17](https://realhunt.co/es/homes/slovenia/under-200000)
 
-Por entorno [Casas de pueblo 14](https://realhunt.co/es/homes/slovenia/village-houses)
+Por entorno [Casas de pueblo 16](https://realhunt.co/es/homes/slovenia/village-houses)
 
-Por tipo [Casas 16](https://realhunt.co/es/homes/slovenia/houses)
+Por dormitorios [1 dormitorio 5](https://realhunt.co/es/homes/slovenia/1-bedroom) [3 dormitorios 5](https://realhunt.co/es/homes/slovenia/3-bedroom)
 
-Por dormitorios [1 dormitorio 5](https://realhunt.co/es/homes/slovenia/1-bedroom)
+Por región [Pomurje 4](https://realhunt.co/es/homes/slovenia/pomurje)
 
-Por característica [Con jardín 10](https://realhunt.co/es/cheap-houses/with-garden-in-slovenia) [Con terraza 12](https://realhunt.co/es/cheap-houses/with-a-terrace-in-slovenia) [Con terreno 8](https://realhunt.co/es/cheap-houses/with-land-in-slovenia) [Con chimenea 3](https://realhunt.co/es/cheap-houses/with-fireplace-in-slovenia) [Con garaje 6](https://realhunt.co/es/cheap-houses/with-garage-in-slovenia) [Olivos o viñas 4](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-slovenia) [Cerca de un aeropuerto 9](https://realhunt.co/es/cheap-houses/near-an-airport-in-slovenia) [Menos de 500 €/m² 4](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-slovenia) [Nota 90 o más 6](https://realhunt.co/es/cheap-houses/score-90-plus-in-slovenia) [Nuevas este mes 16](https://realhunt.co/es/cheap-houses/new-this-month-in-slovenia) [Más de 80 m² 15](https://realhunt.co/es/cheap-houses/over-80-sqm-in-slovenia) [Más de 120 m² 11](https://realhunt.co/es/cheap-houses/over-120-sqm-in-slovenia)
+Por característica [Con jardín 10](https://realhunt.co/es/cheap-houses/with-garden-in-slovenia) [Con terraza 13](https://realhunt.co/es/cheap-houses/with-a-terrace-in-slovenia) [Con terreno 8](https://realhunt.co/es/cheap-houses/with-land-in-slovenia) [Con chimenea 3](https://realhunt.co/es/cheap-houses/with-fireplace-in-slovenia) [Con garaje 6](https://realhunt.co/es/cheap-houses/with-garage-in-slovenia) [Olivos o viñas 4](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-slovenia) [Cerca de un aeropuerto 10](https://realhunt.co/es/cheap-houses/near-an-airport-in-slovenia) [Menos de 500 €/m² 5](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-slovenia) [Nota 90 o más 6](https://realhunt.co/es/cheap-houses/score-90-plus-in-slovenia) [Elementos de época 3](https://realhunt.co/es/cheap-houses/with-period-features-in-slovenia) [Más de 80 m² 17](https://realhunt.co/es/cheap-houses/over-80-sqm-in-slovenia) [Más de 120 m² 13](https://realhunt.co/es/cheap-houses/over-120-sqm-in-slovenia)
 
 Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-slovenia)
 
 En libras y en dólares [Menos de 100.000 libras 9](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-slovenia)
 
-Por país [Estados Unidos 798](https://realhunt.co/es/homes/united-states) [Dinamarca 486](https://realhunt.co/es/homes/denmark) [Francia 364](https://realhunt.co/es/homes/france) [Suecia 260](https://realhunt.co/es/homes/sweden) [España 214](https://realhunt.co/es/homes/spain) [Italia 137](https://realhunt.co/es/homes/italy) [Grecia 128](https://realhunt.co/es/homes/greece) [Noruega 90](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Polonia 64](https://realhunt.co/es/homes/poland) [Sudáfrica 58](https://realhunt.co/es/homes/south-africa) [Tailandia 51](https://realhunt.co/es/homes/thailand) [Japón 46](https://realhunt.co/es/homes/japan) [Portugal 45](https://realhunt.co/es/homes/portugal) [Brasil 38](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Finlandia 34](https://realhunt.co/es/homes/finland) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Rumanía 15](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
+Por país [Estados Unidos 791](https://realhunt.co/es/homes/united-states) [Dinamarca 523](https://realhunt.co/es/homes/denmark) [Francia 397](https://realhunt.co/es/homes/france) [Suecia 260](https://realhunt.co/es/homes/sweden) [España 242](https://realhunt.co/es/homes/spain) [Italia 146](https://realhunt.co/es/homes/italy) [Grecia 138](https://realhunt.co/es/homes/greece) [Noruega 96](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Sudáfrica 66](https://realhunt.co/es/homes/south-africa) [Polonia 59](https://realhunt.co/es/homes/poland) [Tailandia 57](https://realhunt.co/es/homes/thailand) [Portugal 51](https://realhunt.co/es/homes/portugal) [Japón 46](https://realhunt.co/es/homes/japan) [Finlandia 42](https://realhunt.co/es/homes/finland) [Brasil 39](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Bulgaria 24](https://realhunt.co/es/homes/bulgaria) [Reino Unido 22](https://realhunt.co/es/homes/united-kingdom) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Rumanía 16](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 15 de estas 18 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 15 de estas 20 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (10), si.green-acres.com (4), bolha.com (2), green-acres.es (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (10), si.green-acres.com (6), bolha.com (2), green-acres.es (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Eslovenia](https://realhunt.co/es/alerts?country=Slovenia)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Slovenia#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Slovenia)
 

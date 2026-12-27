@@ -1,6 +1,6 @@
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 64 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 64 homes is €71,971 (€684 per m², from the 64 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 27 December 2026, RealHunt lists 59 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 59 homes is €72,885 (€724 per m², from the 59 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 64 |
-| Median asking price | €71,971 |
-| Median price per m² | €684 (64 homes with a known size) |
-| Median size | 127 m² |
+| Homes on RealHunt | 59 |
+| Median asking price | €72,885 |
+| Median price per m² | €724 (59 homes with a known size) |
+| Median size | 120 m² |
 | Cheapest and most expensive | €26,722 · €226,337 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
@@ -45,7 +45,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 64 homes, best score first
+## The 59 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -62,14 +62,6 @@ https://realhunt.co/deal/pl-bytom-57k-186977
 78 m² on the top floor of a small 1925 building in Dębowa Góra: four rooms, a white kitchen, a modern bathroom with a bath and access to a shared attic. Light floors and fresh walls, ready to live in; the buyer pays no commission. Asking 265,000 zł (about €60,547). At about €776/m² it is roughly 48% below the median asking price for flats in Sosnowiec (6,587 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-sosnowiec-61k-790712
-
-### Red-brick village house on a 3,900 m² plot near Namysłów
-
-€27,127 · Wilków, Namysłów · 200 m² · RealHunt score 93 · added 2026-12-06
-
-A red-brick house of about 200 m² on a large 3,900 m² plot in a quiet village near Namysłów, Opole, in need of complete renovation, with barns and outbuildings. Photos show a long brick house on a green lawn, a furnished living room and an old wooden balcony. Asking €27,127, about €136/m².
-
-https://realhunt.co/deal/pl-wilkow-house-27k-asfc
 
 ### 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy
 
@@ -102,38 +94,6 @@ https://realhunt.co/deal/pl-jedrzejow-54k-977114
 A 182 m² brick house in Kiełkuty, Małdyty municipality, on a 1,900 m² plot at the edge of the village next to open green space. It needs complete renovation. Photos show the house among lawns and trees, with forest and lakes nearby. Asking €31,579, about €174/m².
 
 https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m
-
-### Detached brick house on a 2,800 m² plot near Leżajsk
-
-€40,894 · Leżajsk, Subcarpathia · 200 m² · RealHunt score 92 · added 2026-12-06
-
-A detached house of about 200 m² on a large plot of around 28 ares near Leżajsk, private and quiet but with convenient access to the town. Photos from the air show a tall brick house with a long green lawn and gardens. Asking €40,894, about €204/m².
-
-https://realhunt.co/deal/pl-lezajsk-house-41k-ej8k
-
-### Detached house on a 3,400 m² plot in Winiary Dolne
-
-€45,211 · Winiary Dolne, Nowy Korczyn · 200 m² · RealHunt score 92 · added 2026-12-06
-
-A 200 m² detached house with 6 rooms in Winiary Dolne, Nowy Korczyn, on a large 3,398 m² plot of about 56 × 58 m, ready for modernisation. Photos show a white two-storey house among old trees and a big garden. Asking €45,211, about €226/m².
-
-https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t
-
-### Detached 5-room house from the 1980s in Jastrząb
-
-€51,635 · Jastrząb, Szydłowiec · 163 m² · RealHunt score 92 · added 2026-12-06
-
-A detached single-family house from the 1980s, renovated in 2008 and unused for some years, on a plot with trees and shrubs in Jastrząb. It needs substantial renovation. Photos show a three-storey house with balconies, a fireplace and large rooms. Asking €51,635, about €317/m².
-
-https://realhunt.co/deal/pl-jastrzab-house-52k-wpqr
-
-### 334 m² stone-and-timber house on two plots in Stromiec
-
-€55,866 · Stromiec, Białobrzegi · 334 m² · RealHunt score 92 · added 2026-12-06
-
-A residential building of about 334 m² with 6 rooms on Białobrzeska Street in Stromiec, Masovia, on two adjoining plots of 1,700 m² in all. Photos show a three-storey house with a stone ground floor, timber upper floors, a covered balcony, arched porches and a big lawn. Asking €55,866, about €167/m².
-
-https://realhunt.co/deal/pl-stromiec-house-56k-o70u
 
 ### Five-room flat in a 1904 building next to the medical university in Zabrze
 

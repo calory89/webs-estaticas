@@ -1,6 +1,6 @@
 # Casas baratas en Sudáfrica: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 58 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 58 casas es de 59.328 € (276 € por m², calculado con las 55 casas de superficie conocida); la más barata cuesta 21.997 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 66 casas en venta en Sudáfrica, revisadas una a una por una persona. En Sudáfrica, el precio de salida mediano de esas 66 casas es de 68.981 € (295 € por m², calculado con las 61 casas de superficie conocida); la más barata cuesta 21.997 € y la más cara, 227.255 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en Sudáfrica (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/south-africa · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/south-africa.json · PDF: h
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 58 |
-| Precio de salida mediano | 59.328 € |
-| Precio mediano por m² | 276 € (55 casas de superficie conocida) |
+| Casas en RealHunt | 66 |
+| Precio de salida mediano | 68.981 € |
+| Precio mediano por m² | 295 € (61 casas de superficie conocida) |
 | Superficie mediana | 236 m² |
 | La más barata y la más cara | 21.997 € · 227.255 € |
 | Nota RealHunt mediana (de 70 a 98) | 85 |
@@ -46,7 +46,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/south-africa
 
-## Las 58 casas, de mejor a peor nota
+## Las 66 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con huerto de frutales y vistas sobre Rocky Drift en White River
 
@@ -336,6 +336,22 @@ Una casa histórica de 1896 de aproximadamente 440 m² en Vrede, Free State, bel
 
 https://realhunt.co/es/deal/za-vrede-house-69k-dsr3
 
+### Casa reformada de 4 dormitorios con gran jardín en Kempton Park
+
+89.539 € · Kempton Park, Gauteng, South Africa · 220 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta casa reformada tiene cuatro dormitorios, dos baños y acabados modernos. La amplia parcela ofrece espacio exterior para niños, mascotas y reuniones. Piden 1.699.999 ZAR, unos 89.539 € (unos 407 €/m²).
+
+https://realhunt.co/es/deal/za-kempton-park-house-90k-6313
+
+### Casa de 3 dormitorios con alojamiento para personal en Sandton
+
+123.774 € · Sandton, Gauteng, South Africa · 249 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+La casa, bien conservada, está en una urbanización segura y cuenta con una zona de estar diáfana con chimenea decorativa. La estancia da a un patio cubierto para reuniones y la propiedad incluye alojamiento para el personal. Piden 2.350.000 ZAR, unos 123.774 € (unos 497 €/m²).
+
+https://realhunt.co/es/deal/za-sandton-house-124k-6316
+
 ### Casa de 3 dormitorios con baño en suite y apartamento independiente en Klerksdorp
 
 29.984 € · Klerksdorp, North West · 160 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
@@ -400,6 +416,14 @@ Una casa espaciosa de 4 dormitorios con 2 cuartos de baño en una parcela de 420
 
 https://realhunt.co/es/deal/za-tlhabane-west-house-59k-w9dm
 
+### Casa de cuatro dormitorios en una parcela de 1.497 m² en Rustenburg
+
+118.508 € · Rustenburg, North West, South Africa · 300 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta casa ejecutiva bien mantenida tiene cuatro dormitorios y 300 m² de superficie habitable. Se encuentra en una parcela de 1.497 m², en una zona descrita como tranquila y prestigiosa. Piden 2.250.000 ZAR, unos 118.508 € (unos 395 €/m²).
+
+https://realhunt.co/es/deal/za-rustenburg-house-119k-6289
+
 ### Casa de 4 dormitorios con piscina y dos apartamentos para familiares en Boksburg, Gauteng
 
 200.302 € · Boksburg, Gauteng · 336 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-10
@@ -423,6 +447,22 @@ https://realhunt.co/es/deal/za-gqeberha-character-house-pool-flatlet-227k
 Una casa familiar espaciosa de dos pisos en una calle tranquila en Motherwell NU5, Nelson Mandela Bay, con cinco dormitorios y tres baños, una cocina y un salón. Las fotos muestran un garaje doble y una cocina moderna. Se pide €46,114, alrededor de €278/m².
 
 https://realhunt.co/es/deal/za-motherwell-nu5-house-46k-5awt
+
+### Casa de cuatro dormitorios con acabados modernos en Uitenhage
+
+123.774 € · Uitenhage, Eastern Cape, South Africa · 272 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de ladrillo visto ofrece 272 m² de superficie habitable y una parcela de 1.399 m². Tiene cuatro dormitorios, dos baños, una cocina reformada y un lavadero independiente. Piden 2.350.000 ZAR, unos 123.774 € (unos 455 €/m²).
+
+https://realhunt.co/es/deal/za-uitenhage-house-124k-6294
+
+### Casa adosada reformada de tres dormitorios con jardines en Sandton
+
+123.774 € · Sandton, Gauteng, South Africa · 186 m² · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa adosada bien mantenida se ha reformado por completo y cuenta con una cocina moderna. Tiene jardines privados tanto en la parte delantera como en la trasera. Piden 2.350.000 ZAR, unos 123.774 € (unos 665 €/m²).
+
+https://realhunt.co/es/deal/za-sandton-townhouse-124k-6286
 
 ### Casa de 3 dormitorios con piscina y patio en Centurion, Gauteng
 
@@ -480,6 +520,14 @@ Esta casa de tres dormitorios en Duncanville ocupa una parcela de 2.018 m² y se
 
 https://realhunt.co/es/deal/za-vereeniging-house-131k-2400
 
+### Casa de tres dormitorios con piscina y jardín en Sandton
+
+176.444 € · Sandton, Gauteng, South Africa · 203 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa de tres dormitorios y dos baños tiene un solárium, un amplio jardín privado y piscina. La cocina abierta incluye una zona para desayunar y un lavadero independiente. Piden 3.350.000 ZAR, unos 176.444 € (unos 869 €/m²).
+
+https://realhunt.co/es/deal/za-sandton-house-176k-6310
+
 ### Casa de 3 dormitorios con piscina y vistas a la montaña en Cape Town, Western Cape
 
 158.550 € · Cape Town, Western Cape · 69 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
@@ -503,6 +551,22 @@ https://realhunt.co/es/deal/za-saint-helena-bay-house-182k-2394
 Esta casa adosada de 163 m² tiene tres dormitorios y dos baños, además de una cocina, salón y comedor de concepto abierto. La cocina incluye una placa de gas, despensa y zona de lavandería. La zona de estar da a un espacio de ocio con braai integrado, y la propiedad cuenta con una parcela de 380 m². El anuncio también indica que admite mascotas y que está cerca de colegios y de NWU. Piden 1.990.000 ZAR, unos 104.813 € (unos 643 €/m²).
 
 https://realhunt.co/es/deal/za-potchefstroom-townhouse-105k-2392
+
+### Adosado de dos dormitorios con jardín privado en Potchefstroom
+
+123.774 € · Potchefstroom, North West, South Africa · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Este adosado de dos dormitorios tiene dos baños y un jardín privado. Está en una urbanización segura y bien mantenida de Potchefstroom. Piden 2.350.000 ZAR, unos 123.774 €.
+
+https://realhunt.co/es/deal/za-potchefstroom-townhouse-124k-6305
+
+### Casa de tres dormitorios con jardín en Sandbaai
+
+184.082 € · Sandbaai, Western Cape, South Africa · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa de tres dormitorios está en una urbanización cerrada y segura. La cocina y las zonas de estar diáfanas dan a un patio cerrado con suelo de baldosas, y el jardín cuenta con elementos de agua y una barbacoa de obra. Piden 3.495.000 ZAR, unos 184.082 €.
+
+https://realhunt.co/es/deal/za-sandbaai-house-184k-6285
 
 ### Casa de tres dormitorios con despacho en una urbanización de Potchefstroom
 

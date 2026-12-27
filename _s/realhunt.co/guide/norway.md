@@ -36,7 +36,7 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [€93,317 · Updated Mountain-Village Home with Open Kitchen near Rondane, Folldal](https://realhunt.co/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · score 88 · 162 m² · 3 bed
 - [€121,595 · Well-Kept Family House with Large Garden and Two Terraces in Malm](https://realhunt.co/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · score 88 · 188 m² · 3 bed
 
-[All 90 homes in Norway](https://realhunt.co/homes/norway)
+[All 96 homes in Norway](https://realhunt.co/homes/norway)
 
 [Costs, taxes and sources for Norway](https://realhunt.co/costs/norway) · [Buying-cost calculator for Norway](https://realhunt.co/buying-costs/norway) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

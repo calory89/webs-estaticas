@@ -36,7 +36,7 @@ Tax on rental income: A non-resident who rents out a Danish home is taxed in Den
 - [€52,949 · Well-kept 244 m² villa with three living rooms in central Balling](https://realhunt.co/deal/dk-balling-house-53k-0cdb) · Balling, Spøttrup · score 96 · 244 m² · 7 bed
 - [€66,300 · Well-maintained 3-bedroom house with terrace and fireplace in Håsum, West Jutland](https://realhunt.co/deal/dk-haasum-modernised-house-garden-66k) · Håsum, West Jutland · score 96 · 155 m² · 3 bed
 
-[All 486 homes in Denmark](https://realhunt.co/homes/denmark)
+[All 523 homes in Denmark](https://realhunt.co/homes/denmark)
 
 [Costs, taxes and sources for Denmark](https://realhunt.co/costs/denmark) · [Buying-cost calculator for Denmark](https://realhunt.co/buying-costs/denmark) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

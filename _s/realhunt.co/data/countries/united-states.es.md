@@ -1,6 +1,6 @@
 # Casas baratas en Estados Unidos: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 798 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 798 casas es de 168.161 € (870 € por m², calculado con las 798 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 880.077 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 791 casas en venta en Estados Unidos, revisadas una a una por una persona. En Estados Unidos, el precio de salida mediano de esas 791 casas es de 170.964 € (871 € por m², calculado con las 791 casas de superficie conocida); la más barata cuesta 30.090 € y la más cara, 880.077 €. Los impuestos y gastos de compra suman alrededor del 2–5% del precio de una casa en Estados Unidos (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-states · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/united-states.json · PDF: 
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 798 |
-| Precio de salida mediano | 168.161 € |
-| Precio mediano por m² | 870 € (798 casas de superficie conocida) |
+| Casas en RealHunt | 791 |
+| Precio de salida mediano | 170.964 € |
+| Precio mediano por m² | 871 € (791 casas de superficie conocida) |
 | Superficie mediana | 191 m² |
 | La más barata y la más cara | 30.090 € · 880.077 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-states
 
-## Las 798 casas, de mejor a peor nota
+## Las 791 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental
 
@@ -82,14 +82,6 @@ Una casa lista para entrar de 3 dormitorios, 1 cuarto de baño de 1.440 pies cua
 
 https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt
 
-### Bungaló Craftsman de 1940 con apartamento en garaje en Shreveport
-
-41.200 € · Highland Stoner Hill, Shreveport, Louisiana · 189 m² · 3 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
-
-Un bungaló Craftsman de 1940 de 2.032 pies cuadrados (aproximadamente 189 m²) incluido un apartamento en garaje, con 3 dormitorios y 2 baños en el área Highland Stoner Hill de Shreveport, sombreado por árboles maduros. La renovación ha comenzado: nuevo panel de yeso colgado y cintado en casi toda la casa, y los suelos de madera noble originales están listos para ser restaurados. Las fotos muestran un porche cubierto con columnas ahusadas, una chimenea y grandes ventanas de madera originales. Se piden US$44.500 (aproximadamente €41.200), aproximadamente €218/m².
-
-https://realhunt.co/es/deal/us-shreveport-bungalow-41k-ijqd
-
 ### Casa de 4 dormitorios con chimenea en Oak Forest, Jackson
 
 46.199 € · Oak Forest, Jackson, Mississippi · 167 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
@@ -97,14 +89,6 @@ https://realhunt.co/es/deal/us-shreveport-bungalow-41k-ijqd
 Una casa de 1960 de 1.794 pies cuadrados (aproximadamente 167 m²) con 4 dormitorios y 2 cuartos de baño en Oak Forest, Jackson, con salón, cocina con armarios blancos, comedor y espacio interior adicional, en una parcela de 0,22 acres. Se vende tal cual. Las fotos muestran una casa larga de una sola planta, suelos de madera oscura, una chimenea blanca y habitaciones vacías listas para ocupar. Precio solicitado US$ 49.900 (aproximadamente 46.199 €), aproximadamente 277 €/m².
 
 https://realhunt.co/es/deal/us-jackson-house-46k-13hg
-
-### Amplia casa de 4 dormitorios con dos oficinas y porche en Shreveport
-
-46.292 € · Swanyea, Shreveport, Louisiana · 211 m² · 4 dormitorios · nota RealHunt 93 · añadida el 2026-12-06
-
-Una casa unifamiliar de 1953 de 2.272 pies cuadrados (aproximadamente 211 m²) con 4 dormitorios, 2,5 baños y dos habitaciones de oficina adicionales en Swanyea, Shreveport, con una cocina grande y un amplio espacio de estar; el techo y el calentador de agua tienen solo unos años. Se vende tal cual. Las fotos muestran una casa larga con porche cubierto, un gran jardín y árboles altos. Se piden US$50.000 (aproximadamente €46.292), aproximadamente €219/m².
-
-https://realhunt.co/es/deal/us-shreveport-house-46k-wney
 
 ### Casa de 4 dormitorios con techo nuevo y patio vallado en Johnstown
 
@@ -194,14 +178,6 @@ Una casa de 1920 de 1.950 pies cuadrados (aproximadamente 181 m²) con 3 dormito
 
 https://realhunt.co/es/deal/us-altoona-house-45k-surc
 
-### Casa de 1920 con 4 dormitorios y suelos de madera noble originales en Garden District de Alexandria
-
-45.366 € · Garden District, Alexandria, Louisiana · 185 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
-
-Una casa de 1920 de aproximadamente 1.995 pies cuadrados (aproximadamente 185 m²) con 4 dormitorios y 2 baños en el histórico Garden District de Alexandria, con hermosos suelos de madera noble originales y detalles arquitectónicos clásicos. Las fotos muestran un porche delantero de estilo artesano en un césped verde, una cocina larga con armarios vintage y habitaciones luminosas. Se piden US$49.000 (aproximadamente €45.366), aproximadamente €245/m².
-
-https://realhunt.co/es/deal/us-alexandria-house-45k-j961
-
 ### Casa de 4 dormitorios con suelos de madera noble y patio vallado en Jackson
 
 48.607 € · Nelson Place, Jackson, Mississippi · 156 m² · 4 dormitorios · nota RealHunt 92 · añadida el 2026-12-06
@@ -241,38 +217,6 @@ https://realhunt.co/es/deal/us-decatur-house-37k-e2vg
 Una casa de 1968 de 1.843 pies cuadrados (aproximadamente 171 m²) con 4 dormitorios y 2 cuartos de baño en Hillcrest, Shreveport, con varias áreas de estar, una cocina grande con muchos armarios, lote completamente vallado con acceso cerrado, aparcamiento fuera de calle y cubierto. Se vende en su estado actual. Las fotos muestran habitaciones con paneles de madera con techos de vigas y una escalera. Precio solicitado US$ 45.000 (aproximadamente 41.663 €), aproximadamente 244 €/m².
 
 https://realhunt.co/es/deal/us-shreveport-house-42k-cwia
-
-### Casa de tres niveles de 4.630 pies cuadrados cerca del centro de Goldsboro
-
-41.663 € · Goldsboro, North Carolina · 430 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Casa espaciosa de 4.630 pies cuadrados (aproximadamente 430 m²) en tres niveles construida en 1960 en un lote de 0,3 acres cerca del centro de Goldsboro, con espacio para hasta 7 dormitorios, 4 baños y cuartos de lavandería en dos plantas, suelos de madera originales y detalles arquitectónicos, un garaje separado y un cobertizo de almacenamiento. Necesita actualización en toda la propiedad. Las fotos muestran un porche de madera ornamentado, vidrieras y una gran escalera. Precio solicitado US$45.000 (aproximadamente €41.663), aproximadamente €97/m².
-
-https://realhunt.co/es/deal/us-goldsboro-house-42k-oh1q
-
-### Casa de dos plantas de 1890 con porche para actualizar en Elmira
-
-42.589 € · Standish Street, Elmira, New York · 189 m² · 3 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Una casa de dos plantas de 1890 de 2.032 pies cuadrados (aproximadamente 189 m²) con 3 dormitorios y un cuarto de baño en la calle Standish, Elmira, un proyecto para un comprador que quiere actualizar una vivienda. Las fotos muestran una casa azul con un amplio porche cubierto en una esquina, suelos de madera y grandes ventanas. Precio solicitado US$ 46.000 (aproximadamente 42.589 €), aproximadamente 225 €/m².
-
-https://realhunt.co/es/deal/us-elmira-house-43k-lz8y
-
-### Casa de 1905 con 4 dormitorios, techo nuevo y porche en Kankakee
-
-46.292 € · Hickory Street, Kankakee, Illinois · 175 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Casa de 1905 de 1.880 pies cuadrados (aproximadamente 175 m²) con 4 dormitorios y 2 baños completos en W Hickory Street, Kankakee, antiguamente dos unidades y ahora zonificada como unifamiliar, con una cocina grande, un sótano completo y un patio lateral; el techo, las canaletas y el porche fueron reemplazados en 2026. Necesita renovación en el interior. Las fotos muestran una casa azul gris alta bajo árboles grandes con un porche de madera nuevo. Precio solicitado US$50.000 (aproximadamente €46.292), aproximadamente €265/m².
-
-https://realhunt.co/es/deal/us-kankakee-house-46k-h9qf
-
-### Casa de ladrillo de 1907 con 6 dormitorios y techo más nuevo en Pittsburgh
-
-50.829 € · Suncrest Street, Pittsburgh, Pennsylvania · 201 m² · 6 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Casa de ladrillo de 1907 de 2.168 pies cuadrados (aproximadamente 201 m²) con 6 dormitorios y un baño en Suncrest Street, Pittsburgh, con entrada espaciosa, una sala grande, un comedor soleado, una cocina grande, cuatro dormitorios en el segundo piso y dos en el tercero, un sótano, un techo más nuevo y estacionamiento fuera de la calle. Necesita trabajos cosméticos. Las fotos muestran una casa de ladrillo rojo con porche y suelos de madera. Precio solicitado US$54.900 (aproximadamente €50.829), aproximadamente €253/m².
-
-https://realhunt.co/es/deal/us-pittsburgh-house-51k-p0xd
 
 ### Casa de 3 dormitorios actualizada y lista para entrar a vivir con garaje en Evansville
 

@@ -1,6 +1,6 @@
 # Cheap homes in Norway: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 90 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 90 homes is €183,008 (€2,672 per m², from the 89 homes with a known size); the cheapest costs €65,431 and the most expensive €262,780. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
+On 27 December 2026, RealHunt lists 96 homes for sale in Norway, each one checked by a person. In Norway, the median asking price of those 96 homes is €183,008 (€2,696 per m², from the 95 homes with a known size); the cheapest costs €65,431 and the most expensive €262,780. Taxes and fees add about 2.5–3% to the price of a home in Norway (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/norway · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.pdf
@@ -9,10 +9,10 @@ Also as JSON: https://realhunt.co/data/countries/norway.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 90 |
+| Homes on RealHunt | 96 |
 | Median asking price | €183,008 |
-| Median price per m² | €2,672 (89 homes with a known size) |
-| Median size | 72 m² |
+| Median price per m² | €2,696 (95 homes with a known size) |
+| Median size | 71 m² |
 | Cheapest and most expensive | €65,431 · €262,780 |
 | Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 2.5–3% of the price (as of 2026) |
@@ -50,7 +50,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/norway
 
-## The 90 homes, best score first
+## The 96 homes, best score first
 
 ### Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde
 
@@ -380,6 +380,14 @@ This 58 m² cabin has two bedrooms, a living room, kitchen and a bathroom, with 
 
 https://realhunt.co/deal/no-harstad-cabin-164k-001406
 
+### Three-Bedroom Cabin with Large Terrace in Froland
+
+€177,376 · Froland, Agder, Norway · 71 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This well-maintained cabin has three bedrooms, an open-plan living room and kitchen, and a bathroom. Its 102 m² sunny terrace overlooks a popular recreational area, with Førevann nearby for swimming, fishing and paddling. Asking NOK 1,890,000, about €177,376 (about €2,498/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-froland-cabin-177k-468185
+
 ### Modern cabin, annex and mountain views in Glåmos
 
 €205,532 · Glåmos, Trøndelag, Norway · 74 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
@@ -516,6 +524,14 @@ This 62 m² cabin has three bedrooms, a bathroom, and a terrace of about 70 m² 
 
 https://realhunt.co/deal/no-leirfjord-cabin-206k-666705
 
+### Log Cabin with Two Bedrooms and Views in Tverrelvdalen
+
+€206,470 · Tverrelvdalen, Finnmark, Norway · 66 m² · 2 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This well-kept log cabin, built in 2008, has two bedrooms, a loft and views from its hillside setting. The terrace was enlarged and renewed in 2020, and the property also has a 12 m² detached shed. Asking NOK 2,200,000, about €206,470 (about €3,128/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-tverrelvdalen-cabin-206k-582056
+
 ### Cabin with four bedrooms, sauna and mountain views in Østby
 
 €206,470 · Østby, Innlandet, Norway · 76 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -563,6 +579,22 @@ https://realhunt.co/deal/no-ljosland-cabin-215k-203739
 This well-kept 85 m² log cabin was built in 2009 and has two bedrooms, a bathroom and an open-plan living room and kitchen with a stove. It stands on a 1,509 m² plot and has a 40 m² terrace, views over Nystulvatnet, electricity and running water. The advert also mentions a car road to the property and hiking opportunities nearby. Asking NOK 2,750,000, about €258,088 (about €3,036/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-notodden-cabin-258k-293092
+
+### Two-Bedroom Cabin with Terrace in Åmli
+
+€158,606 · Åmli, Agder, Norway · 50 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+Built in 2011, this well-kept cabin has two bedrooms and a combined living room and kitchen. A 35 m² terrace, road access to the door, and nearby marked trails and groomed ski tracks add to its appeal. Asking NOK 1,690,000, about €158,606 (about €3,172/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-amli-cabin-159k-859140
+
+### Two-Bedroom Cabin with Lake Views in Nissedal
+
+€158,606 · Nissedal, Telemark, Norway · 45 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This cabin sits at about 700 metres above sea level and has views over Breilivatn and the surrounding mountain landscape. The property includes two bedrooms, a 47 m² terrace, an outdoor shed and a storehouse. Asking NOK 1,690,000, about €158,606 (about €3,525/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-nissedal-cabin-159k-287506
 
 ### Cabin with Three Bedrooms and Sunny Terrace in Nissedal
 
@@ -724,6 +756,14 @@ This 63 m² cabin has three bedrooms, a bathroom, and an open-plan kitchen and l
 
 https://realhunt.co/deal/no-drangedal-cabin-216k-305134
 
+### Modern Cabin with Four Sleeping Rooms in Åseral
+
+€233,686 · Åseral, Agder, Norway · 65 m² · 4 bedrooms · RealHunt score 74 · added 2026-12-27
+
+Built in 2019, this cabin has a living room with a wood-burning stove and a modern kitchen opening onto the outdoor area. It offers four sleeping rooms, a 35 m² terrace and a 417 m² leased plot. Asking NOK 2,490,000, about €233,686 (about €3,595/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-aseral-cabin-234k-888514
+
 ### Sheltered terraces and sauna cabin in Passebekk
 
 €248,702 · Passebekk, Buskerud, Norway · 71 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
@@ -763,6 +803,14 @@ https://realhunt.co/deal/no-aust-torpa-cabin-253k-758259
 This 61 m² half of a semi-detached cabin has two bedrooms, a bathroom, a separate toilet room, and an open living area with kitchen and dining space. The living room opens onto an approximately 18 m² terrace. The cabin has ski-in, ski-out access to Gålå Alpine Centre, with cross-country trails starting nearby and 630 km of prepared routes in the area. Asking NOK 2,000,000, about €187,700 (about €3,077/m²). The agent's condition report was not checked here, so read it before bidding.
 
 https://realhunt.co/deal/no-gala-cabin-188k-884860
+
+### Three-Bedroom Cabin with Hot Tub near Gongevann in Lunde
+
+€244,010 · Lunde, Telemark, Norway · 69 m² · 3 bedrooms · RealHunt score 72 · added 2026-12-27
+
+Built in 2014, this 69 m² cabin has three bedrooms, a 57 m² terrace and a wood-fired hot tub. It is close to Gongevann and has underfloor heating throughout the ground floor, a gas-fired system and solar panels. Asking NOK 2,600,000, about €244,010 (about €3,536/m²). The agent's condition report was not checked here, so read it before bidding.
+
+https://realhunt.co/deal/no-lunde-cabin-244k-274010
 
 ### Mountain views and sunny terrace cabin in Uvdal
 

@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: Por defecto, un no residente paga el 3
 - [150.535 € · Casa lista para entrar a vivir reformada con chimenea y porche envolvente en Cleveland, Ohio](https://realhunt.co/es/deal/us-cleveland-remodeled-house-wraparound-porch-fireplace-151k) · Cleveland, Ohio · nota 95 · 255 m² · 3 dorm.
 - [82.875 € · Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia Occidental](https://realhunt.co/es/deal/chapmanville-82875) · Chapmanville, Virginia Occidental · nota 95 · 176 m² · 2 dorm.
 - [78.426 € · Casa de 3 dormitorios actualizada en Huntington, Virginia Occidental](https://realhunt.co/es/deal/huntington-78426) · Huntington, Virginia Occidental · nota 95 · 150 m² · 3 dorm.
-- [41.200 € · Bungaló Craftsman de 1940 con apartamento en garaje en Shreveport](https://realhunt.co/es/deal/us-shreveport-bungalow-41k-ijqd) · Highland Stoner Hill, Shreveport, Louisiana · nota 93 · 189 m² · 3 dorm.
-- [46.292 € · Amplia casa de 4 dormitorios con dos oficinas y porche en Shreveport](https://realhunt.co/es/deal/us-shreveport-house-46k-wney) · Swanyea, Shreveport, Louisiana · nota 93 · 211 m² · 4 dorm.
 - [30.090 € · Casa lista para entrar de 3 dormitorios con patio privado en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-30k-dnjt) · 11th Ward, Johnstown, Pensilvania · nota 93 · 134 m² · 3 dorm.
+- [55.549 € · Casa de ladrillo de 1941 con 5 dormitorios y vidrieras de colores en Johnstown](https://realhunt.co/es/deal/us-johnstown-house-56k-cpjt) · Maple Avenue, Johnstown, Pensilvania · nota 93 · 242 m² · 5 dorm.
+- [46.199 € · Casa de 4 dormitorios con chimenea en Oak Forest, Jackson](https://realhunt.co/es/deal/us-jackson-house-46k-13hg) · Oak Forest, Jackson, Mississippi · nota 93 · 167 m² · 4 dorm.
 
-[Las 798 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
+[Las 791 casas en Estados Unidos](https://realhunt.co/es/homes/united-states)
 
 [Gastos, impuestos y fuentes de Estados Unidos](https://realhunt.co/es/costs/united-states) · [Calculadora de gastos de compra para Estados Unidos](https://realhunt.co/es/buying-costs/united-states) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

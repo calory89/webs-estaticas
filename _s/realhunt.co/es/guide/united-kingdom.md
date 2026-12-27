@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Los arrendadores no residentes pagan e
 - [95.509 € · Casa adosada de 2 dormitorios con patio cubierto en Bishop Auckland, County Durham](https://realhunt.co/es/deal/gb-bishop-auckland-terraced-family-home-covered-yard-96k) · Bishop Auckland, County Durham · nota 86 · 90 m² · 2 dorm.
 - [95.509 € · Casa adosada de 2 dormitorios en buen estado con patio trasero en Hunwick, County Durham](https://realhunt.co/es/deal/gb-hunwick-modern-terraced-house-enclosed-yard-96k) · Hunwick, County Durham, North East England · nota 86 · 80 m² · 2 dorm.
 
-[Las 19 casas en el Reino Unido](https://realhunt.co/es/homes/united-kingdom)
+[Las 22 casas en el Reino Unido](https://realhunt.co/es/homes/united-kingdom)
 
 [Gastos, impuestos y fuentes de Reino Unido](https://realhunt.co/es/costs/united-kingdom) · [Calculadora de gastos de compra para Reino Unido](https://realhunt.co/es/buying-costs/united-kingdom) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

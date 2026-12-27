@@ -1,6 +1,6 @@
 # Casas baratas en Noruega: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 90 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 90 casas es de 183.008 € (2.672 € por m², calculado con las 89 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 262.780 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 96 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 96 casas es de 183.008 € (2.696 € por m², calculado con las 95 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 262.780 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 90 |
+| Casas en RealHunt | 96 |
 | Precio de salida mediano | 183.008 € |
-| Precio mediano por m² | 2.672 € (89 casas de superficie conocida) |
-| Superficie mediana | 72 m² |
+| Precio mediano por m² | 2.696 € (95 casas de superficie conocida) |
+| Superficie mediana | 71 m² |
 | La más barata y la más cara | 65.431 € · 262.780 € |
 | Nota RealHunt mediana (de 70 a 98) | 81 |
 | Impuestos y gastos de compra | 2,5–3% del precio (cifras de 2026) |
@@ -50,7 +50,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/norway
 
-## Las 90 casas, de mejor a peor nota
+## Las 96 casas, de mejor a peor nota
 
 ### Casa cuidada de cinco dormitorios con cocina de 2021 y sala de jardín en Syvde
 
@@ -380,6 +380,14 @@ Esta cabaña de 58 m² tiene dos dormitorios, salón, cocina y baño, además de
 
 https://realhunt.co/es/deal/no-harstad-cabin-164k-001406
 
+### Cabaña de tres dormitorios con amplia terraza en Froland
+
+177.376 € · Froland, Agder, Norway · 71 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
+
+Esta cabaña bien cuidada tiene tres dormitorios, salón con cocina abierta y baño. Su terraza soleada de 102 m² da a una zona recreativa popular, y Førevann está cerca para nadar, pescar y remar. Piden 1.890.000 NOK, unos 177.376 € (unos 2.498 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-froland-cabin-177k-468185
+
 ### Cabaña moderna, anexo y vistas a la montaña en Glåmos
 
 205.532 € · Glåmos, Trøndelag, Norway · 74 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
@@ -516,6 +524,14 @@ Esta cabaña de 62 m² tiene tres dormitorios, un baño y una terraza de unos 70
 
 https://realhunt.co/es/deal/no-leirfjord-cabin-206k-666705
 
+### Cabaña de troncos con dos dormitorios y vistas en Tverrelvdalen
+
+206.470 € · Tverrelvdalen, Finnmark, Norway · 66 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
+
+Esta cabaña de troncos bien conservada, construida en 2008, tiene dos dormitorios, un altillo y vistas desde su ubicación en una ladera. La terraza se amplió y renovó en 2020, y la propiedad cuenta también con un cobertizo independiente de 12 m². Piden 2.200.000 NOK, unos 206.470 € (unos 3.128 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-tverrelvdalen-cabin-206k-582056
+
 ### Cabaña con cuatro dormitorios, sauna y vistas a la montaña en Østby
 
 206.470 € · Østby, Innlandet, Norway · 76 m² · 4 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
@@ -563,6 +579,22 @@ https://realhunt.co/es/deal/no-ljosland-cabin-215k-203739
 Esta cabaña de troncos bien conservada, de 85 m², se construyó en 2009 y tiene dos dormitorios, un baño y un salón con cocina diáfanos y estufa. Está en una parcela de 1.509 m² y cuenta con una terraza de 40 m², vistas a Nystulvatnet, electricidad y agua corriente. El anuncio también menciona acceso por carretera y rutas de senderismo en las proximidades. Piden 2.750.000 NOK, unos 258.088 € (unos 3.036 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
 
 https://realhunt.co/es/deal/no-notodden-cabin-258k-293092
+
+### Cabaña de dos dormitorios con terraza en Åmli
+
+158.606 € · Åmli, Agder, Norway · 50 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Construida en 2011, esta cabaña bien conservada tiene dos dormitorios y un salón con cocina integrada. Cuenta con una terraza de 35 m² y acceso por carretera hasta la puerta; cerca hay senderos señalizados y pistas de esquí de fondo preparadas. Piden 1.690.000 NOK, unos 158.606 € (unos 3.172 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-amli-cabin-159k-859140
+
+### Cabaña de dos dormitorios con vistas al lago en Nissedal
+
+158.606 € · Nissedal, Telemark, Norway · 45 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta cabaña se encuentra a unos 700 metros de altitud y ofrece vistas a Breilivatn y al paisaje montañoso de los alrededores. La propiedad cuenta con dos dormitorios, una terraza de 47 m², un cobertizo exterior y un almacén. Piden 1.690.000 NOK, unos 158.606 € (unos 3.525 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-nissedal-cabin-159k-287506
 
 ### Cabaña con tres dormitorios y terraza soleada en Nissedal
 
@@ -724,6 +756,14 @@ Esta cabaña de 63 m² tiene tres dormitorios, un baño y una cocina abierta al 
 
 https://realhunt.co/es/deal/no-drangedal-cabin-216k-305134
 
+### Cabaña moderna con cuatro dormitorios en Åseral
+
+233.686 € · Åseral, Agder, Norway · 65 m² · 4 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Construida en 2019, esta cabaña cuenta con salón con estufa de leña y cocina moderna con salida a la zona exterior. Ofrece cuatro dormitorios, una terraza de 35 m² y una parcela arrendada de 417 m². Piden 2.490.000 NOK, unos 233.686 € (unos 3.595 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-aseral-cabin-234k-888514
+
 ### Terrazas resguardadas y sauna en una cabaña de Passebekk
 
 248.702 € · Passebekk, Buskerud, Norway · 71 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
@@ -763,6 +803,14 @@ https://realhunt.co/es/deal/no-aust-torpa-cabin-253k-758259
 Esta mitad de una cabaña pareada, de 61 m², tiene dos dormitorios, un baño, un aseo independiente y una zona diáfana de salón, cocina y comedor. El salón da a una terraza de unos 18 m². La cabaña ofrece acceso directo a las pistas del centro alpino de Gålå; las rutas de esquí de fondo empiezan cerca y hay 630 km de recorridos preparados en la zona. Piden 2.000.000 NOK, unos 187.700 € (unos 3.077 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
 
 https://realhunt.co/es/deal/no-gala-cabin-188k-884860
+
+### Cabaña de tres dormitorios con bañera de hidromasaje junto a Gongevann en Lunde
+
+244.010 € · Lunde, Telemark, Norway · 69 m² · 3 dormitorios · nota RealHunt 72 · añadida el 2026-12-27
+
+Construida en 2014, esta cabaña de 69 m² tiene tres dormitorios, una terraza de 57 m² y una bañera de hidromasaje de leña. Está cerca de Gongevann y dispone de suelo radiante en toda la planta baja, un sistema de calefacción a gas y paneles solares. Piden 2.600.000 NOK, unos 244.010 € (unos 3.536 €/m²). No hemos revisado el informe técnico del agente: conviene leerlo antes de ofertar.
+
+https://realhunt.co/es/deal/no-lunde-cabin-244k-274010
 
 ### Cabaña con vistas a la montaña y terraza soleada en Uvdal
 

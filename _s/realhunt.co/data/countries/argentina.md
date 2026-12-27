@@ -1,6 +1,6 @@
 # Cheap homes in Argentina: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €112,428 (€760 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €186,896. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
+On 27 December 2026, RealHunt lists 7 homes for sale in Argentina, each one checked by a person. In Argentina, the median asking price of those 7 homes is €112,428 (€800 per m², from the 7 homes with a known size); the cheapest costs €71,063 and the most expensive €196,749. With 7 homes this is a small sample, so the median for Argentina is a rough guide.
 
 Source: RealHunt, https://realhunt.co/homes/argentina · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.pdf
@@ -11,9 +11,9 @@ Also as JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://
 | --- | --- |
 | Homes on RealHunt | 7 (small sample) |
 | Median asking price | €112,428 |
-| Median price per m² | €760 (7 homes with a known size) |
+| Median price per m² | €800 (7 homes with a known size) |
 | Median size | 120 m² |
-| Cheapest and most expensive | €71,063 · €186,896 |
+| Cheapest and most expensive | €71,063 · €196,749 |
 | Median RealHunt score (70 to 98) | 84 |
 | Date of these figures | 27 December 2026 |
 
@@ -45,7 +45,7 @@ https://realhunt.co/deal/ar-longchamps-house-85k-c8u9
 
 ### 4-bedroom house on two plots with a garden and barbecue in Avellaneda
 
-€186,896 · Avellaneda, Buenos Aires · 246 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
+€196,749 · Avellaneda, Buenos Aires · 246 m² · 4 bedrooms · RealHunt score 84 · added 2026-12-14
 
 A 5-room house in Avellaneda occupying two plots: one with a 3-car garage, a barbecue area and a garden, the other with a front garden, living and dining room, 3 bedrooms, kitchen and 2 bathrooms. Photos show leafy gardens and a classic interior. Asking €186,896, about €760/m².
 

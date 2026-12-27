@@ -1,6 +1,6 @@
 # Casas baratas en Argentina: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 112.428 € (760 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 186.896 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
+A 27 de diciembre de 2026, RealHunt publica 7 casas en venta en Argentina, revisadas una a una por una persona. En Argentina, el precio de salida mediano de esas 7 casas es de 112.428 € (800 € por m², calculado con las 7 casas de superficie conocida); la más barata cuesta 71.063 € y la más cara, 196.749 €. Con 7 casas la muestra es pequeña, así que la mediana de Argentina es solo orientativa.
 
 Fuente: RealHunt, https://realhunt.co/es/homes/argentina · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: https://realhunt.co/data/countries/argentina.es.pdf
@@ -11,9 +11,9 @@ También en JSON: https://realhunt.co/data/countries/argentina.json · PDF: http
 | --- | --- |
 | Casas en RealHunt | 7 (muestra pequeña) |
 | Precio de salida mediano | 112.428 € |
-| Precio mediano por m² | 760 € (7 casas de superficie conocida) |
+| Precio mediano por m² | 800 € (7 casas de superficie conocida) |
 | Superficie mediana | 120 m² |
-| La más barata y la más cara | 71.063 € · 186.896 € |
+| La más barata y la más cara | 71.063 € · 196.749 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
 | Fecha de estas cifras | 27 de diciembre de 2026 |
 
@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/ar-longchamps-house-85k-c8u9
 
 ### Casa de 4 dormitorios en dos parcelas con jardín y barbacoa en Avellaneda
 
-186.896 € · Avellaneda, Buenos Aires · 246 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
+196.749 € · Avellaneda, Buenos Aires · 246 m² · 4 dormitorios · nota RealHunt 84 · añadida el 2026-12-14
 
 Una casa de 5 habitaciones en Avellaneda que ocupa dos parcelas: una con garaje para 3 coches, zona de barbacoa y jardín, la otra con jardín delantero, sala de estar y comedor, 3 dormitorios, cocina y 2 baños. Las fotos muestran jardines frondosos e interior clásico. Precio solicitado 186.896 €, aproximadamente 760 €/m².
 

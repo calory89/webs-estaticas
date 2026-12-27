@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 - [93.317 € · Casa actualizada en pueblo de montaña con cocina abierta cerca de Rondane, Folldal](https://realhunt.co/es/deal/no-folldal-house-93k-st15) · Folldal, Innlandet · nota 88 · 162 m² · 3 dorm.
 - [121.595 € · Casa familiar bien cuidada con gran jardín y dos terrazas en Malm](https://realhunt.co/es/deal/no-malm-house-122k-jv6) · Malm, Steinkjer, Trøndelag · nota 88 · 188 m² · 3 dorm.
 
-[Las 90 casas en Noruega](https://realhunt.co/es/homes/norway)
+[Las 96 casas en Noruega](https://realhunt.co/es/homes/norway)
 
 [Gastos, impuestos y fuentes de Noruega](https://realhunt.co/es/costs/norway) · [Calculadora de gastos de compra para Noruega](https://realhunt.co/es/buying-costs/norway) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

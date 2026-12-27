@@ -1,22 +1,22 @@
 ﻿tipo,pais,region,casas_hasta_50000,parte_del_pais_pct,casas_hasta_30000,mas_barata_eur,precio_mediano_eur,pagina
-pais,Dinamarca,,62,13,9,17158,,https://realhunt.co/homes/denmark/under-50000
+pais,Dinamarca,,62,12,9,17158,,https://realhunt.co/homes/denmark/under-50000
 pais,Suecia,,38,15,7,17283,,https://realhunt.co/homes/sweden/under-50000
-pais,Italia,,33,24,13,12000,,https://realhunt.co/homes/italy/under-50000
-pais,Tailandia,,27,53,6,15065,,https://realhunt.co/homes/thailand/under-50000
-pais,Estados Unidos,,23,3,0,30090,,https://realhunt.co/homes/united-states/under-50000
-pais,Sudáfrica,,19,33,2,21997,,https://realhunt.co/homes/south-africa/under-50000
-pais,Francia,,18,5,1,28000,,https://realhunt.co/homes/france/under-50000
-pais,Polonia,,17,27,3,26722,,https://realhunt.co/homes/poland/under-50000
-pais,Bulgaria,,12,48,7,20450,,https://realhunt.co/homes/bulgaria/under-50000
+pais,Italia,,33,23,13,12000,,https://realhunt.co/homes/italy/under-50000
+pais,Tailandia,,27,47,6,15065,,https://realhunt.co/homes/thailand/under-50000
+pais,Sudáfrica,,19,29,2,21997,,https://realhunt.co/homes/south-africa/under-50000
+pais,Francia,,17,4,1,28000,,https://realhunt.co/homes/france/under-50000
+pais,Estados Unidos,,17,2,0,30090,,https://realhunt.co/homes/united-states/under-50000
+pais,Polonia,,14,24,2,26722,,https://realhunt.co/homes/poland/under-50000
 pais,Japón,,12,26,7,11380,,https://realhunt.co/homes/japan/under-50000
-pais,Brasil,,11,29,5,16139,,https://realhunt.co/homes/brazil/under-50000
-pais,Finlandia,,10,29,2,25000,,https://realhunt.co/homes/finland/under-50000
-pais,Grecia,,10,8,0,38000,,https://realhunt.co/homes/greece/under-50000
+pais,Brasil,,11,28,5,16139,,https://realhunt.co/homes/brazil/under-50000
+pais,Bulgaria,,11,46,6,26000,,https://realhunt.co/homes/bulgaria/under-50000
+pais,Finlandia,,10,24,2,25000,,https://realhunt.co/homes/finland/under-50000
+pais,Grecia,,10,7,0,38000,,https://realhunt.co/homes/greece/under-50000
 pais,Estonia,,6,35,2,29000,,https://realhunt.co/homes/estonia/under-50000
 pais,Alemania,,6,32,0,40000,,https://realhunt.co/homes/germany/under-50000
 pais,Bolivia,,5,28,0,39811,,https://realhunt.co/homes/bolivia/under-50000
-pais,Portugal,,5,11,0,41000,,https://realhunt.co/homes/portugal/under-50000
-pais,Rumanía,,5,33,0,32000,,https://realhunt.co/homes/romania/under-50000
+pais,Portugal,,5,10,0,41000,,https://realhunt.co/homes/portugal/under-50000
+pais,Rumanía,,5,31,0,32000,,https://realhunt.co/homes/romania/under-50000
 region,Estados Unidos,Pennsylvania,8,,,,42040,https://realhunt.co/homes/united-states/pennsylvania
 region,Suecia,Dalarna,7,,,,31020,https://realhunt.co/homes/sweden/dalarna
 region,Suecia,Värmland,7,,,,39883,https://realhunt.co/homes/sweden/varmland
@@ -24,7 +24,6 @@ region,Grecia,Crete,7,,,,45000,https://realhunt.co/homes/greece/crete
 region,Finlandia,Lapland,7,,,,46000,https://realhunt.co/homes/finland/lapland
 region,Italia,Calabria,6,,,,30000,https://realhunt.co/homes/italy/calabria
 region,Suecia,Västerbotten,6,,,,34286,https://realhunt.co/homes/sweden/vasterbotten
-region,Estados Unidos,Louisiana,6,,,,41663,https://realhunt.co/homes/united-states/louisiana
 region,Bulgaria,Vidin,6,,,,42000,https://realhunt.co/homes/bulgaria/vidin
 region,Tailandia,Nonthaburi,6,,,,43216,https://realhunt.co/homes/thailand/nonthaburi
 region,Dinamarca,Fjerritslev,5,,,,26676,https://realhunt.co/homes/denmark/fjerritslev
@@ -41,6 +40,7 @@ region,Italia,Sicily,3,,,,30000,https://realhunt.co/homes/italy/sicily
 region,Dinamarca,Aars,3,,,,30161,https://realhunt.co/homes/denmark/aars
 region,Japón,Wakayama,3,,,,34960,https://realhunt.co/homes/japan/wakayama
 region,Dinamarca,Løkken,3,,,,36863,https://realhunt.co/homes/denmark/lokken
+region,Estados Unidos,Louisiana,3,,,,36941,https://realhunt.co/homes/united-states/louisiana
 region,Suecia,Västra Götaland,3,,,,42966,https://realhunt.co/homes/sweden/vastra-gotaland
 region,Italia,Umbria,3,,,,43500,https://realhunt.co/homes/italy/umbria
 region,Tailandia,Pathum Thani,3,,,,43825,https://realhunt.co/homes/thailand/pathum-thani

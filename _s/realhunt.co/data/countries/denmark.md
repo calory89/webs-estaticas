@@ -1,6 +1,6 @@
 # Cheap homes in Denmark: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 486 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 486 homes is €89,100 (€546 per m², from the 484 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
+On 27 December 2026, RealHunt lists 523 homes for sale in Denmark, each one checked by a person. In Denmark, the median asking price of those 523 homes is €93,100 (€579 per m², from the 521 homes with a known size); the cheapest costs €17,158 and the most expensive €2,742,952. Taxes and fees add about 1.5–3% to the price of a home in Denmark (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/denmark · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://realhunt.co/data/countries/denmark.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/denmark.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 486 |
-| Median asking price | €89,100 |
-| Median price per m² | €546 (484 homes with a known size) |
-| Median size | 155 m² |
+| Homes on RealHunt | 523 |
+| Median asking price | €93,100 |
+| Median price per m² | €579 (521 homes with a known size) |
+| Median size | 154 m² |
 | Cheapest and most expensive | €17,158 · €2,742,952 |
-| Median RealHunt score (70 to 98) | 89 |
+| Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 1.5–3% of the price (as of 2026) |
 | Can foreigners buy? | Without Danish domicile or 5 years of past residence you need permission from the Department of Civil Affairs (Civilstyrelsen); EU/EEA citizens who live and are registered in Denmark can buy a permanent home without permission by signing a declaration to the Land Registration Court. Holiday homes (sommerhuse) need permission, which is only given to people with particularly strong ties to Denmark, such as many years of holidays there. |
 | Yearly property tax | Owners pay property value tax (ejendomsværdiskat) of 0.51% on 80% of the official valuation (1.4% above DKK 9.2 million) plus municipal land tax (grundskyld) at a rate set by each municipality, capped at 30 per mille of the land value. |
@@ -51,7 +51,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/denmark
 
-## The 486 homes, best score first
+## The 523 homes, best score first
 
 ### 198 m² family villa near the Limfjord for under €80k
 
@@ -2125,6 +2125,14 @@ An older villa from 1905 on Gl. Stationsvej in Hyllested, Djursland, with 150 m�
 
 https://realhunt.co/deal/dk-hyllested-house-57k-38db
 
+### Four-Bedroom Villa with Two Bathrooms in Hørdum
+
+€59,537 · Hørdum, North Jutland, Denmark · 149 m² · 4 bedrooms · RealHunt score 88 · added 2026-12-27
+
+This 149 m² villa has four bedrooms, two bathrooms and a spacious living room with views across open fields. Outside, it has a south-facing garden and partly covered tiled terrace, plus a 42 m² carport. Asking DKK 445,000, about €59,537 (about €400/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-hordum-villa-60k-6647
+
 ### 151 m² house with a workshop and large plot in Fjelsted on Funen
 
 €59,651 · Fjelsted, Harndrup · 151 m² · 5 bedrooms · RealHunt score 88 · added 2026-12-14
@@ -3085,6 +3093,14 @@ Built in 1964 and extended in 2020, this red brick villa has been well maintaine
 
 https://realhunt.co/deal/dk-skive-family-villa-garden-133k
 
+### Five-Bedroom Villa with Field Views and Garden in Nykøbing M
+
+€145,162 · Nykøbing M, North Jutland, Denmark · 215 m² · 5 bedrooms · RealHunt score 86 · added 2026-12-27
+
+This well-kept 215 m² villa has five rooms upstairs and downstairs, a basement and two bathrooms. The 846 m² plot includes a south-facing garden, partly covered terrace and garage, with views over fields. Asking DKK 1,085,000, about €145,162 (about €675/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-nykobing-m-villa-145k-6629
+
 ### Fjord views from the balcony of a spacious villa in Vesløs
 
 €146,500 · Vesløs, North Jutland, Denmark · 255 m² · 4 bedrooms · RealHunt score 86 · added 2026-12-27
@@ -3341,6 +3357,14 @@ A white villa of 180 m² from 1910, modernised over the years with its original 
 
 https://realhunt.co/deal/dk-nordborg-villa-146k-oo007
 
+### Spacious Five-Bedroom Villa with Garden in Fjerritslev
+
+€173,258 · Fjerritslev, North Jutland, Denmark · 251 m² · 5 bedrooms · RealHunt score 85 · added 2026-12-27
+
+This well-kept brick villa has five bedrooms, two bathrooms and a large upstairs living space. The garden and covered terrace provide outdoor space, and the home is close to the town centre. Asking DKK 1,295,000, about €173,258 (about €690/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-fjerritslev-villa-173k-6609
+
 ### South-facing plot and central location villa in Sønder Omme
 
 €73,584 · Sønder Omme, South Jutland, Denmark · 97 m² · 1 bedrooms · RealHunt score 84 · added 2026-12-27
@@ -3365,6 +3389,22 @@ A very well-kept 84 m² villa from 1962 on an 800 m² plot on a quiet street in 
 
 https://realhunt.co/deal/dk-brovst-95k-636ed8
 
+### Villa with 201 m² and a Private Garden in Ansager
+
+€133,522 · Ansager, South Jutland, Denmark · 201 m² · RealHunt score 84 · added 2026-12-27
+
+This well-maintained, single-storey villa has 201 m² of living area and spacious living rooms. The property has a private garden with sheltered corners and several terrace areas. Asking DKK 998,000, about €133,522 (about €664/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-ansager-villa-134k-6637
+
+### Modernised Brick Villa with Three Bedrooms in Uggelhuse
+
+€200,417 · Uggelhuse, East Jutland, Denmark · 210 m² · 3 bedrooms · RealHunt score 84 · added 2026-12-27
+
+This modernised brick villa has three bedrooms, two bathrooms and several living areas, including a room with a wood-burning stove. The 1,276 m² plot has a garden and terrace, and the home is heated by a heat pump. Asking DKK 1,498,000, about €200,417 (about €954/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-uggelhuse-villa-200k-6631
+
 ### 267 m² apartment with roof terrace on a cobbled street, Østerbro, Copenhagen
 
 €2,742,952 · Østerbro, Copenhagen · 267 m² · 5 bedrooms · RealHunt score 84 · added 2026-12-02
@@ -3372,6 +3412,14 @@ https://realhunt.co/deal/dk-brovst-95k-636ed8
 A 267 m² apartment on cobbled Willemoesgade in inner Østerbro with a large kitchen, a roof terrace with views over the city, a balcony and a green courtyard, near the Lakes and Kastellet.
 
 https://realhunt.co/deal/dk-copenhagen-osterbro-willemoesgade-54-20500k
+
+### Villa with Open-Field Views and Single-Storey Layout in Farstrup
+
+€92,984 · Farstrup, North Jutland, Denmark · 123 m² · RealHunt score 83 · added 2026-12-27
+
+This single-storey villa has 123 m² of living space and a garden with views over open fields. It is in Farstrup, with a grocery shop in the village and a school 1,500 metres away. Asking DKK 695,000, about €92,984 (about €756/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-farstrup-villa-93k-6657
 
 ### Large garden and updated interior villa in Bevtoft
 
@@ -3397,6 +3445,14 @@ This 150 m² villa from 1986 has four bedrooms, two bathrooms and a kitchen reno
 
 https://realhunt.co/deal/dk-andebolle-villa-171k-951
 
+### Red-Brick Villa with Four Bedrooms and Field Views in Jelling
+
+€208,712 · Jelling, South Jutland, Denmark · 184 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-27
+
+The 184 m² villa has four bedrooms, two bathrooms and a kitchen-dining area connected to a large living room. A south-facing terrace opens from the living room, and the property also has a garden, solar panels with a battery and several sheds. Asking DKK 1,560,000, about €208,712 (about €1,134/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-jelling-villa-209k-6618
+
 ### Timber-framed home with a carefully modernised interior in Havndrup
 
 €213,395 · Havndrup, Funen, Denmark · 269 m² · RealHunt score 83 · added 2026-12-27
@@ -3404,6 +3460,14 @@ https://realhunt.co/deal/dk-andebolle-villa-171k-951
 This 269 m² timber-framed home dates from 1857 and has eight rooms and two bathrooms on a 2,475 m² plot. It has been carefully modernised since 2018 while retaining its historic character, with a new kitchen and masonry stove, and the first floor was completed in 2023. Asking DKK 1,595,000, about €213,395 (about €793/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-havndrup-farmhouse-213k-1024
+
+### Villa with 5 bedrooms and 207 m² of outbuildings in Janderup
+
+€213,796 · Janderup, South Jutland, Denmark · 209 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 209 m² villa has five bedrooms, two living rooms and two bathrooms. Its 2,131 m² plot includes a garden, courtyard and 207 m² of outbuildings, including a workshop and garage. Asking DKK 1,598,000, about €213,796 (about €1,023/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-janderup-villa-214k-6592
 
 ### 204 m² two-storey apartment in a five-home building, Charlottenlund, Copenhagen
 
@@ -3437,6 +3501,14 @@ The old railway house just north of Tylstrup: 70 m² beautifully modernised, wit
 
 https://realhunt.co/deal/dk-tylstrup-80k-3cfe80
 
+### Villa with Enclosed Garden and Garage in Karup J
+
+€86,295 · Karup J, West Jutland, Denmark · 112 m² · RealHunt score 82 · added 2026-12-27
+
+The 112 m² villa has a 14 m² sunroom and a 45 m² basement with several possible uses. It also has an enclosed garden, a closed garage and district heating. Asking DKK 645,000, about €86,295 (about €770/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-karup-j-villa-86k-6579
+
 ### Easy-living garden townhouse in quiet Herborg
 
 €89,100 · Herborg, West Jutland · 79 m² · 2 bedrooms · RealHunt score 82 · added 2026-10-05
@@ -3460,6 +3532,14 @@ https://realhunt.co/deal/dk-nykobing-m-house-140k-1100
 A bright, well-kept villa in the village of Sæby, a short drive from Høng in West Zealand, registered as a villa for year-round living and described as ready to move into. 101 m² from 1948 with a modern white handle-free kitchen open to the dining area, a roomy living room, three rooms including a first floor with skylights, and a bathroom with a separate shower. Outside there is a large wooden terrace, an easy green garden on a 491 m² plot, a carport and open views over the fields. Asking 1,195,000 DKK (about €160,000), around €1,585/m². Owner costs 1,291 DKK a month (about €173).
 
 https://realhunt.co/deal/dk-hoeng-saeby-move-in-ready-villa-1195k-dkk
+
+### Move-In-Ready Villa with Garden and Cellar in Tårs
+
+€166,569 · Tårs, North Jutland, Denmark · 169 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This well-maintained villa is described as ready to move into, with bright rooms and a layout across three floors. It has a garden, a modern bathroom and a large open-plan kitchen and dining area. Asking DKK 1,245,000, about €166,569 (about €986/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-tars-villa-167k-6603
 
 ### Panoramic fjord views from a rural farmhouse in Spøttrup
 
@@ -3517,6 +3597,30 @@ An 8-room mansion apartment of 207 m² with over 3 m ceiling height, stucco ceil
 
 https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-44-16995k
 
+### Brick Villa with Conservatory and 1,000 m² Garden in Juelsminde
+
+€112,978 · Juelsminde, East Jutland, Denmark · 125 m² · RealHunt score 81 · added 2026-12-27
+
+This 125 m² brick villa was extensively renovated in 2013 and has a conservatory of about 30 m². The property also includes a 37 m² garage and a 1,000 m² garden. Asking DKK 844,444, about €112,978 (about €904/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-juelsminde-villa-113k-6583
+
+### Villa with West-Facing Terrace and 100 m² Cellar in Jerslev J
+
+€119,742 · Jerslev J, North Jutland, Denmark · 127 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 127 m² villa has three bedrooms, a closed garden and a west-facing terrace. The 100 m² basement includes a former salon, laundry room and storage rooms, and the home has a 20 m² garage. Asking DKK 895,000, about €119,742 (about €943/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-jerslev-j-villa-120k-6653
+
+### Three-Bedroom Villa with Garage and Workshop in Balling
+
+€133,121 · Balling, West Jutland, Denmark · 153 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 153 m² villa has three bedrooms, a kitchen-dining area and a bright living room. Outside, it offers a terrace, a 32 m² garage, a workshop and sheds, with schools, childcare, activities and shops nearby. Asking DKK 995,000, about €133,121 (about €870/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-balling-villa-133k-6586
+
 ### Well kept historic home near beach and nature in Tornby
 
 €133,121 · Tornby, North Jutland, Denmark · 136 m² · RealHunt score 81 · added 2026-12-27
@@ -3524,6 +3628,14 @@ https://realhunt.co/deal/dk-copenhagen-frederiksberg-b-lowsvej-44-16995k
 This 136 m² home was built in 1877 and has four rooms and two bathrooms. The advert describes it as well kept inside and out, with a 933 m² plot, and says the beach, school, childcare, shops and train connection are within walking distance. Asking DKK 995,000, about €133,121 (about €979/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-tornby-villa-133k-1035
+
+### Updated Villa on a 1,147 m² Plot in Ålbæk
+
+€139,811 · Ålbæk, North Jutland, Denmark · 149 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This maintained, partly modernised villa offers 149 m² of living space on a 1,147 m² plot. The listing describes a quiet setting in Ålbæk, with a short distance to a beach, natural areas and shops. Asking DKK 1,045,000, about €139,811 (about €938/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-albaek-villa-140k-6604
 
 ### Move-in ready villa with sunny terrace in Brande
 
@@ -3533,6 +3645,22 @@ This 155 m² villa has five rooms and sits on an 864 m² plot. The advert descri
 
 https://realhunt.co/deal/dk-brande-villa-154k-958
 
+### Older Villa with Garden and Pond Views in Dianalund
+
+€159,879 · Dianalund, West Zealand, Denmark · 173 m² · 2 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This older 173 m² villa has a garden with fruit trees and several terrace areas. The listing describes views over the village pond, a kitchen with appliances and a living room with a newer wood-burning stove. Asking DKK 1,195,000, about €159,879 (about €924/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-dianalund-villa-160k-6617
+
+### Villa with Garden and Workshop in Struer
+
+€173,258 · Struer, West Jutland, Denmark · 152 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This 152 m² home has a large living room with a wood-burning stove and direct access to a conservatory overlooking the garden. There are four bedrooms, two bathrooms, a garage and a workshop. Asking DKK 1,295,000, about €173,258 (about €1,140/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-struer-villa-173k-6648
+
 ### Rural Villa with Outbuildings and Landscape Views in Gudhjem
 
 €186,637 · Gudhjem, Bornholm, Denmark · 182 m² · RealHunt score 81 · added 2026-12-27
@@ -3541,6 +3669,14 @@ This 182 m² villa has eight rooms and sits on a 3,786 m² plot in Studeby. The 
 
 https://realhunt.co/deal/dk-gudhjem-villa-187k-1093
 
+### Villa with Four Bedrooms and Two Bathrooms in Marstrup
+
+€190,651 · Marstrup, South Jutland, Denmark · 148 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+The home has been renovated from floor to roof since 2008 and is described as ready to move into. It offers a bright combined kitchen, dining and living space with a wood-burning stove, plus a garden, garage and covered terrace. Asking DKK 1,425,000, about €190,651 (about €1,288/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-marstrup-villa-191k-6634
+
 ### Well kept spacious family villa with seven rooms in Tarm
 
 €193,327 · Tarm, West Jutland, Denmark · 196 m² · RealHunt score 81 · added 2026-12-27
@@ -3548,6 +3684,22 @@ https://realhunt.co/deal/dk-gudhjem-villa-187k-1093
 This 196 m² villa was built in 1971 and has seven rooms and one bathroom on an 805 m² plot. The advert describes it as well kept and ready to move into, with generous living areas, two entrances and a practical utility area. Asking DKK 1,445,000, about €193,327 (about €986/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-tarm-villa-193k-1048
+
+### Modern Two-Storey Villa with Open-Plan Living in Skibbild
+
+€213,395 · Skibbild, West Jutland, Denmark · 218 m² · RealHunt score 81 · added 2026-12-27
+
+This 218 m² villa is described as ready to move into and has two floors. Its open-plan kitchen and dining area connects to the living room, and the home has an air-to-water heat pump and underfloor heating across most of the ground floor. Asking DKK 1,595,000, about €213,395 (about €979/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-skibbild-villa-213k-6652
+
+### Four-Bedroom Villa with West-Facing Garden in Marstrup
+
+€226,774 · Marstrup, South Jutland, Denmark · 160 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This renovated single-storey home has 160 m² of living space, four bedrooms and an open kitchen-dining area connected to the living room. The west-facing garden and large terrace are linked to the living areas. Asking DKK 1,695,000, about €226,774 (about €1,417/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-marstrup-villa-227k-6639
 
 ### Fifth-floor 74 m² apartment with glazed balcony and open views, Frederiksberg, Copenhagen
 
@@ -3613,6 +3765,54 @@ This 130 m² home, built in 1909, has three bedrooms, one bathroom and original 
 
 https://realhunt.co/deal/dk-millinge-house-134k-1030
 
+### Energy-Efficient Villa with 1,005 m² Plot in Hirtshals
+
+€146,500 · Hirtshals, North Jutland, Denmark · 146 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This well-kept, single-storey villa has 146 m² of living space and three potential bedrooms. It has an A2010 energy label, solar heating and an air-to-water heat pump, on a 1,005 m² plot. Asking DKK 1,095,000, about €146,500 (about €1,003/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-hirtshals-villa-146k-6621
+
+### Farmhouse with 250 m² Multi-Building in Holstebro
+
+€159,879 · Holstebro, West Jutland, Denmark · 145 m² · RealHunt score 80 · added 2026-12-27
+
+The 145 m² home is described as move-in ready, with bright living spaces and a functional layout. The property also has a 2,517 m² plot and a multi-purpose building of about 250 m². Asking DKK 1,195,000, about €159,879 (about €1,103/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-holstebro-farmhouse-160k-6632
+
+### Villa with 3 bedrooms and a south-facing terrace in Vamdrup
+
+€159,879 · Vamdrup, South Jutland, Denmark · 118 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
+
+The 118 m² villa has a bright kitchen-diner, a living room, three bedrooms and two bathrooms. A south-facing terrace, carport and storage shed are included, and Bønstrup Lake is nearby. Asking DKK 1,195,000, about €159,879 (about €1,355/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-vamdrup-villa-160k-6597
+
+### Renovated Farmhouse with 1,100 m² Outbuildings in Tostrup
+
+€186,637 · Tostrup, West Jutland, Denmark · 165 m² · RealHunt score 80 · added 2026-12-27
+
+The 165 m² farmhouse was extensively renovated in 2023 and stands on a 7,785 m² plot. More than 1,100 m² of outbuildings include stables, machinery sheds and a barn. Asking DKK 1,395,000, about €186,637 (about €1,131/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-tostrup-farmhouse-187k-6614
+
+### Five-Room Family Villa with Garden in Kruså
+
+€200,016 · Kruså, South Jutland, Denmark · 147 m² · RealHunt score 80 · added 2026-12-27
+
+The 147 m² villa has five rooms, a large bright living room and two bathrooms across one and a half floors. It stands on a 964 m² plot with a garden, south-facing balcony and carport with a storage shed. Asking DKK 1,495,000, about €200,016 (about €1,361/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-krusa-villa-200k-6626
+
+### Well-Maintained Four-Bedroom Villa in Brovst
+
+€213,395 · Brovst, North Jutland, Denmark · 171 m² · 4 bedrooms · RealHunt score 80 · added 2026-12-27
+
+This 171 m² villa has four bedrooms, including three children's rooms and a bedroom with a large wardrobe wall. The kitchen has a dining area, and the bathroom was renovated in 2021 with underfloor heating. Asking DKK 1,595,000, about €213,395 (about €1,248/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-brovst-villa-213k-6581
+
 ### Open Field Views from a Classic Brick Villa in Juelsminde
 
 €226,774 · Juelsminde, East Jutland, Denmark · 158 m² · RealHunt score 80 · added 2026-12-27
@@ -3661,6 +3861,14 @@ A move-in-ready 123 m² mansion apartment from 1903: impressive ceiling height, 
 
 https://realhunt.co/deal/dk-copenhagen-osterbro-faksegade-3-9850k
 
+### Modernised Two-Bedroom Villa with Wood Stove in Nakskov
+
+€102,349 · Nakskov, Lolland, Denmark · 106 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This centrally located villa has 106 m² of living space and has been modernised over time. It includes underfloor heating on the ground floor, a wood-pellet boiler and a wood-burning stove. Asking DKK 765,000, about €102,349 (about €966/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-nakskov-villa-102k-6610
+
 ### Renovated rural home near the Baltic Sea in Dannemare
 
 €146,500 · Dannemare, Lolland, Denmark · 142 m² · RealHunt score 79 · added 2026-12-27
@@ -3677,6 +3885,14 @@ This 125 m² villa from 1952 sits on a 1,114 m² plot with a garden. The advert 
 
 https://realhunt.co/deal/dk-langa-villa-160k-978
 
+### Modernised Villa with South-Facing Garden in Tvis
+
+€179,948 · Tvis, West Jutland, Denmark · 93 m² · 2 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This modernised 93 m² villa has two bedrooms, a renovated bathroom and an open kitchen, dining and living area. A tiled terrace and south-facing garden extend the living space outdoors. Asking DKK 1,345,000, about €179,948 (about €1,935/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-tvis-villa-180k-6580
+
 ### Renovated Villa with Terraces and Garage in Brovst
 
 €200,016 · Brovst, North Jutland, Denmark · 114 m² · RealHunt score 79 · added 2026-12-27
@@ -3684,6 +3900,14 @@ https://realhunt.co/deal/dk-langa-villa-160k-978
 The villa was thoroughly renovated in 2012 and has a 713 m² plot, two bathrooms and a covered terrace. Its ground floor includes a kitchen dining area, living room, bedroom and another room, while the lower level has three multipurpose rooms. Shops, schools and other town facilities are within short walking distance. Asking DKK 1,495,000, about €200,016 (about €1,755/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-brovst-villa-200k-1086
+
+### Rural Farmhouse with Open-Field Views near Solbjerg
+
+€213,395 · Solbjerg, East Jutland, Denmark · 164 m² · RealHunt score 79 · added 2026-12-27
+
+This 164 m² country property sits in a quiet rural setting with views over open fields and wildlife nearby. Solbjerg’s facilities are described as just a few minutes away. Asking DKK 1,595,000, about €213,395 (about €1,301/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-solbjerg-farmhouse-213k-6643
 
 ### Expansive 1.5-hectare plot with farmhouse in Nørager
 
@@ -3765,6 +3989,46 @@ A 129 m² apartment on Strandvejen with three bedrooms, large regular rooms, goo
 
 https://realhunt.co/deal/dk-copenhagen-osterbro-strandvejen-95-8795k
 
+### Well-Kept Two-Bedroom Townhouse with Terrace in Pandrup
+
+€146,500 · Pandrup, North Jutland, Denmark · 82 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This well-maintained townhouse has a bright interior and an open-plan kitchen and living room. It has a tiled terrace and is close to shops, bus connections and other town facilities. Asking DKK 1,095,000, about €146,500 (about €1,787/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-pandrup-townhouse-146k-6613
+
+### Two-Storey Villa with a Roof Replaced in 2020 in Gjerlev
+
+€159,879 · Gjerlev, East Jutland, Denmark · 130 m² · RealHunt score 78 · added 2026-12-27
+
+This well-maintained, two-storey villa offers 130 m² of living space and a practical layout. Its roof was replaced in 2020, and the kitchen has green-toned finishes. Asking DKK 1,195,000, about €159,879 (about €1,230/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-gjerlev-villa-160k-6587
+
+### Four-Bedroom Villa with Cellar and Wood Stove in Vejle
+
+€170,582 · Vejle, South Jutland, Denmark · 122 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This villa offers 122 m² of living space and a 40 m² cellar in a quiet, scenic setting. Features include a kitchen from 2018, a wood-burning stove and improvements to the roof and windows. Asking DKK 1,275,000, about €170,582 (about €1,398/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-vejle-villa-171k-6612
+
+### Well-Maintained Villa with 91 m² Cellar in Kolding
+
+€173,258 · Kolding, South Jutland, Denmark · 91 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This maintained villa has 91 m² of living area and a further 91 m² basement for flexible use. It is centrally located in Vonsild, near a school, childcare and shops. Asking DKK 1,295,000, about €173,258 (about €1,904/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-kolding-villa-173k-6599
+
+### House with Garden, Garage and Three Basement Rooms in Varde
+
+€185,299 · Varde, South Jutland, Denmark · 118 m² · RealHunt score 78 · added 2026-12-27
+
+The 118 m² home has a large kitchen-dining room with direct access to the garden and a bright living room. The garden includes a covered retreat, and the house has a basement with three utility rooms and a closed garage. Asking DKK 1,385,000, about €185,299 (about €1,570/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-varde-house-185k-6656
+
 ### Wooden home with underfloor heating and field views in Hjørring
 
 €186,637 · Hjørring, North Jutland, Denmark · 139 m² · RealHunt score 78 · added 2026-12-27
@@ -3780,6 +4044,14 @@ https://realhunt.co/deal/dk-hjorring-house-187k-993
 This well-kept, move-in-ready home has 107 m² across three floors, with three rooms and two bathrooms. Built in 1948, it sits on a 312 m² plot in central Herning, close to the pedestrian street, shops, schools, childcare and public transport. Asking DKK 1,595,000, about €213,395 (about €1,994/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
 
 https://realhunt.co/deal/dk-herning-townhouse-213k-1020
+
+### Well-Maintained Villa with 30 m² Garage in Horsens
+
+€220,085 · Horsens, East Jutland, Denmark · 91 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This well-maintained single-storey villa has 91 m² of living space, a garden and a 30 m² garage. It is in Dagnæs, within short distance of schools, childcare, shops and sports facilities. Asking DKK 1,645,000, about €220,085 (about €2,419/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-horsens-villa-220k-6607
 
 ### 63 m² apartment near the new metro and Valbyparken, Sydhavn, Copenhagen
 
@@ -3933,6 +4205,22 @@ A 94 m² apartment with mansion details in a 1932 red-brick building in central 
 
 https://realhunt.co/deal/dk-copenhagen-valby-toftegards-all-45-6475k
 
+### Villa with 105 m² on a 577 m² plot in Nykøbing Sjælland
+
+€200,016 · Nykøbing Sjælland, West Zealand, Denmark · 105 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+The 105 m² single-storey villa was built in 1975 and stands on a 577 m² plot. The listing places it close to Nykøbing's town centre, schools, childcare and public transport. Asking DKK 1,495,000, about €200,016 (about €1,905/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-nykobing-sjaelland-villa-200k-6596
+
+### Modernised Single-Storey Villa with Sunroom in Idestrup
+
+€220,085 · Idestrup, Lolland, Denmark · 126 m² · RealHunt score 76 · added 2026-12-27
+
+This 126 m² single-storey villa has a living room, a kitchen with dining space and a sunroom. The listing also describes a garden and a central location in Idestrup. Asking DKK 1,645,000, about €220,085 (about €1,747/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-idestrup-villa-220k-6620
+
 ### Bright 48 m² apartment with east and west light on a quiet street, Valby, Copenhagen
 
 €400,739 · Valby, Copenhagen · 48 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-02
@@ -3940,3 +4228,11 @@ https://realhunt.co/deal/dk-copenhagen-valby-toftegards-all-45-6475k
 A bright second-floor apartment of 48 m² with light from both east and west, a functional plan and good public transport, on a very quiet street.
 
 https://realhunt.co/deal/dk-copenhagen-valby-langagervej-13c-2995k
+
+### Renovated Villa with Cellar and Terrace in Maribo
+
+€227,309 · Maribo, Lolland, Denmark · 87 m² · RealHunt score 75 · added 2026-12-27
+
+This 87 m² villa has been completely renovated within the last two to three years. It includes a 75 m² usable cellar, a modern kitchen open to the living room, a wood-burning stove and a partly covered wooden terrace. Asking DKK 1,699,000, about €227,309 (about €2,613/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-maribo-villa-227k-6582

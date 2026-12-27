@@ -1,8 +1,8 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
-band,under 30 km,0,30,1121,129300,856,1096,85,,
-band,30 to 60 km,30,60,1192,106500,779,1165,85,,
-band,60 to 100 km,60,100,744,107000,769,731,83,,
-band,100 km or more,100,,157,121086,810,154,82,,
+band,under 30 km,0,30,1164,133000,867,1138,85,,
+band,30 to 60 km,30,60,1264,109889,806,1233,84,,
+band,60 to 100 km,60,100,767,110000,798,753,83,,
+band,100 km or more,100,,164,126986,854,160,82,,
 country,Bolivia,,,18,,,,,7,94
 country,Ecuador,,,18,,,,,8,94
 country,Argentina,,,7,,,,,14,86
@@ -10,32 +10,32 @@ country,Netherlands,,,18,,,,,14,100
 country,Colombia,,,5,,,,,16,100
 country,Mexico,,,9,,,,,20,100
 country,Tunisia,,,14,,,,,21,64
-country,Thailand,,,51,,,,,22,92
+country,Thailand,,,57,,,,,22,91
 country,Dominican Republic,,,6,,,,,25,100
-country,Romania,,,15,,,,,26,87
+country,Romania,,,16,,,,,26,88
 country,Senegal,,,10,,,,,26,100
 country,Panama,,,36,,,,,27,86
-country,United Kingdom,,,19,,,,,27,79
-country,Slovenia,,,18,,,,,31,100
-country,United States,,,798,,,,,31,80
-country,Greece,,,128,,,,,33,88
+country,United Kingdom,,,22,,,,,29,82
+country,Slovenia,,,20,,,,,31,100
+country,United States,,,791,,,,,31,80
+country,Greece,,,138,,,,,33,88
 country,Japan,,,45,,,,,34,89
-country,Denmark,,,483,,,,,35,86
+country,South Africa,,,64,,,,,34,59
+country,Denmark,,,520,,,,,35,86
 country,Uruguay,,,12,,,,,35,75
-country,South Africa,,,56,,,,,36,59
-country,Spain,,,214,,,,,42,75
-country,Italy,,,132,,,,,45,70
+country,Spain,,,242,,,,,39,76
+country,Finland,,,42,,,,,45,62
+country,Italy,,,141,,,,,45,72
 country,Ireland,,,5,,,,,50,60
+country,Brazil,,,39,,,,,53,56
 country,Estonia,,,17,,,,,53,82
-country,Finland,,,34,,,,,53,56
 country,Sweden,,,256,,,,,53,63
-country,Brazil,,,38,,,,,56,55
-country,France,,,365,,,,,59,52
+country,France,,,398,,,,,57,54
 country,Canada,,,75,,,,,62,45
-country,Norway,,,90,,,,,63,50
-country,Poland,,,64,,,,,64,44
-country,Portugal,,,45,,,,,64,47
+country,Norway,,,96,,,,,63,49
+country,Portugal,,,51,,,,,64,47
 country,Germany,,,19,,,,,66,32
+country,Poland,,,59,,,,,68,41
 country,Serbia,,,8,,,,,68,50
 country,Chile,,,7,,,,,69,29
 country,Switzerland,,,10,,,,,71,30

@@ -179,14 +179,6 @@ A house with 308 m² built on a flat 612 m² lot about 150 m from the town park 
 
 https://realhunt.co/deal/pa-sora-house-148k-8zre
 
-### 2-bedroom house steps from the pool in Río Hato
-
-€66,767 · Río Hato, Coclé · 118 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-14
-
-A welcoming 70 m² house with 2 bedrooms and 2 bathrooms in Ibiza at the Pool, Río Hato, with a swimming pool a few steps away, ideal as a holiday or permanent home. Photos show a modern white house by the pool and a stylish interior. Asking €66,767, about €566/m².
-
-https://realhunt.co/deal/pa-rio-hato-house-67k-1p1h
-
 ### Furnished three-bedroom house with a garden 15 minutes from the beaches in Las Tablas
 
 €116,779 · Las Tablas, Panama · 200 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-20
@@ -218,6 +210,14 @@ https://realhunt.co/deal/pa-san-miguelito-house-121k-6zn4
 A house of about 107 m² on a plot of about 190 m² in Quintas del Pacífico, a gated community with security, a swimming pool, trails and a playground in La Chorrera (Panamá Oeste), west of Panama City across the canal. Two bedrooms, a bathroom, a living room, a dining room, a kitchen, a covered laundry, a terrace and a parking space. Asking about €70,108 (Green-Acres conversion from US dollars), about €655/m².
 
 https://realhunt.co/deal/pa-la-chorrera-house-70k-m5pe
+
+### 2-bedroom house steps from the pool in Río Hato
+
+€70,267 · Río Hato, Coclé · 118 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-14
+
+A welcoming 70 m² house with 2 bedrooms and 2 bathrooms in Ibiza at the Pool, Río Hato, with a swimming pool a few steps away, ideal as a holiday or permanent home. Photos show a modern white house by the pool and a stylish interior. Asking €66,767, about €566/m².
+
+https://realhunt.co/deal/pa-rio-hato-house-67k-1p1h
 
 ### 3-bedroom house among trees on a 563 m² lot in El Carate, Las Tablas
 

@@ -1,6 +1,6 @@
 # Cheap homes in the United Kingdom: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 19 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 19 homes is €95,449 (€1,063 per m², from the 19 homes with a known size); the cheapest costs €53,797 and the most expensive €209,058. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
+On 27 December 2026, RealHunt lists 22 homes for sale in the United Kingdom, each one checked by a person. In the United Kingdom, the median asking price of those 22 homes is €95,509 (€1,063 per m², from the 19 homes with a known size); the cheapest costs €53,797 and the most expensive €215,032. Taxes and fees add about 3–9% to the price of a home in the United Kingdom (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-kingdom · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: htt
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 19 |
-| Median asking price | €95,449 |
+| Homes on RealHunt | 22 |
+| Median asking price | €95,509 |
 | Median price per m² | €1,063 (19 homes with a known size) |
 | Median size | 85 m² |
-| Cheapest and most expensive | €53,797 · €209,058 |
-| Median RealHunt score (70 to 98) | 86 |
+| Cheapest and most expensive | €53,797 · €215,032 |
+| Median RealHunt score (70 to 98) | 84 |
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no nationality restrictions on buying homes anywhere in the UK and no visa is needed, but buying does not give a right to live there. |
 | Yearly property tax | Owners or occupiers pay council tax to the local council, and many councils in England charge second homes a premium of up to 100% from April 2025. |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-kingdom
 
-## The 19 homes, best score first
+## The 22 homes, best score first
 
 ### Three-bedroom terraced house with an attic room in Shildon
 
@@ -194,6 +194,22 @@ A traditional terraced cottage in the centre of Whithorn, in the far south-west 
 
 https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
 
+### Three-Bedroom Semi-Detached House with Garden in Seaham
+
+€161,274 · Seaham, Durham, United Kingdom · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+This three-bedroom semi-detached house is in a peaceful residential area. It has a garden and off-street parking, with a spacious layout described as suitable for family living. Asking GBP 135,000, about €161,274.
+
+https://realhunt.co/deal/uk-seaham-house-161k-6402
+
+### Three-Bedroom Mid-Terrace House with Solar Panels in Sheffield
+
+€179,193 · Sheffield, Yorkshire, United Kingdom · 3 bedrooms · RealHunt score 79 · added 2026-12-27
+
+This three-bedroom mid-terrace house is in High Green, Sheffield, and has owned solar panels. The listing also notes modern features and a guide price starting at £150,000. Asking GBP 150,000, about €179,193.
+
+https://realhunt.co/deal/uk-sheffield-house-179k-6404
+
 ### Refurbished Cottage with Log Burner in Filey
 
 €209,058 · Filey, Yorkshire, United Kingdom · 70 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -201,3 +217,11 @@ https://realhunt.co/deal/uk-whithorn-cottage-wood-burner-garden-105k
 This detached two-bedroom holiday cottage has 70 m² of accommodation, including an open-plan living and dining area, a fitted kitchen and a downstairs WC. Refurbished in 2022, it has a log burner and French doors opening onto a rear patio, with the coastline close by. Asking GBP 175,000, about €209,058 (about €2,987/m²).
 
 https://realhunt.co/deal/uk-filey-cottage-209k-2542
+
+### Two-Bedroom House with Private Garden in Wigston Magna
+
+€215,032 · Wigston Magna, Leicestershire, United Kingdom · 2 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This character home has two double bedrooms and a private garden. The listing also notes local shops, schools and amenities. Asking GBP 180,000, about €215,032.
+
+https://realhunt.co/deal/uk-wigston-magna-house-215k-6394

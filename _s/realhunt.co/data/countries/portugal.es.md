@@ -1,6 +1,6 @@
 # Casas baratas en Portugal: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 45 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 45 casas es de 142.900 € (1.162 € por m², calculado con las 45 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 250.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 51 casas en venta en Portugal, revisadas una a una por una persona. En Portugal, el precio de salida mediano de esas 51 casas es de 154.000 € (1.274 € por m², calculado con las 51 casas de superficie conocida); la más barata cuesta 41.000 € y la más cara, 285.000 €. Los impuestos y gastos de compra suman alrededor del 3–12% del precio de una casa en Portugal (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/portugal · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/portugal.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 45 |
-| Precio de salida mediano | 142.900 € |
-| Precio mediano por m² | 1.162 € (45 casas de superficie conocida) |
-| Superficie mediana | 121 m² |
-| La más barata y la más cara | 41.000 € · 250.000 € |
-| Nota RealHunt mediana (de 70 a 98) | 83 |
+| Casas en RealHunt | 51 |
+| Precio de salida mediano | 154.000 € |
+| Precio mediano por m² | 1.274 € (51 casas de superficie conocida) |
+| Superficie mediana | 119 m² |
+| La más barata y la más cara | 41.000 € · 285.000 € |
+| Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 3–12% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, los mismos derechos que los ciudadanos portugueses (aumento de IMT para compradores extranjeros de segunda residencia anunciado en septiembre de 2025). |
 | Impuesto anual sobre la vivienda | IMI 0,3-0,45% del valor fiscal (urbano), fijado por cada municipio. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/portugal
 
-## Las 45 casas, de mejor a peor nota
+## Las 51 casas, de mejor a peor nota
 
 ### Casa de piedra totalmente reformada con terraza y anexo en Tabuaço, Douro
 
@@ -366,6 +366,30 @@ La vivienda de una sola planta tiene 3 dormitorios, 3 baños, un salón con chim
 
 https://realhunt.co/es/deal/pt-pisco-farmhouse-olive-grove-fruit-trees-200k
 
+### Villa de 4 dormitorios con garaje y chimenea en Tomar
+
+285.000 € · Tomar, Santarém, Portugal · 198 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta villa de dos plantas, bien conservada, tiene cuatro dormitorios, dos salones y una chimenea. El espacio exterior vallado cuenta con árboles frutales y olivos, y la propiedad dispone de un amplio garaje. Piden 285.000 € (unos 1.439 €/m²).
+
+https://realhunt.co/es/deal/pt-tomar-villa-285k-648577
+
+### Casa rural encalada con chimenea en Roncão do Meio
+
+99.000 € · Roncão do Meio, Beja, Portugal · 49 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta vivienda de una sola planta tiene un dormitorio, un salón con chimenea y una cocina totalmente equipada. También dispone de aire acondicionado, doble acristalamiento y vistas al paisaje del Alentejo. Piden 99.000 € (unos 2.020 €/m²).
+
+https://realhunt.co/es/deal/pt-roncao-do-meio-cottage-99k-71105
+
+### Casa de dos plantas con vistas a la montaña en Cachopo
+
+175.000 € · Cachopo, Faro, Portugal · 97 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de pueblo de dos plantas tiene tres dormitorios y un salón con chimenea. El anuncio destaca las vistas a la montaña y su ubicación tranquila en la sierra del Algarve. Piden 175.000 € (unos 1.804 €/m²).
+
+https://realhunt.co/es/deal/pt-cachopo-house-175k-6274
+
 ### Casa alentejana con piscina y olivos
 
 199.000 € · Reguengos de Monsaraz, Évora District, Portugal · 137 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
@@ -390,6 +414,14 @@ Reformada a principios de 2025, la casa tiene tres dormitorios, dos baños y una
 
 https://realhunt.co/es/deal/pt-figueiro-dos-vinhos-house-250k-547824
 
+### Casa de 4 dormitorios con piscina y vistas a la montaña en Murganheira
+
+285.000 € · Murganheira, Coimbra, Portugal · 110 m² · 4 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa de cuatro dormitorios tiene tres baños, una piscina de 7 metros y un jardín de 1.170 m² con árboles frutales. Una estancia acristalada da a una veranda con vistas panorámicas, y la propiedad también dispone de un patio cubierto y una terraza. Piden 285.000 € (unos 2.591 €/m²).
+
+https://realhunt.co/es/deal/pt-murganheira-house-285k-827517
+
 ### Casa rural de piedra restaurada con piscina de agua salada en Vale de Madeira
 
 161.800 € · Vale de Madeira, Guarda, Portugal · 59 m² · nota RealHunt 74 · añadida el 2026-12-27
@@ -398,6 +430,14 @@ Esta casa rural de piedra restaurada tiene 59,4 m² de espacio interior y se enc
 
 https://realhunt.co/es/deal/pt-vale-de-madeira-farmhouse-162k-2096
 
+### Casa tradicional de 3 dormitorios junto al río en Carregueira
+
+195.000 € · Carregueira, Santarém, Portugal · 107 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta vivienda tradicional junto al río tiene tres dormitorios y una planta residencial sobre una planta baja utilizada anteriormente para comercio. Cuenta con suelos de madera, ventanas de doble acristalamiento, cocina funcional y vistas al agua y a las riberas arboladas. Piden 195.000 € (unos 1.822 €/m²).
+
+https://realhunt.co/es/deal/pt-carregueira-house-195k-6243
+
 ### Casa con chimenea de piedra y vistas al pueblo en Alcaria dos Javazes
 
 195.000 € · Alcaria dos Javazes, Alentejo, Portugal · 88 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
@@ -405,3 +445,11 @@ https://realhunt.co/es/deal/pt-vale-de-madeira-farmhouse-162k-2096
 Esta casa de pueblo de una sola planta cuenta con 88 m² de vivienda en una parcela de 200 m² y tres dormitorios. Conserva elementos tradicionales como paredes encaladas, pasillos alicatados con arcos, techos con vigas y una chimenea de piedra en el salón comedor. Mértola, con tiendas, restaurantes y servicios cotidianos, está a unos 20 minutos en coche. Piden 195.000 € (unos 2.216 €/m²).
 
 https://realhunt.co/es/deal/pt-alcaria-dos-javazes-house-195k-2162
+
+### Casa adosada con sótano y terreno en Cachopo
+
+220.000 € · Cachopo, Faro, Portugal · 72 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta casa pareada de Cachopo tiene tres dormitorios, un baño y un sótano. Incluye terreno alrededor y se describe como una vivienda en buen estado. Piden 220.000 € (unos 3.056 €/m²).
+
+https://realhunt.co/es/deal/pt-cachopo-townhouse-220k-6269

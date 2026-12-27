@@ -1,6 +1,6 @@
 # Casas baratas en Tailandia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 51 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 51 casas es de 48.645 € (338 € por m², calculado con las 51 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 217.724 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 57 casas en venta en Tailandia, revisadas una a una por una persona. En Tailandia, el precio de salida mediano de esas 57 casas es de 50.655 € (345 € por m², calculado con las 57 casas de superficie conocida); la más barata cuesta 15.065 € y la más cara, 217.724 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Tailandia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/thailand · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/thailand.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 51 |
-| Precio de salida mediano | 48.645 € |
-| Precio mediano por m² | 338 € (51 casas de superficie conocida) |
+| Casas en RealHunt | 57 |
+| Precio de salida mediano | 50.655 € |
+| Precio mediano por m² | 345 € (57 casas de superficie conocida) |
 | Superficie mediana | 140 m² |
 | La más barata y la más cara | 15.065 € · 217.724 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
@@ -33,7 +33,7 @@ Fuentes:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## Las 51 casas, de mejor a peor nota
+## Las 57 casas, de mejor a peor nota
 
 ### Casa de una sola planta con 300 m² de espacio habitable en Saraphi, Chiang Mai
 
@@ -427,6 +427,14 @@ Una casa adosada de dos pisos al final de hilera en la urbanización Laphawan 1 
 
 https://realhunt.co/es/deal/th-bang-bua-thong-townhouse-52k-hxcu
 
+### Villa con piscina y cuatro dormitorios junto a un estanque de lotos en Hua Hin
+
+217.724 € · Hua Hin, Prachuap Khiri Khan, Thailand · 325 m² · 4 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+La villa tiene cuatro dormitorios y piscina, y está junto a un estanque natural de lotos. El anuncio describe una vivienda amueblada y espaciosa, con una zona diáfana de salón y comedor. Piden 7.900.000 THB, unos 217.724 € (unos 670 €/m²).
+
+https://realhunt.co/es/deal/th-hua-hin-villa-218k-6346
+
 ### Casa amueblada con cuatro baños y piscina en Bang Lamung
 
 217.724 € · Bang Lamung, Chon Buri, Thailand · 400 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
@@ -435,6 +443,14 @@ Esta casa totalmente amueblada tiene 400 m² de superficie habitable, tres dormi
 
 https://realhunt.co/es/deal/th-bang-lamung-house-218k-2431
 
+### Adosado en esquina con 4 dormitorios y garaje cubierto en Lam Luk Ka
+
+71.380 € · Lam Luk Ka, Pathum Thani, Thailand · 128 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Este adosado en esquina está listo para entrar a vivir y tiene cuatro dormitorios, uno de ellos en la planta baja. También cuenta con una cocina ampliada y un garaje cubierto. Piden 2.590.000 THB, unos 71.380 € (unos 558 €/m²).
+
+https://realhunt.co/es/deal/th-lam-luk-ka-townhouse-71k-42208
+
 ### Casa amueblada de tres dormitorios y tres baños en Hua Hin
 
 99.216 € · Hua Hin, Prachuap Khiri Khan, Thailand · 204 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
@@ -442,3 +458,35 @@ https://realhunt.co/es/deal/th-bang-lamung-house-218k-2431
 Esta casa totalmente amueblada tiene 204 m² de superficie habitable, tres dormitorios y tres baños. También cuenta con una parcela de 232 m² y, según el anuncio, está en el popular distrito de Hua Hin. No se indica la fecha de construcción ni se ofrecen más detalles sobre el estado de la vivienda. Piden 3.600.000 THB, unos 99.216 € (unos 486 €/m²).
 
 https://realhunt.co/es/deal/th-hua-hin-house-99k-2435
+
+### Casa amueblada de tres dormitorios en Ban Saen Tawa
+
+63.112 € · Ban Saen Tawa, Prachuap Khiri Khan, Thailand · 150 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa amueblada cuenta con tres dormitorios, dos baños y 150,2 metros cuadrados de superficie. Está en el distrito de Mueang Prachuap Khiri Khan. Piden 2.290.000 THB, unos 63.112 € (unos 421 €/m²).
+
+https://realhunt.co/es/deal/th-ban-saen-tawa-house-63k-6341
+
+### Villa amueblada de 3 dormitorios con piscina en Hua Hin
+
+82.542 € · Hua Hin, Prachuap Khiri Khan, Thailand · 110 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta villa amueblada tiene tres dormitorios, dos baños y 110 m² de superficie. El complejo se terminó en 2017 y cuenta con piscina. Piden 2.995.000 THB, unos 82.542 € (unos 750 €/m²).
+
+https://realhunt.co/es/deal/th-hua-hin-villa-83k-6329
+
+### Casa de 3 dormitorios con aparcamiento cubierto en Bang Lamung
+
+90.672 € · Bang Lamung, Chon Buri, Thailand · 150 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa tiene tres dormitorios, dos baños y 150,2 m² de superficie. El proyecto residencial se terminó en 2023 y dispone de aparcamiento cubierto y zona para bicicletas. Piden 3.290.000 THB, unos 90.672 € (unos 604 €/m²).
+
+https://realhunt.co/es/deal/th-bang-lamung-house-91k-6337
+
+### Casa de una planta y 3 dormitorios en Ko Kaeo
+
+165.084 € · Ko Kaeo, Phuket, Thailand · 100 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta casa de una planta, situada en el proyecto Chaofah Garden Home 3, tiene tres dormitorios y dos baños. El anuncio indica una parcela de 51 wah cuadrados y sitúa la vivienda en Ko Kaeo. Piden 5.990.000 THB, unos 165.084 € (unos 1.651 €/m²).
+
+https://realhunt.co/es/deal/th-ko-kaeo-house-165k-6340

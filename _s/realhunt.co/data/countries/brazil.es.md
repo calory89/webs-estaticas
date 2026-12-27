@@ -1,6 +1,6 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 38 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 38 casas es de 138.349 € (488 € por m², calculado con las 37 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 225.026 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 39 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 39 casas es de 138.349 € (591 € por m², calculado con las 38 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 225.026 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
@@ -9,10 +9,10 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 38 |
+| Casas en RealHunt | 39 |
 | Precio de salida mediano | 138.349 € |
-| Precio mediano por m² | 488 € (37 casas de superficie conocida) |
-| Superficie mediana | 167 m² |
+| Precio mediano por m² | 591 € (38 casas de superficie conocida) |
+| Superficie mediana | 169 m² |
 | La más barata y la más cara | 16.139 € · 225.026 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
@@ -33,7 +33,7 @@ Fuentes:
 - https://gpg-pdf.chambers.com/view/826355218/195
 - https://globallawexperts.com/news/buying-property-in-brazil-a-legal-guide-for-foreign-investors
 
-## Las 38 casas, de mejor a peor nota
+## Las 39 casas, de mejor a peor nota
 
 ### Casa de 3 dormitorios con veranda larga cerca de Pipa Beach
 
@@ -170,6 +170,14 @@ https://realhunt.co/es/deal/br-pirapora-do-bom-jesus-house-49k-0t6t
 Una casa adosada de 223 m² en una parcela de 220 m² en Bady Bassitt (São Paulo, Brasil). Tres dormitorios, incluyendo una suite principal con vestidor, tres cuartos de baño, una sala de estar con dos áreas, una cocina, un comedor, un estudio, una zona de ocio con barbacoa y armarios empotrados, y aparcamiento en garaje para seis coches. Pidiendo unos 76.142 € (conversión de Green-Acres de reales), unos 341 €/m².
 
 https://realhunt.co/es/deal/br-bady-bassitt-house-76k-twyd
+
+### Casa de una planta con piscina y chimenea en Cotia
+
+213.405 € · Cotia, São Paulo, Brazil · 361 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-12-27
+
+Esta vivienda de una planta tiene 361 m² de superficie habitable, tres dormitorios y una parcela de 572 m². Está en una comunidad cerrada con seguridad las 24 horas y cuenta con piscina, jardín y chimenea. Piden 1.290.000 BRL, unos 213.405 € (unos 591 €/m²).
+
+https://realhunt.co/es/deal/br-cotia-house-213k-6379
 
 ### Casa de una planta con tres dormitorios y zona de barbacoa en Jardim Primavera, Bady Bassitt
 

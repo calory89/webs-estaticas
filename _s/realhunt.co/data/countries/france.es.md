@@ -1,6 +1,6 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 365 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 365 casas es de 117.000 € (981 € por m², calculado con las 362 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 250.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 398 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 398 casas es de 123.000 € (1.008 € por m², calculado con las 395 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 290.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 365 |
-| Precio de salida mediano | 117.000 € |
-| Precio mediano por m² | 981 € (362 casas de superficie conocida) |
-| Superficie mediana | 117 m² |
-| La más barata y la más cara | 28.000 € · 250.000 € |
+| Casas en RealHunt | 398 |
+| Precio de salida mediano | 123.000 € |
+| Precio mediano por m² | 1.008 € (395 casas de superficie conocida) |
+| Superficie mediana | 118 m² |
+| La más barata y la más cara | 28.000 € · 290.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 82 |
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/france
 
-## Las 365 casas, de mejor a peor nota
+## Las 398 casas, de mejor a peor nota
 
 ### Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne
 
@@ -56,14 +56,6 @@ Guía completa: https://realhunt.co/es/guide/france
 Casa lista para entrar a vivir en Monts-sur-Guesnes, con 238 m² habitables y 4 dormitorios. Incluye un salón de 38 m², una cocina equipada de 34 m² con estufa de leña, un baño y un aseo independiente. Cuenta con sótano, patio, dependencias, una parcela independiente para 2 vehículos y un amplio desván aislado. Doble acristalamiento, saneamiento público y 2 chimeneas preparadas para estufa de pellets o de leña. En el pueblo hay colegios, tiendas y médico, a 17 km de Loudun y 46 km de Poitiers. Precio 95.700 €, unos 402 €/m².
 
 https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k
-
-### Casa urbana de piedra con dependencias y jardín en Miramont-de-Guyenne
-
-45.000 € · Miramont-de-Guyenne, Lot-et-Garonne · 235 m² · 4 dormitorios · nota RealHunt 91 · añadida el 2026-12-06
-
-Una casa urbana construida en piedra de aproximadamente 235 m² en Miramont-de-Guyenne, Lot-et-Garonne, con 6 habitaciones incluyendo 4 dormitorios, varias dependencias y un jardín; en la planta baja hay un vestíbulo, un dormitorio y un cuarto de ducha. Las fotos muestran chimeneas de mármol, suelos de madera, techos altos y una gran entrada de garaje antiguo. Precio solicitado €45.000, aproximadamente €191/m².
-
-https://realhunt.co/es/deal/fr-miramont-de-guyenne-townhouse-45k-yvy6
 
 ### Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron
 
@@ -1449,6 +1441,14 @@ Casa de piedra de 172 m² con 4 dormitorios repartidos en dos plantas, un baño 
 
 https://realhunt.co/es/deal/fr-chize-stone-house-enclosed-garden-terrace-168k
 
+### Casa señorial de seis dormitorios con piscina y 1,2 ha en Tonneins
+
+265.000 € · Tonneins, Lot-et-Garonne, France · 386 m² · 6 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
+
+Esta casa señorial del siglo XIX cuenta con 386 m² habitables, seis dormitorios y varias salas de recepción amplias. La finca incluye piscina, pista de tenis, sauna, taller y árboles maduros. Piden 265.000 € (unos 687 €/m²).
+
+https://realhunt.co/es/deal/fr-tonneins-house-265k-681708
+
 ### Par de casas adyacentes de dos dormitorios con dos garajes en Andelot-Blancheville
 
 41.000 € · Andelot-Blancheville, Haute-Marne · 140 m² · 4 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -2209,6 +2209,14 @@ Casa de cinco habitaciones totalmente reformada con 135 m2 habitables repartidos
 
 https://realhunt.co/es/deal/fr-lavault-sainte-anne-renovated-house-enclosed-garden-garage-192k
 
+### Casa de campo de cuatro dormitorios con parcela de 4.793 m² en Duras
+
+265.000 € · Duras, Lot-et-Garonne, France · 288 m² · 4 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa de campo con carácter ofrece 288 m² habitables, cuatro dormitorios y dos baños. Su parcela de 4.793 m² incluye un jardín ajardinado, un camino de grava y una pequeña dependencia. Piden 265.000 € (unos 920 €/m²).
+
+https://realhunt.co/es/deal/fr-duras-farmhouse-265k-661309
+
 ### Estudio con vistas al puerto de Marsella, residencia cerrada
 
 54.000 € · La Cabucelle, Marseille · 28 m² · nota RealHunt 80 · añadida el 2026-10-13
@@ -2537,6 +2545,14 @@ Esta casa adosada con carácter, en el centro histórico de Chémeré-le-Roi, se
 
 https://realhunt.co/es/deal/fr-chemere-le-roi-character-townhouse-terrace-garden-137k
 
+### Casa de cinco dormitorios con garaje en Brennilis
+
+142.425 € · Brennilis, Finistère, France · 134 m² · 5 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa tradicional tiene cinco dormitorios, sótano y garaje. El jardín cuenta con una terraza y la vivienda está cerca del centro de Brennilis. Piden 142.425 € (unos 1.063 €/m²).
+
+https://realhunt.co/es/deal/fr-brennilis-house-142k-6194
+
 ### Casa de 3 dormitorios con jardín, terraza y garaje en Quillan, Aude, Languedoc
 
 145.000 € · Quillan, Aude, Languedoc · 114 m² · 3 dormitorios · nota RealHunt 79 · añadida el 2026-11-28
@@ -2665,6 +2681,38 @@ Una casa de pueblo completamente renovada de aproximadamente 90 m² en las colin
 
 https://realhunt.co/es/deal/fr-provence-saint-martin-de-castillon-village-house-210k
 
+### Casa con chimenea, dos garajes y vistas al canal en Glomel
+
+216.000 € · Glomel, Côtes-d'Armor, France · 170 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+La casa tiene un salón con chimenea que da a una terraza y una cocina equipada. La propiedad se completa con dos dormitorios, una estancia abuhardillada, dos garajes, un cobertizo y 3.694 m² de terreno. Piden 216.000 € (unos 1.271 €/m²).
+
+https://realhunt.co/es/deal/fr-glomel-house-216k-6221
+
+### Casa de pueblo del siglo XIX con cinco dormitorios y dos garajes en Mansle
+
+251.450 € · Mansle, Charente, France · 185 m² · 5 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa de pueblo bien conservada tiene cinco dormitorios, dos salas de estar y un sótano renovado con cocina y zona de estar. El jardín cerrado cuenta con dos garajes, talleres, dependencias y dos pozos. Piden 251.450 € (unos 1.359 €/m²).
+
+https://realhunt.co/es/deal/fr-mansle-townhouse-251k-347494
+
+### Casa adosada con piscina, terrazas y vistas al valle del Dropt en Duras
+
+275.600 € · Duras, Lot-et-Garonne, France · 174 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta vivienda de pueblo tiene tres dormitorios, una cocina-comedor diáfana y varias terrazas. La piscina del patio y la terraza elevada ofrecen vistas al valle del Dropt. Piden 275.600 € (unos 1.584 €/m²).
+
+https://realhunt.co/es/deal/fr-duras-townhouse-276k-516392
+
+### Casa del siglo XVII con cuatro dormitorios en Saint-Ouen-la-Rouërie
+
+290.000 € · Saint-Ouen-la-Rouërie, Ille-et-Vilaine, France · 240 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
+
+Esta casa señorial del siglo XVII tiene 240 m² de superficie habitable distribuidos en tres plantas, con cuatro dormitorios y tres baños. Las estancias cuentan con elementos de roble y chimeneas de granito, y los jardines tienen árboles frutales. El pueblo cuenta con un bar, un restaurante y un mercado semanal de productos. Piden 290.000 € (unos 1.208 €/m²).
+
+https://realhunt.co/es/deal/fr-saint-ouen-la-rouerie-house-290k-853380
+
 ### Casa de piedra de 3 dormitorios con chimenea y anexo en Quistinic, Morbihan, Bretaña
 
 95.000 € · Quistinic, Morbihan, Brittany · 78 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-11-28
@@ -2697,6 +2745,14 @@ Esta casa de tres niveles en el centro del pueblo tiene 101 m2 de superficie hab
 
 https://realhunt.co/es/deal/fr-mortagne-sur-gironde-village-house-cellar-double-glazing-138k
 
+### Villa de dos dormitorios con altillo, jardín y terraza en Homps
+
+140.000 € · Homps, Aude, France · 60 m² · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+La villa se describe como una vivienda en muy buen estado y cuenta con altillo, jardín privado y terraza. Está cerca del lago de Jouarres y del Canal du Midi, e incluye una plaza de aparcamiento. Piden 140.000 € (unos 2.333 €/m²).
+
+https://realhunt.co/es/deal/fr-homps-villa-140k-6219
+
 ### Casa de 3 dormitorios con garaje y balcones en Valréas, Vaucluse, Provenza
 
 142.000 € · Valréas, Vaucluse, Provence · 115 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-11-28
@@ -2704,6 +2760,14 @@ https://realhunt.co/es/deal/fr-mortagne-sur-gironde-village-house-cellar-double-
 Esta casa de 115 m² está situada en pleno centro de Valréas. Tiene 3 dormitorios, 1 baño, un salón comedor de 32 m², una cocina y una cocina-lavadero. Cuenta con garaje, una zona exterior privada de 20 m² y dos balcones: uno pequeño junto a la cocina y otro grande en el salón comedor. La calefacción es central de gasóleo, con aire acondicionado reversible en 2 dormitorios, y la vivienda tiene ventanas de PVC con doble acristalamiento y el ático está aislado. Precio 142.000 €, unos 1.235 €/m².
 
 https://realhunt.co/es/deal/fr-valreas-house-garage-balconies-town-centre-142k
+
+### Bungaló con piscina, garaje y vistas al campo en Charmé
+
+143.000 € · Charmé, Charente, France · 100 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Este bungaló de 100 metros cuadrados tiene tres dormitorios, un salón con chimenea y vistas al campo. El sótano incluye una segunda sala de estar con cocina equipada, una zona de taller y un garaje, y el jardín vallado cuenta con piscina. Piden 143.000 € (unos 1.430 €/m²).
+
+https://realhunt.co/es/deal/fr-charme-bungalow-143k-6180
 
 ### Casa de 3 dormitorios con terraza, chalet y terreno en Luxey, Landes
 
@@ -2737,6 +2801,54 @@ Esta casa en pleno centro de Auch tiene vivienda y local comercial en la planta 
 
 https://realhunt.co/es/deal/fr-auch-town-centre-house-garage-cellar-150k
 
+### Casa normanda de tres dormitorios con jardín cerrado en Bosc-Hyons
+
+209.000 € · Bosc-Hyons, Seine-Maritime, France · 126 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de aproximadamente 126 m² tiene tres dormitorios, un salón con vigas vistas y chimenea, y una sala de juegos con mesa de billar. El jardín ajardinado está cerrado y tiene árboles maduros; la vivienda se describe como muy bien mantenida. Piden 209.000 € (unos 1.659 €/m²).
+
+https://realhunt.co/es/deal/fr-bosc-hyons-house-209k-6211
+
+### Casa rural restaurada con piscina climatizada y vistas en Seyches
+
+239.999 € · Seyches, Lot-et-Garonne, France · 127 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa rural restaurada tiene tres dormitorios, un despacho y una zona diáfana de cocina, comedor y salón con vigas vistas. El jardín cuenta con árboles frutales, césped y una piscina climatizada de 8 por 4 metros; desde la veranda cubierta de vides se contemplan las colinas y los valles. Piden 239.999 € (unos 1.890 €/m²).
+
+https://realhunt.co/es/deal/fr-seyches-farmhouse-240k-348420
+
+### Casa de los años 60 con vistas a los Pirineos y balcón en Clarac
+
+270.000 € · Clarac, Hautes-Pyrénées, France · 154 m² · 5 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de 154 m² tiene cinco dormitorios, dos cuartos de ducha y una estufa de leña. También cuenta con balcón, garaje-taller y jardín con árboles maduros y un estanque ornamental. Piden 270.000 € (unos 1.753 €/m²).
+
+https://realhunt.co/es/deal/fr-clarac-house-270k-579713
+
+### Casa de 3 dormitorios con piscina y 2,4 hectáreas en Eymet
+
+275.600 € · Eymet, Dordogne, France · 121 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de una sola planta cuenta con un invernadero, chimenea y varias terrazas que dan a los jardines y la piscina. Se encuentra en una parcela de aproximadamente 2,4 hectáreas y disfruta de vistas panorámicas al campo. Piden 275.600 € (unos 2.278 €/m²).
+
+https://realhunt.co/es/deal/fr-eymet-house-276k-035554
+
+### Casa de campo de piedra con piscina y vistas a los Pirineos en Eauze
+
+280.000 € · Eauze, Gers, France · 157 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta antigua granja de piedra renovada tiene cuatro dormitorios, espacios luminosos y una cocina. El jardín cuenta con una pérgola y una piscina, y ofrece vistas a los Pirineos en los días despejados. Piden 280.000 € (unos 1.783 €/m²).
+
+https://realhunt.co/es/deal/fr-eauze-farmhouse-280k-348404
+
+### Casa de piedra con piscina y vistas a los viñedos en Juillac
+
+286.000 € · Juillac, Gironde, France · 169 m² · 3 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa de piedra está rodeada de viñedos y ofrece vistas a Gensac y al campo de los alrededores. Tiene un jardín cuidado y piscina. Gensac, con tiendas, un bar y un restaurante, está a unos cinco minutos. Piden 286.000 € (unos 1.692 €/m²).
+
+https://realhunt.co/es/deal/fr-juillac-house-286k-607002
+
 ### Piso de un dormitorio a cuatro minutos a pie de la estación de Grenoble
 
 59.000 € · Berriat, Grenoble · 33 m² · 1 dormitorios · nota RealHunt 76 · añadida el 2026-10-13
@@ -2744,6 +2856,14 @@ https://realhunt.co/es/deal/fr-auch-town-centre-house-garage-cellar-150k
 33 m² en planta baja en la zona de Chorier-Berriat: salón con cocina, dormitorio aparte de 9,6 m² y baño con ducha, recién pintado y con suelos nuevos. La estación de Grenoble está a cuatro minutos a pie y seis líneas de autobús paran a cinco minutos. Certificado energético F (calefacción eléctrica). Precio 59.000 €, unos 1.777 €/m².
 
 https://realhunt.co/es/deal/fr-grenoble-59k-973013
+
+### Casa rural de tres dormitorios con granero y parcela de 2.354 m² en La Châtre-Langlin
+
+130.800 € · La Châtre-Langlin, Indre, France · 87 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+La casa rural cuenta con 87 m² habitables, tres dormitorios y chimenea. Su parcela de 2.354 m² incluye un granero dividido en dos secciones, una terraza y una bodega. Piden 130.800 € (unos 1.503 €/m²).
+
+https://realhunt.co/es/deal/fr-la-chatre-langlin-cottage-131k-661255
 
 ### Casa de pueblo con 2 dormitorios, chimenea y garaje en Peyruis, Alpes-de-Haute-Provence
 
@@ -2792,6 +2912,62 @@ https://realhunt.co/es/deal/fr-maisonnais-house-221k-519157
 Esta casa de campo tradicional tiene 127 m² habitables, tres dormitorios y dos baños, además de un estudio y una zona diáfana de salón, comedor y cocina. Se encuentra en un terreno de más de una acre y cuenta con una piscina climatizada de 8 por 4 metros, una terraza cubierta de 32 m² y una dependencia; las tiendas están a unos 12 minutos. Piden 239.999 € (unos 1.890 €/m²).
 
 https://realhunt.co/es/deal/fr-saint-barthelemy-d-agenais-farmhouse-240k-902378
+
+### Villa con cuatro dormitorios y piscina en Magalas
+
+260.000 € · Magalas, Hérault, France · 100 m² · 4 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta villa bien cuidada tiene cuatro dormitorios y una piscina de 8 x 4 m en una parcela ajardinada. Una caseta de piscina con ducha y aseo, terrazas y garaje completan sus espacios exteriores. Piden 260.000 € (unos 2.600 €/m²).
+
+https://realhunt.co/es/deal/fr-magalas-villa-260k-430934
+
+### Casa de campo con tejado de paja, piscina y sótano en Nogent-sur-Vernisson
+
+265.000 € · Nogent-sur-Vernisson, Loiret, France · 155 m² · 4 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de campo de época, con tejado de paja, cuenta con chimenea, porche acristalado y sótano completo con bodega y garaje. En la parcela arbolada hay una piscina, una caseta de piscina, un invernadero y un cobertizo de jardín. Piden 265.000 € (unos 1.710 €/m²).
+
+https://realhunt.co/es/deal/fr-nogent-sur-vernisson-cottage-265k-651866
+
+### Casa de piedra con piscina y garaje doble cerca de Eymet
+
+265.000 € · Eymet, Dordogne, France · 126 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de piedra de una sola planta cuenta con tres dormitorios, cocina abierta y salón con comedor. En el exterior hay una piscina, una parcela vallada de casi 7.000 m², vistas al campo y un garaje doble adosado. Piden 265.000 € (unos 2.103 €/m²).
+
+https://realhunt.co/es/deal/fr-eymet-house-265k-588549
+
+### Casa con carácter y cuatro dormitorios en Saint-Julien-de-l’Escap
+
+275.000 € · Saint-Julien-de-l’Escap, Charente-Maritime, France · 164 m² · 4 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa reformada cuenta con un amplio salón, una cocina con espacio para comer y cuatro dormitorios. En el exterior hay una terraza, dos patios y un jardín, y las tiendas locales están a poca distancia a pie. Piden 275.000 € (unos 1.677 €/m²).
+
+https://realhunt.co/es/deal/fr-saint-julien-de-lescap-house-275k-348766
+
+### Casa de piedra con cuatro dormitorios, piscina y garaje en Saint-Magne-de-Castillon
+
+278.000 € · Saint-Magne-de-Castillon, Gironde, France · 152 m² · 4 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de piedra tiene cuatro dormitorios, dos cuartos de ducha y espacios de estar con paredes de piedra y vigas vistas. El jardín cerrado, de algo más de 1.000 m², incluye piscina y terraza; la propiedad también dispone de garaje doble, doble acristalamiento y calefacción mediante bomba de calor. Piden 278.000 € (unos 1.829 €/m²).
+
+https://realhunt.co/es/deal/fr-saint-magne-de-castillon-house-278k-530661
+
+### Casa de piedra de 1847 con piscina y jardín de 1.700 m² en Trémolat
+
+278.200 € · Trémolat, Dordogne, France · 107 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
+
+Esta casa de piedra, que data aproximadamente de 1847, tiene 107 m² de superficie habitable y una parcela de 1.700 m². El jardín cuenta con un huerto ecológico, árboles frutales, un patio, una tarima con pérgola y una piscina de 10 × 5 m. Un granero adosado de unos 60 m² se utiliza como garaje y espacio de almacenaje. Piden 278.200 € (unos 2.600 €/m²).
+
+https://realhunt.co/es/deal/fr-tremolat-house-278k-348304
+
+### Casa de piedra con 6.000 m² de terreno en Piégut-Pluviers
+
+149.950 € · Piégut-Pluviers, Dordogne, France · 110 m² · 2 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa de piedra tiene 110 m² de superficie habitable, cocina diáfana y salón. También cuenta con jardín, garaje anexo y 6.000 m² de terreno. Piden 149.950 € (unos 1.363 €/m²).
+
+https://realhunt.co/es/deal/fr-piegut-pluviers-house-150k-348487
 
 ### Casa con vistas al campo y piscina en Vendoire
 
@@ -2865,6 +3041,22 @@ Esta casa adosada de piedra de 120 m² tiene hasta cinco dormitorios, un salón,
 
 https://realhunt.co/es/deal/fr-rebenacq-stone-townhouse-garden-rebenacq-227k
 
+### Casa de tres dormitorios con piscina y veranda en Servian
+
+270.000 € · Servian, Hérault, France · 120 m² · 3 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+Esta casa de 120 m² tiene tres dormitorios y una parcela vallada de 380 m² con piscina de agua salada. También cuenta con veranda, garaje y un pozo con bomba. Piden 270.000 € (unos 2.250 €/m²).
+
+https://realhunt.co/es/deal/fr-servian-house-270k-492547
+
+### Casa rural renovada con apartamento de invitados y 9.200 m² de terreno en Plœuc-sur-Lié
+
+290.000 € · Plœuc-sur-Lié, Côtes-d'Armor, France · 161 m² · 5 dormitorios · nota RealHunt 75 · añadida el 2026-12-27
+
+La vivienda renovada incluye una casa principal de cuatro dormitorios y un apartamento independiente de un dormitorio. La parcela de 9.200 m² cuenta con árboles maduros, jardines y dos garajes. Piden 290.000 € (unos 1.801 €/m²).
+
+https://realhunt.co/es/deal/fr-pluc-sur-lie-cottage-290k-372405
+
 ### Casa de tres dormitorios con gran jardín y piscina compartida
 
 149.000 € · Montignac-Le-Coq, Charente, France · 99 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
@@ -2872,6 +3064,14 @@ https://realhunt.co/es/deal/fr-rebenacq-stone-townhouse-garden-rebenacq-227k
 La casa tiene tres dormitorios, dos baños y una terraza que rodea dos lados de la vivienda. El jardín de 3.090 m² incluye acceso a una piscina de agua salada compartida. Piden 149.000 € (unos 1.505 €/m²).
 
 https://realhunt.co/es/deal/fr-montignac-le-coq-house-149k-347310
+
+### Casa de piedra con tres dormitorios y terraza en Saint-Astier
+
+167.000 € · Saint-Astier, Lot-et-Garonne, France · 80 m² · 3 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+Esta casa de piedra de 80 m² tiene tres dormitorios, uno de ellos con lavabo privado, y una chimenea con estufa de leña. Cuenta con terraza y un pequeño jardín, y dispone de doble acristalamiento. Piden 167.000 € (unos 2.088 €/m²).
+
+https://realhunt.co/es/deal/fr-saint-astier-house-167k-6213
 
 ### Casa de pueblo de tres plantas amueblada con estufa de pellets en Sillans-la-Cascade, Var, Provenza
 
@@ -2929,6 +3129,30 @@ Esta casa de piedra de 124 m² está descrita como en perfecto estado y cuenta c
 
 https://realhunt.co/es/deal/fr-gensac-house-246k-551473
 
+### Casa de cinco dormitorios con garaje y ático en Pommeuse
+
+270.000 € · Pommeuse, Seine-et-Marne, France · 102 m² · 5 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+La casa de 102 m² tiene cinco dormitorios, uno de ellos en la planta baja, y un salón doble con chimenea. También dispone de un garaje grande, un ático de 20 m² y una parcela ajardinada. Piden 270.000 € (unos 2.647 €/m²).
+
+https://realhunt.co/es/deal/fr-pommeuse-house-270k-809568
+
+### Casa de 4 dormitorios con garaje doble y jardín en Falleron
+
+278.900 € · Falleron, Vendée, France · 106 m² · 4 dormitorios · nota RealHunt 74 · añadida el 2026-12-27
+
+La casa tiene cuatro dormitorios, dos cuartos de ducha y una cocina equipada abierta al comedor y al salón. La parcela cerrada, de más de 2.000 m², incluye jardín, una dependencia, una pista de petanca y un garaje doble. Piden 278.900 € (unos 2.631 €/m²).
+
+https://realhunt.co/es/deal/fr-falleron-house-279k-699539
+
+### Casa de piedra con sótano en Lauzerte
+
+107.000 € · Lauzerte, Tarn-et-Garonne, France · 63 m² · 1 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta casa de pueblo de piedra cuenta con una zona diáfana de unos 34 m² y un dormitorio de unos 20 m² con baño propio. Un amplio sótano ofrece espacio de almacenamiento y la vivienda está en el corazón del pueblo. Piden 107.000 € (unos 1.698 €/m²).
+
+https://realhunt.co/es/deal/fr-lauzerte-house-107k-69711
+
 ### Casa de pueblo de dos dormitorios con terraza soleada en Vouvant
 
 149.500 € · Vouvant, Vendée, France · 95 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
@@ -2961,6 +3185,22 @@ Esta casa de piedra tiene un salón luminoso con grandes ventanales y estufa de 
 
 https://realhunt.co/es/deal/fr-varen-house-205k-095457
 
+### Casa de 2022 con tres dormitorios, jardín y garaje en Saint-Ciers-sur-Gironde
+
+212.000 € · Saint-Ciers-sur-Gironde, Gironde, France · 80 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Construida en 2022, esta casa de una sola planta tiene un salón-comedor orientado al sur con cocina equipada. La parcela está vallada, supera los 900 m² e incluye una terraza orientada al este y un garaje. Piden 212.000 € (unos 2.650 €/m²).
+
+https://realhunt.co/es/deal/fr-saint-ciers-sur-gironde-house-212k-6206
+
+### Casa de dos dormitorios con jardín en Monségur
+
+222.600 € · Monségur, Gironde, France · 106 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+La casa cuenta con cocina independiente, salón luminoso, dos dormitorios y dos baños. Tiene jardín y un ático convertible, y el pueblo está a pocos minutos a pie. Piden 222.600 € (unos 2.100 €/m²).
+
+https://realhunt.co/es/deal/fr-monsegur-house-223k-6181
+
 ### Casa de campo de ladrillo con jardín cerrado y anexo
 
 229.000 € · Wail, Pas-de-Calais, France · 127 m² · 3 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
@@ -2968,3 +3208,27 @@ https://realhunt.co/es/deal/fr-varen-house-205k-095457
 Esta casa de campo ofrece 127 m² de superficie habitable, con un dormitorio en la planta baja y otros dos en la planta superior. Cuenta con un jardín cerrado de 1.550 m² con terraza cubierta, además de un anexo de cuatro estancias y una bodega. Piden 229.000 € (unos 1.803 €/m²).
 
 https://realhunt.co/es/deal/fr-wail-farmhouse-229k-495274
+
+### Casa de labranza con anexo para huéspedes y estufa de leña en Salies-de-Béarn
+
+259.000 € · Salies-de-Béarn, Pyrénées-Atlantiques, France · 132 m² · 2 dormitorios · nota RealHunt 73 · añadida el 2026-12-27
+
+Esta antigua casa de labranza tiene cocina, salón con estufa de leña y dos cuartos de ducha. Parte de la planta baja se utiliza como alojamiento para huéspedes y la propiedad está junto a un pequeño arroyo. Piden 259.000 € (unos 1.962 €/m²).
+
+https://realhunt.co/es/deal/fr-salies-de-bearn-farmhouse-259k-386603
+
+### Casa con 3 dormitorios y parcela de 3.000 m² en Commequiers
+
+283.500 € · Commequiers, Vendée, France · 112 m² · 3 dormitorios · nota RealHunt 72 · añadida el 2026-12-27
+
+La casa de una sola planta tiene un salón de 47 m² con cocina abierta y tres dormitorios. La parcela de 3.000 m² incluye una pradera cercada, una cocina de verano, dos garajes y 15 m² de espacio de almacenaje. Piden 283.500 € (unos 2.531 €/m²).
+
+https://realhunt.co/es/deal/fr-commequiers-house-284k-632917
+
+### Casa de dos viviendas con jardín frente al río en Jaujac
+
+185.000 € · Jaujac, Ardèche, France · 76 m² · 2 dormitorios · nota RealHunt 71 · añadida el 2026-12-27
+
+La casa contiene dos viviendas independientes, cada una con un dormitorio y una estufa de leña. Un jardín florido de 100 m² da al río, al que se accede por un sendero. Piden 185.000 € (unos 2.434 €/m²).
+
+https://realhunt.co/es/deal/fr-jaujac-house-185k-6202

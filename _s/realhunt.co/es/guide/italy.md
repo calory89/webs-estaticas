@@ -35,7 +35,7 @@ Impuesto sobre los ingresos por alquiler: Tipo fijo opcional «cedolare secca» 
 - [85.000 € · Casa de 3 dormitorios en buen estado con terraza y terreno en San Venanzo, Umbría](https://realhunt.co/es/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbría · nota 89 · 166 m² · 3 dorm.
 - [30.000 € · Apartamento junto al mar amueblado a pocos pasos de la playa en Acqualadrone, Mesina](https://realhunt.co/es/deal/it-messina-acqualadrone-seafront-30k-356356) · Acqualadrone, Messina, Sicilia · nota 88 · 40 m² · 1 dorm.
 
-[Las 137 casas en Italia](https://realhunt.co/es/homes/italy)
+[Las 146 casas en Italia](https://realhunt.co/es/homes/italy)
 
 [Gastos, impuestos y fuentes de Italia](https://realhunt.co/es/costs/italy) · [Calculadora de gastos de compra para Italia](https://realhunt.co/es/buying-costs/italy) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

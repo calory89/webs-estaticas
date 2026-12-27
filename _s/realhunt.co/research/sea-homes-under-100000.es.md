@@ -21,7 +21,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Uruguay | 3 | 71.660 € | 71.660 € | 210 m² | Canelones (2), Montevideo (1) |
 | México | 3 | 83.298 € | 83.448 € | 60 m² | Sinaloa (3) |
 | Brasil | 2 | 16.139 € | 24.216 € | s. d. | Tibau do Sul (2) |
-| Panamá | 2 | 66.767 € | 80.098 € | s. d. | Arraiján (1), Coclé (1) |
+| Panamá | 2 | 70.267 € | 80.098 € | s. d. | Arraiján (1), Coclé (1) |
 | Ecuador | 2 | 60.685 € | 84.548 € | s. d. | Manta (1), Playas (1) |
 | Sudáfrica | 2 | 57.738 € | 85.423 € | s. d. | Colchester (1), Western Cape (1) |
 | Túnez | 2 | 75.786 € | 85.830 € | s. d. | Djerba (1), Nabeul (1) |
@@ -32,7 +32,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.232 anuncios escogidos (el 44% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 3.376 anuncios escogidos (el 42% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Junto al mar: a 5 km o menos de la costa cuando se conoce la distancia; si no, casas que una persona clasificó como playa y costa.
 - El recuento describe lo que RealHunt publica hoy. Un país que no aparece puede tener casas así que aún no se han añadido.

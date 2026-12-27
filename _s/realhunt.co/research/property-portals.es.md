@@ -15,7 +15,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 7. [ThinkSPAIN](https://www.thinkspain.com/)
 8. [Kyero](https://www.kyero.com/)
 
-RealHunt: 214 casas revisadas, https://realhunt.co/es/homes/spain
+RealHunt: 242 casas revisadas, https://realhunt.co/es/homes/spain
 
 ## Portugal
 
@@ -26,7 +26,7 @@ RealHunt: 214 casas revisadas, https://realhunt.co/es/homes/spain
 5. [OLX](https://www.olx.pt/)
 6. [RE/MAX PT](https://www.remax.pt/)
 
-RealHunt: 45 casas revisadas, https://realhunt.co/es/homes/portugal
+RealHunt: 51 casas revisadas, https://realhunt.co/es/homes/portugal
 
 ## Italia
 
@@ -38,7 +38,7 @@ RealHunt: 45 casas revisadas, https://realhunt.co/es/homes/portugal
 6. [Gate-away](https://www.gate-away.com/)
 7. [Trovit IT](https://case.trovit.it/)
 
-RealHunt: 137 casas revisadas, https://realhunt.co/es/homes/italy
+RealHunt: 146 casas revisadas, https://realhunt.co/es/homes/italy
 
 ## Francia
 
@@ -50,7 +50,7 @@ RealHunt: 137 casas revisadas, https://realhunt.co/es/homes/italy
 6. [Green-Acres](https://www.green-acres.fr/)
 7. [Superimmo](https://www.superimmo.com/)
 
-RealHunt: 365 casas revisadas, https://realhunt.co/es/homes/france
+RealHunt: 398 casas revisadas, https://realhunt.co/es/homes/france
 
 ## Alemania
 
@@ -70,7 +70,7 @@ RealHunt: 19 casas revisadas, https://realhunt.co/es/homes/germany
 4. [PrimeLocation](https://www.primelocation.com/)
 5. [Purplebricks](https://www.purplebricks.co.uk/)
 
-RealHunt: 19 casas revisadas, https://realhunt.co/es/homes/united-kingdom
+RealHunt: 22 casas revisadas, https://realhunt.co/es/homes/united-kingdom
 
 ## Irlanda
 
@@ -118,7 +118,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/austria
 3. [home.dk](https://home.dk/)
 4. [EDC](https://www.edc.dk/)
 
-RealHunt: 486 casas revisadas, https://realhunt.co/es/homes/denmark
+RealHunt: 523 casas revisadas, https://realhunt.co/es/homes/denmark
 
 ## Suecia
 
@@ -132,14 +132,14 @@ RealHunt: 260 casas revisadas, https://realhunt.co/es/homes/sweden
 1. [FINN](https://www.finn.no/)
 2. [Hjem.no](https://hjem.no/)
 
-RealHunt: 90 casas revisadas, https://realhunt.co/es/homes/norway
+RealHunt: 96 casas revisadas, https://realhunt.co/es/homes/norway
 
 ## Finlandia
 
 1. [Etuovi](https://www.etuovi.com/)
 2. [Oikotie](https://asunnot.oikotie.fi/)
 
-RealHunt: 34 casas revisadas, https://realhunt.co/es/homes/finland
+RealHunt: 42 casas revisadas, https://realhunt.co/es/homes/finland
 
 ## Polonia
 
@@ -148,7 +148,7 @@ RealHunt: 34 casas revisadas, https://realhunt.co/es/homes/finland
 3. [Morizon](https://www.morizon.pl/)
 4. [Gratka](https://gratka.pl/)
 
-RealHunt: 64 casas revisadas, https://realhunt.co/es/homes/poland
+RealHunt: 59 casas revisadas, https://realhunt.co/es/homes/poland
 
 ## Chequia
 
@@ -168,7 +168,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/czech-republic
 2. [Storia](https://www.storia.ro/)
 3. [OLX RO](https://www.olx.ro/)
 
-RealHunt: 15 casas revisadas, https://realhunt.co/es/homes/romania
+RealHunt: 16 casas revisadas, https://realhunt.co/es/homes/romania
 
 ## Bulgaria
 
@@ -176,7 +176,7 @@ RealHunt: 15 casas revisadas, https://realhunt.co/es/homes/romania
 2. [Homes.bg](https://www.homes.bg/)
 3. [Imoti.net](https://www.imoti.net/)
 
-RealHunt: 25 casas revisadas, https://realhunt.co/es/homes/bulgaria
+RealHunt: 24 casas revisadas, https://realhunt.co/es/homes/bulgaria
 
 ## Grecia
 
@@ -184,7 +184,7 @@ RealHunt: 25 casas revisadas, https://realhunt.co/es/homes/bulgaria
 2. [XE.gr](https://www.xe.gr/)
 3. [Tospitimou](https://www.tospitimou.gr/)
 
-RealHunt: 128 casas revisadas, https://realhunt.co/es/homes/greece
+RealHunt: 138 casas revisadas, https://realhunt.co/es/homes/greece
 
 ## Croacia
 
@@ -197,7 +197,7 @@ RealHunt: 128 casas revisadas, https://realhunt.co/es/homes/greece
 1. [Nepremičnine.net](https://www.nepremicnine.net/)
 2. [Bolha](https://www.bolha.com/)
 
-RealHunt: 18 casas revisadas, https://realhunt.co/es/homes/slovenia
+RealHunt: 20 casas revisadas, https://realhunt.co/es/homes/slovenia
 
 ## Chipre
 
@@ -229,7 +229,7 @@ RealHunt: 3 casas revisadas, https://realhunt.co/es/homes/cyprus
 7. [Century 21](https://www.century21.com/)
 8. [RE/MAX](https://www.remax.com/)
 
-RealHunt: 798 casas revisadas, https://realhunt.co/es/homes/united-states
+RealHunt: 791 casas revisadas, https://realhunt.co/es/homes/united-states
 
 ## Canadá
 
@@ -302,7 +302,7 @@ RealHunt: 12 casas revisadas, https://realhunt.co/es/homes/uruguay
 3. [Imovelweb](https://www.imovelweb.com.br/)
 4. [OLX BR](https://www.olx.com.br/)
 
-RealHunt: 38 casas revisadas, https://realhunt.co/es/homes/brazil
+RealHunt: 39 casas revisadas, https://realhunt.co/es/homes/brazil
 
 ## Costa Rica
 
@@ -338,7 +338,7 @@ RealHunt: 7 casas revisadas, https://realhunt.co/es/homes/dominican-republic
 1. [Property24](https://www.property24.com/)
 2. [Private Property](https://www.privateproperty.co.za/)
 
-RealHunt: 58 casas revisadas, https://realhunt.co/es/homes/south-africa
+RealHunt: 66 casas revisadas, https://realhunt.co/es/homes/south-africa
 
 ## Marruecos
 
@@ -353,7 +353,7 @@ RealHunt: 58 casas revisadas, https://realhunt.co/es/homes/south-africa
 3. [FazWaz](https://www.fazwaz.com/)
 4. [Dot Property](https://www.dotproperty.co.th/)
 
-RealHunt: 51 casas revisadas, https://realhunt.co/es/homes/thailand
+RealHunt: 57 casas revisadas, https://realhunt.co/es/homes/thailand
 
 ## Indonesia
 

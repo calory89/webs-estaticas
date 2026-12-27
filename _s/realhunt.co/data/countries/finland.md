@@ -1,6 +1,6 @@
 # Cheap homes in Finland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 34 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 34 homes is €89,000 (€590 per m², from the 34 homes with a known size); the cheapest costs €25,000 and the most expensive €247,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026).
+On 27 December 2026, RealHunt lists 42 homes for sale in Finland, each one checked by a person. In Finland, the median asking price of those 42 homes is €97,000 (€672 per m², from the 42 homes with a known size); the cheapest costs €25,000 and the most expensive €253,000. Taxes and fees add about 1.5–4% to the price of a home in Finland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/finland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://realhunt.co/data/countries/finland.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/finland.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 34 |
-| Median asking price | €89,000 |
-| Median price per m² | €590 (34 homes with a known size) |
+| Homes on RealHunt | 42 |
+| Median asking price | €97,000 |
+| Median price per m² | €672 (42 homes with a known size) |
 | Median size | 120 m² |
-| Cheapest and most expensive | €25,000 · €247,000 |
-| Median RealHunt score (70 to 98) | 85 |
+| Cheapest and most expensive | €25,000 · €253,000 |
+| Median RealHunt score (70 to 98) | 83 |
 | Taxes and fees to buy | 1.5–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes, but some buyers need a permit. EU and EEA citizens buy like Finns. Buyers from outside the EU and EEA usually need a permit from the Ministry of Defence to buy real estate (a house with its own land), and the ministry has refused some on security grounds; no permit is needed for a flat in a housing company (housing shares) or when buying together with a spouse from the EU or EEA. |
 | Yearly property tax | Real estate tax (kiinteistövero) set every year by the municipality: in 2026, 0.41% to 1.00% of the taxable value for buildings used as a permanent home, 0.93% to 2.00% for other residential buildings such as holiday homes, and 1.30% to 2.00% for the land. |
@@ -35,7 +35,7 @@ Sources:
 - https://www.globalpropertyguide.com/europe/finland/buying-guide
 - https://valtioneuvosto.fi/en/-/236553176/six-negative-decisions-on-real-estate-transactions-1
 
-## The 34 homes, best score first
+## The 42 homes, best score first
 
 ### Spacious 4-bedroom detached house with plot, sauna and garage in Aavasaksa, Lapland
 
@@ -117,6 +117,14 @@ A one-storey house of 115 m² from 1982, with the pipes, windows and roof renova
 
 https://realhunt.co/deal/fi-puolanka-house-49k-hn006
 
+### 1920 House with Sauna and 2,213 m² Plot in Urjala
+
+€69,000 · Urjala, Pirkanmaa, Finland · 145 m² · 4 bedrooms · RealHunt score 87 · added 2026-12-27
+
+This 1920 house offers 145 m² of living space on a 2,213 m² plot. The listing describes good condition, a sauna and a fireplace, with an air-source heat pump replaced in 2023. Asking €69,000 (about €476/m²).
+
+https://realhunt.co/deal/fi-urjala-house-69k-282620
+
 ### 1975 house with a sauna, bread oven, garage and two sheds on a 7,052 m² plot in Liakka
 
 €46,000 · Liakka, Tornio, Lapland · 93 m² · 2 bedrooms · RealHunt score 86 · added 2026-12-18
@@ -197,6 +205,22 @@ A 1.5-storey house of about 70 m² built in 1970 at Ainolantie 258 in Kenttämaa
 
 https://realhunt.co/deal/fi-ylitornio-house-42k-sg5p
 
+### Single-Storey House with Sauna and Garage in Laukaa
+
+€89,000 · Laukaa, Keski-Suomi, Finland · 120 m² · 2 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 120 m² house has a sauna, a wood-burning stove and an indoor fireplace or oven. The listing also describes a garage, an outbuilding and a cellar. Asking €89,000 (about €742/m²).
+
+https://realhunt.co/deal/fi-laukaa-house-89k-555092
+
+### House with Sauna, Garage and 1,789 m² Plot in Joensuu
+
+€97,000 · Joensuu, Pohjois-Karjala, Finland · 114 m² · 3 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This 1982 house has 114 m² of living space and a 1,789 m² plot. The listing reports good condition and includes a sauna, fireplace and garage. Asking €97,000 (about €851/m²).
+
+https://realhunt.co/deal/fi-joensuu-house-97k-282038
+
 ### House with Large Plot and 80 m² Outbuilding in Rauma
 
 €97,000 · Rauma, Satakunta, Finland · 158 m² · 4 bedrooms · RealHunt score 83 · added 2026-12-27
@@ -212,6 +236,14 @@ https://realhunt.co/deal/fi-rauma-house-97k-594576
 A detached house built in 1951 and extended in the 1960s, in a peaceful spot in Karunki, Tornio, in Finnish Lapland, on a 2,670 m² plot. About 100 m² of living space: on the main floor a living room, a kitchen renovated in 2006, two bedrooms, a bathroom and a walk-in closet; in the basement a second bathroom, a sauna and storage rooms. The top floor is an unfinished open space for more rooms. A separate storage building and a garage; the oil boiler was replaced in 2004. Asking €59,000, about €590/m².
 
 https://realhunt.co/deal/fi-karunki-house-59k-daos
+
+### Four-Bedroom House with Garage and Covered Terrace in Pietarsaari
+
+€159,000 · Pietarsaari, Pohjanmaa, Finland · 167 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This 167 m² house has four bedrooms, a garage and a partly covered terrace with a small built-in pool. Improvements include geothermal heating, replacement windows and several updates to the kitchen and interior. Asking €159,000 (about €952/m²).
+
+https://realhunt.co/deal/fi-pietarsaari-house-159k-555489
 
 ### House with Lake Views and a 3.99-Hectare Plot in Kouvola
 
@@ -301,6 +333,22 @@ This 185 m² home has three bedrooms, two bathrooms, a sauna and a large firepla
 
 https://realhunt.co/deal/fi-pohja-house-247k-555118
 
+### House with 131 m² and 1,203 m² Plot in Lohja
+
+€249,000 · Lohja, Uusimaa, Finland · 131 m² · RealHunt score 78 · added 2026-12-27
+
+This single-level home has 131 m² of living space, a sauna and a fireplace. The 1,203 m² plot includes lawn and plantings, and the property also has an outbuilding. Asking €249,000 (about €1,901/m²).
+
+https://realhunt.co/deal/fi-lohja-house-249k-352907
+
+### New Log House with Sauna and Fireplace in Nurmes
+
+€210,000 · Nurmes, Pohjois-Karjala, Finland · 137 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+Built in 2024, this 137 m² log home has a sauna and a heat-storing fireplace. The property includes a 7,315 m² rented plot, and the listing notes an air-to-water heat pump and energy rating B. Asking €210,000 (about €1,533/m²).
+
+https://realhunt.co/deal/fi-nurmes-house-210k-442963
+
 ### Modern Single Storey Home with Private Terrace in Pori
 
 €224,000 · Pori, Satakunta, Finland · 93 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -308,3 +356,19 @@ https://realhunt.co/deal/fi-pohja-house-247k-555118
 This 93 m² single storey home, built in 2016, has three bedrooms, a living room, kitchen, utility room, bathroom and sauna. The sheltered terrace and plot are at the end of a quiet road. A warm private storage room is included beside the carport, and the home has a heat pump, a reserve fireplace and municipal water and sewerage. Asking €224,000 (about €2,409/m²).
 
 https://realhunt.co/deal/fi-pori-house-224k-538974
+
+### Wooden House with Sauna and Large Garage in Porvoo
+
+€253,000 · Porvoo, Uusimaa, Finland · 122 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This 2004 wooden house has 122 m² of living space, a sauna and a terrace. The property includes a 3,230 m² plot and a heated 122 m² garage beneath the house. Asking €253,000 (about €2,074/m²).
+
+https://realhunt.co/deal/fi-porvoo-house-253k-6679
+
+### Log House with Two Bedrooms and 28,770 m² Land in Kemiönsaari
+
+€191,000 · Kemiönsaari, Varsinais-Suomi, Finland · 82 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 82 m² log house sits on a 28,770 m² plot and has two bedrooms. The listing describes a wood-fired stove in the kitchen, an air-source heat pump and a separate sauna building. Asking €191,000 (about €2,329/m²).
+
+https://realhunt.co/deal/fi-kemionsaari-house-191k-630609

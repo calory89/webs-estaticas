@@ -1,4 +1,4 @@
-Title: Houses for sale in Norway (90, from €65,431) · RealHunt
+Title: Houses for sale in Norway (96, from €65,431) · RealHunt
 URL: https://realhunt.co/homes/norway
 Updated: 2026-12-27
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 27 December 2026. Jump to the homes
 
-90 homes from €65,431 median €183,008
+96 homes from €65,431 median €183,008
 
 ### Three picks from this list
 
@@ -15,10 +15,10 @@ List last changed 27 December 2026. Jump to the homes
 - [Cheapest€65,431Hand-hewn 1941 log house in the heart of TelemarkBøgrend, Telemark95 days on RealHunt](https://realhunt.co/deal/DaYkWXMiFX4)
 - [Most space for the moneyNew€98,9731916 White Villa with Modern Interiors and Fjord ViewsHøyanger, Vestland197 m² · 4 bed · €502/m² · 4 days on RealHunt](https://realhunt.co/deal/no-hoyanger-villa-99k-sh3)
 
-RealHunt lists 90 houses for sale in Norway today, priced from €65,431 to €262,780. The cheapest costs €65,431: [Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4), in Bøgrend. The median price is €183,008 (€2,672/m²), against €112,406 (€808/m²) for the 3232 homes on RealHunt in 45 countries.
+RealHunt lists 96 houses for sale in Norway today, priced from €65,431 to €262,780. The cheapest costs €65,431: [Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4), in Bøgrend. The median price is €183,008 (€2,696/m²), against €117,246 (€827/m²) for the 3376 homes on RealHunt in 45 countries.
 
 Homes
-90
+96
 
 From
 [€65,431](https://realhunt.co/deal/DaYkWXMiFX4)
@@ -27,10 +27,10 @@ Median price
 €183,008
 
 Median per m²
-€2,672/m²
+€2,696/m²
 
 Median size
-72 m²
+71 m²
 
 Top score
 90
@@ -45,7 +45,7 @@ Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 90, by score
+### The 30 best of 96, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/norway/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Norway)
 
@@ -80,11 +80,11 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 84New€233,686House with Flat Garden, Sunny Terrace and Wood StoveVerdal, Trøndelag159 m² · 3 bed · €1,470/m² · Added todayThis 159 m² house has three bedrooms, a bright living room with a wood stove, and a separate kitchen with dining space.](https://realhunt.co/deal/no-verdal-house-234k-308869)
 - [Score 84New€126,698Cabin with lake views and a spacious terraceSkonseng, Nordland47 m² · 2 bed · €2,696/m² · Added todayThis 47 m² cabin from 2019 has two bedrooms, a bathroom and an open living area, plus two loft spaces reached by ladders.](https://realhunt.co/deal/no-skonseng-cabin-127k-116467)
 
-Showing the 30 best-scored of 90 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 96 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 60 cheapest of 90
+### Compare the 60 cheapest of 96
 
-Median price per m² of this list: €2,672/m².
+Median price per m² of this list: €2,696/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Hand-hewn 1941 log house in the heart of Telemark](https://realhunt.co/deal/DaYkWXMiFX4) | Bøgrend, Telemark | €65,431 | · | · | · | 81 | 23 Sep 2026
@@ -120,6 +120,8 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Cabin with Updated Bathroom, Garage and Garden Spaces in Skogbygda](https://realhunt.co/deal/no-skogbygda-cabin-149k-325982) | Skogbygda, Akershus | €149,222 | 56 m² | €2,665/m² | 2 | 84 | 27 Dec 2026
 [Stylish Five-Bedroom House with Fjord-View Terraces in Malm](https://realhunt.co/deal/no-malm-house-150k-gm718) | [Malm, Trøndelag](https://realhunt.co/homes/norway/trondelag/malm) | €149,647 | 275 m² | €544/m² | 5 | 89 | 24 Dec 2026
 [Cabin annex with sauna and mountain views above Pettersenvatnet in Narvik](https://realhunt.co/deal/no-narvik-cabin-150k-325063) | Narvik, Nordland | €150,160 | 61 m² | €2,462/m² | 2 | 84 | 27 Dec 2026
+[Two-Bedroom Cabin with Terrace in Åmli](https://realhunt.co/deal/no-amli-cabin-159k-859140) | Åmli, Agder | €158,606 | 50 m² | €3,172/m² | 2 | 78 | 27 Dec 2026
+[Two-Bedroom Cabin with Lake Views in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-159k-287506) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €158,606 | 45 m² | €3,525/m² | 2 | 78 | 27 Dec 2026
 [Cabin with Lake Views and 88 m² Veranda in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-159k-641670) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €158,606 | 54 m² | €2,937/m² | 2 | 79 | 27 Dec 2026
 [Cabin with Mountain Views and Three Bedrooms in Heggenes](https://realhunt.co/deal/no-heggenes-cabin-160k-544571) | Heggenes, Innlandet | €159,545 | 55 m² | €2,901/m² | 3 | 76 | 27 Dec 2026
 [Panoramic Lake Views from a Mountain Cabin in Hovet](https://realhunt.co/deal/no-hovet-cabin-160k-767903) | Hovet, Buskerud | €159,545 | 70 m² | €2,279/m² | 3 | 80 | 27 Dec 2026
@@ -130,6 +132,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [South Facing Terrace and Garage House in Onøy](https://realhunt.co/deal/no-onoy-house-169k-666413) | Onøy, Nordland | €168,930 | 176 m² | €960/m² | 5 | 87 | 27 Dec 2026
 [Cabin with Lake Views, Annex and Large Plot in Lensvik](https://realhunt.co/deal/no-lensvik-cabin-174k-137446) | Lensvik, Trøndelag | €173,622 | 66 m² | €2,631/m² | 2 | 83 | 27 Dec 2026
 [Large Terrace and Three Bedrooms Near Ski Trails in a Cabin in Eggedal](https://realhunt.co/deal/no-eggedal-cabin-177k-697730) | Eggedal, Buskerud | €177,376 | 74 m² | €2,397/m² | 3 | 79 | 27 Dec 2026
+[Three-Bedroom Cabin with Large Terrace in Froland](https://realhunt.co/deal/no-froland-cabin-177k-468185) | Froland, Agder | €177,376 | 71 m² | €2,498/m² | 3 | 82 | 27 Dec 2026
 [Sunny Terrace and Woodland Views at a Kept Cabin in Jordet](https://realhunt.co/deal/no-jordet-cabin-178k-308609) | Jordet, Innlandet | €178,315 | 55 m² | €3,242/m² | 2 | 80 | 27 Dec 2026
 [Cabin with sunny terrace and water and forest views in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-178k-076477) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €178,315 | 58 m² | €3,074/m² | 3 | 77 | 27 Dec 2026
 [Cabin with Lake and Mountain Views and Sunny Terrace in Nissedal](https://realhunt.co/deal/no-nissedal-cabin-183k-055227) | [Nissedal, Telemark](https://realhunt.co/homes/norway/telemark/nissedal) | €183,008 | 66 m² | €2,773/m² | 4 | 80 | 27 Dec 2026
@@ -144,43 +147,40 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Two Bedrooms Near Stuggusjøen in a Cabin in Tydal](https://realhunt.co/deal/no-tydal-cabin-187k-039568) | Tydal, Trøndelag | €186,762 | 57 m² | €3,277/m² | 2 | 76 | 27 Dec 2026
 [Charming House with Fruit Garden and Mountain Views in Måndalen](https://realhunt.co/deal/no-mandalen-house-188k-bv101) | Måndalen, Rauma | €187,547 | 247 m² | €759/m² | 4 | 86 | 25 Dec 2026
 [Ski-in ski-out cabin with sunny terrace in Gålå](https://realhunt.co/deal/no-gala-cabin-188k-884860) | Gålå, Innlandet | €187,700 | 61 m² | €3,077/m² | 2 | 72 | 27 Dec 2026
-[Cabin with Panoramic Mountain Views and Ski Trails in Hol](https://realhunt.co/deal/no-hol-cabin-192k-823231) | Hol, Buskerud | €192,392 | 72 m² | €2,672/m² | 2 | 75 | 27 Dec 2026
-[Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045) | Syvde, Vanylven | €195,986 | 314 m² | €624/m² | 5 | 90 | 25 Dec 2026
-[Upgraded Cabin Retreat with a Large Terrace in Skonseng](https://realhunt.co/deal/no-skonseng-cabin-197k-308919) | Skonseng, Nordland | €197,085 | 79 m² | €2,495/m² | 3 | 80 | 27 Dec 2026
 
-### The 90 homes in numbers
+### The 96 homes in numbers
 
-- Size: half of them have 72 m² or more. The largest has 354 m²: [1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008).
-- Bedrooms: 2 with 1 bedroom, 25 with 2, 45 with 3, 17 with 4 or more; 1 listing does not say.
-- Type: 90 houses.
+- Size: half of them have 71 m² or more. The largest has 354 m²: [1906 Swiss-Style Director's Villa with Fjord Views in Stongfjorden](https://realhunt.co/deal/no-stongfjorden-villa-211k-sb008).
+- Bedrooms: 2 with 1 bedroom, 28 with 2, 47 with 3, 18 with 4 or more; 1 listing does not say.
+- Type: 96 houses.
 - Setting: 10 by the sea, 80 in villages.
-- Where: Innlandet (21), Trøndelag (18), Telemark (15), Buskerud (8), Nordland (6), Troms (4).
+- Where: Innlandet (21), Trøndelag (18), Telemark (17), Buskerud (8), Agder (6), Nordland (6).
 - Lowest median price: Vestland, €121,066 across 3 homes. Highest: Buskerud, €214,916 across 8.
-- Extras named in the listings: 16 with a garden, 75 with a terrace, 22 with a garage, 29 with a fireplace, 7 with a sauna.
+- Extras named in the listings: 16 with a garden, 81 with a terrace, 22 with a garage, 29 with a fireplace, 7 with a sauna.
 - Scores: 71 to 90 out of 98. The best rated: [Well-Kept Five-Bedroom House with 2021 Kitchen and Garden Room in Syvde](https://realhunt.co/deal/no-syvde-house-196k-hb045).
-- Newest, added 27 December 2026: [Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517). 89 of these homes were added in the last 30 days.
+- Newest, added 27 December 2026: [Cabin with Andsvatnet views, annex and boat garage in Sørreisa](https://realhunt.co/deal/no-sorreisa-cabin-103k-115517). 95 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €65,431 to €149,222, 30 homes with a median of 60 m², most often 3 bedrooms; from €149,222 to €197,085, 30 homes with a median of 66 m², most often 2 bedrooms; from €205,532 to €262,780, 30 homes with a median of 77 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €65,431 to €149,647, 32 homes with a median of 60 m², most often 3 bedrooms; from €150,160 to €205,532, 32 homes with a median of 66 m², most often 2 bedrooms; from €205,532 to €262,780, 32 homes with a median of 76 m², most often 3 bedrooms.
 
 ### Median price by region in Norway
 
 Region | Homes | Median price
-Finnmark | 1 | €103,591
 [Vestland](https://realhunt.co/homes/norway/vestland) | 3 | €121,066
 [Troms](https://realhunt.co/homes/norway/troms) | 4 | €121,906
-[Agder](https://realhunt.co/homes/norway/agder) | 3 | €149,222
 Akershus | 1 | €149,222
 Østfold | 1 | €149,222
 [Nordland](https://realhunt.co/homes/norway/nordland) | 6 | €168,930
 [Trøndelag](https://realhunt.co/homes/norway/trondelag) | 18 | €173,622
-[Telemark](https://realhunt.co/homes/norway/telemark) | 15 | €183,008
+[Agder](https://realhunt.co/homes/norway/agder) | 6 | €177,376
+[Telemark](https://realhunt.co/homes/norway/telemark) | 17 | €183,008
 [Innlandet](https://realhunt.co/homes/norway/innlandet) | 21 | €184,884
 Heim | 1 | €186,609
 Levanger | 1 | €186,609
 Rauma | 1 | €187,547
 Vanylven | 1 | €195,986
+Finnmark | 2 | €206,470
 Askvoll | 1 | €210,990
 Hustadvika | 1 | €214,741
 [Buskerud](https://realhunt.co/homes/norway/buskerud) | 8 | €214,916
@@ -209,17 +209,17 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 ### What to watch out for
 
-- 1 of the 90 listings gives no floor area, so its price per m² cannot be compared.
-- 1 of 90 is close to a motorway, a railway or an airport (high on our noise check).
-- 1 of 90 was added more than 60 days ago. Ask the agent whether it is still for sale before you plan a trip.
-- 1 of 90 shows an approximate map position: the listing names the town, not the street.
-- As a group these homes score lowest on space (21/100 on average) and highest on buying costs (76/100).
+- 1 of the 96 listings gives no floor area, so its price per m² cannot be compared.
+- 1 of 96 is close to a motorway, a railway or an airport (high on our noise check).
+- 1 of 96 was added more than 60 days ago. Ask the agent whether it is still for sale before you plan a trip.
+- 1 of 96 shows an approximate map position: the listing names the town, not the street.
+- As a group these homes score lowest on space (20/100 on average) and highest on buying costs (76/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Norway cost?
 
-Asking prices run from €65,431 to €262,780 across 90 homes. The median is €183,008, or €2,672/m².
+Asking prices run from €65,431 to €262,780 across 96 homes. The median is €183,008, or €2,696/m².
 
 #### What is the cheapest house for sale in Norway?
 
@@ -239,27 +239,27 @@ Among regions with at least 3 homes on RealHunt, Vestland has the lowest median 
 
 ### More searches in Norway
 
-By budget [Under €100,000 8](https://realhunt.co/homes/norway/under-100000) [Under €150,000 32](https://realhunt.co/homes/norway/under-150000) [Under €200,000 60](https://realhunt.co/homes/norway/under-200000) [Under €300,000 90](https://realhunt.co/homes/norway/under-300000)
+By budget [Under €100,000 8](https://realhunt.co/homes/norway/under-100000) [Under €150,000 32](https://realhunt.co/homes/norway/under-150000) [Under €200,000 63](https://realhunt.co/homes/norway/under-200000) [Under €300,000 96](https://realhunt.co/homes/norway/under-300000)
 
 By setting [By the sea 10](https://realhunt.co/homes/norway/by-the-sea) [Village houses 80](https://realhunt.co/homes/norway/village-houses)
 
-By bedrooms [2 bedrooms 25](https://realhunt.co/homes/norway/2-bedroom) [3 bedrooms 45](https://realhunt.co/homes/norway/3-bedroom) [4+ bedrooms 17](https://realhunt.co/homes/norway/4-bedroom)
+By bedrooms [2 bedrooms 28](https://realhunt.co/homes/norway/2-bedroom) [3 bedrooms 47](https://realhunt.co/homes/norway/3-bedroom) [4+ bedrooms 18](https://realhunt.co/homes/norway/4-bedroom)
 
-By region [Innlandet 21](https://realhunt.co/homes/norway/innlandet) [Trøndelag 18](https://realhunt.co/homes/norway/trondelag) [Telemark 15](https://realhunt.co/homes/norway/telemark) [Buskerud 8](https://realhunt.co/homes/norway/buskerud) [Nordland 6](https://realhunt.co/homes/norway/nordland) [Troms 4](https://realhunt.co/homes/norway/troms) [Agder 3](https://realhunt.co/homes/norway/agder) [Vestland 3](https://realhunt.co/homes/norway/vestland)
+By region [Innlandet 21](https://realhunt.co/homes/norway/innlandet) [Trøndelag 18](https://realhunt.co/homes/norway/trondelag) [Telemark 17](https://realhunt.co/homes/norway/telemark) [Buskerud 8](https://realhunt.co/homes/norway/buskerud) [Agder 6](https://realhunt.co/homes/norway/agder) [Nordland 6](https://realhunt.co/homes/norway/nordland) [Troms 4](https://realhunt.co/homes/norway/troms) [Vestland 3](https://realhunt.co/homes/norway/vestland)
 
-By feature [Near a lake 18](https://realhunt.co/cheap-houses/near-a-lake-in-norway) [With a garden 16](https://realhunt.co/cheap-houses/with-garden-in-norway) [With a sauna 7](https://realhunt.co/cheap-houses/with-sauna-in-norway) [Cabins and cottages 75](https://realhunt.co/cheap-houses/cabins-and-cottages-in-norway) [With a terrace 76](https://realhunt.co/cheap-houses/with-a-terrace-in-norway) [With land 28](https://realhunt.co/cheap-houses/with-land-in-norway) [With a fireplace 29](https://realhunt.co/cheap-houses/with-fireplace-in-norway) [With a garage 22](https://realhunt.co/cheap-houses/with-garage-in-norway) [In the mountains 38](https://realhunt.co/cheap-houses/in-the-mountains-in-norway) [Near an airport 25](https://realhunt.co/cheap-houses/near-an-airport-in-norway) [Over 80 m² 28](https://realhunt.co/cheap-houses/over-80-sqm-in-norway) [Over 120 m² 17](https://realhunt.co/cheap-houses/over-120-sqm-in-norway)
+By feature [Near a lake 19](https://realhunt.co/cheap-houses/near-a-lake-in-norway) [With a garden 16](https://realhunt.co/cheap-houses/with-garden-in-norway) [With a sauna 7](https://realhunt.co/cheap-houses/with-sauna-in-norway) [Cabins and cottages 81](https://realhunt.co/cheap-houses/cabins-and-cottages-in-norway) [With a terrace 82](https://realhunt.co/cheap-houses/with-a-terrace-in-norway) [With land 28](https://realhunt.co/cheap-houses/with-land-in-norway) [With a fireplace 29](https://realhunt.co/cheap-houses/with-fireplace-in-norway) [With a garage 22](https://realhunt.co/cheap-houses/with-garage-in-norway) [In the mountains 38](https://realhunt.co/cheap-houses/in-the-mountains-in-norway) [Near an airport 26](https://realhunt.co/cheap-houses/near-an-airport-in-norway) [Over 80 m² 28](https://realhunt.co/cheap-houses/over-80-sqm-in-norway) [Over 120 m² 17](https://realhunt.co/cheap-houses/over-120-sqm-in-norway)
 
 Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-norway) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-norway) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-norway)
 
 In pounds and dollars [Under £100,000 15](https://realhunt.co/cheap-houses/under-100000-pounds-in-norway) [Under $100,000 6](https://realhunt.co/cheap-houses/under-100000-dollars-in-norway)
 
-Neighbouring countries [Sweden 260](https://realhunt.co/homes/sweden) [Finland 34](https://realhunt.co/homes/finland)
+Neighbouring countries [Sweden 260](https://realhunt.co/homes/sweden) [Finland 42](https://realhunt.co/homes/finland)
 
-By country [United States 798](https://realhunt.co/homes/united-states) [Denmark 486](https://realhunt.co/homes/denmark) [France 364](https://realhunt.co/homes/france) [Sweden 260](https://realhunt.co/homes/sweden) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Canada 75](https://realhunt.co/homes/canada) [Poland 64](https://realhunt.co/homes/poland) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Slovenia 18](https://realhunt.co/homes/slovenia) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
+By country [United States 791](https://realhunt.co/homes/united-states) [Denmark 523](https://realhunt.co/homes/denmark) [France 397](https://realhunt.co/homes/france) [Sweden 260](https://realhunt.co/homes/sweden) [Spain 242](https://realhunt.co/homes/spain) [Italy 146](https://realhunt.co/homes/italy) [Greece 138](https://realhunt.co/homes/greece) [Canada 75](https://realhunt.co/homes/canada) [South Africa 66](https://realhunt.co/homes/south-africa) [Poland 59](https://realhunt.co/homes/poland) [Thailand 57](https://realhunt.co/homes/thailand) [Portugal 51](https://realhunt.co/homes/portugal) [Japan 46](https://realhunt.co/homes/japan) [Finland 42](https://realhunt.co/homes/finland) [Brazil 39](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Bulgaria 24](https://realhunt.co/homes/bulgaria) [United Kingdom 22](https://realhunt.co/homes/united-kingdom) [Slovenia 20](https://realhunt.co/homes/slovenia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 16](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 64 of these 90 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 64 of these 96 homes were checked against the original listing in the last 30 days.
 
-These listings come from finn.no (89), instagram.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from finn.no (95), instagram.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Norway](https://realhunt.co/alerts?country=Norway)[Filter and sort these homes](https://realhunt.co/?country=Norway#filters)[See these homes on the map](https://realhunt.co/map?country=Norway)
 

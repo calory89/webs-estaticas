@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler se suma a tu
 - [51.600 € · Casa de 3 dormitorios con piscina y zona de entretenimiento en Boksburg](https://realhunt.co/es/deal/za-boksburg-house-52k-7mhe) · Boksburg, Gauteng · nota 91 · 300 m² · 3 dorm.
 - [59.847 € · Casa de 4 dormitorios bien mantenida con patio cubierto y cuatro garajes en Struisbult, Springs](https://realhunt.co/es/deal/za-springs-house-60k-cco0) · Struisbult, Springs, Gauteng · nota 91 · 303 m² · 4 dorm.
 
-[Las 58 casas en Sudáfrica](https://realhunt.co/es/homes/south-africa)
+[Las 66 casas en Sudáfrica](https://realhunt.co/es/homes/south-africa)
 
 [Gastos, impuestos y fuentes de Sudáfrica](https://realhunt.co/es/costs/south-africa) · [Calculadora de gastos de compra para Sudáfrica](https://realhunt.co/es/buying-costs/south-africa) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

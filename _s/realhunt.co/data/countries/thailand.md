@@ -1,6 +1,6 @@
 # Cheap homes in Thailand: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 51 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 51 homes is €48,645 (€338 per m², from the 51 homes with a known size); the cheapest costs €15,065 and the most expensive €217,724. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
+On 27 December 2026, RealHunt lists 57 homes for sale in Thailand, each one checked by a person. In Thailand, the median asking price of those 57 homes is €50,655 (€345 per m², from the 57 homes with a known size); the cheapest costs €15,065 and the most expensive €217,724. Taxes and fees add about 1–3% to the price of a home in Thailand (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/thailand · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://realhunt.co/data/countries/thailand.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/thailand.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 51 |
-| Median asking price | €48,645 |
-| Median price per m² | €338 (51 homes with a known size) |
+| Homes on RealHunt | 57 |
+| Median asking price | €50,655 |
+| Median price per m² | €345 (57 homes with a known size) |
 | Median size | 140 m² |
 | Cheapest and most expensive | €15,065 · €217,724 |
 | Median RealHunt score (70 to 98) | 83 |
@@ -33,7 +33,7 @@ Sources:
 - https://sansiri.com/internationalbuyers/content02.html
 - https://www.globalpropertyguide.com/Asia/Thailand/Buying-Guide
 
-## The 51 homes, best score first
+## The 57 homes, best score first
 
 ### Single-storey house with 300 m² of living space in Saraphi, Chiang Mai
 
@@ -427,6 +427,14 @@ An end-of-row two-storey townhouse in the Laphawan 1 estate in Bang Bua Thong, N
 
 https://realhunt.co/deal/th-bang-bua-thong-townhouse-52k-hxcu
 
+### Four-Bedroom Pool Villa Beside a Lotus Pond in Hua Hin
+
+€217,724 · Hua Hin, Prachuap Khiri Khan, Thailand · 325 m² · 4 bedrooms · RealHunt score 79 · added 2026-12-27
+
+The villa has four bedrooms and a swimming pool, and stands beside a natural lotus pond. The listing describes a furnished, spacious home with an open-plan living and dining area. Asking THB 7,900,000, about €217,724 (about €670/m²).
+
+https://realhunt.co/deal/th-hua-hin-villa-218k-6346
+
 ### Furnished four-bathroom home with pool in Bang Lamung
 
 €217,724 · Bang Lamung, Chon Buri, Thailand · 400 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -435,6 +443,14 @@ This fully furnished house has 400 m² of living space, three bedrooms and four 
 
 https://realhunt.co/deal/th-bang-lamung-house-218k-2431
 
+### Corner Townhouse With 4 Bedrooms and Covered Garage in Lam Luk Ka
+
+€71,380 · Lam Luk Ka, Pathum Thani, Thailand · 128 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This move-in-ready corner townhouse has four bedrooms, including one on the ground floor. It also features an extended kitchen and a covered garage. Asking THB 2,590,000, about €71,380 (about €558/m²).
+
+https://realhunt.co/deal/th-lam-luk-ka-townhouse-71k-42208
+
 ### Furnished Three Bedroom Home with Three Bathrooms in Hua Hin
 
 €99,216 · Hua Hin, Prachuap Khiri Khan, Thailand · 204 m² · 3 bedrooms · RealHunt score 77 · added 2026-12-27
@@ -442,3 +458,35 @@ https://realhunt.co/deal/th-bang-lamung-house-218k-2431
 This fully furnished house has 204 m² of living space, three bedrooms and three bathrooms. It also includes a 232 m² plot, and the advert places it in the popular Hua Hin district. No construction date or further details about the home's condition are provided. Asking THB 3,600,000, about €99,216 (about €486/m²).
 
 https://realhunt.co/deal/th-hua-hin-house-99k-2435
+
+### Furnished Three-Bedroom House in Ban Saen Tawa
+
+€63,112 · Ban Saen Tawa, Prachuap Khiri Khan, Thailand · 150 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This furnished house has three bedrooms, two bathrooms and 150.2 square metres of floor space. It is in the Mueang Prachuap Khiri Khan district. Asking THB 2,290,000, about €63,112 (about €421/m²).
+
+https://realhunt.co/deal/th-ban-saen-tawa-house-63k-6341
+
+### Furnished 3-Bedroom Villa with Pool in Hua Hin
+
+€82,542 · Hua Hin, Prachuap Khiri Khan, Thailand · 110 m² · 3 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This furnished villa has three bedrooms, two bathrooms and 110 m² of floor space. The development was completed in 2017 and has a swimming pool. Asking THB 2,995,000, about €82,542 (about €750/m²).
+
+https://realhunt.co/deal/th-hua-hin-villa-83k-6329
+
+### 3-Bedroom House with Covered Parking in Bang Lamung
+
+€90,672 · Bang Lamung, Chon Buri, Thailand · 150 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This house has three bedrooms, two bathrooms and 150.2 m² of floor space. The village project was completed in 2023 and has covered parking and a bike park. Asking THB 3,290,000, about €90,672 (about €604/m²).
+
+https://realhunt.co/deal/th-bang-lamung-house-91k-6337
+
+### Single-Storey 3-Bedroom House in Ko Kaeo
+
+€165,084 · Ko Kaeo, Phuket, Thailand · 100 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This single-storey house in the Chaofah Garden Home 3 project has three bedrooms and two bathrooms. The listing gives a 51-square-wah plot and identifies Ko Kaeo as its location. Asking THB 5,990,000, about €165,084 (about €1,651/m²).
+
+https://realhunt.co/deal/th-ko-kaeo-house-165k-6340

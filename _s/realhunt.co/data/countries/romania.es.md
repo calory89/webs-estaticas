@@ -1,6 +1,6 @@
 # Casas baratas en Rumanía: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 15 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 15 casas es de 76.000 € (480 € por m², calculado con las 15 casas de superficie conocida); la más barata cuesta 32.000 € y la más cara, 170.000 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 16 casas en venta en Rumanía, revisadas una a una por una persona. En Rumanía, el precio de salida mediano de esas 16 casas es de 79.900 € (512 € por m², calculado con las 16 casas de superficie conocida); la más barata cuesta 32.000 € y la más cara, 170.000 €. Los impuestos y gastos de compra suman alrededor del 1–3% del precio de una casa en Rumanía (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/romania · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.es.pdf
@@ -9,9 +9,9 @@ También en JSON: https://realhunt.co/data/countries/romania.json · PDF: https:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 15 |
-| Precio de salida mediano | 76.000 € |
-| Precio mediano por m² | 480 € (15 casas de superficie conocida) |
+| Casas en RealHunt | 16 |
+| Precio de salida mediano | 79.900 € |
+| Precio mediano por m² | 512 € (16 casas de superficie conocida) |
 | Superficie mediana | 165 m² |
 | La más barata y la más cara | 32.000 € · 170.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
@@ -34,7 +34,7 @@ Fuentes:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## Las 15 casas, de mejor a peor nota
+## Las 16 casas, de mejor a peor nota
 
 ### Casa en buen estado con parcela de 2.000 m² en Terebești
 
@@ -147,6 +147,14 @@ https://realhunt.co/es/deal/ro-ardeoani-house-95k-nit6
 Una casa de unos 150 m² útiles en una parcela de 1.450 m² en Ghizdaru (condado de Giurgiu, Rumanía), vendida amueblada y equipada. Tres dormitorios, salón, baño y cocina; tejado metálico Lindab, aislamiento externo y calefacción de pellets. Un garaje, un cobertizo de almacenamiento, una glorieta, una bodega y un patio grande. Precio solicitado 80.000 €, unos 533 €/m².
 
 https://realhunt.co/es/deal/ro-ghizdaru-house-80k-ee17
+
+### Casa de cuatro dormitorios en una parcela de 1.000 m² en Satu Nou
+
+155.000 € · Satu Nou, Constanța, Romania · 125 m² · 4 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+La casa independiente tiene cuatro dormitorios y está situada en una parcela de 1.000 m² con fachada a tres calles. El anuncio describe la zona como tranquila y con rápido acceso a Medgidia. Piden 155.000 € (unos 1.240 €/m²).
+
+https://realhunt.co/es/deal/ro-satu-nou-house-155k-6428
 
 ### Casa con estructura de madera y dos baños en Siminoc
 

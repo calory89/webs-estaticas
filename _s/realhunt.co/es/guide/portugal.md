@@ -35,7 +35,7 @@ Impuesto sobre los ingresos por alquiler: Larga estancia: 25% fijo para no resid
 - [49.500 € · Casa adosada de pueblo de tres plantas con tienda y 5 dormitorios en Vale de Azares](https://realhunt.co/es/deal/pt-vale-de-azares-townhouse-50k-ddmk) · Vale de Azares, Celorico da Beira · nota 90 · 340 m² · 5 dorm.
 - [78.500 € · Casa de 4 dormitorios con anexo, terreno y vistas a la montaña en Nogueira do Cravo](https://realhunt.co/es/deal/pt-nogueira-do-cravo-house-78k-hzue) · Nogueira do Cravo, Oliveira do Hospital · nota 90 · 350 m² · 4 dorm.
 
-[Las 45 casas en Portugal](https://realhunt.co/es/homes/portugal)
+[Las 51 casas en Portugal](https://realhunt.co/es/homes/portugal)
 
 [Gastos, impuestos y fuentes de Portugal](https://realhunt.co/es/costs/portugal) · [Calculadora de gastos de compra para Portugal](https://realhunt.co/es/buying-costs/portugal) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

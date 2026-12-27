@@ -1,6 +1,6 @@
 # Cheap homes in Italy: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 137 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 137 homes is €111,111 (€1,136 per m², from the 119 homes with a known size); the cheapest costs €12,000 and the most expensive €250,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
+On 27 December 2026, RealHunt lists 146 homes for sale in Italy, each one checked by a person. In Italy, the median asking price of those 146 homes is €120,000 (€1,150 per m², from the 128 homes with a known size); the cheapest costs €12,000 and the most expensive €290,000. Taxes and fees add about 4–15% to the price of a home in Italy (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/italy · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://realhunt.co/data/countries/italy.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/italy.json · PDF: https://real
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 137 |
-| Median asking price | €111,111 |
-| Median price per m² | €1,136 (119 homes with a known size) |
-| Median size | 97 m² |
-| Cheapest and most expensive | €12,000 · €250,000 |
+| Homes on RealHunt | 146 |
+| Median asking price | €120,000 |
+| Median price per m² | €1,150 (128 homes with a known size) |
+| Median size | 100 m² |
+| Cheapest and most expensive | €12,000 · €290,000 |
 | Median RealHunt score (70 to 98) | 81 |
 | Taxes and fees to buy | 4–15% of the price (as of 2026) |
 | Can foreigners buy? | Yes for EU citizens; non-EU buyers need reciprocity (US, UK, Canada, Australia qualify). |
@@ -43,7 +43,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/italy
 
-## The 137 homes, best score first
+## The 146 homes, best score first
 
 ### Four-level village house with sea and mountain views in Sangineto, Calabria
 
@@ -461,6 +461,14 @@ Detached house lovingly renovated in 2010, with 150 m² of living space, three b
 
 https://realhunt.co/deal/it-monte-castello-di-vibio-renovated-house-hill-views-garden-179k
 
+### Five-Bedroom Villa with Garden in Avigliana
+
+€275,000 · Avigliana, Torino, Italy · 301 m² · 5 bedrooms · RealHunt score 83 · added 2026-12-27
+
+This detached villa has five bedrooms, three bathrooms and living areas on two floors. It has two fireplaces, a garage, a private garden, terraces and a balcony, and is a short walk from Lake Avigliana. Asking €275,000 (about €914/m²).
+
+https://realhunt.co/deal/it-avigliana-villa-275k-718602
+
 ### Two-bedroom apartment with terrace in a historic Tuscan village
 
 €16,000 · Montieri, Grosseto, Tuscany, Italy · 51 m² · 2 bedrooms · RealHunt score 82 · added 2026-09-23
@@ -525,6 +533,14 @@ This restored stone house dates to 1674 and has 230 m² arranged over three leve
 
 https://realhunt.co/deal/it-casola-in-lunigiana-house-160k-158462
 
+### Four-Bedroom Villa with Mountain Views in Montefortino
+
+€180,000 · Montefortino, Ascoli Piceno, Italy · 328 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+Built in the 1980s, this three-storey villa has four bedrooms, four bathrooms, two kitchens and a fireplace. The fenced garden is about 1,000 sqm, and the property has panoramic views of the Sibillini Mountains and Montefortino. Asking €180,000 (about €549/m²).
+
+https://realhunt.co/deal/it-montefortino-villa-180k-6094
+
 ### Renovated Lake Como flat with a lake-view balcony, 100 m from the shore
 
 €195,000 · Gravedona ed Uniti, Lake Como, Lombardy · 80 m² · 1 bedrooms · RealHunt score 82 · added 2026-10-30
@@ -548,6 +564,14 @@ https://realhunt.co/deal/it-smerillo-villa-200k-2018
 Renovated in the 1980s and in excellent condition, this first-floor apartment in a two-unit building has three bedrooms, ceramic flooring and double glazed windows. Natural gas radiator heating and a wood fireplace are fitted. The garden of about 1,000 sqm runs along the medieval walls with panoramic valley views, and there is also a balcony. Extras include a 15 sqm cellar, an outbuilding of almost 40 sqm and uncovered parking. There are no condominium fees. Asking €210,000, about €1,448/m².
 
 https://realhunt.co/deal/it-cascio-medieval-walls-garden-panoramic-views-210k
+
+### Period Villa with Two Apartments and Garden in Barga
+
+€290,000 · Barga, Lucca, Italy · 250 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-27
+
+This early-1900s villa has been recently renovated and divided into two independent apartments. It includes a large garden, storage outbuilding and a temporary pool, with period details and wide views. Asking €290,000 (about €1,160/m²).
+
+https://realhunt.co/deal/it-barga-villa-290k-581643
 
 ### Stone-village home near Viterbo, 1h30 from Rome
 
@@ -676,6 +700,14 @@ https://realhunt.co/deal/it-lazio-arpino-renovated-country-house-olive-grove-180
 This detached country house has 300 m² of interior space, five bedrooms and two bathrooms across a main apartment and a separate lower-floor apartment. Its 7,310 m² plot includes olive and fruit trees, and the property also has an outbuilding and 54 m² of storage or garage space. The house has panoramic views of the surrounding hills and the Sibillini Mountains. Asking €200,000 (about €667/m²).
 
 https://realhunt.co/deal/it-sant-angelo-in-pontano-farmhouse-200k-2015
+
+### Hill-View Villa with Roof Terrace in Ostuni
+
+€255,000 · Ostuni, Brindisi, Italy · 260 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-27
+
+The first-floor home has three bedrooms, a fireplace and an open-plan kitchen. A large panoramic balcony and a walkable roof terrace overlook the surrounding hills, and the property includes a plot of about 4,000 square metres. Asking €255,000 (about €981/m²).
+
+https://realhunt.co/deal/it-ostuni-villa-255k-118412
 
 ### Colorful one-bedroom apartment with attic and balcony
 
@@ -877,6 +909,14 @@ The house has five bedrooms, four bathrooms and an attic, with a large eat-in ki
 
 https://realhunt.co/deal/it-massanzago-house-250k-754000
 
+### Townhouse with 100 m² Sea-View Terrace in Guardistallo
+
+€255,000 · Guardistallo, Pisa, Italy · 130 m² · 2 bedrooms · RealHunt score 78 · added 2026-12-27
+
+This renovated, ready-to-occupy townhouse has two bedrooms, three bathrooms and an approximately 50 m² tavern with its own entrance. The approximately 100 m² terrace has panoramic views towards the sea, and the property also has a private garden. Asking €255,000 (about €1,962/m²).
+
+https://realhunt.co/deal/it-guardistallo-townhouse-255k-202243
+
 ### House in Ventimiglia di Sicilia, Palermo
 
 €35,000 · Ventimiglia di Sicilia, Palermo, Italy · 48 m² · RealHunt score 77 · added 2026-09-22
@@ -948,6 +988,14 @@ https://realhunt.co/deal/it-narni-house-175k-2038
 A two-bedroom flat of about 76 m2 in a small building 300 metres from the hill village of Castellaro, freshly renovated and ready to move into, with no condominium fees. The terrace has wide views over olive groves to the sea, which also shows from the bedroom windows. Inside are a living room with a new kitchen, a main bedroom with walk-in wardrobe and en suite, a second bathroom and a laundry area. Heating and cooling come from inverter units, with double glazing and electric shutters. A 43 m2 garage below can be bought separately. Asking 197,000 euros.
 
 https://realhunt.co/deal/it-liguria-castellaro-renovated-sea-view-flat-no-fees-197k
+
+### One-Bedroom Cottage with Garden 1 km from the Sea in Budoni
+
+€139,000 · Budoni, Sassari, Italy · 45 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This 45 m² cottage has a living room with an open kitchen, one bedroom and a windowed bathroom. Its veranda and garden with barbecue overlook the valley, and the coast is 1 km away. Asking €139,000 (about €3,089/m²).
+
+https://realhunt.co/deal/it-budoni-cottage-139k-6051
 
 ### Country house with garden, land and vineyard in Canelli, Asti, Piedmont
 
@@ -1037,6 +1085,14 @@ Set in a peaceful hilltop village in Liguria, this bright home pairs generous li
 
 https://realhunt.co/deal/DdLhHoAESiS
 
+### One-Bedroom Cottage with Veranda near La Cinta Beach in San Teodoro
+
+€149,000 · San Teodoro, Sassari, Italy · 45 m² · 1 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This 45 m² cottage has a bright living room with kitchenette, a bathroom and a double bedroom in the attic. It has a front veranda and is within walking distance of the town centre and La Cinta beach. Asking €149,000 (about €3,311/m²).
+
+https://realhunt.co/deal/it-san-teodoro-cottage-149k-6052
+
 ### Restored medieval hamlet home with two en-suite bedrooms near Spoleto, Umbria
 
 €155,000 · La Torretta, Spoleto, Umbria · 73 m² · 2 bedrooms · RealHunt score 75 · added 2026-11-20
@@ -1052,6 +1108,14 @@ https://realhunt.co/deal/it-umbria-spoleto-la-torretta-restored-hamlet-house-155
 This 130 m² home has four rooms, two bedrooms and two bathrooms, and is located on the hillside above Carrara, about five minutes from the city centre. Its living area includes an eat-in kitchen and a living room with a wood-burning stove. Outside, there is private usable space and a small vegetable garden; the upper floor also has separate access. Asking €165,000 (about €1,269/m²).
 
 https://realhunt.co/deal/it-carrara-house-165k-2056
+
+### Sea-View Townhouse with Veranda and Garden in Trinità d'Agultu e Vignola
+
+€200,000 · Trinità d'Agultu e Vignola, Sassari, Italy · 71 m² · 2 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This well-maintained terraced home has two double bedrooms, a bathroom and a bright living room with kitchenette. A veranda opens onto sea views, and the property also has a private garden, storage and laundry room, and an outdoor shower. Asking €200,000 (about €2,817/m²).
+
+https://realhunt.co/deal/it-trinita-d-agultu-e-vignola-townhouse-200k-6087
 
 ### House with garden in Borgorose, Rieti
 
@@ -1108,6 +1172,14 @@ https://realhunt.co/deal/DcndWlcGwtG
 Stone village house in a small quiet hamlet This charming 3-bedroom village house sits in a quiet little hamlet surrounded by idyllic countryside, with warm country character that feels perfectly at home in the setting.
 
 https://realhunt.co/deal/DcLIqCsHD3H
+
+### Two-Bedroom House with Terrace and Shared Pool in Sassetta
+
+€150,000 · Sassetta, Livorno, Italy · 60 m² · 2 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This 60 m² house has two bedrooms, including a mezzanine bedroom overlooking the living room, and a modern shower room. The living area opens onto a private terrace, and residents can use the shared swimming pool. Asking €150,000 (about €2,500/m²).
+
+https://realhunt.co/deal/it-sassetta-house-150k-6054
 
 ### Panoramic cathedral terrace apartment in Noto
 

@@ -1,8 +1,8 @@
 {
- "noindex_copies": 10,
+ "noindex_copies": 9,
  "written_by_hand": {
-  "pages": 3348,
-  "words": 6204509,
+  "pages": 3492,
+  "words": 6459366,
   "english": 32,
   "failed": [
    {
@@ -72,7 +72,7 @@
    {
     "url": "https://realhunt.co/es/deal/gr-makrigialos-furnished-townhouse-pool-views-165k",
     "english": 2,
-    "words": 1933,
+    "words": 1932,
     "hits": [
      "in",
      "in"
@@ -187,7 +187,7 @@
    {
     "url": "https://realhunt.co/es/deal/dk-agerskov-maintained-villa-garage-111k",
     "english": 2,
-    "words": 1996,
+    "words": 1998,
     "hits": [
      "up",
      "up"
@@ -237,36 +237,36 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2506,
+ "twins": 2576,
  "groups": {
   "homes": {
-   "pages": 3232,
-   "twins": 3232,
+   "pages": 3376,
+   "twins": 3376,
    "words": 0,
    "english": 0,
-   "by_hand": 3232,
+   "by_hand": 3376,
    "spanish_pct": 0
   },
   "places": {
-   "pages": 1838,
-   "twins": 1838,
-   "words": 1876026,
+   "pages": 1906,
+   "twins": 1906,
+   "words": 1949882,
    "english": 0,
    "spanish_pct": 100
   },
   "pages": {
    "pages": 41,
    "twins": 8,
-   "words": 3646,
+   "words": 3665,
    "english": 534,
    "by_hand": 2,
-   "spanish_pct": 85.35
+   "spanish_pct": 85.43
   },
   "content": {
-   "pages": 715,
-   "twins": 708,
-   "words": 594636,
-   "english": 241,
+   "pages": 717,
+   "twins": 710,
+   "words": 597338,
+   "english": 256,
    "by_hand": 46,
    "spanish_pct": 99.96
   },
@@ -529,8 +529,8 @@
   },
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w50",
-   "english": 24,
-   "words": 1797,
+   "english": 39,
+   "words": 1800,
    "hits": [
     "House",
     "with",

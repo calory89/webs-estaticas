@@ -1,4 +1,4 @@
-Title: Houses for sale in Bulgaria (25, from €20,450) · RealHunt
+Title: Houses for sale in Bulgaria (24, from €26,000) · RealHunt
 URL: https://realhunt.co/homes/bulgaria
 Updated: 2026-12-27
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,31 +7,31 @@ Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 List last changed 27 December 2026. Jump to the homes
 
-25 homes from €20,450 median €52,000
+24 homes from €26,000 median €55,000
 
 ### Three picks from this list
 
 - [Best score€66,000Furnished two-bedroom flat with a sea view in a gated complex in KavarnaKavarna Paradise, Kavarna (Black Sea)90 m² · 2 bed · €733/m² · 74 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/bg-kavarna-66k-89698)
-- [Cheapest€20,450Large three-level house with a second building on a 1,200 m² plotUglen, Lovech230 m² · €89/m² · 21 days on RealHunt](https://realhunt.co/deal/bg-uglen-house-20k-h3qe)
-- [Most space for the moneyNew€26,000Two-storey brick house with a garage and an 849 m² garden in quiet KulaKula, Vidin168 m² · 4 bed · €155/m² · 7 days on RealHunt](https://realhunt.co/deal/bg-kula-house-26k-8q7l)
+- [CheapestNew€26,000Two-storey brick house with a garage and an 849 m² garden in quiet KulaKula, Vidin168 m² · 4 bed · €155/m² · 7 days on RealHunt](https://realhunt.co/deal/bg-kula-house-26k-8q7l)
+- [Most space for the moneyNew€30,000Two-storey house with six rooms, a garage and a 1,440 m² plot in the centre of KamenovoKamenovo, Nova Zagora180 m² · €167/m² · 7 days on RealHunt](https://realhunt.co/deal/bg-kamenovo-house-30k-jdde)
 
-RealHunt lists 25 houses for sale in Bulgaria today, priced from €20,450 to €160,000. The cheapest costs €20,450: [Large three-level house with a second building on a 1,200 m² plot in Uglen](https://realhunt.co/deal/bg-uglen-house-20k-h3qe), in Uglen (230 m²). The median price is €52,000 (€479/m²), against €112,406 (€808/m²) for the 3232 homes on RealHunt in 45 countries.
+RealHunt lists 24 houses for sale in Bulgaria today, priced from €26,000 to €160,000. The cheapest costs €26,000: [Two-storey brick house with a garage and an 849 m² garden in quiet Kula](https://realhunt.co/deal/bg-kula-house-26k-8q7l), in Kula (168 m², 4 bedrooms). The median price is €55,000 (€484/m²), against €117,246 (€827/m²) for the 3376 homes on RealHunt in 45 countries.
 Can you buy here? Read this first
 Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route.
 
 [Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Bulgaria
 
 Homes
-25
+24
 
 From
-[€20,450](https://realhunt.co/deal/bg-uglen-house-20k-h3qe)
+[€26,000](https://realhunt.co/deal/bg-kula-house-26k-8q7l)
 
 Median price
-€52,000
+€55,000
 
 Median per m²
-€479/m²
+€484/m²
 
 Median size
 110 m²
@@ -49,13 +49,12 @@ Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 25 homes, best score first
+### The 24 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/bulgaria/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Bulgaria)
 
 - [Score 94€66,000Furnished two-bedroom flat with a sea view in a gated complex in KavarnaKavarna Paradise, Kavarna (Black Sea)90 m² · 2 bed · €733/m² · 74 days on RealHuntCommunity fee not statedA spacious 89.5 m² flat on the third floor of a five-storey building in the well-kept gated complex Kavarna Paradise, a 3-minute walk from the…](https://realhunt.co/deal/bg-kavarna-66k-89698)
 - [Score 93€70,000Furnished two-bedroom flat with a sea-view terrace 300 m from the beachKavarna, Kavarna (Black Sea)99 m² · 2 bed · €707/m² · 74 days on RealHuntCommunity fee not statedA 99 m² flat on the fifth of six floors, about 300 m from the beach: a hallway, a spacious living room with a kitchen, two fully equipped…](https://realhunt.co/deal/bg-kavarna-70k-1672825)
-- [Score 93€20,450Large three-level house with a second building on a 1,200 m² plotUglen, Lovech230 m² · €89/m² · 21 days on RealHuntA large house in the village of Uglen, Lovech, on a 1,200 m² plot with two buildings: the main house has two floors of 97 m² each, a third level…](https://realhunt.co/deal/bg-uglen-house-20k-h3qe)
 - [Score 92€58,900Sea-view apartment with pool on Bulgaria's Black Sea coastByala, Varna53 m² · 1 bed · €1,111/m² · 83 days on RealHuntCommunity fee not statedA finished one-bedroom apartment of 53 m² in a gated complex in Byala, 50 km south of Varna on the Black Sea, with a panoramic terrace looking…](https://realhunt.co/deal/bg-byala-58k-fbw62u)
 - [Score 92€66,000Ready-to-move-in two-bedroom flat with a sea-view terrace in KavarnaKavarna Paradise, Kavarna (Black Sea)87 m² · 2 bed · €759/m² · 74 days on RealHuntCommunity fee not statedAn 86.5 m² flat on the ground floor of a well-maintained 2007 complex, a 3-minute walk from the beach: an entrance hall, a living room with a…](https://realhunt.co/deal/bg-kavarna-66k-89682)
 - [Score 91New€32,000Five-bedroom two-storey house with a terrace and fruit gardenKula, Vidin168 m² · 5 bed · €190/m² · 9 days on RealHuntA solid two-storey house with a built-up area of 168 m² in a quiet neighbourhood of Kula in north-west Bulgaria, close to the town centre's shops…](https://realhunt.co/deal/bg-kula-house-32k-s9ax)
@@ -79,12 +78,11 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 78New€65,000House with Panoramic Hill Views and Enclosed GardenGradishte, Gabrovo108 m² · 3 bed · €602/m² · Added todayThis two-storey village house has 108 m² of built area, three bedrooms and five rooms.](https://realhunt.co/deal/bg-gradishte-house-65k-2485)
 - [Score 93€69,000Two-bedroom flat with two sea-panorama terracesKavarna Hills, Kavarna (Black Sea)100 m² · 2 bed · €690/m² · 74 days on RealHuntCommunity fee not statedA furnished 99.6 m² flat on the fourth of six floors in a 2008 brick building in the Kavarna Hills complex, in the seaside part of town: an…](https://realhunt.co/deal/bg-kavarna-hills-69k-1606144)
 
-### Compare the 25 homes, cheapest first
+### Compare the 24 homes, cheapest first
 
-Median price per m² of this list: €479/m².
+Median price per m² of this list: €484/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
-[Large three-level house with a second building on a 1,200 m² plot in Uglen](https://realhunt.co/deal/bg-uglen-house-20k-h3qe) | Uglen, Lovech | €20,450 | 230 m² | €89/m² | · | 93 | 6 Dec 2026
 [Two-storey brick house with a garage and an 849 m² garden in quiet Kula](https://realhunt.co/deal/bg-kula-house-26k-8q7l) | [Kula, Vidin](https://realhunt.co/homes/bulgaria/vidin/kula) | €26,000 | 168 m² | €155/m² | 4 | 88 | 20 Dec 2026
 [Mountain house with beehives, vines and a summer kitchen near the Rositsa River](https://realhunt.co/deal/bg-sevlievo-house-26k-wvot) | near Sevlievo, Gabrovo | €26,000 | 70 m² | €371/m² | 2 | 83 | 20 Dec 2026
 [Well-kept furnished brick house with a stone cellar, a well and a 1,500 m² garden in Pisarevo](https://realhunt.co/deal/bg-pisarevo-house-26k-og5w) | Pisarevo, Veliko Tarnovo | €26,500 | 90 m² | €294/m² | 2 | 82 | 20 Dec 2026
@@ -110,26 +108,25 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Sea-view one-bedroom flat with pool and no maintenance fee in Sveti Vlas](https://realhunt.co/deal/bg-sveti-vlas-sea-view-89k-92034) | Sveti Vlas, Burgas | €89,000 | 64 m² | €1,391/m² | 1 | 84 | 18 Nov 2026
 [Renovated 5-bedroom house with terrace, fireplace and land in Tryavna, Gabrovo](https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k) | Tryavna, Gabrovo | €160,000 | 273 m² | €586/m² | 5 | 88 | 28 Nov 2026
 
-### The 25 homes in numbers
+### The 24 homes in numbers
 
 - Size: half of them have 110 m² or more. The largest has 273 m²: [Renovated 5-bedroom house with terrace, fireplace and land in Tryavna, Gabrovo](https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k).
-- Bedrooms: 3 with 1 bedroom, 9 with 2, 4 with 3, 7 with 4 or more; 2 listings do not say.
-- Type: 6 apartments and 19 houses.
-- Setting: 6 by the sea, 17 in villages, 1 in towns.
+- Bedrooms: 3 with 1 bedroom, 9 with 2, 4 with 3, 7 with 4 or more; 1 listing does not say.
+- Type: 6 apartments and 18 houses.
+- Setting: 6 by the sea, 16 in villages, 1 in towns.
 - Where: Vidin (9), Kavarna (Black Sea) (4), Gabrovo (3), Veliko Tarnovo (2), Burgas (1), Gabrovo Province (1).
 - Lowest median price: Vidin, €45,000 across 9 homes. Highest: Kavarna (Black Sea), €69,000 across 4.
-- Extras named in the listings: 15 with a garden, 12 with a terrace, 11 with a garage, 3 with a pool, 1 with a fireplace.
+- Extras named in the listings: 14 with a garden, 12 with a terrace, 11 with a garage, 3 with a pool, 1 with a fireplace.
 - Scores: 78 to 94 out of 98. The best rated: [Furnished two-bedroom flat with a sea view in a gated complex in Kavarna](https://realhunt.co/deal/bg-kavarna-66k-89698).
-- Newest, added 27 December 2026: [House with Panoramic Hill Views and Enclosed Garden in Gradishte](https://realhunt.co/deal/bg-gradishte-house-65k-2485). 19 of these homes were added in the last 30 days.
+- Newest, added 27 December 2026: [House with Panoramic Hill Views and Enclosed Garden in Gradishte](https://realhunt.co/deal/bg-gradishte-house-65k-2485). 18 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €20,450 to €32,000, 8 homes with a median of 168 m², most often 5 bedrooms; from €42,000 to €59,000, 9 homes with a median of 110 m², most often 2 bedrooms; from €65,000 to €160,000, 8 homes with a median of 100 m², most often 2 bedrooms.
+Split into three groups of the same size by asking price: from €26,000 to €42,000, 8 homes with a median of 168 m², most often 5 bedrooms; from €45,000 to €59,000, 8 homes with a median of 110 m², most often 2 bedrooms; from €65,000 to €160,000, 8 homes with a median of 100 m², most often 2 bedrooms.
 
 ### Median price by region in Bulgaria
 
 Region | Homes | Median price
-Lovech | 1 | €20,450
 Veliko Tarnovo | 2 | €27,500
 Nova Zagora | 1 | €30,000
 [Vidin](https://realhunt.co/homes/bulgaria/vidin) | 9 | €45,000
@@ -149,7 +146,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Taxes and fees add about 3.2 to 8.5% to the price: Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%. On the median home on this page (€52,000) that is €1,664 to €4,420, so €53,664 to €56,420 in all.
+Taxes and fees add about 3.2 to 8.5% to the price: Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%. On the median home on this page (€55,000) that is €1,760 to €4,675, so €56,760 to €59,675 in all.
 
 At the same percentages: on €40,000, €1,280 to €3,400; on €80,000, €2,560 to €6,800; on €150,000, €4,800 to €12,750.
 
@@ -170,19 +167,19 @@ Source: [European Central Bank, Bulgaria joins the euro area](https://www.ecb.eu
 ### What to watch out for
 
 - 5 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 5 of 25 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- As a group these homes score lowest on space (55/100 on average) and highest on move-in condition (81/100).
+- 5 of 24 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- As a group these homes score lowest on space (54/100 on average) and highest on move-in condition (81/100).
 - Planning to rent it out? Tourist accommodation must be categorised or registered with the municipality under the Tourism Act; tourist tax BGN 0.20-3.00 per night.
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Bulgaria cost?
 
-Asking prices run from €20,450 to €160,000 across 25 homes. The median is €52,000, or €479/m².
+Asking prices run from €26,000 to €160,000 across 24 homes. The median is €55,000, or €484/m².
 
 #### What is the cheapest house for sale in Bulgaria?
 
-Large three-level house with a second building on a 1,200 m² plot in Uglen in Uglen, listed at €20,450, 230 m². Its RealHunt score is 93.
+Two-storey brick house with a garage and an 849 m² garden in quiet Kula in Kula, listed at €26,000, 168 m², 4 bedrooms. Its RealHunt score is 88.
 
 #### Can foreigners buy a house in Bulgaria?
 
@@ -190,7 +187,7 @@ Yes, buildings and apartments, with rights similar to locals; per GPG, foreigner
 
 #### What are the buying costs in Bulgaria?
 
-About 3.2 to 8.5% on top of the price: Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%. On the median home on this page (€52,000) that is €1,664 to €4,420. General information, not tax advice.
+About 3.2 to 8.5% on top of the price: Transfer tax 0.1-3% (municipal; Sofia 2.5%) + notary 0.1-1.5% + legal 0.5-1% + agent 2.5-3%. On the median home on this page (€55,000) that is €1,760 to €4,675. General information, not tax advice.
 
 #### Which region is cheapest in Bulgaria?
 
@@ -198,29 +195,29 @@ Among regions with at least 3 homes on RealHunt, Vidin has the lowest median pri
 
 ### More searches in Bulgaria
 
-By budget [Under €30,000 7](https://realhunt.co/homes/bulgaria/under-30000) [Under €40,000 8](https://realhunt.co/homes/bulgaria/under-40000) [Under €50,000 12](https://realhunt.co/homes/bulgaria/under-50000) [Under €60,000 17](https://realhunt.co/homes/bulgaria/under-60000) [Under €80,000 22](https://realhunt.co/homes/bulgaria/under-80000)
+By budget [Under €30,000 6](https://realhunt.co/homes/bulgaria/under-30000) [Under €40,000 7](https://realhunt.co/homes/bulgaria/under-40000) [Under €50,000 11](https://realhunt.co/homes/bulgaria/under-50000) [Under €60,000 16](https://realhunt.co/homes/bulgaria/under-60000) [Under €80,000 21](https://realhunt.co/homes/bulgaria/under-80000)
 
-By setting [By the sea 6](https://realhunt.co/homes/bulgaria/by-the-sea) [Village houses 17](https://realhunt.co/homes/bulgaria/village-houses)
+By setting [By the sea 6](https://realhunt.co/homes/bulgaria/by-the-sea) [Village houses 16](https://realhunt.co/homes/bulgaria/village-houses)
 
-By type [Houses 19](https://realhunt.co/homes/bulgaria/houses)
+By type [Houses 18](https://realhunt.co/homes/bulgaria/houses)
 
 By bedrooms [2 bedrooms 9](https://realhunt.co/homes/bulgaria/2-bedroom) [4+ bedrooms 7](https://realhunt.co/homes/bulgaria/4-bedroom)
 
 By region [Vidin 9](https://realhunt.co/homes/bulgaria/vidin) [Kavarna (Black Sea) 4](https://realhunt.co/homes/bulgaria/kavarna-black-sea) [Gabrovo 3](https://realhunt.co/homes/bulgaria/gabrovo)
 
-By feature [With a garden 15](https://realhunt.co/cheap-houses/with-garden-in-bulgaria) [Stone houses 3](https://realhunt.co/cheap-houses/stone-houses-in-bulgaria) [With a terrace 12](https://realhunt.co/cheap-houses/with-a-terrace-in-bulgaria) [Move-in ready 7](https://realhunt.co/cheap-houses/turnkey-in-bulgaria) [To renovate 3](https://realhunt.co/cheap-houses/to-renovate-in-bulgaria) [Sea view 5](https://realhunt.co/cheap-houses/with-sea-view-in-bulgaria) [With land 6](https://realhunt.co/cheap-houses/with-land-in-bulgaria) [With a garage 11](https://realhunt.co/cheap-houses/with-garage-in-bulgaria) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-bulgaria) [Olive trees or vines 6](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-bulgaria) [Under €500/m² 14](https://realhunt.co/cheap-houses/under-500-per-sqm-in-bulgaria) [Over 100 m² under €50,000 9](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-bulgaria) [Score 90+ 10](https://realhunt.co/cheap-houses/score-90-plus-in-bulgaria) [Single-storey 4](https://realhunt.co/cheap-houses/single-storey-in-bulgaria) [Over 80 m² 22](https://realhunt.co/cheap-houses/over-80-sqm-in-bulgaria) [Over 120 m² 11](https://realhunt.co/cheap-houses/over-120-sqm-in-bulgaria)
+By feature [With a garden 14](https://realhunt.co/cheap-houses/with-garden-in-bulgaria) [Stone houses 3](https://realhunt.co/cheap-houses/stone-houses-in-bulgaria) [With a terrace 12](https://realhunt.co/cheap-houses/with-a-terrace-in-bulgaria) [Move-in ready 7](https://realhunt.co/cheap-houses/turnkey-in-bulgaria) [Sea view 5](https://realhunt.co/cheap-houses/with-sea-view-in-bulgaria) [With land 5](https://realhunt.co/cheap-houses/with-land-in-bulgaria) [With a garage 11](https://realhunt.co/cheap-houses/with-garage-in-bulgaria) [In the mountains 3](https://realhunt.co/cheap-houses/in-the-mountains-in-bulgaria) [Olive trees or vines 6](https://realhunt.co/cheap-houses/with-olive-trees-or-vines-in-bulgaria) [Under €500/m² 13](https://realhunt.co/cheap-houses/under-500-per-sqm-in-bulgaria) [Over 100 m² under €50,000 8](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-bulgaria) [Score 90+ 9](https://realhunt.co/cheap-houses/score-90-plus-in-bulgaria) [Single-storey 4](https://realhunt.co/cheap-houses/single-storey-in-bulgaria) [Over 80 m² 21](https://realhunt.co/cheap-houses/over-80-sqm-in-bulgaria) [Over 120 m² 10](https://realhunt.co/cheap-houses/over-120-sqm-in-bulgaria)
 
-By feature and budget [With a garden under €50,000 9](https://realhunt.co/cheap-houses/with-garden-under-50000-in-bulgaria)
+By feature and budget [With a garden under €50,000 8](https://realhunt.co/cheap-houses/with-garden-under-50000-in-bulgaria)
 
-In pounds and dollars [Under $50,000 10](https://realhunt.co/cheap-houses/under-50000-dollars-in-bulgaria)
+In pounds and dollars [Under $50,000 9](https://realhunt.co/cheap-houses/under-50000-dollars-in-bulgaria)
 
-Neighbouring countries [Greece 128](https://realhunt.co/homes/greece) [Romania 15](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia)
+Neighbouring countries [Greece 138](https://realhunt.co/homes/greece) [Romania 16](https://realhunt.co/homes/romania) [Serbia 8](https://realhunt.co/homes/serbia)
 
-By country [United States 798](https://realhunt.co/homes/united-states) [Denmark 486](https://realhunt.co/homes/denmark) [France 364](https://realhunt.co/homes/france) [Sweden 260](https://realhunt.co/homes/sweden) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Norway 90](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [Poland 64](https://realhunt.co/homes/poland) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Slovenia 18](https://realhunt.co/homes/slovenia) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
+By country [United States 791](https://realhunt.co/homes/united-states) [Denmark 523](https://realhunt.co/homes/denmark) [France 397](https://realhunt.co/homes/france) [Sweden 260](https://realhunt.co/homes/sweden) [Spain 242](https://realhunt.co/homes/spain) [Italy 146](https://realhunt.co/homes/italy) [Greece 138](https://realhunt.co/homes/greece) [Norway 96](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [South Africa 66](https://realhunt.co/homes/south-africa) [Poland 59](https://realhunt.co/homes/poland) [Thailand 57](https://realhunt.co/homes/thailand) [Portugal 51](https://realhunt.co/homes/portugal) [Japan 46](https://realhunt.co/homes/japan) [Finland 42](https://realhunt.co/homes/finland) [Brazil 39](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [United Kingdom 22](https://realhunt.co/homes/united-kingdom) [Slovenia 20](https://realhunt.co/homes/slovenia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 16](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 24 of these 25 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 23 of these 24 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (19), bulgarianproperties.com (3), homes.bg (2), bg.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (18), bulgarianproperties.com (3), homes.bg (2), bg.green-acres.com (1). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Bulgaria](https://realhunt.co/alerts?country=Bulgaria)[Filter and sort these homes](https://realhunt.co/?country=Bulgaria#filters)[See these homes on the map](https://realhunt.co/map?country=Bulgaria)
 

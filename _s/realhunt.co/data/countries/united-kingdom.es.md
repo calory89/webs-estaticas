@@ -1,6 +1,6 @@
 # Casas baratas en el Reino Unido: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 19 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 19 casas es de 95.449 € (1.063 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 209.058 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 22 casas en venta en el Reino Unido, revisadas una a una por una persona. En el Reino Unido, el precio de salida mediano de esas 22 casas es de 95.509 € (1.063 € por m², calculado con las 19 casas de superficie conocida); la más barata cuesta 53.797 € y la más cara, 215.032 €. Los impuestos y gastos de compra suman alrededor del 3–9% del precio de una casa en el Reino Unido (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/united-kingdom · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF: https://realhunt.co/data/countries/united-kingdom.es.pdf
@@ -9,12 +9,12 @@ También en JSON: https://realhunt.co/data/countries/united-kingdom.json · PDF:
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 19 |
-| Precio de salida mediano | 95.449 € |
+| Casas en RealHunt | 22 |
+| Precio de salida mediano | 95.509 € |
 | Precio mediano por m² | 1.063 € (19 casas de superficie conocida) |
 | Superficie mediana | 85 m² |
-| La más barata y la más cara | 53.797 € · 209.058 € |
-| Nota RealHunt mediana (de 70 a 98) | 86 |
+| La más barata y la más cara | 53.797 € · 215.032 € |
+| Nota RealHunt mediana (de 70 a 98) | 84 |
 | Impuestos y gastos de compra | 3–9% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay restricciones de nacionalidad para comprar viviendas en ninguna parte del Reino Unido ni se necesita visado, pero la compra no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Los propietarios u ocupantes pagan el council tax al ayuntamiento, y muchos ayuntamientos de Inglaterra cobran a las segundas viviendas un recargo de hasta el 100% desde abril de 2025. |
@@ -48,7 +48,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/united-kingdom
 
-## Las 19 casas, de mejor a peor nota
+## Las 22 casas, de mejor a peor nota
 
 ### Casa adosada de tres dormitorios con habitación abuhardillada en Shildon
 
@@ -194,6 +194,22 @@ Una cottage terraced tradicional en el centro de Whithorn, en el extremo más al
 
 https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k
 
+### Casa pareada de tres dormitorios con jardín en Seaham
+
+161.274 € · Seaham, Durham, United Kingdom · 3 dormitorios · nota RealHunt 81 · añadida el 2026-12-27
+
+Esta casa pareada de tres dormitorios está en una zona residencial tranquila. Cuenta con jardín y aparcamiento fuera de la calle, y su distribución espaciosa se describe como adecuada para una familia. Piden 135.000 GBP, unos 161.274 €.
+
+https://realhunt.co/es/deal/uk-seaham-house-161k-6402
+
+### Casa adosada de tres dormitorios con paneles solares en Sheffield
+
+179.193 € · Sheffield, Yorkshire, United Kingdom · 3 dormitorios · nota RealHunt 79 · añadida el 2026-12-27
+
+Esta casa adosada de tres dormitorios está en High Green, Sheffield, y dispone de paneles solares en propiedad. El anuncio también menciona características modernas y un precio orientativo desde 150.000 libras. Piden 150.000 GBP, unos 179.193 €.
+
+https://realhunt.co/es/deal/uk-sheffield-house-179k-6404
+
 ### Casa rural reformada con estufa de leña en Filey
 
 209.058 € · Filey, Yorkshire, United Kingdom · 70 m² · 2 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
@@ -201,3 +217,11 @@ https://realhunt.co/es/deal/uk-whithorn-cottage-wood-burner-garden-105k
 Esta casa rural independiente de dos dormitorios tiene 70 m², con una zona diáfana de estar y comedor, cocina equipada y aseo en la planta baja. Reformada en 2022, cuenta con una estufa de leña y puertas francesas que dan a un patio trasero, y la costa está cerca. Piden 175.000 GBP, unos 209.058 € (unos 2.987 €/m²).
 
 https://realhunt.co/es/deal/uk-filey-cottage-209k-2542
+
+### Casa de dos dormitorios con jardín privado en Wigston Magna
+
+215.032 € · Wigston Magna, Leicestershire, United Kingdom · 2 dormitorios · nota RealHunt 77 · añadida el 2026-12-27
+
+Esta casa con carácter tiene dos dormitorios dobles y un jardín privado. El anuncio también menciona tiendas, colegios y servicios locales. Piden 180.000 GBP, unos 215.032 €.
+
+https://realhunt.co/es/deal/uk-wigston-magna-house-215k-6394

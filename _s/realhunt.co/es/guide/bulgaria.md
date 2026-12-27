@@ -32,11 +32,11 @@ Impuesto sobre los ingresos por alquiler: No residentes: impuesto definitivo del
 - [66.000 € · Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89698) · Kavarna Paradise, Kavarna (mar Negro) · nota 94 · 90 m² · 2 dorm.
 - [69.000 € · Piso de dos dormitorios con dos terrazas con panorámica al mar en Kavarna Hills](https://realhunt.co/es/deal/bg-kavarna-hills-69k-1606144) · Kavarna Hills, Kavarna (mar Negro) · nota 93 · 100 m² · 2 dorm.
 - [70.000 € · Piso amueblado de dos dormitorios con terraza con vistas al mar a 300 m de la playa en Kavarna](https://realhunt.co/es/deal/bg-kavarna-70k-1672825) · Kavarna (mar Negro) · nota 93 · 99 m² · 2 dorm.
-- [20.450 € · Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen](https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe) · Uglen, Lovech · nota 93 · 230 m²
 - [58.900 € · Apartamento con vistas al mar y piscina en la costa del mar Negro (Bulgaria)](https://realhunt.co/es/deal/bg-byala-58k-fbw62u) · Byala, Varna · nota 92 · 53 m² · 1 dorm.
 - [66.000 € · Piso de dos dormitorios listo para entrar con terraza con vistas al mar en Kavarna](https://realhunt.co/es/deal/bg-kavarna-66k-89682) · Kavarna Paradise, Kavarna (mar Negro) · nota 92 · 87 m² · 2 dorm.
+- [32.000 € · Casa de dos plantas con cinco dormitorios, terraza y huerto de frutales en Kula](https://realhunt.co/es/deal/bg-kula-house-32k-s9ax) · Kula, Vidin · nota 91 · 168 m² · 5 dorm.
 
-[Las 25 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
+[Las 24 casas en Bulgaria](https://realhunt.co/es/homes/bulgaria)
 
 [Gastos, impuestos y fuentes de Bulgaria](https://realhunt.co/es/costs/bulgaria) · [Calculadora de gastos de compra para Bulgaria](https://realhunt.co/es/buying-costs/bulgaria) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

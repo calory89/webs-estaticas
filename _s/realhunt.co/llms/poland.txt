@@ -1,6 +1,6 @@
 # RealHunt: Poland
 
-> Homes for sale in Poland on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 64 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
+> Homes for sale in Poland on RealHunt, with the buying guide and the costs of buying there. Updated 2026-12-27. 59 homes. Index of every country: https://realhunt.co/llms.txt. Licence CC BY 4.0: quote it with a link to the page it comes from. Legal and tax notes are general information, not advice.
 
 
 ---
@@ -10,7 +10,7 @@ Source: https://realhunt.co/homes/poland
 
 List last changed 20 December 2026. Jump to the homes
 
-64 homes from €26,722 median €71,971
+59 homes from €26,722 median €72,885
 
 ### Three picks from this list
 
@@ -18,26 +18,26 @@ List last changed 20 December 2026. Jump to the homes
 - [CheapestNew€26,722Brick and timber house on a 2,061 m² plotChwaszczewo, Sidra179 m² · €149/m² · 13 days on RealHunt](https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj)
 - [Most space for the money€36,351280 m² house with 8 rooms on a 905 m² plot in central KoziegłowyKoziegłowy, Silesia280 m² · €130/m² · 21 days on RealHunt](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte)
 
-RealHunt lists 64 houses for sale in Poland today, priced from €26,722 to €226,337. The cheapest costs €26,722: [Brick and timber house on a 2,061 m² plot in Chwaszczewo](https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj), in Chwaszczewo (179 m²). The median price is €71,971 (€684/m²), against €112,406 (€808/m²) for the 3232 homes on RealHunt in 45 countries.
+RealHunt lists 59 houses for sale in Poland today, priced from €26,722 to €226,337. The cheapest costs €26,722: [Brick and timber house on a 2,061 m² plot in Chwaszczewo](https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj), in Chwaszczewo (179 m²). The median price is €72,885 (€724/m²), against €117,246 (€827/m²) for the 3376 homes on RealHunt in 45 countries.
 Can you buy here? Read this first
 EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can buy an apartment without a permit, but usually need a permit from the Ministry of the Interior (MSWiA) to buy a house or land.
 
 [Rules by nationality](https://realhunt.co/can-i-buy) · Buying costs and rules for foreigners in Poland
 
 Homes
-64
+59
 
 From
 [€26,722](https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj)
 
 Median price
-€71,971
+€72,885
 
 Median per m²
-€684/m²
+€724/m²
 
 Median size
-127 m²
+120 m²
 
 Top score
 96
@@ -52,22 +52,17 @@ Data of 27 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 ### By budget
 
-### The 30 best of 64, by score
+### The 30 best of 59, by score
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Poland)
 
 - [Score 96€57,120127 m² four-room flat with a loggia and pantryBytom, Silesia127 m² · 3 bed · €450/m² · 75 days on RealHuntCommunity fee not statedA huge 127 m² flat on the second floor on Falista street: a big living and dining room, three separate bedrooms, a fully fitted kitchen opening…](https://realhunt.co/deal/pl-bytom-57k-186977)
 - [Score 94€60,547Bright 78 m² four-room flat in Sosnowiec, no agent feeSosnowiec, Silesia78 m² · 3 bed · €776/m² · 75 days on RealHuntCommunity fee not stated78 m² on the top floor of a small 1925 building in Dębowa Góra: four rooms, a white kitchen, a modern bathroom with a bath and access to a shared…](https://realhunt.co/deal/pl-sosnowiec-61k-790712)
 - [Score 93€53,693Two-level flat with its own garden and garageJędrzejów, Świętokrzyskie65 m² · 3 bed · €826/m² · 75 days on RealHuntCommunity fee not statedA 65 m² two-level flat that lives like a house: ground floor plus an upper floor under the roof, its own garden, a garage and an outbuilding.](https://realhunt.co/deal/pl-jedrzejow-54k-977114)
-- [Score 93€27,127Red-brick village house on a 3,900 m² plot near NamysłówWilków, Namysłów200 m² · €136/m² · 21 days on RealHuntA red-brick house of about 200 m² on a large 3,900 m² plot in a quiet village near Namysłów, Opole, in need of complete renovation, with barns and…](https://realhunt.co/deal/pl-wilkow-house-27k-asfc)
 - [Score 93€36,351280 m² house with 8 rooms on a 905 m² plot in central KoziegłowyKoziegłowy, Silesia280 m² · €130/m² · 21 days on RealHuntA spacious house of about 280 m² with 8 rooms on a 905 m² plot in the heart of Koziegłowy, Silesia, suited to a large family, a business or…](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte)
 - [Score 93€49,707Well maintained semi-detached house with garden and fireplaceRumia, Pomerania100 m² · 2 bed · €497/m² · 29 days on RealHuntThis well maintained semi-detached house, built in 2009, is in Janowo, Rumia.](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k)
 - [Score 92€68,316Five-room flat in a 1904 building next to the medical university in ZabrzeCentrum, Zabrze77 m² · 4 bed · €887/m² · 75 days on RealHuntCommunity fee not stated77 m² in the centre of Zabrze, on Plac Dworcowy by the train and bus stations: five separate rooms, a new white kitchen, bathroom.](https://realhunt.co/deal/pl-zabrze-68k-033339)
 - [Score 92€31,579Brick country house on 1,900 m² by open fields in MasuriaKiełkuty, Małdyty182 m² · €174/m² · 21 days on RealHuntA 182 m² brick house in Kiełkuty, Małdyty municipality, on a 1,900 m² plot at the edge of the village next to open green space.](https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m)
-- [Score 92€45,211Detached house on a 3,400 m² plotWiniary Dolne, Nowy Korczyn200 m² · €226/m² · 21 days on RealHuntA 200 m² detached house with 6 rooms in Winiary Dolne, Nowy Korczyn, on a large 3,398 m² plot of about 56 × 58 m, ready for modernisation.](https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t)
-- [Score 92€55,866334 m² stone-and-timber house on two plotsStromiec, Białobrzegi334 m² · €167/m² · 21 days on RealHuntA residential building of about 334 m² with 6 rooms on Białobrzeska Street in Stromiec, Masovia, on two adjoining plots of 1,700 m² in all.](https://realhunt.co/deal/pl-stromiec-house-56k-o70u)
-- [Score 92€40,894Detached brick house on a 2,800 m² plotLeżajsk, Subcarpathia200 m² · €204/m² · 21 days on RealHuntA detached house of about 200 m² on a large plot of around 28 ares near Leżajsk, private and quiet but with convenient access to the town.](https://realhunt.co/deal/pl-lezajsk-house-41k-ej8k)
-- [Score 92€51,635Detached 5-room house from the 1980sJastrząb, Szydłowiec163 m² · €317/m² · 21 days on RealHuntA detached single-family house from the 1980s, renovated in 2008 and unused for some years, on a plot with trees and shrubs in Jastrząb.](https://realhunt.co/deal/pl-jastrzab-house-52k-wpqr)
 - [Score 91€50,166House on a 1,784 m² building plotSkorogoszcz, Lewin Brzeski300 m² · €167/m² · 21 days on RealHuntA house of about 300 m² with 6 rooms on the main street of Skorogoszcz, Lewin Brzeski, on a 1,784 m² plot that is all designated for building.](https://realhunt.co/deal/pl-skorogoszcz-house-50k-iqxe)
 - [Score 91€46,139Pre-war brick house with a 5,800 m² plotZłotowo, Stare Pole200 m² · €231/m² · 21 days on RealHuntA pre-war semi-detached house of 200 m² with 5 rooms and a large plot of 5,807 m² in Złotowo near Malbork, a quiet spot with history and character.](https://realhunt.co/deal/pl-zotowo-house-46k-1sz6)
 - [Score 91€226,337Renovated 5-bedroom house with fireplace and garden viewsRadom300 m² · 5 bed · €754/m² · 28 days on RealHuntThe house was built in 1993, covers about 300 m2 and was renovated in 2026.](https://realhunt.co/deal/pl-radom-renovated-house-garden-226k)
@@ -86,16 +81,20 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 86€68,316Four-room flat with a balcony and air conditioningRadomsko, Łódź58 m² · 3 bed · €1,178/m² · 75 days on RealHuntCommunity fee not stated57.9 m² on the 3rd floor of Piastowska 25, in a quiet, well-kept estate: a bright living room with a balcony, three more rooms, a kitchen with air…](https://realhunt.co/deal/pl-radomsko-68k-641050)
 - [Score 86New€74,098Semi-detached 1960s house with a garage and a fenced plot on Traugutta StreetMyszków, Silesia171 m² · 3 bed · €433/m² · 7 days on RealHuntA semi-detached house of 171 m² usable on a fenced 327 m² plot on Traugutta Street, in a quiet part of Myszków (Silesia, Poland) with good…](https://realhunt.co/deal/pl-myszkow-house-74k-xbcd)
 - [Score 86New€68,148Two-storey brick house with a flat on each floor and a 2,250 m² orchard plotDobra, Greater Poland158 m² · €431/m² · 7 days on RealHuntA two-storey brick house of 158 m² usable on Dekerta Street in the small town of Dobra (Turek county, Greater Poland), near the Jeziorsko reservoir.](https://realhunt.co/deal/pl-dobra-house-68k-62rl)
+- [Score 86New€34,078Brick house with two brick barns and a summer kitchen on 3,200 m²Sawin, Lublin100 m² · €341/m² · 7 days on RealHuntA brick house of 100 m² with a kitchen, three rooms and a large hall on a 3,200 m² plot on an asphalt road in Sawin (Chełm county, Lublin, Poland).](https://realhunt.co/deal/pl-sawin-house-34k-wlcm)
+- [Score 86New€45,211Wooden house on 1,200 m² in the centre of PacanówPacanów, Busko-Zdrój119 m² · €380/m² · 13 days on RealHuntA detached house of about 119 m² on a 0.12-hectare plot in a very good location in the centre of Pacanów, close to shops, schools and services.](https://realhunt.co/deal/pl-pacanow-house-45k-n31l)
+- [Score 86New€59,978160 m² homestead with two entrances near ŁowiczDomaniewice, Łowicz160 m² · €375/m² · 13 days on RealHuntA 160 m² house with two independent entrances on a 1,350 m² homestead near Łowicz and Głowno, suited to two generations.](https://realhunt.co/deal/pl-domaniewice-house-60k-ausu)
+- [Score 86New€56,419220 m² house with 7 rooms on a 1,500 m² plotBzowo, Kobylnica220 m² · €256/m² · 13 days on RealHuntA 220 m² house with 7 rooms on a 1,500 m² plot in the village of Bzowo near Słupsk, with all utilities available and plenty of scope for…](https://realhunt.co/deal/pl-bzowo-house-56k-7m38)
+- [Score 86€179,6675-bedroom house with landscaped gardenKrzywopłoty, Kraków-Częstochowa Upland240 m² · 5 bed · €749/m² · 17 days on RealHuntThis furnished, fully equipped house has 240 m² of living area across three levels, with five bedrooms and two bathrooms.](https://realhunt.co/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k)
 
-Showing the 30 best-scored of 64 homes. The table and the narrower searches below cover the rest.
+Showing the 30 best-scored of 59 homes. The table and the narrower searches below cover the rest.
 
-### Compare the 60 cheapest of 64
+### Compare the 59 homes, cheapest first
 
-Median price per m² of this list: €684/m².
+Median price per m² of this list: €724/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Brick and timber house on a 2,061 m² plot in Chwaszczewo](https://realhunt.co/deal/pl-chwaszczewo-house-27k-trvj) | Chwaszczewo, Sidra | €26,722 | 179 m² | €149/m² | · | 87 | 14 Dec 2026
-[Red-brick village house on a 3,900 m² plot near Namysłów](https://realhunt.co/deal/pl-wilkow-house-27k-asfc) | Wilków, Namysłów | €27,127 | 200 m² | €136/m² | · | 93 | 6 Dec 2026
 [Old half-timbered house in a green plot in Radłówka](https://realhunt.co/deal/pl-radowka-house-28k-v06t) | Radłówka, Lwówek Śląski | €27,727 | 170 m² | €163/m² | · | 87 | 14 Dec 2026
 [Brick country house on 1,900 m² by open fields in Masuria](https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m) | Kiełkuty, Małdyty | €31,579 | 182 m² | €174/m² | · | 92 | 6 Dec 2026
 [Brick house with two brick barns and a summer kitchen on 3,200 m² in Sawin](https://realhunt.co/deal/pl-sawin-house-34k-wlcm) | Sawin, Lublin | €34,078 | 100 m² | €341/m² | · | 86 | 20 Dec 2026
@@ -104,17 +103,13 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Small house on a fenced 1,000 m² plot near the forest in Smolina, Turek County](https://realhunt.co/deal/pl-brudzew-house-36k-scxa) | Smolina, Brudzew | €36,129 | 80 m² | €452/m² | 2 | 83 | 20 Dec 2026
 [280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte) | Koziegłowy, Silesia | €36,351 | 280 m² | €130/m² | · | 93 | 6 Dec 2026
 [Homestead a few steps from Lake Hołny, near Sejny](https://realhunt.co/deal/pl-lake-hony-house-36k-30eg) | Lake Hołny, Sejny | €36,356 | 90 m² | €404/m² | · | 83 | 14 Dec 2026
-[Detached brick house on a 2,800 m² plot near Leżajsk](https://realhunt.co/deal/pl-lezajsk-house-41k-ej8k) | Leżajsk, Subcarpathia | €40,894 | 200 m² | €204/m² | · | 92 | 6 Dec 2026
 [Wooden house on 1,200 m² in the centre of Pacanów](https://realhunt.co/deal/pl-pacanow-house-45k-n31l) | Pacanów, Busko-Zdrój | €45,211 | 119 m² | €380/m² | · | 86 | 14 Dec 2026
-[Detached house on a 3,400 m² plot in Winiary Dolne](https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t) | Winiary Dolne, Nowy Korczyn | €45,211 | 200 m² | €226/m² | · | 92 | 6 Dec 2026
 [Pre-war brick house with a 5,800 m² plot in Złotowo](https://realhunt.co/deal/pl-zotowo-house-46k-1sz6) | Złotowo, Stare Pole | €46,139 | 200 m² | €231/m² | · | 91 | 6 Dec 2026
 [Hilltop house with 3,100 m² in the Izera foothills](https://realhunt.co/deal/pl-gryfow-slaski-house-47k-eu9g) | Gryfów Śląski, Lower Silesia | €47,482 | 350 m² | €136/m² | · | 87 | 14 Dec 2026
 [19th-century house with outbuildings on 400 m² in Nowogrodziec](https://realhunt.co/deal/pl-nowogrodziec-house-49k-bdkx) | Nowogrodziec, Bolesławiec | €49,023 | 150 m² | €327/m² | 3 | 85 | 14 Dec 2026
 [Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) | Rumia, Pomerania | €49,707 | 100 m² | €497/m² | 2 | 93 | 28 Nov 2026
 [House on a 1,784 m² building plot in Skorogoszcz](https://realhunt.co/deal/pl-skorogoszcz-house-50k-iqxe) | Skorogoszcz, Lewin Brzeski | €50,166 | 300 m² | €167/m² | · | 91 | 6 Dec 2026
-[Detached 5-room house from the 1980s in Jastrząb](https://realhunt.co/deal/pl-jastrzab-house-52k-wpqr) | Jastrząb, Szydłowiec | €51,635 | 163 m² | €317/m² | · | 92 | 6 Dec 2026
 [Two-level flat with its own garden and garage in Jędrzejów](https://realhunt.co/deal/pl-jedrzejow-54k-977114) | Jędrzejów, Świętokrzyskie | €53,693 | 65 m² | €826/m² | 3 | 93 | 13 Oct 2026
-[334 m² stone-and-timber house on two plots in Stromiec](https://realhunt.co/deal/pl-stromiec-house-56k-o70u) | Stromiec, Białobrzegi | €55,866 | 334 m² | €167/m² | · | 92 | 6 Dec 2026
 [220 m² house with 7 rooms on a 1,500 m² plot in Bzowo](https://realhunt.co/deal/pl-bzowo-house-56k-7m38) | Bzowo, Kobylnica | €56,419 | 220 m² | €256/m² | · | 86 | 14 Dec 2026
 [Two-storey house with 6 rooms on 1,600 m² between Żary and Iłowa](https://realhunt.co/deal/pl-lutynka-house-57k-vplf) | Lutynka, Żagań | €56,583 | 200 m² | €283/m² | · | 87 | 14 Dec 2026
 [Part of a pre-war palace with 2 hectares of land in Bronowo](https://realhunt.co/deal/pl-bronowo-house-57k-8ujr) | Bronowo, Kępice | €57,004 | 348 m² | €164/m² | · | 88 | 14 Dec 2026
@@ -154,28 +149,31 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [5-bedroom house with landscaped garden in Krzywopłoty, Kraków-Częstochowa Upland](https://realhunt.co/deal/pl-krzywopoty-furnished-house-landscaped-garden-180k) | Krzywopłoty, Kraków-Częstochowa Upland | €179,667 | 240 m² | €749/m² | 5 | 86 | 10 Dec 2026
 [4-bedroom house with mountain views and a terrace in Cisownica, Silesian Voivodeship](https://realhunt.co/deal/pl-cisownica-mountain-view-family-house-218k) | Cisownica, Silesian Voivodeship | €217,894 | 200 m² | €1,089/m² | 4 | 85 | 10 Dec 2026
 [Wooden house with a private plot near Krasnopol, Sejny County](https://realhunt.co/deal/pl-krasnopol-wooden-house-private-plot-220k) | Krasnopol, Sejny County | €220,368 | 150 m² | €1,469/m² | · | 78 | 10 Dec 2026
+[4-bedroom modern house with a 1,000 m² plot in Kołdowo, Pomeranian Voivodeship](https://realhunt.co/deal/pl-kodowo-modern-house-terrace-plot-221k) | Kołdowo, Pomeranian Voivodeship | €221,492 | 139 m² | €1,593/m² | 4 | 77 | 10 Dec 2026
+[Year-round house with 480 m² plot in Regiel, Masurian Region](https://realhunt.co/deal/pl-regiel-year-round-house-regiel-223k) | Regiel, Masurian region | €222,616 | 93 m² | €2,394/m² | · | 75 | 10 Dec 2026
+[Well Maintained 4-bedroom house with terrace in Majdan Borowski, Opole Lubelskie County](https://realhunt.co/deal/pl-majdan-borowski-home-business-workshop-226k) | Majdan Borowski, Opole Lubelskie County | €226,337 | 240 m² | €943/m² | 4 | 89 | 29 Nov 2026
+[Renovated 5-bedroom house with fireplace and garden views in Radom](https://realhunt.co/deal/pl-radom-renovated-house-garden-226k) | Radom | €226,337 | 300 m² | €754/m² | 5 | 91 | 29 Nov 2026
 
-### The 64 homes in numbers
+### The 59 homes in numbers
 
-- Size: half of them have 127 m² or more. The largest has 350 m²: [Hilltop house with 3,100 m² in the Izera foothills](https://realhunt.co/deal/pl-gryfow-slaski-house-47k-eu9g).
-- Bedrooms: 1 with 1 bedroom, 3 with 2, 21 with 3, 9 with 4 or more; 30 listings do not say.
-- Type: 19 apartments and 44 houses.
-- Setting: 36 in villages, 22 in towns.
+- Size: half of them have 120 m² or more. The largest has 350 m²: [Hilltop house with 3,100 m² in the Izera foothills](https://realhunt.co/deal/pl-gryfow-slaski-house-47k-eu9g).
+- Bedrooms: 1 with 1 bedroom, 3 with 2, 21 with 3, 9 with 4 or more; 25 listings do not say.
+- Type: 19 apartments and 39 houses.
+- Setting: 31 in villages, 22 in towns.
 - Where: Lower Silesia (6), Silesia (5), Greater Poland (3), Podlaskie (3), Świętokrzyskie (3), Pomerania (2).
 - Lowest median price: Silesia, €60,547 across 5 homes. Highest: Lower Silesia, €79,618 across 6.
-- Extras named in the listings: 26 with a garden, 21 with a terrace, 16 with a garage, 7 with a fireplace, 1 with a sauna.
+- Extras named in the listings: 22 with a garden, 18 with a terrace, 16 with a garage, 6 with a fireplace, 1 with a sauna.
 - Scores: 75 to 96 out of 98. The best rated: [127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977).
-- Newest, added 20 December 2026: [Semi-detached 1960s house with a garage and a fenced plot on Traugutta Street in Myszków](https://realhunt.co/deal/pl-myszkow-house-74k-xbcd). 44 of these homes were added in the last 30 days.
+- Newest, added 20 December 2026: [Semi-detached 1960s house with a garage and a fenced plot on Traugutta Street in Myszków](https://realhunt.co/deal/pl-myszkow-house-74k-xbcd). 39 of these homes were added in the last 30 days.
 
 ### What your money buys here
 
-Split into three groups of the same size by asking price: from €26,722 to €55,866, 21 homes with a median of 170 m², most often 2 bedrooms; from €56,419 to €77,683, 22 homes with a median of 89 m², most often 3 bedrooms; from €77,701 to €226,337, 21 homes with a median of 122 m², most often 3 bedrooms.
+Split into three groups of the same size by asking price: from €26,722 to €57,120, 20 homes with a median of 170 m², most often 3 bedrooms; from €59,056 to €77,701, 19 homes with a median of 77 m², most often 3 bedrooms; from €78,762 to €226,337, 20 homes with a median of 125 m², most often 3 bedrooms.
 
 ### Median price by region in Poland
 
 Region | Homes | Median price
 Sidra | 1 | €26,722
-Namysłów | 1 | €27,127
 Lwówek Śląski | 1 | €27,727
 Małdyty | 1 | €31,579
 Lublin | 1 | €34,078
@@ -183,14 +181,10 @@ Hajnówka | 1 | €34,293
 Ożarów | 1 | €35,555
 Brudzew | 1 | €36,129
 Sejny | 1 | €36,356
-Subcarpathia | 1 | €40,894
 Busko-Zdrój | 1 | €45,211
-Nowy Korczyn | 1 | €45,211
 Stare Pole | 1 | €46,139
 Bolesławiec | 1 | €49,023
 Lewin Brzeski | 1 | €50,166
-Szydłowiec | 1 | €51,635
-Białobrzegi | 1 | €55,866
 Kobylnica | 1 | €56,419
 Żagań | 1 | €56,583
 Kępice | 1 | €57,004
@@ -230,7 +224,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Taxes and fees add about 2.5 to 4% to the price: Tax on civil law transactions (PCC) 2% of the value, paid by the buyer within 14 days of the deed; notary fee (taksa notarialna) capped at PLN 1,010 plus 0.4% of the value above PLN 60,000, plus 23% VAT; court fee of PLN 200 to enter ownership in the land register (plus PLN 100 for a new register); optional lawyer about 1%; the agent fee (about 2-3%) depends on the agreement. On the median home on this page (€71,971) that is €1,799 to €2,879, so €73,770 to €74,850 in all.
+Taxes and fees add about 2.5 to 4% to the price: Tax on civil law transactions (PCC) 2% of the value, paid by the buyer within 14 days of the deed; notary fee (taksa notarialna) capped at PLN 1,010 plus 0.4% of the value above PLN 60,000, plus 23% VAT; court fee of PLN 200 to enter ownership in the land register (plus PLN 100 for a new register); optional lawyer about 1%; the agent fee (about 2-3%) depends on the agreement. On the median home on this page (€72,885) that is €1,822 to €2,915, so €74,707 to €75,800 in all.
 
 At the same percentages: on €40,000, €1,000 to €1,600; on €80,000, €2,000 to €3,200; on €150,000, €3,750 to €6,000.
 
@@ -244,15 +238,15 @@ General information, not tax or legal advice. Figures checked in 2026.
 
 - 1 listing states a monthly community fee, of 136 EUR. Add it to your yearly costs.
 - 19 are in a shared building or complex but the listing does not state the community fee: ask for it in writing.
-- 2 of 64 are close to a motorway, a railway or an airport (high on our noise check).
-- 19 of 64 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
-- As a group these homes score lowest on price (55/100 on average) and highest on buying costs (84/100).
+- 2 of 59 are close to a motorway, a railway or an airport (high on our noise check).
+- 19 of 59 were added more than 60 days ago. Ask the agent whether they are still for sale before you plan a trip.
+- As a group these homes score lowest on price (52/100 on average) and highest on buying costs (84/100).
 
 ### Questions buyers ask
 
 #### How much does a house for sale in Poland cost?
 
-Asking prices run from €26,722 to €226,337 across 64 homes. The median is €71,971, or €684/m².
+Asking prices run from €26,722 to €226,337 across 59 homes. The median is €72,885, or €724/m².
 
 #### What is the cheapest house for sale in Poland?
 
@@ -264,7 +258,7 @@ EU, EEA and Swiss citizens buy on the same terms as Poles. Other foreigners can 
 
 #### What are the buying costs in Poland?
 
-About 2.5 to 4% on top of the price: Tax on civil law transactions (PCC) 2% of the value, paid by the buyer within 14 days of the deed; notary fee (taksa notarialna) capped at PLN 1,010 plus 0.4% of the value above PLN 60,000, plus 23% VAT; court fee of PLN 200 to enter ownership in the land register (plus PLN 100 for a new register); optional lawyer about 1%; the agent fee (about 2-3%) depends on the agreement. On the median home on this page (€71,971) that is €1,799 to €2,879. General information, not tax advice.
+About 2.5 to 4% on top of the price: Tax on civil law transactions (PCC) 2% of the value, paid by the buyer within 14 days of the deed; notary fee (taksa notarialna) capped at PLN 1,010 plus 0.4% of the value above PLN 60,000, plus 23% VAT; court fee of PLN 200 to enter ownership in the land register (plus PLN 100 for a new register); optional lawyer about 1%; the agent fee (about 2-3%) depends on the agreement. On the median home on this page (€72,885) that is €1,822 to €2,915. General information, not tax advice.
 
 #### Which region is cheapest in Poland?
 
@@ -272,31 +266,31 @@ Among regions with at least 3 homes on RealHunt, Silesia has the lowest median p
 
 ### More searches in Poland
 
-By budget [Under €30,000 3](https://realhunt.co/homes/poland/under-30000) [Under €40,000 10](https://realhunt.co/homes/poland/under-40000) [Under €50,000 17](https://realhunt.co/homes/poland/under-50000) [Under €60,000 27](https://realhunt.co/homes/poland/under-60000) [Under €80,000 52](https://realhunt.co/homes/poland/under-80000)
+By budget [Under €40,000 9](https://realhunt.co/homes/poland/under-40000) [Under €50,000 14](https://realhunt.co/homes/poland/under-50000) [Under €60,000 22](https://realhunt.co/homes/poland/under-60000) [Under €80,000 47](https://realhunt.co/homes/poland/under-80000) [Under €200,000 53](https://realhunt.co/homes/poland/under-200000)
 
-By setting [Village houses 36](https://realhunt.co/homes/poland/village-houses) [In town 22](https://realhunt.co/homes/poland/in-town)
+By setting [Village houses 31](https://realhunt.co/homes/poland/village-houses) [In town 22](https://realhunt.co/homes/poland/in-town)
 
-By type [Apartments 19](https://realhunt.co/homes/poland/apartments) [Houses 44](https://realhunt.co/homes/poland/houses)
+By type [Apartments 19](https://realhunt.co/homes/poland/apartments) [Houses 39](https://realhunt.co/homes/poland/houses)
 
 By bedrooms [3 bedrooms 21](https://realhunt.co/homes/poland/3-bedroom) [4+ bedrooms 9](https://realhunt.co/homes/poland/4-bedroom)
 
 By region [Lower Silesia 6](https://realhunt.co/homes/poland/lower-silesia) [Silesia 5](https://realhunt.co/homes/poland/silesia) [Greater Poland 3](https://realhunt.co/homes/poland/greater-poland) [Podlaskie 3](https://realhunt.co/homes/poland/podlaskie) [Świętokrzyskie 3](https://realhunt.co/homes/poland/swietokrzyskie)
 
-By feature [With a garden 26](https://realhunt.co/cheap-houses/with-garden-in-poland) [Stone houses 3](https://realhunt.co/cheap-houses/stone-houses-in-poland) [With a terrace 21](https://realhunt.co/cheap-houses/with-a-terrace-in-poland) [Move-in ready 15](https://realhunt.co/cheap-houses/turnkey-in-poland) [To renovate 11](https://realhunt.co/cheap-houses/to-renovate-in-poland) [With land 29](https://realhunt.co/cheap-houses/with-land-in-poland) [With a fireplace 7](https://realhunt.co/cheap-houses/with-fireplace-in-poland) [With a garage 16](https://realhunt.co/cheap-houses/with-garage-in-poland) [Near an airport 11](https://realhunt.co/cheap-houses/near-an-airport-in-poland) [Under €500/m² 29](https://realhunt.co/cheap-houses/under-500-per-sqm-in-poland) [Over 100 m² under €50,000 15](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-poland) [Score 90+ 18](https://realhunt.co/cheap-houses/score-90-plus-in-poland) [New this week 12](https://realhunt.co/cheap-houses/new-this-week-in-poland) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-poland) [Period features 3](https://realhunt.co/cheap-houses/with-period-features-in-poland) [Over 120 m² 34](https://realhunt.co/cheap-houses/over-120-sqm-in-poland)
+By feature [With a garden 22](https://realhunt.co/cheap-houses/with-garden-in-poland) [With a terrace 18](https://realhunt.co/cheap-houses/with-a-terrace-in-poland) [Move-in ready 14](https://realhunt.co/cheap-houses/turnkey-in-poland) [To renovate 11](https://realhunt.co/cheap-houses/to-renovate-in-poland) [With land 26](https://realhunt.co/cheap-houses/with-land-in-poland) [With a fireplace 6](https://realhunt.co/cheap-houses/with-fireplace-in-poland) [With a garage 16](https://realhunt.co/cheap-houses/with-garage-in-poland) [Near an airport 9](https://realhunt.co/cheap-houses/near-an-airport-in-poland) [Under €500/m² 24](https://realhunt.co/cheap-houses/under-500-per-sqm-in-poland) [Over 100 m² under €50,000 12](https://realhunt.co/cheap-houses/over-100-sqm-under-50000-in-poland) [Score 90+ 13](https://realhunt.co/cheap-houses/score-90-plus-in-poland) [New this week 12](https://realhunt.co/cheap-houses/new-this-week-in-poland) [Single-storey 3](https://realhunt.co/cheap-houses/single-storey-in-poland) [Period features 3](https://realhunt.co/cheap-houses/with-period-features-in-poland) [Over 120 m² 29](https://realhunt.co/cheap-houses/over-120-sqm-in-poland)
 
-Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-poland) [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-poland) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-poland)
+Rankings [Most space for the money 20](https://realhunt.co/cheap-houses/most-space-for-the-money-in-poland) [Top 10 by score 10](https://realhunt.co/cheap-houses/best-rated-in-poland)
 
-By feature and budget [Houses under €100,000 35](https://realhunt.co/cheap-houses/houses-under-100000-in-poland) [With a garden under €100,000 22](https://realhunt.co/cheap-houses/with-garden-under-100000-in-poland) [Village houses under €50,000 11](https://realhunt.co/cheap-houses/village-houses-under-50000-in-poland) [With a garden under €50,000 11](https://realhunt.co/cheap-houses/with-garden-under-50000-in-poland) [Move-in ready under €100,000 10](https://realhunt.co/cheap-houses/turnkey-under-100000-in-poland)
+By feature and budget [Houses under €100,000 30](https://realhunt.co/cheap-houses/houses-under-100000-in-poland) [With a garden under €100,000 18](https://realhunt.co/cheap-houses/with-garden-under-100000-in-poland) [Move-in ready under €100,000 9](https://realhunt.co/cheap-houses/turnkey-under-100000-in-poland) [Village houses under €50,000 8](https://realhunt.co/cheap-houses/village-houses-under-50000-in-poland)
 
-In pounds and dollars [Under $50,000 14](https://realhunt.co/cheap-houses/under-50000-dollars-in-poland)
+In pounds and dollars [Under $50,000 11](https://realhunt.co/cheap-houses/under-50000-dollars-in-poland)
 
 Neighbouring countries [Germany 19](https://realhunt.co/homes/germany)
 
-By country [United States 798](https://realhunt.co/homes/united-states) [Denmark 486](https://realhunt.co/homes/denmark) [France 364](https://realhunt.co/homes/france) [Sweden 260](https://realhunt.co/homes/sweden) [Spain 214](https://realhunt.co/homes/spain) [Italy 137](https://realhunt.co/homes/italy) [Greece 128](https://realhunt.co/homes/greece) [Norway 90](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [South Africa 58](https://realhunt.co/homes/south-africa) [Thailand 51](https://realhunt.co/homes/thailand) [Japan 46](https://realhunt.co/homes/japan) [Portugal 45](https://realhunt.co/homes/portugal) [Brazil 38](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Finland 34](https://realhunt.co/homes/finland) [Bulgaria 25](https://realhunt.co/homes/bulgaria) [United Kingdom 19](https://realhunt.co/homes/united-kingdom) [Germany 19](https://realhunt.co/homes/germany) [Slovenia 18](https://realhunt.co/homes/slovenia) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 15](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
+By country [United States 791](https://realhunt.co/homes/united-states) [Denmark 523](https://realhunt.co/homes/denmark) [France 397](https://realhunt.co/homes/france) [Sweden 260](https://realhunt.co/homes/sweden) [Spain 242](https://realhunt.co/homes/spain) [Italy 146](https://realhunt.co/homes/italy) [Greece 138](https://realhunt.co/homes/greece) [Norway 96](https://realhunt.co/homes/norway) [Canada 75](https://realhunt.co/homes/canada) [South Africa 66](https://realhunt.co/homes/south-africa) [Thailand 57](https://realhunt.co/homes/thailand) [Portugal 51](https://realhunt.co/homes/portugal) [Japan 46](https://realhunt.co/homes/japan) [Finland 42](https://realhunt.co/homes/finland) [Brazil 39](https://realhunt.co/homes/brazil) [Panama 37](https://realhunt.co/homes/panama) [Bulgaria 24](https://realhunt.co/homes/bulgaria) [United Kingdom 22](https://realhunt.co/homes/united-kingdom) [Slovenia 20](https://realhunt.co/homes/slovenia) [Germany 19](https://realhunt.co/homes/germany) [Netherlands 18](https://realhunt.co/homes/netherlands) [Bolivia 18](https://realhunt.co/homes/bolivia) [Ecuador 18](https://realhunt.co/homes/ecuador) [Estonia 17](https://realhunt.co/homes/estonia) [Romania 16](https://realhunt.co/homes/romania) [Tunisia 14](https://realhunt.co/homes/tunisia) [Uruguay 12](https://realhunt.co/homes/uruguay) [Senegal 10](https://realhunt.co/homes/senegal) [Switzerland 10](https://realhunt.co/homes/switzerland) [Mexico 9](https://realhunt.co/homes/mexico) [Latvia 8](https://realhunt.co/homes/latvia) [Serbia 8](https://realhunt.co/homes/serbia) [Chile 7](https://realhunt.co/homes/chile) [Dominican Republic 7](https://realhunt.co/homes/dominican-republic) [Argentina 7](https://realhunt.co/homes/argentina) [Colombia 5](https://realhunt.co/homes/colombia) [Ireland 5](https://realhunt.co/homes/ireland) [Paraguay 3](https://realhunt.co/homes/paraguay) [Nicaragua 3](https://realhunt.co/homes/nicaragua) [Belgium 3](https://realhunt.co/homes/belgium) [Cyprus 3](https://realhunt.co/homes/cyprus) [Czech Republic 3](https://realhunt.co/homes/czech-republic) [Austria 3](https://realhunt.co/homes/austria) [Costa Rica 3](https://realhunt.co/homes/costa-rica)
 
-How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 64 of these 64 homes were checked against the original listing in the last 30 days.
+How we choose these homes: a person reads every listing and checks its price, size, photos and place before it goes up, and the nightly check takes it off when the advert goes. [How we check homes](https://realhunt.co/how-we-check-homes) 59 of these 59 homes were checked against the original listing in the last 30 days.
 
-These listings come from green-acres.fr (38), morizon.pl (20), green-acres.es (6). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
+These listings come from green-acres.fr (33), morizon.pl (20), green-acres.es (6). RealHunt is not an estate agent and does not sell these homes: each one links to its original listing, and a person checked it before it went up.
 
 [Email me new homes in Poland](https://realhunt.co/alerts?country=Poland)[Filter and sort these homes](https://realhunt.co/?country=Poland#filters)[See these homes on the map](https://realhunt.co/map?country=Poland)
 
@@ -340,11 +334,11 @@ Tax on rental income: Private rental income is taxed as a flat lump sum (ryczał
 - [€57,120 · 127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977) · Bytom, Silesia · score 96 · 127 m² · 3 bed
 - [€60,547 · Bright 78 m² four-room flat in Sosnowiec, no agent fee](https://realhunt.co/deal/pl-sosnowiec-61k-790712) · Sosnowiec, Silesia · score 94 · 78 m² · 3 bed
 - [€53,693 · Two-level flat with its own garden and garage in Jędrzejów](https://realhunt.co/deal/pl-jedrzejow-54k-977114) · Jędrzejów, Świętokrzyskie · score 93 · 65 m² · 3 bed
-- [€27,127 · Red-brick village house on a 3,900 m² plot near Namysłów](https://realhunt.co/deal/pl-wilkow-house-27k-asfc) · Wilków, Namysłów · score 93 · 200 m²
 - [€36,351 · 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte) · Koziegłowy, Silesia · score 93 · 280 m²
 - [€49,707 · Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · score 93 · 100 m²
+- [€68,316 · Five-room flat in a 1904 building next to the medical university in Zabrze](https://realhunt.co/deal/pl-zabrze-68k-033339) · Centrum, Zabrze · score 92 · 77 m² · 4 bed
 
-[All 64 homes in Poland](https://realhunt.co/homes/poland)
+[All 59 homes in Poland](https://realhunt.co/homes/poland)
 
 [Costs, taxes and sources for Poland](https://realhunt.co/costs/poland) · [Buying-cost calculator for Poland](https://realhunt.co/buying-costs/poland) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 
@@ -398,15 +392,15 @@ Private rental income is taxed as a flat lump sum (ryczałt) of 8.5% of revenue 
 - [€57,120 · 127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977) · Bytom, Silesia · score 96 · 127 m² · 3 bed
 - [€60,547 · Bright 78 m² four-room flat in Sosnowiec, no agent fee](https://realhunt.co/deal/pl-sosnowiec-61k-790712) · Sosnowiec, Silesia · score 94 · 78 m² · 3 bed
 - [€53,693 · Two-level flat with its own garden and garage in Jędrzejów](https://realhunt.co/deal/pl-jedrzejow-54k-977114) · Jędrzejów, Świętokrzyskie · score 93 · 65 m² · 3 bed
-- [€27,127 · Red-brick village house on a 3,900 m² plot near Namysłów](https://realhunt.co/deal/pl-wilkow-house-27k-asfc) · Wilków, Namysłów · score 93 · 200 m²
 - [€36,351 · 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy](https://realhunt.co/deal/pl-koziegowy-house-36k-zgte) · Koziegłowy, Silesia · score 93 · 280 m²
 - [€49,707 · Well maintained semi-detached house with garden and fireplace in Rumia, Pomerania](https://realhunt.co/deal/pl-rumia-well-maintained-house-garden-fireplace-50k) · Rumia, Pomerania · score 93 · 100 m²
 - [€68,316 · Five-room flat in a 1904 building next to the medical university in Zabrze](https://realhunt.co/deal/pl-zabrze-68k-033339) · Centrum, Zabrze · score 92 · 77 m² · 4 bed
 - [€31,579 · Brick country house on 1,900 m² by open fields in Masuria](https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m) · Kiełkuty, Małdyty · score 92 · 182 m²
-- [€45,211 · Detached house on a 3,400 m² plot in Winiary Dolne](https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t) · Winiary Dolne, Nowy Korczyn · score 92 · 200 m²
-- [€55,866 · 334 m² stone-and-timber house on two plots in Stromiec](https://realhunt.co/deal/pl-stromiec-house-56k-o70u) · Stromiec, Białobrzegi · score 92 · 334 m²
+- [€50,166 · House on a 1,784 m² building plot in Skorogoszcz](https://realhunt.co/deal/pl-skorogoszcz-house-50k-iqxe) · Skorogoszcz, Lewin Brzeski · score 91 · 300 m²
+- [€46,139 · Pre-war brick house with a 5,800 m² plot in Złotowo](https://realhunt.co/deal/pl-zotowo-house-46k-1sz6) · Złotowo, Stare Pole · score 91 · 200 m²
+- [€226,337 · Renovated 5-bedroom house with fireplace and garden views in Radom](https://realhunt.co/deal/pl-radom-renovated-house-garden-226k) · Radom · score 91 · 300 m² · 5 bed
 
-[All 64 homes in Poland](https://realhunt.co/homes/poland)
+[All 59 homes in Poland](https://realhunt.co/homes/poland)
 
 [How to buy a home in Poland, step by step](https://realhunt.co/guide/poland)
 
@@ -418,7 +412,7 @@ Source: https://realhunt.co/data/countries/poland.md
 
 # Cheap homes in Poland: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 64 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 64 homes is €71,971 (€684 per m², from the 64 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
+On 27 December 2026, RealHunt lists 59 homes for sale in Poland, each one checked by a person. In Poland, the median asking price of those 59 homes is €72,885 (€724 per m², from the 59 homes with a known size); the cheapest costs €26,722 and the most expensive €226,337. Taxes and fees add about 2.5–4% to the price of a home in Poland (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/poland · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://realhunt.co/data/countries/poland.pdf
@@ -427,10 +421,10 @@ Also as JSON: https://realhunt.co/data/countries/poland.json · PDF: https://rea
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 64 |
-| Median asking price | €71,971 |
-| Median price per m² | €684 (64 homes with a known size) |
-| Median size | 127 m² |
+| Homes on RealHunt | 59 |
+| Median asking price | €72,885 |
+| Median price per m² | €724 (59 homes with a known size) |
+| Median size | 120 m² |
 | Cheapest and most expensive | €26,722 · €226,337 |
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 2.5–4% of the price (as of 2026) |
@@ -463,7 +457,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/poland
 
-## The 64 homes, best score first
+## The 59 homes, best score first
 
 ### 127 m² four-room flat with a loggia and pantry in Bytom
 
@@ -480,14 +474,6 @@ https://realhunt.co/deal/pl-bytom-57k-186977
 78 m² on the top floor of a small 1925 building in Dębowa Góra: four rooms, a white kitchen, a modern bathroom with a bath and access to a shared attic. Light floors and fresh walls, ready to live in; the buyer pays no commission. Asking 265,000 zł (about €60,547). At about €776/m² it is roughly 48% below the median asking price for flats in Sosnowiec (6,587 zł/m², Morizon sample, October 2026).
 
 https://realhunt.co/deal/pl-sosnowiec-61k-790712
-
-### Red-brick village house on a 3,900 m² plot near Namysłów
-
-€27,127 · Wilków, Namysłów · 200 m² · RealHunt score 93 · added 2026-12-06
-
-A red-brick house of about 200 m² on a large 3,900 m² plot in a quiet village near Namysłów, Opole, in need of complete renovation, with barns and outbuildings. Photos show a long brick house on a green lawn, a furnished living room and an old wooden balcony. Asking €27,127, about €136/m².
-
-https://realhunt.co/deal/pl-wilkow-house-27k-asfc
 
 ### 280 m² house with 8 rooms on a 905 m² plot in central Koziegłowy
 
@@ -520,38 +506,6 @@ https://realhunt.co/deal/pl-jedrzejow-54k-977114
 A 182 m² brick house in Kiełkuty, Małdyty municipality, on a 1,900 m² plot at the edge of the village next to open green space. It needs complete renovation. Photos show the house among lawns and trees, with forest and lakes nearby. Asking €31,579, about €174/m².
 
 https://realhunt.co/deal/pl-kiekuty-house-32k-ox1m
-
-### Detached brick house on a 2,800 m² plot near Leżajsk
-
-€40,894 · Leżajsk, Subcarpathia · 200 m² · RealHunt score 92 · added 2026-12-06
-
-A detached house of about 200 m² on a large plot of around 28 ares near Leżajsk, private and quiet but with convenient access to the town. Photos from the air show a tall brick house with a long green lawn and gardens. Asking €40,894, about €204/m².
-
-https://realhunt.co/deal/pl-lezajsk-house-41k-ej8k
-
-### Detached house on a 3,400 m² plot in Winiary Dolne
-
-€45,211 · Winiary Dolne, Nowy Korczyn · 200 m² · RealHunt score 92 · added 2026-12-06
-
-A 200 m² detached house with 6 rooms in Winiary Dolne, Nowy Korczyn, on a large 3,398 m² plot of about 56 × 58 m, ready for modernisation. Photos show a white two-storey house among old trees and a big garden. Asking €45,211, about €226/m².
-
-https://realhunt.co/deal/pl-winiary-dolne-house-45k-3j0t
-
-### Detached 5-room house from the 1980s in Jastrząb
-
-€51,635 · Jastrząb, Szydłowiec · 163 m² · RealHunt score 92 · added 2026-12-06
-
-A detached single-family house from the 1980s, renovated in 2008 and unused for some years, on a plot with trees and shrubs in Jastrząb. It needs substantial renovation. Photos show a three-storey house with balconies, a fireplace and large rooms. Asking €51,635, about €317/m².
-
-https://realhunt.co/deal/pl-jastrzab-house-52k-wpqr
-
-### 334 m² stone-and-timber house on two plots in Stromiec
-
-€55,866 · Stromiec, Białobrzegi · 334 m² · RealHunt score 92 · added 2026-12-06
-
-A residential building of about 334 m² with 6 rooms on Białobrzeska Street in Stromiec, Masovia, on two adjoining plots of 1,700 m² in all. Photos show a three-storey house with a stone ground floor, timber upper floors, a covered balcony, arched porches and a big lawn. Asking €55,866, about €167/m².
-
-https://realhunt.co/deal/pl-stromiec-house-56k-o70u
 
 ### Five-room flat in a 1904 building next to the medical university in Zabrze
 

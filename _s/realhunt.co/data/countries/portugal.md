@@ -1,6 +1,6 @@
 # Cheap homes in Portugal: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 45 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 45 homes is €142,900 (€1,162 per m², from the 45 homes with a known size); the cheapest costs €41,000 and the most expensive €250,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
+On 27 December 2026, RealHunt lists 51 homes for sale in Portugal, each one checked by a person. In Portugal, the median asking price of those 51 homes is €154,000 (€1,274 per m², from the 51 homes with a known size); the cheapest costs €41,000 and the most expensive €285,000. Taxes and fees add about 3–12% to the price of a home in Portugal (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/portugal · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://realhunt.co/data/countries/portugal.pdf
@@ -9,12 +9,12 @@ Also as JSON: https://realhunt.co/data/countries/portugal.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 45 |
-| Median asking price | €142,900 |
-| Median price per m² | €1,162 (45 homes with a known size) |
-| Median size | 121 m² |
-| Cheapest and most expensive | €41,000 · €250,000 |
-| Median RealHunt score (70 to 98) | 83 |
+| Homes on RealHunt | 51 |
+| Median asking price | €154,000 |
+| Median price per m² | €1,274 (51 homes with a known size) |
+| Median size | 119 m² |
+| Cheapest and most expensive | €41,000 · €285,000 |
+| Median RealHunt score (70 to 98) | 82 |
 | Taxes and fees to buy | 3–12% of the price (as of 2026) |
 | Can foreigners buy? | Yes, same rights as Portuguese citizens (IMT increase for foreign second-home buyers announced Sept 2025). |
 | Yearly property tax | IMI 0.3-0.45% of taxable value (urban), set by municipality. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/portugal
 
-## The 45 homes, best score first
+## The 51 homes, best score first
 
 ### Fully renovated stone house with terrace and outbuilding in Tabuaço, Douro
 
@@ -366,6 +366,30 @@ The single-storey home has 3 bedrooms, 3 bathrooms, a living room with a firepla
 
 https://realhunt.co/deal/pt-pisco-farmhouse-olive-grove-fruit-trees-200k
 
+### 4-Bedroom Villa with Garage and Fireplace in Tomar
+
+€285,000 · Tomar, Santarém, Portugal · 198 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+This well-maintained two-storey villa has four bedrooms, two living rooms and a fireplace. The fenced outdoor area includes fruit and olive trees, and the property has a spacious garage. Asking €285,000 (about €1,439/m²).
+
+https://realhunt.co/deal/pt-tomar-villa-285k-648577
+
+### Whitewashed Cottage with Fireplace in Roncão do Meio
+
+€99,000 · Roncão do Meio, Beja, Portugal · 49 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This single-storey home has one bedroom, a living room with a fireplace and a fully equipped kitchen. It also has air conditioning, double glazing and views over the Alentejo landscape. Asking €99,000 (about €2,020/m²).
+
+https://realhunt.co/deal/pt-roncao-do-meio-cottage-99k-71105
+
+### Two-Storey House with Mountain Views in Cachopo
+
+€175,000 · Cachopo, Faro, Portugal · 97 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This two-storey village house has three bedrooms and a living room with a fireplace. The listing describes mountain views and a quiet setting in the Algarve Mountains. Asking €175,000 (about €1,804/m²).
+
+https://realhunt.co/deal/pt-cachopo-house-175k-6274
+
 ### Alentejo House with Pool and Olive Trees
 
 €199,000 · Reguengos de Monsaraz, Évora District, Portugal · 137 m² · 2 bedrooms · RealHunt score 76 · added 2026-12-27
@@ -390,6 +414,14 @@ Renovated in early 2025, the house has three bedrooms, two bathrooms and a terra
 
 https://realhunt.co/deal/pt-figueiro-dos-vinhos-house-250k-547824
 
+### 4-Bedroom House with Pool and Mountain Views in Murganheira
+
+€285,000 · Murganheira, Coimbra, Portugal · 110 m² · 4 bedrooms · RealHunt score 75 · added 2026-12-27
+
+This four-bedroom house has three bathrooms, a 7-metre pool and a 1,170 m² garden with fruit trees. A glazed room opens onto a veranda with panoramic views, and the property also has a sheltered patio and terrace. Asking €285,000 (about €2,591/m²).
+
+https://realhunt.co/deal/pt-murganheira-house-285k-827517
+
 ### Restored stone farmhouse with a saltwater pool in Vale de Madeira
 
 €161,800 · Vale de Madeira, Guarda, Portugal · 59 m² · RealHunt score 74 · added 2026-12-27
@@ -398,6 +430,14 @@ This restored stone farmhouse has 59.4 m² of interior space and sits on a 2,992
 
 https://realhunt.co/deal/pt-vale-de-madeira-farmhouse-162k-2096
 
+### Traditional 3-Bedroom House by the River in Carregueira
+
+€195,000 · Carregueira, Santarém, Portugal · 107 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
+
+This traditional riverside building has three bedrooms and a residential floor above a ground floor formerly used for commerce. It features wood flooring, double-glazed windows, a functional kitchen and views across the water and tree-lined banks. Asking €195,000 (about €1,822/m²).
+
+https://realhunt.co/deal/pt-carregueira-house-195k-6243
+
 ### House with stone fireplace and village views in Alcaria dos Javazes
 
 €195,000 · Alcaria dos Javazes, Alentejo, Portugal · 88 m² · 3 bedrooms · RealHunt score 74 · added 2026-12-27
@@ -405,3 +445,11 @@ https://realhunt.co/deal/pt-vale-de-madeira-farmhouse-162k-2096
 This single-storey village house has 88 m² of living space on a 200 m² plot, with three bedrooms. Its traditional details include whitewashed walls, tiled corridors with arches, beamed ceilings and a stone fireplace in the living and dining area. Mértola, with shops, restaurants and everyday amenities, is about 20 minutes away by car. Asking €195,000 (about €2,216/m²).
 
 https://realhunt.co/deal/pt-alcaria-dos-javazes-house-195k-2162
+
+### Townhouse with Cellar and Land in Cachopo
+
+€220,000 · Cachopo, Faro, Portugal · 72 m² · 3 bedrooms · RealHunt score 73 · added 2026-12-27
+
+This semi-detached home in Cachopo has three bedrooms, one bathroom and a basement. It comes with surrounding land and is described as being in good condition. Asking €220,000 (about €3,056/m²).
+
+https://realhunt.co/deal/pt-cachopo-townhouse-220k-6269

@@ -1,6 +1,6 @@
 # Cheap homes in the United States: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 798 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 798 homes is €168,161 (€870 per m², from the 798 homes with a known size); the cheapest costs €30,090 and the most expensive €880,077. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
+On 27 December 2026, RealHunt lists 791 homes for sale in the United States, each one checked by a person. In the United States, the median asking price of those 791 homes is €170,964 (€871 per m², from the 791 homes with a known size); the cheapest costs €30,090 and the most expensive €880,077. Taxes and fees add about 2–5% to the price of a home in the United States (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/united-states · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: https://realhunt.co/data/countries/united-states.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/united-states.json · PDF: http
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 798 |
-| Median asking price | €168,161 |
-| Median price per m² | €870 (798 homes with a known size) |
+| Homes on RealHunt | 791 |
+| Median asking price | €170,964 |
+| Median price per m² | €871 (791 homes with a known size) |
 | Median size | 191 m² |
 | Cheapest and most expensive | €30,090 · €880,077 |
 | Median RealHunt score (70 to 98) | 84 |
@@ -48,7 +48,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/united-states
 
-## The 798 homes, best score first
+## The 791 homes, best score first
 
 ### Updated 3-bed house in Huntington, West Virginia
 
@@ -82,14 +82,6 @@ A move-in-ready 3-bedroom, 1-bathroom house of 1,440 sq ft (about 134 m²) in th
 
 https://realhunt.co/deal/us-johnstown-house-30k-dnjt
 
-### 1940 Craftsman bungalow with a garage apartment in Shreveport
-
-€41,200 · Highland Stoner Hill, Shreveport, Louisiana · 189 m² · 3 bedrooms · RealHunt score 93 · added 2026-12-06
-
-A 1940 Craftsman bungalow of 2,032 sq ft (about 189 m²) including a garage apartment, with 3 bedrooms and 2 bathrooms in the Highland Stoner Hill area of Shreveport, shaded by mature trees. The renovation has started: new drywall is hung and taped almost throughout, and the original hardwood floors are ready to refinish. Photos show a covered porch with tapered columns, a fireplace and big original wood windows. Asking US$44,500 (about €41,200), about €218/m².
-
-https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd
-
 ### 4-bedroom house with a fireplace in Oak Forest, Jackson
 
 €46,199 · Oak Forest, Jackson, Mississippi · 167 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
@@ -97,14 +89,6 @@ https://realhunt.co/deal/us-shreveport-bungalow-41k-ijqd
 A 1960 house of 1,794 sq ft (about 167 m²) with 4 bedrooms and 2 bathrooms in Oak Forest, Jackson, with a living room, a kitchen with white cabinets, a dining area and extra interior space, on a 0.22-acre lot. It is sold as-is. Photos show a long single-storey house, dark wood floors, a white fireplace and empty rooms ready to move into. Asking US$49,900 (about €46,199), about €277/m².
 
 https://realhunt.co/deal/us-jackson-house-46k-13hg
-
-### Spacious 4-bedroom house with two offices and a porch in Shreveport
-
-€46,292 · Swanyea, Shreveport, Louisiana · 211 m² · 4 bedrooms · RealHunt score 93 · added 2026-12-06
-
-A 1953 single-family house of 2,272 sq ft (about 211 m²) with 4 bedrooms, 2.5 bathrooms and two extra office rooms in Swanyea, Shreveport, with a large kitchen and a big living space; the roof and water heater are only a few years old. It is sold as-is. Photos show a long house with a covered porch, a big lawn and tall trees. Asking US$50,000 (about €46,292), about €219/m².
-
-https://realhunt.co/deal/us-shreveport-house-46k-wney
 
 ### 4-bedroom house with a new roof and fenced yard in Johnstown
 
@@ -194,14 +178,6 @@ A 1920 house of 1,950 sq ft (about 181 m²) with 3 bedrooms, a full bathroom and
 
 https://realhunt.co/deal/us-altoona-house-45k-surc
 
-### 1920 4-bedroom house with original hardwood floors in Alexandria's Garden District
-
-€45,366 · Garden District, Alexandria, Louisiana · 185 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
-
-A 1920 house of about 1,995 sq ft (about 185 m²) with 4 bedrooms and 2 bathrooms in Alexandria's historic Garden District, with beautiful original hardwood floors and classic architectural details. Photos show a craftsman-style front porch on a green lawn, a long kitchen with vintage cabinets and bright rooms. Asking US$49,000 (about €45,366), about €245/m².
-
-https://realhunt.co/deal/us-alexandria-house-45k-j961
-
 ### 4-bedroom house with hardwood floors and a fenced yard in Jackson
 
 €48,607 · Nelson Place, Jackson, Mississippi · 156 m² · 4 bedrooms · RealHunt score 92 · added 2026-12-06
@@ -241,38 +217,6 @@ https://realhunt.co/deal/us-decatur-house-37k-e2vg
 A 1968 house of 1,843 sq ft (about 171 m²) with 4 bedrooms and 2 bathrooms in Hillcrest, Shreveport, with several living areas, a large kitchen with lots of cabinets, a fully fenced lot with gated access, off-street and covered parking. It is sold in its current condition. Photos show wood-panelled rooms with beamed ceilings and a staircase. Asking US$45,000 (about €41,663), about €244/m².
 
 https://realhunt.co/deal/us-shreveport-house-42k-cwia
-
-### 4,630 sq ft three-level house near downtown Goldsboro
-
-€41,663 · Goldsboro, North Carolina · 430 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A spacious 4,630 sq ft (about 430 m²) house on three levels built in 1960 on a 0.3-acre lot near downtown Goldsboro, with room for up to 7 bedrooms, 4 bathrooms and laundry rooms on two floors, original hardwood floors and architectural details, a detached garage and a storage shed. It needs updating throughout. Photos show an ornate wooden porch, stained glass and a grand staircase. Asking US$45,000 (about €41,663), about €97/m².
-
-https://realhunt.co/deal/us-goldsboro-house-42k-oh1q
-
-### 1890 two-storey house with a porch to update in Elmira
-
-€42,589 · Standish Street, Elmira, New York · 189 m² · 3 bedrooms · RealHunt score 91 · added 2026-12-06
-
-An 1890 two-storey house of 2,032 sq ft (about 189 m²) with 3 bedrooms and a bathroom on Standish Street, Elmira, a project for a buyer who wants to update a home. Photos show a blue house with a wide covered porch on a corner, wooden floors and large windows. Asking US$46,000 (about €42,589), about €225/m².
-
-https://realhunt.co/deal/us-elmira-house-43k-lz8y
-
-### 1905 4-bedroom house with a new roof and porch in Kankakee
-
-€46,292 · Hickory Street, Kankakee, Illinois · 175 m² · 4 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A 1905 house of 1,880 sq ft (about 175 m²) with 4 bedrooms and 2 full bathrooms on W Hickory Street, Kankakee, once two units and now zoned single-family, with a large kitchen, a full basement and a side yard; the roof, gutters and porch were replaced in 2026. It needs renovation inside. Photos show a tall blue-grey house under big trees with a new wooden porch. Asking US$50,000 (about €46,292), about €265/m².
-
-https://realhunt.co/deal/us-kankakee-house-46k-h9qf
-
-### 1907 brick house with 6 bedrooms and a newer roof in Pittsburgh
-
-€50,829 · Suncrest Street, Pittsburgh, Pennsylvania · 201 m² · 6 bedrooms · RealHunt score 91 · added 2026-12-06
-
-A 1907 brick house of 2,168 sq ft (about 201 m²) with 6 bedrooms and a bathroom on Suncrest Street, Pittsburgh, with a spacious entry, a large living room, a sunny dining room, a big kitchen, four bedrooms on the second floor and two on the third, a basement, a newer roof and off-street parking. It needs cosmetic work. Photos show a red-brick house with a porch and wood floors. Asking US$54,900 (about €50,829), about €253/m².
-
-https://realhunt.co/deal/us-pittsburgh-house-51k-p0xd
 
 ### Updated, move-in-ready 3-bedroom house with a garage in Evansville
 

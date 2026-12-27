@@ -1,4 +1,4 @@
-Título: Casas en venta en Dinamarca (486, desde 17.158 €) · RealHunt
+Título: Casas en venta en Dinamarca (523, desde 17.158 €) · RealHunt
 URL: https://realhunt.co/es/homes/denmark
 Actualizado: 2026-12-27
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
-486 viviendas desde 17.158 € mediana 89.100 €
+523 viviendas desde 17.158 € mediana 93.100 €
 
 ### Tres de esta lista
 
@@ -15,26 +15,26 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 - [La más barata17.158 €Casa de bajo precio de 1902 con galería y jardínLystrup, Allingåbro114 m² · 3 dorm. · 151 €/m² · 21 días en RealHunt](https://realhunt.co/es/deal/dk-lystrup-house-17k-765c)
 - [Más metros por el dinero26.676 €Villa de ladrillo rojo de 1935 con 217 m² y sótano de 100 m²Uggerby, Hjørring217 m² · 5 dorm. · 123 €/m² · 21 días en RealHunt](https://realhunt.co/es/deal/dk-uggerby-house-27k-b363)
 
-RealHunt tiene hoy 486 casas en venta en Dinamarca, con precios de 17.158 € a 2.742.952 €. La más barata cuesta 17.158 €: [Casa de bajo precio de 1902 con galería y jardín en Lystrup](https://realhunt.co/es/deal/dk-lystrup-house-17k-765c), en Lystrup (114 m², 3 dormitorios). El precio mediano es de 89.100 € (546 €/m²), frente a 112.406 € (808 €/m²) de las 3232 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 523 casas en venta en Dinamarca, con precios de 17.158 € a 2.742.952 €. La más barata cuesta 17.158 €: [Casa de bajo precio de 1902 con galería y jardín en Lystrup](https://realhunt.co/es/deal/dk-lystrup-house-17k-765c), en Lystrup (114 m², 3 dormitorios). El precio mediano es de 93.100 € (579 €/m²), frente a 117.246 € (827 €/m²) de las 3376 viviendas de RealHunt en 45 países.
 ¿Puedes comprar aquí? Lee esto primero
 Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Departamento de Asuntos Civiles (Civilstyrelsen); los ciudadanos de la UE/EEE que viven y están registrados en Dinamarca pueden comprar una vivienda permanente sin permiso firmando una declaración ante el Tribunal de Registro de Tierras. Las casas de vacaciones (sommerhuse) necesitan permiso, que solo se concede a personas con vínculos particularmente fuertes con Dinamarca, como muchos años de vacaciones allí.
 
 [Normas según tu nacionalidad](https://realhunt.co/es/can-i-buy) · Gastos de compra y normas para extranjeros en Dinamarca
 
 Viviendas
-486
+523
 
 Desde
 [17.158 €](https://realhunt.co/es/deal/dk-lystrup-house-17k-765c)
 
 Precio mediano
-89.100 €
+93.100 €
 
 Mediana por m²
-546 €/m²
+579 €/m²
 
 Tamaño mediano
-155 m²
+154 m²
 
 Mejor nota
 98
@@ -49,7 +49,7 @@ Datos del 27 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 30 mejores de 486, por nota
+### Las 30 mejores de 523, por nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/denmark/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Denmark)
 
@@ -84,11 +84,11 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 9226.139 €Casa de campo de 155 m² con vistas a campos hacia la iglesia de Thise cerca de VråEm, Vrå155 m² · 2 dorm. · 169 €/m² · 21 días en RealHuntUna casa espaciosa de 155 m² en Holtevej entre Vrå y Brønderslev, con campos abiertos alrededor y una vista que llega hasta la iglesia de Thise.](https://realhunt.co/es/deal/dk-em-house-26k-43b1)
 - [Nota 9293.100 €Bien conservada casa de 3 dormitorios con jardín y garajeIngstrup, Jutlandia Septentrional144 m² · 3 dorm. · 647 €/m² · 27 días en RealHuntConstruida en 1980 y ampliada en 1991 con un anexo espacioso de dos habitaciones, la casa se describe como bien mantenida, sólida y lista para…](https://realhunt.co/es/deal/dk-ingstrup-well-maintained-house-garage-93k)
 
-Se muestran las 30 con mejor nota de 486 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
+Se muestran las 30 con mejor nota de 523 viviendas. La tabla y las búsquedas más concretas de abajo recogen el resto.
 
-### Compara las 30 más baratas de 486
+### Compara las 30 más baratas de 523
 
-Precio mediano por m² de esta lista: 546 €/m².
+Precio mediano por m² de esta lista: 579 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de bajo precio de 1902 con galería y jardín en Lystrup](https://realhunt.co/es/deal/dk-lystrup-house-17k-765c) | Lystrup, Allingåbro | 17.158 € | 114 m² | 151 €/m² | 3 | 93 | 6 dic 2026
@@ -122,21 +122,21 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 110 m² en una parcela de 2.155 m² junto a la ruta Himmerland cerca de Skals](https://realhunt.co/es/deal/dk-skringstrup-house-40k-0162) | Skringstrup, Skals | 39.531 € | 110 m² | 359 €/m² | 2 | 86 | 14 dic 2026
 [Propiedad rural con establo de caballos en una parcela de 8.549 m² en Bøvling](https://realhunt.co/es/deal/dk-bovling-farmhouse-40k-4ab5) | Bøvling, Bøvlingbjerg | 39.544 € | 157 m² | 252 €/m² | 4 | 90 | 6 dic 2026
 
-### Las 486 viviendas en cifras
+### Las 523 viviendas en cifras
 
-- Tamaño: la mitad tiene 155 m² o más. La más grande tiene 440 m²: [La antigua escuela en Faster con 440 m² de espacio habitable](https://realhunt.co/es/deal/dk-faster-house-80k-ceca).
-- Dormitorios: 15 con 1 dormitorio, 58 con 2, 119 con 3, 256 con 4 o más; 38 anuncios no lo indican.
-- Tipo: 42 pisos y 430 casas.
-- Entorno: 16 junto al mar, 351 en pueblos, 58 en ciudad.
-- Dónde: Jutlandia Septentrional (87), Jutlandia Occidental (69), Copenhagen (47), Fionia (24), Jutlandia Meridional (20), Jutlandia Oriental (19).
+- Tamaño: la mitad tiene 154 m² o más. La más grande tiene 440 m²: [La antigua escuela en Faster con 440 m² de espacio habitable](https://realhunt.co/es/deal/dk-faster-house-80k-ceca).
+- Dormitorios: 15 con 1 dormitorio, 62 con 2, 129 con 3, 266 con 4 o más; 51 anuncios no lo indican.
+- Tipo: 42 pisos y 467 casas.
+- Entorno: 16 junto al mar, 377 en pueblos, 67 en ciudad.
+- Dónde: Jutlandia Septentrional (97), Jutlandia Occidental (76), Copenhagen (47), Jutlandia Meridional (30), Jutlandia Oriental (24), Fionia (24).
 - Precio mediano más bajo: Aars, 30.161 € entre 3 viviendas. El más alto: Copenhagen, 788.766 € entre 47.
-- Extras que mencionan los anuncios: 273 con jardín, 162 con terraza, 158 con garaje, 2 con piscina, 53 con chimenea, 2 con sauna.
-- Notas: de 76 a 98 sobre 98. La de mejor nota: [Villa con vistas al fiordo y gran jardín en Thy por 66.000 €](https://realhunt.co/es/deal/dk-hurup-66k-a04f4a).
-- La más reciente, añadida el 27 de diciembre de 2026: [Vistas al fiordo y jardín resguardado en Brovst](https://realhunt.co/es/deal/dk-brovst-villa-87k-952). 452 de estas viviendas se añadieron en los últimos 30 días.
+- Extras que mencionan los anuncios: 294 con jardín, 178 con terraza, 171 con garaje, 2 con piscina, 55 con chimenea, 2 con sauna.
+- Notas: de 75 a 98 sobre 98. La de mejor nota: [Villa con vistas al fiordo y gran jardín en Thy por 66.000 €](https://realhunt.co/es/deal/dk-hurup-66k-a04f4a).
+- La más reciente, añadida el 27 de diciembre de 2026: [Villa de cuatro dormitorios y dos baños en Hørdum](https://realhunt.co/es/deal/dk-hordum-villa-60k-6647). 489 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 17.158 € a 66.400 €, 162 viviendas con una mediana de 160 m², casi siempre con 4 dormitorios o más; de 66.890 € a 106.500 €, 162 viviendas con una mediana de 157 m², casi siempre con 3 dormitorios; de 106.500 € a 2.742.952 €, 162 viviendas con una mediana de 148 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 17.158 € a 73.056 €, 174 viviendas con una mediana de 161 m², casi siempre con 4 dormitorios o más; de 73.500 € a 110.590 €, 175 viviendas con una mediana de 151 m², casi siempre con 3 dormitorios; de 110.600 € a 2.742.952 €, 174 viviendas con una mediana de 148 m², casi siempre con 3 dormitorios.
 
 ### Precio mediano por región en Dinamarca
 
@@ -240,7 +240,6 @@ Sulsted | 1 | 79.759 €
 Sydals | 1 | 79.759 €
 Videbæk | 1 | 79.759 €
 Vejen | 2 | 82.800 €
-[Lolland](https://realhunt.co/es/homes/denmark/lolland) | 5 | 83.800 €
 [Falster](https://realhunt.co/es/homes/denmark/falster) | 4 | 83.800 €
 la zona de Ringsted | 1 | 86.300 €
 Suldrup | 1 | 86.461 €
@@ -257,15 +256,17 @@ Agerbæk | 1 | 93.566 €
 Sæby | 1 | 93.566 €
 la zona de Skælskør | 1 | 93.600 €
 la zona de Slagelse | 1 | 99.900 €
-[Jutlandia Septentrional](https://realhunt.co/es/homes/denmark/north-jutland) | 87 | 100.400 €
+[Jutlandia Septentrional](https://realhunt.co/es/homes/denmark/north-jutland) | 97 | 103.800 €
 Jutland | 4 | 106.346 €
-[Jutlandia Occidental](https://realhunt.co/es/homes/denmark/west-jutland) | 69 | 106.500 €
-[Jutlandia Meridional](https://realhunt.co/es/homes/denmark/south-jutland) | 20 | 106.500 €
+[Jutlandia Occidental](https://realhunt.co/es/homes/denmark/west-jutland) | 76 | 106.500 €
 Ebeltoft | 2 | 106.568 €
 [Selandia Occidental y Sur](https://realhunt.co/es/homes/denmark/west-and-south-zealand) | 10 | 113.200 €
-[Jutlandia Oriental](https://realhunt.co/es/homes/denmark/east-jutland) | 19 | 120.500 €
+[Jutlandia Meridional](https://realhunt.co/es/homes/denmark/south-jutland) | 30 | 113.900 €
+[Jutlandia Oriental](https://realhunt.co/es/homes/denmark/east-jutland) | 24 | 129.300 €
 Als | 1 | 146.492 €
+[Lolland](https://realhunt.co/es/homes/denmark/lolland) | 8 | 146.500 €
 la zona de Høng | 1 | 160.000 €
+Selandia Occidental | 2 | 200.016 €
 Bornholm | 2 | 226.774 €
 [Copenhagen](https://realhunt.co/es/homes/denmark/copenhagen) | 47 | 788.766 €
 
@@ -277,7 +278,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Los impuestos y gastos añaden alrededor de un 1,5 a 3 % al precio: Tasa de inscripción de la escritura (tinglysningsafgift) de 1.850 DKK más el 0,6% del precio, alrededor del 1% para el abogado del comprador y, si pides un préstamo, una tasa de inscripción de la hipoteca de 1.825 DKK más el 1,25% del préstamo; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (89.100 €) son de 1.337 € a 2.673 €, es decir, de 90.437 € a 91.773 € en total.
+Los impuestos y gastos añaden alrededor de un 1,5 a 3 % al precio: Tasa de inscripción de la escritura (tinglysningsafgift) de 1.850 DKK más el 0,6% del precio, alrededor del 1% para el abogado del comprador y, si pides un préstamo, una tasa de inscripción de la hipoteca de 1.825 DKK más el 1,25% del préstamo; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (93.100 €) son de 1.397 € a 2.793 €, es decir, de 94.497 € a 95.893 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 600 € a 1.200 €; sobre 80.000 €, de 1.200 € a 2.400 €; sobre 150.000 €, de 2.250 € a 4.500 €.
 
@@ -289,19 +290,19 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- 2 de los 486 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
+- 2 de los 523 anuncios no indican la superficie, así que su precio por m² no se puede comparar.
 - 47 anuncios indican la cuota mensual de comunidad, de 1954 DKK a 17600 DKK. Súmala a tus gastos anuales.
-- 2 de 486 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
-- 3 de 486 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
-- 33 de 486 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
-- 1 de 486 muestra una posición aproximada en el mapa: el anuncio da la localidad, no la calle.
-- En conjunto, estas viviendas puntúan más bajo en precio (56/100 de media) y más alto en gastos de compra (92/100).
+- 2 de 523 están donde nuestra comprobación orientativa de inundación da riesgo medio o alto. La ficha de cada vivienda enlaza el mapa oficial.
+- 3 de 523 están cerca de una autopista, una vía de tren o un aeropuerto (ruido alto en nuestra comprobación).
+- 33 de 523 se añadieron hace más de 60 días. Pregunta a la agencia si siguen en venta antes de organizar un viaje.
+- 1 de 523 muestra una posición aproximada en el mapa: el anuncio da la localidad, no la calle.
+- En conjunto, estas viviendas puntúan más bajo en precio (53/100 de media) y más alto en gastos de compra (92/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Dinamarca?
 
-Los precios de venta van de 17.158 € a 2.742.952 € entre 486 viviendas. La mediana es de 89.100 € (546 €/m²).
+Los precios de venta van de 17.158 € a 2.742.952 € entre 523 viviendas. La mediana es de 93.100 € (579 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Dinamarca?
 
@@ -313,7 +314,7 @@ Sin domicilio danés o 5 años de residencia anterior necesitas permiso del Depa
 
 #### ¿Cuáles son los gastos de compra en Dinamarca?
 
-Alrededor de un 1,5 a 3 % además del precio: Tasa de inscripción de la escritura (tinglysningsafgift) de 1.850 DKK más el 0,6% del precio, alrededor del 1% para el abogado del comprador y, si pides un préstamo, una tasa de inscripción de la hipoteca de 1.825 DKK más el 1,25% del préstamo; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (89.100 €) son de 1.337 € a 2.673 €. Información general, no asesoramiento fiscal.
+Alrededor de un 1,5 a 3 % además del precio: Tasa de inscripción de la escritura (tinglysningsafgift) de 1.850 DKK más el 0,6% del precio, alrededor del 1% para el abogado del comprador y, si pides un préstamo, una tasa de inscripción de la hipoteca de 1.825 DKK más el 1,25% del préstamo; la comisión del agente suele pagarla el vendedor. En la vivienda mediana de esta página (93.100 €) son de 1.397 € a 2.793 €. Información general, no asesoramiento fiscal.
 
 #### ¿Cuál es la región más barata en Dinamarca?
 
@@ -321,35 +322,35 @@ Entre las regiones con al menos 3 viviendas en RealHunt, Aars tiene el precio me
 
 ### Más búsquedas en Dinamarca
 
-Por presupuesto [Menos de 30.000 € 9](https://realhunt.co/es/homes/denmark/under-30000) [Menos de 40.000 € 40](https://realhunt.co/es/homes/denmark/under-40000) [Menos de 50.000 € 62](https://realhunt.co/es/homes/denmark/under-50000) [Menos de 60.000 € 108](https://realhunt.co/es/homes/denmark/under-60000) [Menos de 80.000 € 220](https://realhunt.co/es/homes/denmark/under-80000) [Menos de 100.000 € 300](https://realhunt.co/es/homes/denmark/under-100000) [Menos de 150.000 € 418](https://realhunt.co/es/homes/denmark/under-150000)
+Por presupuesto [Menos de 30.000 € 9](https://realhunt.co/es/homes/denmark/under-30000) [Menos de 40.000 € 40](https://realhunt.co/es/homes/denmark/under-40000) [Menos de 50.000 € 62](https://realhunt.co/es/homes/denmark/under-50000) [Menos de 60.000 € 109](https://realhunt.co/es/homes/denmark/under-60000) [Menos de 80.000 € 221](https://realhunt.co/es/homes/denmark/under-80000) [Menos de 100.000 € 303](https://realhunt.co/es/homes/denmark/under-100000) [Menos de 150.000 € 430](https://realhunt.co/es/homes/denmark/under-150000)
 
-Por entorno [Junto al mar 16](https://realhunt.co/es/homes/denmark/by-the-sea) [Casas de pueblo 351](https://realhunt.co/es/homes/denmark/village-houses) [En ciudad 58](https://realhunt.co/es/homes/denmark/in-town)
+Por entorno [Junto al mar 16](https://realhunt.co/es/homes/denmark/by-the-sea) [Casas de pueblo 377](https://realhunt.co/es/homes/denmark/village-houses) [En ciudad 67](https://realhunt.co/es/homes/denmark/in-town)
 
-Por tipo [Pisos 42](https://realhunt.co/es/homes/denmark/apartments)
+Por tipo [Pisos 42](https://realhunt.co/es/homes/denmark/apartments) [Casas 467](https://realhunt.co/es/homes/denmark/houses)
 
-Por dormitorios [1 dormitorio 15](https://realhunt.co/es/homes/denmark/1-bedroom) [2 dormitorios 58](https://realhunt.co/es/homes/denmark/2-bedroom) [3 dormitorios 119](https://realhunt.co/es/homes/denmark/3-bedroom) [4 o más dormitorios 256](https://realhunt.co/es/homes/denmark/4-bedroom)
+Por dormitorios [1 dormitorio 15](https://realhunt.co/es/homes/denmark/1-bedroom) [2 dormitorios 62](https://realhunt.co/es/homes/denmark/2-bedroom) [3 dormitorios 129](https://realhunt.co/es/homes/denmark/3-bedroom) [4 o más dormitorios 266](https://realhunt.co/es/homes/denmark/4-bedroom)
 
-Por región [Jutlandia Septentrional 87](https://realhunt.co/es/homes/denmark/north-jutland) [Jutlandia Occidental 69](https://realhunt.co/es/homes/denmark/west-jutland) [Copenhagen 47](https://realhunt.co/es/homes/denmark/copenhagen) [Fionia 24](https://realhunt.co/es/homes/denmark/funen) [Jutlandia Meridional 20](https://realhunt.co/es/homes/denmark/south-jutland) [Jutlandia Oriental 19](https://realhunt.co/es/homes/denmark/east-jutland) [Selandia Occidental y Sur 10](https://realhunt.co/es/homes/denmark/west-and-south-zealand) [Fjerritslev 7](https://realhunt.co/es/homes/denmark/fjerritslev) [Roslev 7](https://realhunt.co/es/homes/denmark/roslev) [Hjørring 5](https://realhunt.co/es/homes/denmark/hjorring) [Løkken 5](https://realhunt.co/es/homes/denmark/lokken) [Lolland 5](https://realhunt.co/es/homes/denmark/lolland) [Spøttrup 5](https://realhunt.co/es/homes/denmark/spottrup) [Tjele 5](https://realhunt.co/es/homes/denmark/tjele) [Falster 4](https://realhunt.co/es/homes/denmark/falster) [Grenaa 4](https://realhunt.co/es/homes/denmark/grenaa) [Vrå 4](https://realhunt.co/es/homes/denmark/vra) [Aars 3](https://realhunt.co/es/homes/denmark/aars) [Brønderslev 3](https://realhunt.co/es/homes/denmark/bronderslev) [Brovst 3](https://realhunt.co/es/homes/denmark/brovst) [Jutlandia Central 3](https://realhunt.co/es/homes/denmark/central-jutland) [Nykøbing M 3](https://realhunt.co/es/homes/denmark/nykobing-m) [Skive 3](https://realhunt.co/es/homes/denmark/skive)
+Por región [Jutlandia Septentrional 97](https://realhunt.co/es/homes/denmark/north-jutland) [Jutlandia Occidental 76](https://realhunt.co/es/homes/denmark/west-jutland) [Copenhagen 47](https://realhunt.co/es/homes/denmark/copenhagen) [Jutlandia Meridional 30](https://realhunt.co/es/homes/denmark/south-jutland) [Jutlandia Oriental 24](https://realhunt.co/es/homes/denmark/east-jutland) [Fionia 24](https://realhunt.co/es/homes/denmark/funen) [Selandia Occidental y Sur 10](https://realhunt.co/es/homes/denmark/west-and-south-zealand) [Lolland 8](https://realhunt.co/es/homes/denmark/lolland) [Fjerritslev 7](https://realhunt.co/es/homes/denmark/fjerritslev) [Roslev 7](https://realhunt.co/es/homes/denmark/roslev) [Hjørring 5](https://realhunt.co/es/homes/denmark/hjorring) [Løkken 5](https://realhunt.co/es/homes/denmark/lokken) [Spøttrup 5](https://realhunt.co/es/homes/denmark/spottrup) [Tjele 5](https://realhunt.co/es/homes/denmark/tjele) [Falster 4](https://realhunt.co/es/homes/denmark/falster) [Grenaa 4](https://realhunt.co/es/homes/denmark/grenaa) [Vrå 4](https://realhunt.co/es/homes/denmark/vra) [Aars 3](https://realhunt.co/es/homes/denmark/aars) [Brønderslev 3](https://realhunt.co/es/homes/denmark/bronderslev) [Brovst 3](https://realhunt.co/es/homes/denmark/brovst) [Jutlandia Central 3](https://realhunt.co/es/homes/denmark/central-jutland) [Nykøbing M 3](https://realhunt.co/es/homes/denmark/nykobing-m) [Skive 3](https://realhunt.co/es/homes/denmark/skive)
 
-Por zona [Jutlandia 205](https://realhunt.co/es/homes/denmark/jutland) [Lolland y Falster 9](https://realhunt.co/es/homes/denmark/lolland-falster)
+Por zona [Jutlandia 237](https://realhunt.co/es/homes/denmark/jutland) [Lolland y Falster 12](https://realhunt.co/es/homes/denmark/lolland-falster)
 
-Por característica [Cerca de un lago 3](https://realhunt.co/es/cheap-houses/near-a-lake-in-denmark) [Con jardín 273](https://realhunt.co/es/cheap-houses/with-garden-in-denmark) [Casas de piedra 7](https://realhunt.co/es/cheap-houses/stone-houses-in-denmark) [Cabañas y casas de campo 5](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-denmark) [Con terraza 162](https://realhunt.co/es/cheap-houses/with-a-terrace-in-denmark) [Para entrar a vivir 113](https://realhunt.co/es/cheap-houses/turnkey-in-denmark) [Para reformar 14](https://realhunt.co/es/cheap-houses/to-renovate-in-denmark) [Con terreno 151](https://realhunt.co/es/cheap-houses/with-land-in-denmark) [Con chimenea 53](https://realhunt.co/es/cheap-houses/with-fireplace-in-denmark) [Con garaje 158](https://realhunt.co/es/cheap-houses/with-garage-in-denmark) [En una isla 43](https://realhunt.co/es/cheap-houses/on-an-island-in-denmark) [Olivos o viñas 8](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-denmark) [Cerca de un aeropuerto 201](https://realhunt.co/es/cheap-houses/near-an-airport-in-denmark) [Menos de 500 €/m² 219](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-denmark) [Nota 90 o más 222](https://realhunt.co/es/cheap-houses/score-90-plus-in-denmark) [Nuevas esta semana 44](https://realhunt.co/es/cheap-houses/new-this-week-in-denmark) [De una planta 34](https://realhunt.co/es/cheap-houses/single-storey-in-denmark) [Elementos de época 59](https://realhunt.co/es/cheap-houses/with-period-features-in-denmark) [Zona tranquila 21](https://realhunt.co/es/cheap-houses/quiet-location-in-denmark) [Edificios singulares 5](https://realhunt.co/es/cheap-houses/unusual-buildings-in-denmark) [Fibra óptica 6](https://realhunt.co/es/cheap-houses/with-fibre-internet-in-denmark) [Más de 120 m² 388](https://realhunt.co/es/cheap-houses/over-120-sqm-in-denmark)
+Por característica [Cerca de un lago 3](https://realhunt.co/es/cheap-houses/near-a-lake-in-denmark) [Con jardín 294](https://realhunt.co/es/cheap-houses/with-garden-in-denmark) [Casas de piedra 7](https://realhunt.co/es/cheap-houses/stone-houses-in-denmark) [Cabañas y casas de campo 5](https://realhunt.co/es/cheap-houses/cabins-and-cottages-in-denmark) [Con terraza 178](https://realhunt.co/es/cheap-houses/with-a-terrace-in-denmark) [Para entrar a vivir 121](https://realhunt.co/es/cheap-houses/turnkey-in-denmark) [Para reformar 14](https://realhunt.co/es/cheap-houses/to-renovate-in-denmark) [Con terreno 158](https://realhunt.co/es/cheap-houses/with-land-in-denmark) [Con chimenea 55](https://realhunt.co/es/cheap-houses/with-fireplace-in-denmark) [Con garaje 171](https://realhunt.co/es/cheap-houses/with-garage-in-denmark) [En una isla 46](https://realhunt.co/es/cheap-houses/on-an-island-in-denmark) [Olivos o viñas 9](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-denmark) [Cerca de un aeropuerto 215](https://realhunt.co/es/cheap-houses/near-an-airport-in-denmark) [Menos de 500 €/m² 220](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-denmark) [Nota 90 o más 222](https://realhunt.co/es/cheap-houses/score-90-plus-in-denmark) [Nuevas esta semana 81](https://realhunt.co/es/cheap-houses/new-this-week-in-denmark) [De una planta 41](https://realhunt.co/es/cheap-houses/single-storey-in-denmark) [Elementos de época 59](https://realhunt.co/es/cheap-houses/with-period-features-in-denmark) [Zona tranquila 21](https://realhunt.co/es/cheap-houses/quiet-location-in-denmark) [Edificios singulares 5](https://realhunt.co/es/cheap-houses/unusual-buildings-in-denmark) [Fibra óptica 6](https://realhunt.co/es/cheap-houses/with-fibre-internet-in-denmark) [Más de 120 m² 415](https://realhunt.co/es/cheap-houses/over-120-sqm-in-denmark)
 
 Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheapest-in-denmark) [Más metros por euro 20](https://realhunt.co/es/cheap-houses/most-space-for-the-money-in-denmark) [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-denmark)
 
-Por característica y presupuesto [Con jardín, menos de 100.000 € 185](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-denmark) [Para entrar a vivir, menos de 100.000 € 60](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-denmark) [Casas de pueblo, menos de 50.000 € 53](https://realhunt.co/es/cheap-houses/village-houses-under-50000-in-denmark) [Con jardín, menos de 50.000 € 35](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-denmark) [Junto al mar, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-denmark)
+Por característica y presupuesto [Con jardín, menos de 100.000 € 188](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-denmark) [Para entrar a vivir, menos de 100.000 € 60](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-denmark) [Casas de pueblo, menos de 50.000 € 53](https://realhunt.co/es/cheap-houses/village-houses-under-50000-in-denmark) [Con jardín, menos de 50.000 € 35](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-denmark) [Junto al mar, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-denmark)
 
-En libras y en dólares [Menos de 100.000 libras 360](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-denmark)
+En libras y en dólares [Menos de 100.000 libras 365](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-denmark)
 
-Cerca de una ciudad [Cerca de Copenhague 65](https://realhunt.co/es/cheap-houses/near-copenhagen) [Cerca de Aarhus 168](https://realhunt.co/es/cheap-houses/near-aarhus) [Cerca de Gotemburgo 22](https://realhunt.co/es/cheap-houses/near-gothenburg)
+Cerca de una ciudad [Cerca de Copenhague 67](https://realhunt.co/es/cheap-houses/near-copenhagen) [Cerca de Aarhus 184](https://realhunt.co/es/cheap-houses/near-aarhus) [Cerca de Gotemburgo 23](https://realhunt.co/es/cheap-houses/near-gothenburg)
 
 Países vecinos [Alemania 19](https://realhunt.co/es/homes/germany) [Suecia 260](https://realhunt.co/es/homes/sweden)
 
-Por país [Estados Unidos 798](https://realhunt.co/es/homes/united-states) [Francia 364](https://realhunt.co/es/homes/france) [Suecia 260](https://realhunt.co/es/homes/sweden) [España 214](https://realhunt.co/es/homes/spain) [Italia 137](https://realhunt.co/es/homes/italy) [Grecia 128](https://realhunt.co/es/homes/greece) [Noruega 90](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Polonia 64](https://realhunt.co/es/homes/poland) [Sudáfrica 58](https://realhunt.co/es/homes/south-africa) [Tailandia 51](https://realhunt.co/es/homes/thailand) [Japón 46](https://realhunt.co/es/homes/japan) [Portugal 45](https://realhunt.co/es/homes/portugal) [Brasil 38](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Finlandia 34](https://realhunt.co/es/homes/finland) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Alemania 19](https://realhunt.co/es/homes/germany) [Eslovenia 18](https://realhunt.co/es/homes/slovenia) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Rumanía 15](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
+Por país [Estados Unidos 791](https://realhunt.co/es/homes/united-states) [Francia 397](https://realhunt.co/es/homes/france) [Suecia 260](https://realhunt.co/es/homes/sweden) [España 242](https://realhunt.co/es/homes/spain) [Italia 146](https://realhunt.co/es/homes/italy) [Grecia 138](https://realhunt.co/es/homes/greece) [Noruega 96](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Sudáfrica 66](https://realhunt.co/es/homes/south-africa) [Polonia 59](https://realhunt.co/es/homes/poland) [Tailandia 57](https://realhunt.co/es/homes/thailand) [Portugal 51](https://realhunt.co/es/homes/portugal) [Japón 46](https://realhunt.co/es/homes/japan) [Finlandia 42](https://realhunt.co/es/homes/finland) [Brasil 39](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Bulgaria 24](https://realhunt.co/es/homes/bulgaria) [Reino Unido 22](https://realhunt.co/es/homes/united-kingdom) [Eslovenia 20](https://realhunt.co/es/homes/slovenia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Rumanía 16](https://realhunt.co/es/homes/romania) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 168 de estas 486 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 168 de estas 523 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de boligsiden.dk (415), estate.dk (69), boliga.dk (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de boligsiden.dk (452), estate.dk (69), boliga.dk (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Dinamarca](https://realhunt.co/es/alerts?country=Denmark)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Denmark#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Denmark)
 

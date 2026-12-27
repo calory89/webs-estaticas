@@ -1,4 +1,4 @@
-Título: Casas en venta en Rumanía (15, desde 32.000 €) · RealHunt
+Título: Casas en venta en Rumanía (16, desde 32.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/romania
 Actualizado: 2026-12-27
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -7,7 +7,7 @@ Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
-15 viviendas desde 32.000 € mediana 76.000 €
+16 viviendas desde 32.000 € mediana 79.900 €
 
 ### Tres de esta lista
 
@@ -15,19 +15,19 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 - [La más barataNueva32.000 €Casa de pueblo amueblada con huerto y jardín de 1.700 m²Someșeni, Satu Mare100 m² · 1 dorm. · 320 €/m² · 7 días en RealHunt](https://realhunt.co/es/deal/ro-someseni-house-32k-i2pz)
 - [Más metros por el dinero50.000 €Casa de 3 dormitorios en una parcela de 1.800 m²Valea lui Mihai, Bihor198 m² · 3 dorm. · 253 €/m² · 21 días en RealHunt](https://realhunt.co/es/deal/ro-valea-lui-mihai-house-50k-eu3k)
 
-RealHunt tiene hoy 15 casas en venta en Rumanía, con precios de 32.000 € a 170.000 €. La más barata cuesta 32.000 €: [Casa de pueblo amueblada con huerto y jardín de 1.700 m² en Someșeni](https://realhunt.co/es/deal/ro-someseni-house-32k-i2pz), en Someșeni (100 m², 1 dormitorio). El precio mediano es de 76.000 € (480 €/m²), frente a 112.406 € (808 €/m²) de las 3232 viviendas de RealHunt en 45 países.
+RealHunt tiene hoy 16 casas en venta en Rumanía, con precios de 32.000 € a 170.000 €. La más barata cuesta 32.000 €: [Casa de pueblo amueblada con huerto y jardín de 1.700 m² en Someșeni](https://realhunt.co/es/deal/ro-someseni-house-32k-i2pz), en Someșeni (100 m², 1 dormitorio). El precio mediano es de 79.900 € (512 €/m²), frente a 117.246 € (827 €/m²) de las 3376 viviendas de RealHunt en 45 países.
 
 Viviendas
-15
+16
 
 Desde
 [32.000 €](https://realhunt.co/es/deal/ro-someseni-house-32k-i2pz)
 
 Precio mediano
-76.000 €
+79.900 €
 
 Mediana por m²
-480 €/m²
+512 €/m²
 
 Tamaño mediano
 165 m²
@@ -42,7 +42,7 @@ Datos del 27 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 ### Por presupuesto
 
-### Las 15 viviendas, de mejor a peor nota
+### Las 16 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Romania)
 
@@ -60,11 +60,12 @@ Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a
 - [Nota 84Nueva75.000 €Casa de ladrillo de 1920 con ampliación de 2019 y cocina de verano en 1.600 m²Mircea Vodă, Dâmbovița190 m² · 2 dorm. · 395 €/m² · 7 días en RealHuntUna casa de ladrillo construida en 1920 y ampliada en 2019 en una parte tranquila de Mircea Vodă (condado de Dâmbovița, Rumania), con 190 m² en…](https://realhunt.co/es/deal/ro-mircea-voda-house-75k-6vpe)
 - [Nota 82Nueva94.900 €Casa construida en 2007 con cinco dormitorios en una parcela de 3.646 m²Leontinești, Bacău180 m² · 5 dorm. · 527 €/m² · 7 días en RealHuntUna casa de 180 m² completada en 2007 en Leontinești (comuna Ardeoani, condado de Bacău, Rumania), en planta baja, primer piso y buhardilla, en…](https://realhunt.co/es/deal/ro-ardeoani-house-95k-nit6)
 - [Nota 81Nueva80.000 €Casa de pueblo aislada con tejado metálico, calefacción de pellets y glorietaGhizdaru, Giurgiu150 m² · 3 dorm. · 533 €/m² · 7 días en RealHuntUna casa de unos 150 m² útiles en una parcela de 1.450 m² en Ghizdaru (condado de Giurgiu, Rumanía), vendida amueblada y equipada.](https://realhunt.co/es/deal/ro-ghizdaru-house-80k-ee17)
+- [Nota 77Nueva155.000 €Casa de cuatro dormitorios en una parcela de 1.000 m²Satu Nou, Constanța125 m² · 4 dorm. · 1.240 €/m² · Añadida hoyLa casa independiente tiene cuatro dormitorios y está situada en una parcela de 1.000 m² con fachada a tres calles.](https://realhunt.co/es/deal/ro-satu-nou-house-155k-6428)
 - [Nota 75Nueva170.000 €Casa con estructura de madera y dos bañosSiminoc, Constanța104 m² · 2 dorm. · 1.635 €/m² · Añadida hoyEsta casa con estructura de madera tiene 104 m² y cuenta con salón, cocina con comedor, dos dormitorios, dos vestidores y dos baños, uno de ellos…](https://realhunt.co/es/deal/ro-siminoc-house-170k-2588)
 
-### Compara las 15 viviendas, de más barata a más cara
+### Compara las 16 viviendas, de más barata a más cara
 
-Precio mediano por m² de esta lista: 480 €/m².
+Precio mediano por m² de esta lista: 512 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de pueblo amueblada con huerto y jardín de 1.700 m² en Someșeni](https://realhunt.co/es/deal/ro-someseni-house-32k-i2pz) | Someșeni, Satu Mare | 32.000 € | 100 m² | 320 €/m² | 1 | 87 | 20 dic 2026
@@ -80,23 +81,24 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios bien mantenida con jardín y bodega en Mășloc, Timiș](https://realhunt.co/es/deal/ro-masloc-well-maintained-house-garden-cellar-89k) | Mașloc, Timiș | 89.900 € | 165 m² | 545 €/m² | 3 | 92 | 28 nov 2026
 [Casa construida en 2007 con cinco dormitorios en una parcela de 3.646 m² en Leontinești, Bacău](https://realhunt.co/es/deal/ro-ardeoani-house-95k-nit6) | Leontinești, Bacău | 94.900 € | 180 m² | 527 €/m² | 5 | 82 | 20 dic 2026
 [Casa renovada de 3 dormitorios con terraza y garaje en Săbăreni, Giurgiu](https://realhunt.co/es/deal/ro-sabareni-renovated-house-garage-terrace-137k) | Săbăreni, Giurgiu | 133.000 € | 175 m² | 760 €/m² | 3 | 89 | 29 nov 2026
+[Casa de cuatro dormitorios en una parcela de 1.000 m² en Satu Nou](https://realhunt.co/es/deal/ro-satu-nou-house-155k-6428) | Satu Nou, Constanța | 155.000 € | 125 m² | 1.240 €/m² | 4 | 77 | 27 dic 2026
 [Casa espaciosa de 5 dormitorios con terrazas y jardín en Pădureni, Timiș](https://realhunt.co/es/deal/ro-padureni-spacious-house-garden-terraces-165k) | Pădureni, Timiș | 164.900 € | 192 m² | 859 €/m² | 5 | 88 | 29 nov 2026
 [Casa con estructura de madera y dos baños en Siminoc](https://realhunt.co/es/deal/ro-siminoc-house-170k-2588) | Siminoc, Constanța | 170.000 € | 104 m² | 1.635 €/m² | 2 | 75 | 27 dic 2026
 
-### Las 15 viviendas en cifras
+### Las 16 viviendas en cifras
 
 - Tamaño: la mitad tiene 165 m² o más. La más grande tiene 221 m²: [Casa con ampliación de 2005, jardín propio y calefacción de gas en Breaza](https://realhunt.co/es/deal/ro-breaza-house-76k-vqmh).
-- Dormitorios: 1 con 1 dormitorio, 3 con 2, 6 con 3, 4 con 4 o más; 1 anuncio no lo indica.
-- Tipo: 15 casas.
-- Entorno: 14 en pueblos, 1 en ciudad.
-- Dónde: Giurgiu (2), Mureș (2), Satu Mare (2), Timiș (2), Bacău (1), Bihor (1).
+- Dormitorios: 1 con 1 dormitorio, 3 con 2, 6 con 3, 5 con 4 o más; 1 anuncio no lo indica.
+- Tipo: 16 casas.
+- Entorno: 15 en pueblos, 1 en ciudad.
+- Dónde: Constanța (2), Giurgiu (2), Mureș (2), Satu Mare (2), Timiș (2), Bacău (1).
 - Extras que mencionan los anuncios: 10 con jardín, 9 con terraza, 8 con garaje.
 - Notas: de 75 a 95 sobre 98. La de mejor nota: [Casa en buen estado con parcela de 2.000 m² en Terebești](https://realhunt.co/es/deal/ro-terebesti-house-46k-im5s).
-- La más reciente, añadida el 27 de diciembre de 2026: [Casa con estructura de madera y dos baños en Siminoc](https://realhunt.co/es/deal/ro-siminoc-house-170k-2588). 15 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 27 de diciembre de 2026: [Casa de cuatro dormitorios en una parcela de 1.000 m² en Satu Nou](https://realhunt.co/es/deal/ro-satu-nou-house-155k-6428). 16 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
-Divididas por precio en tres grupos del mismo tamaño: de 32.000 € a 50.000 €, 5 viviendas con una mediana de 112 m², casi siempre con 3 dormitorios; de 72.000 € a 80.000 €, 5 viviendas con una mediana de 156 m², casi siempre con 3 dormitorios; de 89.900 € a 170.000 €, 5 viviendas con una mediana de 175 m², casi siempre con 3 dormitorios.
+Divididas por precio en tres grupos del mismo tamaño: de 32.000 € a 50.000 €, 5 viviendas con una mediana de 112 m², casi siempre con 3 dormitorios; de 72.000 € a 89.900 €, 6 viviendas con una mediana de 165 m², casi siempre con 3 dormitorios; de 94.900 € a 170.000 €, 5 viviendas con una mediana de 175 m², casi siempre con 5 dormitorios.
 
 ### Precio mediano por región en Rumanía
 
@@ -111,7 +113,7 @@ Mureș | 2 | 79.900 €
 Bacău | 1 | 94.900 €
 Giurgiu | 2 | 133.000 €
 Timiș | 2 | 164.900 €
-Constanța | 1 | 170.000 €
+Constanța | 2 | 170.000 €
 
 ### Gastos de compra y normas para extranjeros en Rumanía
 
@@ -120,7 +122,7 @@ Gastos de compra
 
 ¿Pueden comprar los extranjeros? Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de la UE y del EEE compran pisos, casas y terreno como los rumanos. Los de otros países pueden comprar pisos y casas, pero por lo general no pueden tener a su nombre el terreno bajo una casa, ni tierras de cultivo, salvo que un tratado lo permita; la vía habitual es una sociedad rumana.
 
-Los impuestos y gastos añaden alrededor de un 1 a 3 % al precio: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor. En la vivienda mediana de esta página (76.000 €) son de 760 € a 2.280 €, es decir, de 76.760 € a 78.280 € en total.
+Los impuestos y gastos añaden alrededor de un 1 a 3 % al precio: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor. En la vivienda mediana de esta página (79.900 €) son de 799 € a 2.397 €, es decir, de 80.699 € a 82.297 € en total.
 
 Con los mismos porcentajes: sobre 40.000 €, de 400 € a 1.200 €; sobre 80.000 €, de 800 € a 2.400 €; sobre 150.000 €, de 1.500 € a 4.500 €.
 
@@ -132,13 +134,13 @@ Información general, no asesoramiento fiscal ni legal. Datos revisados en 2026.
 
 ### En qué fijarse antes de comprar
 
-- En conjunto, estas viviendas puntúan más bajo en precio (55/100 de media) y más alto en cercanía a un aeropuerto (91/100).
+- En conjunto, estas viviendas puntúan más bajo en precio (52/100 de media) y más alto en cercanía a un aeropuerto (92/100).
 
 ### Preguntas de quienes compran
 
 #### ¿Cuánto cuesta una casa en venta en Rumanía?
 
-Los precios de venta van de 32.000 € a 170.000 € entre 15 viviendas. La mediana es de 76.000 € (480 €/m²).
+Los precios de venta van de 32.000 € a 170.000 € entre 16 viviendas. La mediana es de 79.900 € (512 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en Rumanía?
 
@@ -150,23 +152,23 @@ Sí para pisos y casas; el terreno depende de la nacionalidad. Los ciudadanos de
 
 #### ¿Cuáles son los gastos de compra en Rumanía?
 
-Alrededor de un 1 a 3 % además del precio: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor. En la vivienda mediana de esta página (76.000 €) son de 760 € a 2.280 €. Información general, no asesoramiento fiscal.
+Alrededor de un 1 a 3 % además del precio: Honorarios del notario según una escala nacional, de un 0,44% a un 2,2% del precio (el notario es obligatorio); inscripción en el registro de la propiedad (Cartea Funciară) de un 0,15% para particulares; el comprador no paga impuesto de transmisión (el vendedor paga impuesto por la venta); la ayuda legal, de un 1%, es opcional, y al agente suele pagarle el vendedor. En la vivienda mediana de esta página (79.900 €) son de 799 € a 2.397 €. Información general, no asesoramiento fiscal.
 
 ### Más búsquedas en Rumanía
 
 Por presupuesto [Menos de 50.000 € 5](https://realhunt.co/es/homes/romania/under-50000) [Menos de 80.000 € 10](https://realhunt.co/es/homes/romania/under-80000) [Menos de 100.000 € 12](https://realhunt.co/es/homes/romania/under-100000)
 
-Por dormitorios [3 dormitorios 6](https://realhunt.co/es/homes/romania/3-bedroom)
+Por dormitorios [3 dormitorios 6](https://realhunt.co/es/homes/romania/3-bedroom) [4 o más dormitorios 5](https://realhunt.co/es/homes/romania/4-bedroom)
 
-Por característica [Con jardín 10](https://realhunt.co/es/cheap-houses/with-garden-in-romania) [Con terraza 9](https://realhunt.co/es/cheap-houses/with-a-terrace-in-romania) [Con terreno 9](https://realhunt.co/es/cheap-houses/with-land-in-romania) [Con garaje 8](https://realhunt.co/es/cheap-houses/with-garage-in-romania) [Olivos o viñas 4](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-romania) [Cerca de un aeropuerto 9](https://realhunt.co/es/cheap-houses/near-an-airport-in-romania) [Menos de 500 €/m² 8](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-romania) [Nota 90 o más 5](https://realhunt.co/es/cheap-houses/score-90-plus-in-romania) [Más de 120 m² 11](https://realhunt.co/es/cheap-houses/over-120-sqm-in-romania)
+Por característica [Con jardín 10](https://realhunt.co/es/cheap-houses/with-garden-in-romania) [Con terraza 9](https://realhunt.co/es/cheap-houses/with-a-terrace-in-romania) [Con terreno 10](https://realhunt.co/es/cheap-houses/with-land-in-romania) [Con garaje 8](https://realhunt.co/es/cheap-houses/with-garage-in-romania) [Olivos o viñas 4](https://realhunt.co/es/cheap-houses/with-olive-trees-or-vines-in-romania) [Cerca de un aeropuerto 10](https://realhunt.co/es/cheap-houses/near-an-airport-in-romania) [Menos de 500 €/m² 8](https://realhunt.co/es/cheap-houses/under-500-per-sqm-in-romania) [Nota 90 o más 5](https://realhunt.co/es/cheap-houses/score-90-plus-in-romania) [Más de 120 m² 12](https://realhunt.co/es/cheap-houses/over-120-sqm-in-romania)
 
 Clasificaciones [Las 10 con mejor nota 10](https://realhunt.co/es/cheap-houses/best-rated-in-romania)
 
-Por país [Estados Unidos 798](https://realhunt.co/es/homes/united-states) [Dinamarca 486](https://realhunt.co/es/homes/denmark) [Francia 364](https://realhunt.co/es/homes/france) [Suecia 260](https://realhunt.co/es/homes/sweden) [España 214](https://realhunt.co/es/homes/spain) [Italia 137](https://realhunt.co/es/homes/italy) [Grecia 128](https://realhunt.co/es/homes/greece) [Noruega 90](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Polonia 64](https://realhunt.co/es/homes/poland) [Sudáfrica 58](https://realhunt.co/es/homes/south-africa) [Tailandia 51](https://realhunt.co/es/homes/thailand) [Japón 46](https://realhunt.co/es/homes/japan) [Portugal 45](https://realhunt.co/es/homes/portugal) [Brasil 38](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Finlandia 34](https://realhunt.co/es/homes/finland) [Bulgaria 25](https://realhunt.co/es/homes/bulgaria) [Reino Unido 19](https://realhunt.co/es/homes/united-kingdom) [Alemania 19](https://realhunt.co/es/homes/germany) [Eslovenia 18](https://realhunt.co/es/homes/slovenia) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
+Por país [Estados Unidos 791](https://realhunt.co/es/homes/united-states) [Dinamarca 523](https://realhunt.co/es/homes/denmark) [Francia 397](https://realhunt.co/es/homes/france) [Suecia 260](https://realhunt.co/es/homes/sweden) [España 242](https://realhunt.co/es/homes/spain) [Italia 146](https://realhunt.co/es/homes/italy) [Grecia 138](https://realhunt.co/es/homes/greece) [Noruega 96](https://realhunt.co/es/homes/norway) [Canadá 75](https://realhunt.co/es/homes/canada) [Sudáfrica 66](https://realhunt.co/es/homes/south-africa) [Polonia 59](https://realhunt.co/es/homes/poland) [Tailandia 57](https://realhunt.co/es/homes/thailand) [Portugal 51](https://realhunt.co/es/homes/portugal) [Japón 46](https://realhunt.co/es/homes/japan) [Finlandia 42](https://realhunt.co/es/homes/finland) [Brasil 39](https://realhunt.co/es/homes/brazil) [Panamá 37](https://realhunt.co/es/homes/panama) [Bulgaria 24](https://realhunt.co/es/homes/bulgaria) [Reino Unido 22](https://realhunt.co/es/homes/united-kingdom) [Eslovenia 20](https://realhunt.co/es/homes/slovenia) [Alemania 19](https://realhunt.co/es/homes/germany) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Estonia 17](https://realhunt.co/es/homes/estonia) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Uruguay 12](https://realhunt.co/es/homes/uruguay) [Senegal 10](https://realhunt.co/es/homes/senegal) [Suiza 10](https://realhunt.co/es/homes/switzerland) [México 9](https://realhunt.co/es/homes/mexico) [Letonia 8](https://realhunt.co/es/homes/latvia) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 5](https://realhunt.co/es/homes/colombia) [Irlanda 5](https://realhunt.co/es/homes/ireland) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [Bélgica 3](https://realhunt.co/es/homes/belgium) [Chipre 3](https://realhunt.co/es/homes/cyprus) [República Checa 3](https://realhunt.co/es/homes/czech-republic) [Austria 3](https://realhunt.co/es/homes/austria) [Costa Rica 3](https://realhunt.co/es/homes/costa-rica)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 14 de estas 15 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 14 de estas 16 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
-Estos anuncios proceden de green-acres.fr (14), ro.green-acres.com (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
+Estos anuncios proceden de green-acres.fr (14), ro.green-acres.com (2). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
 [Avísame por correo de viviendas nuevas en Rumanía](https://realhunt.co/es/alerts?country=Romania)[Filtrar y ordenar estas viviendas](https://realhunt.co/es?country=Romania#filters)[Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Romania)
 

@@ -35,7 +35,7 @@ Tax on rental income: Optional flat 'cedolare secca' on short lets: 21% for one 
 - [€85,000 · In good condition 3-bedroom house with terrace and land in San Venanzo, Umbria](https://realhunt.co/deal/it-san-venanzo-detached-house-terrace-fireplace-garage-85k) · San Venanzo, Umbria · score 89 · 166 m² · 3 bed
 - [€30,000 · Furnished seaside flat a few steps from the beach at Acqualadrone, Messina](https://realhunt.co/deal/it-messina-acqualadrone-seafront-30k-356356) · Acqualadrone, Messina, Sicily · score 88 · 40 m² · 1 bed
 
-[All 137 homes in Italy](https://realhunt.co/homes/italy)
+[All 146 homes in Italy](https://realhunt.co/homes/italy)
 
 [Costs, taxes and sources for Italy](https://realhunt.co/costs/italy) · [Buying-cost calculator for Italy](https://realhunt.co/buying-costs/italy) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

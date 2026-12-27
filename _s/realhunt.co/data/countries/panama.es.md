@@ -179,14 +179,6 @@ Una casa con 308 m² construidos en una parcela plana de 612 m² aproximadamente
 
 https://realhunt.co/es/deal/pa-sora-house-148k-8zre
 
-### Casa de 2 dormitorios a pasos de la piscina en Río Hato
-
-66.767 € · Río Hato, Coclé · 118 m² · 2 dormitorios · nota RealHunt 83 · añadida el 2026-12-14
-
-Una acogedora casa de 70 m² con 2 dormitorios y 2 baños en el complejo residencial Ibiza, en Río Hato, con una piscina a pocos pasos de distancia, ideal como casa de vacaciones o residencia permanente. Las fotos muestran una casa blanca moderna junto a la piscina e interior elegante. Se pide €66.767, aproximadamente €566/m².
-
-https://realhunt.co/es/deal/pa-rio-hato-house-67k-1p1h
-
 ### Casa amueblada de tres recámaras con jardín a 15 minutos de las playas en Las Tablas
 
 116.779 € · Las Tablas, Panama · 200 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-12-20
@@ -218,6 +210,14 @@ https://realhunt.co/es/deal/pa-san-miguelito-house-121k-6zn4
 Una casa de aproximadamente 107 m² en una parcela de aproximadamente 190 m² en Quintas del Pacífico, una comunidad cerrada con seguridad, una piscina, senderos y un parque infantil en La Chorrera (Panamá Oeste), al oeste de la Ciudad de Panamá al otro lado del canal. Dos dormitorios, un cuarto de baño, una sala de estar, un comedor, una cocina, una lavandería cubierta, una terraza y un espacio de estacionamiento. Precio solicitado aproximadamente 70.108 € (conversión Green-Acres de dólares estadounidenses), aproximadamente 655 €/m².
 
 https://realhunt.co/es/deal/pa-la-chorrera-house-70k-m5pe
+
+### Casa de 2 dormitorios a pasos de la piscina en Río Hato
+
+70.267 € · Río Hato, Coclé · 118 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-14
+
+Una acogedora casa de 70 m² con 2 dormitorios y 2 baños en el complejo residencial Ibiza, en Río Hato, con una piscina a pocos pasos de distancia, ideal como casa de vacaciones o residencia permanente. Las fotos muestran una casa blanca moderna junto a la piscina e interior elegante. Se pide €66.767, aproximadamente €566/m².
+
+https://realhunt.co/es/deal/pa-rio-hato-house-67k-1p1h
 
 ### Casa de 3 dormitorios entre árboles en parcela de 563 m² en El Carate, Las Tablas
 

@@ -1,6 +1,6 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 18 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 18 homes is €130,000 (€1,040 per m², from the 18 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 27 December 2026, RealHunt lists 20 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 20 homes is €139,000 (€1,040 per m², from the 20 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
 Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 18 |
-| Median asking price | €130,000 |
-| Median price per m² | €1,040 (18 homes with a known size) |
+| Homes on RealHunt | 20 |
+| Median asking price | €139,000 |
+| Median price per m² | €1,040 (20 homes with a known size) |
 | Median size | 139 m² |
 | Cheapest and most expensive | €29,000 · €229,000 |
 | Median RealHunt score (70 to 98) | 85 |
@@ -32,7 +32,7 @@ Sources:
 - https://www.fu.gov.si/poslovni_dogodki_podjetja/nadomestilo_za_uporabo_stavbnega_zemljisca/
 - https://www.gov.si/assets/vladne-sluzbe/UKOM/gov-si/kos/Zlozenka-o-obdavcitvi-nepremicnin.pdf
 
-## The 18 homes, best score first
+## The 20 homes, best score first
 
 ### Hilltop house with vineyard views in Gorenjski Vrh, Zavrč
 
@@ -90,9 +90,17 @@ This detached house, built in 1980, had its façade, roof, PVC double-glazed win
 
 https://realhunt.co/deal/si-lenart-renovated-detached-house-garden-150k
 
+### 1600 Townhouse with Three Bedrooms and a 411 m² Plot in Col
+
+€139,000 · Col, Goriška, Slovenia · 291 m² · 3 bedrooms · RealHunt score 87 · added 2026-12-27
+
+This 291 m² townhouse was built in 1600 and renovated around 1970. It stands on a 411 m² plot in a quiet neighbourhood, with amenities 8 km away. Asking €139,000 (about €478/m²).
+
+https://realhunt.co/deal/si-col-townhouse-139k-6419
+
 ### Renovated two-flat house with a vineyard and vaulted wine cellar near Gornja Radgona
 
-€229,000 · Gornja Radgona, Pomurska · 204 m² · 6 bedrooms · RealHunt score 87 · added 2026-11-21
+€229,000 · Gornja Radgona, Pomurje · 204 m² · 6 bedrooms · RealHunt score 87 · added 2026-11-21
 
 A house of 204 m² on 6,117 m² of land, a five-minute drive from the centre of Gornja Radgona, split into two separate four-room flats with their own entrances, each with a kitchen, living room, three bedrooms and a bathroom. It has been renovated over the years with new wiring and plumbing, quality windows, a new tiled roof, an insulated facade, a heat pump, heat recovery ventilation, air conditioning and fibre internet; energy class B1. Below is a vaulted wine cellar with climate control, and outside a 73.5 m² outbuilding with a garage, an orchard, raised beds and about 200 white vines. Sold fully furnished, with building and use permits.
 
@@ -172,8 +180,16 @@ https://realhunt.co/deal/si-majsperk-house-189k-2583
 
 ### House with Fenced 1,900 m² Plot near Town Centre in Gornja Radgona
 
-€130,000 · Gornja Radgona, Pomurska, Slovenia · 79 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
+€130,000 · Gornja Radgona, Pomurje, Slovenia · 79 m² · 1 bedrooms · RealHunt score 76 · added 2026-12-27
 
 The 79 m² house has one bedroom and a conservatory, and sits on approximately 1,900 m² of fenced land. It is in a peaceful location about a five-minute walk from Gornja Radgona town centre, and the advert notes the option to build a new house while keeping the existing one. Asking €130,000 (about €1,646/m²).
 
 https://realhunt.co/deal/si-gornja-radgona-house-130k-2558
+
+### Forestside House with Balcony and Covered Terrace in Hoče
+
+€209,900 · Hoče, Styria, Slovenia · 127 m² · 3 bedrooms · RealHunt score 76 · added 2026-12-27
+
+This detached house is about a 10-minute drive from Maribor and sits on a fenced 748 m² plot beside a forest and stream. It has three bedrooms, a balcony and a covered terrace. Asking €209,900 (about €1,653/m²).
+
+https://realhunt.co/deal/si-hoce-house-210k-6427

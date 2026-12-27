@@ -1,6 +1,6 @@
 # Cheap homes in Bulgaria: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 25 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 25 homes is €52,000 (€479 per m², from the 25 homes with a known size); the cheapest costs €20,450 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
+On 27 December 2026, RealHunt lists 24 homes for sale in Bulgaria, each one checked by a person. In Bulgaria, the median asking price of those 24 homes is €55,000 (€484 per m², from the 24 homes with a known size); the cheapest costs €26,000 and the most expensive €160,000. Taxes and fees add about 3.2–8.5% to the price of a home in Bulgaria (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/bulgaria · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.pdf
@@ -9,11 +9,11 @@ Also as JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://r
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 25 |
-| Median asking price | €52,000 |
-| Median price per m² | €479 (25 homes with a known size) |
+| Homes on RealHunt | 24 |
+| Median asking price | €55,000 |
+| Median price per m² | €484 (24 homes with a known size) |
 | Median size | 110 m² |
-| Cheapest and most expensive | €20,450 · €160,000 |
+| Cheapest and most expensive | €26,000 · €160,000 |
 | Median RealHunt score (70 to 98) | 88 |
 | Taxes and fees to buy | 3.2–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes, buildings and apartments, with rights similar to locals; per GPG, foreigners can't own land directly, so a Bulgarian company is the usual route. |
@@ -44,7 +44,7 @@ Sources:
 
 Full guide: https://realhunt.co/guide/bulgaria
 
-## The 25 homes, best score first
+## The 24 homes, best score first
 
 ### Furnished two-bedroom flat with a sea view in a gated complex in Kavarna
 
@@ -53,14 +53,6 @@ Full guide: https://realhunt.co/guide/bulgaria
 A spacious 89.5 m² flat on the third floor of a five-storey building in the well-kept gated complex Kavarna Paradise, a 3-minute walk from the beach: an entrance hall, a living room with a kitchenette, two bedrooms, a bathroom and two terraces. South-west facing, bright, with a pleasant sea view. Fully furnished and ready to use with no renovation needed; cable TV and internet. The complex has a pool. Asking €66,000, about €733/m².
 
 https://realhunt.co/deal/bg-kavarna-66k-89698
-
-### Large three-level house with a second building on a 1,200 m² plot in Uglen
-
-€20,450 · Uglen, Lovech · 230 m² · RealHunt score 93 · added 2026-12-06
-
-A large house in the village of Uglen, Lovech, on a 1,200 m² plot with two buildings: the main house has two floors of 97 m² each, a third level of about 30 m² and a bright 90 m² semi-basement, with 3.04 m ceilings and a timber-beam structure. It needs renovation but is in good condition. Photos show a tall house with a bay tower and a big garden with trees. Asking €20,450, about €89/m².
-
-https://realhunt.co/deal/bg-uglen-house-20k-h3qe
 
 ### Two-bedroom flat with two sea-panorama terraces in Kavarna Hills
 

@@ -1,6 +1,6 @@
 # Cheap homes in Romania: key facts and every home on RealHunt
 
-On 27 December 2026, RealHunt lists 15 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 15 homes is €76,000 (€480 per m², from the 15 homes with a known size); the cheapest costs €32,000 and the most expensive €170,000. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
+On 27 December 2026, RealHunt lists 16 homes for sale in Romania, each one checked by a person. In Romania, the median asking price of those 16 homes is €79,900 (€512 per m², from the 16 homes with a known size); the cheapest costs €32,000 and the most expensive €170,000. Taxes and fees add about 1–3% to the price of a home in Romania (figures as of 2026).
 
 Source: RealHunt, https://realhunt.co/homes/romania · Updated 27 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://realhunt.co/data/countries/romania.pdf
@@ -9,9 +9,9 @@ Also as JSON: https://realhunt.co/data/countries/romania.json · PDF: https://re
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 15 |
-| Median asking price | €76,000 |
-| Median price per m² | €480 (15 homes with a known size) |
+| Homes on RealHunt | 16 |
+| Median asking price | €79,900 |
+| Median price per m² | €512 (16 homes with a known size) |
 | Median size | 165 m² |
 | Cheapest and most expensive | €32,000 · €170,000 |
 | Median RealHunt score (70 to 98) | 88 |
@@ -34,7 +34,7 @@ Sources:
 - https://www.fiscalitatea.ro/pachetul-2-de-masuri-noul-regim-al-impozitelor-locale-din-2026-24573/
 - https://www.jarniascyril.com/?p=22124
 
-## The 15 homes, best score first
+## The 16 homes, best score first
 
 ### House in good condition with a 2,000 m² plot in Terebești
 
@@ -147,6 +147,14 @@ https://realhunt.co/deal/ro-ardeoani-house-95k-nit6
 A house of about 150 m² usable on a 1,450 m² plot in Ghizdaru (Giurgiu county, Romania), sold furnished and equipped. Three bedrooms, a living room, a bathroom and a kitchen; a Lindab metal roof, external insulation and pellet heating. A garage, a storage shed, a gazebo, a cellar and a large yard. Asking €80,000, about €533/m².
 
 https://realhunt.co/deal/ro-ghizdaru-house-80k-ee17
+
+### Four-Bedroom House on a 1,000 m² Plot in Satu Nou
+
+€155,000 · Satu Nou, Constanța, Romania · 125 m² · 4 bedrooms · RealHunt score 77 · added 2026-12-27
+
+The detached house has four bedrooms and is set on a 1,000 m² plot with frontage on three streets. The listing describes the area as quiet, with quick access to Medgidia. Asking €155,000 (about €1,240/m²).
+
+https://realhunt.co/deal/ro-satu-nou-house-155k-6428
 
 ### Timber Frame Home with Two Bathrooms in Siminoc
 

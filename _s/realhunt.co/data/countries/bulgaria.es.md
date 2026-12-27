@@ -1,6 +1,6 @@
 # Casas baratas en Bulgaria: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 25 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 25 casas es de 52.000 € (479 € por m², calculado con las 25 casas de superficie conocida); la más barata cuesta 20.450 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
+A 27 de diciembre de 2026, RealHunt publica 24 casas en venta en Bulgaria, revisadas una a una por una persona. En Bulgaria, el precio de salida mediano de esas 24 casas es de 55.000 € (484 € por m², calculado con las 24 casas de superficie conocida); la más barata cuesta 26.000 € y la más cara, 160.000 €. Los impuestos y gastos de compra suman alrededor del 3,2–8,5% del precio de una casa en Bulgaria (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/bulgaria · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https://realhunt.co/data/countries/bulgaria.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/bulgaria.json · PDF: https
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 25 |
-| Precio de salida mediano | 52.000 € |
-| Precio mediano por m² | 479 € (25 casas de superficie conocida) |
+| Casas en RealHunt | 24 |
+| Precio de salida mediano | 55.000 € |
+| Precio mediano por m² | 484 € (24 casas de superficie conocida) |
 | Superficie mediana | 110 m² |
-| La más barata y la más cara | 20.450 € · 160.000 € |
+| La más barata y la más cara | 26.000 € · 160.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
 | Impuestos y gastos de compra | 3,2–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, edificios y apartamentos, con derechos similares a los locales; según GPG, los extranjeros no pueden ser propietarios de tierra directamente, por lo que una empresa búlgara es la ruta habitual. |
@@ -44,7 +44,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/bulgaria
 
-## Las 25 casas, de mejor a peor nota
+## Las 24 casas, de mejor a peor nota
 
 ### Piso amueblado de dos dormitorios con vistas al mar en un complejo cerrado en Kavarna
 
@@ -53,14 +53,6 @@ Guía completa: https://realhunt.co/es/guide/bulgaria
 Piso amplio de 89,5 m² en la tercera planta de un edificio de cinco alturas dentro del complejo cerrado y cuidado Kavarna Paradise, a 3 minutos andando de la playa: recibidor, salón con cocina americana, dos dormitorios, baño y dos terrazas. Orientación suroeste, luminoso y con vistas agradables al mar. Totalmente amueblado y listo para usar sin reformas; TV por cable e internet. El complejo tiene piscina. Precio 66.000 €, unos 733 €/m².
 
 https://realhunt.co/es/deal/bg-kavarna-66k-89698
-
-### Gran casa de tres niveles con un segundo edificio en una parcela de 1.200 m² en Uglen
-
-20.450 € · Uglen, Lovech · 230 m² · nota RealHunt 93 · añadida el 2026-12-06
-
-Una gran casa en el pueblo de Uglen, Lovech, en una parcela de 1.200 m² con dos edificios: la casa principal tiene dos plantas de 97 m² cada una, un tercer nivel de aproximadamente 30 m² y un semisótano luminoso de 90 m², con techos de 3,04 m y estructura de vigas de madera. Necesita renovación pero está en buen estado. Las fotos muestran una casa alta con una torre con ventanales y un gran jardín con árboles. Se piden €20.450, aproximadamente €89/m².
-
-https://realhunt.co/es/deal/bg-uglen-house-20k-h3qe
 
 ### Piso de dos dormitorios con dos terrazas con panorámica al mar en Kavarna Hills
 
