@@ -4,18 +4,18 @@ Prensa
 
 RealHunt (realhunt.co) es una web donde los extranjeros encuentran, comprueban y compran vivienda: reúne casas baratas en venta en todo el mundo, cada una revisada por una persona y puntuada de 70 a 98 frente a todas las demás de la web. No es una inmobiliaria: cada casa enlaza con su anuncio original y los compradores no pagan nada. También publica, con permiso para citarlos, las normas de compra, los impuestos y los gastos de 22 países y datos sobre lo que cuestan las casas baratas.
 
-Cifras actualizadas el 27 de diciembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
+Cifras actualizadas el 28 de diciembre de 2026 · Contacto de prensa: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt en cifras
 
-- 4.451casas en venta en la web
-- 48países con al menos 3 casas
-- 140.480 €precio de salida mediano
+- 4.443casas en venta en la web
+- 47países con al menos 3 casas
+- 140.775 €precio de salida mediano
 - 11.380 €la casa más barata hoy
 - 33%de las casas cuesta 100.000 € o menos
 - 70–98rango de notas hoy (escala de 70 a 98)
-- 3.975casas añadidas en los últimos 30 días
-- 91portales y agencias de los que salen las casas
+- 3.901casas añadidas en los últimos 30 días
+- 90portales y agencias de los que salen las casas
 - 308respuestas a «¿puedo comprar allí?» (14 nacionalidades, 22 países)
 
 Calculadas con las casas de la web cada vez que se actualiza. Precios de salida en euros.
@@ -23,13 +23,13 @@ Calculadas con las casas de la web cada vez que se actualiza. Precios de salida 
 ### Datos que puedes citar
 
 - [Precio de salida mediano de una casa barata, por país (2026)](https://realhunt.co/es/research/prices). Precio mediano por m² más bajo: Bolivia, 314 €.
-- [Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)](https://realhunt.co/es/research/what-your-budget-buys). Con 50.001 a 100.000 € se compra una mediana de 269 m² en Sudáfrica y de 34 m² en Suiza.
+- [Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)](https://realhunt.co/es/research/what-your-budget-buys). Con 50.001 a 100.000 € se compra una mediana de 269 m² en Sudáfrica y de 57 m² en Alemania.
 - [Gastos de compra de una vivienda por país: impuestos y gastos además del precio (2026)](https://realhunt.co/es/research/buying-costs-by-country). Del 0,6–1,1% en Georgia al 12–22% en el norte de Chipre.
 - [Dónde puede y dónde no puede comprar casa un extranjero: las normas de 22 países (2026)](https://realhunt.co/es/research/where-foreigners-can-buy). Libre para cualquier nacionalidad en 14 de 22 países; restringido en Canadá, Dinamarca y Suiza.
 - [Las regiones con mejor nota para comprar una casa barata (2026)](https://realhunt.co/es/research/best-scored-regions). Nota mediana más alta: Hjørring, Dinamarca (94).
-- [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 312 casas de 50.000 € o menos; la mayoría en Dinamarca (61).
+- [Dónde están las casas de menos de 50.000 €: países y regiones (2026)](https://realhunt.co/es/research/homes-under-50000). 310 casas de 50.000 € o menos; la mayoría en Dinamarca (61).
 - [Cuántos años de sueldo neto medio cuesta una casa barata, país por país (2026)](https://realhunt.co/es/research/years-of-salary). 1,6 años de sueldo neto en Alemania, 9,3 en Portugal.
-- [Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)](https://realhunt.co/es/research/flood-indicator). El 8 % de 460 casas está marcado como medio o alto; 8, como alto.
+- [Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026)](https://realhunt.co/es/research/flood-indicator). El 8 % de 452 casas está marcado como medio o alto; 8, como alto.
 - [Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)](https://realhunt.co/es/research/price-by-airport-distance). 952 €/m² a menos de 30 km de un aeropuerto, 940 €/m² entre 30 y 60 km.
 - [Precio por m² de la obra nueva en Bali, Phuket, Koh Samui, Tulum y Batumi (2026)](https://realhunt.co/es/research/new-build-prices). De 1.366 €/m² en Batumi a 3.661 €/m² en Phuket.
 - [Las casas más baratas por metro cuadrado de Europa (2026)](https://realhunt.co/es/research/cheapest-per-sqm-europe). La más baja de Europa: 115 €/m² en Naudiši, Krāslava; mediana más baja: Letonia, 301 €/m².
@@ -69,4 +69,4 @@ Prensa, peticiones de datos y entrevistas: carlos@equinoxinvestmentgroup.com. Re
 Escribir al contacto de prensa[Todos los datos](https://realhunt.co/es/research)[Insignias y widgets](https://realhunt.co/es/embed)
 
 ---
-Fuente: https://realhunt.co/es/press (RealHunt, 2026-12-27)
+Fuente: https://realhunt.co/es/press (RealHunt, 2026-12-28)

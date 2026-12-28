@@ -26,29 +26,7 @@ Impuesto anual sobre la propiedad: Más de la mitad de los cantones cobran un im
 
 Impuesto sobre los ingresos por alquiler: Los no residentes tributan por el rendimiento neto del alquiler en Suiza a los tipos cantonales y municipales ordinarios más el impuesto federal directo, y algunos cantones fijan el tipo teniendo en cuenta la renta mundial.
 
-### Mejores casas en Suiza
-
-- [32.300 € · Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno](https://realhunt.co/es/deal/ch-lengnau-30k-26130) · Lengnau, Berna · nota 92 · 70 m² · 1 dorm.
-- [52.800 € · Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547) · Salgesch, Valais · nota 85 · 40 m² · 1 dorm.
-- [42.600 € · Casa de camping vallada de 2,5 habitaciones con terraza soleada en Raron](https://realhunt.co/es/deal/ch-raron-40k-76568) · Raron, Valais · nota 84 · 45 m² · 2 dorm.
-- [70.100 € · Chalet reformado con jardín en un camping verde de las colinas de Neuchâtel](https://realhunt.co/es/deal/ch-lignieres-65k-24005) · Lignières, Neuchâtel · nota 82 · 30 m² · 1 dorm.
-- [74.900 € · Chalet de madera preparado para el invierno junto a un arroyo en los Alpes del Valais](https://realhunt.co/es/deal/ch-raron-70k-61979) · Raron, Valais · nota 81 · 48 m² · 1 dorm.
-- [59.300 € · Tiny house de madera con dos altillos y estufa de leña, lista para trasladar](https://realhunt.co/es/deal/ch-brig-55k-63831) · Brig, Valais · nota 78 · 25 m² · 1 dorm.
-
-[Las 8 casas en Suiza](https://realhunt.co/es/homes/switzerland)
-
 [Gastos, impuestos y fuentes de Suiza](https://realhunt.co/es/costs/switzerland) · [Calculadora de gastos de compra para Suiza](https://realhunt.co/es/buying-costs/switzerland) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
-
-### Compara Suiza
-
-- [Suiza vs Estados Unidos](https://realhunt.co/es/countries/switzerland-vs-united-states)
-- [Suiza vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-switzerland)
-- [Suiza vs Francia](https://realhunt.co/es/countries/france-vs-switzerland)
-- [Suiza vs España](https://realhunt.co/es/countries/spain-vs-switzerland)
-- [Suiza vs Suecia](https://realhunt.co/es/countries/sweden-vs-switzerland)
-- [Suiza vs Grecia](https://realhunt.co/es/countries/greece-vs-switzerland)
-- [Suiza vs Italia](https://realhunt.co/es/countries/italy-vs-switzerland)
-- [Suiza vs Sudáfrica](https://realhunt.co/es/countries/south-africa-vs-switzerland)
 
 ### Fuentes
 
@@ -65,4 +43,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes tributan por el rend
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/switzerland (RealHunt, 2026-12-27)
+Fuente: https://realhunt.co/es/guide/switzerland (RealHunt, 2026-12-28)

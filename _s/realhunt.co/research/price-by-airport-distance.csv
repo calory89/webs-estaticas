@@ -1,7 +1,7 @@
 ﻿level,name,from_km,to_km,homes,median_price_eur,median_eur_per_sqm,homes_with_size,median_score,median_distance_km,under_60_km_pct
 band,under 30 km,0,30,1518,161655,952,1480,84,,
-band,30 to 60 km,30,60,1694,133121,940,1649,83,,
-band,60 to 100 km,60,100,987,130512,914,966,82,,
+band,30 to 60 km,30,60,1692,133121,940,1647,83,,
+band,60 to 100 km,60,100,981,130699,911,960,82,,
 band,100 km or more,100,,238,150000,1067,219,81,,
 country,Bolivia,,,18,,,,,7,94
 country,Ecuador,,,18,,,,,8,94
@@ -42,5 +42,4 @@ country,Latvia,,,9,,,,,67,33
 country,Norway,,,126,,,,,67,46
 country,Serbia,,,8,,,,,68,50
 country,Chile,,,7,,,,,69,29
-country,Switzerland,,,8,,,,,71,25
 country,Bulgaria,,,32,,,,,76,44

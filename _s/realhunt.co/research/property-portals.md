@@ -2,7 +2,7 @@
 
 This is a directory of 179 property portals in 54 countries: the national portals, the large classified sites and the portals made for foreign buyers, each with its web address. They are in the order RealHunt checks them when it looks for homes in that country. Being listed here is not a recommendation or a rating.
 
-Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
+Updated 28 December 2026. Source: RealHunt, https://realhunt.co/research/property-portals (CC BY 4.0).
 
 ## Spain
 
@@ -100,8 +100,6 @@ RealHunt: 4 checked homes, https://realhunt.co/homes/belgium
 1. [Homegate](https://www.homegate.ch/)
 2. [ImmoScout24 CH](https://www.immoscout24.ch/)
 3. [Comparis](https://en.comparis.ch/)
-
-RealHunt: 8 checked homes, https://realhunt.co/homes/switzerland
 
 ## Austria
 

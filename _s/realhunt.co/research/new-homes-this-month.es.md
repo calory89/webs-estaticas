@@ -1,10 +1,10 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 27 de diciembre de 2026, se añadieron 3.427 casas a RealHunt, en 48 países. La mayoría están en Estados Unidos (952), Dinamarca (493) y Suecia (286). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 28 de diciembre de 2026, se añadieron 3.427 casas a RealHunt, en 48 países. La mayoría están en Estados Unidos (952), Dinamarca (493) y Suecia (286). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
-Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
+Actualizado el 28 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
 
 ## La tabla
 
@@ -63,12 +63,12 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | --- | --- | --- | --- |
 | diciembre de 2026 | 3427 | 48 | 160.016 € |
 | noviembre de 2026 | 691 | 42 | 125.000 € |
-| octubre de 2026 | 248 | 17 | 88.600 € |
+| octubre de 2026 | 240 | 16 | 90.000 € |
 | septiembre de 2026 | 85 | 9 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.451 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.443 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

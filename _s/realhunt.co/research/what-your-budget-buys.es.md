@@ -1,10 +1,10 @@
 # Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)
 
-Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Suiza (34 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
+Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Alemania (57 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
 
-A partir de 4.451 anuncios revisados por una persona, a 27 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 4.443 anuncios revisados por una persona, a 28 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 28 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -34,7 +34,6 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | España | 2 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), 39.000 €, nota 92 |
 | Eslovenia | 2 | s. d. | s. d. | 2 | [Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y), 29.000 €, nota 95 |
 | Letonia | 2 | s. d. | s. d. | s. d. | [Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosque en Staicele](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj), 49.000 €, nota 94 |
-| Suiza | 2 | s. d. | s. d. | 2 | [Casa modular de 70 m² con bomba de calor, para llevar a tu propio terreno](https://realhunt.co/es/deal/ch-lengnau-30k-26130), 32.300 €, nota 92 |
 | Colombia | 1 | s. d. | s. d. | 6 | [Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, Cúcuta](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625), 37.421 €, nota 93 |
 | Uruguay | 1 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l), 40.039 €, nota 91 |
 | Serbia | 1 | s. d. | s. d. | 2 | [Casa de 2 dormitorios lista para entrar a vivir con jardín y terreno en Debeljaca, Banato Sur](https://realhunt.co/es/deal/rs-debeljaca-ready-single-storey-house-garden-50k), 50.000 €, nota 89 |
@@ -71,7 +70,6 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Rumanía | 7 | 165 m² | 512 € | 3 | [Casa totalmente reformada de 5 dormitorios con jardín y acceso al río en Vașcău, condado de Bihor](https://realhunt.co/es/deal/ro-vascau-renovated-house-forest-views-river-72k), 72.000 €, nota 94 |
 | Brasil | 6 | 170 m² | 353 € | 4 | [Casa de 4 dormitorios con garaje y balcón delantero en Cabo Frio, Río de Janeiro](https://realhunt.co/es/deal/br-cabo-frio-spacious-house-garage-balcony-63k), 62.683 €, nota 88 |
 | Túnez | 6 | 200 m² | 429 € | 3 | [Villa de estilo árabe con patio de arcos, azotea y vistas al mar en El Haouaria](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3), 59.580 €, nota 93 |
-| Suiza | 6 | 34 m² | 2.372 € | 1 | [Casita de vacaciones con jardín de invierno junto a un lago de baño en Salgesch](https://realhunt.co/es/deal/ch-salgesch-49k-76547), 52.800 €, nota 85 |
 | Uruguay | 5 | 213 m² | 325 € | 2 | [Cabaña de 2 dormitorios con estudio y jardín cerca de la playa en Piedras de Afilar, Canelones](https://realhunt.co/es/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), 93.425 €, nota 92 |
 | Serbia | 5 | 186 m² | 446 € | 3 | [Casa de fin de semana lista para ocupar con 6 dormitorios cerca del lago y del bosque en Vlasina](https://realhunt.co/es/deal/rs-vlasina-rid-house-80k-de51), 80.000 €, nota 92 |
 | México | 4 | 60 m² | 1.391 € | 2 | [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), 50.575 €, nota 93 |
@@ -135,7 +133,7 @@ Actualizado el 27 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.451 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.443 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

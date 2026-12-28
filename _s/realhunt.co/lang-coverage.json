@@ -5,12 +5,12 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 33,
+    "country": 32,
     "gfeature": 37,
     "ccyBand": 19,
     "gband": 4,
     "band": 79,
-    "feature": 229,
+    "feature": 230,
     "setting": 28,
     "beds": 39,
     "area": 10,
@@ -26,7 +26,7 @@
     "denmark": 59,
     "france": 42,
     "spain": 61,
-    "sweden": 44,
+    "sweden": 45,
     "greece": 41,
     "italy": 44,
     "south-africa": 27,
@@ -48,7 +48,6 @@
     "romania": 1,
     "uruguay": 1,
     "mexico": 1,
-    "switzerland": 1,
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
@@ -57,9 +56,9 @@
     "czech-republic": 1,
     "all countries": 54
    },
-   "homes": 4450,
-   "homes_with_title": 4450,
-   "not_published": 1427,
+   "homes": 4442,
+   "homes_with_title": 4442,
+   "not_published": 1417,
    "not_published_sample": [
     {
      "path": "/homes/bolivia",
@@ -307,7 +306,7 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 33,
+    "country": 32,
     "ccyBand": 19,
     "gband": 4,
     "band": 79,
@@ -316,11 +315,11 @@
     "area": 10,
     "regionBand": 72,
     "ptype": 8,
-    "region": 45,
+    "region": 46,
     "town": 3
    },
    "by_country": {
-    "united-states": 52,
+    "united-states": 53,
     "denmark": 38,
     "france": 19,
     "spain": 37,
@@ -346,7 +345,6 @@
     "romania": 1,
     "uruguay": 1,
     "mexico": 1,
-    "switzerland": 1,
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
@@ -355,9 +353,9 @@
     "czech-republic": 1,
     "all countries": 7
    },
-   "homes": 4450,
-   "homes_with_title": 4450,
-   "not_published": 1056,
+   "homes": 4442,
+   "homes_with_title": 4442,
+   "not_published": 1049,
    "not_published_sample": [
     {
      "path": "/homes/bolivia",
@@ -605,12 +603,12 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 33,
+    "country": 32,
     "gfeature": 37,
     "ccyBand": 19,
     "gband": 4,
     "band": 79,
-    "feature": 229,
+    "feature": 230,
     "setting": 28,
     "beds": 39,
     "area": 10,
@@ -626,7 +624,7 @@
     "denmark": 59,
     "france": 42,
     "spain": 61,
-    "sweden": 44,
+    "sweden": 45,
     "greece": 41,
     "italy": 44,
     "south-africa": 27,
@@ -648,7 +646,6 @@
     "romania": 1,
     "uruguay": 1,
     "mexico": 1,
-    "switzerland": 1,
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
@@ -657,9 +654,9 @@
     "czech-republic": 1,
     "all countries": 54
    },
-   "homes": 4450,
-   "homes_with_title": 4450,
-   "not_published": 1427,
+   "homes": 4442,
+   "homes_with_title": 4442,
+   "not_published": 1417,
    "not_published_sample": [
     {
      "path": "/homes/bolivia",
@@ -907,12 +904,12 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 33,
+    "country": 32,
     "gfeature": 37,
     "ccyBand": 19,
     "gband": 4,
     "band": 79,
-    "feature": 218,
+    "feature": 219,
     "setting": 27,
     "beds": 39,
     "area": 10,
@@ -924,7 +921,7 @@
     "town": 3
    },
    "by_country": {
-    "united-states": 70,
+    "united-states": 71,
     "denmark": 58,
     "france": 41,
     "spain": 59,
@@ -950,7 +947,6 @@
     "romania": 1,
     "uruguay": 1,
     "mexico": 1,
-    "switzerland": 1,
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
@@ -959,9 +955,9 @@
     "czech-republic": 1,
     "all countries": 54
    },
-   "homes": 4450,
-   "homes_with_title": 4450,
-   "not_published": 1447,
+   "homes": 4442,
+   "homes_with_title": 4442,
+   "not_published": 1437,
    "not_published_sample": [
     {
      "path": "/homes/bolivia",
@@ -1209,12 +1205,12 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 33,
+    "country": 32,
     "gfeature": 37,
     "ccyBand": 19,
     "gband": 4,
     "band": 79,
-    "feature": 218,
+    "feature": 219,
     "setting": 27,
     "beds": 39,
     "area": 10,
@@ -1226,7 +1222,7 @@
     "town": 3
    },
    "by_country": {
-    "united-states": 70,
+    "united-states": 71,
     "denmark": 58,
     "france": 41,
     "spain": 59,
@@ -1252,7 +1248,6 @@
     "romania": 1,
     "uruguay": 1,
     "mexico": 1,
-    "switzerland": 1,
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
@@ -1261,9 +1256,9 @@
     "czech-republic": 1,
     "all countries": 54
    },
-   "homes": 4450,
-   "homes_with_title": 4450,
-   "not_published": 1447,
+   "homes": 4442,
+   "homes_with_title": 4442,
+   "not_published": 1437,
    "not_published_sample": [
     {
      "path": "/homes/bolivia",
@@ -1513,6 +1508,6 @@
   "english_pages_linked": 641,
   "spanish_pages_linked": 641
  },
- "home_pages_linked": 8630,
+ "home_pages_linked": 8614,
  "failures": []
 }

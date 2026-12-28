@@ -1,10 +1,10 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 269 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Switzerland (34 m²). Up to €50,000 there are homes in 18 countries, most of them in Denmark (61), Sweden (38), Thailand (27).
+Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 269 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Germany (57 m²). Up to €50,000 there are homes in 18 countries, most of them in Denmark (61), Sweden (38), Thailand (27).
 
-From 4,451 listings checked by a person, 27 December 2026. A home counts in one price band only.
+From 4,443 listings checked by a person, 28 December 2026. A home counts in one price band only.
 
-Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
+Updated 28 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
 ## The table
 
@@ -34,7 +34,6 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Spain | 2 | n/a | n/a | 3 | [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), €39,000, score 92 |
 | Slovenia | 2 | n/a | n/a | 2 | [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y), €29,000, score 95 |
 | Latvia | 2 | n/a | n/a | n/a | [10-room brick house with 6,400 m² of land by the forest in Staicele](https://realhunt.co/deal/lv-staicele-house-49k-idhj), €49,000, score 94 |
-| Switzerland | 2 | n/a | n/a | 2 | [70 m² modular house with heat pump, to move to your own plot](https://realhunt.co/deal/ch-lengnau-30k-26130), €32,300, score 92 |
 | Colombia | 1 | n/a | n/a | 6 | [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), €37,421, score 93 |
 | Uruguay | 1 | n/a | n/a | 3 | [3-bedroom house with a wood stove on a 302 m² plot in Rivera](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l), €40,039, score 91 |
 | Serbia | 1 | n/a | n/a | 2 | [Move-in ready 2-bedroom house with garden and land in Debeljaca, South Banat](https://realhunt.co/deal/rs-debeljaca-ready-single-storey-house-garden-50k), €50,000, score 89 |
@@ -71,7 +70,6 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Romania | 7 | 165 m² | €512 | 3 | [Fully renovated 5-bedroom house with garden and river access in Vașcău, Bihor County](https://realhunt.co/deal/ro-vascau-renovated-house-forest-views-river-72k), €72,000, score 94 |
 | Brazil | 6 | 170 m² | €353 | 4 | [4-bedroom house with garage and front balcony in Cabo Frio, Rio de Janeiro](https://realhunt.co/deal/br-cabo-frio-spacious-house-garage-balcony-63k), €62,683, score 88 |
 | Tunisia | 6 | 200 m² | €429 | 3 | [Arab-style villa with arched courtyard, roof terrace and sea views in El Haouaria](https://realhunt.co/deal/tn-el-haouaria-villa-60k-kos3), €59,580, score 93 |
-| Switzerland | 6 | 34 m² | €2,372 | 1 | [Holiday cottage with winter garden by a bathing lake in Salgesch](https://realhunt.co/deal/ch-salgesch-49k-76547), €52,800, score 85 |
 | Uruguay | 5 | 213 m² | €325 | 2 | [2-bedroom cabin and studio with garden near the beach in Piedras de Afilar, Canelones](https://realhunt.co/deal/uy-piedras-de-afilar-cabin-studio-beach-garden-93k), €93,425, score 92 |
 | Serbia | 5 | 186 m² | €446 | 3 | [Move-in ready 6-bedroom weekend house near the lake and forest in Vlasina](https://realhunt.co/deal/rs-vlasina-rid-house-80k-de51), €80,000, score 92 |
 | Mexico | 4 | 60 m² | €1,391 | 2 | [2-bed apartment in San Pedro Tlaquepaque, Jalisco](https://realhunt.co/deal/san-pedro-tlaquepaque-50575), €50,575, score 93 |
@@ -135,7 +133,7 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,451 chosen listings (33% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,443 chosen listings (33% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price bands do not overlap: up to €50,000; €50,001 to €100,000; €100,001 to €200,000.
 - Size and price per m² are shown when at least 3 homes in the band give their size. An empty band means RealHunt lists no home there today, not that none exists in the country.

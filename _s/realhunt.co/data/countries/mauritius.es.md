@@ -1,8 +1,8 @@
 # Casas baratas en Mauricio: datos clave y todas las casas de RealHunt
 
-A 27 de diciembre de 2026, RealHunt publica 5 casas en venta en Mauricio, revisadas una a una por una persona. En Mauricio, el precio de salida mediano de esas 5 casas es de 265.263 € (1.114 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 99.090 € y la más cara, 315.400 €. Con 5 casas la muestra es pequeña, así que la mediana de Mauricio es solo orientativa.
+A 28 de diciembre de 2026, RealHunt publica 5 casas en venta en Mauricio, revisadas una a una por una persona. En Mauricio, el precio de salida mediano de esas 5 casas es de 265.263 € (1.114 € por m², calculado con las 5 casas de superficie conocida); la más barata cuesta 99.090 € y la más cara, 315.400 €. Con 5 casas la muestra es pequeña, así que la mediana de Mauricio es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/mauritius · Actualizado el 27 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/mauritius · Actualizado el 28 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/mauritius.json · PDF: https://realhunt.co/data/countries/mauritius.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/mauritius.json · PDF: http
 | Superficie mediana | 172 m² |
 | La más barata y la más cara | 99.090 € · 315.400 € |
 | Nota RealHunt mediana (de 70 a 98) | 84 |
-| Fecha de estas cifras | 27 de diciembre de 2026 |
+| Fecha de estas cifras | 28 de diciembre de 2026 |
 
 ## Las 5 casas, de mejor a peor nota
 

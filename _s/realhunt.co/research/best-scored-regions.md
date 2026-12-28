@@ -1,10 +1,10 @@
 # Best-scored regions for a cheap home, ranked (2026)
 
-Among the 196 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Santa Cruz de la Sierra, Bolivia (93, median price €69,086); Løkken, Denmark (93, median price €46,917).
+Among the 195 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Santa Cruz de la Sierra, Bolivia (93, median price €69,086); Løkken, Denmark (93, median price €46,917).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 27 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 28 December 2026.
 
-Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 28 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -154,7 +154,6 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Marche | Italy | 6 | 81 | 84 | €210,000 | €1,114 |
 | Saône-et-Loire | France | 6 | 81 | 84 | €160,000 | €1,667 |
 | Tarn-et-Garonne | France | 6 | 81 | 84 | €139,000 | €1,698 |
-| Valais | Switzerland | 6 | 81 | 85 | €59,300 | €2,372 |
 | Tuscany | Italy | 38 | 80 | 87 | €210,000 | €1,400 |
 | Innlandet | Norway | 31 | 80 | 88 | €178,315 | €2,681 |
 | Dordogne | France | 30 | 80 | 87 | €159,000 | €1,500 |
@@ -212,7 +211,7 @@ Updated 27 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,451 chosen listings (33% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,443 chosen listings (33% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite
