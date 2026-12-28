@@ -137,12 +137,12 @@ Updated 28 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Burgundy | France | 17 | 81 | 84 | €123,000 | €914 |
 | Brittany | France | 13 | 81 | 88 | €129,000 | €1,200 |
 | Chemnitz | Germany | 11 | 81 | 84 | €55,000 | €976 |
+| Södermanland | Sweden | 11 | 81 | 87 | €159,845 | €979 |
 | South Carolina | United States | 11 | 81 | 85 | €233,558 | €1,156 |
 | West Zealand | Denmark | 11 | 81 | 83 | €173,258 | €1,308 |
 | Chon Buri | Thailand | 10 | 81 | 86 | €245,284 | €906 |
 | Gers | France | 10 | 81 | 86 | €144,000 | €993 |
 | Indre | France | 10 | 81 | 88 | €116,600 | €954 |
-| Södermanland | Sweden | 10 | 81 | 84 | €177,655 | €1,397 |
 | Lucca | Italy | 9 | 81 | 86 | €190,000 | €1,711 |
 | Piedmont | Italy | 9 | 81 | 88 | €145,000 | €1,167 |
 | Tenerife | Spain | 9 | 81 | 84 | €196,000 | €2,873 |
@@ -211,7 +211,7 @@ Updated 28 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,443 chosen listings (33% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,458 chosen listings (33% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

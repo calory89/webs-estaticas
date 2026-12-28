@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 16007,
-  "indexable": 15138,
+  "pages": 16045,
+  "indexable": 15176,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 15114,
+  "pages_with_hreflang": 15152,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 14468,
-  "redirects": 3762,
-  "moved_stubs": 709
+  "with_lastmod": 14506,
+  "redirects": 3756,
+  "moved_stubs": 705
  },
  "failures": [],
  "groups": {
@@ -130,16 +130,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4937,
+   "median_words": 4948,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 733,
-   "indexable": 733,
+   "pages": 736,
+   "indexable": 736,
    "noindex": 0,
-   "median_words": 2266,
+   "median_words": 2270,
    "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -199,8 +199,8 @@
    "inlinks_under_3": 0
   },
   "/deal/*": {
-   "pages": 4443,
-   "indexable": 4443,
+   "pages": 4458,
+   "indexable": 4458,
    "noindex": 0,
    "median_words": 1615,
    "title_over_60": 0,
@@ -355,16 +355,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 6032,
+   "median_words": 6045,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 733,
-   "indexable": 733,
+   "pages": 736,
+   "indexable": 736,
    "noindex": 0,
-   "median_words": 2586,
+   "median_words": 2593,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -424,10 +424,10 @@
    "inlinks_under_3": 0
   },
   "/es/deal/*": {
-   "pages": 4443,
-   "indexable": 4443,
+   "pages": 4458,
+   "indexable": 4458,
    "noindex": 0,
-   "median_words": 1590,
+   "median_words": 1588,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -514,10 +514,10 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 1504,
-   "indexable": 1504,
+   "pages": 1505,
+   "indexable": 1505,
    "noindex": 0,
-   "median_words": 1899,
+   "median_words": 1898,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -562,7 +562,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1371,
+   "median_words": 1351,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -589,7 +589,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 2992,
+   "median_words": 2999,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 1504,
-   "indexable": 1504,
+   "pages": 1505,
+   "indexable": 1505,
    "noindex": 0,
    "median_words": 1673,
    "title_over_60": 0,
@@ -913,7 +913,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1225,
+   "median_words": 1205,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -958,7 +958,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 2431,
+   "median_words": 2436,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1198,7 +1198,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 15136,
+   "pages with JSON-LD changed": 15174,
    "RealEstateListing: availability left out (advert not confirmed)": 784,
    "Article: image added from the share card": 52
   },
@@ -1245,35 +1245,35 @@
   ]
  },
  "spanish": {
-  "twins": 2944,
+  "twins": 2948,
   "groups": {
    "homes": {
-    "pages": 4443,
-    "twins": 4443,
+    "pages": 4458,
+    "twins": 4458,
     "words": 0,
     "english": 0,
-    "by_hand": 4443,
+    "by_hand": 4458,
     "spanish_pct": 0
    },
    "places": {
-    "pages": 2287,
-    "twins": 2287,
-    "words": 2389801,
+    "pages": 2291,
+    "twins": 2291,
+    "words": 2392946,
     "english": 0,
     "spanish_pct": 100
    },
    "pages": {
     "pages": 41,
     "twins": 8,
-    "words": 3753,
+    "words": 3728,
     "english": 534,
     "by_hand": 2,
-    "spanish_pct": 85.77
+    "spanish_pct": 85.68
    },
    "content": {
     "pages": 704,
     "twins": 697,
-    "words": 593018,
+    "words": 593451,
     "english": 256,
     "by_hand": 46,
     "spanish_pct": 99.96
@@ -1289,12 +1289,12 @@
  },
  "tech": {
   "summary": {
-   "checked": 16007,
-   "indexable": 15138,
+   "checked": 16045,
+   "indexable": 15176,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 339,
-   "click_handler_instead_of_link": 4334,
+   "click_handler_instead_of_link": 4342,
    "year_in_title": 4,
    "keyword_stuffing": 17,
    "no_text_without_javascript": 1,
@@ -1346,11 +1346,11 @@
     "/cheap-houses/cabins-and-cottages-in-japan: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-japan.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
     "/cheap-houses/cabins-and-cottages-in-latvia: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-latvia.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector(",
     "/cheap-houses/cabins-and-cottages-in-norway: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 9 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "... 4294 more"
+    "... 4302 more"
    ],
    "year_in_title": [
-    "/cheap-houses/with-garage: Houses with a garage (1991, from €15,065) · RealHunt",
-    "/es/cheap-houses/with-garage: Casas con garaje en venta (1991, desde 15.065 €) · RealHunt",
+    "/cheap-houses/with-garage: Houses with a garage (2001, from €15,065) · RealHunt",
+    "/es/cheap-houses/with-garage: Casas con garaje en venta (2001, desde 15.065 €) · RealHunt",
     "/es/tools/portugal-imt: Calculadora del IMT de Portugal 2026 · RealHunt",
     "/tools/portugal-imt: Portugal IMT calculator 2026: property transfer tax"
    ],
@@ -1377,8 +1377,8 @@
     "/ecobeachcity (39 words)"
    ],
    "html_over_300kb": [
-    "/sitemap/homes (642 KB)",
-    "/es/sitemap/homes (691 KB)"
+    "/sitemap/homes (644 KB)",
+    "/es/sitemap/homes (693 KB)"
    ],
    "near_identical_pages": [
     "/can-i-buy/british-in-canada ~ /can-i-buy/dutch-in-canada (94%)",
@@ -1427,8 +1427,8 @@
   "depth": {
    "0": 2,
    "1": 206,
-   "2": 8393,
-   "3": 6537
+   "2": 8409,
+   "3": 6559
   },
   "noindex": {
    "set by its template": 419,
@@ -1465,8 +1465,8 @@
     },
     "deal": {
      "path": "/deal/DZ-9LczExWp",
-     "html_kb": 14.3,
-     "html_raw_kb": 46.3,
+     "html_kb": 14.1,
+     "html_raw_kb": 45.9,
      "jsonld_kb": 4.5,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1528,11 +1528,11 @@
      "biggest": [
       {
        "path": "/es/sitemap/homes",
-       "kb": 709
+       "kb": 711
       },
       {
        "path": "/sitemap/homes",
-       "kb": 657
+       "kb": 659
       },
       {
        "path": "/es/sitemap/united-states",
@@ -1544,22 +1544,22 @@
       },
       {
        "path": "/es/sitemap/countries",
-       "kb": 160.8
+       "kb": 160.9
       }
      ]
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 5295,
-     "over": 1464,
+     "pages": 5299,
+     "over": 1469,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 199.2
+       "kb": 199.6
       },
       {
        "path": "/cheap-houses",
-       "kb": 191.3
+       "kb": 191.6
       },
       {
        "path": "/es/homes/denmark",
@@ -1578,11 +1578,11 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 1365,
+     "over": 1183,
      "biggest": [
       {
        "path": "/ru/homes/france",
-       "kb": 132.6
+       "kb": 132.7
       },
       {
        "path": "/ru/homes/denmark",
@@ -1590,21 +1590,21 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 130.3
+       "kb": 130.4
       },
       {
        "path": "/ru/homes/greece",
-       "kb": 127.8
+       "kb": 127.7
       },
       {
        "path": "/ru/homes/united-states/illinois/under-300000",
-       "kb": 127.3
+       "kb": 127.5
       }
      ]
     },
     "deal": {
      "limit_kb": 120,
-     "pages": 8886,
+     "pages": 8916,
      "over": 0,
      "biggest": [
       {
@@ -1644,9 +1644,9 @@
  },
  "sitemaps": {
   "sitemap-main.xml": 24,
-  "sitemap-countries.xml": 1366,
+  "sitemap-countries.xml": 1367,
   "sitemap-prices.xml": 186,
-  "sitemap-cheap-houses.xml": 734,
+  "sitemap-cheap-houses.xml": 737,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 54,
@@ -1699,7 +1699,7 @@
   "sitemap-homes-slovenia.xml": 22,
   "sitemap-homes-south-africa.xml": 138,
   "sitemap-homes-spain.xml": 343,
-  "sitemap-homes-sweden.xml": 313,
+  "sitemap-homes-sweden.xml": 328,
   "sitemap-homes-thailand.xml": 93,
   "sitemap-homes-tunisia.xml": 14,
   "sitemap-homes-turkey.xml": 4,
@@ -1709,9 +1709,9 @@
   "sitemap-new-builds.xml": 8,
   "sitemap-more.xml": 135,
   "sitemap-es-main.xml": 21,
-  "sitemap-es-countries.xml": 1366,
+  "sitemap-es-countries.xml": 1367,
   "sitemap-es-prices.xml": 186,
-  "sitemap-es-cheap-houses.xml": 734,
+  "sitemap-es-cheap-houses.xml": 737,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 47,
@@ -1764,7 +1764,7 @@
   "sitemap-es-homes-slovenia.xml": 22,
   "sitemap-es-homes-south-africa.xml": 138,
   "sitemap-es-homes-spain.xml": 343,
-  "sitemap-es-homes-sweden.xml": 313,
+  "sitemap-es-homes-sweden.xml": 328,
   "sitemap-es-homes-thailand.xml": 93,
   "sitemap-es-homes-tunisia.xml": 14,
   "sitemap-es-homes-turkey.xml": 4,
@@ -1776,14 +1776,14 @@
  "pack": {
   "bundles": 256,
   "in_bundles": {
-   "en": 4443,
-   "es": 4443
+   "en": 4458,
+   "es": 4458
   },
   "single_files": {
    "en": 0,
    "es": 0
   },
-  "in_sitemaps": 8886,
+  "in_sitemaps": 8916,
   "in_sitemaps_not_served": []
  }
 }

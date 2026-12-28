@@ -137,12 +137,12 @@ Actualizado el 28 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Burgundy | Francia | 17 | 81 | 84 | 123.000 € | 914 € |
 | Brittany | Francia | 13 | 81 | 88 | 129.000 € | 1.200 € |
 | Chemnitz | Alemania | 11 | 81 | 84 | 55.000 € | 976 € |
+| Södermanland | Suecia | 11 | 81 | 87 | 159.845 € | 979 € |
 | South Carolina | Estados Unidos | 11 | 81 | 85 | 233.558 € | 1.156 € |
 | West Zealand | Dinamarca | 11 | 81 | 83 | 173.258 € | 1.308 € |
 | Chon Buri | Tailandia | 10 | 81 | 86 | 245.284 € | 906 € |
 | Gers | Francia | 10 | 81 | 86 | 144.000 € | 993 € |
 | Indre | Francia | 10 | 81 | 88 | 116.600 € | 954 € |
-| Södermanland | Suecia | 10 | 81 | 84 | 177.655 € | 1.397 € |
 | Lucca | Italia | 9 | 81 | 86 | 190.000 € | 1.711 € |
 | Piedmont | Italia | 9 | 81 | 88 | 145.000 € | 1.167 € |
 | Tenerife | España | 9 | 81 | 84 | 196.000 € | 2.873 € |
@@ -211,7 +211,7 @@ Actualizado el 28 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.443 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.458 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

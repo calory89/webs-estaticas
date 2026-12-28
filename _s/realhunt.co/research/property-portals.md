@@ -123,7 +123,7 @@ RealHunt: 696 checked homes, https://realhunt.co/homes/denmark
 1. [Hemnet](https://www.hemnet.se/)
 2. [Booli](https://www.booli.se/)
 
-RealHunt: 313 checked homes, https://realhunt.co/homes/sweden
+RealHunt: 328 checked homes, https://realhunt.co/homes/sweden
 
 ## Norway
 

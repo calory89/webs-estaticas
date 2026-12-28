@@ -1893,6 +1893,14 @@ Esta villa modernizada fue construida en 1913 y tiene calificación energética 
 
 https://realhunt.co/es/deal/dk-farso-modernised-house-garden-87k
 
+### Villa reformada de cinco dormitorios en Simmelkær
+
+93.100 € · Sunds, Central Jutland · 214 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-21
+
+En el centro de Simmelkær, cerca de Sunds, esta villa reformada de 214 m² de 1941 está lista para entrar a vivir, con una cocina elegante de 2018, salón y comedor acogedores, cinco dormitorios y un baño con suelo radiante. Tejado nuevo (2014), ventanas de caoba, un jardín privado cerrado, cochera, un sótano de 70 m² y la antigua tienda del pueblo, de unos 200 m², suman mucho espacio extra. Precio: 695.000 DKK, unos 93.100 € (unos 435 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
+
+https://realhunt.co/es/deal/dk-sunds-villa-93k-b30cb0
+
 ### Casa de 4 dormitorios bien cuidada con paneles solares y garaje en Flemløse, Fionia
 
 93.100 € · Flemløse, Funen · 130 m² · 4 dormitorios · nota RealHunt 89 · añadida el 2026-11-30
@@ -1908,14 +1916,6 @@ https://realhunt.co/es/deal/dk-flemlose-solar-villa-garden-93k
 Esta casa fue construida en 1904 y ha sido totalmente modernizada, con nuevas instalaciones eléctricas, de agua y de calefacción de la renovación de 2012 y 2013. Cuenta con un tejado parcialmente nuevo, buenas ventanas térmicas, aislamiento extra y una calificación energética C. La vivienda de 134 m2 incluye 44 m2 en la primera planta, con una acogedora sala de estar, una habitación grande, una cocina luminosa con suelo radiante y un baño con plato de ducha. La parcela mide 429 m2 e incluye un jardín cerrado y una terraza cubierta, y hay un edificio auxiliar con dos habitaciones adecuadas para taller o almacenaje. La casa está a poca distancia a pie de la calle comercial y cerca de escuelas, una guardería, un centro deportivo y cultural y transporte público. Precio 695.000 DKK (unos €93.100), unos €695/m².
 
 https://realhunt.co/es/deal/dk-brovst-renovated-house-garden-93k
-
-### Villa reformada de cinco dormitorios en Simmelkær
-
-93.100 € · Sunds, Central Jutland · 214 m² · 5 dormitorios · nota RealHunt 89 · añadida el 2026-12-21
-
-En el centro de Simmelkær, cerca de Sunds, esta villa reformada de 214 m² de 1941 está lista para entrar a vivir, con una cocina elegante de 2018, salón y comedor acogedores, cinco dormitorios y un baño con suelo radiante. Tejado nuevo (2014), ventanas de caoba, un jardín privado cerrado, cochera, un sótano de 70 m² y la antigua tienda del pueblo, de unos 200 m², suman mucho espacio extra. Precio: 695.000 DKK, unos 93.100 € (unos 435 €/m²). Los ciudadanos de la UE que se mudan a Dinamarca pueden comprar libremente; el resto necesita permiso del Ministerio de Justicia.
-
-https://realhunt.co/es/deal/dk-sunds-villa-93k-b30cb0
 
 ### Casa de entramado con tejado de paja de 1847 en el centro de Fionia
 

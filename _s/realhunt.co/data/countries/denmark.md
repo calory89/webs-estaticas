@@ -1893,6 +1893,14 @@ This modernised villa was built in 1913 and has an energy label of C. The home h
 
 https://realhunt.co/deal/dk-farso-modernised-house-garden-87k
 
+### Renovated Five-Bedroom Villa in Simmelkær
+
+€93,100 · Sunds, Central Jutland · 214 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-21
+
+In the heart of Simmelkær near Sunds, this renovated 214 m² villa from 1941 is move-in ready, with a stylish 2018 kitchen, a cosy living and dining room, five bedrooms and a bathroom with underfloor heating. A new roof (2014), mahogany windows, a closed private garden, a carport, a 70 m² basement and the former village shop of about 200 m² add huge extra space. Asking 695,000 DKK, about €93,100 (about €435/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
+
+https://realhunt.co/deal/dk-sunds-villa-93k-b30cb0
+
 ### Well-kept 4-bedroom house with solar panels and garage in Flemløse, Funen
 
 €93,100 · Flemløse, Funen · 130 m² · 4 bedrooms · RealHunt score 89 · added 2026-11-30
@@ -1908,14 +1916,6 @@ https://realhunt.co/deal/dk-flemlose-solar-villa-garden-93k
 This house was built in 1904 and has been fully modernised, with new electrical, water and heating installations from the 2012 and 2013 renovation. It has a partly new roof, good thermal windows, extra insulation and an energy label C. The 134 m2 home includes 44 m2 on the first floor, with a cosy living room, a large room, a bright kitchen with underfloor heating and a bathroom with a shower recess. The plot measures 429 m2 and includes an enclosed garden and a covered terrace, and there is an outbuilding with two rooms suited to a workshop or storage. The house is within walking distance of the shopping street and close to schools, a kindergarten, a sports and culture centre and public transport. Asking DKK 695,000 (about €93,100), about €695/m².
 
 https://realhunt.co/deal/dk-brovst-renovated-house-garden-93k
-
-### Renovated Five-Bedroom Villa in Simmelkær
-
-€93,100 · Sunds, Central Jutland · 214 m² · 5 bedrooms · RealHunt score 89 · added 2026-12-21
-
-In the heart of Simmelkær near Sunds, this renovated 214 m² villa from 1941 is move-in ready, with a stylish 2018 kitchen, a cosy living and dining room, five bedrooms and a bathroom with underfloor heating. A new roof (2014), mahogany windows, a closed private garden, a carport, a 70 m² basement and the former village shop of about 200 m² add huge extra space. Asking 695,000 DKK, about €93,100 (about €435/m²). EU citizens moving to Denmark can buy freely; others need permission from the Ministry of Justice.
-
-https://realhunt.co/deal/dk-sunds-villa-93k-b30cb0
 
 ### Thatched half-timbered house from 1847 in the middle of Funen
 
