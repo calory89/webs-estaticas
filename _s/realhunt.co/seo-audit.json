@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 16045,
-  "indexable": 15176,
+  "pages": 16047,
+  "indexable": 15178,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,11 +17,11 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 15152,
+  "pages_with_hreflang": 15154,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 14506,
+  "with_lastmod": 14508,
   "redirects": 3756,
   "moved_stubs": 705
  },
@@ -76,16 +76,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1173,
+   "median_words": 1210,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/blog/*": {
-   "pages": 32,
-   "indexable": 32,
+   "pages": 33,
+   "indexable": 33,
    "noindex": 0,
-   "median_words": 2109,
+   "median_words": 2146,
    "title_over_60": 1,
    "desc_out_of_range": 2,
    "inlinks_under_3": 0
@@ -265,7 +265,7 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 895,
+   "median_words": 893,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -301,14 +301,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 1353,
+   "median_words": 1398,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/blog/*": {
-   "pages": 26,
-   "indexable": 26,
+   "pages": 27,
+   "indexable": 27,
    "noindex": 0,
    "median_words": 2119,
    "title_over_60": 3,
@@ -427,7 +427,7 @@
    "pages": 4458,
    "indexable": 4458,
    "noindex": 0,
-   "median_words": 1588,
+   "median_words": 1589,
    "title_over_60": 1,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -823,7 +823,7 @@
    "pages": 1505,
    "indexable": 1505,
    "noindex": 0,
-   "median_words": 1673,
+   "median_words": 1671,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1198,8 +1198,8 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 15174,
-   "RealEstateListing: availability left out (advert not confirmed)": 784,
+   "pages with JSON-LD changed": 15176,
+   "RealEstateListing: availability left out (advert not confirmed)": 806,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1245,7 +1245,7 @@
   ]
  },
  "spanish": {
-  "twins": 2948,
+  "twins": 2949,
   "groups": {
    "homes": {
     "pages": 4458,
@@ -1258,7 +1258,7 @@
    "places": {
     "pages": 2291,
     "twins": 2291,
-    "words": 2392946,
+    "words": 2393085,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1271,9 +1271,9 @@
     "spanish_pct": 85.68
    },
    "content": {
-    "pages": 704,
-    "twins": 697,
-    "words": 593451,
+    "pages": 705,
+    "twins": 698,
+    "words": 596357,
     "english": 256,
     "by_hand": 46,
     "spanish_pct": 99.96
@@ -1289,8 +1289,8 @@
  },
  "tech": {
   "summary": {
-   "checked": 16045,
-   "indexable": 15176,
+   "checked": 16047,
+   "indexable": 15178,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 339,
@@ -1361,11 +1361,11 @@
     "/es/regions: \"todas las viviendas\" 33 times, 31% of the words",
     "/es/research/property-portals: \"green acres\" 64 times, 8% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 21 times, 9% of the words",
-    "/homes/denmark/page/19: \"bedroom house\" 18 times, 9% of the words",
+    "/homes/denmark/page/17: \"bedroom house\" 13 times, 6% of the words",
+    "/homes/denmark/page/19: \"bedroom house\" 21 times, 11% of the words",
     "/homes/denmark/page/21: \"bedroom house\" 12 times, 6% of the words",
     "/homes/denmark/page/22: \"bedroom house\" 21 times, 11% of the words",
     "/homes/denmark/page/23: \"bedroom house\" 22 times, 12% of the words",
-    "/homes/denmark/page/5: \"bedroom house\" 11 times, 6% of the words",
     "/homes/france/page/6: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/9: \"house with garden\" 13 times, 11% of the words",
     "/homes/spain/page/2: \"bedroom house\" 12 times, 7% of the words",
@@ -1427,8 +1427,8 @@
   "depth": {
    "0": 2,
    "1": 206,
-   "2": 8409,
-   "3": 6559
+   "2": 8408,
+   "3": 6562
   },
   "noindex": {
    "set by its template": 419,
@@ -1523,7 +1523,7 @@
    "sizes": {
     "other": {
      "limit_kb": 100,
-     "pages": 2536,
+     "pages": 2538,
      "over": 19,
      "biggest": [
       {
@@ -1649,7 +1649,7 @@
   "sitemap-cheap-houses.xml": 737,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
-  "sitemap-blog.xml": 54,
+  "sitemap-blog.xml": 55,
   "sitemap-can-i-buy.xml": 297,
   "sitemap-compare.xml": 211,
   "sitemap-homes-argentina.xml": 7,
@@ -1714,7 +1714,7 @@
   "sitemap-es-cheap-houses.xml": 737,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
-  "sitemap-es-blog.xml": 47,
+  "sitemap-es-blog.xml": 48,
   "sitemap-es-can-i-buy.xml": 297,
   "sitemap-es-compare.xml": 211,
   "sitemap-es-homes-argentina.xml": 7,

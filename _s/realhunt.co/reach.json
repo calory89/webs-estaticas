@@ -1,6 +1,6 @@
 {
  "built": "2026-12-28",
- "indexable": 18041,
+ "indexable": 18043,
  "pages_given_a_date": 17093,
  "video_pages": 0,
  "listing_markdown": 94,
@@ -23,7 +23,7 @@
   "es": 24
  },
  "sitemaps": {
-  "news": 0,
+  "news": 2,
   "video": 0
  },
  "robots_lines_added": 1,
@@ -33,15 +33,15 @@
   "changed": 0,
   "removed": 0
  },
- "changed_today": 240,
+ "changed_today": 244,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
   "press/realhunt-in-figures-2026-12.pdf"
  ],
  "data_readme": 20,
  "llms_check": {
-  "urls": 411,
-  "pages": 152,
+  "urls": 412,
+  "pages": 153,
   "files": 254,
   "missing": [],
   "families": {
@@ -55,7 +55,7 @@
    "tools": 16,
    "compare": 1,
    "new-builds": 1,
-   "blog": 33,
+   "blog": 34,
    "country": 47,
    "knowledge": 3,
    "app": 5
@@ -66,8 +66,8 @@
   ]
  },
  "llms_check_es": {
-  "urls": 178,
-  "pages": 121,
+  "urls": 179,
+  "pages": 122,
   "files": 56,
   "missing": [],
   "families": {
@@ -80,7 +80,7 @@
    "can-i-buy": 1,
    "tools": 2,
    "compare": 1,
-   "blog": 27,
+   "blog": 28,
    "app": 5,
    "country": 47,
    "knowledge": 3
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799732,
-  "gz": 401850,
+  "bytes": 1799554,
+  "gz": 401525,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,7 +101,7 @@
   "es": 0,
   "sample": []
  },
- "releases": 201,
+ "releases": 202,
  "data_files": {
   "data/homes.jsonl": 3517597,
   "data/homes.csv": 1203555,
@@ -112,7 +112,7 @@
   "data/glossary.json": 37489,
   "data/realhunt-homes.geojson": 1362400,
   "data/realhunt-best-homes.kml": 125531,
-  "data/changed-today.txt": 11773,
+  "data/changed-today.txt": 11949,
   "research/homes.csv": 479828,
   "research/removed-homes.json": 50801,
   "research/removed-by-month.json": 526,
@@ -121,8 +121,8 @@
   "feeds/price-drops.json": 1778,
   "feeds/removed.json": 45162,
   "press/realhunt-in-figures.pdf": 3992,
-  "llms.txt": 39740,
-  "llms-full.txt": 1799732
+  "llms.txt": 40028,
+  "llms-full.txt": 1799554
  },
  "files": [
   "openapi.json",

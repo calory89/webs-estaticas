@@ -2,7 +2,7 @@
  "noindex_copies": 7,
  "written_by_hand": {
   "pages": 4574,
-  "words": 8416153,
+  "words": 8416619,
   "english": 34,
   "failed": [
    {
@@ -246,7 +246,7 @@
  },
  "max_english_share": 0.004,
  "max_english_words": 0,
- "twins": 2948,
+ "twins": 2949,
  "groups": {
   "homes": {
    "pages": 4458,
@@ -259,7 +259,7 @@
   "places": {
    "pages": 2291,
    "twins": 2291,
-   "words": 2392946,
+   "words": 2393085,
    "english": 0,
    "spanish_pct": 100
   },
@@ -272,9 +272,9 @@
    "spanish_pct": 85.68
   },
   "content": {
-   "pages": 704,
-   "twins": 697,
-   "words": 593451,
+   "pages": 705,
+   "twins": 698,
+   "words": 596357,
    "english": 256,
    "by_hand": 46,
    "spanish_pct": 99.96
@@ -501,7 +501,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w52",
    "english": 18,
-   "words": 1848,
+   "words": 1881,
    "hits": [
     "bedroom",
     "house",
@@ -520,7 +520,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w51",
    "english": 33,
-   "words": 1783,
+   "words": 1816,
    "hits": [
     "bedroom",
     "house",
@@ -539,7 +539,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w50",
    "english": 39,
-   "words": 1800,
+   "words": 1833,
    "hits": [
     "House",
     "with",
@@ -558,7 +558,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w49",
    "english": 36,
-   "words": 1809,
+   "words": 1842,
    "hits": [
     "Renovated",
     "bedroom",
@@ -577,7 +577,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w48",
    "english": 42,
-   "words": 1814,
+   "words": 1847,
    "hits": [
     "Updated",
     "house",
@@ -596,7 +596,7 @@
   {
    "url": "https://realhunt.co/blog/best-home-deals-this-week-2026-w47",
    "english": 33,
-   "words": 1853,
+   "words": 1886,
    "hits": [
     "Country",
     "house",
