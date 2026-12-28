@@ -552,10 +552,13 @@ async function kbDayGet(req, u, env, ctx, self) {
 // Contador global en KV (binding KB_BUDGET, clave b:AAAA-MM-DD = "total,bots"); cada isolate lo relee cada 30 s. Sin binding: sin limite.
 // Los bots verificados (Google, OpenAI...) pueden usar como mucho 800 de las 1.000; las otras 200 quedan para personas.
 // 27-dic-2026: `let KBB` habia quedado dentro del comentario de esta linea, asi que kbbGate fallaba siempre y no limitaba nada desde el 20-dic.
-// Maximo 1.000 paginas construidas al dia (200 para bots); las portadas nunca se cortan (KBB_FREE).
-const KBB_MAX = 1000, KBB_BOT = 200, KBB_FREE = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?$/;
+// 28-dic-2026: vuelve a 100 (lo que decidio Carlos el 20-dic; el arreglo del 27-dic lo habia puesto en 1.000 por error).
+// 100 paginas nuevas al dia (80 bots); las paginas principales (KBB_MAIN: un solo nivel, sin query) pueden llegar a 300 para que su copia no caduque;
+// maximo 15 al dia por red (ASN), clave n:AAAA-MM-DD:asn; las portadas nunca se cortan (KBB_FREE). Los PDF y feeds generados tambien cuentan.
+const KBB_MAX = 100, KBB_TOP = 300, KBB_BOT = 80, KBB_NET = 15, KBB_MAIN = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?[a-z0-9-]{2,40}\/?$/, KBB_FREE = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?$/;
 let KBB = { day: '', n: 0, nb: 0, at: 0 };
-const kbbSkip = p => /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
+let KBB_ASN = { d: '' };
+const kbbSkip = p => !/^\/(?!k\/).+\.(?:pdf|atom)$/i.test(p) && /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
 async function kbbState(env) {
   const d = new Date().toISOString().slice(0, 10); if (KBB.day !== d) KBB = { day: d, n: 0, nb: 0, at: 0 };
   if (Date.now() - KBB.at > 30000) { KBB.at = Date.now(); try { const v = await env.KB_BUDGET.get('b:' + d); if (v) { const [n, nb] = v.split(',').map(Number); if (n > KBB.n) KBB.n = n; if (nb > KBB.nb) KBB.nb = nb; } } catch (e) {} }
@@ -576,7 +579,12 @@ async function kbbGate(req, u, env, ctx) {
   if (!env || !env.KB_BUDGET || kbbSkip(u.pathname) || KBB_FREE.test(u.pathname) || (req.method !== 'GET' && req.method !== 'HEAD') || u.pathname.startsWith('/api/kb/')) return null;   // formularios y cuentas: nunca   // las reconstrucciones internas (x-kb-ot, x-kb-day) tambien cuentan
   const ua = req.headers.get('user-agent') || '', bot = KB_BOT_UA.test(ua) || KB_UAB.test(ua);
   const B = await kbbState(env);
-  if (B.n >= KBB_MAX || (bot && B.nb >= KBB_BOT) || (!bot && B.n - B.nb >= KBB_MAX - KBB_BOT && B.n >= KBB_MAX)) return kbbBusy(req, u);
+  const main = !bot && !u.search && KBB_MAIN.test(u.pathname) && !/^\/(?:api|mcp)\/?$/.test(u.pathname);
+  if (B.n >= (main ? KBB_TOP : KBB_MAX) || (bot && B.nb >= KBB_BOT)) return kbbBusy(req, u);
+  const asn = req.cf && req.cf.asn;
+  if (asn && !main) { const k = 'n:' + B.day + ':' + asn; let c = 0; try { c = +(await env.KB_BUDGET.get(k)) || 0; } catch (e) {} c = Math.max(c, KBB_ASN.d === B.day ? KBB_ASN[asn] || 0 : 0);
+    if (c >= KBB_NET) return kbbBusy(req, u);
+    if (KBB_ASN.d !== B.day) KBB_ASN = { d: B.day }; KBB_ASN[asn] = c + 1; const w = env.KB_BUDGET.put(k, String(c + 1), { expirationTtl: 172800 }).catch(() => {}); if (ctx && ctx.waitUntil) ctx.waitUntil(w); }
   kbbAdd(env, ctx, bot); return null;
 }
 async function kbDayPut(req, u, env, ctx, r) {
