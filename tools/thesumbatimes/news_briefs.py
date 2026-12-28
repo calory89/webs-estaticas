@@ -4,12 +4,207 @@
 WA = "https://www.waingapu.com/"
 BRIEFS = [
 {'section': 'travel',
+ 'slug': 'dlu-waingapu-ferry-capacity-back-to-normal-extra-ships-new-year-2027',
+ 'date': '2026-12-29',
+ 'time': '06:00',
+ 'dateline': 'WAINGAPU',
+ 'kind': 'brief',
+ 'top': True,
+ 'slugs': {'es': 'dlu-waingapu-capacidad-ferri-normal-barcos-adicionales-ano-nuevo-2027',
+           'id': 'dlu-waingapu-kapasitas-penumpang-normal-kapal-tambahan-tahun-baru-2027'},
+ 'keywords': {'en': ['DLU Waingapu ferry',
+                     'Waingapu Kupang ferry',
+                     'Waingapu Surabaya ferry',
+                     'Sumba ferry New Year 2027',
+                     'Dharma Lautan Utama Waingapu'],
+              'es': ['ferri Waingapu Kupang',
+                     'ferri Waingapu Surabaya',
+                     'DLU Waingapu',
+                     'ferri Sumba Año Nuevo 2027',
+                     'Dharma Lautan Utama'],
+              'id': ['DLU Waingapu',
+                     'kapal Waingapu Kupang',
+                     'kapal Waingapu Surabaya',
+                     'kapal tambahan Nataru Waingapu',
+                     'Dharma Lautan Utama Waingapu']},
+ 'en': {'title': 'DLU says Waingapu ferry capacity is back to normal, adds ships for New Year',
+        'dek': 'The Waingapu branch says the passenger limit has ended, with extra ships to Kupang and Surabaya, '
+               'Waingapu.Com reports.',
+        'answer': 'PT Dharma Lautan Utama (DLU) Waingapu says passenger capacity is back to normal before New Year '
+                  '2027, after a limit applied to a few trips following a ship accident. It scheduled two ships to '
+                  'Kupang on 27 December and two to Surabaya on 29 December, Waingapu.Com reported on 28 December '
+                  '2026.',
+        'keys': ['DLU Waingapu says its passenger limit applied only to a few trips and has ended.',
+                 'Two ships were scheduled to Kupang on 27 December, one direct and one via Ende.',
+                 'Two ships were scheduled to Surabaya on 29 December, one direct and one via Lombok.',
+                 'Passenger numbers towards Kupang have been heavy since 9 December; KM Dharma Rucitra VIII and KM '
+                 'Dharma Kartika V are readied for the return to Waingapu.',
+                 'DLU asks passengers to buy tickets early through official channels and arrive before departure.'],
+        'visitors': 'Book ferry tickets early through official channels, confirm the ship and date with the DLU office '
+                    'in Waingapu and keep a time margin for onward flights.',
+        'faq': [['Is there still a passenger limit on DLU ferries from Waingapu?',
+                 'No. The DLU Waingapu branch manager said capacity is back to normal and the limit applied only to a '
+                 'few trips, according to Waingapu.Com on 28 December 2026.'],
+                ['Which extra ships were scheduled?',
+                 'Two ships to Kupang on 27 December (one direct, one via Ende) and two to Surabaya on 29 December '
+                 '(one direct, one via Lombok), the report says.']],
+        'body': '<p>PT Dharma Lautan Utama (DLU), the ferry company, says passenger capacity on its sailings from '
+                'Waingapu is back to normal ahead of New Year 2027, and that it has added ships on some departures, '
+                'Waingapu.Com reported on Monday 28 December 2026. Times are WITA (UTC+8). The report is the only '
+                'source for this story and we have not seen a DLU statement or timetable ourselves.</p><h2>Capacity '
+                'limit lifted</h2><p>The DLU Waingapu branch manager, Budhi Hari Prasetyo, said a passenger limit '
+                'applied for a few trips after a ship accident, which the report does not name or date, and no longer '
+                'applies. He suggested the public had not heard the news, so some people still believed the limit was '
+                'in force. In his words, the service has returned to its original capacity.</p><h2>Extra ships and '
+                'return sailings</h2><p>According to the report, two ships were scheduled to Kupang on 27 December, '
+                'one sailing direct and one calling at Ende. On 29 December two ships were scheduled to Surabaya, one '
+                'direct and one via Lombok. Prasetyo said one of the ships that usually serves the Surabaya route is '
+                'in dock, so another ship is helping on that route. DLU has seen heavy passenger numbers towards '
+                'Kupang since 9 December and has readied KM Dharma Rucitra VIII and KM Dharma Kartika V for the return '
+                'flow from Kupang to Waingapu. The company says it prepared for the Christmas and New Year period in a '
+                'coordination meeting on 10 October 2026 in Solo.</p><h2>What DLU asks of passengers</h2><p>The '
+                'company asks passengers to buy tickets early through official channels, arrive at the port before '
+                'departure, make sure passenger and vehicle details match the ticket, carry no dangerous or prohibited '
+                'goods, follow the crew and check weather and schedule changes. Our earlier reports on the <a '
+                'href="/en/travel/waingapu-port-forkopimda-inspection-ferry-christmas-new-year-2026/">Waingapu port '
+                'inspection before Christmas</a> and on the <a '
+                'href="/en/travel/bmkg-waves-2-5-metres-ntt-waters-sumba-strait-savu-sea-27-30-december-2026/">BMKG '
+                'wave forecast to 30 December</a> cover the safety and weather side.</p><h2>What it means for '
+                'visitors, residents and investors</h2><p>For visitors and residents, the practical point is that the '
+                'company says ferry seats are no longer capped, but the report gives no ticket numbers, fares or full '
+                'timetable, so book early, confirm the date and ship with the DLU office in Waingapu and keep a margin '
+                'for onward flights, especially if the sea is rough. Anyone shipping a vehicle should check that the '
+                "names and plates on the ticket match. For investors, the item shows how much of the island's "
+                'passenger and cargo movement still depends on a few ferry operators during peak weeks; it gives no '
+                'data on traffic or revenue.</p>'},
+ 'es': {'title': 'DLU dice que el ferri de Waingapu recupera su capacidad y añade barcos',
+        'dek': 'La sucursal de Waingapu dice que el límite de pasajeros terminó y que hay barcos extra a Kupang y '
+               'Surabaya, según Waingapu.Com.',
+        'answer': 'PT Dharma Lautan Utama (DLU) Waingapu dice que la capacidad de pasajeros ha vuelto a la normalidad '
+                  'antes del Año Nuevo 2027, tras un límite aplicado a unos pocos viajes después de un accidente de un '
+                  'barco. Programó dos barcos a Kupang el 27 de diciembre y dos a Surabaya el 29 de diciembre, informó '
+                  'Waingapu.Com el 28 de diciembre de 2026.',
+        'keys': ['DLU Waingapu dice que su límite de pasajeros solo se aplicó a unos pocos viajes y ya terminó.',
+                 'Había dos barcos programados a Kupang el 27 de diciembre, uno directo y otro por Ende.',
+                 'Hay dos barcos programados a Surabaya el 29 de diciembre, uno directo y otro por Lombok.',
+                 'La demanda hacia Kupang es alta desde el 9 de diciembre; el KM Dharma Rucitra VIII y el KM Dharma '
+                 'Kartika V están listos para el regreso a Waingapu.',
+                 'DLU pide comprar los billetes con antelación por canales oficiales y llegar antes de la salida.'],
+        'visitors': 'Reserva el billete de ferri con tiempo por canales oficiales, confirma barco y fecha con la '
+                    'oficina de DLU en Waingapu y deja margen para los vuelos de conexión.',
+        'faq': [['¿Sigue habiendo límite de pasajeros en los ferris de DLU desde Waingapu?',
+                 'No. El director de la sucursal de DLU en Waingapu dijo que la capacidad ha vuelto a la normalidad y '
+                 'que el límite solo se aplicó a unos pocos viajes, según Waingapu.Com el 28 de diciembre de 2026.'],
+                ['¿Qué barcos adicionales se programaron?',
+                 'Dos barcos a Kupang el 27 de diciembre (uno directo y otro por Ende) y dos a Surabaya el 29 de '
+                 'diciembre (uno directo y otro por Lombok), según la información.']],
+        'body': '<p>PT Dharma Lautan Utama (DLU), la naviera, afirma que la capacidad de pasajeros en sus salidas '
+                'desde Waingapu ha vuelto a la normalidad antes del Año Nuevo 2027 y que ha añadido barcos en algunas '
+                'salidas, informó Waingapu.Com el lunes 28 de diciembre de 2026. Las horas son WITA (UTC+8). La '
+                'noticia es la única fuente de esta información y no hemos visto ni un comunicado de DLU ni un horario '
+                'propio.</p><h2>Se levanta el límite de capacidad</h2><p>El director de la sucursal de DLU en '
+                'Waingapu, Budhi Hari Prasetyo, explicó que durante unos pocos viajes se aplicó un límite de pasajeros '
+                'tras un accidente de un barco, que la información no nombra ni fecha, y que ya no está en vigor. '
+                'Sugirió que el público no se había enterado, por lo que algunas personas seguían creyendo que el '
+                'límite continuaba. Según sus palabras, el servicio ha vuelto a su capacidad original.</p><h2>Barcos '
+                'adicionales y viajes de vuelta</h2><p>Según la información, el 27 de diciembre había dos barcos '
+                'programados a Kupang, uno directo y otro con escala en Ende. El 29 de diciembre hay dos barcos '
+                'programados a Surabaya, uno directo y otro por Lombok. Prasetyo indicó que uno de los barcos que '
+                'suele cubrir la ruta de Surabaya está en dique, por lo que otro barco ayuda en esa ruta. DLU observa '
+                'mucha demanda hacia Kupang desde el 9 de diciembre y ha preparado el KM Dharma Rucitra VIII y el KM '
+                'Dharma Kartika V para el flujo de regreso de Kupang a Waingapu. La empresa dice que preparó la '
+                'temporada de Navidad y Año Nuevo en una reunión de coordinación el 10 de octubre de 2026 en '
+                'Solo.</p><h2>Qué pide DLU a los pasajeros</h2><p>La empresa pide comprar los billetes con antelación '
+                'por canales oficiales, llegar al puerto antes de la salida, comprobar que los datos del pasajero y '
+                'del vehículo coinciden con el billete, no llevar mercancías peligrosas o prohibidas, seguir las '
+                'indicaciones de la tripulación y vigilar los cambios de tiempo y de horario. Nuestras noticias '
+                'anteriores sobre la <a '
+                'href="/es/travel/puerto-waingapu-inspeccion-forkopimda-ferri-navidad-ano-nuevo-2026/">inspección del '
+                'puerto de Waingapu antes de Navidad</a> y sobre el <a '
+                'href="/es/travel/bmkg-olas-2-5-metros-aguas-ntt-estrecho-sumba-mar-savu-27-30-diciembre-2026/">pronóstico '
+                'de olas de BMKG hasta el 30 de diciembre</a> cubren la seguridad y el tiempo.</p><h2>Qué significa '
+                'para visitantes, residentes e inversores</h2><p>Para visitantes y residentes, lo práctico es que la '
+                'empresa dice que las plazas del ferri ya no están limitadas, pero la información no da número de '
+                'billetes, tarifas ni el horario completo: conviene reservar con tiempo, confirmar la fecha y el barco '
+                'con la oficina de DLU en Waingapu y dejar margen para los vuelos de conexión, sobre todo si el mar '
+                'está agitado. Quien envíe un vehículo debe comprobar que los nombres y las matrículas del billete '
+                'coinciden. Para los inversores, la noticia muestra cuánto del movimiento de pasajeros y carga de la '
+                'isla sigue dependiendo de pocos operadores de ferri en las semanas de más tráfico; no aporta datos de '
+                'tráfico ni de ingresos.</p>'},
+ 'id': {'title': 'DLU: kapasitas kapal Waingapu kembali normal, kapal tambahan disiapkan',
+        'dek': 'Cabang Waingapu menyatakan pembatasan penumpang berakhir, dengan kapal tambahan ke Kupang dan '
+               'Surabaya, lapor Waingapu.Com.',
+        'answer': 'PT Dharma Lautan Utama (DLU) Waingapu menyatakan kapasitas penumpang kembali normal menjelang Tahun '
+                  'Baru 2027, setelah pembatasan pada beberapa trip akibat kecelakaan kapal. DLU menjadwalkan dua '
+                  'kapal ke Kupang pada 27 Desember dan dua ke Surabaya pada 29 Desember, lapor Waingapu.Com pada 28 '
+                  'Desember 2026.',
+        'keys': ['DLU Waingapu menyebut pembatasan penumpang hanya berlaku pada beberapa trip dan sudah berakhir.',
+                 'Dua kapal dijadwalkan ke Kupang pada 27 Desember, satu langsung dan satu singgah di Ende.',
+                 'Dua kapal dijadwalkan ke Surabaya pada 29 Desember, satu langsung dan satu melalui Lombok.',
+                 'Penumpang tujuan Kupang padat sejak 9 Desember; KM Dharma Rucitra VIII dan KM Dharma Kartika V '
+                 'disiapkan untuk arus balik ke Waingapu.',
+                 'DLU mengimbau penumpang membeli tiket lebih awal lewat saluran resmi dan tiba sebelum berangkat.'],
+        'visitors': 'Beli tiket feri lebih awal lewat saluran resmi, pastikan kapal dan tanggal ke kantor DLU '
+                    'Waingapu, dan sisakan waktu cadangan untuk penerbangan lanjutan.',
+        'faq': [['Apakah masih ada pembatasan penumpang di kapal DLU dari Waingapu?',
+                 'Tidak. Manajer Cabang DLU Waingapu menyatakan kapasitas sudah kembali normal dan pembatasan hanya '
+                 'berlaku pada beberapa trip, menurut Waingapu.Com pada 28 Desember 2026.'],
+                ['Kapal tambahan apa yang dijadwalkan?',
+                 'Dua kapal ke Kupang pada 27 Desember (satu langsung, satu singgah di Ende) dan dua ke Surabaya pada '
+                 '29 Desember (satu langsung, satu melalui Lombok), menurut laporan itu.']],
+        'body': '<p>PT Dharma Lautan Utama (DLU), perusahaan pelayaran, menyatakan kapasitas penumpang pada '
+                'pelayarannya dari Waingapu telah kembali normal menjelang Tahun Baru 2027 dan menambah kapal pada '
+                'beberapa jadwal, lapor Waingapu.Com pada Senin 28 Desember 2026. Waktu dalam WITA (UTC+8). Berita ini '
+                'satu-satunya sumber kami dan kami belum melihat pernyataan atau jadwal DLU secara '
+                'langsung.</p><h2>Pembatasan kapasitas dicabut</h2><p>Manajer Cabang DLU Waingapu, Budhi Hari '
+                'Prasetyo, menjelaskan pembatasan jumlah penumpang hanya berlaku pada beberapa trip setelah terjadi '
+                'kecelakaan kapal, yang tidak disebut nama maupun tanggalnya dalam laporan, dan kini tidak berlaku '
+                'lagi. Ia menduga informasi itu belum diterima masyarakat luas sehingga sebagian orang masih mengira '
+                'pembatasan berlaku. Menurut dia, layanan sudah kembali ke kapasitas semula.</p><h2>Kapal tambahan dan '
+                'pelayaran balik</h2><p>Menurut laporan, pada 27 Desember dijadwalkan dua kapal menuju Kupang, satu '
+                'langsung dan satu singgah di Ende. Pada 29 Desember dijadwalkan dua kapal menuju Surabaya, satu '
+                'langsung dan satu melalui Lombok. Prasetyo menyebut salah satu kapal yang biasanya melayani rute '
+                'Surabaya sedang docking sehingga kapal lain membantu di rute itu. DLU mencatat kepadatan penumpang '
+                'tujuan Kupang sejak 9 Desember dan menyiapkan KM Dharma Rucitra VIII dan KM Dharma Kartika V untuk '
+                'arus balik dari Kupang ke Waingapu. Perusahaan menyebut persiapan Natal dan Tahun Baru dimatangkan '
+                'dalam rapat koordinasi pada 10 Oktober 2026 di Solo.</p><h2>Imbauan DLU untuk '
+                'penumpang</h2><p>Perusahaan meminta penumpang membeli tiket lebih awal lewat saluran resmi, tiba di '
+                'pelabuhan sebelum jadwal berangkat, memastikan data penumpang dan kendaraan sesuai tiket, tidak '
+                'membawa barang berbahaya atau terlarang, mematuhi arahan awak kapal, dan memantau perubahan cuaca '
+                'serta jadwal. Berita kami sebelumnya tentang <a '
+                'href="/id/travel/forkopimda-sumba-timur-sidak-pelabuhan-waingapu-kapal-nataru-2026/">sidak Pelabuhan '
+                'Waingapu menjelang Natal</a> dan <a '
+                'href="/id/travel/bmkg-gelombang-2-5-meter-perairan-ntt-selat-sumba-laut-sawu-27-30-desember-2026/">prakiraan '
+                'gelombang BMKG hingga 30 Desember</a> mengulas sisi keselamatan dan cuaca.</p><h2>Apa artinya bagi '
+                'pengunjung, warga, dan investor</h2><p>Bagi pengunjung dan warga, hal praktisnya adalah perusahaan '
+                'menyatakan kursi feri tidak lagi dibatasi, tetapi laporan tidak memuat jumlah tiket, tarif, maupun '
+                'jadwal lengkap, jadi pesan tiket lebih awal, pastikan tanggal dan kapal ke kantor DLU Waingapu, dan '
+                'sisakan waktu cadangan untuk penerbangan lanjutan, terutama bila laut bergelora. Pengirim kendaraan '
+                'perlu memastikan nama dan nomor polisi di tiket sesuai. Bagi investor, berita ini menunjukkan betapa '
+                'pergerakan penumpang dan barang pulau ini pada pekan puncak masih bertumpu pada beberapa operator '
+                'feri; berita tidak memberi data lalu lintas atau pendapatan.</p>'},
+ 'sources': [['Waingapu.Com: DLU Waingapu Pastikan Kapasitas Penumpang Kembali Normal, Siapkan Armada Tambahan Jelang '
+              'Tahun Baru (28 Dec 2026)',
+              'https://www.waingapu.com/dlu-waingapu-pastikan-kapasitas-penumpang-kembali-normal-siapkan-armada-tambahan-jelang-tahun-baru/']],
+ 'image': {'ai': False,
+           'credit': 'a_rabin',
+           'license': 'CC BY 2.0',
+           'license_url': 'https://creativecommons.org/licenses/by/2.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Waingapu_Harbor.jpg',
+           'w': 1280,
+           'h': 853,
+           'caption': {'en': 'File photo from 2004: a ferry at the pier of Waingapu harbour, East Sumba. It does not '
+                             'show a DLU ship. Photo: a_rabin, CC BY 2.0, via Wikimedia Commons.',
+                       'es': 'Foto de archivo de 2004: un ferri en el muelle del puerto de Waingapu, Sumba Oriental. '
+                             'No muestra un barco de DLU. Foto: a_rabin, CC BY 2.0, vía Wikimedia Commons.',
+                       'id': 'Foto arsip 2004: sebuah feri di dermaga Pelabuhan Waingapu, Sumba Timur. Foto ini tidak '
+                             'menunjukkan kapal DLU. Foto: a_rabin, CC BY 2.0, melalui Wikimedia Commons.'}}},
+{'section': 'travel',
  'slug': 'bmkg-waves-2-5-metres-ntt-waters-sumba-strait-savu-sea-27-30-december-2026',
  'date': '2026-12-28',
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
  'slugs': {'es': 'bmkg-olas-2-5-metros-aguas-ntt-estrecho-sumba-mar-savu-27-30-diciembre-2026',
            'id': 'bmkg-gelombang-2-5-meter-perairan-ntt-selat-sumba-laut-sawu-27-30-desember-2026'},
  'keywords': {'en': ['Sumba waves forecast',
