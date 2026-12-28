@@ -116,6 +116,10 @@ It is generally treated, but many visitors stick to bottled water. Ask at your a
 
 Five to seven days is ideal for seeing the island and still relaxing. A long weekend is too short for more than one region.
 
+### How much is a cheap flight to Mauritius?
+
+Today the cheapest deal we have to Mauritius is €617 return from Madrid. Fares change by the hour: check the live price on the deal page.
+
 ### Is Mauritius worth visiting?
 
 For the traveller who wrote this guide, yes: Most people book Mauritius for the lagoons, and the lagoons are every bit as good as the photos. 3 days are enough for the essentials. Budget: Budget: around 40 to 60 euros a day, with a guesthouse, street food and buses.

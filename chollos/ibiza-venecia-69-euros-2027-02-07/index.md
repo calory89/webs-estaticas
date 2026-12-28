@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 120 €
 - **Ahorro:** 43 %
-- **Comprobado:** 2026-12-26
+- **Comprobado:** 2026-12-28
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Ibiza a Venecia?
 
-69 € ida y vuelta con Vueling, saliendo el 7 feb 2027 y volviendo el 10 feb 2027. Precio comprobado por última vez el 26 dic 2026.
+69 € ida y vuelta con Vueling, saliendo el 7 feb 2027 y volviendo el 10 feb 2027. Precio comprobado por última vez el 28 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

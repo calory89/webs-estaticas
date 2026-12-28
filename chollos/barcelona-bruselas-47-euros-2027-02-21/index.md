@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 100 €
 - **Ahorro:** 53 %
-- **Comprobado:** 2026-12-26
+- **Comprobado:** 2026-12-28
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Barcelona a Bruselas?
 
-47 € ida y vuelta con Ryanair, saliendo el 21 feb 2027 y volviendo el 5 mar 2027. Precio comprobado por última vez el 26 dic 2026.
+47 € ida y vuelta con Ryanair, saliendo el 21 feb 2027 y volviendo el 5 mar 2027. Precio comprobado por última vez el 28 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

@@ -123,7 +123,7 @@ Con 3 días ves lo esencial de Copenhague sin prisas. La ruta de esta guía est�
 
 ### ¿Cuánto cuesta un vuelo barato a Copenhague?
 
-Hoy el chollo más barato que tenemos a Copenhague cuesta 44 € ida y vuelta desde Málaga. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Copenhague cuesta 45 € ida y vuelta desde Alicante. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Copenhague?
 

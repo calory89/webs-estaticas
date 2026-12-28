@@ -139,7 +139,7 @@ By bike and on foot. Most major sights sit within a short ride of each other, an
 
 ### How much is a cheap flight to Copenhagen?
 
-Today the cheapest deal we have to Copenhagen is €44 return from Málaga. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Copenhagen is €45 return from Alicante. Fares change by the hour: check the live price on the deal page.
 
 ### Is Copenhagen worth visiting?
 

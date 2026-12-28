@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €80
 - **Saving:** 48 %
-- **Checked:** 2026-12-26
+- **Checked:** 2026-12-28
 
 ## FAQ
 
 ### How much is the flight from Barcelona to Lisbon?
 
-€42 return with Ryanair, leaving 24 Feb 2027 and coming back 27 Feb 2027. Price last checked on 26 Dec 2026.
+€42 return with Ryanair, leaving 24 Feb 2027 and coming back 27 Feb 2027. Price last checked on 28 Dec 2026.
 
 ### How much do I save?
 

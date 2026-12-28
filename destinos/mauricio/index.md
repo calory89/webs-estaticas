@@ -117,6 +117,10 @@ De mayo a octubre. El riesgo de ciclones y lluvias fuertes se concentra de enero
 
 Las playas públicas son de acceso libre. Puedes bañarte en Mont Choisy, Pereybere, Flic en Flac o Belle Mare sin pagar. Los hoteles privatizan las tumbonas, no la arena.
 
+### ¿Cuánto cuesta un vuelo barato a Isla Mauricio?
+
+Hoy el chollo más barato que tenemos a Isla Mauricio cuesta 617 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Isla Mauricio?
 
 Para quien escribió esta guía, sí: Mauricio vende postales de resort con laguna turquesa, y es verdad que las hay. Con 7 días ves lo esencial. Presupuesto: Una habitación sencilla puede costar entre 35 y 70 € la noche según temporada.

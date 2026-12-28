@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €940
 - **Saving:** 53 %
-- **Checked:** 2026-12-27
+- **Checked:** 2026-12-28
 
 ## FAQ
 
 ### How much is the flight from Milan to San José del Cabo?
 
-€444 return with Condor, leaving 8 Feb 2027 and coming back 15 Feb 2027. Price last checked on 27 Dec 2026.
+€444 return with Condor, leaving 8 Feb 2027 and coming back 15 Feb 2027. Price last checked on 28 Dec 2026.
 
 ### How much do I save?
 

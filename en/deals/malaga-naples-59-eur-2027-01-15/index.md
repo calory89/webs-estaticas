@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €100
 - **Saving:** 41 %
-- **Checked:** 2026-12-26
+- **Checked:** 2026-12-28
 
 ## FAQ
 
 ### How much is the flight from Málaga to Naples?
 
-€59 return with Ryanair, leaving 15 Jan 2027 and coming back 21 Jan 2027. Price last checked on 26 Dec 2026.
+€59 return with Ryanair, leaving 15 Jan 2027 and coming back 21 Jan 2027. Price last checked on 28 Dec 2026.
 
 ### How much do I save?
 

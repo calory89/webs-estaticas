@@ -142,6 +142,10 @@ El invierno, de noviembre a marzo, tiene el mejor clima. El verano es más barat
 
 Con 4 días ves lo esencial de Dubái sin prisas. La ruta de esta guía está organizada día a día.
 
+### ¿Cuánto cuesta un vuelo barato a Dubái?
+
+Hoy el chollo más barato que tenemos a Dubái cuesta 257 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+
 ### ¿Merece la pena visitar Dubái?
 
 Para quien escribió esta guía, sí: Dubái tiene fama de ciudad para millonarios, y lo es si te alojas en un resort de Palm Jumeirah y cenas en un restaurante con vistas. Con 4 días ves lo esencial.
