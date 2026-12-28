@@ -558,7 +558,7 @@ async function kbDayGet(req, u, env, ctx, self) {
 const KBB_MAX = 100, KBB_TOP = 300, KBB_BOT = 80, KBB_NET = 15, KBB_MAIN = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?[a-z0-9-]{2,40}\/?$/, KBB_FREE = /^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?$/;
 let KBB = { day: '', n: 0, nb: 0, at: 0 };
 let KBB_ASN = { d: '' };
-const kbbSkip = p => !/^\/(?!k\/).+\.(?:pdf|atom)$/i.test(p) && /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
+const kbbSkip = p => !/^\/(?:(?:es|de|fr|nl|ru|zh|ar)\/)?(?:projects|developers)\/.+\.(?:pdf|atom)$/i.test(p) && /\.(?!html$)[a-z0-9]{1,8}$/i.test(p) || /^\/(?:cdn-cgi|api\/geo)(?:\/|$)/.test(p);
 async function kbbState(env) {
   const d = new Date().toISOString().slice(0, 10); if (KBB.day !== d) KBB = { day: d, n: 0, nb: 0, at: 0 };
   if (Date.now() - KBB.at > 30000) { KBB.at = Date.now(); try { const v = await env.KB_BUDGET.get('b:' + d); if (v) { const [n, nb] = v.split(',').map(Number); if (n > KBB.n) KBB.n = n; if (nb > KBB.nb) KBB.nb = nb; } } catch (e) {} }
