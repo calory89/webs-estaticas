@@ -49,6 +49,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Gauteng | Sudáfrica | 55 | 85 | 93 | 142.847 € | 479 € |
 | São Paulo | Brasil | 33 | 85 | 93 | 231.415 € | 737 € |
 | Almería | España | 31 | 85 | 95 | 139.950 € | 959 € |
+| Kalmar County | Suecia | 20 | 85 | 88 | 84.598 € | 636 € |
 | Västerbotten | Suecia | 15 | 85 | 92 | 56.420 € | 492 € |
 | Ohio | Estados Unidos | 14 | 85 | 95 | 172.739 € | 997 € |
 | Ariège | Francia | 12 | 85 | 87 | 109.000 € | 939 € |
@@ -72,7 +73,6 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Indiana | Estados Unidos | 25 | 84 | 91 | 148.543 € | 904 € |
 | Niigata | Japón | 24 | 84 | 90 | 74.729 € | 349 € |
 | Värmland | Suecia | 24 | 84 | 90 | 75.692 € | 738 € |
-| Kalmar County | Suecia | 19 | 84 | 88 | 73.780 € | 620 € |
 | Mississippi | Estados Unidos | 18 | 84 | 93 | 213.939 € | 1.180 € |
 | Kronoberg | Suecia | 15 | 84 | 88 | 78.120 € | 659 € |
 | Missouri | Estados Unidos | 14 | 84 | 89 | 205.437 € | 860 € |
@@ -211,7 +211,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.458 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.472 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

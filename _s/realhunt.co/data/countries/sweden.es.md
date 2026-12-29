@@ -1,6 +1,6 @@
 # Casas baratas en Suecia: datos clave y todas las casas de RealHunt
 
-A 29 de diciembre de 2026, RealHunt publica 328 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 328 casas es de 84.598 € (697 € por m², calculado con las 315 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 231.530 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
+A 29 de diciembre de 2026, RealHunt publica 342 casas en venta en Suecia, revisadas una a una por una persona. En Suecia, el precio de salida mediano de esas 342 casas es de 86.366 € (720 € por m², calculado con las 329 casas de superficie conocida); la más barata cuesta 17.283 € y la más cara, 238.022 €. Los impuestos y gastos de compra suman alrededor del 1,5–3,5% del precio de una casa en Suecia (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/sweden · Actualizado el 29 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https://realhunt.co/data/countries/sweden.es.pdf
@@ -9,11 +9,11 @@ También en JSON: https://realhunt.co/data/countries/sweden.json · PDF: https:/
 
 | Dato | Valor |
 | --- | --- |
-| Casas en RealHunt | 328 |
-| Precio de salida mediano | 84.598 € |
-| Precio mediano por m² | 697 € (315 casas de superficie conocida) |
-| Superficie mediana | 115 m² |
-| La más barata y la más cara | 17.283 € · 231.530 € |
+| Casas en RealHunt | 342 |
+| Precio de salida mediano | 86.366 € |
+| Precio mediano por m² | 720 € (329 casas de superficie conocida) |
+| Superficie mediana | 117 m² |
+| La más barata y la más cara | 17.283 € · 238.022 € |
 | Nota RealHunt mediana (de 70 a 98) | 83 |
 | Impuestos y gastos de compra | 1,5–3,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. No hay normas de ciudadanía o residencia para comprar una vivienda en Suecia, pero necesitas un número de identidad personal sueco o número de coordinación (samordningsnummer) para registrar la propiedad. |
@@ -47,7 +47,7 @@ Fuentes:
 
 Guía completa: https://realhunt.co/es/guide/sweden
 
-## Las 328 casas, de mejor a peor nota
+## Las 342 casas, de mejor a peor nota
 
 ### Antigua tienda del pueblo convertida en casa de 250 m² con vistas al lago en Hassela
 
@@ -761,6 +761,14 @@ Una villa unifamiliar construida en 1965 con 245 m² de espacio habitable más 1
 
 https://realhunt.co/es/deal/se-morlunda-villa-104k-3653
 
+### Amplia villa de 1938 con salones de parqué y porche acristalado en Vrigstad
+
+106.331 € · Vrigstad, Sävsjö, Sweden · 196 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Amplia villa de 1938 con 196 m² en una calle tranquila, a un paso del centro de Vrigstad. El largo salón tiene parqué y puertas correderas a un comedor azul oscuro, en la cocina rústica cabe toda la familia y arriba hay cuatro dormitorios y un baño alicatado. Porche acristalado, parcela con jardín de 1.246 m², garaje doble y sótano completo con lavadero y almacén. Calefacción geotérmica con dos perforaciones. Decoración tradicional en toda la casa. Precio: 1.195.000 SEK (unos 106.300 €).
+
+https://realhunt.co/es/deal/se-vrigstad-villa-106k-tv196
+
 ### Antigua escuela de pueblo con jardín de muros de piedra en Agunnaryd
 
 106.331 € · Agunnaryd, Ljungby, Sweden · 167 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-28
@@ -792,6 +800,54 @@ https://realhunt.co/es/deal/se-svenstavik-house-133k-8426
 Villa de 198 m² construida en 1999-2000, más sótano, a un corto paseo del lago Virserumssjön y su zona de baño. Su gran sorpresa es una galería acristalada con piscina interior. Hay una segunda galería junto a la cocina blanca, salón con chimenea, cuatro dormitorios, baño con ducha reformado y sótano con sauna. Bien cuidada y actualizada con los años, con suelos y acabados de 2019-2020 y calefacción geotérmica eficiente. Cochera cubierta, terrazas y una parcela con jardín cuidado de 1.008 m². Precio: 1.700.000 SEK (unos 151.300 €).
 
 https://realhunt.co/es/deal/se-virserum-villa-151k-jp306
+
+### Casa de campo roja de 1850 con casita de invitados y frutales cerca de Arvika
+
+159.719 € · Klässbol, Arvika, Sweden · 170 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Clásica casa de campo roja de 1850 con 170 m² en una parcela con jardín de 3.875 m², con vistas a los campos y a un lago a lo lejos. Gran cocina blanca con encimeras nuevas, salón con chimenea, comedor con estufa de cerámica (fuera de uso) y suelos de tabla ancha arriba. Tres dormitorios y dos baños. Fuera hay casita de invitados, antiguo hórreo sobre pilares, establo y garaje, doble plaza cubierta y frutales en flor. Ventanas de 2021 y fibra. La calefacción es por caldera de leña en la cocina y electricidad. Arvika queda a unos 24 minutos. Precio: 1.795.000 SEK (unos 159.700 €).
+
+https://realhunt.co/es/deal/se-klassbol-farmhouse-160k-sf170
+
+### Villa con vistas al lago, paneles solares y terraza al sur en Molkom
+
+169.062 € · Molkom, Karlstad, Sweden · 175 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Villa bien cuidada de 175 m² con vistas al lago Molkomsjön, en un barrio tranquilo a 26 km del aeropuerto de Karlstad. Cocina cálida en tono cerezo con arco de ladrillo, gran salón con parqué de roble y ventanales al sur, y cuatro dormitorios amplios. Baño con ducha arriba, reformado en 2009, y otro baño alicatado abajo. Terraza cubierta, parcela llana con jardín de 909 m², garaje con calefacción y entrada pavimentada. Paneles solares con batería de 2023, ventanas más nuevas y certificado energético B. Ya hay una oferta de 1.825.000 SEK. Precio: 1.900.000 SEK (unos 169.100 €).
+
+https://realhunt.co/es/deal/se-molkom-villa-169k-sy175
+
+### Villa de campo luminosa de 230 m² con baño nuevo cerca de Laholm
+
+173.511 € · Bölarp, Laholm, Sweden · 230 m² · 4 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Villa de campo luminosa y amplia de 230 m² en una parcela de 2.802 m² con jardín y bosque, entre Veinge y Mästocka, junto a reservas naturales. El baño de la planta baja está completamente reformado, con baldosa grande, suelo radiante y grifería de latón, y la cocina tiene un nuevo ventanal corredero. El salón se abre a un mirador circular de techo alto. Cuatro dormitorios, galería acristalada al oeste, gran terraza de madera junto a un estanque y balcón cubierto. Calefacción geotérmica de 2016, saneamiento propio de 2019, fibra y garaje doble. Por ahora no se pueden encender ni la chimenea ni la estufa de hierro. Precio: 1.950.000 SEK (unos 173.500 €).
+
+https://realhunt.co/es/deal/se-bolarp-villa-174k-bp230
+
+### Villa con estilo de 1939 en una hectárea en Gällaryd, Småland
+
+177.515 € · Gällaryd, Värnamo, Sweden · 240 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Villa de pueblo de 1939 con 240 m² en algo más de una hectárea de terreno, a un paseo de una zona de baño. Puertas correderas unen los salones azul oscuro con un comedor luminoso con estufa de leña, y la cocina, reformada en 2015, tiene isla central. Cinco dormitorios, distribuidor con biblioteca y baño renovado en 2010. Gran terraza cubierta de 2017, balcón, sótano con lavadero, calefacción geotérmica, triple cristal, fibra y certificado energético C. Un edificio aparte fue la antigua tienda del pueblo. Precio: 1.995.000 SEK (unos 177.500 €).
+
+https://realhunt.co/es/deal/se-gallaryd-villa-178k-bb240
+
+### Kamrerhuset: villa de 1919 con jardín tipo parque y cámara de banco en Lessebo
+
+191.307 € · Lessebo, Småland, Sweden · 229 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Villa amarilla de 1919, bien cuidada, en un jardín tipo parque de 5.764 m² con árboles viejos, estanque y entrada con verja, en el centro de Lessebo. Techos altos, parqué restaurado, cristales soplados a mano, salón con chimenea y un dormitorio con su propia estufa de cerámica. Cocina con chimenea de ladrillo visto, cinco dormitorios y un gran baño con bañera, ducha y sauna. Galería acristalada con calefacción, balcón, desván, taller y una antigua cámara de banco en el sótano. Calefacción geotérmica de 2017 y certificado energético C. Precio: 2.150.000 SEK (unos 191.300 €).
+
+https://realhunt.co/es/deal/se-lessebo-villa-191k-kh229
+
+### Villa amarilla con cocina nueva y terrazas acristaladas en Ålberga
+
+230.903 € · Ålberga, Nyköping, Sweden · 215 m² · 5 dormitorios · nota RealHunt 86 · añadida el 2026-12-29
+
+Villa amarilla bien mantenida de 215 m² en una parcela con jardín de 1.759 m², con vistas a campos y prados. La cocina gris con isla se reformó en 2023, el gran salón tiene chimenea y dos terrazas acristaladas amplían la planta baja. Hasta cinco dormitorios, balcón en el principal y baño alicatado con bañera de esquina. Sótano con lavadero, taller y dos garajes, con drenaje rehecho en 2021. Una línea de tren pasa cerca y las ventanas de ese lado tienen aislamiento acústico. La calefacción es por caldera de leña. El aeropuerto de Skavsta está a 21 km. Precio: 2.595.000 SEK (unos 230.900 €).
+
+https://realhunt.co/es/deal/se-alberga-villa-231k-sv215
 
 ### Casa de campo de 1938 con estufa de leña en una parcela de 3.615 m² cerca de Gunnarskog
 
@@ -1009,6 +1065,14 @@ Una villa unifamiliar construida en 1909 con 260 m² de espacio habitable en una
 
 https://realhunt.co/es/deal/se-orbyhus-villa-121k-1391
 
+### Interiores blancos y galería de cristal en el jardín en Bjärnum, Escania
+
+124.572 € · Bjärnum, Hässleholm, Sweden · 168 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Villa de dos plantas de 1937 con 168 m² en una parcela con jardín de 917 m² en Bjärnum, a un corto paseo del colegio, las tiendas y la estación de tren. Habitaciones luminosas con parqué en espiga, cocina blanca con isla y electrodomésticos negros, y cuatro dormitorios en torno a una sala arriba. La gran terraza de madera lleva a una alta galería de cristal con cabina de sauna. Baño alicatado con ducha y bañera de esquina, sótano, garaje y cobertizo. Lagos y bosque cerca. El hogar del salón no está en uso. Precio: 1.400.000 SEK (unos 124.600 €).
+
+https://realhunt.co/es/deal/se-bjarnum-villa-125k-bh168
+
 ### Gran casa roja de 1909 con bañera exterior y estufas de leña en Hofors
 
 133.025 € · Hofors, Gästrikland, Sweden · 200 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-28
@@ -1032,6 +1096,54 @@ https://realhunt.co/es/deal/se-glimakra-villa-142k-gr795
 Gran villa roja de 190 m² más 129 m² de espacio secundario en Domsjö, Örnsköldsvik. Tiene ocho habitaciones, seis de ellas dormitorios, cocina blanca y luminosa con isla abierta al comedor, dos salones (uno con chimenea) y una amplia terraza de madera hacia el jardín con frutales antiguos. Tejado metálico de 2011, suelo radiante en algunas zonas, garaje y taller, en parcela de 1.496 m². Precio: 1.600.000 SEK (unos 142.400 €).
 
 https://realhunt.co/es/deal/se-domsjo-villa-142k-fp501
+
+### Villa de 1909 reformada con gusto cerca del mar en Torsås
+
+159.719 € · Torsås, Kalmar County, Sweden · 160 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Villa con carácter de 1909, con 160 m², techos altos y reformas hechas con mucho gusto. El salón comedor verde tiene suelos anchos en tono roble y chimenea de ladrillo visto; hay estufa de cerámica, despacho con paneles y ventanas a tres lados y un dormitorio en el mirador. Baño elegante de estilo actual, aseo de invitados y una cocina alegre con frentes estampados. La frondosa parcela con jardín de 1.742 m² da a un bosque y tiene edificio auxiliar, garaje, sótano y casita de juegos. El mar está a un corto paseo. La calefacción es por caldera de leña. Precio: 1.795.000 SEK (unos 159.700 €).
+
+https://realhunt.co/es/deal/se-torsas-villa-160k-rv160
+
+### Casa roja de Småland de 1860 con terraza cubierta de parras
+
+168.617 € · Älmeboda, Tingsryd, Sweden · 173 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Casa roja de madera de 1860 con 173 m² en una parcela con jardín de 2.262 m², al borde del bosque en Kuramåla. Se ha reformado por etapas en los últimos 15 a 20 años y conserva paredes de troncos, vigas y suelos de tabla. Cocina con antigua cocina de leña, gran salón comedor con chimenea de inserto, segunda sala con fuego abierto y baño alicatado sobrio con suelo radiante. Dos dormitorios muy grandes y una parte de la planta alta que aún se usa como almacén. Galería acristalada, gran terraza cubierta, garaje de 2007 con ducha y lavadero, un edificio auxiliar con almacén y una pequeña cabaña con calefacción para invitados. Bomba de calor de 2022 y fibra. Precio: 1.895.000 SEK (unos 168.600 €).
+
+https://realhunt.co/es/deal/se-almeboda-farmhouse-169k-km173
+
+### Villa roja de 1933 con vigas vistas y porche en lo alto de Nybro
+
+175.736 € · Nybro, Småland, Sweden · 175 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Villa roja de madera de 1933 con mucha personalidad, en alto sobre una parcela con jardín de 1.430 m² en una zona apreciada de Nybro. El salón tiene vigas pintadas y chimenea, los suelos de tabla recorren el vestíbulo y el comedor, y arriba hay un amplio espacio abierto con cerchas oscuras. Tres dormitorios, dos baños, cocina rústica, gran porche cubierto, balcón, cobertizo en el jardín y bodega con botellero. Las ventanas originales están restauradas y la casa tiene calefacción urbana y certificado energético C. El aeropuerto de Kalmar está a 23 km. Precio: 1.975.000 SEK (unos 175.700 €).
+
+https://realhunt.co/es/deal/se-nybro-villa-176k-gg175
+
+### Villa de troncos con interiores llenos de color cerca de Mora
+
+204.209 € · Våmhus, Mora, Sweden · 166 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Sólida villa de troncos de 166 m² en Våmhus, Dalarna, a unos 20 minutos de Mora y de las pistas de Grönklitt. Habitaciones actualizadas y llenas de color: comedor y salón en torno a una chimenea, cocina blanca con encimera de 2020 y distribuidor superior con estufa de hierro. Cuatro dormitorios, baño reformado en 2014 y galería arriba con vistas hacia las colinas. Terraza de 2019, parcela con jardín de 1.215 m² con invernadero y bancales, garaje y bodega en el sótano. Tejado de 2004, triple cristal de 2009 y bomba de calor aire-agua de 2021. Precio: 2.295.000 SEK (unos 204.200 €).
+
+https://realhunt.co/es/deal/se-vamhus-log-house-204k-av166
+
+### Villa en alto con vistas al lago y parcela extra en Molkom
+
+222.005 € · Molkom, Karlstad, Sweden · 191 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Villa reformada de 191 m² en lo alto, sobre el lago Molkomsjön, que se vende con la parcela vecina de 912 m². Tejado y ventanas nuevas de 2025, cocina blanca con isla y tiradores de latón, y un largo salón comedor con chimenea y amplias vistas al agua. Cuatro dormitorios, baño con estilo, aseo de invitados y planta baja con segunda sala. Balcón largo, terraza cubierta en el jardín, invernadero, garaje y cargador para coche. El paseo junto al lago y una playa de arena con embarcadero quedan a poca distancia a pie, y Karlstad está a unos 25 minutos en coche. Precio: 2.495.000 SEK (unos 222.000 €).
+
+https://realhunt.co/es/deal/se-molkom-villa-222k-bs191
+
+### Gran villa de campo con ventanas de arco y jacuzzi cerca de Nysäter
+
+238.022 € · Nysäter, Säffle, Sweden · 242 m² · 4 dormitorios · nota RealHunt 85 · añadida el 2026-12-29
+
+Elegante villa de 242 m² en 1,1 hectáreas de terreno sobre campos abiertos en Värmland. El salón tiene ventanas de arco, parqué en espiga, molduras y una estufa de cerámica decorada (arriba hay otra chimenea en uso); la cocina rústica verde, reformada en 2021-22, tiene isla de granito y mirador con vistas a los prados. Baño con jacuzzi, escalera de roble, balcón y gran terraza cubierta. Calefacción geotérmica, paneles solares nuevos con batería y certificado energético A. Jardín con frutales y cenador, almacén, hórreo de madera, bodega y una antigua herrería en mal estado. Karlstad queda a unos 35 minutos. Precio: 2.675.000 SEK (unos 238.000 €).
+
+https://realhunt.co/es/deal/se-nysater-villa-238k-tg242
 
 ### Villa con una segunda casa, garajes y bosque cerca en Los
 

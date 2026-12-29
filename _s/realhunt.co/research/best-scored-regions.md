@@ -49,6 +49,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Gauteng | South Africa | 55 | 85 | 93 | €142,847 | €479 |
 | São Paulo | Brazil | 33 | 85 | 93 | €231,415 | €737 |
 | Almería | Spain | 31 | 85 | 95 | €139,950 | €959 |
+| Kalmar County | Sweden | 20 | 85 | 88 | €84,598 | €636 |
 | Västerbotten | Sweden | 15 | 85 | 92 | €56,420 | €492 |
 | Ohio | United States | 14 | 85 | 95 | €172,739 | €997 |
 | Ariège | France | 12 | 85 | 87 | €109,000 | €939 |
@@ -72,7 +73,6 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Indiana | United States | 25 | 84 | 91 | €148,543 | €904 |
 | Niigata | Japan | 24 | 84 | 90 | €74,729 | €349 |
 | Värmland | Sweden | 24 | 84 | 90 | €75,692 | €738 |
-| Kalmar County | Sweden | 19 | 84 | 88 | €73,780 | €620 |
 | Mississippi | United States | 18 | 84 | 93 | €213,939 | €1,180 |
 | Kronoberg | Sweden | 15 | 84 | 88 | €78,120 | €659 |
 | Missouri | United States | 14 | 84 | 89 | €205,437 | €860 |
@@ -211,7 +211,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,458 chosen listings (33% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,472 chosen listings (32% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

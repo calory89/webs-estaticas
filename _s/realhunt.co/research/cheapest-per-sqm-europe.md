@@ -2,7 +2,7 @@
 
 The home with the lowest asking price per square metre in Europe on RealHunt is Brick holiday lodge with a sauna and its own beach on the Daugava in Naudiši, Krāslava: €62,000 for 540 m², €115/m². By country, the lowest median price per m² is in Latvia (€301/m²), Romania (€527/m²), Serbia (€527/m²), and the highest in the Netherlands (€4,286/m²).
 
-From 2,776 homes in 24 European countries whose listing gives a size of at least 20 m², each checked by a person, 29 December 2026.
+From 2,790 homes in 24 European countries whose listing gives a size of at least 20 m², each checked by a person, 29 December 2026.
 
 Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.csv
 
@@ -44,7 +44,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 | Bulgaria | 32 | €602 | €155 |
 | Estonia | 24 | €627 | €215 |
 | Finland | 42 | €672 | €274 |
-| Sweden | 315 | €697 | €148 |
+| Sweden | 329 | €720 | €148 |
 | Denmark | 696 | €736 | €123 |
 | Poland | 69 | €819 | €130 |
 | Slovenia | 22 | €1,040 | €148 |
@@ -65,7 +65,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,458 chosen listings (33% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,472 chosen listings (32% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Price per m² is the asking price divided by the size the listing gives. Homes under 20 m² and homes without a size are left out. Sizes are those of the listing and can be measured in different ways from one country to another.
 - Europe here means the countries of Europe, Cyprus included. Countries with fewer than 3 homes with a size are left out of the country table.

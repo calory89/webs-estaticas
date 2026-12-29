@@ -2,7 +2,7 @@
 
 La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Albergue de vacaciones de ladrillo con sauna y playa propia en el Daugava, en Naudiši, Krāslava: 62.000 € por 540 m², 115 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Rumanía (527 €/m²) y Serbia (527 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 2.776 casas de 24 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 29 de diciembre de 2026.
+A partir de 2.790 casas de 24 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 29 de diciembre de 2026.
 
 Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
@@ -44,7 +44,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Bulgaria | 32 | 602 € | 155 € |
 | Estonia | 24 | 627 € | 215 € |
 | Finlandia | 42 | 672 € | 274 € |
-| Suecia | 315 | 697 € | 148 € |
+| Suecia | 329 | 720 € | 148 € |
 | Dinamarca | 696 | 736 € | 123 € |
 | Polonia | 69 | 819 € | 130 € |
 | Eslovenia | 22 | 1.040 € | 148 € |
@@ -65,7 +65,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.458 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.472 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - El precio por m² es el precio de salida dividido por la superficie que da el anuncio. Se dejan fuera las casas de menos de 20 m² y las que no indican superficie. Las superficies son las del anuncio y pueden medirse de forma distinta según el país.
 - Europa son aquí los países de Europa, Chipre incluido. Los países con menos de 3 casas con superficie no aparecen en la tabla por país.

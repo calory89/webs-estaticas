@@ -36,7 +36,7 @@ Tax on rental income: Non-resident individuals pay 30% tax on net rental income 
 - [€77,858 · Bright 214 m² Villa with 2025 Kitchen, Glazed Terrace and Sauna in Väja](https://realhunt.co/deal/se-vaja-villa-78k-pv031) · Väja, Kramfors, Sweden · score 92 · 214 m² · 5 bed
 - [€59,000 · Two-apartment house with river swimming spots and geothermal heat](https://realhunt.co/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Sweden · score 92 · 156 m² · 4 bed
 
-[All 328 homes in Sweden](https://realhunt.co/homes/sweden)
+[All 342 homes in Sweden](https://realhunt.co/homes/sweden)
 
 [Costs, taxes and sources for Sweden](https://realhunt.co/costs/sweden) · [Buying-cost calculator for Sweden](https://realhunt.co/buying-costs/sweden) · [Can I buy there? Rules by nationality](https://realhunt.co/can-i-buy)
 

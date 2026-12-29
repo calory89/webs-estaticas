@@ -2,7 +2,7 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Alemania (57 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
 
-A partir de 4.458 anuncios revisados por una persona, a 29 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 4.472 anuncios revisados por una persona, a 29 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
 Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
@@ -91,7 +91,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Dinamarca | 271 | 151 m² | 866 € | 4 | [Casa de 6 dormitorios bien conservada con jardín y garaje en Roslev, Jutlandia Occidental](https://realhunt.co/es/deal/dk-roslev-brick-house-garden-114k), 113.900 €, nota 93 |
 | Francia | 233 | 121 m² | 1.095 € | 3 | [Casa de 1900 totalmente renovada de 250 m² con cinco dormitorios en La Courtine, Creuse](https://realhunt.co/es/deal/fr-la-courtine-149k-115059), 149.000 €, nota 89 |
 | España | 143 | 116 m² | 1.333 € | 3 | [Casa alpujarreña reformada de cuatro dormitorios con porche soleado y vistas al mar y a la montaña en Nechite](https://realhunt.co/es/deal/es-nechite-145k-256936), 145.000 €, nota 91 |
-| Suecia | 94 | 120 m² | 1.125 € | 3 | [Villa con carácter de 218 m², bar propio, tres baños y jacuzzi en Escania](https://realhunt.co/es/deal/se-skanes-fagerhult-villa-105k-kv028), 104.552 €, nota 88 |
+| Suecia | 104 | 130 m² | 1.049 € | 3 | [Villa con carácter de 218 m², bar propio, tres baños y jacuzzi en Escania](https://realhunt.co/es/deal/se-skanes-fagerhult-villa-105k-kv028), 104.552 €, nota 88 |
 | Grecia | 85 | 88 m² | 1.528 € | 2 | [Casa de pueblo de tres dormitorios con terraza de parra y vistas al mar en Mesenia](https://realhunt.co/es/deal/gr-messinia-vasilitsi-sea-view-109k), 109.000 €, nota 93 |
 | Noruega | 77 | 66 m² | 2.462 € | 3 | [Casa renovada de tres plantas con gran terraza en Eidså](https://realhunt.co/es/deal/no-eidsa-house-117k-664477), 117.312 €, nota 91 |
 | Italia | 74 | 110 m² | 1.356 € | 2 | [Casa en buen estado con jardín y vistas en San Benedetto Belbo, Piamonte](https://realhunt.co/es/deal/it-san-benedetto-belbo-village-house-garden-views-145k), 145.000 €, nota 88 |
@@ -133,7 +133,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.458 anuncios escogidos (el 33% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.472 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Los tramos no se solapan: hasta 50.000 €; de 50.001 a 100.000 €; de 100.001 a 200.000 €.
 - La superficie y el precio por m² se muestran cuando al menos 3 casas del tramo indican su superficie. Un tramo vacío significa que RealHunt no tiene hoy ninguna casa ahí, no que no exista en el país.

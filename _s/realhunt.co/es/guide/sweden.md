@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 - [77.858 € · Villa luminosa de 214 m² con cocina de 2025, terraza acristalada y sauna en Väja](https://realhunt.co/es/deal/se-vaja-villa-78k-pv031) · Väja, Kramfors, Suecia · nota 92 · 214 m² · 5 dorm.
 - [59.000 € · Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica](https://realhunt.co/es/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Suecia · nota 92 · 156 m² · 4 dorm.
 
-[Las 328 casas en Suecia](https://realhunt.co/es/homes/sweden)
+[Las 342 casas en Suecia](https://realhunt.co/es/homes/sweden)
 
 [Gastos, impuestos y fuentes de Suecia](https://realhunt.co/es/costs/sweden) · [Calculadora de gastos de compra para Suecia](https://realhunt.co/es/buying-costs/sweden) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 

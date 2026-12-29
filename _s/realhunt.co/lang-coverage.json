@@ -7,25 +7,25 @@
    "by_kind": {
     "country": 31,
     "band": 81,
-    "gfeature": 17,
+    "gfeature": 16,
     "setting": 35,
-    "feature": 232,
+    "feature": 235,
     "beds": 39,
     "ccyBand": 18,
     "area": 9,
     "regionBand": 75,
     "gband": 2,
     "ptype": 9,
-    "near": 8,
+    "near": 7,
     "combo": 29,
-    "region": 50,
+    "region": 49,
     "town": 5
    },
    "by_country": {
     "united-states": 78,
     "denmark": 60,
-    "france": 45,
-    "spain": 65,
+    "france": 46,
+    "spain": 64,
     "greece": 43,
     "italy": 48,
     "south-africa": 29,
@@ -37,12 +37,12 @@
     "poland": 18,
     "panama": 17,
     "japan": 17,
-    "united-kingdom": 12,
+    "united-kingdom": 13,
     "finland": 14,
-    "bulgaria": 9,
+    "bulgaria": 10,
     "germany": 5,
     "estonia": 5,
-    "slovenia": 4,
+    "slovenia": 5,
     "netherlands": 1,
     "romania": 1,
     "uruguay": 1,
@@ -53,12 +53,12 @@
     "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 30,
-    "sweden": 22
+    "all countries": 28,
+    "sweden": 21
    },
-   "homes": 4457,
+   "homes": 4471,
    "homes_with_title": 4442,
-   "not_published": 1422,
+   "not_published": 1435,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -85,7 +85,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/sweden/kalmar-county",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/sweden/sodermanland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/smaland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -170,6 +178,10 @@
     },
     {
      "path": "/cheap-houses/with-garage-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-sweden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -287,18 +299,6 @@
     {
      "path": "/homes/latvia/village-houses",
      "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/riga",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-latvia",
-     "why": "buying rules of latvia not translated"
     }
    ],
    "sitemap": "sitemap-de.xml"
@@ -312,10 +312,10 @@
     "beds": 38,
     "ccyBand": 17,
     "area": 9,
-    "regionBand": 73,
+    "regionBand": 74,
     "gband": 2,
     "ptype": 9,
-    "region": 49,
+    "region": 48,
     "town": 3
    },
    "by_country": {
@@ -324,7 +324,7 @@
     "france": 21,
     "spain": 38,
     "greece": 18,
-    "italy": 23,
+    "italy": 24,
     "south-africa": 17,
     "norway": 12,
     "thailand": 11,
@@ -351,11 +351,11 @@
     "turkey": 1,
     "czech-republic": 1,
     "all countries": 3,
-    "sweden": 15
+    "sweden": 14
    },
-   "homes": 4457,
+   "homes": 4471,
    "homes_with_title": 4442,
-   "not_published": 1052,
+   "not_published": 1053,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -382,7 +382,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/sweden/kalmar-county",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/sweden/sodermanland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/smaland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -588,14 +596,6 @@
     {
      "path": "/homes/senegal/mbour/under-200000",
      "why": "buying rules of senegal not translated"
-    },
-    {
-     "path": "/homes/paraguay",
-     "why": "buying rules of paraguay not translated"
-    },
-    {
-     "path": "/homes/paraguay/under-100000",
-     "why": "buying rules of paraguay not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -605,25 +605,25 @@
    "by_kind": {
     "country": 31,
     "band": 81,
-    "gfeature": 17,
+    "gfeature": 16,
     "setting": 35,
-    "feature": 232,
+    "feature": 235,
     "beds": 39,
     "ccyBand": 18,
     "area": 9,
     "regionBand": 75,
     "gband": 2,
     "ptype": 9,
-    "near": 8,
+    "near": 7,
     "combo": 29,
-    "region": 50,
+    "region": 49,
     "town": 5
    },
    "by_country": {
     "united-states": 78,
     "denmark": 60,
-    "france": 45,
-    "spain": 65,
+    "france": 46,
+    "spain": 64,
     "greece": 43,
     "italy": 48,
     "south-africa": 29,
@@ -635,12 +635,12 @@
     "poland": 18,
     "panama": 17,
     "japan": 17,
-    "united-kingdom": 12,
+    "united-kingdom": 13,
     "finland": 14,
-    "bulgaria": 9,
+    "bulgaria": 10,
     "germany": 5,
     "estonia": 5,
-    "slovenia": 4,
+    "slovenia": 5,
     "netherlands": 1,
     "romania": 1,
     "uruguay": 1,
@@ -651,12 +651,12 @@
     "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 30,
-    "sweden": 22
+    "all countries": 28,
+    "sweden": 21
    },
-   "homes": 4457,
+   "homes": 4471,
    "homes_with_title": 4442,
-   "not_published": 1422,
+   "not_published": 1435,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -683,7 +683,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/sweden/kalmar-county",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/sweden/sodermanland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/smaland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -768,6 +776,10 @@
     },
     {
      "path": "/cheap-houses/with-garage-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-sweden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -884,18 +896,6 @@
     },
     {
      "path": "/homes/latvia/village-houses",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/riga",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-latvia",
      "why": "buying rules of latvia not translated"
     }
    ],
@@ -906,24 +906,24 @@
    "by_kind": {
     "country": 31,
     "band": 78,
-    "gfeature": 17,
-    "setting": 32,
-    "feature": 224,
+    "gfeature": 16,
+    "setting": 31,
+    "feature": 228,
     "beds": 38,
     "ccyBand": 17,
     "area": 9,
     "regionBand": 74,
     "gband": 2,
     "ptype": 9,
-    "near": 8,
+    "near": 7,
     "combo": 29,
-    "region": 49,
+    "region": 48,
     "town": 3
    },
    "by_country": {
     "united-states": 77,
     "denmark": 60,
-    "france": 45,
+    "france": 46,
     "spain": 62,
     "greece": 43,
     "italy": 47,
@@ -934,14 +934,14 @@
     "canada": 21,
     "brazil": 19,
     "poland": 18,
-    "panama": 15,
+    "panama": 14,
     "japan": 17,
-    "united-kingdom": 10,
+    "united-kingdom": 11,
     "finland": 12,
-    "bulgaria": 9,
+    "bulgaria": 10,
     "germany": 5,
     "estonia": 5,
-    "slovenia": 2,
+    "slovenia": 3,
     "netherlands": 1,
     "romania": 1,
     "uruguay": 1,
@@ -952,12 +952,12 @@
     "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 30,
-    "sweden": 20
+    "all countries": 28,
+    "sweden": 19
    },
-   "homes": 4457,
+   "homes": 4471,
    "homes_with_title": 4442,
-   "not_published": 1442,
+   "not_published": 1455,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -984,7 +984,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/sweden/kalmar-county",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/sweden/sodermanland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/smaland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1069,6 +1077,10 @@
     },
     {
      "path": "/cheap-houses/with-garage-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-sweden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1185,18 +1197,6 @@
     },
     {
      "path": "/homes/latvia/village-houses",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/riga",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-latvia",
      "why": "buying rules of latvia not translated"
     }
    ],
@@ -1207,24 +1207,24 @@
    "by_kind": {
     "country": 31,
     "band": 78,
-    "gfeature": 17,
-    "setting": 32,
-    "feature": 224,
+    "gfeature": 16,
+    "setting": 31,
+    "feature": 228,
     "beds": 38,
     "ccyBand": 17,
     "area": 9,
     "regionBand": 74,
     "gband": 2,
     "ptype": 9,
-    "near": 8,
+    "near": 7,
     "combo": 29,
-    "region": 49,
+    "region": 48,
     "town": 3
    },
    "by_country": {
     "united-states": 77,
     "denmark": 60,
-    "france": 45,
+    "france": 46,
     "spain": 62,
     "greece": 43,
     "italy": 47,
@@ -1235,14 +1235,14 @@
     "canada": 21,
     "brazil": 19,
     "poland": 18,
-    "panama": 15,
+    "panama": 14,
     "japan": 17,
-    "united-kingdom": 10,
+    "united-kingdom": 11,
     "finland": 12,
-    "bulgaria": 9,
+    "bulgaria": 10,
     "germany": 5,
     "estonia": 5,
-    "slovenia": 2,
+    "slovenia": 3,
     "netherlands": 1,
     "romania": 1,
     "uruguay": 1,
@@ -1253,12 +1253,12 @@
     "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 30,
-    "sweden": 20
+    "all countries": 28,
+    "sweden": 19
    },
-   "homes": 4457,
+   "homes": 4471,
    "homes_with_title": 4442,
-   "not_published": 1442,
+   "not_published": 1455,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -1285,7 +1285,15 @@
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
+     "path": "/homes/sweden/kalmar-county",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/sweden/sodermanland",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/sweden/smaland",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1370,6 +1378,10 @@
     },
     {
      "path": "/cheap-houses/with-garage-in-sweden",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/cheap-houses/in-the-mountains-in-sweden",
      "why": "a home without a title in this language, or a place without a vetted name"
     },
     {
@@ -1486,18 +1498,6 @@
     },
     {
      "path": "/homes/latvia/village-houses",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/homes/latvia/riga",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-garden-in-latvia",
-     "why": "buying rules of latvia not translated"
-    },
-    {
-     "path": "/cheap-houses/with-sauna-in-latvia",
      "why": "buying rules of latvia not translated"
     }
    ],
