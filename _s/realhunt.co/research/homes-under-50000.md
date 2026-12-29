@@ -2,9 +2,9 @@
 
 310 of the 4,458 homes on RealHunt cost €50,000 or less, and 61 cost €30,000 or less. Most are in Denmark (61), Sweden (38), Thailand (27). The region with the most is Pennsylvania, United States, with 8.
 
-Homes checked by a person and ready to live in, at their asking price on 28 December 2026. Countries and regions with fewer than 3 such homes are not listed.
+Homes checked by a person and ready to live in, at their asking price on 29 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
-Updated 28 December 2026. Source: RealHunt, https://realhunt.co/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.csv
+Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.csv
 
 ## The table
 

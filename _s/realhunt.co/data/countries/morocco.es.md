@@ -1,8 +1,8 @@
 # Casas baratas en Marruecos: datos clave y todas las casas de RealHunt
 
-A 28 de diciembre de 2026, RealHunt publica 4 casas en venta en Marruecos, revisadas una a una por una persona. En Marruecos, el precio de salida mediano de esas 4 casas es de 230.000 € (1.571 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 190.000 € y la más cara, 290.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Marruecos es solo orientativa.
+A 29 de diciembre de 2026, RealHunt publica 4 casas en venta en Marruecos, revisadas una a una por una persona. En Marruecos, el precio de salida mediano de esas 4 casas es de 230.000 € (1.571 € por m², calculado con las 4 casas de superficie conocida); la más barata cuesta 190.000 € y la más cara, 290.000 €. Con 4 casas la muestra es pequeña, así que la mediana de Marruecos es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/morocco · Actualizado el 28 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/morocco · Actualizado el 29 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/morocco.json · PDF: https://realhunt.co/data/countries/morocco.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/morocco.json · PDF: https:
 | Superficie mediana | 310 m² |
 | La más barata y la más cara | 190.000 € · 290.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 88 |
-| Fecha de estas cifras | 28 de diciembre de 2026 |
+| Fecha de estas cifras | 29 de diciembre de 2026 |
 
 ## Las 4 casas, de mejor a peor nota
 

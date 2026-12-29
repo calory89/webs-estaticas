@@ -1,8 +1,8 @@
 # Cheap homes in South Africa: key facts and every home on RealHunt
 
-On 28 December 2026, RealHunt lists 138 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 138 homes is €155,376 (€447 per m², from the 103 homes with a known size); the cheapest costs €21,997 and the most expensive €315,885. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
+On 29 December 2026, RealHunt lists 138 homes for sale in South Africa, each one checked by a person. In South Africa, the median asking price of those 138 homes is €155,376 (€447 per m², from the 103 homes with a known size); the cheapest costs €21,997 and the most expensive €315,885. Taxes and fees add about 3–9% to the price of a home in South Africa (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 28 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/south-africa · Updated 29 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https://realhunt.co/data/countries/south-africa.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/south-africa.json · PDF: https
 | Taxes and fees to buy | 3–9% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners, including non-residents, can buy and own freehold homes in South Africa on the same terms as citizens. Owning a home gives no right to live there, and a non-resident usually borrows at most 50% of the price from a South African bank, so at least half has to come from money brought in from abroad. |
 | Yearly property tax | Municipal property rates, set every year by each municipality as a rate in the rand on the municipal valuation of the home. By law the first R15,000 of the market value of a home is not rated, and many municipalities exempt more. |
-| Date of these figures | 28 December 2026 |
+| Date of these figures | 29 December 2026 |
 
 ## Costs and taxes
 

@@ -1,6 +1,6 @@
 Título: Viviendas en venta en México (9, desde 50.575 €) · RealHunt
 URL: https://realhunt.co/es/homes/mexico
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Viviendas en venta en México
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 20 de noviembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota50.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 96 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
-- [La más barata83.298 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 96 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/mazatlan-83298)
-- [Más metros por el dinero195.300 €Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago ChapalaEl Tepehuaje, Jalisco245 m² · 5 dorm. · 797 €/m² · 38 días en RealHunt](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
+- [Mejor nota50.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 97 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
+- [La más barata83.298 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 97 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/mazatlan-83298)
+- [Más metros por el dinero195.300 €Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago ChapalaEl Tepehuaje, Jalisco245 m² · 5 dorm. · 797 €/m² · 39 días en RealHunt](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
 
 RealHunt tiene hoy 9 viviendas en venta en México, con precios de 50.575 € a 216.600 €. La más barata cuesta 50.575 €: [Piso de 2 dormitorios en San Pedro Tlaquepaque, Jalisco](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575), en San Pedro Tlaquepaque (49 m², 2 dormitorios). El precio mediano es de 143.000 € (1.388 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 ¿Puedes comprar aquí? Lee esto primero
@@ -45,7 +45,7 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -53,15 +53,15 @@ Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/mexico/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Mexico)
 
-- [Nota 9350.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 96 días en RealHuntCuota de comunidad no indicada49 m², 2 dormitorios.](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
-- [Nota 88195.300 €Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago ChapalaEl Tepehuaje, Jalisco245 m² · 5 dorm. · 797 €/m² · 38 días en RealHuntSe pide MX$4.080.000 (aproximadamente €195.300).](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
-- [Nota 86216.600 €Casa colonial con piscina y jardín en Barrio de Santiago, centro de MéridaMérida, Yucatán160 m² · 2 dorm. · 1.354 €/m² · 38 días en RealHuntSe pide MX$4,450,000 (aproximadamente €216,600) por Casa Ya'axche', una casa colonial de una planta de 160 m² en un solar de 279 m² en Barrio de…](https://realhunt.co/es/deal/mx-merida-centro-colonial-house-pool-barrio-santiago-4-45m)
-- [Nota 8683.298 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 96 días en RealHuntCuota de comunidad no indicada60 m², 2 dormitorios.](https://realhunt.co/es/deal/mazatlan-83298)
-- [Nota 85152.100 €Casa de tres dormitorios en una urbanización cerrada con piscina y tenisEl Marqués, Querétaro146 m² · 3 dorm. · 1.042 €/m² · 38 días en RealHuntCuota de comunidad no indicadaSe pide MX$3.125.000 (aproximadamente €152.100) por una casa de dos plantas de tres años de antigüedad de aproximadamente 146 m² en Alleza…](https://realhunt.co/es/deal/mx-queretaro-el-marques-three-bed-house-pool-tennis-3-1m)
-- [Nota 8497.100 €Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de MazatlánMazatlán, Sinaloa65 m² · 2 dorm. · 1.494 €/m² · 84 días en RealHuntCuota de comunidad no indicadaPiso de 65 m² en Adora Residencial, urbanización privada y cerrada en Mazatlán: dos dormitorios, dos baños y aparcamiento cubierto, con piscina…](https://realhunt.co/es/deal/mx-mazatlan-97k-889034)
-- [Nota 8483.448 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.391 €/m² · 96 días en RealHuntCuota de comunidad no indicadaApartamento de 60 m² con dos dormitorios en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-83448)
-- [Nota 82160.200 €Casa de tres dormitorios en un complejo amurallado con piscinaPuerto Vallarta, Jalisco94 m² · 3 dorm. · 1.704 €/m² · 40 días en RealHuntCuota de comunidad no indicadaPrecio solicitado MX$3.250.000 (aproximadamente €160.200), y el anuncio dice que el precio es negociable, por una casa de dos pisos de…](https://realhunt.co/es/deal/mx-puerto-vallarta-three-bed-house-pool-condo-3-25m)
-- [Nota 81143.000 €Casa de tres dormitorios en una comunidad privada con piscinaMazatlán, Sinaloa75 m² · 3 dorm. · 1.907 €/m² · 40 días en RealHuntCuota de comunidad no indicadaPidiendo MX$2.900.000 (aproximadamente 143.000 €) por una casa de dos plantas de aproximadamente 75 m² en Coto San Julio, un conjunto privado en…](https://realhunt.co/es/deal/mx-mazatlan-three-bed-house-gated-pool-2-9m)
+- [Nota 9350.575 €Piso de 2 dormitoriosSan Pedro Tlaquepaque, Jalisco49 m² · 2 dorm. · 1.032 €/m² · 97 días en RealHuntCuota de comunidad no indicada49 m², 2 dormitorios.](https://realhunt.co/es/deal/san-pedro-tlaquepaque-50575)
+- [Nota 88195.300 €Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago ChapalaEl Tepehuaje, Jalisco245 m² · 5 dorm. · 797 €/m² · 39 días en RealHuntSe pide MX$4.080.000 (aproximadamente €195.300).](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m)
+- [Nota 86216.600 €Casa colonial con piscina y jardín en Barrio de Santiago, centro de MéridaMérida, Yucatán160 m² · 2 dorm. · 1.354 €/m² · 39 días en RealHuntSe pide MX$4,450,000 (aproximadamente €216,600) por Casa Ya'axche', una casa colonial de una planta de 160 m² en un solar de 279 m² en Barrio de…](https://realhunt.co/es/deal/mx-merida-centro-colonial-house-pool-barrio-santiago-4-45m)
+- [Nota 8683.298 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.388 €/m² · 97 días en RealHuntCuota de comunidad no indicada60 m², 2 dormitorios.](https://realhunt.co/es/deal/mazatlan-83298)
+- [Nota 85152.100 €Casa de tres dormitorios en una urbanización cerrada con piscina y tenisEl Marqués, Querétaro146 m² · 3 dorm. · 1.042 €/m² · 39 días en RealHuntCuota de comunidad no indicadaSe pide MX$3.125.000 (aproximadamente €152.100) por una casa de dos plantas de tres años de antigüedad de aproximadamente 146 m² en Alleza…](https://realhunt.co/es/deal/mx-queretaro-el-marques-three-bed-house-pool-tennis-3-1m)
+- [Nota 8497.100 €Piso de 2 dormitorios y 2 baños con piscina en un residencial cerrado de MazatlánMazatlán, Sinaloa65 m² · 2 dorm. · 1.494 €/m² · 85 días en RealHuntCuota de comunidad no indicadaPiso de 65 m² en Adora Residencial, urbanización privada y cerrada en Mazatlán: dos dormitorios, dos baños y aparcamiento cubierto, con piscina…](https://realhunt.co/es/deal/mx-mazatlan-97k-889034)
+- [Nota 8483.448 €Piso de 2 dormitoriosMazatlán, Sinaloa60 m² · 2 dorm. · 1.391 €/m² · 97 días en RealHuntCuota de comunidad no indicadaApartamento de 60 m² con dos dormitorios en Mazatlán, Sinaloa.](https://realhunt.co/es/deal/mazatlan-83448)
+- [Nota 82160.200 €Casa de tres dormitorios en un complejo amurallado con piscinaPuerto Vallarta, Jalisco94 m² · 3 dorm. · 1.704 €/m² · 41 días en RealHuntCuota de comunidad no indicadaPrecio solicitado MX$3.250.000 (aproximadamente €160.200), y el anuncio dice que el precio es negociable, por una casa de dos pisos de…](https://realhunt.co/es/deal/mx-puerto-vallarta-three-bed-house-pool-condo-3-25m)
+- [Nota 81143.000 €Casa de tres dormitorios en una comunidad privada con piscinaMazatlán, Sinaloa75 m² · 3 dorm. · 1.907 €/m² · 41 días en RealHuntCuota de comunidad no indicadaPidiendo MX$2.900.000 (aproximadamente 143.000 €) por una casa de dos plantas de aproximadamente 75 m² en Coto San Julio, un conjunto privado en…](https://realhunt.co/es/deal/mx-mazatlan-three-bed-house-gated-pool-2-9m)
 
 ### Compara las 9 viviendas, de más barata a más cara
 
@@ -177,4 +177,4 @@ Estos anuncios proceden de casasyterrenos.com (9). RealHunt no es una inmobiliar
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en México](https://realhunt.co/es/sitemap/mexico)
 
 ---
-Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/mexico (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

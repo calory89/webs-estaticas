@@ -1,6 +1,6 @@
 Título: Casas en venta en Ecuador (18, desde 41.052 €) · RealHunt
 URL: https://realhunt.co/es/homes/ecuador
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Ecuador
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota66.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · 22 días en RealHunt](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
-- [La más barata41.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · 22 días en RealHunt](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
-- [Más metros por el dinero61.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · 22 días en RealHunt](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
+- [Mejor nota66.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · 23 días en RealHunt](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
+- [La más barata41.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · 23 días en RealHunt](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
+- [Más metros por el dinero61.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · 23 días en RealHunt](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
 
 RealHunt tiene hoy 18 casas en venta en Ecuador, con precios de 41.052 € a 132.023 €. La más barata cuesta 41.052 €: [Casa de 5 dormitorios en una comunidad privada en Guayaquil](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2), en Los Claveles (160 m², 5 dormitorios). El precio mediano es de 68.380 € (542 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 93
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,24 +43,24 @@ Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Ecuador)
 
-- [Nota 9366.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · 22 días en RealHuntUna casa familiar espaciosa de 240 m² en una parcela de 104 m² en La Prosperina, Guayaquil, distribuida en varios niveles, con garaje para 2…](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
-- [Nota 9241.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · 22 días en RealHuntUna casa de 160 m² en una parcela de 122 m² en la comunidad privada Los Claveles en Guayaquil, con seguridad, perímetro cerrado, garaje, salas de…](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
-- [Nota 9261.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · 22 días en RealHuntUna casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda…](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
-- [Nota 9053.414 €Casa de 3 plantas con patio cubierto en una comunidad cerradaPomasqui, Quito132 m² · 3 dorm. · 405 €/m² · 25 días en RealHuntUna casa de tres plantas de 132 m² en una comunidad cerrada en Pomasqui, al norte de Quito.](https://realhunt.co/es/deal/ec-pomasqui-house-53k-zuo1)
-- [Nota 9087.172 €Casa moderna de 4 dormitorios con sauna y terraza de barbacoaQuito, Pichincha215 m² · 4 dorm. · 405 €/m² · 22 días en RealHuntUna casa moderna de 215 m² en una parcela de 246 m² en Quito, con 4 dormitorios, 5 cuartos de baño, 2 plazas de aparcamiento, una terraza con zona…](https://realhunt.co/es/deal/ec-quito-house-83k-6yxm)
-- [Nota 89132.023 €Villa lista para entrar a vivir de 3 dormitorios con piscina privada y despachoGuayaquil, Guayas160 m² · 3 dorm. · 825 €/m² · 30 días en RealHuntEsta villa lista para entrar a vivir es una casa moderna en una comunidad cerrada.](https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k)
-- [Nota 85Nueva56.223 €Piso en planta baja de 140 m² con tres dormitorios en Urdenor 2, norte de GuayaquilGuayaquil140 m² · 3 dorm. · 402 €/m² · 8 días en RealHuntUn piso en planta baja de 140 m² en Urdenor 2, norte de Guayaquil (Ecuador), junto a Ciudad Colón y cerca de escuelas, la zona bancaria…](https://realhunt.co/es/deal/ec-guayaquil-flat-56k-hqq6)
-- [Nota 85Rebajada un 4 %52.653 €Casa de dos plantas con tres dormitorios, estudio y balcón en La Fragata, GuayaquilGuayaquil139 m² · 3 dorm. · 379 €/m² · 8 días en RealHuntUna casa de dos plantas de 139 m² en una parcela de 78 m² en la avenida principal de La Fragata en Guayaquil (Ecuador), frente a Esteros.](https://realhunt.co/es/deal/ec-guayaquil-house-55k-41ev)
-- [Nota 84Rebajada un 5 %84.548 €Casa de una planta amueblada con área de barbacoa y pequeña unidad comercialManta225 m² · 3 dorm. · 376 €/m² · 8 días en RealHuntUna casa de una planta amueblada de 225 m² en el barrio Elegole de Manta, en la costa del Pacífico de Ecuador, cerca de la escuela León de Judá…](https://realhunt.co/es/deal/ec-manta-house-89k-hijn)
-- [Nota 82Nueva75.856 €Casa de dos plantas con garaje y armarios empotrados en la urbanización Mi Lote, norte de GuayaquilGuayaquil140 m² · 3 dorm. · 542 €/m² · 8 días en RealHuntUna casa de dos plantas de 140 m² en una parcela de 96 m² (8 por 12 m) en la urbanización Mi Lote, norte de Guayaquil (Ecuador).](https://realhunt.co/es/deal/ec-guayaquil-house-76k-iwjq)
-- [Nota 82Rebajada un 5 %64.523 €Casa de tres dormitorios con tres plazas de aparcamiento en un complejo vigilado con piscinaQuito144 m² · 3 dorm. · 448 €/m² · 8 días en RealHuntUna casa de 144 m² en Quito con tres dormitorios, tres baños, tres plazas de aparcamiento y una trastero, en un complejo con piscina, zona de…](https://realhunt.co/es/deal/ec-quito-house-68k-7ysx)
-- [Nota 82Nueva77.428 €Casa de dos plantas con 3 dormitorios en excelente estado en una comunidad privada en Pomasqui, QuitoSirahi I, Quito111 m² · 3 dorm. · 698 €/m² · 14 días en RealHuntUna casa de dos plantas en la comunidad privada Sirahi I en Pomasqui, en excelente estado y lista para ocupar.](https://realhunt.co/es/deal/ec-sirahi-i-house-77k-flw1)
-- [Nota 82Nueva68.380 €Casa adosada nueva de 3 dormitorios con 3,5 bañosSalitre, Guayas106 m² · 3 dorm. · 645 €/m² · 14 días en RealHuntUna casa de 106 m² con 3 dormitorios y 3,5 baños en una parcela de 100 m² en la urbanización Málaga II en Salitre, con cisterna de agua y garaje…](https://realhunt.co/es/deal/ec-salitre-house-68k-k7ji)
-- [Nota 81Nueva87.458 €Casa adosada de cuatro dormitorios en la comunidad cerrada Brisas de Santay, DuránDurán, Guayas161 m² · 4 dorm. · 543 €/m² · 8 días en RealHuntComunidad 20 dólares al mesUna casa adosada de dos plantas de 160,7 m² en una parcela de 105,7 m² en Brisas de Santay, una comunidad privada en Durán (al otro lado del río…](https://realhunt.co/es/deal/ec-duran-house-87k-bv23)
-- [Nota 81Nueva75.856 €Casa de tres pisos de 2014 con terraza en una comunidad cerrada con seguridad 24 horasLlano Grande, Quito130 m² · 3 dorm. · 584 €/m² · 8 días en RealHuntComunidad 40 dólares al mesUna casa bien mantenida de tres pisos de 130 m² construida en 2014 en una comunidad cerrada en Llano Grande, norte de Quito, con seguridad 24/7…](https://realhunt.co/es/deal/ec-quito-house-76k-kd2r)
-- [Nota 81Nueva56.101 €Casa de dos plantas con tres dormitorios en una calle cerrada en Mucho Lote 1, detrás de Mall del NorteGuayaquil100 m² · 3 dorm. · 561 €/m² · 8 días en RealHuntUna casa de dos plantas de 99,6 m² en una parcela de 72 m² en una calle peatonal cerrada en la sexta etapa de Mucho Lote 1, norte de Guayaquil…](https://realhunt.co/es/deal/ec-guayaquil-house-56k-y7jf)
-- [Nota 81Nueva60.685 €Casa de 3 dormitorios en parcela grande a minutos de la playa en PlayasGeneral Villamil, Playas81 m² · 3 dorm. · 749 €/m² · 14 días en RealHuntUna casa acogedora de 81 m² con 3 dormitorios en una parcela de 387 m² en Barrio Ecuador, General Villamil Playas, a pocos minutos de la playa y…](https://realhunt.co/es/deal/ec-general-villamil-house-61k-37i7)
-- [Nota 80Nueva75.837 €Casa de 134 m² con terraza y dos plazas de aparcamiento en una comunidad seguraCalderón, Quito134 m² · 3 dorm. · 566 €/m² · 8 días en RealHuntUna casa de 134 m² en una comunidad con vigilante, sala comunitaria y zona de juegos en Calderón, norte de Quito.](https://realhunt.co/es/deal/ec-quito-house-76k-wp2s)
+- [Nota 9366.040 €Casa espaciosa de 5 dormitorios en varios nivelesLa Prosperina, Guayaquil240 m² · 5 dorm. · 275 €/m² · 23 días en RealHuntUna casa familiar espaciosa de 240 m² en una parcela de 104 m² en La Prosperina, Guayaquil, distribuida en varios niveles, con garaje para 2…](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d)
+- [Nota 9241.052 €Casa de 5 dormitorios en una comunidad privada en GuayaquilLos Claveles, Guayaquil160 m² · 5 dorm. · 257 €/m² · 23 días en RealHuntUna casa de 160 m² en una parcela de 122 m² en la comunidad privada Los Claveles en Guayaquil, con seguridad, perímetro cerrado, garaje, salas de…](https://realhunt.co/es/deal/ec-los-claveles-house-41k-2in2)
+- [Nota 9261.426 €Casa esquinera de tres plantas con 7 dormitorios en el sur de GuayaquilGuayaquil, Guayas202 m² · 7 dorm. · 304 €/m² · 23 días en RealHuntUna casa esquinera de tres plantas de 202 m² en una parcela de 96 m² en el sur de Guayaquil, con 7 dormitorios, adecuada para una vivienda…](https://realhunt.co/es/deal/ec-southern-guayaquil-house-61k-azyq)
+- [Nota 9053.414 €Casa de 3 plantas con patio cubierto en una comunidad cerradaPomasqui, Quito132 m² · 3 dorm. · 405 €/m² · 26 días en RealHuntUna casa de tres plantas de 132 m² en una comunidad cerrada en Pomasqui, al norte de Quito.](https://realhunt.co/es/deal/ec-pomasqui-house-53k-zuo1)
+- [Nota 9087.172 €Casa moderna de 4 dormitorios con sauna y terraza de barbacoaQuito, Pichincha215 m² · 4 dorm. · 405 €/m² · 23 días en RealHuntUna casa moderna de 215 m² en una parcela de 246 m² en Quito, con 4 dormitorios, 5 cuartos de baño, 2 plazas de aparcamiento, una terraza con zona…](https://realhunt.co/es/deal/ec-quito-house-83k-6yxm)
+- [Nota 89132.023 €Villa lista para entrar a vivir de 3 dormitorios con piscina privada y despachoGuayaquil, Guayas160 m² · 3 dorm. · 825 €/m² · 31 días en RealHuntEsta villa lista para entrar a vivir es una casa moderna en una comunidad cerrada.](https://realhunt.co/es/deal/ec-guayaquil-move-ready-villa-pool-office-132k)
+- [Nota 85Nueva56.223 €Piso en planta baja de 140 m² con tres dormitorios en Urdenor 2, norte de GuayaquilGuayaquil140 m² · 3 dorm. · 402 €/m² · 9 días en RealHuntUn piso en planta baja de 140 m² en Urdenor 2, norte de Guayaquil (Ecuador), junto a Ciudad Colón y cerca de escuelas, la zona bancaria…](https://realhunt.co/es/deal/ec-guayaquil-flat-56k-hqq6)
+- [Nota 85Rebajada un 4 %52.653 €Casa de dos plantas con tres dormitorios, estudio y balcón en La Fragata, GuayaquilGuayaquil139 m² · 3 dorm. · 379 €/m² · 9 días en RealHuntUna casa de dos plantas de 139 m² en una parcela de 78 m² en la avenida principal de La Fragata en Guayaquil (Ecuador), frente a Esteros.](https://realhunt.co/es/deal/ec-guayaquil-house-55k-41ev)
+- [Nota 84Rebajada un 5 %84.548 €Casa de una planta amueblada con área de barbacoa y pequeña unidad comercialManta225 m² · 3 dorm. · 376 €/m² · 9 días en RealHuntUna casa de una planta amueblada de 225 m² en el barrio Elegole de Manta, en la costa del Pacífico de Ecuador, cerca de la escuela León de Judá…](https://realhunt.co/es/deal/ec-manta-house-89k-hijn)
+- [Nota 82Nueva75.856 €Casa de dos plantas con garaje y armarios empotrados en la urbanización Mi Lote, norte de GuayaquilGuayaquil140 m² · 3 dorm. · 542 €/m² · 9 días en RealHuntUna casa de dos plantas de 140 m² en una parcela de 96 m² (8 por 12 m) en la urbanización Mi Lote, norte de Guayaquil (Ecuador).](https://realhunt.co/es/deal/ec-guayaquil-house-76k-iwjq)
+- [Nota 82Rebajada un 5 %64.523 €Casa de tres dormitorios con tres plazas de aparcamiento en un complejo vigilado con piscinaQuito144 m² · 3 dorm. · 448 €/m² · 9 días en RealHuntUna casa de 144 m² en Quito con tres dormitorios, tres baños, tres plazas de aparcamiento y una trastero, en un complejo con piscina, zona de…](https://realhunt.co/es/deal/ec-quito-house-68k-7ysx)
+- [Nota 8277.428 €Casa de dos plantas con 3 dormitorios en excelente estado en una comunidad privada en Pomasqui, QuitoSirahi I, Quito111 m² · 3 dorm. · 698 €/m² · 15 días en RealHuntUna casa de dos plantas en la comunidad privada Sirahi I en Pomasqui, en excelente estado y lista para ocupar.](https://realhunt.co/es/deal/ec-sirahi-i-house-77k-flw1)
+- [Nota 8268.380 €Casa adosada nueva de 3 dormitorios con 3,5 bañosSalitre, Guayas106 m² · 3 dorm. · 645 €/m² · 15 días en RealHuntUna casa de 106 m² con 3 dormitorios y 3,5 baños en una parcela de 100 m² en la urbanización Málaga II en Salitre, con cisterna de agua y garaje…](https://realhunt.co/es/deal/ec-salitre-house-68k-k7ji)
+- [Nota 81Nueva87.458 €Casa adosada de cuatro dormitorios en la comunidad cerrada Brisas de Santay, DuránDurán, Guayas161 m² · 4 dorm. · 543 €/m² · 9 días en RealHuntComunidad 20 dólares al mesUna casa adosada de dos plantas de 160,7 m² en una parcela de 105,7 m² en Brisas de Santay, una comunidad privada en Durán (al otro lado del río…](https://realhunt.co/es/deal/ec-duran-house-87k-bv23)
+- [Nota 81Nueva75.856 €Casa de tres pisos de 2014 con terraza en una comunidad cerrada con seguridad 24 horasLlano Grande, Quito130 m² · 3 dorm. · 584 €/m² · 9 días en RealHuntComunidad 40 dólares al mesUna casa bien mantenida de tres pisos de 130 m² construida en 2014 en una comunidad cerrada en Llano Grande, norte de Quito, con seguridad 24/7…](https://realhunt.co/es/deal/ec-quito-house-76k-kd2r)
+- [Nota 81Nueva56.101 €Casa de dos plantas con tres dormitorios en una calle cerrada en Mucho Lote 1, detrás de Mall del NorteGuayaquil100 m² · 3 dorm. · 561 €/m² · 9 días en RealHuntUna casa de dos plantas de 99,6 m² en una parcela de 72 m² en una calle peatonal cerrada en la sexta etapa de Mucho Lote 1, norte de Guayaquil…](https://realhunt.co/es/deal/ec-guayaquil-house-56k-y7jf)
+- [Nota 8160.685 €Casa de 3 dormitorios en parcela grande a minutos de la playa en PlayasGeneral Villamil, Playas81 m² · 3 dorm. · 749 €/m² · 15 días en RealHuntUna casa acogedora de 81 m² con 3 dormitorios en una parcela de 387 m² en Barrio Ecuador, General Villamil Playas, a pocos minutos de la playa y…](https://realhunt.co/es/deal/ec-general-villamil-house-61k-37i7)
+- [Nota 80Nueva75.837 €Casa de 134 m² con terraza y dos plazas de aparcamiento en una comunidad seguraCalderón, Quito134 m² · 3 dorm. · 566 €/m² · 9 días en RealHuntUna casa de 134 m² en una comunidad con vigilante, sala comunitaria y zona de juegos en Calderón, norte de Quito.](https://realhunt.co/es/deal/ec-quito-house-76k-wp2s)
 
 ### Compara las 18 viviendas, de más barata a más cara
 
@@ -96,7 +96,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Precio mediano más bajo: Guayaquil, 56.223 € entre 6 viviendas. El más alto: Guayas, 87.458 € entre 4.
 - Extras que mencionan los anuncios: 3 con jardín, 12 con terraza, 13 con garaje, 2 con piscina, 1 con sauna.
 - Notas: de 80 a 93 sobre 98. La de mejor nota: [Casa espaciosa de 5 dormitorios en varios niveles en La Prosperina](https://realhunt.co/es/deal/ec-la-prosperina-house-66k-0h5d).
-- La más reciente, añadida el 20 de diciembre de 2026: [Piso en planta baja de 140 m² con tres dormitorios en Urdenor 2, norte de Guayaquil](https://realhunt.co/es/deal/ec-guayaquil-flat-56k-hqq6). 18 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 20 de diciembre de 2026: [Piso en planta baja de 140 m² con tres dormitorios en Urdenor 2, norte de Guayaquil](https://realhunt.co/es/deal/ec-guayaquil-flat-56k-hqq6). 17 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Qué compra tu dinero aquí
 
@@ -158,4 +158,4 @@ Estos anuncios proceden de green-acres.fr (16), ec.green-acres.com (2). RealHunt
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Ecuador](https://realhunt.co/es/sitemap/ecuador)
 
 ---
-Fuente: https://realhunt.co/es/homes/ecuador (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/ecuador (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

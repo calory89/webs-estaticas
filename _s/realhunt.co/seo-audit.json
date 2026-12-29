@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 16047,
-  "indexable": 15178,
+  "pages": 16049,
+  "indexable": 15180,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,12 +17,12 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 15154,
+  "pages_with_hreflang": 15156,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 14508,
-  "redirects": 3756,
+  "with_lastmod": 14510,
+  "redirects": 3754,
   "moved_stubs": 705
  },
  "failures": [],
@@ -130,14 +130,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4948,
+   "median_words": 4951,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 736,
-   "indexable": 736,
+   "pages": 737,
+   "indexable": 737,
    "noindex": 0,
    "median_words": 2270,
    "title_over_60": 3,
@@ -355,14 +355,14 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 6045,
+   "median_words": 6050,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 736,
-   "indexable": 736,
+   "pages": 737,
+   "indexable": 737,
    "noindex": 0,
    "median_words": 2593,
    "title_over_60": 2,
@@ -823,7 +823,7 @@
    "pages": 1505,
    "indexable": 1505,
    "noindex": 0,
-   "median_words": 1671,
+   "median_words": 1669,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1198,7 +1198,7 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 15176,
+   "pages with JSON-LD changed": 15178,
    "RealEstateListing: availability left out (advert not confirmed)": 806,
    "Article: image added from the share card": 52
   },
@@ -1245,7 +1245,7 @@
   ]
  },
  "spanish": {
-  "twins": 2949,
+  "twins": 2950,
   "groups": {
    "homes": {
     "pages": 4458,
@@ -1256,9 +1256,9 @@
     "spanish_pct": 0
    },
    "places": {
-    "pages": 2291,
-    "twins": 2291,
-    "words": 2393085,
+    "pages": 2292,
+    "twins": 2292,
+    "words": 2392360,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1273,7 +1273,7 @@
    "content": {
     "pages": 705,
     "twins": 698,
-    "words": 596357,
+    "words": 596362,
     "english": 256,
     "by_hand": 46,
     "spanish_pct": 99.96
@@ -1289,17 +1289,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 16047,
-   "indexable": 15178,
+   "checked": 16049,
+   "indexable": 15180,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 339,
-   "click_handler_instead_of_link": 4342,
+   "click_handler_instead_of_link": 4344,
    "year_in_title": 4,
    "keyword_stuffing": 17,
    "no_text_without_javascript": 1,
    "html_over_300kb": 2,
-   "near_identical_pages": 684,
+   "near_identical_pages": 694,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1346,7 +1346,7 @@
     "/cheap-houses/cabins-and-cottages-in-japan: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-japan.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
     "/cheap-houses/cabins-and-cottages-in-latvia: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-latvia.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector(",
     "/cheap-houses/cabins-and-cottages-in-norway: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 9 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "... 4302 more"
+    "... 4304 more"
    ],
    "year_in_title": [
     "/cheap-houses/with-garage: Houses with a garage (2001, from €15,065) · RealHunt",
@@ -1421,13 +1421,13 @@
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/italian-in-estonia (94%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/swedish-in-estonia (94%)",
     "/can-i-buy/danish-in-france ~ /can-i-buy/dutch-in-france (92%)",
-    "... 644 more"
+    "... 654 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 206,
-   "2": 8408,
+   "2": 8410,
    "3": 6562
   },
   "noindex": {
@@ -1494,7 +1494,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 23.1,
-     "html_raw_kb": 109.9,
+     "html_raw_kb": 110,
      "jsonld_kb": 6.9,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1550,35 +1550,35 @@
     },
     "listing": {
      "limit_kb": 100,
-     "pages": 5299,
+     "pages": 5301,
      "over": 1469,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 199.6
+       "kb": 199.7
       },
       {
        "path": "/cheap-houses",
-       "kb": 191.6
+       "kb": 191.7
       },
       {
        "path": "/es/homes/denmark",
        "kb": 156.9
       },
       {
-       "path": "/es/homes/united-states/illinois/under-300000",
+       "path": "/es/homes/united-states/texas/under-300000-dollars",
        "kb": 156.1
       },
       {
-       "path": "/es/homes/united-states/texas/under-300000-dollars",
-       "kb": 156.1
+       "path": "/es/homes/united-states/illinois/under-300000",
+       "kb": 156
       }
      ]
     },
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 1183,
+     "over": 1177,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1590,7 +1590,7 @@
       },
       {
        "path": "/ru/homes/united-states",
-       "kb": 130.4
+       "kb": 130.3
       },
       {
        "path": "/ru/homes/greece",
@@ -1598,7 +1598,7 @@
       },
       {
        "path": "/ru/homes/united-states/illinois/under-300000",
-       "kb": 127.5
+       "kb": 127.4
       }
      ]
     },
@@ -1646,7 +1646,7 @@
   "sitemap-main.xml": 24,
   "sitemap-countries.xml": 1367,
   "sitemap-prices.xml": 186,
-  "sitemap-cheap-houses.xml": 737,
+  "sitemap-cheap-houses.xml": 738,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 55,
@@ -1711,7 +1711,7 @@
   "sitemap-es-main.xml": 21,
   "sitemap-es-countries.xml": 1367,
   "sitemap-es-prices.xml": 186,
-  "sitemap-es-cheap-houses.xml": 737,
+  "sitemap-es-cheap-houses.xml": 738,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 48,

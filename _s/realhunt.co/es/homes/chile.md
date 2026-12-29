@@ -1,6 +1,6 @@
 Título: Casas en venta en Chile (7, desde 63.980 €) · RealHunt
 URL: https://realhunt.co/es/homes/chile
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Chile
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 18 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 22 días en RealHunt](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
-- [La más barataNueva71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
-- [Más metros por el dineroNueva109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
+- [Mejor nota63.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 23 días en RealHunt](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
+- [La más barata71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · 15 días en RealHunt](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
+- [Más metros por el dinero109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · 15 días en RealHunt](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
 
 RealHunt tiene hoy 7 casas en venta en Chile, con precios de 63.980 € a 210.220 €. La más barata cuesta 63.980 €: [Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61), en Valle Quepilcho (265 m², 1 dormitorio). El precio mediano es de 94.292 € (615 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 92
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,13 +43,13 @@ Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Chile)
 
-- [Nota 9263.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 22 días en RealHuntUna casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso…](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
-- [Nota 9094.292 €Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 dorm. · 589 €/m² · 25 días en RealHuntUna casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores.](https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6)
-- [Nota 89105.455 €Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, ValparaísoLimache, Valparaíso Region126 m² · 3 dorm. · 837 €/m² · 30 días en RealHuntCasa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio.](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k)
-- [Nota 86Nueva109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · 14 días en RealHuntUna casa de dos plantas de 200 m² con 6 dormitorios en una propiedad completamente cercada y suavemente ondulada de 4 hectáreas en Collihuinco…](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
-- [Nota 84Nueva74.118 €Casa de mampostería de dos plantas renovada con dos bañosQuillota, Valparaíso102 m² · 2 dorm. · 727 €/m² · 10 días en RealHuntUna casa de dos plantas de mampostería sólida, 102 m² construidos en una parcela de 112 m² en el consolidado barrio Corvi de Quillota (región de…](https://realhunt.co/es/deal/cl-quillota-house-74k-89wm)
-- [Nota 84Nueva71.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · 14 días en RealHuntUna casa espaciosa de dos plantas de aproximadamente 116 m² en una parcela de 136 m² en la zona establecida de Artificio en La Calera, con acceso…](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
-- [Nota 80210.220 €Casa de 3 dormitorios con jardín y vistas al volcánPucón, Cautín160 m² · 3 dorm. · 1.314 €/m² · 18 días en RealHuntLa casa tiene tres dormitorios, dos baños y un espacio diáfano que combina comedor, cocina y sala de estar.](https://realhunt.co/es/deal/cl-pucon-house-garden-volcano-views-207k)
+- [Nota 9263.980 €Casa de madera en el campo con terraza de piscina en 5.000 m²Valle Quepilcho, Valparaíso265 m² · 1 dorm. · 241 €/m² · 23 días en RealHuntUna casa de madera de aproximadamente 265 m² con terreno de aproximadamente 5.000 m² en Valle Quepilcho cerca de Melosilla, región de Valparaíso…](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61)
+- [Nota 9094.292 €Casa de 5 dormitorios con dos terrazas y jardín en una parcela de 480 m² en Colina, norte de SantiagoVilla El Olivar, Santiago Metropolitan Region160 m² · 5 dorm. · 589 €/m² · 26 días en RealHuntUna casa de 160 m² en una gran parcela de 480 m² en Villa El Olivar, Colina, a 200 m de la carretera Los Libertadores.](https://realhunt.co/es/deal/cl-villa-el-olivar-house-88k-z6a6)
+- [Nota 89105.455 €Casa lista para entrar a vivir, 3 dormitorios, piscina y vistas en Limache, ValparaísoLimache, Valparaíso Region126 m² · 3 dorm. · 837 €/m² · 31 días en RealHuntCasa lista para entrar a vivir de 126 m2 con 3 dormitorios y 2 baños, incluido el dormitorio principal con baño propio.](https://realhunt.co/es/deal/cl-limache-ready-house-pool-valley-views-105k)
+- [Nota 86109.680 €Casa de campo de 6 dormitorios en 4 hectáreas cerca de FrutillarCollihuinco, Los Lagos200 m² · 6 dorm. · 548 €/m² · 15 días en RealHuntUna casa de dos plantas de 200 m² con 6 dormitorios en una propiedad completamente cercada y suavemente ondulada de 4 hectáreas en Collihuinco…](https://realhunt.co/es/deal/cl-collihuinco-house-110k-8kmd)
+- [Nota 84Nueva74.118 €Casa de mampostería de dos plantas renovada con dos bañosQuillota, Valparaíso102 m² · 2 dorm. · 727 €/m² · 11 días en RealHuntUna casa de dos plantas de mampostería sólida, 102 m² construidos en una parcela de 112 m² en el consolidado barrio Corvi de Quillota (región de…](https://realhunt.co/es/deal/cl-quillota-house-74k-89wm)
+- [Nota 8471.292 €Casa de 4 dormitorios renovada en La CaleraArtificio, La Calera116 m² · 4 dorm. · 615 €/m² · 15 días en RealHuntUna casa espaciosa de dos plantas de aproximadamente 116 m² en una parcela de 136 m² en la zona establecida de Artificio en La Calera, con acceso…](https://realhunt.co/es/deal/cl-artificio-house-71k-gpl8)
+- [Nota 80210.220 €Casa de 3 dormitorios con jardín y vistas al volcánPucón, Cautín160 m² · 3 dorm. · 1.314 €/m² · 19 días en RealHuntLa casa tiene tres dormitorios, dos baños y un espacio diáfano que combina comedor, cocina y sala de estar.](https://realhunt.co/es/deal/cl-pucon-house-garden-volcano-views-207k)
 
 ### Compara las 7 viviendas, de más barata a más cara
 
@@ -73,7 +73,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dónde: Valparaíso (2), Cautín (1), La Calera (1), Los Lagos (1), Santiago Metropolitan Region (1), Valparaíso Region (1).
 - Extras que mencionan los anuncios: 3 con jardín, 3 con terraza, 3 con garaje, 2 con piscina, 1 con chimenea.
 - Notas: de 80 a 92 sobre 98. La de mejor nota: [Casa de madera en el campo con terraza de piscina en 5.000 m² en Valle Quepilcho](https://realhunt.co/es/deal/cl-valle-quepilcho-house-64k-ho61).
-- La más reciente, añadida el 18 de diciembre de 2026: [Casa de mampostería de dos plantas renovada con dos baños en Quillota](https://realhunt.co/es/deal/cl-quillota-house-74k-89wm). 7 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 18 de diciembre de 2026: [Casa de mampostería de dos plantas renovada con dos baños en Quillota](https://realhunt.co/es/deal/cl-quillota-house-74k-89wm). 6 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Chile
 
@@ -116,4 +116,4 @@ Estos anuncios proceden de green-acres.fr (5), cl.green-acres.com (1), green-acr
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chile](https://realhunt.co/es/sitemap/chile)
 
 ---
-Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/chile (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

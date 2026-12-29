@@ -1,6 +1,6 @@
 Título: Casas en venta en Argentina (7, desde 71.063 €) · RealHunt
 URL: https://realhunt.co/es/homes/argentina
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Argentina
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota112.428 €Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos AiresBurzaco, Buenos Aires Province106 m² · 3 dorm. · 1.061 €/m² · 30 días en RealHunt](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
-- [La más barataNueva71.063 €Casa de 2 dormitorios más apartamento en 697 m² en Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 dorm. · 711 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
-- [Más metros por el dineroNueva79.208 €Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garajeAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 660 €/m² · 10 días en RealHunt](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu)
+- [Mejor nota112.428 €Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos AiresBurzaco, Buenos Aires Province106 m² · 3 dorm. · 1.061 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
+- [La más barata71.063 €Casa de 2 dormitorios más apartamento en 697 m² en Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 dorm. · 711 €/m² · 15 días en RealHunt](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
+- [Más metros por el dineroNueva79.208 €Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garajeAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 660 €/m² · 11 días en RealHunt](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu)
 
 RealHunt tiene hoy 7 casas en venta en Argentina, con precios de 71.063 € a 196.749 €. La más barata cuesta 71.063 €: [Casa de 2 dormitorios más apartamento en 697 m² en Carlos Paz](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00), en Villa Carlos Paz (100 m², 2 dormitorios). El precio mediano es de 112.428 € (800 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 87
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,13 +43,13 @@ Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Argentina)
 
-- [Nota 87112.428 €Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos AiresBurzaco, Buenos Aires Province106 m² · 3 dorm. · 1.061 €/m² · 30 días en RealHuntCasa totalmente reformada en Burzaco con 3 dormitorios y 106 m2 de superficie habitable.](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
-- [Nota 85Nueva79.208 €Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garajeAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 660 €/m² · 10 días en RealHuntUna casa tipo chalet de ladrillo de aproximadamente 120 m² en Almirante Brown, en los suburbios del sur del Gran Buenos Aires, detrás de un jardín…](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu)
-- [Nota 84Nueva84.548 €Casa de tres dormitorios con piscina y patio de barbacoaLongchamps, Buenos Aires120 m² · 3 dorm. · 705 €/m² · 10 días en RealHuntUna casa de una sola planta de aproximadamente 120 m² en Longchamps (Almirante Brown), en los suburbios del sur del Gran Buenos Aires, con una…](https://realhunt.co/es/deal/ar-longchamps-house-85k-c8u9)
-- [Nota 84Nueva196.749 €Casa de 4 dormitorios en dos parcelas con jardín y barbacoaAvellaneda, Buenos Aires246 m² · 4 dorm. · 800 €/m² · 14 días en RealHuntUna casa de 5 habitaciones en Avellaneda que ocupa dos parcelas: una con garaje para 3 coches, zona de barbacoa y jardín, la otra con jardín…](https://realhunt.co/es/deal/ar-avellaneda-house-187k-cwqa)
-- [Nota 83Nueva71.063 €Casa de 2 dormitorios más apartamento en 697 m² en Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 dorm. · 711 €/m² · 14 días en RealHuntUna casa principal de dos dormitorios más un apartamento anexable en la parte trasera tranquila de una manzana en el barrio Miguel Muñoz de Villa…](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
-- [Nota 82Rebajada un 5 %124.597 €Casa en muy buen estado con piscina, jardín y zona de barbacoaAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 1.038 €/m² · 8 días en RealHuntUna casa en muy buen estado en Almirante Brown, al sur de Buenos Aires (Argentina), en una parcela de 364 m² con entrada privada detrás de una…](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx)
-- [Nota 82151.645 €Casa de 3 dormitorios con vistas a la montaña y terrazaEpuyén, Cushamen180 m² · 3 dorm. · 842 €/m² · 18 días en RealHuntEsta casa de una sola planta tiene 3 dormitorios y 2 baños completos, uno de ellos en suite.](https://realhunt.co/es/deal/ar-epuyen-house-mountain-views-deck-152k)
+- [Nota 87112.428 €Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos AiresBurzaco, Buenos Aires Province106 m² · 3 dorm. · 1.061 €/m² · 31 días en RealHuntCasa totalmente reformada en Burzaco con 3 dormitorios y 106 m2 de superficie habitable.](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k)
+- [Nota 85Nueva79.208 €Casa tipo chalet de tres dormitorios con jardín, patio de barbacoa y garajeAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 660 €/m² · 11 días en RealHuntUna casa tipo chalet de ladrillo de aproximadamente 120 m² en Almirante Brown, en los suburbios del sur del Gran Buenos Aires, detrás de un jardín…](https://realhunt.co/es/deal/ar-almirante-brown-chalet-79k-ltbu)
+- [Nota 84Nueva84.548 €Casa de tres dormitorios con piscina y patio de barbacoaLongchamps, Buenos Aires120 m² · 3 dorm. · 705 €/m² · 11 días en RealHuntUna casa de una sola planta de aproximadamente 120 m² en Longchamps (Almirante Brown), en los suburbios del sur del Gran Buenos Aires, con una…](https://realhunt.co/es/deal/ar-longchamps-house-85k-c8u9)
+- [Nota 84196.749 €Casa de 4 dormitorios en dos parcelas con jardín y barbacoaAvellaneda, Buenos Aires246 m² · 4 dorm. · 800 €/m² · 15 días en RealHuntUna casa de 5 habitaciones en Avellaneda que ocupa dos parcelas: una con garaje para 3 coches, zona de barbacoa y jardín, la otra con jardín…](https://realhunt.co/es/deal/ar-avellaneda-house-187k-cwqa)
+- [Nota 8371.063 €Casa de 2 dormitorios más apartamento en 697 m² en Carlos PazVilla Carlos Paz, Córdoba100 m² · 2 dorm. · 711 €/m² · 15 días en RealHuntUna casa principal de dos dormitorios más un apartamento anexable en la parte trasera tranquila de una manzana en el barrio Miguel Muñoz de Villa…](https://realhunt.co/es/deal/ar-villa-carlos-paz-house-71k-fx00)
+- [Nota 82Rebajada un 5 %124.597 €Casa en muy buen estado con piscina, jardín y zona de barbacoaAlmirante Brown, Buenos Aires120 m² · 3 dorm. · 1.038 €/m² · 9 días en RealHuntUna casa en muy buen estado en Almirante Brown, al sur de Buenos Aires (Argentina), en una parcela de 364 m² con entrada privada detrás de una…](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx)
+- [Nota 82151.645 €Casa de 3 dormitorios con vistas a la montaña y terrazaEpuyén, Cushamen180 m² · 3 dorm. · 842 €/m² · 19 días en RealHuntEsta casa de una sola planta tiene 3 dormitorios y 2 baños completos, uno de ellos en suite.](https://realhunt.co/es/deal/ar-epuyen-house-mountain-views-deck-152k)
 
 ### Compara las 7 viviendas, de más barata a más cara
 
@@ -73,7 +73,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dónde: Buenos Aires (4), Buenos Aires Province (1), Córdoba (1), Cushamen (1).
 - Extras que mencionan los anuncios: 5 con jardín, 5 con terraza, 3 con garaje, 3 con piscina, 1 con chimenea.
 - Notas: de 82 a 87 sobre 98. La de mejor nota: [Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k).
-- La más reciente, añadida el 20 de diciembre de 2026: [Casa en muy buen estado con piscina, jardín y zona de barbacoa en Almirante Brown](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx). 7 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 20 de diciembre de 2026: [Casa en muy buen estado con piscina, jardín y zona de barbacoa en Almirante Brown](https://realhunt.co/es/deal/ar-almirante-brown-house-131k-dnxx). 6 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Argentina
 
@@ -120,4 +120,4 @@ Estos anuncios proceden de green-acres.fr (6), green-acres.es (1). RealHunt no e
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Argentina](https://realhunt.co/es/sitemap/argentina)
 
 ---
-Fuente: https://realhunt.co/es/homes/argentina (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/argentina (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

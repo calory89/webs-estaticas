@@ -1,6 +1,6 @@
 Title: Houses for sale in Nicaragua (3, from €71,063) · RealHunt
 URL: https://realhunt.co/homes/nicaragua
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Nicaragua
@@ -29,15 +29,15 @@ Median size
 Top score
 92
 
-Data of 28 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 29 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Nicaragua)
 
-- [Score 92€71,063Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 bed · €418/m² · 25 days on RealHuntA corner house of 170 m² on about 169 m² of land, 3 minutes from UPOLI university in Managua.](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb)
-- [Score 91€76,0112-bedroom house with front and rear terraces and a garageSan Rafael del Sur, Managua190 m² · 2 bed · €400/m² · 25 days on RealHuntA detached house on about 497 m² of land in San Rafael del Sur, Managua department.](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6)
-- [Score 82Price cut 2%€128,325Four-bedroom house with a covered terrace and garden in a gated community off the Masaya HighwayManagua156 m² · 4 bed · €823/m² · 10 days on RealHuntA single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua.](https://realhunt.co/deal/ni-managua-house-131k-uem4)
+- [Score 92€71,063Corner house with 3 bedrooms, porch and two extra apartments near UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 bed · €418/m² · 26 days on RealHuntA corner house of 170 m² on about 169 m² of land, 3 minutes from UPOLI university in Managua.](https://realhunt.co/deal/ni-laureano-mairena-house-71k-32cb)
+- [Score 91€76,0112-bedroom house with front and rear terraces and a garageSan Rafael del Sur, Managua190 m² · 2 bed · €400/m² · 26 days on RealHuntA detached house on about 497 m² of land in San Rafael del Sur, Managua department.](https://realhunt.co/deal/ni-san-rafael-del-sur-house-76k-sjr6)
+- [Score 82Price cut 2%€128,325Four-bedroom house with a covered terrace and garden in a gated community off the Masaya HighwayManagua156 m² · 4 bed · €823/m² · 11 days on RealHuntA single-storey house of 156 m² on a 300 m² lot in a private residential community at kilometre 17 of the Masaya Highway outside Managua.](https://realhunt.co/deal/ni-managua-house-131k-uem4)
 
 ### Compare the 3 homes, cheapest first
 
@@ -87,4 +87,4 @@ These listings come from ni.green-acres.com (2), green-acres.fr (1). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Nicaragua](https://realhunt.co/sitemap/nicaragua)
 
 ---
-Source: https://realhunt.co/homes/nicaragua (RealHunt, 2026-12-28). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/nicaragua (RealHunt, 2026-12-29). Licence CC BY 4.0: quote it with a link to the page.

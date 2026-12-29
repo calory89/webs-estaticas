@@ -1,6 +1,6 @@
 Título: Casas en venta en Costa Rica (9, desde 127.081 €) · RealHunt
 URL: https://realhunt.co/es/homes/costa-rica
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Costa Rica
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor notaNueva286.482 €Villa moderna amueblada en teca con piscina de agua saladaTamarindo, Guanacaste215 m² · 3 dorm. · 1.332 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/cr-tamarindo-villa-286k-dblddx)
-- [La más barataNueva127.081 €Casa amueblada de un dormitorio cerca de la playaTamarindo, Guanacaste79 m² · 1 dorm. · 1.609 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/cr-tamarindo-villa-127k-2772)
-- [Más metros por el dineroNueva177.930 €Tres casas de alquiler en 1.340 m²Tamarindo, Guanacaste200 m² · 890 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/cr-tamarindo-house-167k-gtxt)
+- [Mejor notaNueva286.482 €Villa moderna amueblada en teca con piscina de agua saladaTamarindo, Guanacaste215 m² · 3 dorm. · 1.332 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/cr-tamarindo-villa-286k-dblddx)
+- [La más barataNueva127.081 €Casa amueblada de un dormitorio cerca de la playaTamarindo, Guanacaste79 m² · 1 dorm. · 1.609 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/cr-tamarindo-villa-127k-2772)
+- [Más metros por el dinero177.930 €Tres casas de alquiler en 1.340 m²Tamarindo, Guanacaste200 m² · 890 €/m² · 15 días en RealHunt](https://realhunt.co/es/deal/cr-tamarindo-house-167k-gtxt)
 
 RealHunt tiene hoy 9 casas en venta en Costa Rica, con precios de 127.081 € a 308.359 €. La más barata cuesta 127.081 €: [Casa amueblada de un dormitorio cerca de la playa en Tamarindo](https://realhunt.co/es/deal/cr-tamarindo-villa-127k-2772), en Tamarindo (79 m², 1 dormitorio). El precio mediano es de 260.703 € (1.795 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 
@@ -35,21 +35,21 @@ Tamaño mediano
 Mejor nota
 83
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 9 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/costa-rica/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Costa+Rica)
 
-- [Nota 83Nueva286.482 €Villa moderna amueblada en teca con piscina de agua saladaTamarindo, Guanacaste215 m² · 3 dorm. · 1.332 €/m² · 1 día en RealHuntTerminada en 2023, esta vivienda de 215 m² tiene tres dormitorios, dos baños, cocina equipada y techos altos con claraboyas.](https://realhunt.co/es/deal/cr-tamarindo-villa-286k-dblddx)
-- [Nota 83Nueva177.930 €Tres casas de alquiler en 1.340 m²Tamarindo, Guanacaste200 m² · 890 €/m² · 14 días en RealHuntUna propiedad de 1.341 m² en un pueblo típico costarricense a pocos minutos de Tamarindo, con tres casas que actualmente generan ingresos por…](https://realhunt.co/es/deal/cr-tamarindo-house-167k-gtxt)
-- [Nota 81Nueva260.703 €Casa amueblada de tres dormitorios con terrazas y tallerSanta Rosa, Guanacaste150 m² · 3 dorm. · 1.738 €/m² · 1 día en RealHuntEsta vivienda amueblada de una sola planta ofrece tres dormitorios con aire acondicionado, dos baños y una zona de estar diáfana con cocina equipada.](https://realhunt.co/es/deal/cr-santa-rosa-house-261k-38uscc)
-- [Nota 79Nueva238.330 €Villa costera con amplia terraza y jardínVeintisiete de Abril, Guanacaste117 m² · 2 dorm. · 2.037 €/m² · 1 día en RealHuntEsta vivienda de 117 m² cuenta con dos dormitorios, dos baños y una zona diáfana de cocina y salón, con puertas correderas que dan a una amplia…](https://realhunt.co/es/deal/cr-veintisiete-de-abril-villa-238k-ghijyr)
-- [Nota 79Nueva279.392 €Villa tropical amueblada con piscina y jardín frutalSan José de Pinilla, Guanacaste117 m² · 2 dorm. · 2.388 €/m² · 1 día en RealHuntEsta vivienda amueblada de 117 m² cuenta con dos dormitorios, dos baños, cocina semiequipada y aire acondicionado.](https://realhunt.co/es/deal/cr-san-jose-de-pinilla-villa-279k-pjqgq0)
-- [Nota 79Nueva127.081 €Casa amueblada de un dormitorio cerca de la playaTamarindo, Guanacaste79 m² · 1 dorm. · 1.609 €/m² · 1 día en RealHuntEsta casa amueblada del barrio de El Llanito cuenta con un dormitorio, un baño y 79 m² de superficie habitable.](https://realhunt.co/es/deal/cr-tamarindo-villa-127k-2772)
-- [Nota 79Nueva215.400 €Casa contenedor con piscina en 2.075 m² de terreno tropical cerca de HuacasEl Llano, Guanacaste120 m² · 3 dorm. · 1.795 €/m² · 14 días en RealHuntUna casa construida con contenedores de 120 m² en una propiedad tropical de 2.075 m² en El Llano, a pocos minutos de Huacas, con árboles de mango…](https://realhunt.co/es/deal/cr-el-llano-house-203k-grza)
-- [Nota 78Nueva260.703 €Casa de dos plantas con jardín y piscina familiarSanta Rosa, Guanacaste2 dorm. · 1 día en RealHuntEsta casa de dos plantas tiene dos dormitorios, dos baños y una zona diáfana de salón, comedor y cocina con vistas a la vegetación.](https://realhunt.co/es/deal/cr-santa-rosa-house-261k-avnmez)
-- [Nota 75Nueva308.359 €Villa moderna amueblada con piscina privada cerca de Playa FrijolarMarbella, Guanacaste83 m² · 2 dorm. · 3.715 €/m² · 1 día en RealHuntConstruida en 2022, esta vivienda amueblada de 83 m² tiene dos dormitorios con aire acondicionado, dos baños, cocina abierta y lavadero.](https://realhunt.co/es/deal/cr-marbella-villa-308k-yyw8u6)
+- [Nota 83Nueva286.482 €Villa moderna amueblada en teca con piscina de agua saladaTamarindo, Guanacaste215 m² · 3 dorm. · 1.332 €/m² · 2 días en RealHuntTerminada en 2023, esta vivienda de 215 m² tiene tres dormitorios, dos baños, cocina equipada y techos altos con claraboyas.](https://realhunt.co/es/deal/cr-tamarindo-villa-286k-dblddx)
+- [Nota 83177.930 €Tres casas de alquiler en 1.340 m²Tamarindo, Guanacaste200 m² · 890 €/m² · 15 días en RealHuntUna propiedad de 1.341 m² en un pueblo típico costarricense a pocos minutos de Tamarindo, con tres casas que actualmente generan ingresos por…](https://realhunt.co/es/deal/cr-tamarindo-house-167k-gtxt)
+- [Nota 81Nueva260.703 €Casa amueblada de tres dormitorios con terrazas y tallerSanta Rosa, Guanacaste150 m² · 3 dorm. · 1.738 €/m² · 2 días en RealHuntEsta vivienda amueblada de una sola planta ofrece tres dormitorios con aire acondicionado, dos baños y una zona de estar diáfana con cocina equipada.](https://realhunt.co/es/deal/cr-santa-rosa-house-261k-38uscc)
+- [Nota 79Nueva238.330 €Villa costera con amplia terraza y jardínVeintisiete de Abril, Guanacaste117 m² · 2 dorm. · 2.037 €/m² · 2 días en RealHuntEsta vivienda de 117 m² cuenta con dos dormitorios, dos baños y una zona diáfana de cocina y salón, con puertas correderas que dan a una amplia…](https://realhunt.co/es/deal/cr-veintisiete-de-abril-villa-238k-ghijyr)
+- [Nota 79Nueva279.392 €Villa tropical amueblada con piscina y jardín frutalSan José de Pinilla, Guanacaste117 m² · 2 dorm. · 2.388 €/m² · 2 días en RealHuntEsta vivienda amueblada de 117 m² cuenta con dos dormitorios, dos baños, cocina semiequipada y aire acondicionado.](https://realhunt.co/es/deal/cr-san-jose-de-pinilla-villa-279k-pjqgq0)
+- [Nota 79Nueva127.081 €Casa amueblada de un dormitorio cerca de la playaTamarindo, Guanacaste79 m² · 1 dorm. · 1.609 €/m² · 2 días en RealHuntEsta casa amueblada del barrio de El Llanito cuenta con un dormitorio, un baño y 79 m² de superficie habitable.](https://realhunt.co/es/deal/cr-tamarindo-villa-127k-2772)
+- [Nota 79215.400 €Casa contenedor con piscina en 2.075 m² de terreno tropical cerca de HuacasEl Llano, Guanacaste120 m² · 3 dorm. · 1.795 €/m² · 15 días en RealHuntUna casa construida con contenedores de 120 m² en una propiedad tropical de 2.075 m² en El Llano, a pocos minutos de Huacas, con árboles de mango…](https://realhunt.co/es/deal/cr-el-llano-house-203k-grza)
+- [Nota 78Nueva260.703 €Casa de dos plantas con jardín y piscina familiarSanta Rosa, Guanacaste2 dorm. · 2 días en RealHuntEsta casa de dos plantas tiene dos dormitorios, dos baños y una zona diáfana de salón, comedor y cocina con vistas a la vegetación.](https://realhunt.co/es/deal/cr-santa-rosa-house-261k-avnmez)
+- [Nota 75Nueva308.359 €Villa moderna amueblada con piscina privada cerca de Playa FrijolarMarbella, Guanacaste83 m² · 2 dorm. · 3.715 €/m² · 2 días en RealHuntConstruida en 2022, esta vivienda amueblada de 83 m² tiene dos dormitorios con aire acondicionado, dos baños, cocina abierta y lavadero.](https://realhunt.co/es/deal/cr-marbella-villa-308k-yyw8u6)
 
 ### Compara las 9 viviendas, de más barata a más cara
 
@@ -118,4 +118,4 @@ Estos anuncios proceden de cr.green-acres.com (7), green-acres.fr (2). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Costa Rica](https://realhunt.co/es/sitemap/costa-rica)
 
 ---
-Fuente: https://realhunt.co/es/homes/costa-rica (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/costa-rica (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

@@ -1,6 +1,6 @@
 Título: Casas en venta en Irlanda (6, desde 170.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/ireland
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Irlanda
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 38 días en RealHunt](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [La más barataNueva175.000 €Vistas a los montes Ox y casa de campoCloongoonagh, Sligo131 m² · 3 dorm. · 1.336 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/ie-cloongoonagh-cottage-175k-2747)
-- [Más metros por el dinero230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 38 días en RealHuntComunidad 169 euros al mes](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Mejor nota170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 39 días en RealHunt](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [La más barataNueva175.000 €Vistas a los montes Ox y casa de campoCloongoonagh, Sligo131 m² · 3 dorm. · 1.336 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/ie-cloongoonagh-cottage-175k-2747)
+- [Más metros por el dinero230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 39 días en RealHuntComunidad 169 euros al mes](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
 
 RealHunt tiene hoy 6 casas en venta en Irlanda, con precios de 170.000 € a 275.000 €. La más barata cuesta 170.000 €: [Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, Mayo](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k), en Killala (95 m², 1 dormitorio). El precio mediano es de 230.000 € (1.901 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 
@@ -38,18 +38,18 @@ Mejor nota
 Gastos de compra
 2.5–3.5%
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 6 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/ireland/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Ireland)
 
-- [Nota 83170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 38 días en RealHuntUna casa de dos plantas recientemente renovada en Gore Street en el centro de Killala, a un corto paseo del puerto en Killala Bay.](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [Nota 80230.000 €Casa adosada de dos dormitorios con vistas al mar en el Atlántico en Kilkieran, ConnemaraKilkieran, condado de Galway102 m² · 2 dorm. · 2.255 €/m² · 38 días en RealHuntUna casa adosada en un pequeño y ordenado desarrollo en un sitio elevado sobre el Atlántico cerca del pueblo de Kilkieran en Connemara, con…](https://realhunt.co/es/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
-- [Nota 80230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 38 días en RealHuntComunidad 169 euros al mesUn apartamento de tres dormitorios de 121 m² por 230.000 euros, vendido completamente amueblado, con un amarre privado en el puerto incluido.](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
-- [Nota 77Nueva175.000 €Vistas a los montes Ox y casa de campoCloongoonagh, Sligo131 m² · 3 dorm. · 1.336 €/m² · 1 día en RealHuntEsta casa de campo independiente tiene tres dormitorios, un salón, una cocina con zona de comedor, un cuarto de servicio y un baño con aseo.](https://realhunt.co/es/deal/ie-cloongoonagh-cottage-175k-2747)
-- [Nota 77220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 38 días en RealHuntComunidad 85 euros al mesUn piso de planta baja en la promoción Pebble Beach en Tramore, a distancia de paseo de la playa y del paseo marítimo, situado entre césped con…](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
-- [Nota 76Nueva275.000 €Casa moderna de tres dormitorios con patio cubiertoCastlerea, Roscommon3 dorm. · 1 día en RealHuntEsta casa de tres dormitorios cuenta con un salón luminoso, una cocina moderna equipada y un baño moderno.](https://realhunt.co/es/deal/ie-castlerea-house-275k-5oyc63)
+- [Nota 83170.000 €Casa de pueblo renovada con calificación energética A3 cerca del puerto de Killala, MayoKillala, condado de Mayo95 m² · 1 dorm. · 1.789 €/m² · 39 días en RealHuntUna casa de dos plantas recientemente renovada en Gore Street en el centro de Killala, a un corto paseo del puerto en Killala Bay.](https://realhunt.co/es/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [Nota 80230.000 €Casa adosada de dos dormitorios con vistas al mar en el Atlántico en Kilkieran, ConnemaraKilkieran, condado de Galway102 m² · 2 dorm. · 2.255 €/m² · 39 días en RealHuntUna casa adosada en un pequeño y ordenado desarrollo en un sitio elevado sobre el Atlántico cerca del pueblo de Kilkieran en Connemara, con…](https://realhunt.co/es/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
+- [Nota 80230.000 €Apartamento de tres dormitorios con vistas al puerto, terraza en la azotea y amarre de barcoLeitrim Village, condado de Leitrim121 m² · 3 dorm. · 1.901 €/m² · 39 días en RealHuntComunidad 169 euros al mesUn apartamento de tres dormitorios de 121 m² por 230.000 euros, vendido completamente amueblado, con un amarre privado en el puerto incluido.](https://realhunt.co/es/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Nota 77Nueva175.000 €Vistas a los montes Ox y casa de campoCloongoonagh, Sligo131 m² · 3 dorm. · 1.336 €/m² · 2 días en RealHuntEsta casa de campo independiente tiene tres dormitorios, un salón, una cocina con zona de comedor, un cuarto de servicio y un baño con aseo.](https://realhunt.co/es/deal/ie-cloongoonagh-cottage-175k-2747)
+- [Nota 77220.000 €Piso de planta baja con dos dormitorios y baño en suite, a pie de playa de Tramore, WaterfordTramore, condado de Waterford76 m² · 2 dorm. · 2.895 €/m² · 39 días en RealHuntComunidad 85 euros al mesUn piso de planta baja en la promoción Pebble Beach en Tramore, a distancia de paseo de la playa y del paseo marítimo, situado entre césped con…](https://realhunt.co/es/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
+- [Nota 76Nueva275.000 €Casa moderna de tres dormitorios con patio cubiertoCastlerea, Roscommon3 dorm. · 2 días en RealHuntEsta casa de tres dormitorios cuenta con un salón luminoso, una cocina moderna equipada y un baño moderno.](https://realhunt.co/es/deal/ie-castlerea-house-275k-5oyc63)
 
 ### Compara las 6 viviendas, de más barata a más cara
 
@@ -148,4 +148,4 @@ Estos anuncios proceden de myhome.ie (4), ie.green-acres.com (2). RealHunt no es
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Irlanda](https://realhunt.co/es/sitemap/ireland)
 
 ---
-Fuente: https://realhunt.co/es/homes/ireland (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/ireland (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

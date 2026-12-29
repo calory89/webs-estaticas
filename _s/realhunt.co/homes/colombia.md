@@ -1,6 +1,6 @@
 Title: Houses for sale in Colombia (5, from €37,421) · RealHunt
 URL: https://realhunt.co/homes/colombia
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Colombia
@@ -11,9 +11,9 @@ List last changed 3 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 25 days on RealHunt](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Cheapest€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 25 days on RealHunt](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
-- [Most space for the money€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 25 days on RealHunt](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
+- [Best score€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 26 days on RealHunt](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Cheapest€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 26 days on RealHunt](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
+- [Most space for the money€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 26 days on RealHunt](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
 
 RealHunt lists 5 houses for sale in Colombia today, priced from €37,421 to €165,200. The cheapest costs €37,421: [Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625), in Colinas de Vista Hermosa (600 m², 6 bedrooms). The median price is €72,291 (€368/m²), against €140,480 (€940/m²) for the 4458 homes on RealHunt in 47 countries.
 
@@ -35,17 +35,17 @@ Median size
 Top score
 93
 
-Data of 28 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 29 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Colombia)
 
-- [Score 93€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 25 days on RealHuntA spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area.](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Score 93€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 25 days on RealHuntA two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá.](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
-- [Score 92€72,2913-bedroom house with terrace in a gated estate with pool and tennis courtGirardot, Cundinamarca190 m² · 3 bed · €380/m² · 25 days on RealHuntA house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open…](https://realhunt.co/deal/co-girardot-house-72k-3635)
-- [Score 91€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 25 days on RealHuntA cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge.](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
-- [Score 86€165,200Fully remodelled three-bedroom house in a gated complex with pool, Santa MartaSanta Marta, Magdalena120 m² · 3 bed · €1,377/m² · 38 days on RealHuntCommunity fee not statedAsking COP 590,000,000 (about €165,200) for a two-storey house of about 120 m² in a gated residential complex in Rodadero Reservado, the quiet…](https://realhunt.co/deal/co-santa-marta-remodelled-house-pool-rodadero-590m)
+- [Score 93€37,421Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 bed · €62/m² · 26 days on RealHuntA spacious two-storey house in Colinas de Vista Hermosa, Villa del Rosario, in the Cúcuta metropolitan area.](https://realhunt.co/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Score 93€77,252Two-storey 3-bedroom house with balcony views and BBQ on a 520 m² lotCarmen de Apicalá, Tolima210 m² · 3 bed · €368/m² · 26 days on RealHuntA two-storey house on a 520 m² lot in Carmen de Apicalá, a warm-weather town popular with families from Bogotá.](https://realhunt.co/deal/co-carmen-de-apicala-house-77k-1268)
+- [Score 92€72,2913-bedroom house with terrace in a gated estate with pool and tennis courtGirardot, Cundinamarca190 m² · 3 bed · €380/m² · 26 days on RealHuntA house in a gated estate in Girardot: 3 bedrooms (the main one with its own terrace and bathroom), 3 bathrooms, living room, dining room, an open…](https://realhunt.co/deal/co-girardot-house-72k-3635)
+- [Score 91€54,184Two-storey 3-bedroom house with garage and balcony in El Carmelo, 13 minutes from CaliUrb. Bella Suiza, Candelaria150 m² · 3 bed · €361/m² · 26 days on RealHuntA cool, spacious two-storey house with a garage in Urbanización Bella Suiza, El Carmelo, 13 minutes from Cali past the new Juanchito bridge.](https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451)
+- [Score 86€165,200Fully remodelled three-bedroom house in a gated complex with pool, Santa MartaSanta Marta, Magdalena120 m² · 3 bed · €1,377/m² · 39 days on RealHuntCommunity fee not statedAsking COP 590,000,000 (about €165,200) for a two-storey house of about 120 m² in a gated residential complex in Rodadero Reservado, the quiet…](https://realhunt.co/deal/co-santa-marta-remodelled-house-pool-rodadero-590m)
 
 ### Compare the 5 homes, cheapest first
 
@@ -127,4 +127,4 @@ These listings come from fincaraiz.com.co (5). RealHunt is not an estate agent a
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Colombia](https://realhunt.co/sitemap/colombia)
 
 ---
-Source: https://realhunt.co/homes/colombia (RealHunt, 2026-12-28). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/colombia (RealHunt, 2026-12-29). Licence CC BY 4.0: quote it with a link to the page.

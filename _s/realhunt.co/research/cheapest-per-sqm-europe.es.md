@@ -2,9 +2,9 @@
 
 La casa con el precio de salida por metro cuadrado más bajo de Europa en RealHunt es Albergue de vacaciones de ladrillo con sauna y playa propia en el Daugava, en Naudiši, Krāslava: 62.000 € por 540 m², 115 €/m². Por países, el precio mediano por m² más bajo está en Letonia (301 €/m²), Rumanía (527 €/m²) y Serbia (527 €/m²), y el más alto en los Países Bajos (4.286 €/m²).
 
-A partir de 2.776 casas de 24 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 28 de diciembre de 2026.
+A partir de 2.776 casas de 24 países europeos cuyo anuncio indica una superficie de al menos 20 m², revisadas una a una por una persona, a 29 de diciembre de 2026.
 
-Actualizado el 28 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
+Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/cheapest-per-sqm-europe (CC BY 4.0). CSV: https://realhunt.co/research/cheapest-per-sqm-europe.es.csv
 
 ## La tabla
 

@@ -2,9 +2,9 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Alemania (57 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
 
-A partir de 4.458 anuncios revisados por una persona, a 28 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 4.458 anuncios revisados por una persona, a 29 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 28 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 

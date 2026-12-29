@@ -1,6 +1,6 @@
 Title: Houses for sale in Mauritius (5, from €99,090) · RealHunt
 URL: https://realhunt.co/homes/mauritius
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Mauritius
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€99,090Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, MauritiusRoche Bois, Port Louis100 m² · 3 bed · €991/m² · 30 days on RealHunt](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k)
-- [Cheapest€235,000Family villa with sea views and private poolGrand Gaube, Rivière du Rempart264 m² · 4 bed · €890/m² · 30 days on RealHunt](https://realhunt.co/deal/mu-grand-gaube-family-villa-sea-views-pool-235k)
-- [Most space for the moneyNew€276,300Four-bedroom house with a private pool near the beachCap Malheureux, Rivière du Rempart248 m² · 4 bed · €1,114/m² · 1 day on RealHunt](https://realhunt.co/deal/mu-cap-malheureux-house-276k-099g2c)
+- [Best score€99,090Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, MauritiusRoche Bois, Port Louis100 m² · 3 bed · €991/m² · 31 days on RealHunt](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k)
+- [Cheapest€235,000Family villa with sea views and private poolGrand Gaube, Rivière du Rempart264 m² · 4 bed · €890/m² · 31 days on RealHunt](https://realhunt.co/deal/mu-grand-gaube-family-villa-sea-views-pool-235k)
+- [Most space for the moneyNew€276,300Four-bedroom house with a private pool near the beachCap Malheureux, Rivière du Rempart248 m² · 4 bed · €1,114/m² · 2 days on RealHunt](https://realhunt.co/deal/mu-cap-malheureux-house-276k-099g2c)
 
 RealHunt lists 5 houses for sale in Mauritius today, priced from €99,090 to €315,400. The cheapest costs €99,090: [Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, Mauritius](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k), in Roche Bois (100 m², 3 bedrooms). The median price is €265,263 (€1,114/m²), against €140,480 (€940/m²) for the 4458 homes on RealHunt in 47 countries.
 
@@ -35,17 +35,17 @@ Median size
 Top score
 88
 
-Data of 28 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 29 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 5 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Mauritius)
 
-- [Score 88€99,090Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, MauritiusRoche Bois, Port Louis100 m² · 3 bed · €991/m² · 30 days on RealHuntThis furnished 3-bedroom house in Roche Bois sits on about 514 m² of land, with an interior of around 100 m².](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k)
-- [Score 86€235,000Family villa with sea views and private poolGrand Gaube, Rivière du Rempart264 m² · 4 bed · €890/m² · 30 days on RealHuntThis is a family villa of approximately 264 m2 in Grand Gaube.](https://realhunt.co/deal/mu-grand-gaube-family-villa-sea-views-pool-235k)
-- [Score 84New€276,300Four-bedroom house with a private pool near the beachCap Malheureux, Rivière du Rempart248 m² · 4 bed · €1,114/m² · 1 day on RealHuntThis 248 m² home has four bedrooms and two bathrooms, with a spacious veranda overlooking its private pool.](https://realhunt.co/deal/mu-cap-malheureux-house-276k-099g2c)
-- [Score 80New€315,400Modern three-bedroom house with a pool and covered terracePereybèré, Rivière du Rempart172 m² · 3 bed · €1,834/m² · 1 day on RealHuntBuilt in 2025, this 172 m² home has three en-suite bedrooms and three bathrooms.](https://realhunt.co/deal/mu-pereybere-house-315k-qrymxb)
-- [Score 78New€265,263Two-bedroom villa with a private poolCap Malheureux, Rivière du Rempart151 m² · 2 bed · €1,757/m² · 1 day on RealHuntThis unfurnished villa offers 151 m² of living space, with two bedrooms, two bathrooms and an open-plan kitchen adjoining the living and dining areas.](https://realhunt.co/deal/mu-cap-malheureux-villa-265k-ge28vc)
+- [Score 88€99,090Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, MauritiusRoche Bois, Port Louis100 m² · 3 bed · €991/m² · 31 days on RealHuntThis furnished 3-bedroom house in Roche Bois sits on about 514 m² of land, with an interior of around 100 m².](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k)
+- [Score 86€235,000Family villa with sea views and private poolGrand Gaube, Rivière du Rempart264 m² · 4 bed · €890/m² · 31 days on RealHuntThis is a family villa of approximately 264 m2 in Grand Gaube.](https://realhunt.co/deal/mu-grand-gaube-family-villa-sea-views-pool-235k)
+- [Score 84New€276,300Four-bedroom house with a private pool near the beachCap Malheureux, Rivière du Rempart248 m² · 4 bed · €1,114/m² · 2 days on RealHuntThis 248 m² home has four bedrooms and two bathrooms, with a spacious veranda overlooking its private pool.](https://realhunt.co/deal/mu-cap-malheureux-house-276k-099g2c)
+- [Score 80New€315,400Modern three-bedroom house with a pool and covered terracePereybèré, Rivière du Rempart172 m² · 3 bed · €1,834/m² · 2 days on RealHuntBuilt in 2025, this 172 m² home has three en-suite bedrooms and three bathrooms.](https://realhunt.co/deal/mu-pereybere-house-315k-qrymxb)
+- [Score 78New€265,263Two-bedroom villa with a private poolCap Malheureux, Rivière du Rempart151 m² · 2 bed · €1,757/m² · 2 days on RealHuntThis unfurnished villa offers 151 m² of living space, with two bedrooms, two bathrooms and an open-plan kitchen adjoining the living and dining areas.](https://realhunt.co/deal/mu-cap-malheureux-villa-265k-ge28vc)
 
 ### Compare the 5 homes, cheapest first
 
@@ -67,7 +67,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Where: Rivière du Rempart (4), Port Louis (1).
 - Extras named in the listings: 3 with a garden, 2 with a terrace, 4 with a garage, 4 with a pool.
 - Scores: 78 to 88 out of 98. The best rated: [Furnished 3-bedroom house with garage and land in Roche Bois, Port Louis, Mauritius](https://realhunt.co/deal/mu-roche-bois-furnished-air-conditioned-terrace-garden-94k).
-- Newest, added 27 December 2026: [Four-bedroom house with a private pool near the beach in Cap Malheureux](https://realhunt.co/deal/mu-cap-malheureux-house-276k-099g2c). 5 of these homes were added in the last 30 days.
+- Newest, added 27 December 2026: [Four-bedroom house with a private pool near the beach in Cap Malheureux](https://realhunt.co/deal/mu-cap-malheureux-house-276k-099g2c). 3 of these homes were added in the last 30 days.
 
 ### Median price by region in Mauritius
 
@@ -108,4 +108,4 @@ These listings come from mu.green-acres.com (3), green-acres.fr (2). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Mauritius](https://realhunt.co/sitemap/mauritius)
 
 ---
-Source: https://realhunt.co/homes/mauritius (RealHunt, 2026-12-28). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/mauritius (RealHunt, 2026-12-29). Licence CC BY 4.0: quote it with a link to the page.

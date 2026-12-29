@@ -1,6 +1,6 @@
 Title: Houses for sale in Belgium (4, from €99,000) · RealHunt
 URL: https://realhunt.co/homes/belgium
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Belgium
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 25 days on RealHunt](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
-- [CheapestNew€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 8 days on RealHunt](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
-- [Most space for the money€249,900Renovated 112 m² town-centre flat with energy rating AMarche-en-Famenne, Luxembourg province112 m² · 1 bed · €2,231/m² · 38 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
+- [Best score€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 26 days on RealHunt](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
+- [CheapestNew€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 9 days on RealHunt](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
+- [Most space for the money€249,900Renovated 112 m² town-centre flat with energy rating AMarche-en-Famenne, Luxembourg province112 m² · 1 bed · €2,231/m² · 39 days on RealHuntCommunity fee not stated](https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
 
 RealHunt lists 4 houses for sale in Belgium today, priced from €99,000 to €259,000. The cheapest costs €99,000: [4-bedroom house with annex in a 2,773 m² private park in Herstal, Liège](https://realhunt.co/deal/be-herstal-house-99k-wi6v), in Herstal (199 m², 4 bedrooms). The median price is €249,900 (€2,231/m²), against €140,480 (€940/m²) for the 4458 homes on RealHunt in 47 countries.
 
@@ -35,16 +35,16 @@ Median size
 Top score
 91
 
-Data of 28 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 29 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Belgium)
 
-- [Score 91€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 25 days on RealHuntA house set in a landscaped 2,773 m² park with mature trees and no overlooking neighbours, with several sunny terraces.](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
-- [Score 83New€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 8 days on RealHuntA spacious house of 176 m² on a 225 m² plot very close to the centre of Herstal, near Liège.](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
-- [Score 78€249,900Renovated 112 m² town-centre flat with energy rating AMarche-en-Famenne, Luxembourg province112 m² · 1 bed · €2,231/m² · 38 days on RealHuntCommunity fee not statedA large flat of about 112 m² in the heart of Marche-en-Famenne, renovated in 2017 and described as ready to move into.](https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
-- [Score 75New€259,000South-facing terrace and open views in a chaletHeure, Namur80 m² · 2 bed · €3,238/m² · 1 day on RealHuntThis chalet offers about 80 m² of living space, with a living and kitchen area, one ground-floor bedroom, a bathroom and an open mezzanine…](https://realhunt.co/deal/be-heure-chalet-259k-vyasxf)
+- [Score 91€99,0004-bedroom house with annex in a 2,773 m² private parkHerstal, Liège199 m² · 4 bed · €497/m² · 26 days on RealHuntA house set in a landscaped 2,773 m² park with mature trees and no overlooking neighbours, with several sunny terraces.](https://realhunt.co/deal/be-herstal-house-99k-wi6v)
+- [Score 83New€199,000Spacious house with a garden, a terrace and a 35 m² top-floor bedroom near the centre of HerstalHerstal, Liège176 m² · 3 bed · €1,131/m² · 9 days on RealHuntA spacious house of 176 m² on a 225 m² plot very close to the centre of Herstal, near Liège.](https://realhunt.co/deal/be-herstal-house-199k-3vmd)
+- [Score 78€249,900Renovated 112 m² town-centre flat with energy rating AMarche-en-Famenne, Luxembourg province112 m² · 1 bed · €2,231/m² · 39 days on RealHuntCommunity fee not statedA large flat of about 112 m² in the heart of Marche-en-Famenne, renovated in 2017 and described as ready to move into.](https://realhunt.co/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
+- [Score 75New€259,000South-facing terrace and open views in a chaletHeure, Namur80 m² · 2 bed · €3,238/m² · 2 days on RealHuntThis chalet offers about 80 m² of living space, with a living and kitchen area, one ground-floor bedroom, a bathroom and an open mezzanine…](https://realhunt.co/deal/be-heure-chalet-259k-vyasxf)
 
 ### Compare the 4 homes, cheapest first
 
@@ -108,4 +108,4 @@ These listings come from green-acres.be (2), green-acres.fr (2). RealHunt is not
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Belgium](https://realhunt.co/sitemap/belgium)
 
 ---
-Source: https://realhunt.co/homes/belgium (RealHunt, 2026-12-28). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/belgium (RealHunt, 2026-12-29). Licence CC BY 4.0: quote it with a link to the page.

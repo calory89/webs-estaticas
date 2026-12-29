@@ -1,6 +1,6 @@
 Title: Houses for sale in Paraguay (3, from €49,618) · RealHunt
 URL: https://realhunt.co/homes/paraguay
-Updated: 2026-12-28
+Updated: 2026-12-29
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Paraguay
@@ -29,15 +29,15 @@ Median size
 Top score
 93
 
-Data of 28 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 29 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 3 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Paraguay)
 
-- [Score 93€80,264Quinta with swimming pool, quincho and 2 air-conditioned bedroomsAreguá, Departamento Central250 m² · 2 bed · €321/m² · 25 days on RealHuntA weekend quinta on a 15 x 25 m plot in Areguá, the lakeside town near Asunción, ready to enjoy or to rent out.](https://realhunt.co/deal/py-aregua-house-80k-0978)
-- [Score 90€87,562New 3-bedroom house with swimming pool and quincho in San BernardinoBarrio Cristóbal Colón, Cordillera140 m² · 3 bed · €625/m² · 25 days on RealHuntA brand-new house of 140 m² on a 366 m² plot in Barrio Cristóbal Colón, four blocks from Av.](https://realhunt.co/deal/py-barrio-cristobal-colon-house-88k-5213)
-- [Score 86New€49,618New 2-bedroom house with large lawned garden on 447 m² in ItauguáBarrio Cañadita, Central107 m² · 2 bed · €464/m² · 14 days on RealHuntA new model home of 107 m² on a fully walled 447 m² plot in Barrio Cañadita, Itauguá.](https://realhunt.co/deal/py-barrio-canadita-house-50k-4817)
+- [Score 93€80,264Quinta with swimming pool, quincho and 2 air-conditioned bedroomsAreguá, Departamento Central250 m² · 2 bed · €321/m² · 26 days on RealHuntA weekend quinta on a 15 x 25 m plot in Areguá, the lakeside town near Asunción, ready to enjoy or to rent out.](https://realhunt.co/deal/py-aregua-house-80k-0978)
+- [Score 90€87,562New 3-bedroom house with swimming pool and quincho in San BernardinoBarrio Cristóbal Colón, Cordillera140 m² · 3 bed · €625/m² · 26 days on RealHuntA brand-new house of 140 m² on a 366 m² plot in Barrio Cristóbal Colón, four blocks from Av.](https://realhunt.co/deal/py-barrio-cristobal-colon-house-88k-5213)
+- [Score 86€49,618New 2-bedroom house with large lawned garden on 447 m² in ItauguáBarrio Cañadita, Central107 m² · 2 bed · €464/m² · 15 days on RealHuntA new model home of 107 m² on a fully walled 447 m² plot in Barrio Cañadita, Itauguá.](https://realhunt.co/deal/py-barrio-canadita-house-50k-4817)
 
 ### Compare the 3 homes, cheapest first
 
@@ -95,4 +95,4 @@ These listings come from infocasas.com.py (3). RealHunt is not an estate agent a
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Paraguay](https://realhunt.co/sitemap/paraguay)
 
 ---
-Source: https://realhunt.co/homes/paraguay (RealHunt, 2026-12-28). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/paraguay (RealHunt, 2026-12-29). Licence CC BY 4.0: quote it with a link to the page.

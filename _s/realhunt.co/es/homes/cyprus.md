@@ -1,6 +1,6 @@
 Título: Casas en venta en Chipre (7, desde 130.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/cyprus
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Chipre
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 30 días en RealHunt](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [La más barata187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 38 días en RealHunt](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
-- [Más metros por el dineroNueva245.000 €Vistas al mar y la montaña y piscina comunitaria en una casaGoudi, Paphos88 m² · 2 dorm. · 2.784 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/cy-goudi-house-245k-sw9ffb)
+- [Mejor nota130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [La más barata187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 39 días en RealHunt](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Más metros por el dineroNueva245.000 €Vistas al mar y la montaña y piscina comunitaria en una casaGoudi, Paphos88 m² · 2 dorm. · 2.784 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/cy-goudi-house-245k-sw9ffb)
 
 RealHunt tiene hoy 7 casas en venta en Chipre, con precios de 130.000 € a 470.000 €. La más barata cuesta 130.000 €: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), en Kaminária (163 m², 3 dormitorios). El precio mediano es de 245.000 € (2.784 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 ¿Puedes comprar aquí? Lee esto primero
@@ -45,19 +45,19 @@ Gastos de compra
 Compradores extranjeros
 Con límites
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 7 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/cyprus/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Cyprus)
 
-- [Nota 90130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 30 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 77 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
-- [Nota 83Nueva310.000 €Vistas al mar y patio con sombra en una villaParalímni, Famagusta3 dorm. · 1 día en RealHuntEsta vivienda amueblada y bien cuidada dispone de salón-comedor diáfano, cocina equipada, tres dormitorios y dos baños.](https://realhunt.co/es/deal/cy-paralimni-villa-310k-tvmq3c)
-- [Nota 82Nueva225.000 €Villa amueblada con piscina privada y jardínLiopétri, Famagusta2 dorm. · 1 día en RealHuntEsta villa amueblada y bien cuidada tiene dos dormitorios, dos baños y una zona diáfana de salón y comedor con cocina equipada.](https://realhunt.co/es/deal/cy-liopetri-villa-225k-mkxart)
-- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 38 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
-- [Nota 80Nueva245.000 €Vistas al mar y la montaña y piscina comunitaria en una casaGoudi, Paphos88 m² · 2 dorm. · 2.784 €/m² · 1 día en RealHuntEsta vivienda de 88 m², bien cuidada, tiene dos dormitorios con armarios empotrados, salón-comedor diáfano y cocina equipada con encimeras de granito.](https://realhunt.co/es/deal/cy-goudi-house-245k-sw9ffb)
-- [Nota 79Nueva245.000 €Vistas al campo y tres balcones en una villaAvgórou, Famagusta3 dorm. · 1 día en RealHuntEsta vivienda bien presentada cuenta con tres dormitorios, salón-comedor diáfano, cocina equipada, aseo de cortesía y dos baños, uno de ellos en…](https://realhunt.co/es/deal/cy-avgorou-villa-245k-p14uyt)
+- [Nota 90130.000 €Casa independiente de 3 dormitorios lista para entrar con chimenea y vistasKaminária, Limassol163 m² · 3 dorm. · 798 €/m² · 31 días en RealHuntEsta casa independiente de dos plantas, lista para entrar a vivir, está totalmente amueblada y preparada para disfrutarla como residencia…](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Nota 84470.000 €Bajo frente al mar con terraza de 50 m² y piscina desbordanteProtaras, Famagusta85 m² · 2 dorm. · 5.529 €/m² · 78 días en RealHuntCuota de comunidad no indicadaBajo frente al mar de 2020 en Protaras, a un paso de Green Bay y la playa de Cavo Maris y a unos 5 minutos de Fig Tree Bay.](https://realhunt.co/es/deal/cy-protaras-470k-585375)
+- [Nota 83Nueva310.000 €Vistas al mar y patio con sombra en una villaParalímni, Famagusta3 dorm. · 2 días en RealHuntEsta vivienda amueblada y bien cuidada dispone de salón-comedor diáfano, cocina equipada, tres dormitorios y dos baños.](https://realhunt.co/es/deal/cy-paralimni-villa-310k-tvmq3c)
+- [Nota 82Nueva225.000 €Villa amueblada con piscina privada y jardínLiopétri, Famagusta2 dorm. · 2 días en RealHuntEsta villa amueblada y bien cuidada tiene dos dormitorios, dos baños y una zona diáfana de salón y comedor con cocina equipada.](https://realhunt.co/es/deal/cy-liopetri-villa-225k-mkxart)
+- [Nota 82187.000 €Casa adosada de dos dormitorios completamente renovada con escritura de propiedadParalimni, Famagusta74 m² · 2 dorm. · 2.527 €/m² · 39 días en RealHuntUna casa adosada de dos dormitorios en una zona residencial tranquila de Paralimni, vendida con escritura de propiedad y completamente renovada.](https://realhunt.co/es/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Nota 80Nueva245.000 €Vistas al mar y la montaña y piscina comunitaria en una casaGoudi, Paphos88 m² · 2 dorm. · 2.784 €/m² · 2 días en RealHuntEsta vivienda de 88 m², bien cuidada, tiene dos dormitorios con armarios empotrados, salón-comedor diáfano y cocina equipada con encimeras de granito.](https://realhunt.co/es/deal/cy-goudi-house-245k-sw9ffb)
+- [Nota 79Nueva245.000 €Vistas al campo y tres balcones en una villaAvgórou, Famagusta3 dorm. · 2 días en RealHuntEsta vivienda bien presentada cuenta con tres dormitorios, salón-comedor diáfano, cocina equipada, aseo de cortesía y dos baños, uno de ellos en…](https://realhunt.co/es/deal/cy-avgorou-villa-245k-p14uyt)
 
 ### Compara las 7 viviendas, de más barata a más cara
 
@@ -81,7 +81,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Dónde: Famagusta (5), Limassol (1), Paphos (1).
 - Extras que mencionan los anuncios: 3 con jardín, 5 con terraza, 5 con garaje, 3 con piscina, 1 con chimenea.
 - Notas: de 79 a 90 sobre 98. La de mejor nota: [Casa independiente de 3 dormitorios lista para entrar con chimenea y vistas en Kaminária, Limassol](https://realhunt.co/es/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k).
-- La más reciente, añadida el 27 de diciembre de 2026: [Vistas al mar y patio con sombra en una villa en Paralímni](https://realhunt.co/es/deal/cy-paralimni-villa-310k-tvmq3c). 5 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 27 de diciembre de 2026: [Vistas al mar y patio con sombra en una villa en Paralímni](https://realhunt.co/es/deal/cy-paralimni-villa-310k-tvmq3c). 4 de estas viviendas se añadieron en los últimos 30 días.
 
 ### Precio mediano por región en Chipre
 
@@ -158,7 +158,7 @@ Países vecinos [Grecia 222](https://realhunt.co/es/homes/greece)
 
 Por país [Estados Unidos 996](https://realhunt.co/es/homes/united-states) [Dinamarca 696](https://realhunt.co/es/homes/denmark) [Francia 480](https://realhunt.co/es/homes/france) [España 343](https://realhunt.co/es/homes/spain) [Suecia 328](https://realhunt.co/es/homes/sweden) [Grecia 222](https://realhunt.co/es/homes/greece) [Italia 219](https://realhunt.co/es/homes/italy) [Sudáfrica 138](https://realhunt.co/es/homes/south-africa) [Noruega 126](https://realhunt.co/es/homes/norway) [Tailandia 93](https://realhunt.co/es/homes/thailand) [Portugal 87](https://realhunt.co/es/homes/portugal) [Canadá 75](https://realhunt.co/es/homes/canada) [Brasil 72](https://realhunt.co/es/homes/brazil) [Polonia 69](https://realhunt.co/es/homes/poland) [Panamá 50](https://realhunt.co/es/homes/panama) [Japón 46](https://realhunt.co/es/homes/japan) [Reino Unido 43](https://realhunt.co/es/homes/united-kingdom) [Finlandia 42](https://realhunt.co/es/homes/finland) [Bulgaria 32](https://realhunt.co/es/homes/bulgaria) [Alemania 27](https://realhunt.co/es/homes/germany) [Estonia 24](https://realhunt.co/es/homes/estonia) [Eslovenia 22](https://realhunt.co/es/homes/slovenia) [Rumanía 18](https://realhunt.co/es/homes/romania) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Letonia 9](https://realhunt.co/es/homes/latvia) [Costa Rica 9](https://realhunt.co/es/homes/costa-rica) [México 9](https://realhunt.co/es/homes/mexico) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Argentina 7](https://realhunt.co/es/homes/argentina) [Irlanda 6](https://realhunt.co/es/homes/ireland) [Colombia 5](https://realhunt.co/es/homes/colombia) [Mauricio 5](https://realhunt.co/es/homes/mauritius) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Turquía 4](https://realhunt.co/es/homes/turkey) [Marruecos 4](https://realhunt.co/es/homes/morocco) [Austria 4](https://realhunt.co/es/homes/austria) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
-Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 6 de estas 7 viviendas se comprobaron con su anuncio original en los últimos 30 días.
+Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 7 de estas 7 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
 Estos anuncios proceden de cy.green-acres.com (5), green-acres.fr (1), rightmove.co.uk (1). RealHunt no es una inmobiliaria y no vende estas viviendas: cada una enlaza a su anuncio original y una persona la revisó antes de publicarla.
 
@@ -167,4 +167,4 @@ Estos anuncios proceden de cy.green-acres.com (5), green-acres.fr (1), rightmove
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Chipre](https://realhunt.co/es/sitemap/cyprus)
 
 ---
-Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/cyprus (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.

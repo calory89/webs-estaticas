@@ -1,8 +1,8 @@
 # Cheap homes in Morocco: key facts and every home on RealHunt
 
-On 28 December 2026, RealHunt lists 4 homes for sale in Morocco, each one checked by a person. In Morocco, the median asking price of those 4 homes is €230,000 (€1,571 per m², from the 4 homes with a known size); the cheapest costs €190,000 and the most expensive €290,000. With 4 homes this is a small sample, so the median for Morocco is a rough guide.
+On 29 December 2026, RealHunt lists 4 homes for sale in Morocco, each one checked by a person. In Morocco, the median asking price of those 4 homes is €230,000 (€1,571 per m², from the 4 homes with a known size); the cheapest costs €190,000 and the most expensive €290,000. With 4 homes this is a small sample, so the median for Morocco is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/morocco · Updated 28 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/morocco · Updated 29 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/morocco.json · PDF: https://realhunt.co/data/countries/morocco.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/morocco.json · PDF: https://re
 | Median size | 310 m² |
 | Cheapest and most expensive | €190,000 · €290,000 |
 | Median RealHunt score (70 to 98) | 88 |
-| Date of these figures | 28 December 2026 |
+| Date of these figures | 29 December 2026 |
 
 ## The 4 homes, best score first
 

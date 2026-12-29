@@ -1,6 +1,6 @@
 Título: Casas en venta en Marruecos (4, desde 190.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/morocco
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Marruecos
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota190.000 €Casa de 4 dormitorios con piscina, jardín y terrazaEssaouira, Marrakesh-Safi310 m² · 4 dorm. · 613 €/m² · 30 días en RealHunt](https://realhunt.co/es/deal/ma-essaouira-pool-garden-terrace-house-190k)
-- [La más barataNueva220.000 €Villa de tres dormitorios con piscina climatizada y anexoEssaouira, Marrakesh-Safi140 m² · 3 dorm. · 1.571 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/ma-essaouira-villa-220k-2781)
-- [Más metros por el dineroNueva290.000 €Casa en lo alto con piscina en el patio y vistas panorámicasTleta Hanchane, Marrakesh-Safi580 m² · 4 dorm. · 500 €/m² · 1 día en RealHunt](https://realhunt.co/es/deal/ma-tleta-hanchane-house-290k-8hfwcm)
+- [Mejor nota190.000 €Casa de 4 dormitorios con piscina, jardín y terrazaEssaouira, Marrakesh-Safi310 m² · 4 dorm. · 613 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/ma-essaouira-pool-garden-terrace-house-190k)
+- [La más barataNueva220.000 €Villa de tres dormitorios con piscina climatizada y anexoEssaouira, Marrakesh-Safi140 m² · 3 dorm. · 1.571 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/ma-essaouira-villa-220k-2781)
+- [Más metros por el dineroNueva290.000 €Casa en lo alto con piscina en el patio y vistas panorámicasTleta Hanchane, Marrakesh-Safi580 m² · 4 dorm. · 500 €/m² · 2 días en RealHunt](https://realhunt.co/es/deal/ma-tleta-hanchane-house-290k-8hfwcm)
 
 RealHunt tiene hoy 4 casas en venta en Marruecos, con precios de 190.000 € a 290.000 €. La más barata cuesta 190.000 €: [Casa de 4 dormitorios con piscina, jardín y terraza en Essaouira, Marrakesh-Safi](https://realhunt.co/es/deal/ma-essaouira-pool-garden-terrace-house-190k), en Essaouira (310 m², 4 dormitorios). El precio mediano es de 230.000 € (1.571 €/m²), frente a 140.480 € (940 €/m²) de las 4458 viviendas de RealHunt en 47 países.
 
@@ -35,16 +35,16 @@ Tamaño mediano
 Mejor nota
 90
 
-Datos del 28 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 29 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Morocco)
 
-- [Nota 90190.000 €Casa de 4 dormitorios con piscina, jardín y terrazaEssaouira, Marrakesh-Safi310 m² · 4 dorm. · 613 €/m² · 30 días en RealHuntEsta casa se encuentra en un entorno tranquilo en Ounagha, cerca de Essaouira, con 310 m² habitables sobre una parcela de 1.100 m².](https://realhunt.co/es/deal/ma-essaouira-pool-garden-terrace-house-190k)
-- [Nota 88Nueva290.000 €Casa en lo alto con piscina en el patio y vistas panorámicasTleta Hanchane, Marrakesh-Safi580 m² · 4 dorm. · 500 €/m² · 1 día en RealHuntEsta amplia vivienda de 580 m² se encuentra en una parcela de unas 1,72 hectáreas con árboles de argán, olivos y almendros; Essaouira está a unos…](https://realhunt.co/es/deal/ma-tleta-hanchane-house-290k-8hfwcm)
-- [Nota 77Nueva220.000 €Villa de tres dormitorios con piscina climatizada y anexoEssaouira, Marrakesh-Safi140 m² · 3 dorm. · 1.571 €/m² · 1 día en RealHuntEsta propiedad de 140 m² se encuentra en una parcela de 578 m² en el campo, en Bouzama, a unos cinco minutos de Essaouira y con acceso por…](https://realhunt.co/es/deal/ma-essaouira-villa-220k-2781)
-- [Nota 76Nueva230.000 €Casa adosada recién terminada con terraza soleadaMarrakesh, Marrakesh-Safi90 m² · 2 dorm. · 2.556 €/m² · 1 día en RealHuntEsta vivienda de 90 m², recién terminada y lista para entrar a vivir, se encuentra en el barrio de Dar El Bacha, en la medina de Marrakesh.](https://realhunt.co/es/deal/ma-marrakesh-townhouse-230k-qjkqig)
+- [Nota 90190.000 €Casa de 4 dormitorios con piscina, jardín y terrazaEssaouira, Marrakesh-Safi310 m² · 4 dorm. · 613 €/m² · 31 días en RealHuntEsta casa se encuentra en un entorno tranquilo en Ounagha, cerca de Essaouira, con 310 m² habitables sobre una parcela de 1.100 m².](https://realhunt.co/es/deal/ma-essaouira-pool-garden-terrace-house-190k)
+- [Nota 88Nueva290.000 €Casa en lo alto con piscina en el patio y vistas panorámicasTleta Hanchane, Marrakesh-Safi580 m² · 4 dorm. · 500 €/m² · 2 días en RealHuntEsta amplia vivienda de 580 m² se encuentra en una parcela de unas 1,72 hectáreas con árboles de argán, olivos y almendros; Essaouira está a unos…](https://realhunt.co/es/deal/ma-tleta-hanchane-house-290k-8hfwcm)
+- [Nota 77Nueva220.000 €Villa de tres dormitorios con piscina climatizada y anexoEssaouira, Marrakesh-Safi140 m² · 3 dorm. · 1.571 €/m² · 2 días en RealHuntEsta propiedad de 140 m² se encuentra en una parcela de 578 m² en el campo, en Bouzama, a unos cinco minutos de Essaouira y con acceso por…](https://realhunt.co/es/deal/ma-essaouira-villa-220k-2781)
+- [Nota 76Nueva230.000 €Casa adosada recién terminada con terraza soleadaMarrakesh, Marrakesh-Safi90 m² · 2 dorm. · 2.556 €/m² · 2 días en RealHuntEsta vivienda de 90 m², recién terminada y lista para entrar a vivir, se encuentra en el barrio de Dar El Bacha, en la medina de Marrakesh.](https://realhunt.co/es/deal/ma-marrakesh-townhouse-230k-qjkqig)
 
 ### Compara las 4 viviendas, de más barata a más cara
 
@@ -64,7 +64,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Entorno: 2 en pueblos, 1 en ciudad.
 - Extras que mencionan los anuncios: 2 con jardín, 3 con terraza, 1 con garaje, 3 con piscina.
 - Notas: de 76 a 90 sobre 98. La de mejor nota: [Casa de 4 dormitorios con piscina, jardín y terraza en Essaouira, Marrakesh-Safi](https://realhunt.co/es/deal/ma-essaouira-pool-garden-terrace-house-190k).
-- La más reciente, añadida el 27 de diciembre de 2026: [Casa en lo alto con piscina en el patio y vistas panorámicas en Tleta Hanchane](https://realhunt.co/es/deal/ma-tleta-hanchane-house-290k-8hfwcm). 4 de estas viviendas se añadieron en los últimos 30 días.
+- La más reciente, añadida el 27 de diciembre de 2026: [Casa en lo alto con piscina en el patio y vistas panorámicas en Tleta Hanchane](https://realhunt.co/es/deal/ma-tleta-hanchane-house-290k-8hfwcm). 3 de estas viviendas se añadieron en los últimos 30 días.
 
 ### En qué fijarse antes de comprar
 
@@ -97,4 +97,4 @@ Estos anuncios proceden de ma.green-acres.com (3), green-acres.fr (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Marruecos](https://realhunt.co/es/sitemap/morocco)
 
 ---
-Fuente: https://realhunt.co/es/homes/morocco (RealHunt, 2026-12-28). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/morocco (RealHunt, 2026-12-29). Licencia CC BY 4.0: se puede citar con un enlace a la página.
