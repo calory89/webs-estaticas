@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 110 €
 - **Ahorro:** 59 %
-- **Comprobado:** 2026-12-28
+- **Comprobado:** 2026-12-29
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Alicante a Copenhague?
 
-45 € ida y vuelta con Ryanair, saliendo el 23 ene 2027 y volviendo el 26 ene 2027. Precio comprobado por última vez el 28 dic 2026.
+45 € ida y vuelta con Ryanair, saliendo el 23 ene 2027 y volviendo el 26 ene 2027. Precio comprobado por última vez el 29 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

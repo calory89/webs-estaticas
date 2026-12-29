@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 1090 €
 - **Ahorro:** 43 %
-- **Comprobado:** 2026-12-27
+- **Comprobado:** 2026-12-28
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Isla Mauricio?
 
-617 € ida y vuelta con Saudi Arabian Airlines, saliendo el 10 abr 2027 y volviendo el 16 abr 2027. Precio comprobado por última vez el 27 dic 2026.
+617 € ida y vuelta con Saudi Arabian Airlines, saliendo el 10 abr 2027 y volviendo el 16 abr 2027. Precio comprobado por última vez el 28 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

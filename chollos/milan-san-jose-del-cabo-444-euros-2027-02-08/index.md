@@ -9,13 +9,13 @@
 - **Escalas:** 1
 - **Precio habitual de la ruta:** 940 €
 - **Ahorro:** 53 %
-- **Comprobado:** 2026-12-28
+- **Comprobado:** 2026-12-29
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Milán a San José del Cabo?
 
-444 € ida y vuelta con Condor, saliendo el 8 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 28 dic 2026.
+444 € ida y vuelta con Condor, saliendo el 8 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 29 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

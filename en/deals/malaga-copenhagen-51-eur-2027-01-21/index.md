@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €90
 - **Saving:** 43 %
-- **Checked:** 2026-12-28
+- **Checked:** 2026-12-29
 
 ## FAQ
 
 ### How much is the flight from Málaga to Copenhagen?
 
-€51 return with Ryanair, leaving 21 Jan 2027 and coming back 27 Jan 2027. Price last checked on 28 Dec 2026.
+€51 return with Ryanair, leaving 21 Jan 2027 and coming back 27 Jan 2027. Price last checked on 29 Dec 2026.
 
 ### How much do I save?
 

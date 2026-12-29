@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 170 €
 - **Ahorro:** 61 %
-- **Comprobado:** 2026-12-28
+- **Comprobado:** 2026-12-29
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Madrid a Bolonia?
 
-66 € ida y vuelta con Ryanair, saliendo el 25 feb 2027 y volviendo el 6 mar 2027. Precio comprobado por última vez el 28 dic 2026.
+66 € ida y vuelta con Ryanair, saliendo el 25 feb 2027 y volviendo el 6 mar 2027. Precio comprobado por última vez el 29 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

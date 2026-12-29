@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 90 €
 - **Ahorro:** 43 %
-- **Comprobado:** 2026-12-28
+- **Comprobado:** 2026-12-29
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Málaga a Copenhague?
 
-51 € ida y vuelta con Ryanair, saliendo el 21 ene 2027 y volviendo el 27 ene 2027. Precio comprobado por última vez el 28 dic 2026.
+51 € ida y vuelta con Ryanair, saliendo el 21 ene 2027 y volviendo el 27 ene 2027. Precio comprobado por última vez el 29 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

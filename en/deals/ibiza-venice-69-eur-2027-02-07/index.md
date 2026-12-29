@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €120
 - **Saving:** 43 %
-- **Checked:** 2026-12-28
+- **Checked:** 2026-12-29
 
 ## FAQ
 
 ### How much is the flight from Ibiza to Venice?
 
-€69 return with Vueling, leaving 7 Feb 2027 and coming back 10 Feb 2027. Price last checked on 28 Dec 2026.
+€69 return with Vueling, leaving 7 Feb 2027 and coming back 10 Feb 2027. Price last checked on 29 Dec 2026.
 
 ### How much do I save?
 
