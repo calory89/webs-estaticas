@@ -33,6 +33,112 @@ async function loadManifest(env, u) {
   return manifest;
 }
 
+// 29-dic-2026 (coste CPU): a new isolate used to parse the whole 8 MB manifest and to build the index of all 18,000
+// firms (300-1,000 ms of CPU) to answer one page. Both are now also kept in KV cut in small pieces (binding
+// KB_BUDGET, keys jm:*), and a page reads only its piece. When a piece is missing or anything fails, the old way is
+// used and the pieces are written again in the background. Manifest pieces are keyed by the file's own ETag, so a
+// publish never shows old texts. Firm pieces are rebuilt once a day; a firm that is not in them yet is still found by
+// the name search in dynamicPage.
+const KV_V = '1', M_SHARDS = 64, F_SHARDS = 128, F_FRESH = 24 * 3600e3;
+const shardOf = (x, n) => { let h = 2166136261; for (let i = 0; i < x.length; i++) { h ^= x.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0) % n; };
+const kvGet = async (env, k) => { try { return env && env.KB_BUDGET ? await env.KB_BUDGET.get(k, { type: 'json', cacheTtl: 3600 }) : null; } catch (e) { return null; } };
+const kvLock = async (env, k, ttl) => { try { if (await env.KB_BUDGET.get(k)) return false; await env.KB_BUDGET.put(k, '1', { expirationTtl: ttl }); return true; } catch (e) { return false; } };
+let lite = null;
+let liteInflight = null;
+async function loadLite(env, u, ctx) {
+  if (manifest) return manifest;
+  if (lite) return lite;
+  return liteInflight || (liteInflight = (async () => {
+    try {
+      if (!env.KB_BUDGET) return loadManifest(env, u);
+      const hd = await env.ASSETS.fetch(new Request(new URL('/_s/jurimatch.com/seo-manifest.json', u), { method: 'HEAD' }));
+      const tag = hd.status === 200 ? (hd.headers.get('etag') || '').replace(/[^A-Za-z0-9]/g, '').slice(0, 64) : '';
+      if (!tag) return loadManifest(env, u);
+      const pre = 'jm:m' + KV_V + ':' + tag + ':';
+      const l = await kvGet(env, pre + 'lite');
+      if (l && l.pages && l.generatedAt) { l.pre = pre; lite = l; return l; }
+      const m = await loadManifest(env, u);
+      if (m && ctx) ctx.waitUntil((async () => {
+        if (!(await kvLock(env, pre + 'lock', 3600))) return;
+        const sh = Array.from({ length: M_SHARDS }, () => ({}));
+        const lp = {};
+        for (const [p, x] of Object.entries(m.pages)) {
+          sh[shardOf(p, M_SHARDS)][p] = x;
+          const es = (x.alt || []).find((a) => a.hreflang === 'es');
+          lp[p] = { h1: x.h1, ...(es ? { alt: [{ hreflang: 'es', href: es.href }] } : {}) };
+        }
+        const o = { expirationTtl: 60 * 86400 };
+        await Promise.all(sh.map((x, i) => env.KB_BUDGET.put(pre + 'p' + i, JSON.stringify(x), o)));
+        // Written last: its presence means that every piece is there.
+        await env.KB_BUDGET.put(pre + 'lite', JSON.stringify({ ...m, pages: lp }), o);
+      })().catch(() => {}));
+      return m;
+    } catch (e) { return loadManifest(env, u); }
+  })().finally(() => { liteInflight = null; }));
+}
+// The whole entry of a page of the manifest (the light copy only has its title and its Spanish pair).
+async function fullPage(m, path, env, u) {
+  const p = Object.prototype.hasOwnProperty.call(m.pages, path) ? m.pages[path] : null;
+  if (!p || !m.pre) return p;
+  const s = await kvGet(env, m.pre + 'p' + shardOf(path, M_SHARDS));
+  if (s && s[path]) return s[path];
+  const f = await loadManifest(env, u);
+  return (f && f.pages[path]) || null;
+}
+// One firm: { i: id, n: name, b: [[slug, id, name, website] of the firms with the same name], g: country, s: [[name, slug] x 6] }.
+let firmPut = false;
+async function firmPiece(slug, env, ctx) {
+  const s = await kvGet(env, 'jm:f' + KV_V + ':' + shardOf(slug, F_SHARDS));
+  if (env && env.KB_BUDGET && (!s || Date.now() - s.at > F_FRESH) && !firmPut) {
+    firmPut = true;
+    ctx.waitUntil(writeFirmPieces(env, ctx).catch(() => {}).then(() => { firmPut = false; }));
+  }
+  return s;
+}
+async function writeFirmPieces(env, ctx) {
+  if (!(await kvLock(env, 'jm:f' + KV_V + ':lock', 21600))) return;
+  const ix = await firmIndex(ctx);
+  if (!ix || ix.bySlug.size < 1000) return;
+  const at = Date.now();
+  const sh = Array.from({ length: F_SHARDS }, () => ({ at, f: {} }));
+  const pos = new Map();
+  for (const [k, g] of ix.byCountry) { const m = new Map(); g.firms.forEach(([, sl], i) => { if (!m.has(sl)) m.set(sl, i); }); pos.set(k, m); }
+  for (const [slug, f] of ix.bySlug) {
+    const same = (ix.byBase.get(slugify(f.firm_name)) || []).filter(([r]) => r.id !== f.id).map(([r, sl]) => [sl, r.id, r.firm_name, r.website]);
+    const c = (f.countries_norm || []).find((x) => x && isCountry(x));
+    const ck = c ? slugify(String(c).trim().toLowerCase()) : '';
+    const g = c ? ix.byCountry.get(ck) : null;
+    const sib = neighbours(g, slug, g ? pos.get(ck).get(slug) : undefined);
+    sh[shardOf(slug, F_SHARDS)].f[slug] = { i: f.id, n: f.firm_name, ...(same.length ? { b: same } : {}), c: ck, g: sib.name, s: sib.list.map(([r, sl]) => [r.firm_name, sl]) };
+  }
+  await Promise.all(sh.map((x, i) => env.KB_BUDGET.put('jm:f' + KV_V + ':' + i, JSON.stringify(x), { expirationTtl: 14 * 86400 })));
+  await env.KB_BUDGET.put('jm:i' + KV_V, JSON.stringify([...ix.byId]), { expirationTtl: 14 * 86400 });
+}
+// Six neighbours of a firm in the directory of its country (name order).
+function neighbours(g, slug, known) {
+  if (!g || g.firms.length < 2) return { name: '', list: [] };
+  const at = known !== undefined ? known : g.firms.findIndex(([, sl]) => sl === slug);
+  const out = [];
+  for (let d = 1; out.length < 6 && d < g.firms.length; d++) {
+    for (const i of [at - d, at + d]) {
+      if (out.length < 6 && at >= 0 && i >= 0 && i < g.firms.length) out.push(g.firms[i]);
+    }
+    if (at < 0 && out.length < 6) out.push(g.firms[d - 1]);
+  }
+  return { name: g.name, list: out };
+}
+// id -> slug, for the lists of firms in the case type and country pages.
+let idMap = null;
+let idMapAt = 0;
+async function slugById(env, ctx) {
+  if (firmIx) return firmIx.byId;
+  if (idMap && Date.now() - idMapAt < 6 * 3600e3) return idMap;
+  const a = await kvGet(env, 'jm:i' + KV_V);
+  if (Array.isArray(a) && a.length) { idMap = new Map(a); idMapAt = Date.now(); return idMap; }
+  const ix = await firmIndex(ctx).catch(() => null);
+  return ix ? ix.byId : null;
+}
+
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const ld = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, '\\u003c') + '</script>';
 const slugify = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -505,7 +611,7 @@ async function buildFirmIndex(ctx) {
 // visitor does not wait for the name lookup again (it read up to ten database pages; 2.3 s on 6-dic).
 // "Database unreachable" (null) is never kept.
 const PAGE_V = 'w3';
-export async function cachedDynamicPage(path, m, ctx) {
+export async function cachedDynamicPage(path, m, ctx, env) {
   // Mejora 072: the key carries the build date and a version of this code, so a publish that changes the pages
   // is not hidden behind an hour of old copies.
   const key = new Request('https://jurimatch-edge-cache.internal/page/' + PAGE_V + '/' + String((m && m.generatedAt) || '').slice(0, 19) + path);
@@ -513,14 +619,14 @@ export async function cachedDynamicPage(path, m, ctx) {
   const hit = await cache.match(key).catch(() => null);
   if (hit) { note(ctx, 'page', 'hit'); return hit.json(); }
   note(ctx, 'page', 'miss');
-  const page = await dynamicPage(path, m, ctx);
+  const page = await dynamicPage(path, m, ctx, env);
   // Mejora 301: a page built from an older copy of the data (database not answering) is served but not kept,
   // so the page is rebuilt from the database as soon as it answers again.
   if (page && !notes(ctx).stale) ctx.waitUntil(cache.put(key, new Response(JSON.stringify(page), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=3600' } })).catch(() => {}));
   return page;
 }
 
-async function dynamicPage(path, m, ctx) {
+async function dynamicPage(path, m, ctx, env) {
   let mm;
   // Mejora 047 (7-dic): the country directory in Spanish (/es/despachos-por-pais[/<país>[/<página>]]), country
   // slugs in Spanish where we have the Spanish name, linked to the Spanish profiles; paired with /firms/in.
@@ -645,7 +751,13 @@ async function dynamicPage(path, m, ctx) {
     };
     const pick = (rows) => { if (!rows) return null; const map = firmSlugs(rows); for (const [r, s] of map) if (s === slug) return { f: r, map }; return null; };
     let hit = null;
-    const ix = await firmIndex(ctx).catch(() => null);
+    const shard = firmIx ? null : await firmPiece(slug, env, ctx);
+    const piece = shard && Object.prototype.hasOwnProperty.call(shard.f, slug) ? shard.f[slug] : null;
+    const ix = shard ? null : await firmIndex(ctx).catch(() => null);
+    if (piece) {
+      const one = await sb('lawyers?select=' + PROFILE_COLS + '&id=eq.' + encodeURIComponent(piece.i) + '&status=eq.active&limit=1', ctx);
+      if (one && one[0]) hit = { f: one[0], map: new Map((piece.b || []).map(([sl, id, n, w]) => [{ id, firm_name: n, website: w }, sl])) };
+    }
     const known = ix && ix.bySlug.get(slug);
     if (known) {
       const one = await sb('lawyers?select=' + PROFILE_COLS + '&id=eq.' + encodeURIComponent(known.id) + '&status=eq.active&limit=1', ctx);
@@ -665,19 +777,9 @@ async function dynamicPage(path, m, ctx) {
     const hand = isHand(f);
     // Mejora 084 (7-dic): six other firms of the same country, the neighbours of this one in the directory's
     // name order, so each profile links to others (and is linked from them) beyond the sitemap.
-    const siblings = (() => {
+    const siblings = piece ? { name: piece.g, list: piece.s.map(([n, sl]) => [{ firm_name: n }, sl]) } : (() => {
       const c = (f.countries_norm || []).find((x) => x && isCountry(x));
-      const g = c && ix && ix.byCountry ? ix.byCountry.get(slugify(String(c).trim().toLowerCase())) : null;
-      if (!g || g.firms.length < 2) return { name: '', list: [] };
-      const at = g.firms.findIndex(([, sl]) => sl === slug);
-      const out = [];
-      for (let d = 1; out.length < 6 && d < g.firms.length; d++) {
-        for (const i of [at - d, at + d]) {
-          if (out.length < 6 && at >= 0 && i >= 0 && i < g.firms.length) out.push(g.firms[i]);
-        }
-        if (at < 0 && out.length < 6) out.push(g.firms[d - 1]);
-      }
-      return { name: g.name, list: out };
+      return neighbours(c && ix && ix.byCountry ? ix.byCountry.get(slugify(String(c).trim().toLowerCase())) : null, slug);
     })();
     const sibLinks = (es) => siblings.list.filter(([r]) => slugify(r.firm_name) !== slugify(f.firm_name)).map(([r, sl]) => ({ href: (es ? '/es/despachos/' : '/firms/') + sl, text: String(r.firm_name).trim() }));
     // Firms researched in Nov 2026: their own site says they charge only on a win (quote and page kept).
@@ -1012,17 +1114,17 @@ export async function render(req, res, u, env, ctx) {
   if (u.pathname.length > 1 && u.pathname.endsWith('/')) return Response.redirect(ORIGIN + u.pathname.replace(/\/+$/, '') + u.search, 301);
   const ct = res.headers.get('content-type') || '';
   if (res.status !== 200 || !ct.includes('text/html')) return staticFile(u, res);
-  const m = await loadManifest(env, u);
+  const m = await loadLite(env, u, ctx);
   if (!m) return res;
   const path = normPath(u.pathname);
-  let page = m.pages[path];
+  let page = await fullPage(m, path, env, u);
   let status = 200;
   // "/FAQ" or "/Lawyers/UK" point to the lower-case page when it exists (one URL per page).
   if (!page && /[A-Z]/.test(path)) {
     const lower = path.toLowerCase();
     if (m.pages[lower] || aliasTarget(lower, m)) return Response.redirect(ORIGIN + encodeURI(lower) + u.search, 301);
   }
-  if (!page && path.startsWith('/community')) page = { ...m.pages['/community'] };
+  if (!page && path.startsWith('/community')) page = { ...(await fullPage(m, '/community', env, u)) };
   if (!page) {
     const alias = aliasTarget(path, m);
     if (alias) return Response.redirect(ORIGIN + alias + u.search, 301);
@@ -1032,7 +1134,7 @@ export async function render(req, res, u, env, ctx) {
     if (keep) return Response.redirect(ORIGIN + '/blog/' + keep, 301);
   }
   if (!page) {
-    try { page = await cachedDynamicPage(path, m, ctx); } catch (e) { page = null; }
+    try { page = await cachedDynamicPage(path, m, ctx, env); } catch (e) { page = null; }
     if (page && page.redirect) return Response.redirect(ORIGIN + page.redirect + u.search, 301);
     if (page && page.status) status = page.status;
   }
@@ -1081,9 +1183,9 @@ export async function render(req, res, u, env, ctx) {
     try {
       const { verified, indexed, nVerified, nIndexed } = await listFirms(page.list, ctx);
       const es = lang === 'es';
-      const ix = await firmIndex(ctx).catch(() => null);
+      const ids = await slugById(env, ctx).catch(() => null);
       // A firm missing from the index (no public page yet) is listed without a link.
-      const slugOf = (f) => (ix && ix.byId.get(f.id)) || null;
+      const slugOf = (f) => (ids && ids.get(f.id)) || null;
       if (nVerified !== null && nIndexed !== null) body += es
         ? '<p><strong>Hoy en JuriMatch:</strong> ' + nVerified + ' despacho' + (nVerified === 1 ? '' : 's') + ' verificado' + (nVerified === 1 ? '' : 's') + ' a mano y ' + nIndexed + ' más de nuestro índice (sin verificar) llevan este tipo de caso aquí.</p>'
         : '<p><strong>On JuriMatch today:</strong> ' + nVerified + ' hand-verified firm' + (nVerified === 1 ? '' : 's') + ' and ' + nIndexed + ' more from our index (not verified) list this kind of case' + (page.list.country ? ' here' : '') + '.</p>';
