@@ -337,7 +337,7 @@ Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheape
 
 Por característica y presupuesto [Con jardín, menos de 100.000 € 195](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-denmark) [Para entrar a vivir, menos de 100.000 € 66](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-denmark) [Casas de pueblo, menos de 50.000 € 52](https://realhunt.co/es/cheap-houses/village-houses-under-50000-in-denmark) [Con jardín, menos de 50.000 € 35](https://realhunt.co/es/cheap-houses/with-garden-under-50000-in-denmark) [Junto al mar, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-denmark)
 
-En libras y en dólares [Menos de 100.000 libras 402](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-denmark)
+En libras y en dólares [Menos de 100.000 libras 413](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-denmark)
 
 Cerca de una ciudad [Cerca de Copenhague 75](https://realhunt.co/es/cheap-houses/near-copenhagen) [Cerca de Aarhus 240](https://realhunt.co/es/cheap-houses/near-aarhus) [Cerca de Gotemburgo 39](https://realhunt.co/es/cheap-houses/near-gothenburg)
 

@@ -2353,14 +2353,6 @@ The 120 m² home has four bedrooms, a wood-burning stove and a heated 4 × 2 m p
 
 https://realhunt.co/deal/fr-saint-hilaire-la-treille-house-110k-292085
 
-### Renovated 2-bedroom house with garden and terrace in Saint-Vincent-de-Connezac, Dordogne
-
-€115,000 · Saint-Vincent-de-Connezac, Dordogne · 85 m² · 2 bedrooms · RealHunt score 80 · added 2026-11-28
-
-Renovated village house with two bedrooms and a wood burner, ready to move into. The ground floor has an entrance hall, a lounge, dining room and kitchen, and a WC. Upstairs, there is a master bedroom with a balcony, a second bedroom and a shower room with WC. Outdoor space includes an enclosed courtyard garden of 50 m2, an enclosed terrace and 1,173 sq ft of land. It has double glazing and electric heating, with shops in walking distance and Riberac a short drive away. Asking €115,000, about €1,353/m².
-
-https://realhunt.co/deal/fr-saint-vincent-de-connezac-renovated-village-house-courtyard-garden-115k
-
 ### Stone house with a vaulted living room and terrace in Saint-Vincent-d'Olargues
 
 €115,000 · Saint-Vincent-d'Olargues, Hérault, France · 105 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -2368,6 +2360,14 @@ https://realhunt.co/deal/fr-saint-vincent-de-connezac-renovated-village-house-co
 Set in a hamlet in the Haut Languedoc, this 105 m² stone home has three bedrooms arranged over two main levels. A vaulted living and dining room opens onto a separate bedroom, while a terrace connects with the kitchen. The ground floor includes a garage-workshop; heating comes from a wood stove and fireplace insert. Asking €115,000 (about €1,095/m²).
 
 https://realhunt.co/deal/fr-saint-vincent-d-olargues-house-115k-qb6ynq
+
+### Renovated 2-bedroom house with garden and terrace in Saint-Vincent-de-Connezac, Dordogne
+
+€115,000 · Saint-Vincent-de-Connezac, Dordogne · 85 m² · 2 bedrooms · RealHunt score 80 · added 2026-11-28
+
+Renovated village house with two bedrooms and a wood burner, ready to move into. The ground floor has an entrance hall, a lounge, dining room and kitchen, and a WC. Upstairs, there is a master bedroom with a balcony, a second bedroom and a shower room with WC. Outdoor space includes an enclosed courtyard garden of 50 m2, an enclosed terrace and 1,173 sq ft of land. It has double glazing and electric heating, with shops in walking distance and Riberac a short drive away. Asking €115,000, about €1,353/m².
+
+https://realhunt.co/deal/fr-saint-vincent-de-connezac-renovated-village-house-courtyard-garden-115k
 
 ### 3-bedroom house with garden, terrace and outbuildings in Saint-Denis-de-Jouhet, Indre
 
@@ -2529,14 +2529,6 @@ This house sits in a peaceful cul-de-sac on the edge of the forest. The ground f
 
 https://realhunt.co/deal/fr-mennevret-forest-edge-house-garden-148k
 
-### Fully renovated 3-bedroom house with terrace and views in Fenouillet-du-Razès, Aude, Languedoc
-
-€149,000 · Fenouillet-du-Razès, Aude, Languedoc · 112 m² · 3 bedrooms · RealHunt score 80 · added 2026-11-28
-
-This fully renovated village house has three bedrooms and one bathroom, plus a second shower room. The large living area has a fireplace and a fitted, equipped kitchen. The 20 m² terrace has an unobstructed view, and there is a cellar carved into the rock and an attic on the second floor. The house has electric heating, 112 m² of living space and land. Asking €149,000, about €1,330/m².
-
-https://realhunt.co/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplace-149k
-
 ### Renovated stone house with a large fireplace and garden in Savennes
 
 €149,000 · Savennes, Creuse, France · 134 m² · 3 bedrooms · RealHunt score 80 · added 2026-12-27
@@ -2544,6 +2536,14 @@ https://realhunt.co/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplac
 This renovated 134 m² stone home has three bedrooms, a dressing room, a well-equipped kitchen and a spacious living room centred on a stone fireplace. It also has a terrace and a small garden, with hiking trails nearby and Guéret within reach; wood heating is listed among the features. Asking €149,000 (about €1,112/m²).
 
 https://realhunt.co/deal/fr-savennes-house-149k-dczlpu
+
+### Fully renovated 3-bedroom house with terrace and views in Fenouillet-du-Razès, Aude, Languedoc
+
+€149,000 · Fenouillet-du-Razès, Aude, Languedoc · 112 m² · 3 bedrooms · RealHunt score 80 · added 2026-11-28
+
+This fully renovated village house has three bedrooms and one bathroom, plus a second shower room. The large living area has a fireplace and a fitted, equipped kitchen. The 20 m² terrace has an unobstructed view, and there is a cellar carved into the rock and an attic on the second floor. The house has electric heating, 112 m² of living space and land. Asking €149,000, about €1,330/m².
+
+https://realhunt.co/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplace-149k
 
 ### Renovated Charentaise Home with Gardens and Outbuilding
 

@@ -5082,14 +5082,6 @@ This 118 m² Cape Cod has two bedrooms, a full bathroom and a half bath beside t
 
 https://realhunt.co/deal/us-hornell-house-126k-800000
 
-### Newly updated four-bedroom house with a new kitchen, new baths and new floors in Mobile
-
-€126,121 · Mobile, Alabama · 133 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
-
-A newly updated, move-in ready house from 1983 at 1257 Pecan Street in Mobile, Alabama, with 1,431 sq ft. Four spacious bedrooms, two full baths, an extra room off the kitchen for a den or formal dining room, a kitchen with brand-new custom cabinets and new appliances including a fridge and a gas stove, fully updated bathrooms with new vanities and fixtures, brand-new vinyl wood floors and a front porch. Property tax about US$403 a year. Asking US$135,000 (about €126,121), about €948/m².
-
-https://realhunt.co/deal/us-mobile-house-126k-yogg
-
 ### Stucco house with a stone-pillared porch, a coach portico and a full-width sunroom in Elmira
 
 €126,121 · Elmira, New York · 148 m² · 2 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -5097,6 +5089,14 @@ https://realhunt.co/deal/us-mobile-house-126k-yogg
 A classic two-storey house from 1920 at 129 Verona Street in Elmira, New York, full of vintage detail. A crisp stucco front, a stone-pillared porch with a swing, a rare covered coach portico, a huge bright enclosed sunroom across the whole upper front, two bedrooms, two baths, a deep paved driveway, mature trees and a partly fenced back yard. Property tax about US$2,980 a year. Asking US$135,000 (about €126,121), about €852/m².
 
 https://realhunt.co/deal/us-elmira-house-126k-1flo
+
+### Newly updated four-bedroom house with a new kitchen, new baths and new floors in Mobile
+
+€126,121 · Mobile, Alabama · 133 m² · 4 bedrooms · RealHunt score 82 · added 2026-12-22
+
+A newly updated, move-in ready house from 1983 at 1257 Pecan Street in Mobile, Alabama, with 1,431 sq ft. Four spacious bedrooms, two full baths, an extra room off the kitchen for a den or formal dining room, a kitchen with brand-new custom cabinets and new appliances including a fridge and a gas stove, fully updated bathrooms with new vanities and fixtures, brand-new vinyl wood floors and a front porch. Property tax about US$403 a year. Asking US$135,000 (about €126,121), about €948/m².
+
+https://realhunt.co/deal/us-mobile-house-126k-yogg
 
 ### Charming yellow house with a covered porch on a corner lot steps from downtown Duncan
 
@@ -6074,14 +6074,6 @@ A house from 1958 at 1016 Cass Street at the end of a dead-end street in Sulphur
 
 https://realhunt.co/deal/us-sulphur-house-121k-htfc
 
-### Fully remodelled four-bedroom house with a main-floor suite and a garage in Arkansas City
-
-€121,357 · Arkansas City, Kansas · 130 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
-
-A totally remodelled, move-in ready house at 617 N 4th Street in Arkansas City, Kansas. Three bedrooms and a full bath upstairs, a main bedroom with its own bath on the main level, a large kitchen with room for a breakfast table, laundry next to the kitchen, bright rooms, new laminate floors and carpet, a yard and a detached garage. Property tax about US$626 a year. Asking US$129,900 (about €121,357), about €934/m².
-
-https://realhunt.co/deal/us-arkansas-city-house-121k-f8sj
-
 ### Bright brick ranch house with a carport and an eat-in kitchen in Albany, Georgia
 
 €121,357 · Albany, Georgia · 131 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-20
@@ -6089,6 +6081,14 @@ https://realhunt.co/deal/us-arkansas-city-house-121k-f8sj
 A brick ranch house from 1965 at 2208 Tompkins Avenue in Albany, Georgia, with 1,411 sq ft full of natural light. Three bedrooms, a full bath and a half bath, a kitchen with an eat-in dining area, a carport and a 0.25 acre lot. Property tax about US$1,604 a year. Asking US$129,900 (about €121,357), about €926/m².
 
 https://realhunt.co/deal/us-albany-house-121k-73in
+
+### Fully remodelled four-bedroom house with a main-floor suite and a garage in Arkansas City
+
+€121,357 · Arkansas City, Kansas · 130 m² · 4 bedrooms · RealHunt score 81 · added 2026-12-22
+
+A totally remodelled, move-in ready house at 617 N 4th Street in Arkansas City, Kansas. Three bedrooms and a full bath upstairs, a main bedroom with its own bath on the main level, a large kitchen with room for a breakfast table, laundry next to the kitchen, bright rooms, new laminate floors and carpet, a yard and a detached garage. Property tax about US$626 a year. Asking US$129,900 (about €121,357), about €934/m².
+
+https://realhunt.co/deal/us-arkansas-city-house-121k-f8sj
 
 ### Four-bedroom house with wood floors, covered parking and a bonus room on a quiet street in Alice
 

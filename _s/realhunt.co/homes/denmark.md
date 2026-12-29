@@ -337,7 +337,7 @@ Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-denmark)
 
 By feature and budget [With a garden under €100,000 195](https://realhunt.co/cheap-houses/with-garden-under-100000-in-denmark) [Move-in ready under €100,000 66](https://realhunt.co/cheap-houses/turnkey-under-100000-in-denmark) [Village houses under €50,000 52](https://realhunt.co/cheap-houses/village-houses-under-50000-in-denmark) [With a garden under €50,000 35](https://realhunt.co/cheap-houses/with-garden-under-50000-in-denmark) [By the sea under €100,000 14](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-denmark)
 
-In pounds and dollars [Under £100,000 402](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark)
+In pounds and dollars [Under £100,000 413](https://realhunt.co/cheap-houses/under-100000-pounds-in-denmark)
 
 Near a city [Near Copenhagen 75](https://realhunt.co/cheap-houses/near-copenhagen) [Near Aarhus 240](https://realhunt.co/cheap-houses/near-aarhus) [Near Gothenburg 39](https://realhunt.co/cheap-houses/near-gothenburg)
 

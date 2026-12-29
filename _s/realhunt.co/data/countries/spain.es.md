@@ -1936,14 +1936,6 @@ Esta vivienda de 67 m² tiene dos dormitorios, un baño completo, una cómoda zo
 
 https://realhunt.co/es/deal/es-villamartin-townhouse-170k-234960
 
-### Casa de pueblo de 4 dormitorios con patio y vistas a la montaña en Almáchar, Málaga
-
-199.000 € · Almáchar, Málaga · 120 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
-
-Esta casa de pueblo de varias plantas tiene cuatro dormitorios, incluida una habitación que actualmente se usa como despacho, y dos baños. Cuenta con un patio privado, una terraza con cocina exterior y vistas al pueblo, al campo y a las montañas cercanas. Las tiendas, los restaurantes y otros servicios del pueblo están a poca distancia a pie, y hay un aparcamiento público a unos dos minutos. La playa está a 30 minutos y el aeropuerto internacional de Málaga, a 50 minutos. Precio 199.000 €, unos 1.658 €/m².
-
-https://realhunt.co/es/deal/es-almachar-village-house-patio-mountain-views-199k
-
 ### Tres dormitorios y solárium con vistas a La Mata en una casa adosada en Torrevieja
 
 199.000 € · Torrevieja, Alicante, Spain · 112 m² · 3 dormitorios · nota RealHunt 78 · añadida el 2026-12-27
@@ -1951,6 +1943,14 @@ https://realhunt.co/es/deal/es-almachar-village-house-patio-mountain-views-199k
 Esta vivienda de dos plantas ofrece 112 m², tres dormitorios, dos baños y una cocina diáfana equipada. Una terraza delantera, otra en la planta superior y un solárium en la azotea ofrecen espacio exterior, con vistas al parque natural de La Mata y las lagunas; hay tiendas, colegios y restaurantes cerca. Piden 199.000 € (unos 1.777 €/m²).
 
 https://realhunt.co/es/deal/es-torrevieja-townhouse-199k-rhxwx9
+
+### Casa de pueblo de 4 dormitorios con patio y vistas a la montaña en Almáchar, Málaga
+
+199.000 € · Almáchar, Málaga · 120 m² · 4 dormitorios · nota RealHunt 78 · añadida el 2026-12-10
+
+Esta casa de pueblo de varias plantas tiene cuatro dormitorios, incluida una habitación que actualmente se usa como despacho, y dos baños. Cuenta con un patio privado, una terraza con cocina exterior y vistas al pueblo, al campo y a las montañas cercanas. Las tiendas, los restaurantes y otros servicios del pueblo están a poca distancia a pie, y hay un aparcamiento público a unos dos minutos. La playa está a 30 minutos y el aeropuerto internacional de Málaga, a 50 minutos. Precio 199.000 €, unos 1.658 €/m².
+
+https://realhunt.co/es/deal/es-almachar-village-house-patio-mountain-views-199k
 
 ### Casa adosada de tres dormitorios con solárium en Guardamar del Segura
 

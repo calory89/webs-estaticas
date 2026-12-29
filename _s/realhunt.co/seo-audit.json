@@ -823,7 +823,7 @@
    "pages": 1507,
    "indexable": 1507,
    "noindex": 0,
-   "median_words": 1670,
+   "median_words": 1671,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -1199,7 +1199,7 @@
  "json_ld": {
   "notes": {
    "pages with JSON-LD changed": 15236,
-   "RealEstateListing: availability left out (advert not confirmed)": 806,
+   "RealEstateListing: availability left out (advert not confirmed)": 814,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1258,7 +1258,7 @@
    "places": {
     "pages": 2306,
     "twins": 2306,
-    "words": 2400085,
+    "words": 2400132,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1273,7 +1273,7 @@
    "content": {
     "pages": 705,
     "twins": 698,
-    "words": 596793,
+    "words": 596791,
     "english": 256,
     "by_hand": 46,
     "spanish_pct": 99.96
@@ -1296,7 +1296,7 @@
    "external_link_hosts": 339,
    "click_handler_instead_of_link": 4370,
    "year_in_title": 4,
-   "keyword_stuffing": 17,
+   "keyword_stuffing": 18,
    "no_text_without_javascript": 1,
    "html_over_300kb": 2,
    "near_identical_pages": 693,
@@ -1361,11 +1361,12 @@
     "/es/regions: \"todas las viviendas\" 33 times, 31% of the words",
     "/es/research/property-portals: \"green acres\" 64 times, 8% of the words",
     "/es/tools/residency-by-buying-a-home: \"comprar una vivienda\" 21 times, 9% of the words",
+    "/homes/denmark/page/16: \"bedroom house\" 14 times, 7% of the words",
     "/homes/denmark/page/17: \"bedroom house\" 13 times, 6% of the words",
-    "/homes/denmark/page/19: \"bedroom house\" 21 times, 11% of the words",
-    "/homes/denmark/page/21: \"bedroom house\" 12 times, 6% of the words",
-    "/homes/denmark/page/22: \"bedroom house\" 21 times, 11% of the words",
-    "/homes/denmark/page/23: \"bedroom house\" 22 times, 12% of the words",
+    "/homes/denmark/page/19: \"bedroom house\" 24 times, 13% of the words",
+    "/homes/denmark/page/21: \"bedroom house\" 13 times, 7% of the words",
+    "/homes/denmark/page/22: \"bedroom house\" 22 times, 12% of the words",
+    "/homes/denmark/page/23: \"bedroom house\" 20 times, 11% of the words",
     "/homes/france/page/6: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/9: \"house with garden\" 13 times, 11% of the words",
     "/homes/spain/page/2: \"bedroom house\" 12 times, 7% of the words",
@@ -1427,8 +1428,8 @@
   "depth": {
    "0": 2,
    "1": 206,
-   "2": 8452,
-   "3": 6578
+   "2": 8448,
+   "3": 6582
   },
   "noindex": {
    "set by its template": 417,

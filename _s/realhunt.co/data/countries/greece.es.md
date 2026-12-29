@@ -744,14 +744,6 @@ Construida en 2016, esta casa independiente tiene tres niveles con 132 m2 de sup
 
 https://realhunt.co/es/deal/gr-zachloritika-mountain-views-fireplace-garden-205k
 
-### Casa de 3 dormitorios con jardín y vistas al mar en Sterna, Corinthia
-
-220.000 € · Sterna, Corinthia · 180 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
-
-Esta casa independiente de 180 m² tiene 3 dormitorios, salón, cocina independiente, 1 baño y 1 aseo. Se encuentra en una parcela de 3.300 m² con unos 50 olivos y está descrita como en buen estado. La vivienda se vende amueblada y ofrece vistas panorámicas al mar y a las montañas; el mar y la playa están a 550 metros. Está a 6 km del pueblo de Perachora y a 15 km de Loutraki. Precio 220.000 €, unos 1.222 €/m².
-
-https://realhunt.co/es/deal/gr-sterna-house-garden-sea-views-220k
-
 ### Casa amueblada de tres dormitorios con vistas al mar y la montaña en Kato Synoikia Trikalon
 
 220.000 € · Kato Synoikia Trikalon, Corinthia, Greece · 194 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-27
@@ -759,6 +751,14 @@ https://realhunt.co/es/deal/gr-sterna-house-garden-sea-views-220k
 Esta vivienda de tres plantas y 194 m² cuenta con tres dormitorios, dos baños, dos cocinas y dos salones, y está en buen estado. Construida en 1995, dispone de calefacción de gasóleo independiente en cada planta, jardín cuidado y vistas al mar y la montaña; el centro del pueblo está a aproximadamente 1 km. Piden 220.000 € (unos 1.134 €/m²).
 
 https://realhunt.co/es/deal/gr-kato-synoikia-trikalon-house-220k-micw6k
+
+### Casa de 3 dormitorios con jardín y vistas al mar en Sterna, Corinthia
+
+220.000 € · Sterna, Corinthia · 180 m² · 3 dormitorios · nota RealHunt 85 · añadida el 2026-12-10
+
+Esta casa independiente de 180 m² tiene 3 dormitorios, salón, cocina independiente, 1 baño y 1 aseo. Se encuentra en una parcela de 3.300 m² con unos 50 olivos y está descrita como en buen estado. La vivienda se vende amueblada y ofrece vistas panorámicas al mar y a las montañas; el mar y la playa están a 550 metros. Está a 6 km del pueblo de Perachora y a 15 km de Loutraki. Precio 220.000 €, unos 1.222 €/m².
+
+https://realhunt.co/es/deal/gr-sterna-house-garden-sea-views-220k
 
 ### Dos viviendas independientes en una parcela ajardinada en esta casa en Salmoni
 

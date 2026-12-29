@@ -1493,14 +1493,6 @@ El chalet de piedra está totalmente reformado y tiene comodidades modernas. Tie
 
 https://realhunt.co/es/deal/it-san-romano-in-garfagnana-renovated-stone-chalet-fireplace-210k
 
-### Casa adosada reformada con terraza y chimenea en Gavorrano, Toscana
-
-215.000 € · Gavorrano, Tuscany · 110 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-11-27
-
-Esta casa adosada de cuatro plantas ofrece 110 m2 habitables, con tres dormitorios y dos baños. Ha sido reformada y está en excelente estado, con estructura y exterior en buen estado. La planta baja tiene un salón-cocina y un trastero, mientras que la primera planta cuenta con un salón con un pequeño balcón y la segunda con un dormitorio con baño y balcón. Entre sus características destacan terraza, chimenea, aire acondicionado y bodega. Situada en el centro de Gavorrano. Precio 215.000 €, unos 1.955 €/m².
-
-https://realhunt.co/es/deal/it-gavorrano-renovated-townhouse-fireplace-terrace-215k
-
 ### Casa adosada amueblada con piscina compartida y vistas a las colinas en Budoni
 
 215.000 € · Budoni, Sardinia, Italy · 45 m² · 2 dormitorios · nota RealHunt 76 · añadida el 2026-12-27
@@ -1508,6 +1500,14 @@ https://realhunt.co/es/deal/it-gavorrano-renovated-townhouse-fireplace-terrace-2
 Esta vivienda amueblada de dos plantas cuenta con salón con cocina abierta, dos dormitorios y dos baños. La veranda cubierta y el jardín delantero ofrecen espacio exterior, y los residentes pueden usar la piscina compartida; el aire acondicionado proporciona frío y calor, y las playas están a poca distancia. Piden 215.000 € (unos 4.778 €/m²).
 
 https://realhunt.co/es/deal/it-budoni-townhouse-215k-1f2wuy
+
+### Casa adosada reformada con terraza y chimenea en Gavorrano, Toscana
+
+215.000 € · Gavorrano, Tuscany · 110 m² · 3 dormitorios · nota RealHunt 76 · añadida el 2026-11-27
+
+Esta casa adosada de cuatro plantas ofrece 110 m2 habitables, con tres dormitorios y dos baños. Ha sido reformada y está en excelente estado, con estructura y exterior en buen estado. La planta baja tiene un salón-cocina y un trastero, mientras que la primera planta cuenta con un salón con un pequeño balcón y la segunda con un dormitorio con baño y balcón. Entre sus características destacan terraza, chimenea, aire acondicionado y bodega. Situada en el centro de Gavorrano. Precio 215.000 €, unos 1.955 €/m².
+
+https://realhunt.co/es/deal/it-gavorrano-renovated-townhouse-fireplace-terrace-215k
 
 ### Casa adosada con vistas al mar, jardín y ducha exterior en Budoni
 

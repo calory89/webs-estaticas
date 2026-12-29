@@ -251,7 +251,7 @@ Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-spain) [
 
 By feature and budget [Move-in ready under €100,000 59](https://realhunt.co/cheap-houses/turnkey-under-100000-in-spain) [Houses under €100,000 52](https://realhunt.co/cheap-houses/houses-under-100000-in-spain) [Apartments under €100,000 23](https://realhunt.co/cheap-houses/apartments-under-100000-in-spain) [By the sea under €100,000 14](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-spain) [Sea view under €200,000 12](https://realhunt.co/cheap-houses/with-sea-view-under-200000-in-spain) [With a garden under €100,000 10](https://realhunt.co/cheap-houses/with-garden-under-100000-in-spain) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-spain) [Sea view under €100,000 5](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-spain)
 
-In pounds and dollars [Under £50,000 6](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under £100,000 87](https://realhunt.co/cheap-houses/under-100000-pounds-in-spain) [Under $100,000 56](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain)
+In pounds and dollars [Under £50,000 7](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under £100,000 87](https://realhunt.co/cheap-houses/under-100000-pounds-in-spain) [Under $100,000 56](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain)
 
 Near a city [Near Valencia 27](https://realhunt.co/cheap-houses/near-valencia) [Near Alicante 162](https://realhunt.co/cheap-houses/near-alicante) [Near Málaga 41](https://realhunt.co/cheap-houses/near-malaga) [Near Seville 7](https://realhunt.co/cheap-houses/near-seville)
 

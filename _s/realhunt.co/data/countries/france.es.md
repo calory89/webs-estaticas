@@ -2353,14 +2353,6 @@ La casa de 120 m² tiene cuatro dormitorios, una estufa de leña y una piscina c
 
 https://realhunt.co/es/deal/fr-saint-hilaire-la-treille-house-110k-292085
 
-### Casa reformada de 2 dormitorios con jardín y terraza en Saint-Vincent-de-Connezac, Dordoña
-
-115.000 € · Saint-Vincent-de-Connezac, Dordogne · 85 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-11-28
-
-Casa de pueblo reformada con dos dormitorios y estufa de leña, lista para entrar a vivir. La planta baja tiene recibidor, salón, comedor y cocina, además de un aseo. En la planta superior hay un dormitorio principal con balcón, un segundo dormitorio y un baño con ducha y WC. El exterior incluye un jardín cerrado en el patio de 50 m2, una terraza cerrada y 1.173 pies cuadrados de terreno. Tiene doble acristalamiento y calefacción eléctrica, con tiendas a poca distancia a pie y Riberac a poca distancia en coche. Precio 115.000 €, unos 1.353 €/m².
-
-https://realhunt.co/es/deal/fr-saint-vincent-de-connezac-renovated-village-house-courtyard-garden-115k
-
 ### Casa de piedra con salón abovedado y terraza en Saint-Vincent-d'Olargues
 
 115.000 € · Saint-Vincent-d'Olargues, Hérault, France · 105 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
@@ -2368,6 +2360,14 @@ https://realhunt.co/es/deal/fr-saint-vincent-de-connezac-renovated-village-house
 Situada en una aldea del Haut Languedoc, esta casa de piedra de 105 m² dispone de tres dormitorios distribuidos en dos plantas principales. El salón-comedor abovedado comunica con un dormitorio independiente, y una terraza conecta con la cocina. En la planta baja hay un garaje-taller; la calefacción combina estufa de leña e inserto de chimenea. Piden 115.000 € (unos 1.095 €/m²).
 
 https://realhunt.co/es/deal/fr-saint-vincent-d-olargues-house-115k-qb6ynq
+
+### Casa reformada de 2 dormitorios con jardín y terraza en Saint-Vincent-de-Connezac, Dordoña
+
+115.000 € · Saint-Vincent-de-Connezac, Dordogne · 85 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-11-28
+
+Casa de pueblo reformada con dos dormitorios y estufa de leña, lista para entrar a vivir. La planta baja tiene recibidor, salón, comedor y cocina, además de un aseo. En la planta superior hay un dormitorio principal con balcón, un segundo dormitorio y un baño con ducha y WC. El exterior incluye un jardín cerrado en el patio de 50 m2, una terraza cerrada y 1.173 pies cuadrados de terreno. Tiene doble acristalamiento y calefacción eléctrica, con tiendas a poca distancia a pie y Riberac a poca distancia en coche. Precio 115.000 €, unos 1.353 €/m².
+
+https://realhunt.co/es/deal/fr-saint-vincent-de-connezac-renovated-village-house-courtyard-garden-115k
 
 ### Casa de 3 dormitorios con jardín, terraza y dependencias en Saint-Denis-de-Jouhet, Indre
 
@@ -2529,14 +2529,6 @@ Esta casa está en una calle sin salida tranquila, en el borde del bosque. La pl
 
 https://realhunt.co/es/deal/fr-mennevret-forest-edge-house-garden-148k
 
-### Casa de pueblo totalmente reformada con terraza y vistas en Fenouillet-du-Razès, Aude, Languedoc
-
-149.000 € · Fenouillet-du-Razès, Aude, Languedoc · 112 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-11-28
-
-Esta casa de pueblo totalmente reformada tiene tres dormitorios y un baño, además de un segundo aseo con ducha. La amplia sala de estar tiene chimenea y una cocina equipada. La terraza de 20 m² tiene vistas despejadas, y hay una bodega excavada en la roca y un desván en la segunda planta. La casa cuenta con calefacción eléctrica, 112 m² habitables y terreno. Precio 149.000 €, unos 1.330 €/m².
-
-https://realhunt.co/es/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplace-149k
-
 ### Casa de piedra renovada con gran chimenea y jardín en Savennes
 
 149.000 € · Savennes, Creuse, France · 134 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-12-27
@@ -2544,6 +2536,14 @@ https://realhunt.co/es/deal/fr-fenouillet-du-razes-renovated-house-terrace-firep
 Esta vivienda de piedra reformada de 134 m² cuenta con tres dormitorios, vestidor, cocina bien equipada y un amplio salón presidido por una chimenea de piedra. También dispone de terraza y un pequeño jardín, con rutas de senderismo cerca y Guéret a poca distancia; entre sus características figura la calefacción de leña. Piden 149.000 € (unos 1.112 €/m²).
 
 https://realhunt.co/es/deal/fr-savennes-house-149k-dczlpu
+
+### Casa de pueblo totalmente reformada con terraza y vistas en Fenouillet-du-Razès, Aude, Languedoc
+
+149.000 € · Fenouillet-du-Razès, Aude, Languedoc · 112 m² · 3 dormitorios · nota RealHunt 80 · añadida el 2026-11-28
+
+Esta casa de pueblo totalmente reformada tiene tres dormitorios y un baño, además de un segundo aseo con ducha. La amplia sala de estar tiene chimenea y una cocina equipada. La terraza de 20 m² tiene vistas despejadas, y hay una bodega excavada en la roca y un desván en la segunda planta. La casa cuenta con calefacción eléctrica, 112 m² habitables y terreno. Precio 149.000 €, unos 1.330 €/m².
+
+https://realhunt.co/es/deal/fr-fenouillet-du-razes-renovated-house-terrace-fireplace-149k
 
 ### Casa charentesa reformada con jardines y dependencia
 

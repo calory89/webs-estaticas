@@ -744,14 +744,6 @@ Built in 2016, this detached house spans three levels with 132 m2 of living spac
 
 https://realhunt.co/deal/gr-zachloritika-mountain-views-fireplace-garden-205k
 
-### 3-bedroom house with garden and sea views in Sterna, Corinthia
-
-€220,000 · Sterna, Corinthia · 180 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-10
-
-This 180 m² detached house has 3 bedrooms, a living room, a separate kitchen, 1 bathroom and 1 WC. It sits on a 3,300 m² plot with about 50 olive trees and is described as being in good condition. The home is fully furnished and has panoramic sea and mountain views, with the sea and beach 550 metres away. It is 6 km from Perachora village and 15 km from Loutraki. Asking €220,000, about €1,222/m².
-
-https://realhunt.co/deal/gr-sterna-house-garden-sea-views-220k
-
 ### Furnished three-bedroom house with mountain and sea views in Kato Synoikia Trikalon
 
 €220,000 · Kato Synoikia Trikalon, Corinthia, Greece · 194 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-27
@@ -759,6 +751,14 @@ https://realhunt.co/deal/gr-sterna-house-garden-sea-views-220k
 This three-level, 194 m² home has three bedrooms, two bathrooms, two kitchens and two living rooms, and is in good condition. Built in 1995, it has autonomous oil heating on each level, a landscaped garden and mountain and sea views; the village centre is about 1 km away. Asking €220,000 (about €1,134/m²).
 
 https://realhunt.co/deal/gr-kato-synoikia-trikalon-house-220k-micw6k
+
+### 3-bedroom house with garden and sea views in Sterna, Corinthia
+
+€220,000 · Sterna, Corinthia · 180 m² · 3 bedrooms · RealHunt score 85 · added 2026-12-10
+
+This 180 m² detached house has 3 bedrooms, a living room, a separate kitchen, 1 bathroom and 1 WC. It sits on a 3,300 m² plot with about 50 olive trees and is described as being in good condition. The home is fully furnished and has panoramic sea and mountain views, with the sea and beach 550 metres away. It is 6 km from Perachora village and 15 km from Loutraki. Asking €220,000, about €1,222/m².
+
+https://realhunt.co/deal/gr-sterna-house-garden-sea-views-220k
 
 ### Two independent living areas on a garden plot in this house in Salmoni
 

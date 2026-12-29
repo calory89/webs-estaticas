@@ -1936,14 +1936,6 @@ This 67 m² home has two bedrooms, a family bathroom and a comfortable living ar
 
 https://realhunt.co/deal/es-villamartin-townhouse-170k-234960
 
-### 4-bedroom village house with patio and mountain views in Almáchar, Málaga
-
-€199,000 · Almáchar, Málaga · 120 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-10
-
-This multi-level village house has four bedrooms, including a room currently used as an office, and two bathrooms. It offers a private patio, a terrace with an outdoor kitchen, and views of the village, countryside and surrounding mountains. Shops, restaurants and other village amenities are within walking distance, with a public car park about two minutes away. The beach is 30 minutes away and Málaga International Airport is 50 minutes away. Asking €199,000, about €1,658/m².
-
-https://realhunt.co/deal/es-almachar-village-house-patio-mountain-views-199k
-
 ### Three bedrooms and a solarium overlooking La Mata in a townhouse in Torrevieja
 
 €199,000 · Torrevieja, Alicante, Spain · 112 m² · 3 bedrooms · RealHunt score 78 · added 2026-12-27
@@ -1951,6 +1943,14 @@ https://realhunt.co/deal/es-almachar-village-house-patio-mountain-views-199k
 This two-storey home offers 112 m², three bedrooms, two bathrooms and an equipped open-plan kitchen. A front terrace, an additional upstairs terrace and a rooftop solarium provide outdoor space, with views across La Mata Natural Park and the lagoons; shops, schools and restaurants are nearby. Asking €199,000 (about €1,777/m²).
 
 https://realhunt.co/deal/es-torrevieja-townhouse-199k-rhxwx9
+
+### 4-bedroom village house with patio and mountain views in Almáchar, Málaga
+
+€199,000 · Almáchar, Málaga · 120 m² · 4 bedrooms · RealHunt score 78 · added 2026-12-10
+
+This multi-level village house has four bedrooms, including a room currently used as an office, and two bathrooms. It offers a private patio, a terrace with an outdoor kitchen, and views of the village, countryside and surrounding mountains. Shops, restaurants and other village amenities are within walking distance, with a public car park about two minutes away. The beach is 30 minutes away and Málaga International Airport is 50 minutes away. Asking €199,000, about €1,658/m².
+
+https://realhunt.co/deal/es-almachar-village-house-patio-mountain-views-199k
 
 ### Three-Bedroom Townhouse with Solarium in Guardamar del Segura
 

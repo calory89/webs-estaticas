@@ -2,7 +2,7 @@
  "noindex_copies": 7,
  "written_by_hand": {
   "pages": 4588,
-  "words": 8443097,
+  "words": 8443275,
   "english": 34,
   "failed": [
    {
@@ -59,15 +59,6 @@
     "words": 1554,
     "hits": [
      "map"
-    ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
-    "english": 2,
-    "words": 2180,
-    "hits": [
-     "under",
-     "under"
     ]
    },
    {
@@ -176,6 +167,15 @@
     ]
    },
    {
+    "url": "https://realhunt.co/es/deal/us-albert-lea-house-176k-gqpc",
+    "english": 2,
+    "words": 2180,
+    "hits": [
+     "under",
+     "under"
+    ]
+   },
+   {
     "url": "https://realhunt.co/es/deal/us-oil-city-house-92k-rpog",
     "english": 2,
     "words": 2248,
@@ -199,6 +199,15 @@
     "hits": [
      "up",
      "up"
+    ]
+   },
+   {
+    "url": "https://realhunt.co/es/deal/us-hinton-house-196k-800000",
+    "english": 2,
+    "words": 1903,
+    "hits": [
+     "New",
+     "New"
     ]
    },
    {
@@ -232,15 +241,6 @@
     "hits": [
      "map"
     ]
-   },
-   {
-    "url": "https://realhunt.co/es/deal/us-hinton-house-196k-800000",
-    "english": 2,
-    "words": 1903,
-    "hits": [
-     "New",
-     "New"
-    ]
    }
   ]
  },
@@ -259,7 +259,7 @@
   "places": {
    "pages": 2306,
    "twins": 2306,
-   "words": 2400085,
+   "words": 2400132,
    "english": 0,
    "spanish_pct": 100
   },
@@ -274,7 +274,7 @@
   "content": {
    "pages": 705,
    "twins": 698,
-   "words": 596793,
+   "words": 596791,
    "english": 256,
    "by_hand": 46,
    "spanish_pct": 99.96
