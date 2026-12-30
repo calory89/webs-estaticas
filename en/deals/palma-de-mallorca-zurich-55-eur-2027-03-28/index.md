@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €140
 - **Saving:** 61 %
-- **Checked:** 2026-12-29
+- **Checked:** 2026-12-30
 
 ## FAQ
 
 ### How much is the flight from Palma de Mallorca to Zurich?
 
-€55 return with Vueling, leaving 28 Mar 2027 and coming back 31 Mar 2027. Price last checked on 29 Dec 2026.
+€55 return with Vueling, leaving 28 Mar 2027 and coming back 31 Mar 2027. Price last checked on 30 Dec 2026.
 
 ### How much do I save?
 

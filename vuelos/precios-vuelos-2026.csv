@@ -1529,12 +1529,12 @@ Málaga,AGP,Sri Lanka,CMB,Sri Lanka,755,797,2,Ryanair,2026-12-29,https://www.hap
 Málaga,AGP,Tallin,TLL,Estonia,144,150,1,Wizz Air Malta,2026-12-29,https://www.happylowcost.com/vuelos/malaga-tallin/,https://www.happylowcost.com/en/flights/malaga-tallinn/
 Málaga,AGP,Tokio,TYO,Japón,908,918,1,Finnair,2026-12-29,https://www.happylowcost.com/vuelos/malaga-tokio/,https://www.happylowcost.com/en/flights/malaga-tokyo/
 Málaga,AGP,Varsovia,WAW,Polonia,71,100,0,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/malaga-varsovia/,https://www.happylowcost.com/en/flights/malaga-warsaw/
-Málaga,AGP,Venecia,VCE,Italia,38,50,0,Wizz Air Malta,2026-12-08,https://www.happylowcost.com/vuelos/malaga-venecia/,https://www.happylowcost.com/en/flights/malaga-venice/
-Málaga,AGP,Viena,VIE,Austria,89,103,0,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/malaga-viena/,https://www.happylowcost.com/en/flights/malaga-vienna/
+Málaga,AGP,Venecia,VCE,Italia,60,73,0,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/malaga-venecia/,https://www.happylowcost.com/en/flights/malaga-venice/
+Málaga,AGP,Viena,VIE,Austria,66,70,0,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/malaga-viena/,https://www.happylowcost.com/en/flights/malaga-vienna/
 Málaga,AGP,Vietnam,HAN,Vietnam,635,650,2,Ryanair,2026-12-28,https://www.happylowcost.com/vuelos/malaga-hanoi/,https://www.happylowcost.com/en/flights/malaga-vietnam/
-Málaga,AGP,Vilna,VNO,Lituania,106,117,0,Wizz Air,2026-12-08,https://www.happylowcost.com/vuelos/malaga-vilna/,https://www.happylowcost.com/en/flights/malaga-vilnius/
-Málaga,AGP,Zanzíbar,ZNZ,Tanzania,768,796,2,easyJet,2026-12-08,https://www.happylowcost.com/vuelos/malaga-zanzibar/,https://www.happylowcost.com/en/flights/malaga-zanzibar/
-Málaga,AGP,Zúrich,ZRH,Suiza,167,167,0,Swiss International Air Lines,2026-12-08,https://www.happylowcost.com/vuelos/malaga-zurich/,https://www.happylowcost.com/en/flights/malaga-zurich/
+Málaga,AGP,Vilna,VNO,Lituania,120,127,0,Wizz Air,2026-12-29,https://www.happylowcost.com/vuelos/malaga-vilna/,https://www.happylowcost.com/en/flights/malaga-vilnius/
+Málaga,AGP,Zanzíbar,ZNZ,Tanzania,611,658,2,Wizz Air Malta,2026-12-29,https://www.happylowcost.com/vuelos/malaga-zanzibar/,https://www.happylowcost.com/en/flights/malaga-zanzibar/
+Málaga,AGP,Zúrich,ZRH,Suiza,113,167,1,Wizz Air Malta,2026-12-29,https://www.happylowcost.com/vuelos/malaga-zurich/,https://www.happylowcost.com/en/flights/malaga-zurich/
 Málaga,AGP,Ámsterdam,AMS,Países Bajos,113,113,0,Ryanair,2026-12-27,https://www.happylowcost.com/vuelos/malaga-amsterdam/,https://www.happylowcost.com/en/flights/malaga-amsterdam/
 Múnich,MUC,Agadir,AGA,Marruecos,171,206,0,Condor,2026-10-23,https://www.happylowcost.com/vuelos/munich-agadir/,https://www.happylowcost.com/en/flights/munich-agadir/
 Múnich,MUC,Atenas,ATH,Grecia,146,148,0,SKY express,2026-10-23,https://www.happylowcost.com/vuelos/munich-atenas/,https://www.happylowcost.com/en/flights/munich-athens/
@@ -2177,48 +2177,48 @@ Santiago de Compostela,SCQ,Vilna,VNO,Lituania,187,202,1,Wizz Air Malta,2026-12-2
 Santiago de Compostela,SCQ,Zanzíbar,ZNZ,Tanzania,651,714,2,Wizz Air Malta,2026-12-23,https://www.happylowcost.com/vuelos/santiago-de-compostela-zanzibar/,https://www.happylowcost.com/en/flights/santiago-de-compostela-zanzibar/
 Santiago de Compostela,SCQ,Zúrich,ZRH,Suiza,120,168,1,Vueling,2026-12-25,https://www.happylowcost.com/vuelos/santiago-de-compostela-zurich/,https://www.happylowcost.com/en/flights/santiago-de-compostela-zurich/
 Santiago de Compostela,SCQ,Ámsterdam,AMS,Países Bajos,170,186,1,Wizz Air Malta,2026-12-22,https://www.happylowcost.com/vuelos/santiago-de-compostela-amsterdam/,https://www.happylowcost.com/en/flights/santiago-de-compostela-amsterdam/
-Sevilla,SVQ,Agadir,AGA,Marruecos,115,116,1,Royal Air Maroc,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-agadir/,https://www.happylowcost.com/en/flights/seville-agadir/
-Sevilla,SVQ,Atenas,ATH,Grecia,171,172,1,Iberia Airlines,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-atenas/,https://www.happylowcost.com/en/flights/seville-athens/
-Sevilla,SVQ,Azores,PDL,Portugal,199,210,1,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-azores/,https://www.happylowcost.com/en/flights/seville-azores/
-Sevilla,SVQ,Bali,DPS,Indonesia,792,798,3,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-bali/,https://www.happylowcost.com/en/flights/seville-bali/
-Sevilla,SVQ,Bangkok,BKK,Tailandia,705,722,2,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-bangkok/,https://www.happylowcost.com/en/flights/seville-bangkok/
-Sevilla,SVQ,Belgrado,BEG,Serbia,131,186,1,Vueling,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-belgrado/,https://www.happylowcost.com/en/flights/seville-belgrade/
-Sevilla,SVQ,Berlín,BER,Alemania,120,136,0,easyJet,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-berlin/,https://www.happylowcost.com/en/flights/seville-berlin/
-Sevilla,SVQ,Bogotá,BOG,Colombia,977,1065,1,Wizz Air Malta,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-bogota/,https://www.happylowcost.com/en/flights/seville-bogota/
-Sevilla,SVQ,Bolonia,BLQ,Italia,60,102,0,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-bolonia/,https://www.happylowcost.com/en/flights/seville-bologna/
-Sevilla,SVQ,Brujas,BRU,Bélgica,72,106,0,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-brujas/,https://www.happylowcost.com/en/flights/seville-bruges/
-Sevilla,SVQ,Bruselas,BRU,Bélgica,72,106,0,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-bruselas/,https://www.happylowcost.com/en/flights/seville-brussels/
-Sevilla,SVQ,Bucarest,OTP,Rumanía,105,118,1,Wizz Air Malta,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-bucarest/,https://www.happylowcost.com/en/flights/seville-bucharest/
-Sevilla,SVQ,Budapest,BUD,Hungría,110,119,0,Ryanair,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-budapest/,https://www.happylowcost.com/en/flights/seville-budapest/
-Sevilla,SVQ,Buenos Aires,BUE,Argentina,1109,1135,2,Vueling,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-buenos-aires/,https://www.happylowcost.com/en/flights/seville-buenos-aires/
-Sevilla,SVQ,Burbank,BUR,Estados Unidos,886,991,3,Vueling,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-burbank/,https://www.happylowcost.com/en/flights/seville-burbank/
-Sevilla,SVQ,Cancún,CUN,México,898,931,1,Wizz Air Malta,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-cancun/,https://www.happylowcost.com/en/flights/seville-cancun/
-Sevilla,SVQ,Cerdeña,CAG,Italia,74,77,0,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-cerdena/,https://www.happylowcost.com/en/flights/seville-sardinia/
-Sevilla,SVQ,Chipre,LCA,Chipre,133,153,1,Wizz Air Malta,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-chipre/,https://www.happylowcost.com/en/flights/seville-cyprus/
-Sevilla,SVQ,Ciudad de México,MEX,México,830,1057,1,Air Europa,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-ciudad-de-mexico/,https://www.happylowcost.com/en/flights/seville-mexico-city/
-Sevilla,SVQ,Ciudad del Cabo,CPT,Sudáfrica,812,918,1,Turkish Airlines,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-ciudad-del-cabo/,https://www.happylowcost.com/en/flights/seville-cape-town/
-Sevilla,SVQ,Copenhague,CPH,Dinamarca,120,147,0,SAS,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-copenhague/,https://www.happylowcost.com/en/flights/seville-copenhagen/
-Sevilla,SVQ,Cracovia,KRK,Polonia,112,128,1,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-cracovia/,https://www.happylowcost.com/en/flights/seville-krakow/
-Sevilla,SVQ,Dublín,DUB,Irlanda,86,95,0,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-dublin/,https://www.happylowcost.com/en/flights/seville-dublin/
-Sevilla,SVQ,Dubrovnik,DBV,Croacia,172,173,1,Vueling,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-dubrovnik/,https://www.happylowcost.com/en/flights/seville-dubrovnik/
-Sevilla,SVQ,Dubái,DXB,Emiratos,355,387,1,Pegasus,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-dubai/,https://www.happylowcost.com/en/flights/seville-dubai/
-Sevilla,SVQ,Edimburgo,EDI,Escocia,58,84,0,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-edimburgo/,https://www.happylowcost.com/en/flights/seville-edinburgh/
-Sevilla,SVQ,El Cairo,CAI,Egipto,278,362,1,Iberia Airlines,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-el-cairo/,https://www.happylowcost.com/en/flights/seville-cairo/
-Sevilla,SVQ,Estambul,IST,Turquía,202,234,0,Pegasus,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-estambul/,https://www.happylowcost.com/en/flights/seville-istanbul/
-Sevilla,SVQ,Estocolmo,STO,Suecia,138,152,1,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-estocolmo/,https://www.happylowcost.com/en/flights/seville-stockholm/
-Sevilla,SVQ,Fez,FEZ,Marruecos,146,146,1,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-fez/,https://www.happylowcost.com/en/flights/seville-fez/
-Sevilla,SVQ,Florencia,FLR,Italia,141,150,1,Iberia Airlines,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-florencia/,https://www.happylowcost.com/en/flights/seville-florence/
-Sevilla,SVQ,Fort Lauderdale,FLL,Estados Unidos,666,747,2,TAP Portugal,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-fort-lauderdale/,https://www.happylowcost.com/en/flights/seville-fort-lauderdale/
-Sevilla,SVQ,Hamburgo,HAM,Alemania,140,140,0,easyJet,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-hamburgo/,https://www.happylowcost.com/en/flights/seville-hamburg/
-Sevilla,SVQ,Helsinki,HEL,Finlandia,192,196,1,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-helsinki/,https://www.happylowcost.com/en/flights/seville-helsinki/
-Sevilla,SVQ,Hong Kong,HKG,China,735,780,2,Wizz Air Malta,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-hong-kong/,https://www.happylowcost.com/en/flights/seville-hong-kong/
+Sevilla,SVQ,Agadir,AGA,Marruecos,113,114,1,Royal Air Maroc,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-agadir/,https://www.happylowcost.com/en/flights/seville-agadir/
+Sevilla,SVQ,Atenas,ATH,Grecia,165,175,1,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-atenas/,https://www.happylowcost.com/en/flights/seville-athens/
+Sevilla,SVQ,Azores,PDL,Portugal,188,214,1,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-azores/,https://www.happylowcost.com/en/flights/seville-azores/
+Sevilla,SVQ,Bali,DPS,Indonesia,802,809,3,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-bali/,https://www.happylowcost.com/en/flights/seville-bali/
+Sevilla,SVQ,Bangkok,BKK,Tailandia,756,764,2,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-bangkok/,https://www.happylowcost.com/en/flights/seville-bangkok/
+Sevilla,SVQ,Belgrado,BEG,Serbia,185,196,0,Air Serbia,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-belgrado/,https://www.happylowcost.com/en/flights/seville-belgrade/
+Sevilla,SVQ,Berlín,BER,Alemania,126,143,1,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-berlin/,https://www.happylowcost.com/en/flights/seville-berlin/
+Sevilla,SVQ,Bogotá,BOG,Colombia,976,994,1,Air Europa,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-bogota/,https://www.happylowcost.com/en/flights/seville-bogota/
+Sevilla,SVQ,Bolonia,BLQ,Italia,130,133,0,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-bolonia/,https://www.happylowcost.com/en/flights/seville-bologna/
+Sevilla,SVQ,Brujas,BRU,Bélgica,109,110,0,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-brujas/,https://www.happylowcost.com/en/flights/seville-bruges/
+Sevilla,SVQ,Bruselas,BRU,Bélgica,109,110,0,Ryanair,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-bruselas/,https://www.happylowcost.com/en/flights/seville-brussels/
+Sevilla,SVQ,Bucarest,OTP,Rumanía,96,104,0,Wizz Air Malta,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-bucarest/,https://www.happylowcost.com/en/flights/seville-bucharest/
+Sevilla,SVQ,Budapest,BUD,Hungría,128,136,1,Vueling,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-budapest/,https://www.happylowcost.com/en/flights/seville-budapest/
+Sevilla,SVQ,Buenos Aires,BUE,Argentina,1143,1154,1,Wizz Air Malta,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-buenos-aires/,https://www.happylowcost.com/en/flights/seville-buenos-aires/
+Sevilla,SVQ,Burbank,BUR,Estados Unidos,939,948,3,TAP Portugal,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-burbank/,https://www.happylowcost.com/en/flights/seville-burbank/
+Sevilla,SVQ,Cancún,CUN,México,848,868,1,Air Europa,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-cancun/,https://www.happylowcost.com/en/flights/seville-cancun/
+Sevilla,SVQ,Cerdeña,CAG,Italia,68,89,0,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-cerdena/,https://www.happylowcost.com/en/flights/seville-sardinia/
+Sevilla,SVQ,Chipre,LCA,Chipre,152,164,1,Wizz Air Malta,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-chipre/,https://www.happylowcost.com/en/flights/seville-cyprus/
+Sevilla,SVQ,Ciudad de México,MEX,México,787,843,2,Iberia Airlines,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-ciudad-de-mexico/,https://www.happylowcost.com/en/flights/seville-mexico-city/
+Sevilla,SVQ,Ciudad del Cabo,CPT,Sudáfrica,925,947,1,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-ciudad-del-cabo/,https://www.happylowcost.com/en/flights/seville-cape-town/
+Sevilla,SVQ,Copenhague,CPH,Dinamarca,118,172,0,SAS,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-copenhague/,https://www.happylowcost.com/en/flights/seville-copenhagen/
+Sevilla,SVQ,Cracovia,KRK,Polonia,118,118,1,Vueling,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-cracovia/,https://www.happylowcost.com/en/flights/seville-krakow/
+Sevilla,SVQ,Dublín,DUB,Irlanda,93,110,0,Aer Lingus,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-dublin/,https://www.happylowcost.com/en/flights/seville-dublin/
+Sevilla,SVQ,Dubrovnik,DBV,Croacia,155,172,1,Vueling,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-dubrovnik/,https://www.happylowcost.com/en/flights/seville-dubrovnik/
+Sevilla,SVQ,Dubái,DXB,Emiratos,374,416,1,Pegasus,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-dubai/,https://www.happylowcost.com/en/flights/seville-dubai/
+Sevilla,SVQ,Edimburgo,EDI,Escocia,95,118,0,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-edimburgo/,https://www.happylowcost.com/en/flights/seville-edinburgh/
+Sevilla,SVQ,El Cairo,CAI,Egipto,293,295,1,Vueling,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-el-cairo/,https://www.happylowcost.com/en/flights/seville-cairo/
+Sevilla,SVQ,Estambul,IST,Turquía,183,193,0,Pegasus,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-estambul/,https://www.happylowcost.com/en/flights/seville-istanbul/
+Sevilla,SVQ,Estocolmo,STO,Suecia,160,162,1,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-estocolmo/,https://www.happylowcost.com/en/flights/seville-stockholm/
+Sevilla,SVQ,Fez,FEZ,Marruecos,142,145,1,Vueling,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-fez/,https://www.happylowcost.com/en/flights/seville-fez/
+Sevilla,SVQ,Florencia,FLR,Italia,140,186,1,Volotea,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-florencia/,https://www.happylowcost.com/en/flights/seville-florence/
+Sevilla,SVQ,Fort Lauderdale,FLL,Estados Unidos,681,700,2,Wizz Air Malta,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-fort-lauderdale/,https://www.happylowcost.com/en/flights/seville-fort-lauderdale/
+Sevilla,SVQ,Hamburgo,HAM,Alemania,161,163,0,easyJet,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-hamburgo/,https://www.happylowcost.com/en/flights/seville-hamburg/
+Sevilla,SVQ,Helsinki,HEL,Finlandia,168,217,1,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-helsinki/,https://www.happylowcost.com/en/flights/seville-helsinki/
+Sevilla,SVQ,Hong Kong,HKG,China,684,738,2,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-hong-kong/,https://www.happylowcost.com/en/flights/seville-hong-kong/
 Sevilla,SVQ,Isla Mauricio,MRU,Mauricio,901,959,2,Air Europa,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-mauricio/,https://www.happylowcost.com/en/flights/seville-mauritius/
 Sevilla,SVQ,Isla de Sal,SID,Cabo Verde,316,334,2,Ryanair,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-sal/,https://www.happylowcost.com/en/flights/seville-sal-island/
 Sevilla,SVQ,Islandia,KEF,Islandia,199,243,1,Vueling,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-reikiavik/,https://www.happylowcost.com/en/flights/seville-iceland/
-Sevilla,SVQ,Jacksonville,JAX,Estados Unidos,780,798,3,TAP Portugal,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-jacksonville/,https://www.happylowcost.com/en/flights/seville-jacksonville/
-Sevilla,SVQ,Kioto,OSA,Japón,921,1111,2,Vueling,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-kioto/,https://www.happylowcost.com/en/flights/seville-kyoto/
-Sevilla,SVQ,Kuala Lumpur,KUL,Malasia,640,663,2,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-kuala-lumpur/,https://www.happylowcost.com/en/flights/seville-kuala-lumpur/
-Sevilla,SVQ,Las Vegas,LAS,EE. UU.,727,736,2,TAP Portugal,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-las-vegas/,https://www.happylowcost.com/en/flights/seville-las-vegas/
+Sevilla,SVQ,Jacksonville,JAX,Estados Unidos,802,808,3,TAP Portugal,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-jacksonville/,https://www.happylowcost.com/en/flights/seville-jacksonville/
+Sevilla,SVQ,Kioto,OSA,Japón,836,938,2,Wizz Air Malta,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-kioto/,https://www.happylowcost.com/en/flights/seville-kyoto/
+Sevilla,SVQ,Kuala Lumpur,KUL,Malasia,700,749,2,Ryanair,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-kuala-lumpur/,https://www.happylowcost.com/en/flights/seville-kuala-lumpur/
+Sevilla,SVQ,Las Vegas,LAS,EE. UU.,708,735,2,TAP Portugal,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-las-vegas/,https://www.happylowcost.com/en/flights/seville-las-vegas/
 Sevilla,SVQ,Lisboa,LIS,Portugal,38,38,0,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-lisboa/,https://www.happylowcost.com/en/flights/seville-lisbon/
 Sevilla,SVQ,Londres,LON,Reino Unido,60,65,0,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-londres/,https://www.happylowcost.com/en/flights/seville-london/
 Sevilla,SVQ,Los Ángeles,LAX,EE. UU.,557,728,1,TAP Portugal,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-los-angeles/,https://www.happylowcost.com/en/flights/seville-los-angeles/
@@ -2261,11 +2261,11 @@ Sevilla,SVQ,Tokio,TYO,Japón,848,862,2,Iberia Airlines,2026-12-10,https://www.ha
 Sevilla,SVQ,Varsovia,WAW,Polonia,77,82,0,Ryanair,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-varsovia/,https://www.happylowcost.com/en/flights/seville-warsaw/
 Sevilla,SVQ,Venecia,VCE,Italia,36,36,0,Wizz Air Malta,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-venecia/,https://www.happylowcost.com/en/flights/seville-venice/
 Sevilla,SVQ,Viena,VIE,Austria,123,137,1,Ryanair,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-viena/,https://www.happylowcost.com/en/flights/seville-vienna/
-Sevilla,SVQ,Vietnam,HAN,Vietnam,669,734,1,Ryanair,2026-12-09,https://www.happylowcost.com/vuelos/sevilla-hanoi/,https://www.happylowcost.com/en/flights/seville-vietnam/
+Sevilla,SVQ,Vietnam,HAN,Vietnam,662,729,2,Vueling,2026-12-30,https://www.happylowcost.com/vuelos/sevilla-hanoi/,https://www.happylowcost.com/en/flights/seville-vietnam/
 Sevilla,SVQ,Vilna,VNO,Lituania,127,167,1,Vueling,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-vilna/,https://www.happylowcost.com/en/flights/seville-vilnius/
 Sevilla,SVQ,Zanzíbar,ZNZ,Tanzania,763,825,2,Wizz Air Malta,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-zanzibar/,https://www.happylowcost.com/en/flights/seville-zanzibar/
 Sevilla,SVQ,Zúrich,ZRH,Suiza,160,181,1,Iberia Airlines,2026-12-10,https://www.happylowcost.com/vuelos/sevilla-zurich/,https://www.happylowcost.com/en/flights/seville-zurich/
-Sevilla,SVQ,Ámsterdam,AMS,Países Bajos,132,161,0,Transavia,2026-12-08,https://www.happylowcost.com/vuelos/sevilla-amsterdam/,https://www.happylowcost.com/en/flights/seville-amsterdam/
+Sevilla,SVQ,Ámsterdam,AMS,Países Bajos,133,152,0,Transavia,2026-12-29,https://www.happylowcost.com/vuelos/sevilla-amsterdam/,https://www.happylowcost.com/en/flights/seville-amsterdam/
 Singapur,SIN,Agadir,AGA,Marruecos,641,709,2,Oman Air,2026-10-23,https://www.happylowcost.com/vuelos/singapur-agadir/,https://www.happylowcost.com/en/flights/singapore-agadir/
 Singapur,SIN,Atenas,ATH,Grecia,529,542,1,Gulf Air Bahrain,2026-10-23,https://www.happylowcost.com/vuelos/singapur-atenas/,https://www.happylowcost.com/en/flights/singapore-athens/
 Singapur,SIN,Azores,PDL,Portugal,839,910,3,Air China,2026-10-23,https://www.happylowcost.com/vuelos/singapur-azores/,https://www.happylowcost.com/en/flights/singapore-azores/
@@ -2735,8 +2735,8 @@ Viena,VIE,Ámsterdam,AMS,Países Bajos,212,213,0,KLM Royal Dutch Airlines,2026-1
 Zaragoza,ZAZ,Agadir,AGA,Marruecos,141,151,1,Ryanair,2026-12-26,https://www.happylowcost.com/vuelos/zaragoza-agadir/,https://www.happylowcost.com/en/flights/zaragoza-agadir/
 Zaragoza,ZAZ,Atenas,ATH,Grecia,155,174,1,Wizz Air Malta,2026-12-27,https://www.happylowcost.com/vuelos/zaragoza-atenas/,https://www.happylowcost.com/en/flights/zaragoza-athens/
 Zaragoza,ZAZ,Azores,PDL,Portugal,311,326,2,Wizz Air Malta,2026-12-29,https://www.happylowcost.com/vuelos/zaragoza-azores/,https://www.happylowcost.com/en/flights/zaragoza-azores/
-Zaragoza,ZAZ,Bali,DPS,Indonesia,759,855,3,Wizz Air Malta,2026-12-09,https://www.happylowcost.com/vuelos/zaragoza-bali/,https://www.happylowcost.com/en/flights/zaragoza-bali/
-Zaragoza,ZAZ,Bangkok,BKK,Tailandia,677,684,2,Wizz Air Malta,2026-12-09,https://www.happylowcost.com/vuelos/zaragoza-bangkok/,https://www.happylowcost.com/en/flights/zaragoza-bangkok/
+Zaragoza,ZAZ,Bali,DPS,Indonesia,862,911,3,Wizz Air Malta,2026-12-30,https://www.happylowcost.com/vuelos/zaragoza-bali/,https://www.happylowcost.com/en/flights/zaragoza-bali/
+Zaragoza,ZAZ,Bangkok,BKK,Tailandia,658,672,2,Wizz Air Malta,2026-12-30,https://www.happylowcost.com/vuelos/zaragoza-bangkok/,https://www.happylowcost.com/en/flights/zaragoza-bangkok/
 Zaragoza,ZAZ,Belgrado,BEG,Serbia,132,205,1,Wizz Air Malta,2026-12-13,https://www.happylowcost.com/vuelos/zaragoza-belgrado/,https://www.happylowcost.com/en/flights/zaragoza-belgrade/
 Zaragoza,ZAZ,Berlín,BER,Alemania,136,142,1,Wizz Air Malta,2026-12-15,https://www.happylowcost.com/vuelos/zaragoza-berlin/,https://www.happylowcost.com/en/flights/zaragoza-berlin/
 Zaragoza,ZAZ,Bogotá,BOG,Colombia,985,1058,2,Wizz Air Malta,2026-12-15,https://www.happylowcost.com/vuelos/zaragoza-bogota/,https://www.happylowcost.com/en/flights/zaragoza-bogota/

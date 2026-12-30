@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €230
 - **Saving:** 41 %
-- **Checked:** 2026-12-29
+- **Checked:** 2026-12-30
 
 ## FAQ
 
 ### How much is the flight from Malaga to Salzburg?
 
-€135 return with Ryanair, leaving 30 Jan 2027 and coming back 8 Feb 2027. Price last checked on 29 Dec 2026.
+€135 return with Ryanair, leaving 30 Jan 2027 and coming back 8 Feb 2027. Price last checked on 30 Dec 2026.
 
 ### How much do I save?
 
