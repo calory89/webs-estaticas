@@ -1,6 +1,6 @@
 # Cómo cambia el precio de una casa barata con la distancia al aeropuerto (2026)
 
-Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 952 €/m² (1.490 casas); entre 30 y 60 km es de 935 €/m² (1.671 casas), un 2 % menos, y entre 60 y 100 km, de 910 €/m² (964 casas). El precio mediano de la casa entera pasa de 162.121 € a 133.121 € y 130.699 €.
+Las casas de RealHunt a menos de 30 km de un aeropuerto tienen un precio de salida mediano de 952 €/m² (1.490 casas); entre 30 y 60 km es de 934 €/m² (1.671 casas), un 2 % menos, y entre 60 y 100 km, de 910 €/m² (964 casas). El precio mediano de la casa entera pasa de 162.000 € a 133.121 € y 130.699 €.
 
 4.468 casas con distancia conocida, a 30 de diciembre de 2026. Distancia en línea recta al aeropuerto con vuelos de pasajeros más cercano. Los tramos mezclan países, así que parte de la diferencia se debe a que las casas lejos de un aeropuerto están en países y regiones más baratos.
 
@@ -10,8 +10,8 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Distancia al aeropuerto | Casas | Precio mediano | Mediana €/m² | Casas con superficie | Nota mediana |
 | --- | --- | --- | --- | --- | --- |
-| menos de 30 km | 1528 | 162.121 € | 952 € | 1490 | 84 |
-| de 30 a 60 km | 1716 | 133.121 € | 935 € | 1671 | 83 |
+| menos de 30 km | 1528 | 162.000 € | 952 € | 1490 | 84 |
+| de 30 a 60 km | 1716 | 133.121 € | 934 € | 1671 | 83 |
 | de 60 a 100 km | 985 | 130.699 € | 910 € | 964 | 82 |
 | 100 km o más | 239 | 149.900 € | 1.067 € | 220 | 81 |
 

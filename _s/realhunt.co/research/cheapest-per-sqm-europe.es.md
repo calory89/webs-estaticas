@@ -54,7 +54,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Italia | 206 | 1.386 € | 204 € |
 | República Checa | 3 | 1.464 € | 1.091 € |
 | Portugal | 86 | 1.563 € | 146 € |
-| España | 338 | 1.587 € | 243 € |
+| España | 338 | 1.580 € | 243 € |
 | Grecia | 221 | 1.719 € | 294 € |
 | Irlanda | 5 | 1.901 € | 1.336 € |
 | Austria | 4 | 1.951 € | 368 € |

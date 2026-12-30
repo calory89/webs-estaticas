@@ -1,6 +1,6 @@
 # Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026)
 
-Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Alemania (57 m²). Hasta 50.000 € hay casas en 18 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
+Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Alemania (57 m²). Hasta 50.000 € hay casas en 19 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
 
 A partir de 4.482 anuncios revisados por una persona, a 30 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
 
@@ -31,7 +31,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Portugal | 5 | 100 m² | 436 € | 3 | [Casa adosada de pueblo de tres plantas con tienda y 5 dormitorios en Vale de Azares](https://realhunt.co/es/deal/pt-vale-de-azares-townhouse-50k-ddmk), 49.500 €, nota 90 |
 | Bolivia | 5 | 160 m² | 302 € | 3 | [Casa nueva con 3 dormitorios, suite, armario empotrado y balcón en Urb. Andalucía, este Santa Cruz](https://realhunt.co/es/deal/bo-urb-andalucia-house-48k-0118), 48.360 €, nota 94 |
 | Rumanía | 5 | 112 m² | 320 € | 3 | [Casa en buen estado con parcela de 2.000 m² en Terebești](https://realhunt.co/es/deal/ro-terebesti-house-46k-im5s), 46.000 €, nota 95 |
-| España | 2 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), 39.000 €, nota 92 |
+| España | 3 | 86 m² | 570 € | 2 | [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), 39.000 €, nota 92 |
 | Eslovenia | 2 | s. d. | s. d. | 2 | [Casa en la cima de una colina con vistas a viñedos en Gorenjski Vrh, Zavrč](https://realhunt.co/es/deal/si-gorenjski-vrh-house-29k-990y), 29.000 €, nota 95 |
 | Letonia | 2 | s. d. | s. d. | s. d. | [Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosque en Staicele](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj), 49.000 €, nota 94 |
 | Uruguay | 1 | s. d. | s. d. | 3 | [Casa de 3 dormitorios con estufa de leña en una parcela de 302 m² en Rivera](https://realhunt.co/es/deal/uy-lagos-del-norte-house-40k-ga8l), 40.039 €, nota 91 |
@@ -49,7 +49,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Suecia | 175 | 114 m² | 634 € | 3 | [Casita en 6.148 m² de jardín y bosque cerca de dos lagos](https://realhunt.co/es/deal/DcNI1r5oM57), 54.000 €, nota 93 |
 | Francia | 121 | 104 m² | 702 € | 3 | [Casa lista para entrar a vivir de 4 dormitorios con sótano y dependencias en Monts-sur-Guesnes, Vienne](https://realhunt.co/es/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), 95.700 €, nota 92 |
 | Estados Unidos | 118 | 154 m² | 520 € | 3 | [Casa de 2 dormitorios lista para entrar a vivir en Chapmanville, Virginia Occidental](https://realhunt.co/es/deal/chapmanville-82875), 82.875 €, nota 95 |
-| España | 75 | 90 m² | 930 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
+| España | 74 | 92 m² | 914 € | 2 | [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718), 69.000 €, nota 95 |
 | Grecia | 40 | 104 m² | 722 € | 2 | [Casa en buen estado con terraza, jardín y suelos de parquet en Sperchogeia, Mesenia](https://realhunt.co/es/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k), 85.000 €, nota 96 |
 | Polonia | 36 | 89 m² | 819 € | 3 | [Piso de 127 m² con cuatro estancias, logia y despensa en Bytom](https://realhunt.co/es/deal/pl-bytom-57k-186977), 57.120 €, nota 96 |
 | Japón | 31 | 214 m² | 349 € | 4 | [Casa japonesa de dos plantas renovada con ocho habitaciones y garaje en 830 m² en Manganji](https://realhunt.co/es/deal/jp-niigata-house-55k-6o8c), 57.340 €, nota 88 |

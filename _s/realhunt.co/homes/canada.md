@@ -62,7 +62,6 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 88€124,000Freshly painted three-bedroom house with ocean viewsHillsburn, Nova Scotia106 m² · 3 bed · €1,170/m² · 40 days on RealHuntAsking C$194,900 (about €124,000) for a three-bedroom house of about 106 m² on a hillside plot in Hillsburn, a shore village on the Bay of Fundy…](https://realhunt.co/deal/ca-hillsburn-ns-cottage-house-bay-of-fundy-views-195k)
 - [Score 87New€165,017Large period house with 25 rooms and three kitchens on a 2-acre lotNouvelle, Quebec289 m² · 6 bed · €571/m² · 10 days on RealHuntA character house of about 289 m² on a 2-acre lot with mature fruit trees in Nouvelle, on Chaleur Bay in the Gaspésie (Quebec).](https://realhunt.co/deal/ca-nouvelle-house-165k-ossc)
 - [Score 87Price cut 2%€171,515Large two-household house with an elevated view and a private yardPort-Cartier, Quebec368 m² · 4 bed · €466/m² · 10 days on RealHuntA large house of about 368 m² at 49 Boisvert Avenue in Port-Cartier (Côte-Nord, Quebec), laid out for two households under one roof: two…](https://realhunt.co/deal/ca-port-cartier-house-175k-b24n)
-- [Score 87New€227,770Five-Bedroom Family Home with Deck and Hot TubCape Broyle, Newfoundland348 m² · 5 bed · €655/m² · 4 days on RealHuntA two-storey home of 348 m² on a private half-acre lot ringed by trees, in a coastal village south of St.](https://realhunt.co/deal/ca-cape-broyle-house-228k-jo005)
 - [Score 87€127,654Renovated 3-bedroom house with open plan kitchen and landSaint-Fabien, Quebec163 m² · 3 bed · €783/m² · 32 days on RealHuntThis renovated house has had several recent renovations, including the kitchen and ground-floor flooring.](https://realhunt.co/deal/ca-saint-fabien-renovated-bright-house-heat-pump-128k)
 - [Score 86Price cut 3%€66,223Three-bedroom house with wood ceilings and a garage on 2,130 m²L'Ascension-de-Patapédia, Quebec140 m² · 3 bed · €473/m² · 12 days on RealHuntA house of about 140 m² in L'Ascension-de-Patapédia, a small village in the Matapédia valley of the Gaspé region, on a lot of about 2,130 m².](https://realhunt.co/deal/ca-l-ascension-de-patapedia-house-68k-j6li)
 - [Score 86New€109,364Four-bedroom village house with an office, attached garage and rooftop terraceLes Méchins, Quebec194 m² · 4 bed · €564/m² · 12 days on RealHuntA house of about 194 m² in the heart of Les Méchins, a village on the south shore of the St.](https://realhunt.co/deal/ca-les-mechins-house-109k-usi8)
@@ -83,6 +82,7 @@ Sorted by RealHunt score, best first. For the cheapest first, see the table belo
 - [Score 84Price cut 3%€106,588Three-bedroom house with water views, garages and a shedPaspébiac, Quebec124 m² · 3 bed · €860/m² · 12 days on RealHuntA house of about 124 m² in Paspébiac on the Baie des Chaleurs side of the Gaspé, with a view of the water, on a lot of about 930 m².](https://realhunt.co/deal/ca-paspebiac-house-109k-d1vj)
 - [Score 84New€161,134Six-bedroom family house with a new kitchen and a heat pump near the schoolL'Islet, Quebec236 m² · 6 bed · €683/m² · 10 days on RealHuntA family house of about 236 m² on 25 Chemin des Pionniers Est in L'Islet, on the south shore of the St Lawrence, with the school very close by.](https://realhunt.co/deal/ca-l-islet-house-161k-4u4g)
 - [Score 83Price cut 3%€93,028Two-bedroom lakeside cottage on Lac des Baies, five minutes from TémiscamingTémiscaming, Quebec113 m² · 2 bed · €823/m² · 12 days on RealHuntA two-bedroom cottage of about 113 m² on the shore of Lac des Baies, five minutes from Témiscaming in western Quebec, on a wooded lot of about…](https://realhunt.co/deal/ca-temiscaming-cottage-95k-l6as)
+- [Score 83New€129,425Five-bedroom family house with a heated garage near Lake AylmerWeedon, Quebec145 m² · 5 bed · €893/m² · 10 days on RealHuntA five-bedroom family house at 212 Rue Principale in Weedon (Eastern Townships, Quebec), four of the bedrooms upstairs, with two bathrooms, a…](https://realhunt.co/deal/ca-weedon-house-129k-xr0y)
 
 Showing the 30 best-scored of 75 homes. The table and the narrower searches below cover the rest.
 
@@ -246,7 +246,7 @@ Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-canada) 
 
 By feature and budget [Sea view under €150,000 5](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-canada)
 
-In pounds and dollars [Under £100,000 34](https://realhunt.co/cheap-houses/under-100000-pounds-in-canada) [Under $100,000 17](https://realhunt.co/cheap-houses/under-100000-dollars-in-canada)
+In pounds and dollars [Under £100,000 34](https://realhunt.co/cheap-houses/under-100000-pounds-in-canada)
 
 Neighbouring countries [United States 996](https://realhunt.co/homes/united-states)
 

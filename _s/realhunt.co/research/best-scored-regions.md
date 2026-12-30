@@ -69,7 +69,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Michigan | United States | 51 | 84 | 93 | €177,446 | €938 |
 | Quebec | Canada | 46 | 84 | 93 | €129,425 | €838 |
 | East Jutland | Denmark | 41 | 84 | 94 | €133,700 | €926 |
-| Granada | Spain | 27 | 84 | 94 | €124,950 | €984 |
+| Granada | Spain | 27 | 84 | 94 | €124,950 | €914 |
 | Indiana | United States | 25 | 84 | 91 | €148,543 | €904 |
 | Niigata | Japan | 24 | 84 | 90 | €74,729 | €349 |
 | Värmland | Sweden | 24 | 84 | 90 | €75,692 | €738 |
@@ -81,6 +81,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Haute-Marne | France | 8 | 84 | 88 | €81,700 | €750 |
 | Nordland | Norway | 8 | 84 | 88 | €164,238 | €2,495 |
 | Iowa | United States | 7 | 84 | 87 | €168,161 | €893 |
+| Fuerteventura | Spain | 6 | 84 | 85 | €185,000 | €3,051 |
 | Sicily | Italy | 6 | 84 | 88 | €180,000 | €1,125 |
 | South Savo | Finland | 5 | 84 | 88 | €65,000 | €458 |
 | Troms | Norway | 5 | 84 | 88 | €121,906 | €2,048 |
@@ -102,8 +103,8 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Aude | France | 9 | 83 | 84 | €98,000 | €923 |
 | Bangkok | Thailand | 9 | 83 | 92 | €206,700 | €940 |
 | Eastern Cape | South Africa | 9 | 83 | 91 | €221,214 | €455 |
+| Madrid | Spain | 9 | 83 | 87 | €169,000 | €1,432 |
 | Creuse | France | 8 | 83 | 89 | €149,000 | €1,232 |
-| Fuerteventura | Spain | 6 | 83 | 85 | €185,000 | €3,051 |
 | Lower Silesia | Poland | 6 | 83 | 87 | €79,618 | €1,077 |
 | Samut Prakan | Thailand | 6 | 83 | 85 | €73,385 | €367 |
 | Abruzzo | Italy | 5 | 83 | 87 | €95,000 | €783 |
@@ -119,13 +120,13 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Languedoc | France | 15 | 82 | 87 | €115,000 | €1,083 |
 | North West | South Africa | 15 | 82 | 87 | €104,813 | €290 |
 | Maine | United States | 14 | 82 | 87 | €228,886 | €1,213 |
-| Valencia | Spain | 13 | 82 | 89 | €168,000 | €1,271 |
+| Valencia | Spain | 13 | 82 | 89 | €160,000 | €1,271 |
 | Lolland | Denmark | 12 | 82 | 88 | €146,500 | €966 |
 | Nonthaburi | Thailand | 12 | 82 | 85 | €50,655 | €381 |
 | Allier | France | 11 | 82 | 88 | €129,000 | €909 |
 | Lasithi | Greece | 10 | 82 | 90 | €230,000 | €2,383 |
 | Georgia | United States | 9 | 82 | 87 | €196,095 | €1,019 |
-| Madrid | Spain | 9 | 82 | 87 | €169,000 | €1,432 |
+| Tenerife | Spain | 9 | 82 | 84 | €196,000 | €2,873 |
 | Cher | France | 8 | 82 | 83 | €92,500 | €565 |
 | Indre-et-Loire | France | 6 | 82 | 86 | €148,400 | €1,150 |
 | Vermont | United States | 6 | 82 | 85 | €212,113 | €1,320 |
@@ -145,7 +146,6 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Indre | France | 10 | 81 | 88 | €116,600 | €954 |
 | Lucca | Italy | 9 | 81 | 86 | €190,000 | €1,711 |
 | Piedmont | Italy | 9 | 81 | 88 | €145,000 | €1,167 |
-| Tenerife | Spain | 9 | 81 | 84 | €196,000 | €2,873 |
 | Skåne | Sweden | 8 | 81 | 88 | €99,820 | €822 |
 | Phthiotis | Greece | 7 | 81 | 88 | €175,000 | €1,833 |
 | Apokoronas | Greece | 6 | 81 | 82 | €280,000 | €3,198 |

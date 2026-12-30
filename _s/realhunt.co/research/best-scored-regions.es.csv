@@ -58,7 +58,7 @@ New York,Estados Unidos,95,84,89,135463,810,https://realhunt.co/homes/united-sta
 Michigan,Estados Unidos,51,84,93,177446,938,https://realhunt.co/homes/united-states/michigan
 Quebec,Canadá,46,84,93,129425,838,https://realhunt.co/homes/canada/quebec
 East Jutland,Dinamarca,41,84,94,133700,926,https://realhunt.co/homes/denmark/east-jutland
-Granada,España,27,84,94,124950,984,https://realhunt.co/homes/spain/granada
+Granada,España,27,84,94,124950,914,https://realhunt.co/homes/spain/granada
 Indiana,Estados Unidos,25,84,91,148543,904,https://realhunt.co/homes/united-states/indiana
 Niigata,Japón,24,84,90,74729,349,https://realhunt.co/homes/japan/niigata
 Värmland,Suecia,24,84,90,75692,738,https://realhunt.co/homes/sweden/varmland
@@ -70,6 +70,7 @@ Poitou-Charentes,Francia,10,84,86,123050,979,https://realhunt.co/homes/france/po
 Haute-Marne,Francia,8,84,88,81700,750,https://realhunt.co/homes/france/haute-marne
 Nordland,Noruega,8,84,88,164238,2495,https://realhunt.co/homes/norway/nordland
 Iowa,Estados Unidos,7,84,87,168161,893,https://realhunt.co/homes/united-states/iowa
+Fuerteventura,España,6,84,85,185000,3051,https://realhunt.co/homes/spain/fuerteventura
 Sicily,Italia,6,84,88,180000,1125,https://realhunt.co/homes/italy/sicily
 South Savo,Finlandia,5,84,88,65000,458,https://realhunt.co/homes/finland/south-savo
 Troms,Noruega,5,84,88,121906,2048,https://realhunt.co/homes/norway/troms
@@ -91,8 +92,8 @@ Yorkshire,Reino Unido,11,83,84,226978,3801,https://realhunt.co/homes/united-king
 Aude,Francia,9,83,84,98000,923,https://realhunt.co/homes/france/aude
 Bangkok,Tailandia,9,83,92,206700,940,https://realhunt.co/homes/thailand/bangkok
 Eastern Cape,Sudáfrica,9,83,91,221214,455,https://realhunt.co/homes/south-africa/eastern-cape
+Madrid,España,9,83,87,169000,1432,https://realhunt.co/homes/spain/madrid
 Creuse,Francia,8,83,89,149000,1232,https://realhunt.co/homes/france/creuse
-Fuerteventura,España,6,83,85,185000,3051,https://realhunt.co/homes/spain/fuerteventura
 Lower Silesia,Polonia,6,83,87,79618,1077,https://realhunt.co/homes/poland/lower-silesia
 Samut Prakan,Tailandia,6,83,85,73385,367,https://realhunt.co/homes/thailand/samut-prakan
 Abruzzo,Italia,5,83,87,95000,783,https://realhunt.co/homes/italy/abruzzo
@@ -108,13 +109,13 @@ Jönköping County,Suecia,16,82,86,121086,790,https://realhunt.co/homes/sweden/j
 Languedoc,Francia,15,82,87,115000,1083,https://realhunt.co/homes/france/languedoc
 North West,Sudáfrica,15,82,87,104813,290,https://realhunt.co/homes/south-africa/north-west
 Maine,Estados Unidos,14,82,87,228886,1213,https://realhunt.co/homes/united-states/maine
-Valencia,España,13,82,89,168000,1271,https://realhunt.co/homes/spain/valencia
+Valencia,España,13,82,89,160000,1271,https://realhunt.co/homes/spain/valencia
 Lolland,Dinamarca,12,82,88,146500,966,https://realhunt.co/homes/denmark/lolland
 Nonthaburi,Tailandia,12,82,85,50655,381,https://realhunt.co/homes/thailand/nonthaburi
 Allier,Francia,11,82,88,129000,909,https://realhunt.co/homes/france/allier
 Lasithi,Grecia,10,82,90,230000,2383,https://realhunt.co/homes/greece/lasithi
 Georgia,Estados Unidos,9,82,87,196095,1019,https://realhunt.co/homes/united-states/georgia
-Madrid,España,9,82,87,169000,1432,https://realhunt.co/homes/spain/madrid
+Tenerife,España,9,82,84,196000,2873,https://realhunt.co/homes/spain/tenerife
 Cher,Francia,8,82,83,92500,565,https://realhunt.co/homes/france/cher
 Indre-et-Loire,Francia,6,82,86,148400,1150,https://realhunt.co/homes/france/indre-et-loire
 Vermont,Estados Unidos,6,82,85,212113,1320,https://realhunt.co/homes/united-states/vermont
@@ -134,7 +135,6 @@ Gers,Francia,10,81,86,144000,993,https://realhunt.co/homes/france/gers
 Indre,Francia,10,81,88,116600,954,https://realhunt.co/homes/france/indre
 Lucca,Italia,9,81,86,190000,1711,https://realhunt.co/homes/italy/lucca
 Piedmont,Italia,9,81,88,145000,1167,https://realhunt.co/homes/italy/piedmont
-Tenerife,España,9,81,84,196000,2873,https://realhunt.co/homes/spain/tenerife
 Skåne,Suecia,8,81,88,99820,822,https://realhunt.co/homes/sweden/skane
 Phthiotis,Grecia,7,81,88,175000,1833,https://realhunt.co/homes/greece/phthiotis
 Apokoronas,Grecia,6,81,82,280000,3198,https://realhunt.co/homes/greece/apokoronas

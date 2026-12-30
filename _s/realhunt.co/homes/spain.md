@@ -15,7 +15,7 @@ List last changed 27 December 2026. Jump to the homes
 - [Cheapest€39,0003-bedroom house with terraceNacimiento, Almería100 m² · 3 bed · €390/m² · 90 days on RealHunt](https://realhunt.co/deal/es-nacimiento-39k-60637)
 - [Most space for the moneyNew€85,000350 m² village house in very good condition with a garageVillacé, León350 m² · 3 bed · €243/m² · 12 days on RealHunt](https://realhunt.co/deal/es-villace-house-85k-1ckw)
 
-RealHunt lists 343 houses for sale in Spain today, priced from €39,000 to €348,000. The cheapest costs €39,000: [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), in Nacimiento (100 m², 3 bedrooms). The median price is €175,000 (€1,587/m²), against €140,775 (€940/m²) for the 4482 homes on RealHunt in 47 countries.
+RealHunt lists 343 houses for sale in Spain today, priced from €39,000 to €348,000. The cheapest costs €39,000: [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), in Nacimiento (100 m², 3 bedrooms). The median price is €175,000 (€1,580/m²), against €140,775 (€940/m²) for the 4482 homes on RealHunt in 47 countries.
 
 Homes
 343
@@ -27,7 +27,7 @@ Median price
 €175,000
 
 Median per m²
-€1,587/m²
+€1,580/m²
 
 Median size
 102 m²
@@ -84,11 +84,12 @@ Showing the 30 best-scored of 343 homes. The table and the narrower searches bel
 
 ### Compare the 30 cheapest of 343
 
-Median price per m² of this list: €1,587/m².
+Median price per m² of this list: €1,580/m².
 
 Home | Place | Price | Size | Per m² | Beds | Score | Added
 [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637) | Nacimiento, Almería | €39,000 | 100 m² | €390/m² | 3 | 92 | 1 Oct 2026
 [Fully renovated Alpujarra village house with a sea-view terrace in Murtas](https://realhunt.co/deal/es-murtas-49k-185398398) | Murtas, Granada | €49,000 | 86 m² | €570/m² | 2 | 91 | 14 Oct 2026
+[2-bedroom house with garden in Los Guájares](https://realhunt.co/deal/es-los-guajares-60k-37426) | Los Guájares, Granada | €50,000 | 61 m² | €820/m² | 2 | 85 | 1 Oct 2026
 [Village house with a panoramic sea-and-mountain terrace in Rossell, Castellón](https://realhunt.co/deal/es-rossell-55k-187471380) | Rossell, Castellón | €55,000 | 120 m² | €458/m² | 5 | 94 | 14 Oct 2026
 [2-bedroom house with terrace in Montefrío](https://realhunt.co/deal/es-montefrio-59k-97906) | Montefrío, Granada | €59,000 | 115 m² | €513/m² | 2 | 87 | 1 Oct 2026
 [5-bedroom house with terrace in Sorvilán](https://realhunt.co/deal/es-sorvilan-59k-76765) | Sorvilán, Granada | €59,000 | 147 m² | €401/m² | 5 | 94 | 1 Oct 2026
@@ -96,12 +97,11 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [5-bedroom house with terrace in Cehegín](https://realhunt.co/deal/es-cehegin-59k-77832) | Cehegín, Murcia | €59,900 | 200 m² | €300/m² | 5 | 88 | 1 Oct 2026
 [Mountain country house with big outdoor space](https://realhunt.co/deal/Dc26I9MkYDj) | La Garapacha, Murcia | €60,000 | · | · | · | 82 | 23 Sep 2026
 [2-bedroom house with terrace in Cieza](https://realhunt.co/deal/es-cieza-60k-59837) | Cieza, Murcia | €60,000 | 96 m² | €625/m² | 2 | 85 | 1 Oct 2026
-[2-bedroom house with garden in Los Guájares](https://realhunt.co/deal/es-los-guajares-60k-37426) | Los Guájares, Granada | €60,000 | 61 m² | €984/m² | 2 | 88 | 1 Oct 2026
 [2-bedroom flat with patio in Manresa](https://realhunt.co/deal/es-manresa-61k-18808) | Manresa, Barcelona | €61,990 | 55 m² | €1,127/m² | 2 | 81 | 1 Oct 2026
+[2-bedroom flat with terrace in Bejís](https://realhunt.co/deal/es-bejis-65k-97644) | Bejís, Castellón | €62,000 | 69 m² | €899/m² | 2 | 80 | 1 Oct 2026
 [Bright traditional Aragonese house with a stone-floored entrance patio in Torre los Negros, Teruel](https://realhunt.co/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | €63,000 | 256 m² | €246/m² | 4 | 93 | 14 Nov 2026
 [2-bedroom country house with terrace in Benizalón](https://realhunt.co/deal/es-benizalon-63k-44767) | Benizalón, Almería | €63,500 | 114 m² | €557/m² | 2 | 92 | 1 Oct 2026
 [Renovated three-storey townhouse with terrace and balconies in Alcalà de Xivert](https://realhunt.co/deal/es-alcala-de-xivert-townhouse-65k-2rj6ee) | Alcalà de Xivert, Castellón | €64,700 | 102 m² | €634/m² | 2 | 85 | 27 Dec 2026
-[2-bedroom flat with terrace in Bejís](https://realhunt.co/deal/es-bejis-65k-97644) | Bejís, Castellón | €65,000 | 69 m² | €942/m² | 2 | 81 | 1 Oct 2026
 [Sunny three-bedroom flat with sea and mountain views in Cariño](https://realhunt.co/deal/es-carino-65k-186545953) | Cariño, A Coruña | €65,000 | 92 m² | €707/m² | 3 | 91 | 14 Oct 2026
 [1850 village house ready to move into with five bedrooms and a terrace in El Pinell de Brai](https://realhunt.co/deal/es-el-pinell-de-brai-house-65k-2ym1) | El Pinell de Brai, Tarragona | €65,000 | 138 m² | €471/m² | 5 | 86 | 20 Dec 2026
 [Bright top-floor flat with a sea-view balcony in Corme Porto, Costa da Morte](https://realhunt.co/deal/es-ponteceso-corme-68k-189908571) | Corme Porto, A Coruña | €68,500 | 80 m² | €856/m² | 3 | 90 | 14 Oct 2026
@@ -116,7 +116,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 [Well-kept townhouse with courtyard and panoramic roof terrace in Luque](https://realhunt.co/deal/es-luque-townhouse-75k-194360) | Luque, Córdoba | €75,000 | 246 m² | €305/m² | 3 | 89 | 27 Dec 2026
 [3-bedroom house with terrace in Puerto Serrano](https://realhunt.co/deal/es-puerto-serrano-75k-12088) | Puerto Serrano, Cádiz | €75,000 | 110 m² | €682/m² | 3 | 85 | 1 Oct 2026
 [Fully restored town house with a plunge pool and castle views in the old town of Sax](https://realhunt.co/deal/es-sax-house-75k-guti) | [Sax, Alicante](https://realhunt.co/homes/spain/alicante/sax) | €75,000 | 80 m² | €938/m² | 2 | 83 | 20 Dec 2026
-[1-bedroom country house in Polaciones](https://realhunt.co/deal/es-polaciones-76k-71631) | Polaciones, Cantabria | €76,000 | 70 m² | €1,086/m² | 1 | 83 | 1 Oct 2026
+[2-bedroom flat in Mazaricos](https://realhunt.co/deal/es-mazaricos-88k-64288) | Mazaricos, A Coruña | €76,000 | 109 m² | €697/m² | 2 | 84 | 1 Oct 2026
 
 ### The 343 homes in numbers
 
@@ -125,7 +125,7 @@ Home | Place | Price | Size | Per m² | Beds | Score | Added
 - Type: 50 apartments and 286 houses.
 - Setting: 49 by the sea, 214 in villages, 56 in towns.
 - Where: Alicante (108), Murcia (44), Almería (33), Granada (30), Málaga (24), Valencia (14).
-- Lowest median price: Castellón, €65,000 across 5 homes. Highest: Girona, €295,000 across 3.
+- Lowest median price: Castellón, €64,700 across 5 homes. Highest: Girona, €295,000 across 3.
 - Extras named in the listings: 123 with a garden, 269 with a terrace, 120 with a garage, 147 with a pool, 85 with a fireplace.
 - Scores: 71 to 95 out of 98. The best rated: [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718).
 - Newest, added 27 December 2026: [Well-kept townhouse with courtyard and panoramic roof terrace in Luque](https://realhunt.co/deal/es-luque-townhouse-75k-194360). 199 of these homes were added in the last 30 days.
@@ -137,7 +137,7 @@ Split into three groups of the same size by asking price: from €39,000 to €1
 ### Median price by region in Spain
 
 Region | Homes | Median price
-[Castellón](https://realhunt.co/homes/spain/castellon) | 5 | €65,000
+[Castellón](https://realhunt.co/homes/spain/castellon) | 5 | €64,700
 [A Coruña](https://realhunt.co/homes/spain/a-coruna) | 3 | €68,500
 [Cantabria](https://realhunt.co/homes/spain/cantabria) | 3 | €80,000
 Lugo | 1 | €80,000
@@ -149,8 +149,8 @@ Lleida | 1 | €120,000
 Valladolid | 1 | €138,000
 [Almería](https://realhunt.co/homes/spain/almeria) | 33 | €139,000
 Toledo | 1 | €139,900
+[Valencia](https://realhunt.co/homes/spain/valencia) | 14 | €160,000
 [Albacete](https://realhunt.co/homes/spain/albacete) | 3 | €165,000
-[Valencia](https://realhunt.co/homes/spain/valencia) | 14 | €168,000
 [Madrid](https://realhunt.co/homes/spain/madrid) | 9 | €169,000
 [Murcia](https://realhunt.co/homes/spain/murcia) | 44 | €169,950
 Teruel | 2 | €177,000
@@ -213,7 +213,7 @@ Source: [Ministry of Foreign Affairs of Spain, Número de Identidad de Extranjer
 
 #### How much does a house for sale in Spain cost?
 
-Asking prices run from €39,000 to €348,000 across 343 homes. The median is €175,000, or €1,587/m².
+Asking prices run from €39,000 to €348,000 across 343 homes. The median is €175,000, or €1,580/m².
 
 #### What is the cheapest house for sale in Spain?
 
@@ -229,11 +229,11 @@ About 7.5 to 14% on top of the price: New build: 10% IVA + 0.5-1.5% AJD stamp du
 
 #### Which region is cheapest in Spain?
 
-Among regions with at least 3 homes on RealHunt, Castellón has the lowest median price, €65,000 across 5 homes, and Girona the highest, €295,000.
+Among regions with at least 3 homes on RealHunt, Castellón has the lowest median price, €64,700 across 5 homes, and Girona the highest, €295,000.
 
 ### More searches in Spain
 
-By budget [Under €60,000 10](https://realhunt.co/homes/spain/under-60000) [Under €80,000 35](https://realhunt.co/homes/spain/under-80000) [Under €100,000 77](https://realhunt.co/homes/spain/under-100000) [Under €150,000 137](https://realhunt.co/homes/spain/under-150000) [Under €200,000 220](https://realhunt.co/homes/spain/under-200000) [Under €300,000 337](https://realhunt.co/homes/spain/under-300000)
+By budget [Under €50,000 3](https://realhunt.co/homes/spain/under-50000) [Under €60,000 10](https://realhunt.co/homes/spain/under-60000) [Under €80,000 36](https://realhunt.co/homes/spain/under-80000) [Under €100,000 77](https://realhunt.co/homes/spain/under-100000) [Under €150,000 138](https://realhunt.co/homes/spain/under-150000) [Under €200,000 220](https://realhunt.co/homes/spain/under-200000) [Under €300,000 337](https://realhunt.co/homes/spain/under-300000)
 
 By setting [By the sea 49](https://realhunt.co/homes/spain/by-the-sea) [Village houses 214](https://realhunt.co/homes/spain/village-houses) [In town 56](https://realhunt.co/homes/spain/in-town)
 
@@ -251,7 +251,7 @@ Rankings [The cheapest 20](https://realhunt.co/cheap-houses/cheapest-in-spain) [
 
 By feature and budget [Move-in ready under €100,000 59](https://realhunt.co/cheap-houses/turnkey-under-100000-in-spain) [Houses under €100,000 52](https://realhunt.co/cheap-houses/houses-under-100000-in-spain) [Apartments under €100,000 23](https://realhunt.co/cheap-houses/apartments-under-100000-in-spain) [By the sea under €100,000 14](https://realhunt.co/cheap-houses/by-the-sea-under-100000-in-spain) [Sea view under €200,000 12](https://realhunt.co/cheap-houses/with-sea-view-under-200000-in-spain) [With a garden under €100,000 10](https://realhunt.co/cheap-houses/with-garden-under-100000-in-spain) [Sea view under €150,000 8](https://realhunt.co/cheap-houses/with-sea-view-under-150000-in-spain) [Sea view under €100,000 5](https://realhunt.co/cheap-houses/with-sea-view-under-100000-in-spain)
 
-In pounds and dollars [Under £50,000 7](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under £100,000 87](https://realhunt.co/cheap-houses/under-100000-pounds-in-spain) [Under $100,000 56](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain)
+In pounds and dollars [Under £50,000 8](https://realhunt.co/cheap-houses/under-50000-pounds-in-spain) [Under £100,000 87](https://realhunt.co/cheap-houses/under-100000-pounds-in-spain) [Under $100,000 57](https://realhunt.co/cheap-houses/under-100000-dollars-in-spain)
 
 Near a city [Near Valencia 27](https://realhunt.co/cheap-houses/near-valencia) [Near Alicante 162](https://realhunt.co/cheap-houses/near-alicante) [Near Málaga 41](https://realhunt.co/cheap-houses/near-malaga) [Near Seville 7](https://realhunt.co/cheap-houses/near-seville)
 

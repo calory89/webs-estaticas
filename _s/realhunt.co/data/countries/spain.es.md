@@ -1,6 +1,6 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 30 de diciembre de 2026, RealHunt publica 343 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 343 casas es de 175.000 € (1.587 € por m², calculado con las 338 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 30 de diciembre de 2026, RealHunt publica 343 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 343 casas es de 175.000 € (1.580 € por m², calculado con las 338 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
 Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 30 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
@@ -11,7 +11,7 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 | --- | --- |
 | Casas en RealHunt | 343 |
 | Precio de salida mediano | 175.000 € |
-| Precio mediano por m² | 1.587 € (338 casas de superficie conocida) |
+| Precio mediano por m² | 1.580 € (338 casas de superficie conocida) |
 | Superficie mediana | 102 m² |
 | La más barata y la más cara | 39.000 € · 348.000 € |
 | Nota RealHunt mediana (de 70 a 98) | 81 |
@@ -264,14 +264,6 @@ https://realhunt.co/es/deal/es-terque-59k-29455
 
 https://realhunt.co/es/deal/es-cehegin-59k-77832
 
-### Casa de 2 dormitorios con jardín en Los Guájares
-
-60.000 € · Los Guájares, Granada, Spain · 61 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-10-01
-
-60.000 € por 61 m² y 2 dormitorios en Los Guájares (Granada), unos 984 €/m². A unos 10 km de la costa (en línea recta). Con jardín, terraza, patio y chimenea. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-los-guajares-60k-37426
-
 ### Casa de 3 dormitorios con jardín en Gáldar
 
 70.000 € · Gáldar, Las Palmas, Spain · 54 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-10-01
@@ -368,14 +360,6 @@ Esta casa unifamiliar de una planta en el pueblo de Morla de la Valdería está 
 
 https://realhunt.co/es/deal/es-morla-de-la-valderia-renovated-house-garden-terrace-garage-80k
 
-### Piso de 2 dormitorios en Mazaricos
-
-88.000 € · Mazaricos, A Coruña, Spain · 109 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-10-01
-
-88.000 € por 109 m² y 2 dormitorios en Mazaricos (A Coruña), unos 807 €/m². A unos 12 km de la costa (en línea recta). Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-mazaricos-88k-64288
-
 ### Casa de 3 dormitorios con terraza en Bicorp
 
 90.000 € · Bicorp, Valencia, Spain · 173 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-01
@@ -423,6 +407,14 @@ https://realhunt.co/es/deal/es-huercal-overa-house-145k-n2ms
 Esta casa está en buen estado, construida en 2000 en una sola planta. Tiene un comedor luminoso, una cocina independiente, un dormitorio y un baño completo. En el exterior hay una gran parcela de jardín, una terraza soleada, un balcón, una piscina privada y un garaje con trastero. El aire acondicionado reversible y una chimenea garantizan confort en todas las estaciones, y una fosa séptica gestiona las aguas residuales. Se encuentra en una zona rural de Fortuna, Murcia. Precio 145.000 €, unos 967 €/m².
 
 https://realhunt.co/es/deal/es-fortuna-good-condition-country-house-pool-145k
+
+### Chalet de campo con piscina, chimenea y vistas al valle, a 30 minutos de Valencia
+
+160.000 € · Casinos, Valencia · 138 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-07
+
+Chalet con privacidad en La Cañada de Benito, a 10 minutos de Llíria y 30 de Valencia por la CV-35. Salón comedor con chimenea y aire acondicionado, cocina y cocina de verano, 3 dormitorios, piscina con vistas abiertas al valle y la montaña, jardín y aparcamiento. 138 m² con almacenes.
+
+https://realhunt.co/es/deal/es-casinos-169k-742027
 
 ### Casa de campo de una planta con piscina, jardín, barbacoa y dos naves
 
@@ -488,14 +480,6 @@ Una casa señorial de aproximadamente 360 m² en Santa Fe de Mondújar (Almería
 
 https://realhunt.co/es/deal/es-santa-fe-de-mondujar-house-145k-5y3b
 
-### Chalet de campo con piscina, chimenea y vistas al valle, a 30 minutos de Valencia
-
-169.000 € · Casinos, Valencia · 138 m² · 3 dormitorios · nota RealHunt 86 · añadida el 2026-10-07
-
-Chalet con privacidad en La Cañada de Benito, a 10 minutos de Llíria y 30 de Valencia por la CV-35. Salón comedor con chimenea y aire acondicionado, cocina y cocina de verano, 3 dormitorios, piscina con vistas abiertas al valle y la montaña, jardín y aparcamiento. 138 m² con almacenes.
-
-https://realhunt.co/es/deal/es-casinos-169k-742027
-
 ### Piso con vistas al mar entre dos mares en La Manga, con piscina y aparcamiento
 
 179.900 € · Veneziola, La Manga del Mar Menor, Murcia · 104 m² · 2 dormitorios · nota RealHunt 86 · añadida el 2026-10-30
@@ -519,6 +503,14 @@ https://realhunt.co/es/deal/es-zurgena-farmhouse-200k-221453
 Lista para entrar a vivir y totalmente amueblada, esta casa de campo tiene 147 metros cuadrados de superficie habitable repartidos en 4 dormitorios, un baño, un salón comedor y una cocina con chimenea. Dispone de aire acondicionado, garaje, piscina y dos trasteros. La casa se encuentra en una parcela de 50 hectáreas con olivos, un manantial natural que abastece de agua a la vivienda, y vistas en todas direcciones. Está a pocos kilómetros de Almería, de las playas del Cabo de Gata y del aeropuerto. Precio 200.000 €, unos 1.333 €/m².
 
 https://realhunt.co/es/deal/es-tabernas-hunting-estate-country-house-pool-200k
+
+### Casa de 2 dormitorios con jardín en Los Guájares
+
+50.000 € · Los Guájares, Granada, Spain · 61 m² · 2 dormitorios · nota RealHunt 85 · añadida el 2026-10-01
+
+60.000 € por 61 m² y 2 dormitorios en Los Guájares (Granada), unos 984 €/m². A unos 10 km de la costa (en línea recta). Con jardín, terraza, patio y chimenea. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-los-guajares-60k-37426
 
 ### Casa de 2 dormitorios con terraza en Cieza
 
@@ -719,6 +711,14 @@ https://realhunt.co/es/deal/es-hondon-de-los-frailes-bright-country-house-pool-g
 Distribuida en varias plantas, esta casa adosada de 224 m² tiene cuatro dormitorios y tres baños. El salón luminoso cuenta con grandes ventanales y aire acondicionado, y la cocina independiente incluye una zona de lavadero. En el exterior hay un porche delantero, un solárium y un garaje privado, además de una piscina comunitaria y zonas verdes. Los acabados están bien cuidados y la vivienda se muestra amueblada y lista para entrar a vivir. Precio 215.000 €, unos 960 €/m².
 
 https://realhunt.co/es/deal/es-bigastro-ready-townhouse-private-garage-pool-215k
+
+### Piso de 2 dormitorios en Mazaricos
+
+76.000 € · Mazaricos, A Coruña, Spain · 109 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-10-01
+
+88.000 € por 109 m² y 2 dormitorios en Mazaricos (A Coruña), unos 807 €/m². A unos 12 km de la costa (en línea recta). Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-mazaricos-88k-64288
 
 ### Piso de 1 dormitorio con patio en Murcia
 
@@ -936,6 +936,14 @@ Pintada recientemente y lista para entrar a vivir, esta villa tiene tres dormito
 
 https://realhunt.co/es/deal/es-cantoria-villa-199k-s60p1k
 
+### Dúplex de 3 dormitorios con jardín privado de 227 m² y piscina, cerca de Corralejo
+
+249.150 € · Majanicho, Corralejo, Fuerteventura · 76 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-11
+
+Dúplex de 76 m² en la urbanización Origomare, en Majanicho, un rincón tranquilo de la costa norte a minutos de las playas, tiendas y restaurantes de Corralejo. Tres dormitorios (dos en planta baja), dos baños completos, cocina amueblada y un salón comedor luminoso que da a una amplia terraza y a un jardín privado de 227 m². Piscina comunitaria con vistas al mar.
+
+https://realhunt.co/es/deal/es-majanicho-245k-645378
+
 ### Apartamento con vistas al mar junto al puerto deportivo, con terraza en esquina y piscina climatizada
 
 250.000 € · Golf del Sur, Tenerife · 91 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-10-11
@@ -1040,6 +1048,14 @@ Esta casa totalmente reformada se distribuye en dos plantas y tiene acceso desde
 
 https://realhunt.co/es/deal/es-alcaudete-de-la-jara-renovated-corner-house-terrace-patio-140k
 
+### Piso de 134 m² a pocos pasos de la famosa Plaza Mayor de Chinchón
+
+149.999 € · Chinchón, Madrid · 134 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-10-07
+
+Piso de 134 m² en primera planta, luminoso y totalmente exterior, a pocos metros de la Plaza Mayor de Chinchón, uno de los pueblos más bonitos cerca de Madrid: salón con grandes ventanales, cocina independiente con despensa, dormitorio principal muy amplio con zona de vestidor, despacho independiente y baño completo. Ventilación cruzada. Se vende amueblado.
+
+https://realhunt.co/es/deal/es-chinchon-165k-004043
+
 ### Casa parcialmente cueva con vistas a la montaña y jardín en Pinoso
 
 159.950 € · Pinoso, Spain · 129 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-12-27
@@ -1056,6 +1072,14 @@ Una casa urbana de 116 m² en la urbanización La Marina en la Costa Blanca meri
 
 https://realhunt.co/es/deal/es-costa-blanca-la-marina-townhouse-160k
 
+### Casa de 1920 en la plaza mayor de Corpa con cuatro dormitorios y terraza
+
+162.000 € · Corpa, Madrid · 145 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-10-07
+
+Casa de pueblo de 1920 en el corazón de Corpa, junto al Ayuntamiento y el palacio del siglo XVII de la plaza mayor. 145 m² útiles: salón amplio, cocina independiente, cuatro dormitorios, dos baños completos, terraza y trastero. A 15 km de Alcalá de Henares y a 50 km de Madrid.
+
+https://realhunt.co/es/deal/es-corpa-173k-599473
+
 ### Casa de pueblo de 1925 restaurada, con vigas, chimenea y patio privado
 
 169.000 € · Villa del Prado, Madrid · 118 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-10-07
@@ -1064,13 +1088,13 @@ Casa de pueblo de 1925 restaurada en 1995 y en perfecto estado: vigas de madera 
 
 https://realhunt.co/es/deal/es-villa-del-prado-169k-315730
 
-### Casa de 1920 en la plaza mayor de Corpa con cuatro dormitorios y terraza
+### Apartamento reformado con diseño y gran terraza con toldo en Costa del Silencio
 
-173.000 € · Corpa, Madrid · 145 m² · 4 dormitorios · nota RealHunt 83 · añadida el 2026-10-07
+179.000 € · Costa del Silencio, Tenerife · 56 m² · 1 dormitorios · nota RealHunt 83 · añadida el 2026-10-11
 
-Casa de pueblo de 1920 en el corazón de Corpa, junto al Ayuntamiento y el palacio del siglo XVII de la plaza mayor. 145 m² útiles: salón amplio, cocina independiente, cuatro dormitorios, dos baños completos, terraza y trastero. A 15 km de Alcalá de Henares y a 50 km de Madrid.
+Apartamento en primera planta del complejo Frontera-Primavera, en Costa del Silencio (sur de Tenerife), acabado con paneles de madera y jardín vertical: salón con cocina abierta equipada y aire acondicionado, dormitorio independiente, baño con ducha y una gran terraza con toldo. Piscina y jardines comunitarios. Se vende amueblado. El aeropuerto de Tenerife Sur está a 10 minutos.
 
-https://realhunt.co/es/deal/es-corpa-173k-599473
+https://realhunt.co/es/deal/es-costa-del-silencio-190k-930174
 
 ### Villa con seis dormitorios, amplia parcela y garaje en Cádiar
 
@@ -1111,14 +1135,6 @@ https://realhunt.co/es/deal/es-costa-del-silencio-239k-481637
 Esta vivienda de 210 m² cuenta con tres dormitorios, dos baños, cocina independiente y salas de estar y comedor con estufas de pellets. La parcela de 5.055 m² incluye árboles frutales, porches, terrazas y piscina; dispone de aire acondicionado, ventiladores de techo, agua corriente y electricidad. Piden 239.000 € (unos 1.138 €/m²).
 
 https://realhunt.co/es/deal/es-alhama-de-murcia-farmhouse-239k-276843
-
-### Dúplex de 3 dormitorios con jardín privado de 227 m² y piscina, cerca de Corralejo
-
-245.000 € · Majanicho, Corralejo, Fuerteventura · 76 m² · 3 dormitorios · nota RealHunt 83 · añadida el 2026-10-11
-
-Dúplex de 76 m² en la urbanización Origomare, en Majanicho, un rincón tranquilo de la costa norte a minutos de las playas, tiendas y restaurantes de Corralejo. Tres dormitorios (dos en planta baja), dos baños completos, cocina amueblada y un salón comedor luminoso que da a una amplia terraza y a un jardín privado de 227 m². Piscina comunitaria con vistas al mar.
-
-https://realhunt.co/es/deal/es-majanicho-245k-645378
 
 ### Vigas de madera y piscina privada en una casa de campo cerca de Sedella
 
@@ -1168,22 +1184,6 @@ https://realhunt.co/es/deal/es-castillejar-cave-house-fireplace-views-95k
 
 https://realhunt.co/es/deal/es-anna-96k-34774
 
-### Piso con vistas al mar en Roses
-
-97.000 € · Roses, Girona, Spain · 47 m² · nota RealHunt 82 · añadida el 2026-10-01
-
-97.000 € por 47 m² en Roses (Girona), unos 2.064 €/m². A unos 2 km de la costa (en línea recta). Con vistas al mar. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-roses-97k-57061
-
-### Apartamento de 2 dormitorios con vistas a la montaña en Garrucha
-
-98.000 € · Garrucha, Almería, Spain · 59 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-10-01
-
-98.000 € por 59 m² y 2 dormitorios en Garrucha (Almería), unos 1.661 €/m². A unos 700 m del mar. Con vistas a la montaña y patio. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-garrucha-98k-95417
-
 ### Casa adosada con terraza privada en la azotea y vistas a la montaña en Tabernas
 
 109.000 € · Tabernas, Almería, Spain · 90 m² · 2 dormitorios · nota RealHunt 82 · añadida el 2026-12-27
@@ -1231,14 +1231,6 @@ https://realhunt.co/es/deal/es-hondon-de-los-frailes-renovated-village-house-woo
 Estudio luminoso de 53 m² en Golf del Sur, reformado y amueblado: espacio abierto de salón y descanso con sofá cama, armarios empotrados, cocina americana totalmente equipada, baño completo y terraza balcón. La urbanización privada tiene amplios jardines, piscina comunitaria, restaurante y supermercado, con los campos de golf y el paseo marítimo al lado.
 
 https://realhunt.co/es/deal/es-golf-del-sur-158k-368775
-
-### Piso de 134 m² a pocos pasos de la famosa Plaza Mayor de Chinchón
-
-165.000 € · Chinchón, Madrid · 134 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-10-07
-
-Piso de 134 m² en primera planta, luminoso y totalmente exterior, a pocos metros de la Plaza Mayor de Chinchón, uno de los pueblos más bonitos cerca de Madrid: salón con grandes ventanales, cocina independiente con despensa, dormitorio principal muy amplio con zona de vestidor, despacho independiente y baño completo. Ventilación cruzada. Se vende amueblado.
-
-https://realhunt.co/es/deal/es-chinchon-165k-004043
 
 ### Casa adosada esquinera bien cuidada con solárium en Dolores de Pacheco
 
@@ -1368,14 +1360,6 @@ https://realhunt.co/es/deal/live-pisos-phxqvx
 
 https://realhunt.co/es/deal/es-manresa-61k-18808
 
-### Piso de 2 dormitorios con terraza en Bejís
-
-65.000 € · Bejís, Castellón, Spain · 69 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-10-01
-
-65.000 € por 69 m² y 2 dormitorios en Bejís (Castellón), unos 942 €/m². Con terraza. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-bejis-65k-97644
-
 ### Casa de 1 dormitorio con patio en Calañas
 
 69.000 € · Calañas, Huelva, Spain · 65 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-10-01
@@ -1391,6 +1375,14 @@ https://realhunt.co/es/deal/es-calanas-69k-50943
 85.000 € por 80 m² y 3 dormitorios en Reinosa (Cantabria), unos 1.062 €/m². Con vistas a la montaña. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-reinosa-85k-84223
+
+### Apartamento de 2 dormitorios con vistas a la montaña en Garrucha
+
+92.000 € · Garrucha, Almería, Spain · 59 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-10-01
+
+98.000 € por 59 m² y 2 dormitorios en Garrucha (Almería), unos 1.661 €/m². A unos 700 m del mar. Con vistas a la montaña y patio. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-garrucha-98k-95417
 
 ### Casa de 2 dormitorios en Benamargosa
 
@@ -1504,14 +1496,6 @@ Esta villa de 145 m² en una sola planta dispone de tres dormitorios, dos baños
 
 https://realhunt.co/es/deal/es-hondon-de-los-frailes-villa-180k-wcca22
 
-### Apartamento reformado con diseño y gran terraza con toldo en Costa del Silencio
-
-189.900 € · Costa del Silencio, Tenerife · 56 m² · 1 dormitorios · nota RealHunt 81 · añadida el 2026-10-11
-
-Apartamento en primera planta del complejo Frontera-Primavera, en Costa del Silencio (sur de Tenerife), acabado con paneles de madera y jardín vertical: salón con cocina abierta equipada y aire acondicionado, dormitorio independiente, baño con ducha y una gran terraza con toldo. Piscina y jardines comunitarios. Se vende amueblado. El aeropuerto de Tenerife Sur está a 10 minutos.
-
-https://realhunt.co/es/deal/es-costa-del-silencio-190k-930174
-
 ### Bungalow de 2 dormitorios con jardín privado y terraza en Orihuela, Costa Blanca, Alicante
 
 198.000 € · Orihuela, Costa Blanca, Alicante · 90 m² · 2 dormitorios · nota RealHunt 81 · añadida el 2026-11-27
@@ -1559,6 +1543,14 @@ https://realhunt.co/es/deal/es-torre-pacheco-villa-269k-485245
 Esta propiedad rústica bien cuidada cuenta con una parcela de 1.250 m² y una vivienda de 166 m², con cuatro dormitorios, tres baños y aire acondicionado en todas las estancias. El salón-comedor tiene chimenea y techos altos; un porche acristalado de 30 m² con cocina exterior, piscina privada, solárium y garaje amplían el espacio para disfrutar al aire libre. Piden 320.000 € (unos 1.928 €/m²).
 
 https://realhunt.co/es/deal/es-las-bayas-farmhouse-320k-680505
+
+### Piso de 2 dormitorios con terraza en Bejís
+
+62.000 € · Bejís, Castellón, Spain · 69 m² · 2 dormitorios · nota RealHunt 80 · añadida el 2026-10-01
+
+65.000 € por 69 m² y 2 dormitorios en Bejís (Castellón), unos 942 €/m². Con terraza. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-bejis-65k-97644
 
 ### Adosado céntrico con patio trasero privado en Fuente de Piedra
 
@@ -1719,6 +1711,14 @@ https://realhunt.co/es/deal/es-cantoria-farmhouse-255k-067248
 Esta villa de 164 m² cuenta con tres dormitorios, dos baños, cocina renovada y baños mejorados con duchas a ras de suelo. Incluye chimenea, jardín, balcones y un amplio garaje privado; está a unos 10 minutos a pie de Villamartin Plaza y del campo de golf. Piden 299.950 € (unos 1.829 €/m²).
 
 https://realhunt.co/es/deal/es-orihuela-villa-300k-2z7yzu
+
+### Piso con vistas al mar en Roses
+
+95.000 € · Roses, Girona, Spain · 47 m² · nota RealHunt 79 · añadida el 2026-10-01
+
+97.000 € por 47 m² en Roses (Girona), unos 2.064 €/m². A unos 2 km de la costa (en línea recta). Con vistas al mar. Para entrar a vivir: anunciado como casi nuevo y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-roses-97k-57061
 
 ### Bungalow orientado al sur con terraza privada en Torrevieja
 

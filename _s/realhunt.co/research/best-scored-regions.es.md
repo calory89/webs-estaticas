@@ -69,7 +69,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Michigan | Estados Unidos | 51 | 84 | 93 | 177.446 € | 938 € |
 | Quebec | Canadá | 46 | 84 | 93 | 129.425 € | 838 € |
 | East Jutland | Dinamarca | 41 | 84 | 94 | 133.700 € | 926 € |
-| Granada | España | 27 | 84 | 94 | 124.950 € | 984 € |
+| Granada | España | 27 | 84 | 94 | 124.950 € | 914 € |
 | Indiana | Estados Unidos | 25 | 84 | 91 | 148.543 € | 904 € |
 | Niigata | Japón | 24 | 84 | 90 | 74.729 € | 349 € |
 | Värmland | Suecia | 24 | 84 | 90 | 75.692 € | 738 € |
@@ -81,6 +81,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Haute-Marne | Francia | 8 | 84 | 88 | 81.700 € | 750 € |
 | Nordland | Noruega | 8 | 84 | 88 | 164.238 € | 2.495 € |
 | Iowa | Estados Unidos | 7 | 84 | 87 | 168.161 € | 893 € |
+| Fuerteventura | España | 6 | 84 | 85 | 185.000 € | 3.051 € |
 | Sicily | Italia | 6 | 84 | 88 | 180.000 € | 1.125 € |
 | South Savo | Finlandia | 5 | 84 | 88 | 65.000 € | 458 € |
 | Troms | Noruega | 5 | 84 | 88 | 121.906 € | 2.048 € |
@@ -102,8 +103,8 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Aude | Francia | 9 | 83 | 84 | 98.000 € | 923 € |
 | Bangkok | Tailandia | 9 | 83 | 92 | 206.700 € | 940 € |
 | Eastern Cape | Sudáfrica | 9 | 83 | 91 | 221.214 € | 455 € |
+| Madrid | España | 9 | 83 | 87 | 169.000 € | 1.432 € |
 | Creuse | Francia | 8 | 83 | 89 | 149.000 € | 1.232 € |
-| Fuerteventura | España | 6 | 83 | 85 | 185.000 € | 3.051 € |
 | Lower Silesia | Polonia | 6 | 83 | 87 | 79.618 € | 1.077 € |
 | Samut Prakan | Tailandia | 6 | 83 | 85 | 73.385 € | 367 € |
 | Abruzzo | Italia | 5 | 83 | 87 | 95.000 € | 783 € |
@@ -119,13 +120,13 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Languedoc | Francia | 15 | 82 | 87 | 115.000 € | 1.083 € |
 | North West | Sudáfrica | 15 | 82 | 87 | 104.813 € | 290 € |
 | Maine | Estados Unidos | 14 | 82 | 87 | 228.886 € | 1.213 € |
-| Valencia | España | 13 | 82 | 89 | 168.000 € | 1.271 € |
+| Valencia | España | 13 | 82 | 89 | 160.000 € | 1.271 € |
 | Lolland | Dinamarca | 12 | 82 | 88 | 146.500 € | 966 € |
 | Nonthaburi | Tailandia | 12 | 82 | 85 | 50.655 € | 381 € |
 | Allier | Francia | 11 | 82 | 88 | 129.000 € | 909 € |
 | Lasithi | Grecia | 10 | 82 | 90 | 230.000 € | 2.383 € |
 | Georgia | Estados Unidos | 9 | 82 | 87 | 196.095 € | 1.019 € |
-| Madrid | España | 9 | 82 | 87 | 169.000 € | 1.432 € |
+| Tenerife | España | 9 | 82 | 84 | 196.000 € | 2.873 € |
 | Cher | Francia | 8 | 82 | 83 | 92.500 € | 565 € |
 | Indre-et-Loire | Francia | 6 | 82 | 86 | 148.400 € | 1.150 € |
 | Vermont | Estados Unidos | 6 | 82 | 85 | 212.113 € | 1.320 € |
@@ -145,7 +146,6 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Indre | Francia | 10 | 81 | 88 | 116.600 € | 954 € |
 | Lucca | Italia | 9 | 81 | 86 | 190.000 € | 1.711 € |
 | Piedmont | Italia | 9 | 81 | 88 | 145.000 € | 1.167 € |
-| Tenerife | España | 9 | 81 | 84 | 196.000 € | 2.873 € |
 | Skåne | Suecia | 8 | 81 | 88 | 99.820 € | 822 € |
 | Phthiotis | Grecia | 7 | 81 | 88 | 175.000 € | 1.833 € |
 | Apokoronas | Grecia | 6 | 81 | 82 | 280.000 € | 3.198 € |

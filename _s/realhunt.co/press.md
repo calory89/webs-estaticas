@@ -27,10 +27,10 @@ Computed from the homes on the site each time it is updated. Asking prices in eu
 - [Buying costs by country: taxes and fees on top of the price (2026)](https://realhunt.co/research/buying-costs-by-country). From 0.6–1.1% in Georgia to 12–22% in Northern Cyprus.
 - [Where foreigners can and cannot buy a home: the rules in 22 countries (2026)](https://realhunt.co/research/where-foreigners-can-buy). Free for any nationality in 14 of 22 countries; restricted in Canada, Denmark and Switzerland.
 - [Best-scored regions for a cheap home, ranked (2026)](https://realhunt.co/research/best-scored-regions). Highest median score: Hjørring, Denmark (94).
-- [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000). 310 homes at or under €50,000; most in Denmark (61).
+- [Where the homes under €50,000 are: countries and regions (2026)](https://realhunt.co/research/homes-under-50000). 311 homes at or under €50,000; most in Denmark (61).
 - [How many years of average net pay a cheap home costs, by country (2026)](https://realhunt.co/research/years-of-salary). 1.6 years of net pay in Germany, 9.3 in Portugal.
 - [Cheap homes and flood risk: share with a medium or high indicator, by country (2026)](https://realhunt.co/research/flood-indicator). 8% of 452 homes are marked medium or high; 8 are marked high.
-- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €952/m² under 30 km from an airport, €935/m² between 30 and 60 km.
+- [How the price of a cheap home changes with the distance to the airport (2026)](https://realhunt.co/research/price-by-airport-distance). €952/m² under 30 km from an airport, €934/m² between 30 and 60 km.
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices). From €1,366/m² in Batumi to €3,661/m² in Phuket.
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe). Lowest in Europe: €115/m² in Naudiši, Krāslava; lowest median: Latvia, €301/m².
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 91 homes by the sea at or under €100,000; most in Japan (14).

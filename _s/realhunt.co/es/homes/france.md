@@ -291,7 +291,7 @@ Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheape
 
 Por característica y presupuesto [Con jardín, menos de 100.000 € 81](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-france) [Casas de piedra, menos de 100.000 € 37](https://realhunt.co/es/cheap-houses/stone-houses-under-100000-in-france) [Para entrar a vivir, menos de 100.000 € 22](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-france) [Casas de pueblo, menos de 50.000 € 15](https://realhunt.co/es/cheap-houses/village-houses-under-50000-in-france)
 
-En libras y en dólares [Menos de 50.000 libras 39](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-france) [Menos de 100.000 libras 193](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-france) [Menos de 50.000 dólares 8](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-france) [Menos de 100.000 dólares 106](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-france)
+En libras y en dólares [Menos de 50.000 libras 39](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-france) [Menos de 100.000 libras 192](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-france) [Menos de 50.000 dólares 8](https://realhunt.co/es/cheap-houses/under-50000-dollars-in-france) [Menos de 100.000 dólares 107](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-france)
 
 Cerca de una ciudad [Cerca de París 7](https://realhunt.co/es/cheap-houses/near-paris) [Cerca de Lyon 14](https://realhunt.co/es/cheap-houses/near-lyon) [Cerca de Toulouse 50](https://realhunt.co/es/cheap-houses/near-toulouse)
 

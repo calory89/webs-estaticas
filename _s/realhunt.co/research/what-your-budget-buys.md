@@ -1,6 +1,6 @@
 # What €50,000, €100,000 and €200,000 buy, country by country (2026)
 
-Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 269 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Germany (57 m²). Up to €50,000 there are homes in 18 countries, most of them in Denmark (61), Sweden (38), Thailand (27).
+Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 269 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Germany (57 m²). Up to €50,000 there are homes in 19 countries, most of them in Denmark (61), Sweden (38), Thailand (27).
 
 From 4,482 listings checked by a person, 30 December 2026. A home counts in one price band only.
 
@@ -31,7 +31,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Portugal | 5 | 100 m² | €436 | 3 | [Three-floor village townhouse with a shop and 5 bedrooms in Vale de Azares](https://realhunt.co/deal/pt-vale-de-azares-townhouse-50k-ddmk), €49,500, score 90 |
 | Bolivia | 5 | 160 m² | €302 | 3 | [New 3-bedroom house with suite, walk-in closet and balcony in Urb. Andalucía, east Santa Cruz](https://realhunt.co/deal/bo-urb-andalucia-house-48k-0118), €48,360, score 94 |
 | Romania | 5 | 112 m² | €320 | 3 | [House in good condition with a 2,000 m² plot in Terebești](https://realhunt.co/deal/ro-terebesti-house-46k-im5s), €46,000, score 95 |
-| Spain | 2 | n/a | n/a | 3 | [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), €39,000, score 92 |
+| Spain | 3 | 86 m² | €570 | 2 | [3-bedroom house with terrace in Nacimiento](https://realhunt.co/deal/es-nacimiento-39k-60637), €39,000, score 92 |
 | Slovenia | 2 | n/a | n/a | 2 | [Hilltop house with vineyard views in Gorenjski Vrh, Zavrč](https://realhunt.co/deal/si-gorenjski-vrh-house-29k-990y), €29,000, score 95 |
 | Latvia | 2 | n/a | n/a | n/a | [10-room brick house with 6,400 m² of land by the forest in Staicele](https://realhunt.co/deal/lv-staicele-house-49k-idhj), €49,000, score 94 |
 | Uruguay | 1 | n/a | n/a | 3 | [3-bedroom house with a wood stove on a 302 m² plot in Rivera](https://realhunt.co/deal/uy-lagos-del-norte-house-40k-ga8l), €40,039, score 91 |
@@ -49,7 +49,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Sweden | 175 | 114 m² | €634 | 3 | [Cottage on 6,148 m² of garden and woodland near two lakes](https://realhunt.co/deal/DcNI1r5oM57), €54,000, score 93 |
 | France | 121 | 104 m² | €702 | 3 | [Move-in ready 4-bedroom house with cellar and outbuildings in Monts-sur-Guesnes, Vienne](https://realhunt.co/deal/fr-monts-sur-guesnes-ready-house-cellar-outbuildings-96k), €95,700, score 92 |
 | United States | 118 | 154 m² | €520 | 3 | [Move-in ready 2-bed house in Chapmanville, West Virginia](https://realhunt.co/deal/chapmanville-82875), €82,875, score 95 |
-| Spain | 75 | 90 m² | €930 | 2 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718), €69,000, score 95 |
+| Spain | 74 | 92 m² | €914 | 2 | [Whitewashed four-bedroom village house with several terraces and big views in Líjar, Almería](https://realhunt.co/deal/es-lijar-69k-658718), €69,000, score 95 |
 | Greece | 40 | 104 m² | €722 | 2 | [House in good condition with terrace, garden and parquet floors in Sperchogeia, Messenia](https://realhunt.co/deal/gr-sperchogeia-terrace-garden-parquet-house-good-85k), €85,000, score 96 |
 | Poland | 36 | 89 m² | €819 | 3 | [127 m² four-room flat with a loggia and pantry in Bytom](https://realhunt.co/deal/pl-bytom-57k-186977), €57,120, score 96 |
 | Japan | 31 | 214 m² | €349 | 4 | [Renovated two-storey Japanese house with eight rooms and a garage on 830 m² in Manganji](https://realhunt.co/deal/jp-niigata-house-55k-6o8c), €57,340, score 88 |

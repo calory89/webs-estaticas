@@ -6,11 +6,11 @@
    "pages": 641,
    "by_kind": {
     "country": 31,
-    "band": 84,
+    "band": 85,
     "setting": 35,
     "feature": 236,
     "beds": 40,
-    "ccyBand": 18,
+    "ccyBand": 17,
     "area": 9,
     "gfeature": 14,
     "regionBand": 73,
@@ -24,7 +24,7 @@
    "by_country": {
     "united-states": 78,
     "denmark": 60,
-    "france": 49,
+    "france": 50,
     "spain": 65,
     "greece": 43,
     "italy": 48,
@@ -32,7 +32,7 @@
     "norway": 25,
     "thailand": 24,
     "portugal": 18,
-    "canada": 23,
+    "canada": 22,
     "brazil": 20,
     "poland": 19,
     "panama": 17,
@@ -58,7 +58,7 @@
    },
    "homes": 4481,
    "homes_with_title": 4442,
-   "not_published": 1438,
+   "not_published": 1437,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -355,7 +355,7 @@
    },
    "homes": 4481,
    "homes_with_title": 4442,
-   "not_published": 1055,
+   "not_published": 1054,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -604,11 +604,11 @@
    "pages": 641,
    "by_kind": {
     "country": 31,
-    "band": 84,
+    "band": 85,
     "setting": 35,
     "feature": 236,
     "beds": 40,
-    "ccyBand": 18,
+    "ccyBand": 17,
     "area": 9,
     "gfeature": 14,
     "regionBand": 73,
@@ -622,7 +622,7 @@
    "by_country": {
     "united-states": 78,
     "denmark": 60,
-    "france": 49,
+    "france": 50,
     "spain": 65,
     "greece": 43,
     "italy": 48,
@@ -630,7 +630,7 @@
     "norway": 25,
     "thailand": 24,
     "portugal": 18,
-    "canada": 23,
+    "canada": 22,
     "brazil": 20,
     "poland": 19,
     "panama": 17,
@@ -656,7 +656,7 @@
    },
    "homes": 4481,
    "homes_with_title": 4442,
-   "not_published": 1438,
+   "not_published": 1437,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -957,7 +957,7 @@
    },
    "homes": 4481,
    "homes_with_title": 4442,
-   "not_published": 1458,
+   "not_published": 1457,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -1258,7 +1258,7 @@
    },
    "homes": 4481,
    "homes_with_title": 4442,
-   "not_published": 1458,
+   "not_published": 1457,
    "not_published_sample": [
     {
      "path": "/homes/sweden",

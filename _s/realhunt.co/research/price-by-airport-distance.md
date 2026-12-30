@@ -1,6 +1,6 @@
 # How the price of a cheap home changes with the distance to the airport (2026)
 
-Homes on RealHunt less than 30 km from an airport have a median asking price of €952/m² (1,490 homes); between 30 and 60 km it is €935/m² (1,671 homes), 2% less, and between 60 and 100 km €910/m² (964 homes). The median price of a whole home goes from €162,121 to €133,121 and €130,699.
+Homes on RealHunt less than 30 km from an airport have a median asking price of €952/m² (1,490 homes); between 30 and 60 km it is €934/m² (1,671 homes), 2% less, and between 60 and 100 km €910/m² (964 homes). The median price of a whole home goes from €162,000 to €133,121 and €130,699.
 
 4,468 homes with a known distance, 30 December 2026. Distance in a straight line to the nearest airport with passenger flights. The bands mix countries, so part of the gap is that homes far from an airport are in cheaper countries and regions.
 
@@ -10,8 +10,8 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/price-b
 
 | Distance to the airport | Homes | Median price | Median €/m² | Homes with size | Median score |
 | --- | --- | --- | --- | --- | --- |
-| under 30 km | 1528 | €162,121 | €952 | 1490 | 84 |
-| 30 to 60 km | 1716 | €133,121 | €935 | 1671 | 83 |
+| under 30 km | 1528 | €162,000 | €952 | 1490 | 84 |
+| 30 to 60 km | 1716 | €133,121 | €934 | 1671 | 83 |
 | 60 to 100 km | 985 | €130,699 | €910 | 964 | 82 |
 | 100 km or more | 239 | €149,900 | €1,067 | 220 | 81 |
 

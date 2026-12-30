@@ -54,7 +54,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/cheapes
 | Italy | 206 | €1,386 | €204 |
 | Czech Republic | 3 | €1,464 | €1,091 |
 | Portugal | 86 | €1,563 | €146 |
-| Spain | 338 | €1,587 | €243 |
+| Spain | 338 | €1,580 | €243 |
 | Greece | 221 | €1,719 | €294 |
 | Ireland | 5 | €1,901 | €1,336 |
 | Austria | 4 | €1,951 | €368 |

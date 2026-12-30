@@ -39,8 +39,8 @@ Home pages, country pages and the front page are ordered by this grade, best fir
 
 Grade | What it means | Homes today
 90–98 | Top of the site. Usually cheap for its size, ready to live in and well placed. | 486
-80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 3,067
-70–79 | Good. It passed the hand check, but the sub-scores show what you give up. | 929
+80–89 | Very good. Strong on most sub-scores, with one or two weak spots you can see on the home page. | 3,066
+70–79 | Good. It passed the hand check, but the sub-scores show what you give up. | 930
 
 ### What the score is not: limits
 

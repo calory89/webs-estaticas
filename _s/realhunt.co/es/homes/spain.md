@@ -15,7 +15,7 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 - [La más barata39.000 €Casa de 3 dormitorios con terrazaNacimiento, Almería100 m² · 3 dorm. · 390 €/m² · 90 días en RealHunt](https://realhunt.co/es/deal/es-nacimiento-39k-60637)
 - [Más metros por el dineroNueva85.000 €Casa de pueblo de 350 m² en muy buen estado con garajeVillacé, León350 m² · 3 dorm. · 243 €/m² · 12 días en RealHunt](https://realhunt.co/es/deal/es-villace-house-85k-1ckw)
 
-RealHunt tiene hoy 343 casas en venta en España, con precios de 39.000 € a 348.000 €. La más barata cuesta 39.000 €: [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), en Nacimiento (100 m², 3 dormitorios). El precio mediano es de 175.000 € (1.587 €/m²), frente a 140.775 € (940 €/m²) de las 4482 viviendas de RealHunt en 47 países.
+RealHunt tiene hoy 343 casas en venta en España, con precios de 39.000 € a 348.000 €. La más barata cuesta 39.000 €: [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637), en Nacimiento (100 m², 3 dormitorios). El precio mediano es de 175.000 € (1.580 €/m²), frente a 140.775 € (940 €/m²) de las 4482 viviendas de RealHunt en 47 países.
 
 Viviendas
 343
@@ -27,7 +27,7 @@ Precio mediano
 175.000 €
 
 Mediana por m²
-1.587 €/m²
+1.580 €/m²
 
 Tamaño mediano
 102 m²
@@ -84,11 +84,12 @@ Se muestran las 30 con mejor nota de 343 viviendas. La tabla y las búsquedas m�
 
 ### Compara las 30 más baratas de 343
 
-Precio mediano por m² de esta lista: 1.587 €/m².
+Precio mediano por m² de esta lista: 1.580 €/m².
 
 Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 3 dormitorios con terraza en Nacimiento](https://realhunt.co/es/deal/es-nacimiento-39k-60637) | Nacimiento, Almería | 39.000 € | 100 m² | 390 €/m² | 3 | 92 | 1 oct 2026
 [Casa de pueblo de la Alpujarra totalmente reformada con terraza con vistas al mar en Murtas](https://realhunt.co/es/deal/es-murtas-49k-185398398) | Murtas, Granada | 49.000 € | 86 m² | 570 €/m² | 2 | 91 | 14 oct 2026
+[Casa de 2 dormitorios con jardín en Los Guájares](https://realhunt.co/es/deal/es-los-guajares-60k-37426) | Los Guájares, Granada | 50.000 € | 61 m² | 820 €/m² | 2 | 85 | 1 oct 2026
 [Casa de pueblo con terraza panorámica al mar y a la montaña en Rossell, Castellón](https://realhunt.co/es/deal/es-rossell-55k-187471380) | Rossell, Castellón | 55.000 € | 120 m² | 458 €/m² | 5 | 94 | 14 oct 2026
 [Casa de 2 dormitorios con terraza en Montefrío](https://realhunt.co/es/deal/es-montefrio-59k-97906) | Montefrío, Granada | 59.000 € | 115 m² | 513 €/m² | 2 | 87 | 1 oct 2026
 [Casa de 5 dormitorios con terraza en Sorvilán](https://realhunt.co/es/deal/es-sorvilan-59k-76765) | Sorvilán, Granada | 59.000 € | 147 m² | 401 €/m² | 5 | 94 | 1 oct 2026
@@ -96,12 +97,11 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa de 5 dormitorios con terraza en Cehegín](https://realhunt.co/es/deal/es-cehegin-59k-77832) | Cehegín, Murcia | 59.900 € | 200 m² | 300 €/m² | 5 | 88 | 1 oct 2026
 [Casa de campo en la montaña con mucho espacio exterior](https://realhunt.co/es/deal/Dc26I9MkYDj) | La Garapacha, Murcia | 60.000 € | · | · | · | 82 | 23 sept 2026
 [Casa de 2 dormitorios con terraza en Cieza](https://realhunt.co/es/deal/es-cieza-60k-59837) | Cieza, Murcia | 60.000 € | 96 m² | 625 €/m² | 2 | 85 | 1 oct 2026
-[Casa de 2 dormitorios con jardín en Los Guájares](https://realhunt.co/es/deal/es-los-guajares-60k-37426) | Los Guájares, Granada | 60.000 € | 61 m² | 984 €/m² | 2 | 88 | 1 oct 2026
 [Piso de 2 dormitorios con patio en Manresa](https://realhunt.co/es/deal/es-manresa-61k-18808) | Manresa, Barcelona | 61.990 € | 55 m² | 1.127 €/m² | 2 | 81 | 1 oct 2026
+[Piso de 2 dormitorios con terraza en Bejís](https://realhunt.co/es/deal/es-bejis-65k-97644) | Bejís, Castellón | 62.000 € | 69 m² | 899 €/m² | 2 | 80 | 1 oct 2026
 [Casa tradicional aragonesa luminosa con patio de entrada empedrado en Torre los Negros, Teruel](https://realhunt.co/es/deal/es-torre-los-negros-63k-028057) | Torre los Negros, Teruel | 63.000 € | 256 m² | 246 €/m² | 4 | 93 | 14 nov 2026
 [Casa de campo de 2 dormitorios con terraza en Benizalón](https://realhunt.co/es/deal/es-benizalon-63k-44767) | Benizalón, Almería | 63.500 € | 114 m² | 557 €/m² | 2 | 92 | 1 oct 2026
 [Casa adosada reformada de tres plantas con terraza y balcones en Alcalà de Xivert](https://realhunt.co/es/deal/es-alcala-de-xivert-townhouse-65k-2rj6ee) | Alcalà de Xivert, Castellón | 64.700 € | 102 m² | 634 €/m² | 2 | 85 | 27 dic 2026
-[Piso de 2 dormitorios con terraza en Bejís](https://realhunt.co/es/deal/es-bejis-65k-97644) | Bejís, Castellón | 65.000 € | 69 m² | 942 €/m² | 2 | 81 | 1 oct 2026
 [Piso soleado de tres dormitorios con vistas al mar y a la montaña en Cariño](https://realhunt.co/es/deal/es-carino-65k-186545953) | Cariño, A Coruña | 65.000 € | 92 m² | 707 €/m² | 3 | 91 | 14 oct 2026
 [Casa de pueblo de 1850 lista para vivir con cinco dormitorios y terraza en El Pinell de Brai](https://realhunt.co/es/deal/es-el-pinell-de-brai-house-65k-2ym1) | El Pinell de Brai, Tarragona | 65.000 € | 138 m² | 471 €/m² | 5 | 86 | 20 dic 2026
 [Piso luminoso en última planta con balcón y vistas al mar en Corme Porto, Costa da Morte](https://realhunt.co/es/deal/es-ponteceso-corme-68k-189908571) | Corme Porto, A Coruña | 68.500 € | 80 m² | 856 €/m² | 3 | 90 | 14 oct 2026
@@ -116,7 +116,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 [Casa adosada bien cuidada con patio y azotea panorámica en Luque](https://realhunt.co/es/deal/es-luque-townhouse-75k-194360) | Luque, Córdoba | 75.000 € | 246 m² | 305 €/m² | 3 | 89 | 27 dic 2026
 [Casa de 3 dormitorios con terraza en Puerto Serrano](https://realhunt.co/es/deal/es-puerto-serrano-75k-12088) | Puerto Serrano, Cádiz | 75.000 € | 110 m² | 682 €/m² | 3 | 85 | 1 oct 2026
 [Casa de pueblo completamente restaurada con piscina de inmersión y vistas al castillo en el casco antiguo de Sax](https://realhunt.co/es/deal/es-sax-house-75k-guti) | [Sax, Alicante](https://realhunt.co/es/homes/spain/alicante/sax) | 75.000 € | 80 m² | 938 €/m² | 2 | 83 | 20 dic 2026
-[Casa de campo de 1 dormitorio en Polaciones](https://realhunt.co/es/deal/es-polaciones-76k-71631) | Polaciones, Cantabria | 76.000 € | 70 m² | 1.086 €/m² | 1 | 83 | 1 oct 2026
+[Piso de 2 dormitorios en Mazaricos](https://realhunt.co/es/deal/es-mazaricos-88k-64288) | Mazaricos, A Coruña | 76.000 € | 109 m² | 697 €/m² | 2 | 84 | 1 oct 2026
 
 ### Las 343 viviendas en cifras
 
@@ -125,7 +125,7 @@ Vivienda | Lugar | Precio | Tamaño | Por m² | Dorm. | Nota | Añadida
 - Tipo: 50 pisos y 286 casas.
 - Entorno: 49 junto al mar, 214 en pueblos, 56 en ciudad.
 - Dónde: Alicante (108), Murcia (44), Almería (33), Granada (30), Málaga (24), Valencia (14).
-- Precio mediano más bajo: Castellón, 65.000 € entre 5 viviendas. El más alto: Girona, 295.000 € entre 3.
+- Precio mediano más bajo: Castellón, 64.700 € entre 5 viviendas. El más alto: Girona, 295.000 € entre 3.
 - Extras que mencionan los anuncios: 123 con jardín, 269 con terraza, 120 con garaje, 147 con piscina, 85 con chimenea.
 - Notas: de 71 a 95 sobre 98. La de mejor nota: [Casa de pueblo encalada de cuatro dormitorios con varias terrazas y grandes vistas en Líjar, Almería](https://realhunt.co/es/deal/es-lijar-69k-658718).
 - La más reciente, añadida el 27 de diciembre de 2026: [Casa adosada bien cuidada con patio y azotea panorámica en Luque](https://realhunt.co/es/deal/es-luque-townhouse-75k-194360). 199 de estas viviendas se añadieron en los últimos 30 días.
@@ -137,7 +137,7 @@ Divididas por precio en tres grupos del mismo tamaño: de 39.000 € a 139.000�
 ### Precio mediano por región en España
 
 Región | Viviendas | Precio mediano
-[Castellón](https://realhunt.co/es/homes/spain/castellon) | 5 | 65.000 €
+[Castellón](https://realhunt.co/es/homes/spain/castellon) | 5 | 64.700 €
 [A Coruña](https://realhunt.co/es/homes/spain/a-coruna) | 3 | 68.500 €
 [Cantabria](https://realhunt.co/es/homes/spain/cantabria) | 3 | 80.000 €
 Lugo | 1 | 80.000 €
@@ -149,8 +149,8 @@ Lleida | 1 | 120.000 €
 Valladolid | 1 | 138.000 €
 [Almería](https://realhunt.co/es/homes/spain/almeria) | 33 | 139.000 €
 Toledo | 1 | 139.900 €
+[Valencia](https://realhunt.co/es/homes/spain/valencia) | 14 | 160.000 €
 [Albacete](https://realhunt.co/es/homes/spain/albacete) | 3 | 165.000 €
-[Valencia](https://realhunt.co/es/homes/spain/valencia) | 14 | 168.000 €
 [Madrid](https://realhunt.co/es/homes/spain/madrid) | 9 | 169.000 €
 [Murcia](https://realhunt.co/es/homes/spain/murcia) | 44 | 169.950 €
 Teruel | 2 | 177.000 €
@@ -213,7 +213,7 @@ Fuente: [Ministerio de Asuntos Exteriores, Número de Identidad de Extranjero (N
 
 #### ¿Cuánto cuesta una casa en venta en España?
 
-Los precios de venta van de 39.000 € a 348.000 € entre 343 viviendas. La mediana es de 175.000 € (1.587 €/m²).
+Los precios de venta van de 39.000 € a 348.000 € entre 343 viviendas. La mediana es de 175.000 € (1.580 €/m²).
 
 #### ¿Cuál es la casa más barata en venta en España?
 
@@ -229,11 +229,11 @@ Alrededor de un 7,5 a 14 % además del precio: Obra nueva: 10% de IVA + 0,5-1,5
 
 #### ¿Cuál es la región más barata en España?
 
-Entre las regiones con al menos 3 viviendas en RealHunt, Castellón tiene el precio mediano más bajo, 65.000 € entre 5 viviendas, y Girona el más alto, 295.000 €.
+Entre las regiones con al menos 3 viviendas en RealHunt, Castellón tiene el precio mediano más bajo, 64.700 € entre 5 viviendas, y Girona el más alto, 295.000 €.
 
 ### Más búsquedas en España
 
-Por presupuesto [Menos de 60.000 € 10](https://realhunt.co/es/homes/spain/under-60000) [Menos de 80.000 € 35](https://realhunt.co/es/homes/spain/under-80000) [Menos de 100.000 € 77](https://realhunt.co/es/homes/spain/under-100000) [Menos de 150.000 € 137](https://realhunt.co/es/homes/spain/under-150000) [Menos de 200.000 € 220](https://realhunt.co/es/homes/spain/under-200000) [Menos de 300.000 € 337](https://realhunt.co/es/homes/spain/under-300000)
+Por presupuesto [Menos de 50.000 € 3](https://realhunt.co/es/homes/spain/under-50000) [Menos de 60.000 € 10](https://realhunt.co/es/homes/spain/under-60000) [Menos de 80.000 € 36](https://realhunt.co/es/homes/spain/under-80000) [Menos de 100.000 € 77](https://realhunt.co/es/homes/spain/under-100000) [Menos de 150.000 € 138](https://realhunt.co/es/homes/spain/under-150000) [Menos de 200.000 € 220](https://realhunt.co/es/homes/spain/under-200000) [Menos de 300.000 € 337](https://realhunt.co/es/homes/spain/under-300000)
 
 Por entorno [Junto al mar 49](https://realhunt.co/es/homes/spain/by-the-sea) [Casas de pueblo 214](https://realhunt.co/es/homes/spain/village-houses) [En ciudad 56](https://realhunt.co/es/homes/spain/in-town)
 
@@ -251,7 +251,7 @@ Clasificaciones [Las más baratas 20](https://realhunt.co/es/cheap-houses/cheape
 
 Por característica y presupuesto [Para entrar a vivir, menos de 100.000 € 59](https://realhunt.co/es/cheap-houses/turnkey-under-100000-in-spain) [Casas, menos de 100.000 € 52](https://realhunt.co/es/cheap-houses/houses-under-100000-in-spain) [Pisos, menos de 100.000 € 23](https://realhunt.co/es/cheap-houses/apartments-under-100000-in-spain) [Junto al mar, menos de 100.000 € 14](https://realhunt.co/es/cheap-houses/by-the-sea-under-100000-in-spain) [Vistas al mar, menos de 200.000 € 12](https://realhunt.co/es/cheap-houses/with-sea-view-under-200000-in-spain) [Con jardín, menos de 100.000 € 10](https://realhunt.co/es/cheap-houses/with-garden-under-100000-in-spain) [Vistas al mar, menos de 150.000 € 8](https://realhunt.co/es/cheap-houses/with-sea-view-under-150000-in-spain) [Vistas al mar, menos de 100.000 € 5](https://realhunt.co/es/cheap-houses/with-sea-view-under-100000-in-spain)
 
-En libras y en dólares [Menos de 50.000 libras 7](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-spain) [Menos de 100.000 libras 87](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-spain) [Menos de 100.000 dólares 56](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-spain)
+En libras y en dólares [Menos de 50.000 libras 8](https://realhunt.co/es/cheap-houses/under-50000-pounds-in-spain) [Menos de 100.000 libras 87](https://realhunt.co/es/cheap-houses/under-100000-pounds-in-spain) [Menos de 100.000 dólares 57](https://realhunt.co/es/cheap-houses/under-100000-dollars-in-spain)
 
 Cerca de una ciudad [Cerca de Valencia 27](https://realhunt.co/es/cheap-houses/near-valencia) [Cerca de Alicante 162](https://realhunt.co/es/cheap-houses/near-alicante) [Cerca de Málaga 41](https://realhunt.co/es/cheap-houses/near-malaga) [Cerca de Sevilla 7](https://realhunt.co/es/cheap-houses/near-seville)
 

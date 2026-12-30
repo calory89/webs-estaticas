@@ -12,7 +12,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | --- | --- | --- | --- | --- | --- |
 | Japón | 14 | 19.320 € | 56.120 € | 106 m² | Hyogo (2), Kanagawa (2), Kyoto (2), Niigata (2) |
 | Dinamarca | 14 | 66.400 € | 87.100 € | 132 m² | Falster (3), North Jutland (3), Faaborg (1), Funen (1) |
-| España | 14 | 49.000 € | 97.000 € | 60 m² | Alicante (4), Almería (2), Murcia (2), Alpujarra (Granada) (1) |
+| España | 14 | 49.000 € | 95.000 € | 60 m² | Alicante (4), Almería (2), Murcia (2), Alpujarra (Granada) (1) |
 | Grecia | 8 | 68.000 € | 85.000 € | 80 m² | Crete (2), Samos (Greece) (2), Crete (Greece) (1), Magnesia (1) |
 | Canadá | 7 | 80.055 € | 92.552 € | 107 m² | Nova Scotia (3), Newfoundland (2), New Brunswick (1), Quebec (1) |
 | Bulgaria | 6 | 58.900 € | 69.000 € | 90 m² | Kavarna (Black Sea) (4), Burgas (1), Varna (1) |

@@ -1,7 +1,7 @@
 {
  "summary": {
-  "pages": 16131,
-  "indexable": 15262,
+  "pages": 16129,
+  "indexable": 15260,
   "noindex": 869,
   "noindex_by_polish": 450,
   "duplicate_homes": 0,
@@ -17,13 +17,13 @@
   "orphans": 0,
   "inlinks_under_3": 0,
   "hreflang_problems": 0,
-  "pages_with_hreflang": 15238,
+  "pages_with_hreflang": 15236,
   "thin_under_150_words": 20,
   "mixed_content": 0,
   "no_lang": 0,
-  "with_lastmod": 14592,
-  "redirects": 3740,
-  "moved_stubs": 701
+  "with_lastmod": 14590,
+  "redirects": 3742,
+  "moved_stubs": 703
  },
  "failures": [],
  "groups": {
@@ -130,16 +130,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 4998,
+   "median_words": 4995,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/cheap-houses/*": {
-   "pages": 750,
-   "indexable": 750,
+   "pages": 748,
+   "indexable": 748,
    "noindex": 0,
-   "median_words": 2274,
+   "median_words": 2270,
    "title_over_60": 3,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -355,16 +355,16 @@
    "pages": 1,
    "indexable": 1,
    "noindex": 0,
-   "median_words": 6096,
+   "median_words": 6091,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
   },
   "/es/cheap-houses/*": {
-   "pages": 750,
-   "indexable": 750,
+   "pages": 748,
+   "indexable": 748,
    "noindex": 0,
-   "median_words": 2593,
+   "median_words": 2599,
    "title_over_60": 2,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -514,10 +514,10 @@
    "inlinks_under_3": 0
   },
   "/es/homes/*/*": {
-   "pages": 1508,
-   "indexable": 1508,
+   "pages": 1509,
+   "indexable": 1509,
    "noindex": 0,
-   "median_words": 1896,
+   "median_words": 1893,
    "title_over_60": 0,
    "desc_out_of_range": 0,
    "inlinks_under_3": 0
@@ -820,8 +820,8 @@
    "inlinks_under_3": 0
   },
   "/homes/*/*": {
-   "pages": 1508,
-   "indexable": 1508,
+   "pages": 1509,
+   "indexable": 1509,
    "noindex": 0,
    "median_words": 1673,
    "title_over_60": 0,
@@ -1198,8 +1198,8 @@
  },
  "json_ld": {
   "notes": {
-   "pages with JSON-LD changed": 15260,
-   "RealEstateListing: availability left out (advert not confirmed)": 812,
+   "pages with JSON-LD changed": 15258,
+   "RealEstateListing: availability left out (advert not confirmed)": 814,
    "Article: image added from the share card": 52
   },
   "missing": {}
@@ -1245,7 +1245,7 @@
   ]
  },
  "spanish": {
-  "twins": 2967,
+  "twins": 2966,
   "groups": {
    "homes": {
     "pages": 4482,
@@ -1256,9 +1256,9 @@
     "spanish_pct": 0
    },
    "places": {
-    "pages": 2308,
-    "twins": 2308,
-    "words": 2404464,
+    "pages": 2307,
+    "twins": 2307,
+    "words": 2404297,
     "english": 0,
     "spanish_pct": 100
    },
@@ -1273,7 +1273,7 @@
    "content": {
     "pages": 706,
     "twins": 699,
-    "words": 597299,
+    "words": 597305,
     "english": 256,
     "by_hand": 46,
     "spanish_pct": 99.96
@@ -1289,17 +1289,17 @@
  },
  "tech": {
   "summary": {
-   "checked": 16131,
-   "indexable": 15262,
+   "checked": 16129,
+   "indexable": 15260,
    "max_depth": 3,
    "titles_changed_since_last_build": 0,
    "external_link_hosts": 339,
-   "click_handler_instead_of_link": 4374,
+   "click_handler_instead_of_link": 4372,
    "year_in_title": 4,
-   "keyword_stuffing": 18,
+   "keyword_stuffing": 17,
    "no_text_without_javascript": 1,
    "html_over_300kb": 2,
-   "near_identical_pages": 697,
+   "near_identical_pages": 698,
    "fixed_here": 14,
    "links_pointed_past_a_redirect": 14
   },
@@ -1346,7 +1346,7 @@
     "/cheap-houses/cabins-and-cottages-in-japan: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-japan.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector('",
     "/cheap-houses/cabins-and-cottages-in-latvia: <button type=\"button\" class=\"ls-csv\" data-file=\"realhunt-cheap-houses-cabins-and-cottages-in-latvia.csv\" onclick=\"var t=this.closest('[data-ls]').querySelector(",
     "/cheap-houses/cabins-and-cottages-in-norway: <button type=\"button\" class=\"ls-seabtn\" aria-pressed=\"false\" data-on=\"Show all\" data-off=\"Show only the 9 by the sea\" onclick=\"var m=this.closest('[data-ls]');v",
-    "... 4334 more"
+    "... 4332 more"
    ],
    "year_in_title": [
     "/cheap-houses/with-garage: Houses with a garage (2020, from €15,065) · RealHunt",
@@ -1369,7 +1369,6 @@
     "/homes/denmark/page/23: \"bedroom house\" 20 times, 11% of the words",
     "/homes/france/page/6: \"house with garden\" 11 times, 9% of the words",
     "/homes/france/page/9: \"house with garden\" 13 times, 11% of the words",
-    "/homes/spain/page/2: \"bedroom house\" 12 times, 7% of the words",
     "/regions: \"every home\" 33 times, 23% of the words",
     "/research/property-portals: \"green acres\" 64 times, 9% of the words",
     "/tools/residency-by-buying-a-home: \"home gives\" 19 times, 6% of the words"
@@ -1422,13 +1421,13 @@
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/italian-in-estonia (94%)",
     "/can-i-buy/danish-in-estonia ~ /can-i-buy/swedish-in-estonia (94%)",
     "/can-i-buy/danish-in-france ~ /can-i-buy/dutch-in-france (92%)",
-    "... 657 more"
+    "... 658 more"
    ]
   },
   "depth": {
    "0": 2,
    "1": 206,
-   "2": 8456,
+   "2": 8454,
    "3": 6598
   },
   "noindex": {
@@ -1481,7 +1480,7 @@
     "country": {
      "path": "/homes/spain",
      "html_kb": 28.9,
-     "html_raw_kb": 138.9,
+     "html_raw_kb": 139.1,
      "jsonld_kb": 8.2,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1495,7 +1494,7 @@
     "band": {
      "path": "/homes/bulgaria/under-80000",
      "html_kb": 23.1,
-     "html_raw_kb": 110.1,
+     "html_raw_kb": 109.9,
      "jsonld_kb": 6.9,
      "blocking_css_kb": 25.2,
      "entry_js_kb": 83,
@@ -1552,15 +1551,15 @@
     "listing": {
      "limit_kb": 100,
      "pages": 5329,
-     "over": 1485,
+     "over": 1483,
      "biggest": [
       {
        "path": "/es/cheap-houses",
-       "kb": 201
+       "kb": 200.8
       },
       {
        "path": "/cheap-houses",
-       "kb": 192.9
+       "kb": 192.8
       },
       {
        "path": "/es/homes/denmark",
@@ -1579,7 +1578,7 @@
     "languages": {
      "limit_kb": 100,
      "pages": 2865,
-     "over": 1156,
+     "over": 1159,
      "biggest": [
       {
        "path": "/ru/homes/france",
@@ -1646,8 +1645,8 @@
  "sitemaps": {
   "sitemap-main.xml": 24,
   "sitemap-countries.xml": 1370,
-  "sitemap-prices.xml": 186,
-  "sitemap-cheap-houses.xml": 751,
+  "sitemap-prices.xml": 187,
+  "sitemap-cheap-houses.xml": 749,
   "sitemap-guides.xml": 63,
   "sitemap-costs.xml": 60,
   "sitemap-blog.xml": 55,
@@ -1711,8 +1710,8 @@
   "sitemap-more.xml": 136,
   "sitemap-es-main.xml": 21,
   "sitemap-es-countries.xml": 1370,
-  "sitemap-es-prices.xml": 186,
-  "sitemap-es-cheap-houses.xml": 751,
+  "sitemap-es-prices.xml": 187,
+  "sitemap-es-cheap-houses.xml": 749,
   "sitemap-es-guides.xml": 63,
   "sitemap-es-costs.xml": 60,
   "sitemap-es-blog.xml": 48,

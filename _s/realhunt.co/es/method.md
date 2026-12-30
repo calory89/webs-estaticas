@@ -39,8 +39,8 @@ Las páginas de casas, las de países y la portada se ordenan por esta nota, de 
 
 Nota | Qué significa | Casas hoy
 90–98 | Lo mejor de la web. Suele ser barata para su tamaño, lista para vivir y bien situada. | 486
-80–89 | Muy buena. Fuerte en casi todas las notas parciales, con uno o dos puntos débiles que se ven en la página de la casa. | 3.067
-70–79 | Buena. Pasó la revisión, pero las notas parciales muestran a qué renuncias. | 929
+80–89 | Muy buena. Fuerte en casi todas las notas parciales, con uno o dos puntos débiles que se ven en la página de la casa. | 3.066
+70–79 | Buena. Pasó la revisión, pero las notas parciales muestran a qué renuncias. | 930
 
 ### Qué no es la nota: límites
 
