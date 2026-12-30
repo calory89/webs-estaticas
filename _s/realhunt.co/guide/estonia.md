@@ -44,8 +44,8 @@ Tax on rental income: Rental income is taxed at the flat income tax rate of 22% 
 - [Estonia vs United States](https://realhunt.co/countries/estonia-vs-united-states)
 - [Estonia vs Denmark](https://realhunt.co/countries/denmark-vs-estonia)
 - [Estonia vs France](https://realhunt.co/countries/estonia-vs-france)
-- [Estonia vs Spain](https://realhunt.co/countries/estonia-vs-spain)
 - [Estonia vs Sweden](https://realhunt.co/countries/estonia-vs-sweden)
+- [Estonia vs Spain](https://realhunt.co/countries/estonia-vs-spain)
 - [Estonia vs Greece](https://realhunt.co/countries/estonia-vs-greece)
 - [Estonia vs Italy](https://realhunt.co/countries/estonia-vs-italy)
 - [Estonia vs South Africa](https://realhunt.co/countries/estonia-vs-south-africa)
@@ -62,4 +62,4 @@ Tax on rental income: Rental income is taxed at the flat income tax rate of 22% 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/estonia (RealHunt, 2026-12-29)
+Source: https://realhunt.co/guide/estonia (RealHunt, 2026-12-30)

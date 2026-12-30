@@ -45,8 +45,8 @@ Tax on rental income: Rental profit is added to your other South African income 
 - [South Africa vs United States](https://realhunt.co/countries/south-africa-vs-united-states)
 - [South Africa vs Denmark](https://realhunt.co/countries/denmark-vs-south-africa)
 - [South Africa vs France](https://realhunt.co/countries/france-vs-south-africa)
-- [South Africa vs Spain](https://realhunt.co/countries/south-africa-vs-spain)
 - [South Africa vs Sweden](https://realhunt.co/countries/south-africa-vs-sweden)
+- [South Africa vs Spain](https://realhunt.co/countries/south-africa-vs-spain)
 - [South Africa vs Greece](https://realhunt.co/countries/greece-vs-south-africa)
 - [South Africa vs Italy](https://realhunt.co/countries/italy-vs-south-africa)
 - [South Africa vs Norway](https://realhunt.co/countries/norway-vs-south-africa)
@@ -62,4 +62,4 @@ Tax on rental income: Rental profit is added to your other South African income 
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/south-africa (RealHunt, 2026-12-29)
+Source: https://realhunt.co/guide/south-africa (RealHunt, 2026-12-30)

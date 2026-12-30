@@ -45,8 +45,8 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 - [Noruega vs Estados Unidos](https://realhunt.co/es/countries/norway-vs-united-states)
 - [Noruega vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-norway)
 - [Noruega vs Francia](https://realhunt.co/es/countries/france-vs-norway)
-- [Noruega vs España](https://realhunt.co/es/countries/norway-vs-spain)
 - [Noruega vs Suecia](https://realhunt.co/es/countries/norway-vs-sweden)
+- [Noruega vs España](https://realhunt.co/es/countries/norway-vs-spain)
 - [Noruega vs Grecia](https://realhunt.co/es/countries/greece-vs-norway)
 - [Noruega vs Italia](https://realhunt.co/es/countries/italy-vs-norway)
 - [Noruega vs Sudáfrica](https://realhunt.co/es/countries/norway-vs-south-africa)
@@ -66,4 +66,4 @@ Impuesto sobre los ingresos por alquiler: El beneficio del alquiler suele tribut
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/norway (RealHunt, 2026-12-29)
+Fuente: https://realhunt.co/es/guide/norway (RealHunt, 2026-12-30)

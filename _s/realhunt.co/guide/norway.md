@@ -45,8 +45,8 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 - [Norway vs United States](https://realhunt.co/countries/norway-vs-united-states)
 - [Norway vs Denmark](https://realhunt.co/countries/denmark-vs-norway)
 - [Norway vs France](https://realhunt.co/countries/france-vs-norway)
-- [Norway vs Spain](https://realhunt.co/countries/norway-vs-spain)
 - [Norway vs Sweden](https://realhunt.co/countries/norway-vs-sweden)
+- [Norway vs Spain](https://realhunt.co/countries/norway-vs-spain)
 - [Norway vs Greece](https://realhunt.co/countries/greece-vs-norway)
 - [Norway vs Italy](https://realhunt.co/countries/italy-vs-norway)
 - [Norway vs South Africa](https://realhunt.co/countries/norway-vs-south-africa)
@@ -66,4 +66,4 @@ Tax on rental income: Rental profit is normally taxed at 22%, and the Tax Admini
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/norway (RealHunt, 2026-12-29)
+Source: https://realhunt.co/guide/norway (RealHunt, 2026-12-30)

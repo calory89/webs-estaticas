@@ -45,8 +45,8 @@ Tax on rental income: Rent paid abroad to a non-resident is generally subject to
 - [Dominican Republic vs United States](https://realhunt.co/countries/dominican-republic-vs-united-states)
 - [Dominican Republic vs Denmark](https://realhunt.co/countries/denmark-vs-dominican-republic)
 - [Dominican Republic vs France](https://realhunt.co/countries/dominican-republic-vs-france)
-- [Dominican Republic vs Spain](https://realhunt.co/countries/dominican-republic-vs-spain)
 - [Dominican Republic vs Sweden](https://realhunt.co/countries/dominican-republic-vs-sweden)
+- [Dominican Republic vs Spain](https://realhunt.co/countries/dominican-republic-vs-spain)
 - [Dominican Republic vs Greece](https://realhunt.co/countries/dominican-republic-vs-greece)
 - [Dominican Republic vs Italy](https://realhunt.co/countries/dominican-republic-vs-italy)
 - [Dominican Republic vs South Africa](https://realhunt.co/countries/dominican-republic-vs-south-africa)
@@ -62,4 +62,4 @@ Tax on rental income: Rent paid abroad to a non-resident is generally subject to
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/dominican-republic (RealHunt, 2026-12-29)
+Source: https://realhunt.co/guide/dominican-republic (RealHunt, 2026-12-30)

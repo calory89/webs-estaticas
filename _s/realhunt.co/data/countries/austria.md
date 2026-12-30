@@ -1,8 +1,8 @@
 # Cheap homes in Austria: key facts and every home on RealHunt
 
-On 29 December 2026, RealHunt lists 4 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 4 homes is €197,000 (€1,951 per m², from the 4 homes with a known size); the cheapest costs €139,000 and the most expensive €279,000. With 4 homes this is a small sample, so the median for Austria is a rough guide.
+On 30 December 2026, RealHunt lists 4 homes for sale in Austria, each one checked by a person. In Austria, the median asking price of those 4 homes is €197,000 (€1,951 per m², from the 4 homes with a known size); the cheapest costs €139,000 and the most expensive €279,000. With 4 homes this is a small sample, so the median for Austria is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/austria · Updated 29 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/austria · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/austria.json · PDF: https://realhunt.co/data/countries/austria.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/austria.json · PDF: https://re
 | Median size | 150 m² |
 | Cheapest and most expensive | €139,000 · €279,000 |
 | Median RealHunt score (70 to 98) | 84 |
-| Date of these figures | 29 December 2026 |
+| Date of these figures | 30 December 2026 |
 
 ## The 4 homes, best score first
 

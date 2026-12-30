@@ -45,8 +45,8 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 - [Netherlands vs United States](https://realhunt.co/countries/netherlands-vs-united-states)
 - [Netherlands vs Denmark](https://realhunt.co/countries/denmark-vs-netherlands)
 - [Netherlands vs France](https://realhunt.co/countries/france-vs-netherlands)
-- [Netherlands vs Spain](https://realhunt.co/countries/netherlands-vs-spain)
 - [Netherlands vs Sweden](https://realhunt.co/countries/netherlands-vs-sweden)
+- [Netherlands vs Spain](https://realhunt.co/countries/netherlands-vs-spain)
 - [Netherlands vs Greece](https://realhunt.co/countries/greece-vs-netherlands)
 - [Netherlands vs Italy](https://realhunt.co/countries/italy-vs-netherlands)
 - [Netherlands vs South Africa](https://realhunt.co/countries/netherlands-vs-south-africa)
@@ -66,4 +66,4 @@ Tax on rental income: Non-residents declare Dutch property in box 3, where tax i
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/netherlands (RealHunt, 2026-12-29)
+Source: https://realhunt.co/guide/netherlands (RealHunt, 2026-12-30)

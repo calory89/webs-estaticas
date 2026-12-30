@@ -45,8 +45,8 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 - [Grecia vs Estados Unidos](https://realhunt.co/es/countries/greece-vs-united-states)
 - [Grecia vs Dinamarca](https://realhunt.co/es/countries/denmark-vs-greece)
 - [Grecia vs Francia](https://realhunt.co/es/countries/france-vs-greece)
-- [Grecia vs España](https://realhunt.co/es/countries/greece-vs-spain)
 - [Grecia vs Suecia](https://realhunt.co/es/countries/greece-vs-sweden)
+- [Grecia vs España](https://realhunt.co/es/countries/greece-vs-spain)
 - [Grecia vs Italia](https://realhunt.co/es/countries/greece-vs-italy)
 - [Grecia vs Sudáfrica](https://realhunt.co/es/countries/greece-vs-south-africa)
 - [Grecia vs Noruega](https://realhunt.co/es/countries/greece-vs-norway)
@@ -62,4 +62,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan impuesto grieg
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/greece (RealHunt, 2026-12-29)
+Fuente: https://realhunt.co/es/guide/greece (RealHunt, 2026-12-30)

@@ -1,8 +1,8 @@
 # Casas baratas en Noruega: datos clave y todas las casas de RealHunt
 
-A 29 de diciembre de 2026, RealHunt publica 126 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 126 casas es de 177.376 € (2.524 € por m², calculado con las 125 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 262.780 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
+A 30 de diciembre de 2026, RealHunt publica 126 casas en venta en Noruega, revisadas una a una por una persona. En Noruega, el precio de salida mediano de esas 126 casas es de 177.376 € (2.524 € por m², calculado con las 125 casas de superficie conocida); la más barata cuesta 65.431 € y la más cara, 262.780 €. Los impuestos y gastos de compra suman alrededor del 2,5–3% del precio de una casa en Noruega (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 29 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/norway · Actualizado el 30 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https://realhunt.co/data/countries/norway.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/norway.json · PDF: https:/
 | Impuestos y gastos de compra | 2,5–3% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Cualquiera con los fondos puede comprar una propiedad en Noruega, y una parcela construida de hasta 2 decáreas normalmente no necesita concesión (konsesjon) ni autodeclaración; ser propietario de una propiedad no da derecho a vivir allí. |
 | Impuesto anual sobre la vivienda | Algunos municipios cobran impuesto sobre la propiedad (eiendomsskatt), como máximo el 4 por mil del valor tras una reducción de al menos el 30%, y algunos aplican además una deducción básica; muchos no cobran nada. |
-| Fecha de estas cifras | 29 de diciembre de 2026 |
+| Fecha de estas cifras | 30 de diciembre de 2026 |
 
 ## Gastos e impuestos
 

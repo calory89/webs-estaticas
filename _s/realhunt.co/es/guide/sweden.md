@@ -36,7 +36,7 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 - [77.858 € · Villa luminosa de 214 m² con cocina de 2025, terraza acristalada y sauna en Väja](https://realhunt.co/es/deal/se-vaja-villa-78k-pv031) · Väja, Kramfors, Suecia · nota 92 · 214 m² · 5 dorm.
 - [59.000 € · Casa con dos viviendas, pozas en el río para bañarse y calefacción geotérmica](https://realhunt.co/es/deal/Dc-RMNwIPpv) · Tegsnäset, Västerbotten, Suecia · nota 92 · 156 m² · 4 dorm.
 
-[Las 342 casas en Suecia](https://realhunt.co/es/homes/sweden)
+[Las 352 casas en Suecia](https://realhunt.co/es/homes/sweden)
 
 [Gastos, impuestos y fuentes de Suecia](https://realhunt.co/es/costs/sweden) · [Calculadora de gastos de compra para Suecia](https://realhunt.co/es/buying-costs/sweden) · [¿Puedo comprar allí? Normas por nacionalidad](https://realhunt.co/es/can-i-buy)
 
@@ -63,4 +63,4 @@ Impuesto sobre los ingresos por alquiler: Las personas no residentes pagan un 30
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/sweden (RealHunt, 2026-12-29)
+Fuente: https://realhunt.co/es/guide/sweden (RealHunt, 2026-12-30)

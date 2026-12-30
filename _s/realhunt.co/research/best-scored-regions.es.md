@@ -2,9 +2,9 @@
 
 Entre las 195 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Santa Cruz de la Sierra, Bolivia (93, precio mediano de 69.086 €); Løkken, Dinamarca (93, precio mediano de 46.917 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 29 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 30 de diciembre de 2026.
 
-Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -42,9 +42,9 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Norrbotten | Suecia | 9 | 86 | 93 | 94.612 € | 809 € |
 | North Dakota | Estados Unidos | 8 | 86 | 90 | 213.939 € | 899 € |
 | Mbour | Senegal | 7 | 86 | 93 | 230.200 € | 891 € |
+| Jämtland | Suecia | 6 | 86 | 90 | 68.000 € | 599 € |
 | Los Santos | Panamá | 6 | 86 | 90 | 124.597 € | 546 € |
 | Arcadia | Grecia | 5 | 86 | 87 | 150.000 € | 930 € |
-| Jämtland | Suecia | 5 | 86 | 87 | 65.100 € | 599 € |
 | Pennsylvania | Estados Unidos | 81 | 85 | 93 | 111.173 € | 699 € |
 | Gauteng | Sudáfrica | 55 | 85 | 93 | 142.847 € | 479 € |
 | São Paulo | Brasil | 33 | 85 | 93 | 231.415 € | 737 € |
@@ -91,7 +91,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Minnesota | Estados Unidos | 43 | 83 | 92 | 200.859 € | 982 € |
 | Arkansas | Estados Unidos | 42 | 83 | 89 | 186.846 € | 924 € |
 | Oklahoma | Estados Unidos | 42 | 83 | 91 | 167.694 € | 895 € |
-| Dalarna | Suecia | 36 | 83 | 89 | 86.366 € | 738 € |
+| Dalarna | Suecia | 37 | 83 | 89 | 86.366 € | 775 € |
 | Virginia | Estados Unidos | 32 | 83 | 93 | 223.326 € | 1.037 € |
 | Alabama | Estados Unidos | 29 | 83 | 91 | 209.174 € | 979 € |
 | West Virginia | Estados Unidos | 19 | 83 | 95 | 196.228 € | 923 € |
@@ -131,7 +131,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Vermont | Estados Unidos | 6 | 82 | 85 | 212.113 € | 1.320 € |
 | Famagusta | Chipre | 5 | 82 | 84 | 245.000 € | s. d. |
 | Quito | Ecuador | 5 | 82 | 90 | 75.837 € | 566 € |
-| Västra Götaland | Suecia | 53 | 81 | 87 | 95.046 € | 746 € |
+| Västra Götaland | Suecia | 54 | 81 | 87 | 99.820 € | 746 € |
 | Kentucky | Estados Unidos | 22 | 81 | 88 | 210.108 € | 1.168 € |
 | Lot-et-Garonne | Francia | 21 | 81 | 88 | 145.800 € | 1.136 € |
 | Burgundy | Francia | 17 | 81 | 84 | 123.000 € | 914 € |
@@ -211,7 +211,7 @@ Actualizado el 29 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.472 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.482 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

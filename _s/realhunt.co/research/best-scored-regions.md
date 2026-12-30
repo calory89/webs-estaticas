@@ -2,9 +2,9 @@
 
 Among the 195 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Santa Cruz de la Sierra, Bolivia (93, median price €69,086); Løkken, Denmark (93, median price €46,917).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 29 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 30 December 2026.
 
-Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -42,9 +42,9 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Norrbotten | Sweden | 9 | 86 | 93 | €94,612 | €809 |
 | North Dakota | United States | 8 | 86 | 90 | €213,939 | €899 |
 | Mbour | Senegal | 7 | 86 | 93 | €230,200 | €891 |
+| Jämtland | Sweden | 6 | 86 | 90 | €68,000 | €599 |
 | Los Santos | Panama | 6 | 86 | 90 | €124,597 | €546 |
 | Arcadia | Greece | 5 | 86 | 87 | €150,000 | €930 |
-| Jämtland | Sweden | 5 | 86 | 87 | €65,100 | €599 |
 | Pennsylvania | United States | 81 | 85 | 93 | €111,173 | €699 |
 | Gauteng | South Africa | 55 | 85 | 93 | €142,847 | €479 |
 | São Paulo | Brazil | 33 | 85 | 93 | €231,415 | €737 |
@@ -91,7 +91,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Minnesota | United States | 43 | 83 | 92 | €200,859 | €982 |
 | Arkansas | United States | 42 | 83 | 89 | €186,846 | €924 |
 | Oklahoma | United States | 42 | 83 | 91 | €167,694 | €895 |
-| Dalarna | Sweden | 36 | 83 | 89 | €86,366 | €738 |
+| Dalarna | Sweden | 37 | 83 | 89 | €86,366 | €775 |
 | Virginia | United States | 32 | 83 | 93 | €223,326 | €1,037 |
 | Alabama | United States | 29 | 83 | 91 | €209,174 | €979 |
 | West Virginia | United States | 19 | 83 | 95 | €196,228 | €923 |
@@ -131,7 +131,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Vermont | United States | 6 | 82 | 85 | €212,113 | €1,320 |
 | Famagusta | Cyprus | 5 | 82 | 84 | €245,000 | n/a |
 | Quito | Ecuador | 5 | 82 | 90 | €75,837 | €566 |
-| Västra Götaland | Sweden | 53 | 81 | 87 | €95,046 | €746 |
+| Västra Götaland | Sweden | 54 | 81 | 87 | €99,820 | €746 |
 | Kentucky | United States | 22 | 81 | 88 | €210,108 | €1,168 |
 | Lot-et-Garonne | France | 21 | 81 | 88 | €145,800 | €1,136 |
 | Burgundy | France | 17 | 81 | 84 | €123,000 | €914 |
@@ -211,7 +211,7 @@ Updated 29 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,472 chosen listings (32% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,482 chosen listings (32% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite
