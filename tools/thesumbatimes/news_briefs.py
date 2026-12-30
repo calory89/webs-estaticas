@@ -3,6 +3,157 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'section': 'living',
+ 'slug': 'pertamina-tightens-fuel-station-oversight-tambolaka-repeat-filling-2026',
+ 'slugs': {'es': 'pertamina-refuerza-control-gasolinera-tambolaka-repostaje-repetido-2026',
+           'id': 'pertamina-perketat-pengawasan-spbu-tambolaka-pengisian-berulang-2026'},
+ 'date': '2026-12-31',
+ 'time': '06:00',
+ 'dateline': 'TAMBOLAKA',
+ 'kind': 'brief',
+ 'top': True,
+ 'keywords': {'en': ['Tambolaka petrol station',
+                     'Pertamina Southwest Sumba',
+                     'Pertalite repeat filling',
+                     'Sumba fuel rules',
+                     'Sumba fuel hotline 135'],
+              'es': ['gasolinera Tambolaka',
+                     'Pertamina Sumba Suroccidental',
+                     'repostaje repetido Pertalite',
+                     'normas combustible Sumba',
+                     'teléfono combustible Sumba 135'],
+              'id': ['SPBU Tambolaka',
+                     'Pertamina Sumba Barat Daya',
+                     'pengisian Pertalite berulang',
+                     'aturan BBM Sumba',
+                     'Contact Center Pertamina 135']},
+ 'en': {'title': 'Pertamina tightens fuel checks in Tambolaka after a petrol station dispute',
+        'dek': 'After a dispute over repeated Pertalite fill-ups on 29 December, Pertamina asks Southwest Sumba stations to watch for '
+               'misuse.',
+        'answer': 'Pertamina Patra Niaga says it is strengthening fuel oversight in Southwest Sumba after a dispute at SPBU 5487202 in '
+                  'Tambolaka on 29 December 2026 over a vehicle suspected of filling up with Pertalite repeatedly; both sides settled '
+                  'peacefully.',
+        'keys': ['The dispute took place on Tuesday 29 December 2026 at SPBU 5487202, Jalan Yos Sudarso, Radamata, Tambolaka.',
+                 'The supervisor suspected a four-wheeled vehicle of filling up with Pertalite repeatedly and asked it to leave.',
+                 'Pertamina says both sides agreed to settle peacefully, with no legal process.',
+                 'Pertamina asks outlets to watch for misuse and the public to buy fuel only as needed.',
+                 'Violations can be reported to Pertamina Contact Center 135.'],
+        'visitors': 'If you rent a vehicle near Tambolaka, fill up once, follow the pump rules and stay calm if staff ask you to move; '
+                    'report misuse to 135.',
+        'faq': [['What happened at the Tambolaka petrol station?',
+                 'On 29 December 2026 the supervisor of SPBU 5487202 suspected a vehicle of filling up with Pertalite repeatedly and asked '
+                 'it to leave; the exchange became a dispute that was later settled peacefully, according to Waingapu.Com.'],
+                ['How do I report fuel misuse in Sumba?', 'Pertamina says violations can be reported to its Contact Center on 135.']],
+        'body': '<p>Pertamina Patra Niaga says it is tightening supervision of fuel sales in Southwest Sumba after a dispute at a petrol '
+                'station in Tambolaka on Tuesday 29 December 2026, according to Waingapu.Com on 30 December. The station is SPBU 5487202 '
+                'on Jalan Yos Sudarso in Radamata. Times are WITA (UTC+8). This story rests on that one outlet; we have not found a second '
+                'report.</p><h2>What happened</h2><p>The station supervisor noticed a four-wheeled vehicle that appeared to be filling up '
+                'with Pertalite several times in a row. The supervisor asked the vehicle to leave the filling area, and the exchange '
+                'turned into a dispute between the two sides. Pertamina Patra Niaga Regional Jatimbalinus says both sides agreed to settle '
+                'it peacefully, so the matter is not going to court. The report does not name anyone, give the amount of fuel involved or '
+                "say whether any penalty was imposed.</p><h2>What Pertamina says</h2><p>Ahad Rahedi, the company's area manager for "
+                'communication, relations and CSR, said every fuel outlet must operate according to company procedures. If staff suspect '
+                'misuse, including repeated filling, he said they should deal with it professionally while putting safety and customer '
+                'service first. Pertamina says it will use the incident as material for evaluation, asks outlets to watch for misuse, will '
+                'coordinate with local government and law enforcement, and urges the public to buy fuel only as needed and by the proper '
+                'procedures. Violations can be reported to Pertamina Contact Center 135.</p><h2>What it means for visitors, residents and '
+                'investors</h2><p>Visitors who rent a car or motorbike around Tambolaka can expect station staff to look more closely at '
+                'repeat fill-ups, so fill up once, keep to the pump rules and stay calm if staff ask you to move. Residents can report '
+                'suspected misuse through 135. For investors, the item shows that fuel supply and its control remain a practical concern '
+                'for businesses that depend on vehicles in West Sumba; it gives no figures on shortages or prices, and the report does not '
+                'say that supplies are short.</p>'},
+ 'es': {'title': 'Pertamina refuerza el control en Tambolaka tras una disputa',
+        'dek': 'Tras una disputa por repostajes repetidos de Pertalite el 29 de diciembre, Pertamina pide a las estaciones de Sumba '
+               'Suroccidental vigilar los usos indebidos.',
+        'answer': 'Pertamina Patra Niaga dice que refuerza la vigilancia del combustible en Sumba Suroccidental tras una disputa en la '
+                  'estación SPBU 5487202 de Tambolaka el 29 de diciembre de 2026, por un vehículo sospechoso de repostar Pertalite varias '
+                  'veces; ambas partes lo resolvieron de forma pacífica.',
+        'keys': ['La disputa ocurrió el martes 29 de diciembre de 2026 en la estación SPBU 5487202, Jalan Yos Sudarso, Radamata, '
+                 'Tambolaka.',
+                 'El supervisor sospechó que un vehículo de cuatro ruedas repostaba Pertalite varias veces y le pidió que se fuera.',
+                 'Pertamina indica que ambas partes acordaron resolverlo de forma pacífica, sin proceso legal.',
+                 'Pertamina pide a las estaciones vigilar los usos indebidos y al público comprar combustible solo según su necesidad.',
+                 'Las infracciones pueden denunciarse al Centro de Contacto de Pertamina, 135.'],
+        'visitors': 'Si alquila un vehículo cerca de Tambolaka, reposte una sola vez, siga las normas del surtidor y mantenga la calma si '
+                    'le piden que se aparte; denuncie los usos indebidos al 135.',
+        'faq': [['¿Qué pasó en la gasolinera de Tambolaka?',
+                 'El 29 de diciembre de 2026 el supervisor de la estación SPBU 5487202 sospechó que un vehículo repostaba Pertalite varias '
+                 'veces y le pidió que se fuera; la discusión acabó en disputa y después se resolvió de forma pacífica, según '
+                 'Waingapu.Com.'],
+                ['¿Cómo denuncio un uso indebido del combustible en Sumba?',
+                 'Pertamina indica que las infracciones pueden denunciarse a su Centro de Contacto, en el 135.']],
+        'body': '<p>Pertamina Patra Niaga afirma que refuerza la supervisión de la venta de combustible en Sumba Suroccidental tras una '
+                'disputa en una gasolinera de Tambolaka el martes 29 de diciembre de 2026, según Waingapu.Com el 30 de diciembre. Se trata '
+                'de la estación SPBU 5487202, en la calle Jalan Yos Sudarso, en Radamata. Las horas son WITA (UTC+8). Esta noticia se '
+                'apoya en un solo medio; no hemos encontrado una segunda información.</p><h2>Qué ocurrió</h2><p>El supervisor de la '
+                'estación vio un vehículo de cuatro ruedas que parecía repostar Pertalite varias veces seguidas. Le pidió que abandonara '
+                'la zona de repostaje y el intercambio acabó en una disputa entre ambas partes. Pertamina Patra Niaga Regional '
+                'Jatimbalinus indica que las dos partes acordaron resolverlo de forma pacífica, así que el asunto no irá a los tribunales. '
+                'La información no nombra a nadie, no da la cantidad de combustible ni dice si se impuso alguna sanción.</p><h2>Qué dice '
+                'Pertamina</h2><p>Ahad Rahedi, responsable de comunicación, relaciones y RSC de la zona, dijo que todos los puntos de '
+                'venta deben operar según los procedimientos de la empresa. Si el personal sospecha un uso indebido, incluido el repostaje '
+                'repetido, debe actuar con profesionalidad y poner por delante la seguridad y el servicio al cliente. Pertamina dice que '
+                'usará el incidente para evaluar, pide a las estaciones vigilar los usos indebidos, coordinará con el gobierno local y las '
+                'fuerzas del orden, e insta al público a comprar combustible solo según su necesidad y por los cauces correctos. Las '
+                'infracciones pueden denunciarse al Centro de Contacto de Pertamina, 135.</p><h2>Qué significa para visitantes, residentes '
+                'e inversores</h2><p>Quienes alquilen un coche o una moto en la zona de Tambolaka pueden esperar que el personal de las '
+                'gasolineras mire con más atención los repostajes repetidos: reposte una sola vez, respete las normas del surtidor y '
+                'mantenga la calma si le piden que se aparte. Los residentes pueden denunciar un posible uso indebido llamando al 135. '
+                'Para los inversores, la noticia muestra que el suministro de combustible y su control siguen siendo una preocupación '
+                'práctica para los negocios que dependen de vehículos en el oeste de Sumba; no ofrece cifras de escasez ni de precios, y '
+                'la información no dice que falte combustible.</p>'},
+ 'id': {'title': 'Pertamina perketat pengawasan BBM di Tambolaka usai perselisihan di SPBU',
+        'dek': 'Setelah perselisihan soal pengisian Pertalite berulang pada 29 Desember, Pertamina meminta SPBU di Sumba Barat Daya '
+               'mewaspadai penyalahgunaan.',
+        'answer': 'Pertamina Patra Niaga menyatakan memperkuat pengawasan BBM di Sumba Barat Daya setelah perselisihan di SPBU 5487202 '
+                  'Tambolaka pada 29 Desember 2026 soal kendaraan yang diduga mengisi Pertalite berulang; kedua pihak berdamai.',
+        'keys': ['Perselisihan terjadi pada Selasa 29 Desember 2026 di SPBU 5487202, Jalan Yos Sudarso, Radamata, Tambolaka.',
+                 'Pengawas menduga sebuah kendaraan roda empat mengisi Pertalite berulang dan memintanya meninggalkan area pengisian.',
+                 'Pertamina menyebut kedua pihak sepakat berdamai, tanpa proses hukum.',
+                 'Pertamina meminta penyalur mewaspadai penyalahgunaan dan masyarakat membeli BBM sesuai kebutuhan.',
+                 'Pelanggaran dapat dilaporkan ke Pertamina Contact Center 135.'],
+        'visitors': 'Bila menyewa kendaraan di sekitar Tambolaka, isi BBM sekali saja, ikuti aturan di pompa dan tetap tenang jika petugas '
+                    'meminta Anda bergeser; laporkan penyalahgunaan ke 135.',
+        'faq': [['Apa yang terjadi di SPBU Tambolaka?',
+                 'Pada 29 Desember 2026 pengawas SPBU 5487202 menduga sebuah kendaraan mengisi Pertalite berulang dan memintanya pergi; '
+                 'percakapan berujung perselisihan yang kemudian diselesaikan secara damai, menurut Waingapu.Com.'],
+                ['Bagaimana melaporkan penyalahgunaan BBM di Sumba?',
+                 'Pertamina menyebut pelanggaran dapat dilaporkan ke Contact Center 135.']],
+        'body': '<p>Pertamina Patra Niaga menyatakan memperketat pengawasan penjualan BBM di Sumba Barat Daya setelah perselisihan di '
+                'sebuah SPBU di Tambolaka pada Selasa 29 Desember 2026, menurut Waingapu.Com pada 30 Desember. SPBU yang dimaksud adalah '
+                'SPBU 5487202 di Jalan Yos Sudarso, Radamata. Waktu dalam WITA (UTC+8). Berita ini bertumpu pada satu media; kami belum '
+                'menemukan laporan kedua.</p><h2>Apa yang terjadi</h2><p>Pengawas SPBU melihat sebuah kendaraan roda empat yang diduga '
+                'mengisi Pertalite beberapa kali berturut-turut. Pengawas meminta kendaraan itu meninggalkan area pengisian, lalu '
+                'percakapan berujung perselisihan antara kedua pihak. Pertamina Patra Niaga Regional Jatimbalinus menyebut kedua pihak '
+                'sepakat menyelesaikannya secara damai, sehingga perkara tidak dilanjutkan ke proses hukum. Laporan itu tidak menyebut '
+                'nama siapa pun, jumlah BBM yang diisi, atau apakah ada sanksi.</p><h2>Pernyataan Pertamina</h2><p>Ahad Rahedi, Area '
+                'Manager Communication, Relations &amp; CSR, mengatakan semua lembaga penyalur wajib beroperasi sesuai prosedur '
+                'perusahaan. Bila petugas menemukan indikasi penyalahgunaan, termasuk pengisian berulang, mereka diminta menanganinya '
+                'secara profesional dengan tetap mengutamakan keselamatan dan pelayanan. Pertamina menyebut insiden ini akan menjadi bahan '
+                'evaluasi, meminta penyalur mewaspadai penyalahgunaan, berkoordinasi dengan pemerintah daerah dan aparat penegak hukum, '
+                'serta mengimbau masyarakat membeli BBM sesuai kebutuhan dan lewat prosedur yang benar. Pelanggaran dapat dilaporkan ke '
+                'Pertamina Contact Center 135.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Pengunjung yang menyewa '
+                'mobil atau sepeda motor di sekitar Tambolaka dapat mengharapkan petugas SPBU lebih memperhatikan pengisian berulang: isi '
+                'sekali saja, ikuti aturan di pompa, dan tetap tenang bila petugas meminta Anda bergeser. Warga dapat melaporkan dugaan '
+                'penyalahgunaan lewat 135. Bagi investor, berita ini menunjukkan bahwa pasokan BBM dan pengawasannya tetap menjadi '
+                'perhatian praktis bagi usaha yang bergantung pada kendaraan di Sumba bagian barat; berita ini tidak memuat angka '
+                'kelangkaan atau harga, dan tidak menyebut pasokan sedang kurang.</p>'},
+ 'sources': [['Waingapu.Com: Pertamina Perketat Pengawasan SPBU Tambolaka Usai Insiden Perselisihan Pengawas dan Pengendara (30 Dec 2026)',
+              'https://www.waingapu.com/pertamina-perketat-pengawasan-spbu-tambolaka-usai-insiden-perselisihan-pengawas-dan-pengendara/']],
+ 'image': {'credit': '06Ivonne',
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Weekuri_Lake,_Sumba_03.jpg',
+           'caption': {'en': 'File photo: Weekuri Lake in Southwest Sumba. It does not show the fuel station or the incident. Photo: '
+                             '06Ivonne, CC BY-SA 4.0, via Wikimedia Commons.',
+                       'es': 'Foto de archivo: laguna de Weekuri, en Sumba Suroccidental. No muestra la gasolinera ni el incidente. Foto: '
+                             '06Ivonne, CC BY-SA 4.0, vía Wikimedia Commons.',
+                       'id': 'Foto arsip: Danau Weekuri di Sumba Barat Daya. Foto ini tidak menunjukkan SPBU maupun insidennya. Foto: '
+                             '06Ivonne, CC BY-SA 4.0, melalui Wikimedia Commons.'},
+           'w': 1280,
+           'h': 853,
+           'ai': False}},
+
 {'section': 'travel',
  'slug': 'bmkg-moderate-waves-sumba-strait-savu-sea-30-december-2026-2-january-2027',
  'slugs': {'es': 'bmkg-oleaje-moderado-estrecho-sumba-mar-savu-30-diciembre-2026-2-enero-2027',
@@ -11,7 +162,6 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'KUPANG',
  'kind': 'brief',
- 'top': True,
  'keywords': {'en': ['Sumba waves warning',
                      'BMKG maritime warning NTT',
                      'Sumba Strait waves',
