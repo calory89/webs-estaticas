@@ -52,6 +52,11 @@ function sbText(t) {
   return t.indexOf(JWT_HEAD) < 0 ? t : t.replace(JWT_RX, m => sbNewKey(m) || m);
 }
 
+/* pie-journal: inicio (claude-ops data/journal/pie.py) */
+const EQ_JR = {"aibeachcity.com":"en","bestsalesclosers.com":"en","beyondsoma.com":"en","biohackingisland.com":"en","blacknomadcard.com":"en","collectivecolab.com":"en","createats.com":"en","equinoxinvestmentgroup.com":"en","fitnessbeachcity.com":"en","founderspassport.com":"en","gayrail.com":"en","grownomads.com":"en","happysocialclub.com":"en","jobersity.com":"es","jurimatch.com":"en","kindaoclub.com":"en","kingofstreets.com":"es","klipstay.com":"en","lacliniqueswiss.com":"en","landbanky.com":"en","landstockmarket.com":"en","leadpoolclub.com":"en","levelshotels.com":"en","monkeyranking.com":"en","nomadsseasons.com":"en","publicscores.com":"es","reelrole.com":"en","sevenfounders.com":"en","sovereign195.com":"en","sportpassportclub.com":"en","surfranking.com":"en","thecigaretteindex.com":"en","thecoreisland.com":"en","theglampings.com":"en","thenomaduniversity.com":"en","thestartupisland.com":"en","usersland.com":"en","voyanoble.com":"en","walkwar.com":"en","yogaecocity.com":"en"};
+const EQ_JRH = {"en": "<p id=\"eq-jr\" style=\"margin:0;padding:14px 20px;text-align:center;font:14px/1.5 system-ui,sans-serif;color:#767676\"><a href=\"/journal/\" style=\"color:inherit\">Journal</a></p><script>(function(){function f(){var p=document.getElementById('eq-jr'),b=document.body,l=document.querySelectorAll('footer'),x=l[l.length-1]||document.querySelector('main')||b;if(!p)return;p.style.color=getComputedStyle(x).color;if(/flex|grid/.test(getComputedStyle(b).display)&&getComputedStyle(b).flexDirection!='column'){p.style.position='absolute';p.style.left=p.style.right=p.style.bottom=0;return}for(;x;x=x.parentElement){var g=getComputedStyle(x);if(g.backgroundImage!='none'){p.style.background=g.backgroundImage;return}if(!/, 0\\)$|transparent/.test(g.backgroundColor)){p.style.background=g.backgroundColor;return}}}f();addEventListener('load',function(){f();setTimeout(f,1500)})})()</script>", "es": "<p id=\"eq-jr\" style=\"margin:0;padding:14px 20px;text-align:center;font:14px/1.5 system-ui,sans-serif;color:#767676\"><a href=\"/journal/\" style=\"color:inherit\">Revista</a></p><script>(function(){function f(){var p=document.getElementById('eq-jr'),b=document.body,l=document.querySelectorAll('footer'),x=l[l.length-1]||document.querySelector('main')||b;if(!p)return;p.style.color=getComputedStyle(x).color;if(/flex|grid/.test(getComputedStyle(b).display)&&getComputedStyle(b).flexDirection!='column'){p.style.position='absolute';p.style.left=p.style.right=p.style.bottom=0;return}for(;x;x=x.parentElement){var g=getComputedStyle(x);if(g.backgroundImage!='none'){p.style.background=g.backgroundImage;return}if(!/, 0\\)$|transparent/.test(g.backgroundColor)){p.style.background=g.backgroundColor;return}}}f();addEventListener('load',function(){f();setTimeout(f,1500)})})()</script>"};
+const jrPie = u => u.pathname === '/' ? EQ_JRH[EQ_JR[u.hostname.replace(/^www\./, '')]] || '' : '';
+/* pie-journal: fin */
 export function eqReq(req) {
   const u = new URL(req.url);
   return u.pathname.startsWith('/__sb/') ? sbSwap(req, u) : req;
@@ -87,6 +92,7 @@ export async function eqRes(req, res) {
         element(e) {
           e.onEndTag(end => {
             if (st.bd) return; st.bd = true;
+            const jr = jrPie(u); if (jr) end.before(jr, { html: true });
             if (!st.cl) end.before(CL_SNIP.replace('<script>(function', '<script>if(!window.clarity)(function'), { html: true });
           });
         }
