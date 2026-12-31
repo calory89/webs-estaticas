@@ -1,0 +1,13 @@
+/* 31-dic-2026: piezas de Elementor Pro que faltan en la copia estatica (menu movil) */
+(function(){document.addEventListener('click',function(e){var b=e.target.closest('.elementor-menu-toggle');if(b){var was=b.classList.contains('elementor-active');setTimeout(function(){if(b.classList.contains('elementor-active')===was){b.classList.toggle('elementor-active',!was);b.setAttribute('aria-expanded',String(!was));var d=b.parentNode.querySelector('.elementor-nav-menu--dropdown');if(d){d.setAttribute('aria-hidden',String(was));d.style.cssText=was?'':'max-height:80vh;transform:scaleY(1);position:absolute;left:0;right:0;top:100%;z-index:9997;overflow:auto';if(!was){var n=d.querySelectorAll('a');for(var i=0;i<n.length;i++)n[i].removeAttribute('tabindex');}}}},30);return;}
+var a=e.target.closest('.elementor-nav-menu--dropdown a');if(a){var t=a.closest('.elementor-widget-nav-menu');t=t&&t.querySelector('.elementor-menu-toggle.elementor-active');if(t)t.click();}});})();
+(function(){var box;function close(){if(box){box.remove();box=null;document.documentElement.style.overflow='';}}
+document.addEventListener('click',function(e){var a=e.target.closest('a[href*="popup%3Aopen"]');if(!a||a.classList.contains('elementor-button'))return;e.preventDefault();e.stopPropagation();if(box)return close();
+var L=[],S={},n=document.querySelectorAll('.elementor-nav-menu a');for(var i=0;i<n.length;i++){var t=n[i].textContent.trim(),h=n[i].getAttribute('href');if(t&&h&&!S[t]){S[t]=1;L.push([t,h.replace(/^index\.html/,'')||'/']);}}
+if(!L.length)L=[['Pa\u00edses','#country'],['Without Taxes','https://withouttaxes.com/es/']];
+L.push([document.documentElement.lang==='es'?'Revista':'Journal','/journal/']);
+box=document.createElement('div');box.setAttribute('role','dialog');box.setAttribute('aria-label','Menu');box.style.cssText='position:fixed;inset:0;z-index:99999;background:#101522;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:32px;font:600 28px/1.2 system-ui,sans-serif';
+var x=document.createElement('button');x.textContent='\u00d7';x.setAttribute('aria-label',document.documentElement.lang==='es'?'Cerrar':'Close');x.style.cssText='position:absolute;top:12px;right:16px;background:none;border:0;color:#fff;font-size:40px;line-height:1;padding:8px 14px;cursor:pointer';x.onclick=close;box.appendChild(x);
+L.forEach(function(l){var k=document.createElement('a');k.href=l[1];k.textContent=l[0];k.style.cssText='color:#fff;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18)';k.onclick=close;box.appendChild(k);});
+document.body.appendChild(box);document.documentElement.style.overflow='hidden';x.focus();},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
