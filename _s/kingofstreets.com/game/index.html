@@ -167,7 +167,7 @@ input::placeholder{color:var(--dim)}
 #tL{left:14px} #tR{left:100px} #tG{right:14px} #tB{right:100px;width:60px;height:60px;bottom:23px;font-size:19px}
 
 @media (max-width:820px){
-  #app{grid-template-columns:1fr;grid-template-rows:1fr auto}
+  #app{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto}
   #rail{border-right:0;border-top:1px solid var(--line);max-height:42vh;order:2}
   #stage{order:1}
   #timing{width:146px;top:70px;right:8px}

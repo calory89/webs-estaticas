@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
 <title>Sport Passport Club — Beachfront homes from €25,000 · Sumba</title>
-<link rel="icon" type="image/png" href="spc_v3_assets/img/logo_chip.png">
+<link rel="icon" type="image/png" href="/spc_v3_assets/img/logo_chip.png">
 <meta property="og:title" content="Beachfront homes from €25,000 · Sport Passport Club">
 <meta property="og:description" content="Free nights worldwide every year · 100+ sports · Sumba, Indonesia. Open & operating.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="spc_v3_assets/img/og.jpg">
+<meta property="og:image" content="https://sportpassportclub.com/spc_v3_assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="spc_v3_assets/img/og.jpg">
+<meta name="twitter:image" content="https://sportpassportclub.com/spc_v3_assets/img/og.jpg">
 <meta name="description" content="Own a beachfront home on Sumba Island from €25,000 — plus a passport to free stays at every Club we open. 24 units delivered · 474 owners · €16.3M invested.">
 <meta property="og:title" content="Beachfront homes from €25,000 · Sport Passport Club">
 <meta property="og:description" content="Own a beachfront home on Sumba from €25,000. 100+ sports. A passport to free stays worldwide.">
@@ -187,7 +187,7 @@ input[type=range]{width:100%;accent-color:var(--gold);height:22px}
     <div class="peek peekR" id="peekR"></div>
     <div class="bars" id="bars"></div>
     <div class="topbar">
-      <img class="blogo ix" src="spc_v3_assets/img/logo_chip.png" alt="Sport Passport Club">
+      <img class="blogo ix" src="/spc_v3_assets/img/logo_chip.png" alt="Sport Passport Club">
       <div class="tools">
         <a class="icobtn ix" href="SportPassportClub_Website_v10.html" title="Choose experience" style="text-decoration:none;font-size:13px">⌂</a>
         <button class="skip ix" id="skip">Get offer ›</button>
@@ -218,7 +218,7 @@ input[type=range]{width:100%;accent-color:var(--gold);height:22px}
   </div>
 
   <aside class="rail">
-    <img src="spc_v3_assets/img/logo_chip.png" alt="Sport Passport Club" style="width:142px;border-radius:10px;margin-bottom:10px">
+    <img src="/spc_v3_assets/img/logo_chip.png" alt="Sport Passport Club" style="width:142px;border-radius:10px;margin-bottom:10px">
     <div class="rkicker">Founding cohort · Sumba, Indonesia</div>
     <h1 class="rh serif">Beachfront homes from €25,000</h1>
     <div class="rgold">1 home = free nights every year at every future destination, worldwide. Forever.</div>
@@ -248,9 +248,10 @@ input[type=range]{width:100%;accent-color:var(--gold);height:22px}
 </div>
 
 <script>
-const ASSET="spc_v3_assets";
+const ASSET="/spc_v3_assets";
 const CAL="https://calendly.com/equinoxinvestmentgroup/eco-beach-city-info-call";
-const WA="https://wa.me/34687358010?text="+encodeURIComponent("Hi! I'm interested in Sport Passport Club — a beachfront home from €25,000. Please send me the founder dossier.");
+const WAL=d=>"https://wa.me/34687358010?text="+encodeURIComponent("Hi! I'm interested in Sport Passport Club. Please send me the founder dossier.\n"+Object.values(d||{}).filter(Boolean).join("\n"));
+let WAx="";const WA="https://wa.me/34687358010?text="+encodeURIComponent("Hi! I'm interested in Sport Passport Club — a beachfront home from €25,000. Please send me the founder dossier.");
 /* ===== LEAD DESTINATION ===== When you port this to Lovable, set LEAD_ENDPOINT to your
    Lovable Cloud insert (table 'inquiries') so leads show in /admin. PIXEL_ID / GA_ID enable
    Meta + Google Ads conversions. Until then leads are kept in localStorage + WhatsApp. */
@@ -451,11 +452,11 @@ function saveLead(data){
   if(LEAD_ENDPOINT){try{fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)}).catch(()=>{});}catch(e){}}
   fireLeadPixel();return true;
 }
-function thankBox(box){box.innerHTML='<div class="pk">Thank you</div><h3 class="serif">You\'re in.</h3><div class="muted" style="font-size:13px;color:rgba(255,255,255,.82)">Choose your next step — the dossier opens in a new tab, you can come back to book your call.</div><a class="btn gold" style="margin-top:12px" href="SportPassportClub_Dossier.pdf" target="_blank" rel="noopener">Download the dossier (PDF)</a><a class="btn ghost" style="margin-top:9px" href="'+CAL+'" target="_blank" rel="noopener">Schedule a 20-min call</a><a class="btn wa" style="margin-top:9px" href="'+WA+'" target="_blank" rel="noopener">WhatsApp</a>';}
+function thankBox(box){box.innerHTML='<div class="pk">Thank you</div><h3 class="serif">One last step.</h3><div class="muted" style="font-size:13px;color:rgba(255,255,255,.82)">Send us your request on WhatsApp and we reply with the dossier, or book a call.</div><a class="btn gold" style="margin-top:12px" href="'+WAx+'" target="_blank" rel="noopener">Send my request (WhatsApp)</a><a class="btn ghost" style="margin-top:9px" href="'+CAL+'" target="_blank" rel="noopener">Schedule a 20-min call</a>';}
 document.addEventListener('submit',e=>{const f=e.target.closest('[data-form]');if(!f)return;e.preventDefault();
   const lead={};f.querySelectorAll('[data-f]').forEach(el=>lead[el.dataset.f]=el.value.trim());
   saveLead(Object.assign(lead,{source:f.getAttribute('data-form')}));
-  thankBox(f.closest('.pbody')||f.closest('.lcard')||f);
+  WAx=WAL(lead);thankBox(f.closest('.pbody')||f.closest('.lcard')||f);
 });
 
 /* lead modal */
