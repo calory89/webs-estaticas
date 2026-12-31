@@ -113,7 +113,7 @@ It is, if you accept some rain. The weather is mild, the sights are quiet, hotel
 
 ### How much is a cheap flight to Palermo?
 
-Today the cheapest deal we have to Palermo is €37 return from Madrid. Fares change by the hour: check the live price on the deal page.
+Today the cheapest deal we have to Palermo is €77 return from Zaragoza. Fares change by the hour: check the live price on the deal page.
 
 ### Is Palermo worth visiting?
 

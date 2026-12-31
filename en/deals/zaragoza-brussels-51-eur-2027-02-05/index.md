@@ -1,25 +1,25 @@
-# Barcelona → Brussels from €47 return with Ryanair nonstop
+# Zaragoza → Brussels from €51 return, nonstop with Ryanair
 
-> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/barcelona-brussels-47-eur-2027-02-21/
+> Flight deal verified by Happy Low Cost. Original page: https://www.happylowcost.com/en/deals/zaragoza-brussels-51-eur-2027-02-05/
 
-- **Price:** €47 return
-- **Outbound:** 2027-02-21
-- **Return:** 2027-03-05
+- **Price:** €51 return
+- **Outbound:** 2027-02-05
+- **Return:** 2027-02-15
 - **Airline:** Ryanair
 - **Stops:** 0
-- **Usual price on this route:** €100
-- **Saving:** 53 %
-- **Checked:** 2026-12-30
+- **Usual price on this route:** €140
+- **Saving:** 64 %
+- **Checked:** 2026-12-31
 
 ## FAQ
 
-### How much is the flight from Barcelona to Brussels?
+### How much is the flight from Zaragoza to Brussels?
 
-€47 return with Ryanair, leaving 21 Feb 2027 and coming back 5 Mar 2027. Price last checked on 30 Dec 2026.
+€51 return with Ryanair, leaving 5 Feb 2027 and coming back 15 Feb 2027. Price last checked on 31 Dec 2026.
 
 ### How much do I save?
 
-The usual price for this route and trip length is about €100, so this fare is 53% cheaper.
+The usual price for this route and trip length is about €140, so this fare is 64% cheaper.
 
 ### Is it a nonstop flight?
 
@@ -33,7 +33,7 @@ The cheapest fare usually includes only a small bag under the seat. Check the ba
 
 Nobody knows: fares like this can disappear in hours. We re-check every live deal once a day and remove it if it has gone up more than 10%.
 
-### Which hotels in Brussels for a trip from Barcelona?
+### Which hotels in Brussels for a trip from Zaragoza?
 
 The 3 hotels with the best real guest scores, according to top3hotels.com, are budget: Ibis Brussels City Centre (Brussels, score 8.1, from €139 a night); best value: OPO Hotel (Brussels, score 9.2, from €178 a night); luxury: Hotel Amigo, a Rocco Forte Hotel (Brussels, score 9.4, from €512 a night). The nightly price is indicative and changes with the dates.
 

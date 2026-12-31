@@ -119,7 +119,7 @@ Sí, si es tu primera vez en Bélgica. Pero si prefieres evitar las multitudes, 
 
 ### ¿Cuánto cuesta un vuelo barato a Bruselas?
 
-Hoy el chollo más barato que tenemos a Bruselas cuesta 47 € ida y vuelta desde Barcelona. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Bruselas cuesta 51 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Qué ver en Bruselas en 1 día?
 

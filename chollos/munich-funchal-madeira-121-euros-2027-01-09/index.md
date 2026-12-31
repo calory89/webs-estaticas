@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 260 €
 - **Ahorro:** 53 %
-- **Comprobado:** 2026-12-30
+- **Comprobado:** 2026-12-31
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Múnich a Funchal (Madeira)?
 
-121 € ida y vuelta con Condor, saliendo el 9 ene 2027 y volviendo el 28 ene 2027. Precio comprobado por última vez el 30 dic 2026.
+121 € ida y vuelta con Condor, saliendo el 9 ene 2027 y volviendo el 28 ene 2027. Precio comprobado por última vez el 31 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

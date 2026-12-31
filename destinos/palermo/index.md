@@ -141,7 +141,7 @@ Tres es lo ideal. Con dos ves lo básico, y con cuatro o cinco puedes sumar Cefa
 
 ### ¿Cuánto cuesta un vuelo barato a Palermo?
 
-Hoy el chollo más barato que tenemos a Palermo cuesta 37 € ida y vuelta desde Madrid. Los precios cambian cada hora: compruébalo en la página del chollo.
+Hoy el chollo más barato que tenemos a Palermo cuesta 77 € ida y vuelta desde Zaragoza. Los precios cambian cada hora: compruébalo en la página del chollo.
 
 ### ¿Merece la pena visitar Palermo?
 
