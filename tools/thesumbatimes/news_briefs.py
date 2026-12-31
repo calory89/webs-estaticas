@@ -3,6 +3,164 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'date': '2027-01-01',
+ 'dateline': 'WAINGAPU',
+ 'en': {'answer': "PT Aguamor Wai Kahingiru, East Sumba's mineral water company, said after a shareholders' meeting on 29 December 2026 "
+                  'that it made a provisional profit of about Rp200 million for 2026 and is rated healthy (A) by BPKP NTT, Waingapu.Com '
+                  'reported on 31 December. The regency holds 83 percent of the shares.',
+        'body': '<p>PT Aguamor Wai Kahingiru, the East Sumba mineral water company, reports a profit of about Rp200 million for the 2026 '
+                "financial year, Waingapu.Com reported on Thursday 31 December 2026. Management gave the figure after a shareholders' "
+                "meeting (RUPS) at the regent's office on Tuesday 29 December. Times are WITA (UTC+8). The report is the only source for "
+                'this story and we have not seen the accounts ourselves.</p><h2>A first strong year after a long run of weak '
+                'results</h2><p>Director Aner Teli said that from its founding in 2004 to 2018 the company made a profit only once. After '
+                'a change of management, he said, new products and market strategies have helped it grow, and that the company is now '
+                'rated healthy. The report adds that the provincial audit body BPKP NTT put the company in the healthy category with a '
+                'score of A. Management stressed that the Rp200 million is a provisional position and does not yet cover the full 2026 '
+                'book year.</p><h2>Who owns it and what comes next</h2><p>The East Sumba regency government holds 83 percent of the shares '
+                "and PT Aguamor Timorindo Baumata Kupang holds the other 17 percent, so the result matters for the regency's own income. "
+                "General Manager Yersy E. Mone said the shareholders' meeting called for higher revenue, stronger promotion and market "
+                'strategies, and full support from the regional government. Aner Teli said limited resources are still a constraint on '
+                'faster growth. The report says the main challenge is to keep making a profit while growing sales and widening the '
+                'market.</p><h2>The product</h2><p>The water comes from the Kullu spring in the Mbatakapidu mountains. According to the '
+                "company's promotional material, as quoted by the report, it is filtered in stages with ultrafiltration, packed "
+                'hygienically and carries BPOM, SNI and halal logos. We have not tested or verified these claims. The report gives no '
+                'sales volumes, prices or capacity.</p><h2>What it means for visitors, residents and investors</h2><p>For visitors and '
+                'residents, this is a locally owned bottled water brand sold in nearby shops in East Sumba, according to the company; '
+                'check the label and seal as with any brand. For investors, it is a small but concrete sign that a regency-owned company '
+                'can turn a profit after years of weak results, and that the local government expects it to contribute more to regional '
+                'income. The figure is provisional and from a single outlet, and no turnover, margins or dividend plans are reported, so '
+                'treat it as a local business signal rather than a data point for valuation.</p>',
+        'dek': 'The regency-owned company says it is out of the red after 22 years, with a provisional profit, Waingapu.Com reports.',
+        'faq': [['How much profit did Aguamor make?',
+                 'About Rp200 million for 2026, a provisional figure that does not yet cover the full book year, according to Waingapu.Com '
+                 'on 31 December 2026.'],
+                ['Who owns Aguamor Wai Kahingiru?',
+                 'The East Sumba regency government holds 83 percent and PT Aguamor Timorindo Baumata Kupang holds 17 percent, the report '
+                 'says.']],
+        'keys': ['Provisional profit of about Rp200 million for 2026, not yet covering the whole book year.',
+                 'Founded in 2004; the director says it made a profit only once between 2004 and 2018.',
+                 'BPKP NTT rates the company healthy with a score of A, according to the report.',
+                 'East Sumba regency owns 83 percent; PT Aguamor Timorindo Baumata Kupang owns 17 percent.',
+                 'Water comes from the Kullu spring in the Mbatakapidu mountains; the report gives no sales or price data.'],
+        'title': 'East Sumba water firm Aguamor reports Rp200 million profit',
+        'visitors': 'Check the label and seal as with any bottled water; the company says its product is sold in nearby shops in East '
+                    'Sumba.'},
+ 'es': {'answer': 'PT Aguamor Wai Kahingiru, la empresa de agua mineral de Sumba Oriental, dijo tras una junta de accionistas el 29 de '
+                  'diciembre de 2026 que obtuvo un beneficio provisional de unos 200 millones de rupias en 2026 y que el organismo BPKP '
+                  'NTT la califica como sana (A), informó Waingapu.Com el 31 de diciembre. La regencia posee el 83 por ciento de las '
+                  'acciones.',
+        'body': '<p>PT Aguamor Wai Kahingiru, la empresa de agua mineral de Sumba Oriental, informa de un beneficio de unos 200 millones '
+                'de rupias para el ejercicio 2026, según Waingapu.Com el jueves 31 de diciembre de 2026. La dirección dio la cifra tras '
+                'una junta de accionistas (RUPS) en la oficina del regente el martes 29 de diciembre. Las horas son WITA (UTC+8). La '
+                'noticia es la única fuente de esta información y no hemos visto las cuentas.</p><h2>Un buen año tras una larga racha de '
+                'resultados débiles</h2><p>El director, Aner Teli, explicó que desde su fundación en 2004 hasta 2018 la empresa solo '
+                'obtuvo beneficios una vez. Tras el cambio de dirección, dijo, nuevos productos y estrategias de mercado han ayudado a '
+                'crecer, y ahora la empresa está calificada como sana. La información añade que el organismo de control provincial BPKP '
+                'NTT la sitúa en la categoría sana con nota A. La dirección subrayó que los 200 millones son una cifra provisional y aún '
+                'no cubren todo el ejercicio 2026.</p><h2>Quién es el dueño y qué viene ahora</h2><p>El gobierno de la regencia de Sumba '
+                'Oriental posee el 83 por ciento de las acciones y PT Aguamor Timorindo Baumata Kupang el 17 por ciento restante, de modo '
+                'que el resultado importa para los ingresos propios de la regencia. El director general, Yersy E. Mone, dijo que la junta '
+                'pidió más ingresos, más promoción y estrategias de mercado, y pleno apoyo del gobierno regional. Aner Teli señaló que la '
+                'falta de recursos sigue frenando un crecimiento más rápido. Según la información, el reto principal es mantener los '
+                'beneficios mientras crecen las ventas y se amplía el mercado.</p><h2>El producto</h2><p>El agua procede del manantial de '
+                'Kullu, en las montañas de Mbatakapidu. Según el material promocional de la empresa, citado por la información, se filtra '
+                'por etapas con ultrafiltración, se envasa de forma higiénica y lleva los logotipos BPOM, SNI y halal. No hemos probado ni '
+                'verificado estas afirmaciones. La información no da volúmenes de venta, precios ni capacidad.</p><h2>Qué significa para '
+                'visitantes, residentes e inversores</h2><p>Para visitantes y residentes, es una marca local de agua embotellada que, '
+                'según la empresa, se vende en tiendas cercanas de Sumba Oriental; como con cualquier marca, conviene revisar la etiqueta '
+                'y el precinto. Para inversores, es una señal pequeña pero concreta de que una empresa de la regencia puede dar beneficios '
+                'tras años de resultados débiles y de que el gobierno local espera que aporte más a los ingresos regionales. La cifra es '
+                'provisional y de un solo medio, y no se informa de facturación, márgenes ni planes de dividendo, así que conviene verla '
+                'como una señal de negocio local y no como un dato para valorar la empresa.</p>',
+        'dek': 'La empresa de la regencia dice que sale de las pérdidas tras 22 años, con un beneficio provisional, según Waingapu.Com.',
+        'faq': [['¿Cuánto ganó Aguamor?',
+                 'Unos 200 millones de rupias en 2026, una cifra provisional que aún no cubre todo el ejercicio, según Waingapu.Com el 31 '
+                 'de diciembre de 2026.'],
+                ['¿Quién es el dueño de Aguamor Wai Kahingiru?',
+                 'El gobierno de la regencia de Sumba Oriental posee el 83 por ciento y PT Aguamor Timorindo Baumata Kupang el 17 por '
+                 'ciento, según la información.']],
+        'keys': ['Beneficio provisional de unos 200 millones de rupias en 2026, que aún no cubre todo el ejercicio.',
+                 'Fundada en 2004; el director dice que solo ganó dinero una vez entre 2004 y 2018.',
+                 'BPKP NTT la califica como sana con nota A, según la información.',
+                 'La regencia de Sumba Oriental posee el 83 por ciento; PT Aguamor Timorindo Baumata Kupang, el 17 por ciento.',
+                 'El agua procede del manantial de Kullu, en las montañas de Mbatakapidu; la información no da ventas ni precios.'],
+        'title': 'La empresa de agua Aguamor de Sumba Oriental gana 200 millones de rupias',
+        'visitors': 'Revisa la etiqueta y el precinto como con cualquier agua embotellada; la empresa dice que su producto se vende en '
+                    'tiendas cercanas de Sumba Oriental.'},
+ 'id': {'answer': 'PT Aguamor Wai Kahingiru, perusahaan air mineral Sumba Timur, menyatakan usai RUPS pada 29 Desember 2026 bahwa mereka '
+                  'mencatat laba sementara sekitar Rp200 juta untuk 2026 dan dinilai sehat (A) oleh BPKP NTT, lapor Waingapu.Com pada 31 '
+                  'Desember. Pemkab memegang 83 persen saham.',
+        'body': '<p>PT Aguamor Wai Kahingiru, perusahaan air mineral asal Sumba Timur, mencatat laba sekitar Rp200 juta untuk tahun buku '
+                '2026, lapor Waingapu.Com pada Kamis 31 Desember 2026. Manajemen menyampaikan angka itu setelah Rapat Umum Pemegang Saham '
+                '(RUPS) di Kantor Bupati Sumba Timur pada Selasa 29 Desember. Waktu dalam WITA (UTC+8). Laporan ini satu-satunya sumber '
+                'berita ini dan kami belum melihat laporan keuangannya sendiri.</p><h2>Tahun yang baik setelah lama berkinerja '
+                'lemah</h2><p>Direktur Aner Teli mengatakan sejak berdiri pada 2004 hingga 2018 perusahaan hanya sekali mencatat '
+                'keuntungan. Setelah pengelolaan dipegang manajemen baru, katanya, inovasi dan strategi pasar mendorong pertumbuhan, dan '
+                'kini perusahaan dinyatakan sehat. Laporan itu menambahkan bahwa BPKP Provinsi NTT menempatkan perusahaan dalam kategori '
+                'sehat dengan nilai A. Manajemen menegaskan laba Rp200 juta itu masih posisi sementara dan belum mencakup seluruh tahun '
+                'buku 2026.</p><h2>Siapa pemiliknya dan apa selanjutnya</h2><p>Pemerintah Kabupaten Sumba Timur menguasai 83 persen saham, '
+                'sedangkan 17 persen dimiliki PT Aguamor Timorindo Baumata Kupang, sehingga hasilnya terkait langsung dengan pendapatan '
+                'daerah. General Manager Yersy E. Mone mengatakan RUPS menekankan peningkatan pendapatan, penguatan promosi dan strategi '
+                'pasar, serta dukungan penuh pemerintah daerah. Aner Teli mengakui keterbatasan sumber daya masih menjadi tantangan untuk '
+                'mempercepat pertumbuhan. Menurut laporan, tantangan utamanya adalah mempertahankan keuntungan sambil menambah penjualan '
+                'dan memperluas pasar.</p><h2>Produknya</h2><p>Air berasal dari mata air Kullu di Pegunungan Mbatakapidu. Menurut materi '
+                'promosi perusahaan yang dikutip laporan, air disaring bertahap dengan ultrafiltrasi, dikemas higienis, dan mencantumkan '
+                'logo BPOM, SNI dan halal. Kami belum menguji atau memverifikasi klaim ini. Laporan tidak memuat volume penjualan, harga '
+                'atau kapasitas produksi.</p><h2>Apa artinya bagi pengunjung, warga, dan investor</h2><p>Bagi pengunjung dan warga, ini '
+                'merek air kemasan milik daerah yang menurut perusahaan dijual di toko-toko terdekat di Sumba Timur; seperti merek lain, '
+                'periksa label dan segel kemasan. Bagi investor, ini sinyal kecil tetapi nyata bahwa perusahaan milik kabupaten bisa '
+                'mencetak laba setelah bertahun-tahun lemah, dan pemerintah daerah berharap kontribusinya terhadap pendapatan daerah naik. '
+                'Angkanya sementara dan berasal dari satu media, tanpa omzet, margin atau rencana dividen, jadi anggaplah sebagai sinyal '
+                'bisnis lokal, bukan data untuk menilai perusahaan.</p>',
+        'dek': 'Perusahaan milik kabupaten itu mengaku bangkit setelah 22 tahun, dengan laba sementara, lapor Waingapu.Com.',
+        'faq': [['Berapa laba Aguamor?',
+                 'Sekitar Rp200 juta untuk 2026, angka sementara yang belum mencakup seluruh tahun buku, menurut Waingapu.Com pada 31 '
+                 'Desember 2026.'],
+                ['Siapa pemilik Aguamor Wai Kahingiru?',
+                 'Pemkab Sumba Timur memegang 83 persen dan PT Aguamor Timorindo Baumata Kupang 17 persen, menurut laporan.']],
+        'keys': ['Laba sementara sekitar Rp200 juta untuk 2026, belum mencakup seluruh tahun buku.',
+                 'Berdiri 2004; direktur menyebut hanya sekali untung antara 2004 dan 2018.',
+                 'BPKP NTT menilai perusahaan sehat dengan nilai A, menurut laporan.',
+                 'Pemkab Sumba Timur memiliki 83 persen; PT Aguamor Timorindo Baumata Kupang 17 persen.',
+                 'Air berasal dari mata air Kullu di Pegunungan Mbatakapidu; laporan tidak memuat penjualan atau harga.'],
+        'title': 'Perusahaan air Aguamor Sumba Timur catat laba Rp200 juta',
+        'visitors': 'Periksa label dan segel seperti pada air kemasan lain; perusahaan menyebut produknya dijual di toko-toko terdekat di '
+                    'Sumba Timur.'},
+ 'image': {'ai': False,
+           'caption': {'en': 'File photo: a waterfall and turquoise pool at Waimarang, East Sumba. It does not show the company or its '
+                             'spring. Photo: Jordan siva, CC BY-SA 4.0.',
+                       'es': 'Foto de archivo: una cascada y una poza turquesa en Waimarang, Sumba Oriental. No muestra la empresa ni su '
+                             'manantial. Foto: Jordan siva, CC BY-SA 4.0.',
+                       'id': 'Foto arsip: air terjun dan kolam berwarna toska di Waimarang, Sumba Timur. Foto ini tidak menunjukkan '
+                             'perusahaan atau mata airnya. Foto: Jordan siva, CC BY-SA 4.0.'},
+           'credit': 'Jordan siva',
+           'h': 853,
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Surga_tersembunyi_di_Waimarang,_Sumba.jpg',
+           'w': 1280},
+ 'keywords': {'en': ['Aguamor Waikahingiru',
+                     'East Sumba mineral water',
+                     'Sumba local companies',
+                     'East Sumba regional-owned company',
+                     'Sumba business 2026'],
+              'es': ['Aguamor Waikahingiru',
+                     'agua mineral Sumba Oriental',
+                     'empresas locales Sumba',
+                     'empresa pública Sumba Oriental',
+                     'negocios Sumba 2026'],
+              'id': ['Aguamor Waikahingiru', 'air mineral Sumba Timur', 'BUMD Sumba Timur', 'laba BUMD Sumba Timur', 'bisnis Sumba 2026']},
+ 'kind': 'brief',
+ 'section': 'business',
+ 'slug': 'aguamor-waikahingiru-east-sumba-mineral-water-profit-2026',
+ 'slugs': {'es': 'aguamor-waikahingiru-agua-mineral-sumba-oriental-beneficio-2026',
+           'id': 'aguamor-waikahingiru-air-mineral-sumba-timur-laba-2026'},
+ 'sources': [['Waingapu.Com: Aguamor Waikahingiru Bangkit Setelah 22 Tahun, Kini Catat Laba Rp200 Juta dan Raih Predikat Sehat (31 Dec '
+              '2026)',
+              'https://www.waingapu.com/aguamor-waikahingiru-bangkit-setelah-22-tahun-kini-catat-laba-rp200-juta-dan-raih-predikat-sehat/']],
+ 'time': '06:00',
+ 'top': True},
+
 {'section': 'living',
  'slug': 'pertamina-tightens-fuel-station-oversight-tambolaka-repeat-filling-2026',
  'slugs': {'es': 'pertamina-refuerza-control-gasolinera-tambolaka-repostaje-repetido-2026',
@@ -11,7 +169,7 @@ BRIEFS = [
  'time': '06:00',
  'dateline': 'TAMBOLAKA',
  'kind': 'brief',
- 'top': True,
+ 
  'keywords': {'en': ['Tambolaka petrol station',
                      'Pertamina Southwest Sumba',
                      'Pertalite repeat filling',
