@@ -2,9 +2,9 @@
 
 37 of 452 homes on RealHunt with a flood indicator (8%) are marked medium or high, and 8 are marked high. The share is largest in the Dominican Republic (100% of 5), the United States (29% of 42), Greece (21% of 19). No home is marked medium or high in Italy, France, Sweden, Poland, the Netherlands, Germany, Canada, Portugal and Bulgaria.
 
-The indicator is RealHunt's own first check, 30 December 2026: an official flood zone where one is open to query (36 homes, United States), and otherwise a rough reading of height above sea level and distance to the sea and to a large river. It is not an official flood map.
+The indicator is RealHunt's own first check, 31 December 2026: an official flood zone where one is open to query (36 homes, United States), and otherwise a rough reading of height above sea level and distance to the sea and to a large river. It is not an official flood map.
 
-Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/flood-indicator (CC BY 4.0). CSV: https://realhunt.co/research/flood-indicator.csv
+Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/flood-indicator (CC BY 4.0). CSV: https://realhunt.co/research/flood-indicator.csv
 
 ## The table
 
@@ -31,8 +31,8 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/flood-i
 
 - The indicator is a first filter, not a flood-risk assessment. Outside the United States it is a rough reading of the terrain: a home marked low can still flood, and a home marked medium may be perfectly safe behind a defence.
 - Countries are not measured with the same ruler: the United States figure uses official flood zones for most homes, the others do not. Compare countries with care.
-- 4,030 homes have no indicator yet and are not counted. Countries with fewer than 5 homes with the indicator are left out; with fewer than 10 they are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,482 chosen listings (32% of them at or under €100,000), not national averages.
+- 4,031 homes have no indicator yet and are not counted. Countries with fewer than 5 homes with the indicator are left out; with fewer than 10 they are marked as a small sample.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,483 chosen listings (32% of them at or under €100,000), not national averages.
 - Before buying, check the address on the official flood map of the country and ask the seller and the insurer about past floods.
 
 ## How to cite

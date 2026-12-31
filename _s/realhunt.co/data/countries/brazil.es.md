@@ -1,8 +1,8 @@
 # Casas baratas en Brasil: datos clave y todas las casas de RealHunt
 
-A 30 de diciembre de 2026, RealHunt publica 72 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 72 casas es de 213.405 € (898 € por m², calculado con las 71 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 314.317 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
+A 31 de diciembre de 2026, RealHunt publica 72 casas en venta en Brasil, revisadas una a una por una persona. En Brasil, el precio de salida mediano de esas 72 casas es de 213.405 € (898 € por m², calculado con las 71 casas de superficie conocida); la más barata cuesta 16.139 € y la más cara, 314.317 €. Los impuestos y gastos de compra suman alrededor del 4–7% del precio de una casa en Brasil (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 30 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/brazil · Actualizado el 31 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/brazil.json · PDF: https:/
 | Impuestos y gastos de compra | 4–7% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí para viviendas en pueblos y ciudades: los extranjeros compran inmuebles urbanos como los brasileños, solo con un número fiscal CPF y sin permiso de residencia. El suelo rústico está restringido (residencia y a menudo autorización del INCRA, límites de tamaño), y el terreno a menos de 150 km de una frontera terrestre necesita la aprobación del Consejo de Defensa Nacional. |
 | Impuesto anual sobre la vivienda | IPTU, el impuesto municipal sobre la propiedad, que fija cada ciudad sobre el valor tasado; no hay un tipo nacional y se suele citar entre un 0,3% y un 1,5%. El suelo rústico paga en su lugar el ITR federal. |
-| Fecha de estas cifras | 30 de diciembre de 2026 |
+| Fecha de estas cifras | 31 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -45,7 +45,7 @@ https://realhunt.co/es/deal/br-pipa-house-15k-wtbw
 
 ### Casa de campo con vistas panorámicas y piscina en Itatiba, estado de São Paulo
 
-100.733 € · Itatiba, São Paulo State · 290 m² · 2 dormitorios · nota RealHunt 94 · añadida el 2026-11-28
+107.787 € · Itatiba, São Paulo State · 290 m² · 2 dormitorios · nota RealHunt 94 · añadida el 2026-11-28
 
 Casa de campo de una sola planta en Itatiba, estado de São Paulo. Tiene 2 dormitorios, un salón con entreplanta, una cocina, 2 baños, una lavandería, una zona gourmet con barbacoa y estufa de leña, y un trastero. En el exterior hay piscina con terraza de madera, veranda, huerto, huerto de frutales, garaje para 6 coches con 1 cubierto, puerta automática, anexo y 12.917 pies cuadrados de terreno con vistas panorámicas. El vecindario tiene calles asfaltadas, variedad de comercios y un centro de salud. Precio 100.733 €, unos 347 €/m².
 

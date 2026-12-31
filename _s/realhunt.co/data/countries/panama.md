@@ -1,8 +1,8 @@
 # Cheap homes in Panama: key facts and every home on RealHunt
 
-On 30 December 2026, RealHunt lists 50 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 50 homes is €121,450 (€595 per m², from the 44 homes with a known size); the cheapest costs €56,647 and the most expensive €294,342. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
+On 31 December 2026, RealHunt lists 50 homes for sale in Panama, each one checked by a person. In Panama, the median asking price of those 50 homes is €121,450 (€595 per m², from the 44 homes with a known size); the cheapest costs €56,647 and the most expensive €294,342. Taxes and fees add about 2–4% to the price of a home in Panama (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/panama · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/panama · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://realhunt.co/data/countries/panama.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/panama.json · PDF: https://rea
 | Taxes and fees to buy | 2–4% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Panama's constitution gives foreigners almost the same right to own property as citizens, and no residence is needed; there are limits in some rural and indigenous areas. |
 | Yearly property tax | Progressive tax on the registered value. A registered primary residence pays nothing on the first US$120,000, 0.5% from there to US$700,000 and 0.7% above; other properties pay higher rates, up to about 1%. |
-| Date of these figures | 30 December 2026 |
+| Date of these figures | 31 December 2026 |
 
 ## Costs and taxes
 
@@ -50,14 +50,6 @@ https://realhunt.co/deal/pa-pradera-de-san-lorenzo-house-70k-g422
 This move-in ready house in Sorá is fully furnished and ready to move in. It has three bedrooms and two full bathrooms, including a private bathroom in the separate third bedroom. Its covered rear terrace, laundry area and open kitchen with a work island complete the layout. The 612 m² plot has covered parking for two vehicles, fencing on three sides, flat side and rear yards, and a small covered bohío housing the water tank. It sits about 470 meters above sea level in a rural setting. Asking €143,859, about €469/m².
 
 https://realhunt.co/deal/pa-sora-furnished-rural-home-terrace-144k
-
-### 2-bedroom house with a bohío and fruit-tree garden in El Carate, Las Tablas
-
-€64,968 · El Carate, Las Tablas, Los Santos · 130 m² · 2 bedrooms · RealHunt score 90 · added 2026-12-03
-
-A single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas. 130 m² of construction with 2 bedrooms, a bathroom, living and dining room and laundry, plus a front terrace, a traditional bohío shelter for morning coffee, a large patio with fruit trees and parking for 2 cars. Appraised in May 2025. Asking €64,968, about €500/m².
-
-https://realhunt.co/deal/pa-el-carate-house-65k-giy8
 
 ### 2-bedroom house in Quintas del Pacífico with a community pool
 
@@ -98,6 +90,14 @@ https://realhunt.co/deal/pa-brisas-del-golf-house-80k-8r4z
 This detached colonial-style house was built about 14 years ago and renovated and extended in 2022-2023. It offers 265 m2 of living area over 3 bedrooms and 3 bathrooms, with large showers, one bathroom with a bathtub, and hot water throughout, and it is designed for ease of access, including for people with reduced mobility. A separate independent apartment of about 60 m2 has its own private entrance, kitchen and garden area. Two large covered terraces include one with two grills, and the house is partially furnished. The fully fenced plot of 7,291 m2 has a park with mature trees and fruit trees on one half, while the rest stays in its natural state with steps and pathways, and a separate tool shed offers room to expand. A 750-liter water tank and a pumping station provide a constant water supply, and the house is located in El Espino. Asking €145,680, about €550/m².
 
 https://realhunt.co/deal/pa-san-carlos-renovated-colonial-house-garden-146k
+
+### 2-bedroom house with a bohío and fruit-tree garden in El Carate, Las Tablas
+
+€68,308 · El Carate, Las Tablas, Los Santos · 130 m² · 2 bedrooms · RealHunt score 88 · added 2026-12-03
+
+A single-storey house on a 454 m² lot in the quiet village of El Carate, minutes from the centre of Las Tablas. 130 m² of construction with 2 bedrooms, a bathroom, living and dining room and laundry, plus a front terrace, a traditional bohío shelter for morning coffee, a large patio with fruit trees and parking for 2 cars. Appraised in May 2025. Asking €64,968, about €500/m².
+
+https://realhunt.co/deal/pa-el-carate-house-65k-giy8
 
 ### 3-bedroom corner duplex in a gated community in Vista Alegre
 

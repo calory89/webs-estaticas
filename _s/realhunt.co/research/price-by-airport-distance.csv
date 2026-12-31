@@ -2,12 +2,11 @@
 band,under 30 km,0,30,1528,162000,952,1490,84,,
 band,30 to 60 km,30,60,1716,133121,934,1671,83,,
 band,60 to 100 km,60,100,985,130699,910,964,82,,
-band,100 km or more,100,,239,149900,1067,220,81,,
+band,100 km or more,100,,240,149900,1065,221,81,,
 country,Bolivia,,,18,,,,,7,94
 country,Ecuador,,,18,,,,,8,94
 country,Argentina,,,7,,,,,14,86
 country,Netherlands,,,18,,,,,14,100
-country,Colombia,,,5,,,,,16,100
 country,Uruguay,,,15,,,,,19,80
 country,Mexico,,,9,,,,,20,100
 country,Thailand,,,93,,,,,21,95
@@ -27,6 +26,7 @@ country,Cyprus,,,7,,,,,36,100
 country,United States,,,996,,,,,36,72
 country,Spain,,,343,,,,,37,80
 country,Costa Rica,,,9,,,,,38,100
+country,Colombia,,,6,,,,,41,83
 country,Italy,,,215,,,,,44,76
 country,Finland,,,42,,,,,45,62
 country,Sweden,,,350,,,,,47,69

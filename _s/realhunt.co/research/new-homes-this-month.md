@@ -1,10 +1,10 @@
 # New homes on RealHunt in December 2026, by country
 
-3,466 homes were added to RealHunt in December 2026 up to 30 December 2026, in 48 countries. Most are in the United States (952), Denmark (493), Sweden (325). The cheapest is Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit in Laplae, Uttaradit (€15,065) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
+3,467 homes were added to RealHunt in December 2026 up to 31 December 2026, in 48 countries. Most are in the United States (952), Denmark (493), Sweden (325). The cheapest is Two-storey three-bedroom house in the Eua Arthorn Laplae estate, Uttaradit in Laplae, Uttaradit (€15,065) and the best scored is Country house of 238 m² with a workshop, garage and big garden in Pandrup in Pandrup (score 96).
 
 Counted on the day each home went up on RealHunt. Homes that have already left the site are not counted. The page is rebuilt with every update.
 
-Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
+Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.csv
 
 ## The table
 
@@ -43,7 +43,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 | Serbia | 7 | €64,000 | €86,000 |
 | Argentina | 6 | €71,063 | €124,597 |
 | Chile | 6 | €63,980 | €94,292 |
-| Colombia | 4 | €37,421 | €72,291 |
+| Colombia | 5 | €37,421 | €72,291 |
 | Cyprus | 4 | €225,000 | €245,000 |
 | Belgium | 3 | €99,000 | €199,000 |
 | Mauritius | 3 | €265,263 | €276,300 |
@@ -61,14 +61,14 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/new-hom
 
 | Month | Homes added | Countries | Median price |
 | --- | --- | --- | --- |
-| December 2026 | 3466 | 48 | €160,000 |
+| December 2026 | 3467 | 48 | €160,000 |
 | November 2026 | 691 | 42 | €125,000 |
-| October 2026 | 240 | 16 | €90,000 |
+| October 2026 | 240 | 16 | €89,100 |
 | September 2026 | 85 | 9 | €59,000 |
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,482 chosen listings (32% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,483 chosen listings (32% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A home counts in the month it went up on RealHunt. A home that has since left the site is not counted, so the months before can only go down when homes leave.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).

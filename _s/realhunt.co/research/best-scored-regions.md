@@ -2,9 +2,9 @@
 
 Among the 195 regions with at least 5 homes on RealHunt, the highest median score is in Hjørring, Denmark (94, median price €33,499); Santa Cruz de la Sierra, Bolivia (93, median price €69,086); Løkken, Denmark (93, median price €46,917).
 
-The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 30 December 2026.
+The score is RealHunt's own grade from 70 to 98, built from 11 sub-scores such as price, space, condition, water, weather and airport. 31 December 2026.
 
-Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
+Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.csv
 
 ## The table
 
@@ -111,7 +111,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Côte-d'Or | France | 5 | 83 | 85 | €49,000 | €400 |
 | Limousin | France | 5 | 83 | 91 | €98,000 | €1,091 |
 | Mayenne | France | 5 | 83 | 87 | €127,000 | €1,040 |
-| Murcia | Spain | 43 | 82 | 88 | €169,950 | €1,664 |
+| Murcia | Spain | 43 | 82 | 87 | €169,950 | €1,664 |
 | Charente | France | 36 | 82 | 89 | €127,000 | €1,058 |
 | Florida | United States | 31 | 82 | 88 | €264,300 | €1,735 |
 | Trøndelag | Norway | 21 | 82 | 89 | €167,992 | €2,261 |
@@ -181,7 +181,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Cádiz | Spain | 5 | 79 | 85 | €260,000 | €1,576 |
 | Colorado | United States | 5 | 79 | 86 | €317,609 | €1,602 |
 | Uppsala County | Sweden | 5 | 79 | 85 | €124,225 | €1,227 |
-| Alicante | Spain | 104 | 78 | 91 | €215,000 | €2,331 |
+| Alicante | Spain | 104 | 78 | 89 | €215,000 | €2,331 |
 | Western Cape | South Africa | 27 | 78 | 87 | €218,580 | €1,065 |
 | Rio de Janeiro | Brazil | 25 | 78 | 88 | €213,405 | €1,528 |
 | Telemark | Norway | 20 | 78 | 84 | €183,008 | €2,937 |
@@ -204,14 +204,14 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/best-sc
 | Sassari | Italy | 7 | 76 | 83 | €200,000 | €2,989 |
 | Var | France | 7 | 75 | 76 | €265,000 | €4,077 |
 | Ardèche | France | 6 | 74 | 75 | €235,000 | €2,515 |
-| Las Palmas | Spain | 5 | 74 | 88 | €220,000 | €3,385 |
+| Las Palmas | Spain | 5 | 74 | 84 | €220,000 | €3,385 |
 
 ## Method and limits
 
 - The score compares the homes on RealHunt with each other. It is not a rating of the region as a place to live, nor a valuation.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - Regions with fewer than 5 homes are left out; those with fewer than 10 are marked as a small sample.
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,482 chosen listings (32% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,483 chosen listings (32% of them at or under €100,000), not national averages.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 
 ## How to cite

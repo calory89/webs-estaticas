@@ -5,17 +5,17 @@
   "de": {
    "pages": 641,
    "by_kind": {
-    "country": 31,
-    "band": 85,
+    "country": 30,
+    "band": 86,
     "setting": 35,
-    "feature": 236,
+    "feature": 237,
     "beds": 40,
-    "ccyBand": 17,
+    "ccyBand": 16,
     "area": 9,
-    "gfeature": 14,
+    "gfeature": 13,
     "regionBand": 73,
     "gband": 2,
-    "ptype": 9,
+    "ptype": 10,
     "near": 6,
     "combo": 29,
     "region": 49,
@@ -23,8 +23,8 @@
    },
    "by_country": {
     "united-states": 78,
-    "denmark": 60,
-    "france": 50,
+    "denmark": 61,
+    "france": 49,
     "spain": 65,
     "greece": 43,
     "italy": 48,
@@ -40,7 +40,7 @@
     "united-kingdom": 13,
     "finland": 16,
     "bulgaria": 10,
-    "germany": 5,
+    "germany": 7,
     "estonia": 6,
     "slovenia": 5,
     "netherlands": 1,
@@ -50,15 +50,14 @@
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
-    "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 25,
+    "all countries": 24,
     "sweden": 15
    },
    "homes": 4481,
-   "homes_with_title": 4442,
-   "not_published": 1437,
+   "homes_with_title": 4441,
+   "not_published": 1438,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -306,11 +305,11 @@
   "ru": {
    "pages": 341,
    "by_kind": {
-    "country": 31,
-    "band": 80,
-    "setting": 33,
+    "country": 30,
+    "band": 81,
+    "setting": 34,
     "beds": 38,
-    "ccyBand": 17,
+    "ccyBand": 16,
     "area": 9,
     "regionBand": 72,
     "gband": 2,
@@ -321,7 +320,7 @@
    "by_country": {
     "united-states": 54,
     "denmark": 39,
-    "france": 21,
+    "france": 20,
     "spain": 38,
     "greece": 18,
     "italy": 24,
@@ -339,7 +338,7 @@
     "bulgaria": 5,
     "germany": 4,
     "estonia": 2,
-    "slovenia": 1,
+    "slovenia": 3,
     "netherlands": 1,
     "romania": 1,
     "uruguay": 1,
@@ -347,15 +346,14 @@
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
-    "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
     "all countries": 3,
     "sweden": 10
    },
    "homes": 4481,
-   "homes_with_title": 4442,
-   "not_published": 1054,
+   "homes_with_title": 4441,
+   "not_published": 1053,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -530,6 +528,18 @@
      "why": "buying rules of latvia not translated"
     },
     {
+     "path": "/homes/colombia",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/colombia/under-150000",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
+     "path": "/homes/colombia/3-bedroom",
+     "why": "a home without a title in this language, or a place without a vetted name"
+    },
+    {
      "path": "/homes/tunisia",
      "why": "buying rules of tunisia not translated"
     },
@@ -584,18 +594,6 @@
     {
      "path": "/homes/tunisia/djerba/under-200000",
      "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-80000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/homes/tunisia/nabeul/under-100000",
-     "why": "buying rules of tunisia not translated"
-    },
-    {
-     "path": "/cheap-houses/under-100000-pounds-in-tunisia",
-     "why": "buying rules of tunisia not translated"
     }
    ],
    "sitemap": "sitemap-ru.xml"
@@ -603,17 +601,17 @@
   "fr": {
    "pages": 641,
    "by_kind": {
-    "country": 31,
-    "band": 85,
+    "country": 30,
+    "band": 86,
     "setting": 35,
-    "feature": 236,
+    "feature": 237,
     "beds": 40,
-    "ccyBand": 17,
+    "ccyBand": 16,
     "area": 9,
-    "gfeature": 14,
+    "gfeature": 13,
     "regionBand": 73,
     "gband": 2,
-    "ptype": 9,
+    "ptype": 10,
     "near": 6,
     "combo": 29,
     "region": 49,
@@ -621,8 +619,8 @@
    },
    "by_country": {
     "united-states": 78,
-    "denmark": 60,
-    "france": 50,
+    "denmark": 61,
+    "france": 49,
     "spain": 65,
     "greece": 43,
     "italy": 48,
@@ -638,7 +636,7 @@
     "united-kingdom": 13,
     "finland": 16,
     "bulgaria": 10,
-    "germany": 5,
+    "germany": 7,
     "estonia": 6,
     "slovenia": 5,
     "netherlands": 1,
@@ -648,15 +646,14 @@
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
-    "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 25,
+    "all countries": 24,
     "sweden": 15
    },
    "homes": 4481,
-   "homes_with_title": 4442,
-   "not_published": 1437,
+   "homes_with_title": 4441,
+   "not_published": 1438,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -904,15 +901,15 @@
   "nl": {
    "pages": 621,
    "by_kind": {
-    "country": 31,
+    "country": 30,
     "band": 81,
     "setting": 34,
-    "feature": 227,
-    "beds": 38,
-    "ccyBand": 17,
+    "feature": 228,
+    "beds": 39,
+    "ccyBand": 16,
     "area": 9,
-    "gfeature": 14,
-    "regionBand": 72,
+    "gfeature": 13,
+    "regionBand": 73,
     "gband": 2,
     "ptype": 9,
     "near": 6,
@@ -922,14 +919,14 @@
    },
    "by_country": {
     "united-states": 77,
-    "denmark": 60,
-    "france": 46,
+    "denmark": 61,
+    "france": 45,
     "spain": 64,
     "greece": 43,
     "italy": 47,
     "south-africa": 29,
     "norway": 25,
-    "thailand": 22,
+    "thailand": 23,
     "portugal": 18,
     "canada": 21,
     "brazil": 19,
@@ -949,15 +946,14 @@
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
-    "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 25,
-    "sweden": 13
+    "all countries": 24,
+    "sweden": 14
    },
    "homes": 4481,
-   "homes_with_title": 4442,
-   "not_published": 1457,
+   "homes_with_title": 4441,
+   "not_published": 1458,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -1205,15 +1201,15 @@
   "pl": {
    "pages": 621,
    "by_kind": {
-    "country": 31,
+    "country": 30,
     "band": 81,
     "setting": 34,
-    "feature": 227,
-    "beds": 38,
-    "ccyBand": 17,
+    "feature": 228,
+    "beds": 39,
+    "ccyBand": 16,
     "area": 9,
-    "gfeature": 14,
-    "regionBand": 72,
+    "gfeature": 13,
+    "regionBand": 73,
     "gband": 2,
     "ptype": 9,
     "near": 6,
@@ -1223,14 +1219,14 @@
    },
    "by_country": {
     "united-states": 77,
-    "denmark": 60,
-    "france": 46,
+    "denmark": 61,
+    "france": 45,
     "spain": 64,
     "greece": 43,
     "italy": 47,
     "south-africa": 29,
     "norway": 25,
-    "thailand": 22,
+    "thailand": 23,
     "portugal": 18,
     "canada": 21,
     "brazil": 19,
@@ -1250,15 +1246,14 @@
     "cyprus": 1,
     "dominican-republic": 1,
     "ireland": 1,
-    "colombia": 1,
     "turkey": 1,
     "czech-republic": 1,
-    "all countries": 25,
-    "sweden": 13
+    "all countries": 24,
+    "sweden": 14
    },
    "homes": 4481,
-   "homes_with_title": 4442,
-   "not_published": 1457,
+   "homes_with_title": 4441,
+   "not_published": 1458,
    "not_published_sample": [
     {
      "path": "/homes/sweden",
@@ -1508,6 +1503,6 @@
   "english_pages_linked": 641,
   "spanish_pages_linked": 641
  },
- "home_pages_linked": 7988,
+ "home_pages_linked": 7976,
  "failures": []
 }

@@ -1,8 +1,8 @@
 # Casas baratas en Costa Rica: datos clave y todas las casas de RealHunt
 
-A 30 de diciembre de 2026, RealHunt publica 9 casas en venta en Costa Rica, revisadas una a una por una persona. En Costa Rica, el precio de salida mediano de esas 9 casas es de 260.703 € (1.795 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 127.081 € y la más cara, 308.359 €. Con 9 casas la muestra es pequeña, así que la mediana de Costa Rica es solo orientativa.
+A 31 de diciembre de 2026, RealHunt publica 9 casas en venta en Costa Rica, revisadas una a una por una persona. En Costa Rica, el precio de salida mediano de esas 9 casas es de 260.703 € (1.795 € por m², calculado con las 8 casas de superficie conocida); la más barata cuesta 127.081 € y la más cara, 308.359 €. Con 9 casas la muestra es pequeña, así que la mediana de Costa Rica es solo orientativa.
 
-Fuente: RealHunt, https://realhunt.co/es/homes/costa-rica · Actualizado el 30 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/costa-rica · Actualizado el 31 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/costa-rica.json · PDF: https://realhunt.co/data/countries/costa-rica.es.pdf
 
 ## Datos clave
@@ -15,7 +15,7 @@ También en JSON: https://realhunt.co/data/countries/costa-rica.json · PDF: htt
 | Superficie mediana | 120 m² |
 | La más barata y la más cara | 127.081 € · 308.359 € |
 | Nota RealHunt mediana (de 70 a 98) | 79 |
-| Fecha de estas cifras | 30 de diciembre de 2026 |
+| Fecha de estas cifras | 31 de diciembre de 2026 |
 
 ## Las 9 casas, de mejor a peor nota
 

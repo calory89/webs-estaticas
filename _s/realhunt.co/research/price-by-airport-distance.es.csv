@@ -2,12 +2,11 @@
 tramo,menos de 30 km,0,30,1528,162000,952,1490,84,,
 tramo,de 30 a 60 km,30,60,1716,133121,934,1671,83,,
 tramo,de 60 a 100 km,60,100,985,130699,910,964,82,,
-tramo,100 km o más,100,,239,149900,1067,220,81,,
+tramo,100 km o más,100,,240,149900,1065,221,81,,
 pais,Bolivia,,,18,,,,,7,94
 pais,Ecuador,,,18,,,,,8,94
 pais,Argentina,,,7,,,,,14,86
 pais,Países Bajos,,,18,,,,,14,100
-pais,Colombia,,,5,,,,,16,100
 pais,Uruguay,,,15,,,,,19,80
 pais,México,,,9,,,,,20,100
 pais,Tailandia,,,93,,,,,21,95
@@ -27,6 +26,7 @@ pais,Chipre,,,7,,,,,36,100
 pais,Estados Unidos,,,996,,,,,36,72
 pais,España,,,343,,,,,37,80
 pais,Costa Rica,,,9,,,,,38,100
+pais,Colombia,,,6,,,,,41,83
 pais,Italia,,,215,,,,,44,76
 pais,Finlandia,,,42,,,,,45,62
 pais,Suecia,,,350,,,,,47,69

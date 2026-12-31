@@ -2,9 +2,9 @@
 
 Entre las 195 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Santa Cruz de la Sierra, Bolivia (93, precio mediano de 69.086 €); Løkken, Dinamarca (93, precio mediano de 46.917 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 30 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 31 de diciembre de 2026.
 
-Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -111,7 +111,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Côte-d'Or | Francia | 5 | 83 | 85 | 49.000 € | 400 € |
 | Limousin | Francia | 5 | 83 | 91 | 98.000 € | 1.091 € |
 | Mayenne | Francia | 5 | 83 | 87 | 127.000 € | 1.040 € |
-| Murcia | España | 43 | 82 | 88 | 169.950 € | 1.664 € |
+| Murcia | España | 43 | 82 | 87 | 169.950 € | 1.664 € |
 | Charente | Francia | 36 | 82 | 89 | 127.000 € | 1.058 € |
 | Florida | Estados Unidos | 31 | 82 | 88 | 264.300 € | 1.735 € |
 | Trøndelag | Noruega | 21 | 82 | 89 | 167.992 € | 2.261 € |
@@ -181,7 +181,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Cádiz | España | 5 | 79 | 85 | 260.000 € | 1.576 € |
 | Colorado | Estados Unidos | 5 | 79 | 86 | 317.609 € | 1.602 € |
 | Uppsala County | Suecia | 5 | 79 | 85 | 124.225 € | 1.227 € |
-| Alicante | España | 104 | 78 | 91 | 215.000 € | 2.331 € |
+| Alicante | España | 104 | 78 | 89 | 215.000 € | 2.331 € |
 | Western Cape | Sudáfrica | 27 | 78 | 87 | 218.580 € | 1.065 € |
 | Rio de Janeiro | Brasil | 25 | 78 | 88 | 213.405 € | 1.528 € |
 | Telemark | Noruega | 20 | 78 | 84 | 183.008 € | 2.937 € |
@@ -204,14 +204,14 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Sassari | Italia | 7 | 76 | 83 | 200.000 € | 2.989 € |
 | Var | Francia | 7 | 75 | 76 | 265.000 € | 4.077 € |
 | Ardèche | Francia | 6 | 74 | 75 | 235.000 € | 2.515 € |
-| Las Palmas | España | 5 | 74 | 88 | 220.000 € | 3.385 € |
+| Las Palmas | España | 5 | 74 | 84 | 220.000 € | 3.385 € |
 
 ## Método y límites
 
 - La nota compara entre sí las casas de RealHunt. No es una valoración de la región como lugar para vivir ni una tasación.
 - Una región es la última parte de la ubicación de cada casa antes del país (una provincia, un estado, un condado o una ciudad).
 - Las regiones con menos de 5 casas no aparecen; las que tienen menos de 10 van marcadas como muestra pequeña.
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.482 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.483 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).
 
 ## Cómo citar

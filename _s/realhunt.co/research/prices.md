@@ -2,9 +2,9 @@
 
 Among the 29 countries with at least 10 homes with a known size on RealHunt, the lowest median asking price per square metre is in Bolivia (€314/m²), Japan (€349/m²), Thailand (€431/m²), and the highest in the Netherlands (€4,286/m²). The lowest median asking price is in Bolivia (€59,717) and Germany (€60,000).
 
-Medians of 4,482 listings in 47 countries, each checked by a person, on 30 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
+Medians of 4,483 listings in 47 countries, each checked by a person, on 31 December 2026. They describe the cheap, move-in-ready homes RealHunt lists, not each country's whole market.
 
-Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
+Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/prices (CC BY 4.0). CSV: https://realhunt.co/research/prices.csv
 
 ## The table
 
@@ -13,7 +13,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 | Latvia (small sample) | 9 | €120,000 | €301 | 9 | 239 m² | €30,000 | €225,000 | 7 | 86 |
 | Bolivia | 18 | €59,717 | €314 | 16 | 205 m² | €39,811 | €85,667 | 5 | 90 |
 | Japan | 46 | €64,361 | €349 | 31 | 211 m² | €11,380 | €125,187 | 14 | 84 |
-| Colombia (small sample) | 5 | €72,291 | €368 | 5 | 190 m² | €37,421 | €165,200 | 5 | 92 |
+| Colombia (small sample) | 6 | €77,252 | €380 | 6 | 190 m² | €37,421 | €165,200 | 5 | 92 |
 | Nicaragua (small sample) | 3 | €76,011 | €418 | 3 | 170 m² | €71,063 | €128,325 | 1 | 91 |
 | Thailand | 93 | €71,380 | €431 | 93 | 155 m² | €15,065 | €316,940 | 28 | 82 |
 | South Africa | 138 | €155,376 | €447 | 103 | 260 m² | €21,997 | €315,885 | 16 | 83 |
@@ -60,7 +60,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/prices 
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,482 chosen listings (32% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,483 chosen listings (32% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - Median: the middle home when they are sorted (with an even number, the upper of the two in the middle).
 - Countries with fewer than 10 homes are shown and marked as a small sample; with fewer than 3 they are left out.

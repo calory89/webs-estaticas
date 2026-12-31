@@ -1,10 +1,10 @@
 # Where the homes under €50,000 are: countries and regions (2026)
 
-311 of the 4,482 homes on RealHunt cost €50,000 or less, and 61 cost €30,000 or less. Most are in Denmark (61), Sweden (38), Thailand (27). The region with the most is Pennsylvania, United States, with 8.
+312 of the 4,483 homes on RealHunt cost €50,000 or less, and 61 cost €30,000 or less. Most are in Denmark (61), Sweden (38), Thailand (27). The region with the most is Pennsylvania, United States, with 8.
 
-Homes checked by a person and ready to live in, at their asking price on 30 December 2026. Countries and regions with fewer than 3 such homes are not listed.
+Homes checked by a person and ready to live in, at their asking price on 31 December 2026. Countries and regions with fewer than 3 such homes are not listed.
 
-Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.csv
+Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/homes-under-50000 (CC BY 4.0). CSV: https://realhunt.co/research/homes-under-50000.csv
 
 ## The table
 
@@ -28,7 +28,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 | Bolivia | 5 | 28% | 0 | €39,811 | 160 m² |
 | Portugal | 5 | 6% | 0 | €41,000 | 100 m² |
 | Romania | 5 | 28% | 0 | €32,000 | 112 m² |
-| Spain | 3 | 1% | 0 | €39,000 | 86 m² |
+| Spain | 4 | 1% | 0 | €39,000 | 100 m² |
 
 | Region | Country | Homes at or under €50,000 | Median price | Median €/m² |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Updated 30 December 2026. Source: RealHunt, https://realhunt.co/research/homes-u
 
 ## Method and limits
 
-- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,482 chosen listings (32% of them at or under €100,000), not national averages.
+- RealHunt is not a census of the market. A person picks homes that are cheap for their country and ready to live in, so these are medians of 4,483 chosen listings (32% of them at or under €100,000), not national averages.
 - Prices are asking prices in euros, as listed on the day each home was added. A sale can close lower.
 - A region is the last part of each home's location before the country (a province, a state, a county or a city).
 - The count describes what RealHunt lists today. A country that is missing may have such homes that have not been added yet.

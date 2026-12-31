@@ -1,6 +1,6 @@
 Título: Casas en venta en Turquía (4, desde 160.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/turkey
-Actualizado: 2026-12-30
+Actualizado: 2026-12-31
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Turquía
@@ -11,11 +11,11 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 31 días en RealHunt](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [La más barata185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 32 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Más metros por el dineroNueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 3 días en RealHunt](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
+- [Mejor nota160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 32 días en RealHunt](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [La más barata185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 33 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Más metros por el dineroNueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
 
-RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 250.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 250.000 € (1.087 €/m²), frente a 140.775 € (940 €/m²) de las 4482 viviendas de RealHunt en 47 países.
+RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 250.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 250.000 € (1.087 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
 Viviendas
 4
@@ -38,16 +38,16 @@ Mejor nota
 Gastos de compra
 2–5%
 
-Datos del 30 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Turkey)
 
-- [Nota 90160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 31 días en RealHuntLa casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de…](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [Nota 89185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 32 días en RealHuntEsta villa semiadosada lista para entrar a vivir está totalmente amueblada y preparada para habitarla desde el primer día.](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Nota 84Nueva250.000 €Villa de tres dormitorios con piscina compartida cerca de Belek BeachBelek, Antalya210 m² · 3 dorm. · 1.190 €/m² · 3 días en RealHuntEsta vivienda pareada de tres dormitorios tiene 210 m², cuatro baños, salón y vestidor.](https://realhunt.co/es/deal/tr-belek-villa-250k-etb6np)
-- [Nota 83Nueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 3 días en RealHuntEsta vivienda independiente amueblada cuenta con 230 m², tres dormitorios, dos salones, cocina independiente y dos balcones.](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
+- [Nota 90160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 32 días en RealHuntLa casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de…](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [Nota 89185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 33 días en RealHuntEsta villa semiadosada lista para entrar a vivir está totalmente amueblada y preparada para habitarla desde el primer día.](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Nota 84Nueva250.000 €Villa de tres dormitorios con piscina compartida cerca de Belek BeachBelek, Antalya210 m² · 3 dorm. · 1.190 €/m² · 4 días en RealHuntEsta vivienda pareada de tres dormitorios tiene 210 m², cuatro baños, salón y vestidor.](https://realhunt.co/es/deal/tr-belek-villa-250k-etb6np)
+- [Nota 83Nueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 4 días en RealHuntEsta vivienda independiente amueblada cuenta con 230 m², tres dormitorios, dos salones, cocina independiente y dos balcones.](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
 
 ### Compara las 4 viviendas, de más barata a más cara
 
@@ -114,7 +114,7 @@ Por presupuesto [Menos de 300.000 € 4](https://realhunt.co/es/homes/turkey/un
 
 Por característica [Cerca de un aeropuerto 3](https://realhunt.co/es/cheap-houses/near-an-airport-in-turkey)
 
-Por país [Estados Unidos 996](https://realhunt.co/es/homes/united-states) [Dinamarca 696](https://realhunt.co/es/homes/denmark) [Francia 480](https://realhunt.co/es/homes/france) [Suecia 352](https://realhunt.co/es/homes/sweden) [España 343](https://realhunt.co/es/homes/spain) [Grecia 222](https://realhunt.co/es/homes/greece) [Italia 219](https://realhunt.co/es/homes/italy) [Sudáfrica 138](https://realhunt.co/es/homes/south-africa) [Noruega 126](https://realhunt.co/es/homes/norway) [Tailandia 93](https://realhunt.co/es/homes/thailand) [Portugal 87](https://realhunt.co/es/homes/portugal) [Canadá 75](https://realhunt.co/es/homes/canada) [Brasil 72](https://realhunt.co/es/homes/brazil) [Polonia 69](https://realhunt.co/es/homes/poland) [Panamá 50](https://realhunt.co/es/homes/panama) [Japón 46](https://realhunt.co/es/homes/japan) [Reino Unido 43](https://realhunt.co/es/homes/united-kingdom) [Finlandia 42](https://realhunt.co/es/homes/finland) [Bulgaria 32](https://realhunt.co/es/homes/bulgaria) [Alemania 27](https://realhunt.co/es/homes/germany) [Estonia 24](https://realhunt.co/es/homes/estonia) [Eslovenia 22](https://realhunt.co/es/homes/slovenia) [Rumanía 18](https://realhunt.co/es/homes/romania) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Letonia 9](https://realhunt.co/es/homes/latvia) [Costa Rica 9](https://realhunt.co/es/homes/costa-rica) [México 9](https://realhunt.co/es/homes/mexico) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Chipre 7](https://realhunt.co/es/homes/cyprus) [Argentina 7](https://realhunt.co/es/homes/argentina) [Irlanda 6](https://realhunt.co/es/homes/ireland) [Colombia 5](https://realhunt.co/es/homes/colombia) [Mauricio 5](https://realhunt.co/es/homes/mauritius) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Marruecos 4](https://realhunt.co/es/homes/morocco) [Austria 4](https://realhunt.co/es/homes/austria) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
+Por país [Estados Unidos 996](https://realhunt.co/es/homes/united-states) [Dinamarca 696](https://realhunt.co/es/homes/denmark) [Francia 479](https://realhunt.co/es/homes/france) [Suecia 352](https://realhunt.co/es/homes/sweden) [España 343](https://realhunt.co/es/homes/spain) [Grecia 222](https://realhunt.co/es/homes/greece) [Italia 219](https://realhunt.co/es/homes/italy) [Sudáfrica 138](https://realhunt.co/es/homes/south-africa) [Noruega 126](https://realhunt.co/es/homes/norway) [Tailandia 93](https://realhunt.co/es/homes/thailand) [Portugal 87](https://realhunt.co/es/homes/portugal) [Canadá 75](https://realhunt.co/es/homes/canada) [Brasil 72](https://realhunt.co/es/homes/brazil) [Polonia 69](https://realhunt.co/es/homes/poland) [Panamá 50](https://realhunt.co/es/homes/panama) [Japón 46](https://realhunt.co/es/homes/japan) [Reino Unido 43](https://realhunt.co/es/homes/united-kingdom) [Finlandia 42](https://realhunt.co/es/homes/finland) [Bulgaria 32](https://realhunt.co/es/homes/bulgaria) [Alemania 27](https://realhunt.co/es/homes/germany) [Estonia 24](https://realhunt.co/es/homes/estonia) [Eslovenia 22](https://realhunt.co/es/homes/slovenia) [Rumanía 18](https://realhunt.co/es/homes/romania) [Países Bajos 18](https://realhunt.co/es/homes/netherlands) [Bolivia 18](https://realhunt.co/es/homes/bolivia) [Ecuador 18](https://realhunt.co/es/homes/ecuador) [Uruguay 15](https://realhunt.co/es/homes/uruguay) [Túnez 14](https://realhunt.co/es/homes/tunisia) [Senegal 10](https://realhunt.co/es/homes/senegal) [Letonia 9](https://realhunt.co/es/homes/latvia) [Costa Rica 9](https://realhunt.co/es/homes/costa-rica) [México 9](https://realhunt.co/es/homes/mexico) [Serbia 8](https://realhunt.co/es/homes/serbia) [Chile 7](https://realhunt.co/es/homes/chile) [República Dominicana 7](https://realhunt.co/es/homes/dominican-republic) [Chipre 7](https://realhunt.co/es/homes/cyprus) [Argentina 7](https://realhunt.co/es/homes/argentina) [Colombia 6](https://realhunt.co/es/homes/colombia) [Irlanda 6](https://realhunt.co/es/homes/ireland) [Mauricio 5](https://realhunt.co/es/homes/mauritius) [Bélgica 4](https://realhunt.co/es/homes/belgium) [Marruecos 4](https://realhunt.co/es/homes/morocco) [Austria 4](https://realhunt.co/es/homes/austria) [Paraguay 3](https://realhunt.co/es/homes/paraguay) [Nicaragua 3](https://realhunt.co/es/homes/nicaragua) [República Checa 3](https://realhunt.co/es/homes/czech-republic)
 
 Cómo elegimos estas viviendas: una persona lee cada anuncio y comprueba precio, tamaño, fotos y lugar antes de publicarlo, y la revisión de cada noche lo retira cuando el anuncio desaparece. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes) 4 de estas 4 viviendas se comprobaron con su anuncio original en los últimos 30 días.
 
@@ -125,4 +125,4 @@ Estos anuncios proceden de green-acres.fr (2), tr.green-acres.com (2). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Turquía](https://realhunt.co/es/sitemap/turkey)
 
 ---
-Fuente: https://realhunt.co/es/homes/turkey (RealHunt, 2026-12-30). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/turkey (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.

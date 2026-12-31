@@ -1,8 +1,8 @@
 # Cheap homes in Mauritius: key facts and every home on RealHunt
 
-On 30 December 2026, RealHunt lists 5 homes for sale in Mauritius, each one checked by a person. In Mauritius, the median asking price of those 5 homes is €265,263 (€1,114 per m², from the 5 homes with a known size); the cheapest costs €99,090 and the most expensive €315,400. With 5 homes this is a small sample, so the median for Mauritius is a rough guide.
+On 31 December 2026, RealHunt lists 5 homes for sale in Mauritius, each one checked by a person. In Mauritius, the median asking price of those 5 homes is €265,263 (€1,114 per m², from the 5 homes with a known size); the cheapest costs €99,090 and the most expensive €315,400. With 5 homes this is a small sample, so the median for Mauritius is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/mauritius · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/mauritius · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/mauritius.json · PDF: https://realhunt.co/data/countries/mauritius.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/mauritius.json · PDF: https://
 | Median size | 172 m² |
 | Cheapest and most expensive | €99,090 · €315,400 |
 | Median RealHunt score (70 to 98) | 84 |
-| Date of these figures | 30 December 2026 |
+| Date of these figures | 31 December 2026 |
 
 ## The 5 homes, best score first
 

@@ -8578,6 +8578,7 @@ m/sb/jp-tainai-farmhouse-125k-6h0v-0.webp
 m/sb/jp-tsubame-house-78k-sedp-0.webp
 m/sb/jp-yahiko-house-74k-r0db-0.webp
 m/sb/jp-yahiko-house-81k-52vv-0.webp
+m/sb/live-fincaraiz-unf8j6-0.webp
 m/sb/live-pisos-3fpw11-0.webp
 m/sb/live-pisos-402uzp-0.webp
 m/sb/live-pisos-huy007-0.webp
@@ -15583,6 +15584,7 @@ sb/jp-yahiko-house-81k-52vv-1.webp
 sb/jp-yahiko-house-81k-52vv-2.webp
 sb/jp-yahiko-house-81k-52vv-3.webp
 sb/jp-yahiko-house-81k-52vv-4.webp
+sb/live-fincaraiz-unf8j6-0.webp
 sb/live-pisos-3fpw11-0.webp
 sb/live-pisos-3fpw11-1.webp
 sb/live-pisos-3fpw11-2.webp

@@ -1,23 +1,23 @@
 # Cheap homes in Colombia: key facts and every home on RealHunt
 
-On 30 December 2026, RealHunt lists 5 homes for sale in Colombia, each one checked by a person. In Colombia, the median asking price of those 5 homes is €72,291 (€368 per m², from the 5 homes with a known size); the cheapest costs €37,421 and the most expensive €165,200. With 5 homes this is a small sample, so the median for Colombia is a rough guide.
+On 31 December 2026, RealHunt lists 6 homes for sale in Colombia, each one checked by a person. In Colombia, the median asking price of those 6 homes is €77,252 (€380 per m², from the 6 homes with a known size); the cheapest costs €37,421 and the most expensive €165,200. With 6 homes this is a small sample, so the median for Colombia is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/colombia · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/colombia · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/colombia.json · PDF: https://realhunt.co/data/countries/colombia.pdf
 
 ## Key facts
 
 | Fact | Value |
 | --- | --- |
-| Homes on RealHunt | 5 (small sample) |
-| Median asking price | €72,291 |
-| Median price per m² | €368 (5 homes with a known size) |
+| Homes on RealHunt | 6 (small sample) |
+| Median asking price | €77,252 |
+| Median price per m² | €380 (6 homes with a known size) |
 | Median size | 190 m² |
 | Cheapest and most expensive | €37,421 · €165,200 |
 | Median RealHunt score (70 to 98) | 92 |
 | Can foreigners buy? | Yes. A home bought by a foreigner counts as foreign investment, which needs no prior authorization and is treated the same as investment by residents. When the money comes in through the foreign exchange market, the exchange declaration serves as its registration with the Banco de la República. |
 | Yearly property tax | Impuesto predial unificado: each municipality sets the rate between 5 and 16 per thousand of the cadastral value (avalúo catastral). |
-| Date of these figures | 30 December 2026 |
+| Date of these figures | 31 December 2026 |
 
 ## Costs and taxes
 
@@ -31,7 +31,7 @@ Sources:
 - https://www.gerencie.com/tarifas-notariales-y-registrales-en-colombia.html
 - https://normas.cra.gov.co/gestor/docs/ley_0044_1990.htm
 
-## The 5 homes, best score first
+## The 6 homes, best score first
 
 ### Spacious two-storey 6-bedroom house with terraces and parking in Villa del Rosario, Cúcuta
 
@@ -72,3 +72,11 @@ https://realhunt.co/deal/co-urb-bella-suiza-house-54k-5451
 Asking COP 590,000,000 (about €165,200) for a two-storey house of about 120 m² in a gated residential complex in Rodadero Reservado, the quiet area north of El Rodadero beach in Santa Marta on the Caribbean coast. It has just been fully remodelled in a modern style: a new kitchen with stone-look worktops and gas hob, glossy tiled floors, a steel-railed staircase and new bathrooms with glass showers. There are three bedrooms, the main one with its own bathroom and dressing area, a separate study and a guest toilet. Balconies look onto green hills, and the complex has a large shared pool. Maintenance fee not stated.
 
 https://realhunt.co/deal/co-santa-marta-remodelled-house-pool-rodadero-590m
+
+### Fully renovated three-bedroom seafront condo in El Rodadero, Santa Marta
+
+€121,000 · El Rodadero, Santa Marta, Magdalena · 135 m² · 3 bedrooms · RealHunt score 81 · added 2026-12-31
+
+Located just 50 meters from the beach in El Rodadero with two sea-view balconies. Recently fully remodeled with modern finishes, tastefully furnished and equipped throughout. Features 3 bedrooms, 2.5 bathrooms, spacious kitchen, living and dining areas with tourist license.
+
+https://realhunt.co/deal/live-fincaraiz-unf8j6

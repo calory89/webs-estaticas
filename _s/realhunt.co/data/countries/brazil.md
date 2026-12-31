@@ -1,8 +1,8 @@
 # Cheap homes in Brazil: key facts and every home on RealHunt
 
-On 30 December 2026, RealHunt lists 72 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 72 homes is €213,405 (€898 per m², from the 71 homes with a known size); the cheapest costs €16,139 and the most expensive €314,317. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
+On 31 December 2026, RealHunt lists 72 homes for sale in Brazil, each one checked by a person. In Brazil, the median asking price of those 72 homes is €213,405 (€898 per m², from the 71 homes with a known size); the cheapest costs €16,139 and the most expensive €314,317. Taxes and fees add about 4–7% to the price of a home in Brazil (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/brazil · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/brazil · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://realhunt.co/data/countries/brazil.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/brazil.json · PDF: https://rea
 | Taxes and fees to buy | 4–7% of the price (as of 2026) |
 | Can foreigners buy? | Yes for homes in towns and cities: foreigners buy urban property like Brazilians, with only a CPF tax number and no residence permit. Rural land is restricted (residence and often INCRA authorisation, size limits), and land within 150 km of a land border needs National Defence Council approval. |
 | Yearly property tax | IPTU, the municipal property tax, set by each city on the assessed value; there is no national rate, and it is often quoted at about 0.3% to 1.5%. Rural land pays the federal ITR instead. |
-| Date of these figures | 30 December 2026 |
+| Date of these figures | 31 December 2026 |
 
 ## Costs and taxes
 
@@ -45,7 +45,7 @@ https://realhunt.co/deal/br-pipa-house-15k-wtbw
 
 ### Country house with panoramic views and pool in Itatiba, São Paulo State
 
-€100,733 · Itatiba, São Paulo State · 290 m² · 2 bedrooms · RealHunt score 94 · added 2026-11-28
+€107,787 · Itatiba, São Paulo State · 290 m² · 2 bedrooms · RealHunt score 94 · added 2026-11-28
 
 Single-storey country house in Itatiba, São Paulo State. It has 2 bedrooms, a living room with a mezzanine, a kitchen, 2 bathrooms, a laundry room, a gourmet area with a barbecue and wood-burning stove, and a storage room. Outdoors there is a swimming pool with deck, a veranda, a vegetable garden, an orchard, a garage for 6 cars with 1 covered, an automatic gate, an annex, and 12,917 sq ft of land with panoramic views. The neighbourhood has paved roads, a variety of shops and a health centre. Asking €100,733, about €347/m².
 

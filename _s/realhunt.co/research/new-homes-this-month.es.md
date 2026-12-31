@@ -1,10 +1,10 @@
 # Casas nuevas en RealHunt en diciembre de 2026, por país
 
-En diciembre de 2026, hasta el 30 de diciembre de 2026, se añadieron 3.466 casas a RealHunt, en 48 países. La mayoría están en Estados Unidos (952), Dinamarca (493) y Suecia (325). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
+En diciembre de 2026, hasta el 31 de diciembre de 2026, se añadieron 3.467 casas a RealHunt, en 48 países. La mayoría están en Estados Unidos (952), Dinamarca (493) y Suecia (325). La más barata es Casa de dos pisos con tres dormitorios en la urbanización Eua Arthorn Laplae, Uttaradit, en Laplae, Uttaradit (15.065 €), y la de mejor nota es Casa de campo de 238 m² con taller, garaje y gran jardín en Pandrup, en Pandrup (nota 96).
 
 Contadas por el día en que cada casa entró en RealHunt. No se cuentan las casas que ya salieron de la web. La página se regenera con cada actualización.
 
-Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
+Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/new-homes-this-month (CC BY 4.0). CSV: https://realhunt.co/research/new-homes-this-month.es.csv
 
 ## La tabla
 
@@ -43,7 +43,7 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Serbia | 7 | 64.000 € | 86.000 € |
 | Argentina | 6 | 71.063 € | 124.597 € |
 | Chile | 6 | 63.980 € | 94.292 € |
-| Colombia | 4 | 37.421 € | 72.291 € |
+| Colombia | 5 | 37.421 € | 72.291 € |
 | Chipre | 4 | 225.000 € | 245.000 € |
 | Bélgica | 3 | 99.000 € | 199.000 € |
 | Mauricio | 3 | 265.263 € | 276.300 € |
@@ -61,14 +61,14 @@ Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 | Mes | Casas añadidas | Países | Precio mediano |
 | --- | --- | --- | --- |
-| diciembre de 2026 | 3466 | 48 | 160.000 € |
+| diciembre de 2026 | 3467 | 48 | 160.000 € |
 | noviembre de 2026 | 691 | 42 | 125.000 € |
-| octubre de 2026 | 240 | 16 | 90.000 € |
+| octubre de 2026 | 240 | 16 | 89.100 € |
 | septiembre de 2026 | 85 | 9 | 59.000 € |
 
 ## Método y límites
 
-- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.482 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
+- RealHunt no es un censo del mercado. Una persona elige casas baratas para su país y listas para entrar a vivir, así que estas cifras son medianas de 4.483 anuncios escogidos (el 32% cuesta 100.000 € o menos), no medias nacionales.
 - Los precios son los de salida de cada anuncio, en euros, el día en que se añadió la casa. La venta puede cerrarse por menos.
 - Una casa cuenta en el mes en que entró en RealHunt. Una casa que ya salió de la web no cuenta, así que los meses anteriores solo pueden bajar cuando salen casas.
 - Mediana: la casa que queda en el centro al ordenarlas (si el número es par, la más alta de las dos centrales).

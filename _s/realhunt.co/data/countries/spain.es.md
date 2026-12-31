@@ -1,8 +1,8 @@
 # Casas baratas en España: datos clave y todas las casas de RealHunt
 
-A 30 de diciembre de 2026, RealHunt publica 343 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 343 casas es de 175.000 € (1.580 € por m², calculado con las 338 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
+A 31 de diciembre de 2026, RealHunt publica 343 casas en venta en España, revisadas una a una por una persona. En España, el precio de salida mediano de esas 343 casas es de 175.000 € (1.580 € por m², calculado con las 338 casas de superficie conocida); la más barata cuesta 39.000 € y la más cara, 348.000 €. Los impuestos y gastos de compra suman alrededor del 7,5–14% del precio de una casa en España (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 30 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/spain · Actualizado el 31 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/spain.json · PDF: https://
 | Impuestos y gastos de compra | 7,5–14% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí, sin restricciones en la actualidad; el gobierno ha propuesto un impuesto del 100% sobre (o prohibición de) compradores no residentes no comunitarios, no promulgado. |
 | Impuesto anual sobre la vivienda | IBI 0,4-1,1% del valor catastral (municipal), más imputación de rentas en el IRPF/IRNR si no está alquilada. |
-| Fecha de estas cifras | 30 de diciembre de 2026 |
+| Fecha de estas cifras | 31 de diciembre de 2026 |
 
 ## Gastos e impuestos
 
@@ -127,14 +127,6 @@ https://realhunt.co/es/deal/es-carino-65k-186545953
 Una azotea soleada mira al valle verde hacia la Sierra de Baza. Esta casa de dos plantas combina habitaciones normales con estancias cueva que se adentran en la ladera, con entradas por ambos lados. El anuncio indica cuatro dormitorios, tres baños, chimeneas y cochera, y dice que está lista para entrar a vivir. Los interiores son tradicionales, no recién decorados. Baza está a unos 15 minutos en coche.
 
 https://realhunt.co/es/deal/caniles-rooftop-mountains-75000
-
-### Casa pareada de 2 dormitorios con terraza en L'Orxa / Lorcha
-
-90.000 € · L'Orxa / Lorcha, Alicante, Spain · 177 m² · 2 dormitorios · nota RealHunt 91 · añadida el 2026-10-01
-
-90.000 € por 177 m² y 2 dormitorios en L'Orxa / Lorcha (Alicante), unos 508 €/m². A unos 22 km de la costa (en línea recta). Con terraza, patio y garaje. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-l-orxa-lorcha-90k-79857
 
 ### Adosado reformado integralmente de tres dormitorios con garaje para dos coches en Colomera
 
@@ -256,22 +248,6 @@ https://realhunt.co/es/deal/es-alzira-145k-482015
 
 https://realhunt.co/es/deal/es-terque-59k-29455
 
-### Casa de 5 dormitorios con terraza en Cehegín
-
-59.900 € · Cehegín, Murcia, Spain · 200 m² · 5 dormitorios · nota RealHunt 88 · añadida el 2026-10-01
-
-59.900 € por 200 m² y 5 dormitorios en Cehegín (Murcia), unos 300 €/m². Con terraza, vistas a la montaña y chimenea. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-cehegin-59k-77832
-
-### Casa de 3 dormitorios con jardín en Gáldar
-
-70.000 € · Gáldar, Las Palmas, Spain · 54 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-10-01
-
-70.000 € por 54 m² y 3 dormitorios en Gáldar (Las Palmas), unos 1.296 €/m². A unos 9 km de la costa (en línea recta). Con jardín y terraza. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-galdar-70k-15615
-
 ### Casa de 2 dormitorios con terraza en Terque
 
 79.500 € · Terque, Almería, Spain · 81 m² · 2 dormitorios · nota RealHunt 88 · añadida el 2026-10-01
@@ -279,6 +255,14 @@ https://realhunt.co/es/deal/es-galdar-70k-15615
 79.500 € por 81 m² y 2 dormitorios en Terque (Almería), unos 981 €/m². A unos 19 km de la costa (en línea recta). Con terraza y chimenea. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-terque-79k-93348
+
+### Casa reformada por completo de tres dormitorios con azotea de 80 m² en Alzira
+
+83.000 € · Alquerieta, Alzira, Valencia (about 35 min from Valencia) · 113 m² · 3 dormitorios · nota RealHunt 88 · añadida el 2026-10-14
+
+Casa de 113 m² en la zona Alquerieta de Alzira, reformada por completo: electricidad, fontanería, suelos, puertas, ventanas, cocina y baños. Abajo, un salón-comedor amplio abierto a una cocina blanca moderna con salida a un patio grande con zona de lavandería, más un baño completo; arriba, tres buenos dormitorios y un segundo baño con mampara. Encima, una azotea privada de unos 80 m². Suelos efecto mármol y acabado luminoso y moderno en toda la casa. Valencia queda a unos 35 minutos en coche. Precio 91.000 €, unos 805 €/m².
+
+https://realhunt.co/es/deal/es-alzira-renovated-91k-189401106
 
 ### Casa de 3 dormitorios con terraza en Castalla
 
@@ -360,6 +344,14 @@ Esta casa unifamiliar de una planta en el pueblo de Morla de la Valdería está 
 
 https://realhunt.co/es/deal/es-morla-de-la-valderia-renovated-house-garden-terrace-garage-80k
 
+### Casa pareada de 2 dormitorios con terraza en L'Orxa / Lorcha
+
+85.000 € · L'Orxa / Lorcha, Alicante, Spain · 177 m² · 2 dormitorios · nota RealHunt 87 · añadida el 2026-10-01
+
+90.000 € por 177 m² y 2 dormitorios en L'Orxa / Lorcha (Alicante), unos 508 €/m². A unos 22 km de la costa (en línea recta). Con terraza, patio y garaje. Para entrar a vivir: anunciado como reformado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-l-orxa-lorcha-90k-79857
+
 ### Casa de 3 dormitorios con terraza en Bicorp
 
 90.000 € · Bicorp, Valencia, Spain · 173 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-01
@@ -368,13 +360,13 @@ https://realhunt.co/es/deal/es-morla-de-la-valderia-renovated-house-garden-terra
 
 https://realhunt.co/es/deal/es-bicorp-90k-04086
 
-### Casa reformada por completo de tres dormitorios con azotea de 80 m² en Alzira
+### Casa de piedra reformada con vigas y chimenea cerca de Valladolid
 
-91.000 € · Alquerieta, Alzira, Valencia (about 35 min from Valencia) · 113 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-14
+128.000 € · Velliza, Valladolid (about 25 min from Valladolid) · 124 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-14
 
-Casa de 113 m² en la zona Alquerieta de Alzira, reformada por completo: electricidad, fontanería, suelos, puertas, ventanas, cocina y baños. Abajo, un salón-comedor amplio abierto a una cocina blanca moderna con salida a un patio grande con zona de lavandería, más un baño completo; arriba, tres buenos dormitorios y un segundo baño con mampara. Encima, una azotea privada de unos 80 m². Suelos efecto mármol y acabado luminoso y moderno en toda la casa. Valencia queda a unos 35 minutos en coche. Precio 91.000 €, unos 805 €/m².
+Casa con carácter de 124 m² con gruesos muros de piedra en el pueblo de Velliza, a unos 20 km de Valladolid. Reformada por completo, incluidos suelos, puertas, baños y ventanas, con vigas y piedra vistas. Abajo, un salón-comedor amplio con chimenea, cocina tipo office, baño y acceso directo al garaje; arriba, una sala de estar grande que hoy se usa como dormitorio, otros dos dormitorios y un baño completo. Calefacción nueva con estufa de pellets y radiadores eléctricos. No tiene jardín ni patio. Valladolid queda a unos 25 minutos en coche. Precio 138.000 €, unos 1.113 €/m².
 
-https://realhunt.co/es/deal/es-alzira-renovated-91k-189401106
+https://realhunt.co/es/deal/es-velliza-stone-house-138k-189374812
 
 ### Cortijo grande en buen estado con vistas al mar lejanas en el borde de una aldea cerca de Taberno
 
@@ -383,14 +375,6 @@ https://realhunt.co/es/deal/es-alzira-renovated-91k-189401106
 Un cortijo grande de 295 m² en buen estado en el borde de una pequeña aldea en el distrito de Taberno (Almería), con vistas lejanas al mar. Está dividido en dos plantas, útil para familia extensa. Una terraza cubierta con arco recorre todo el ancho del frente, luego un hall generoso, dormitorios dobles, un comedor, un trastero y una puerta interior al garaje, con aparcamiento delante. Taberno está a 7 minutos de distancia, Huércal-Overa a 15 minutos y la costa en Vera Playa a menos de 40 minutos. Pidiendo €130.000, unos €441/m².
 
 https://realhunt.co/es/deal/es-taberno-farmhouse-130k-2hyr
-
-### Casa de piedra reformada con vigas y chimenea cerca de Valladolid
-
-138.000 € · Velliza, Valladolid (about 25 min from Valladolid) · 124 m² · 3 dormitorios · nota RealHunt 87 · añadida el 2026-10-14
-
-Casa con carácter de 124 m² con gruesos muros de piedra en el pueblo de Velliza, a unos 20 km de Valladolid. Reformada por completo, incluidos suelos, puertas, baños y ventanas, con vigas y piedra vistas. Abajo, un salón-comedor amplio con chimenea, cocina tipo office, baño y acceso directo al garaje; arriba, una sala de estar grande que hoy se usa como dormitorio, otros dos dormitorios y un baño completo. Calefacción nueva con estufa de pellets y radiadores eléctricos. No tiene jardín ni patio. Valladolid queda a unos 25 minutos en coche. Precio 138.000 €, unos 1.113 €/m².
-
-https://realhunt.co/es/deal/es-velliza-stone-house-138k-189374812
 
 ### Casa de campo de seis dormitorios con terraza cubierta de enredadera en una aldea cerca de Huércal-Overa
 
@@ -503,6 +487,14 @@ https://realhunt.co/es/deal/es-zurgena-farmhouse-200k-221453
 Lista para entrar a vivir y totalmente amueblada, esta casa de campo tiene 147 metros cuadrados de superficie habitable repartidos en 4 dormitorios, un baño, un salón comedor y una cocina con chimenea. Dispone de aire acondicionado, garaje, piscina y dos trasteros. La casa se encuentra en una parcela de 50 hectáreas con olivos, un manantial natural que abastece de agua a la vivienda, y vistas en todas direcciones. Está a pocos kilómetros de Almería, de las playas del Cabo de Gata y del aeropuerto. Precio 200.000 €, unos 1.333 €/m².
 
 https://realhunt.co/es/deal/es-tabernas-hunting-estate-country-house-pool-200k
+
+### Casa de 5 dormitorios con terraza en Cehegín
+
+50.000 € · Cehegín, Murcia, Spain · 200 m² · 5 dormitorios · nota RealHunt 85 · añadida el 2026-10-01
+
+59.900 € por 200 m² y 5 dormitorios en Cehegín (Murcia), unos 300 €/m². Con terraza, vistas a la montaña y chimenea. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-cehegin-59k-77832
 
 ### Casa de 2 dormitorios con jardín en Los Guájares
 
@@ -712,6 +704,14 @@ Distribuida en varias plantas, esta casa adosada de 224 m² tiene cuatro dormito
 
 https://realhunt.co/es/deal/es-bigastro-ready-townhouse-private-garage-pool-215k
 
+### Casa de 3 dormitorios con jardín en Gáldar
+
+60.000 € · Gáldar, Las Palmas, Spain · 54 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-01
+
+70.000 € por 54 m² y 3 dormitorios en Gáldar (Las Palmas), unos 1.296 €/m². A unos 9 km de la costa (en línea recta). Con jardín y terraza. Para entrar a vivir: anunciado en buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-galdar-70k-15615
+
 ### Piso de 2 dormitorios en Mazaricos
 
 76.000 € · Mazaricos, A Coruña, Spain · 109 m² · 2 dormitorios · nota RealHunt 84 · añadida el 2026-10-01
@@ -728,14 +728,6 @@ https://realhunt.co/es/deal/es-mazaricos-88k-64288
 
 https://realhunt.co/es/deal/es-murcia-80k-47450
 
-### Apartamento de 1 dormitorio con vistas al mar en Vícar
-
-82.900 € · Vícar, Almería, Spain · 47 m² · 1 dormitorios · nota RealHunt 84 · añadida el 2026-10-01
-
-82.900 € por 47 m² y 1 dormitorio en Vícar (Almería), unos 1.764 €/m². A unos 6 km de la costa (en línea recta). Con vistas al mar y terraza. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-vicar-82k-27426
-
 ### Casa cueva blanca en lo alto de Galera
 
 84.000 € · Galera, Granada · 2 dormitorios · nota RealHunt 84 · añadida el 2026-10-02
@@ -743,14 +735,6 @@ https://realhunt.co/es/deal/es-vicar-82k-27426
 Casa cueva encalada excavada en la ladera sobre el casco histórico de Galera, con una terraza que mira al pueblo y al campo. El anuncio indica dos dormitorios dobles, cocina equipada, salón con chimenea y un baño, todo en buen estado. Aparcamiento cerca. El anunciante no da una superficie interior fiable, así que no la mostramos.
 
 https://realhunt.co/es/deal/galera-hillside-cave-84000
-
-### Casa de 3 dormitorios con chimenea en Quirós
-
-93.000 € · Quirós, Asturias, Spain · 240 m² · 3 dormitorios · nota RealHunt 84 · añadida el 2026-10-01
-
-93.000 € por 240 m² y 3 dormitorios en Quirós (Asturias), unos 388 €/m². Con chimenea. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
-
-https://realhunt.co/es/deal/es-quiros-93k-41930
 
 ### Apartamento de 1 dormitorio con piscina en Torrevieja
 
@@ -1160,6 +1144,14 @@ Casa de campo en la montaña. Construida en la ladera, esta propiedad única com
 
 https://realhunt.co/es/deal/Dc26I9MkYDj
 
+### Apartamento de 1 dormitorio con vistas al mar en Vícar
+
+77.998 € · Vícar, Almería, Spain · 47 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-10-01
+
+82.900 € por 47 m² y 1 dormitorio en Vícar (Almería), unos 1.764 €/m². A unos 6 km de la costa (en línea recta). Con vistas al mar y terraza. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-vicar-82k-27426
+
 ### Apartamento de 1 dormitorio en Murcia
 
 85.000 € · Murcia, Murcia, Spain · 46 m² · 1 dormitorios · nota RealHunt 82 · añadida el 2026-10-01
@@ -1167,6 +1159,14 @@ https://realhunt.co/es/deal/Dc26I9MkYDj
 85.000 € por 46 m² y 1 dormitorio en Murcia (Murcia), unos 1.848 €/m². A unos 14 km de la costa (en línea recta). Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
 
 https://realhunt.co/es/deal/es-murcia-85k-23435
+
+### Casa de 3 dormitorios con chimenea en Quirós
+
+88.000 € · Quirós, Asturias, Spain · 240 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-10-01
+
+93.000 € por 240 m² y 3 dormitorios en Quirós (Asturias), unos 388 €/m². Con chimenea. Para entrar a vivir: anunciado en muy buen estado y no figura como ocupado, alquilado ni en subasta. Pide la nota simple antes de pagar ninguna señal.
+
+https://realhunt.co/es/deal/es-quiros-93k-41930
 
 ### Casa cueva de 3 dormitorios con vistas y terreno en Castilléjar, Granada
 

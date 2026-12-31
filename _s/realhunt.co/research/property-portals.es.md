@@ -2,7 +2,7 @@
 
 Este es un directorio de 179 portales inmobiliarios de 54 países: los portales nacionales, las grandes webs de anuncios clasificados y los portales pensados para compradores extranjeros, cada uno con su dirección. Aparecen en el orden en que RealHunt los consulta cuando busca casas en ese país. Estar en la lista no es una recomendación ni una valoración.
 
-Actualizado el 30 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
+Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/property-portals (CC BY 4.0).
 
 ## España
 
@@ -256,7 +256,7 @@ RealHunt: 9 casas revisadas, https://realhunt.co/es/homes/mexico
 2. [Metrocuadrado](https://www.metrocuadrado.com/)
 3. [Ciencuadras](https://www.ciencuadras.com/)
 
-RealHunt: 5 casas revisadas, https://realhunt.co/es/homes/colombia
+RealHunt: 6 casas revisadas, https://realhunt.co/es/homes/colombia
 
 ## Argentina
 

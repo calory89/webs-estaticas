@@ -1,8 +1,8 @@
 # Cheap homes in Costa Rica: key facts and every home on RealHunt
 
-On 30 December 2026, RealHunt lists 9 homes for sale in Costa Rica, each one checked by a person. In Costa Rica, the median asking price of those 9 homes is €260,703 (€1,795 per m², from the 8 homes with a known size); the cheapest costs €127,081 and the most expensive €308,359. With 9 homes this is a small sample, so the median for Costa Rica is a rough guide.
+On 31 December 2026, RealHunt lists 9 homes for sale in Costa Rica, each one checked by a person. In Costa Rica, the median asking price of those 9 homes is €260,703 (€1,795 per m², from the 8 homes with a known size); the cheapest costs €127,081 and the most expensive €308,359. With 9 homes this is a small sample, so the median for Costa Rica is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/costa-rica · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/costa-rica · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/costa-rica.json · PDF: https://realhunt.co/data/countries/costa-rica.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/costa-rica.json · PDF: https:/
 | Median size | 120 m² |
 | Cheapest and most expensive | €127,081 · €308,359 |
 | Median RealHunt score (70 to 98) | 79 |
-| Date of these figures | 30 December 2026 |
+| Date of these figures | 31 December 2026 |
 
 ## The 9 homes, best score first
 

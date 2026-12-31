@@ -1,8 +1,8 @@
 # Cheap homes in Spain: key facts and every home on RealHunt
 
-On 30 December 2026, RealHunt lists 343 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 343 homes is €175,000 (€1,580 per m², from the 338 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
+On 31 December 2026, RealHunt lists 343 homes for sale in Spain, each one checked by a person. In Spain, the median asking price of those 343 homes is €175,000 (€1,580 per m², from the 338 homes with a known size); the cheapest costs €39,000 and the most expensive €348,000. Taxes and fees add about 7.5–14% to the price of a home in Spain (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/spain · Updated 30 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/spain · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://realhunt.co/data/countries/spain.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/spain.json · PDF: https://real
 | Taxes and fees to buy | 7.5–14% of the price (as of 2026) |
 | Can foreigners buy? | Yes, no restrictions at present; the government has proposed a 100% tax on (or ban for) non-EU non-resident buyers, not enacted. |
 | Yearly property tax | IBI 0.4-1.1% of cadastral value (municipal), plus imputed income tax on unlet homes. |
-| Date of these figures | 30 December 2026 |
+| Date of these figures | 31 December 2026 |
 
 ## Costs and taxes
 
@@ -127,14 +127,6 @@ https://realhunt.co/deal/es-carino-65k-186545953
 A sunny roof terrace looks across the green valley towards the Sierra de Baza. This two-storey home combines conventional rooms with cave rooms extending through the hillside, with entrances on both sides. The listing describes four bedrooms, three bathrooms, fireplaces and a carport, and says it is ready to move into. Interiors are traditional rather than recently styled. Baza is around 15 minutes away by car.
 
 https://realhunt.co/deal/caniles-rooftop-mountains-75000
-
-### 2-bedroom semi-detached house with terrace in L'Orxa / Lorcha
-
-€90,000 · L'Orxa / Lorcha, Alicante, Spain · 177 m² · 2 bedrooms · RealHunt score 91 · added 2026-10-01
-
-€90,000 for 177 m² and 2 bedrooms in L'Orxa / Lorcha (Alicante), about €508/m². About 22 km from the coast (straight line). With terrace, patio and garage. Ready to move in: listed as renovated, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
-
-https://realhunt.co/deal/es-l-orxa-lorcha-90k-79857
 
 ### Fully renovated three-bedroom townhouse with a two-car garage in Colomera
 
@@ -256,22 +248,6 @@ https://realhunt.co/deal/es-alzira-145k-482015
 
 https://realhunt.co/deal/es-terque-59k-29455
 
-### 5-bedroom house with terrace in Cehegín
-
-€59,900 · Cehegín, Murcia, Spain · 200 m² · 5 bedrooms · RealHunt score 88 · added 2026-10-01
-
-€59,900 for 200 m² and 5 bedrooms in Cehegín (Murcia), about €300/m². With terrace, mountain views and fireplace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
-
-https://realhunt.co/deal/es-cehegin-59k-77832
-
-### 3-bedroom house with garden in Gáldar
-
-€70,000 · Gáldar, Las Palmas, Spain · 54 m² · 3 bedrooms · RealHunt score 88 · added 2026-10-01
-
-€70,000 for 54 m² and 3 bedrooms in Gáldar (Las Palmas), about €1,296/m². About 9 km from the coast (straight line). With garden and terrace. Ready to move in: listed in good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
-
-https://realhunt.co/deal/es-galdar-70k-15615
-
 ### 2-bedroom house with terrace in Terque
 
 €79,500 · Terque, Almería, Spain · 81 m² · 2 bedrooms · RealHunt score 88 · added 2026-10-01
@@ -279,6 +255,14 @@ https://realhunt.co/deal/es-galdar-70k-15615
 €79,500 for 81 m² and 2 bedrooms in Terque (Almería), about €981/m². About 19 km from the coast (straight line). With terrace and fireplace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-terque-79k-93348
+
+### Fully renovated three-bedroom house with an 80 m² roof terrace in Alzira
+
+€83,000 · Alquerieta, Alzira, Valencia (about 35 min from Valencia) · 113 m² · 3 bedrooms · RealHunt score 88 · added 2026-10-14
+
+A 113 m² house in the Alquerieta area of Alzira, fully renovated from the wiring and plumbing to the floors, doors, windows, kitchen and bathrooms. Downstairs, a large living-dining room open to a smart white kitchen with access to a big patio with a laundry area, plus a full bathroom; upstairs, three good bedrooms and a second bathroom with a glass shower. On top, a private roof terrace of about 80 m². Marble-look floors and a bright modern finish throughout. Valencia is about 35 minutes by car. Asking €91,000, about €805/m².
+
+https://realhunt.co/deal/es-alzira-renovated-91k-189401106
 
 ### 3-bedroom house with terrace in Castalla
 
@@ -360,6 +344,14 @@ This renovated single-storey house in the village of Morla de la Valdería offer
 
 https://realhunt.co/deal/es-morla-de-la-valderia-renovated-house-garden-terrace-garage-80k
 
+### 2-bedroom semi-detached house with terrace in L'Orxa / Lorcha
+
+€85,000 · L'Orxa / Lorcha, Alicante, Spain · 177 m² · 2 bedrooms · RealHunt score 87 · added 2026-10-01
+
+€90,000 for 177 m² and 2 bedrooms in L'Orxa / Lorcha (Alicante), about €508/m². About 22 km from the coast (straight line). With terrace, patio and garage. Ready to move in: listed as renovated, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
+
+https://realhunt.co/deal/es-l-orxa-lorcha-90k-79857
+
 ### 3-bedroom house with terrace in Bicorp
 
 €90,000 · Bicorp, Valencia, Spain · 173 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-01
@@ -368,13 +360,13 @@ https://realhunt.co/deal/es-morla-de-la-valderia-renovated-house-garden-terrace-
 
 https://realhunt.co/deal/es-bicorp-90k-04086
 
-### Fully renovated three-bedroom house with an 80 m² roof terrace in Alzira
+### Fully renovated stone house with beams and a fireplace near Valladolid
 
-€91,000 · Alquerieta, Alzira, Valencia (about 35 min from Valencia) · 113 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-14
+€128,000 · Velliza, Valladolid (about 25 min from Valladolid) · 124 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-14
 
-A 113 m² house in the Alquerieta area of Alzira, fully renovated from the wiring and plumbing to the floors, doors, windows, kitchen and bathrooms. Downstairs, a large living-dining room open to a smart white kitchen with access to a big patio with a laundry area, plus a full bathroom; upstairs, three good bedrooms and a second bathroom with a glass shower. On top, a private roof terrace of about 80 m². Marble-look floors and a bright modern finish throughout. Valencia is about 35 minutes by car. Asking €91,000, about €805/m².
+A characterful 124 m² house with thick stone walls in the village of Velliza, about 20 km from Valladolid. Completely renovated, including floors, doors, bathrooms and windows, with exposed beams and stone throughout. Downstairs, a large living-dining room with a fireplace, an office-style kitchen, a bathroom and direct access to the garage; upstairs, a spacious sitting room now used as a bedroom, two more bedrooms and a full bathroom. New pellet-stove heating plus electric radiators. No garden or patio. Valladolid is about 25 minutes by car. Asking €138,000, about €1,113/m².
 
-https://realhunt.co/deal/es-alzira-renovated-91k-189401106
+https://realhunt.co/deal/es-velliza-stone-house-138k-189374812
 
 ### Large cortijo in good condition with far sea views on the edge of a hamlet near Taberno
 
@@ -383,14 +375,6 @@ https://realhunt.co/deal/es-alzira-renovated-91k-189401106
 A large cortijo of 295 m² in good condition on the edge of a small hamlet in the Taberno district (Almería), with long views to the sea. It is split into two floors, useful for extended family. An arched covered terrace runs the full width of the front, then a generous hall, double bedrooms, a dining room, a store room and an internal door to the garage, with parking in front. Taberno is 7 minutes away, Huércal-Overa 15 minutes and the coast at Vera Playa under 40 minutes. Asking €130,000, about €441/m².
 
 https://realhunt.co/deal/es-taberno-farmhouse-130k-2hyr
-
-### Fully renovated stone house with beams and a fireplace near Valladolid
-
-€138,000 · Velliza, Valladolid (about 25 min from Valladolid) · 124 m² · 3 bedrooms · RealHunt score 87 · added 2026-10-14
-
-A characterful 124 m² house with thick stone walls in the village of Velliza, about 20 km from Valladolid. Completely renovated, including floors, doors, bathrooms and windows, with exposed beams and stone throughout. Downstairs, a large living-dining room with a fireplace, an office-style kitchen, a bathroom and direct access to the garage; upstairs, a spacious sitting room now used as a bedroom, two more bedrooms and a full bathroom. New pellet-stove heating plus electric radiators. No garden or patio. Valladolid is about 25 minutes by car. Asking €138,000, about €1,113/m².
-
-https://realhunt.co/deal/es-velliza-stone-house-138k-189374812
 
 ### Six-bedroom country house with a vine-covered terrace in a hamlet near Huércal-Overa
 
@@ -503,6 +487,14 @@ https://realhunt.co/deal/es-zurgena-farmhouse-200k-221453
 Ready to move in and fully furnished, this country house has 147 square meters of living space across 4 bedrooms, one bathroom, a living-dining room and a kitchen with fireplace. It has air conditioning, a garage, a swimming pool and two storage rooms. The house sits on a 50-hectare plot with olive trees, a natural spring supplying water to the house, and views in every direction. It is a few kilometers from Almería, the beaches of Cabo de Gata and the airport. Asking €200,000, about €1,333/m².
 
 https://realhunt.co/deal/es-tabernas-hunting-estate-country-house-pool-200k
+
+### 5-bedroom house with terrace in Cehegín
+
+€50,000 · Cehegín, Murcia, Spain · 200 m² · 5 bedrooms · RealHunt score 85 · added 2026-10-01
+
+€59,900 for 200 m² and 5 bedrooms in Cehegín (Murcia), about €300/m². With terrace, mountain views and fireplace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
+
+https://realhunt.co/deal/es-cehegin-59k-77832
 
 ### 2-bedroom house with garden in Los Guájares
 
@@ -712,6 +704,14 @@ Arranged over several floors, this 224 m² townhouse has four bedrooms and three
 
 https://realhunt.co/deal/es-bigastro-ready-townhouse-private-garage-pool-215k
 
+### 3-bedroom house with garden in Gáldar
+
+€60,000 · Gáldar, Las Palmas, Spain · 54 m² · 3 bedrooms · RealHunt score 84 · added 2026-10-01
+
+€70,000 for 54 m² and 3 bedrooms in Gáldar (Las Palmas), about €1,296/m². About 9 km from the coast (straight line). With garden and terrace. Ready to move in: listed in good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
+
+https://realhunt.co/deal/es-galdar-70k-15615
+
 ### 2-bedroom flat in Mazaricos
 
 €76,000 · Mazaricos, A Coruña, Spain · 109 m² · 2 bedrooms · RealHunt score 84 · added 2026-10-01
@@ -728,14 +728,6 @@ https://realhunt.co/deal/es-mazaricos-88k-64288
 
 https://realhunt.co/deal/es-murcia-80k-47450
 
-### 1-bedroom apartment with sea views in Vícar
-
-€82,900 · Vícar, Almería, Spain · 47 m² · 1 bedrooms · RealHunt score 84 · added 2026-10-01
-
-€82,900 for 47 m² and 1 bedroom in Vícar (Almería), about €1,764/m². About 6 km from the coast (straight line). With sea view and terrace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
-
-https://realhunt.co/deal/es-vicar-82k-27426
-
 ### A white cave house perched above Galera
 
 €84,000 · Galera, Granada · 2 bedrooms · RealHunt score 84 · added 2026-10-02
@@ -743,14 +735,6 @@ https://realhunt.co/deal/es-vicar-82k-27426
 A whitewashed cave home set into the hillside above historic Galera, with a terrace overlooking the village and surrounding countryside. The listing describes two double bedrooms, a fitted kitchen, a living room with fireplace and one bathroom, all in good condition. Parking is nearby. The advertiser does not provide a reliable internal floor area, so none is shown here.
 
 https://realhunt.co/deal/galera-hillside-cave-84000
-
-### 3-bedroom house with fireplace in Quirós
-
-€93,000 · Quirós, Asturias, Spain · 240 m² · 3 bedrooms · RealHunt score 84 · added 2026-10-01
-
-€93,000 for 240 m² and 3 bedrooms in Quirós (Asturias), about €388/m². With fireplace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
-
-https://realhunt.co/deal/es-quiros-93k-41930
 
 ### 1-bedroom apartment with pool in Torrevieja
 
@@ -1160,6 +1144,14 @@ Country house in the mountains Built into the mountainside, this unique property
 
 https://realhunt.co/deal/Dc26I9MkYDj
 
+### 1-bedroom apartment with sea views in Vícar
+
+€77,998 · Vícar, Almería, Spain · 47 m² · 1 bedrooms · RealHunt score 82 · added 2026-10-01
+
+€82,900 for 47 m² and 1 bedroom in Vícar (Almería), about €1,764/m². About 6 km from the coast (straight line). With sea view and terrace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
+
+https://realhunt.co/deal/es-vicar-82k-27426
+
 ### 1-bedroom apartment in Murcia
 
 €85,000 · Murcia, Murcia, Spain · 46 m² · 1 bedrooms · RealHunt score 82 · added 2026-10-01
@@ -1167,6 +1159,14 @@ https://realhunt.co/deal/Dc26I9MkYDj
 €85,000 for 46 m² and 1 bedroom in Murcia (Murcia), about €1,848/m². About 14 km from the coast (straight line). Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
 
 https://realhunt.co/deal/es-murcia-85k-23435
+
+### 3-bedroom house with fireplace in Quirós
+
+€88,000 · Quirós, Asturias, Spain · 240 m² · 3 bedrooms · RealHunt score 82 · added 2026-10-01
+
+€93,000 for 240 m² and 3 bedrooms in Quirós (Asturias), about €388/m². With fireplace. Ready to move in: listed in very good condition, and not marked as occupied, rented or at auction. Ask for the nota simple before paying a deposit.
+
+https://realhunt.co/deal/es-quiros-93k-41930
 
 ### 3-bedroom cave house with views and land in Castilléjar, Granada
 
