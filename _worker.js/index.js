@@ -55,6 +55,8 @@ async function snFinish(req, u, r, env) {
   if ((r.headers.get('content-type') || '').includes('text/html')) {
     const hh = new Headers(r.headers);
     if (!u.searchParams.has('embed')) { hh.set('x-frame-options', 'SAMEORIGIN'); hh.set('content-security-policy', "frame-ancestors 'self'"); }
+    // R51: la zona pone X-Frame-Options a todo; con frame-ancestors el navegador ignora esa cabecera y el mapa se puede incrustar
+    else { hh.delete('x-frame-options'); hh.set('content-security-policy', 'frame-ancestors *'); }
     hh.set('permissions-policy', 'geolocation=(self), microphone=(self), camera=(), payment=(), usb=(), browsing-topics=()');
     return new Response(r.body, { status: r.status, statusText: r.statusText, headers: hh });
   }
