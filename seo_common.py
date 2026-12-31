@@ -17,7 +17,7 @@ SITE = 'https://supportnear.com'
 LANGS = [('en', 'en_US'), ('es', 'es_ES'), ('fr', 'fr_FR'), ('ar', 'ar_AR'), ('uk', 'uk_UA'), ('ro', 'ro_RO'),
          ('pl', 'pl_PL'), ('ru', 'ru_RU'), ('pt', 'pt_PT'), ('ur', 'ur_PK'), ('fa', 'fa_IR'), ('wo', 'wo_SN'),
          ('bm', 'bm_ML'), ('ti', 'ti_ER'), ('ps', 'ps_AF'), ('so', 'so_SO'), ('am', 'am_ET'), ('tr', 'tr_TR'),
-         ('bn', 'bn_BD'), ('zh', 'zh_CN')]
+         ('bn', 'bn_BD'), ('zh', 'zh_CN'), ('de', 'de_DE'), ('it', 'it_IT')]
 RTL = {'ar', 'ur', 'fa', 'ps'}
 
 

@@ -892,7 +892,7 @@ ncities = len(WORLD) + len(CITY_LIST)
 # codigo ISO, resuelto desde las coordenadas.
 stats = {'places': len(places), 'cities': ncities, 'countries': countries}
 meta_desc = ('Free food, shelter, showers, clothes and help on one live map. %s places in %s cities '
-             'across %s countries, in 20 languages. No account, no ads, no cost.'
+             'across %s countries, in 22 languages. No account, no ads, no cost.'
              % (format(len(places), ',d'), format(ncities, ',d'), countries))
 import datetime as _dt
 # R22: SN_BUILT=2026-10-28 cuando se reconstruye la web sin datos nuevos (la fecha que se ensena es la de los datos)
@@ -916,11 +916,11 @@ def _tget(k):
     return _html.unescape(re.sub(r'<[^>]+>', '', m.group(2))).replace('\\u2019', '’').replace("\\'", "'") if m else ''
 _faq = [{'@type':'Question','name':_tget('faq.q%d'%i),'acceptedAnswer':{'@type':'Answer','text':_tget('faq.a%d'%i)}} for i in range(1,9) if _tget('faq.q%d'%i)]
 _ld = [
-  {'@context':'https://schema.org','@type':'WebSite','name':'SupportNear','url':'https://supportnear.com/','inLanguage':['en','es','fr','ar','uk','ro','pl','ru','pt','ur','fa','wo','bm','ti','ps','so','am','tr','bn','zh'],
+  {'@context':'https://schema.org','@type':'WebSite','name':'SupportNear','url':'https://supportnear.com/','inLanguage':['en','es','fr','ar','uk','ro','pl','ru','pt','ur','fa','wo','bm','ti','ps','so','am','tr','bn','zh','de','it'],
    'description': meta_desc, 'publisher': {'@type':'Organization','name':'SupportNear','url':'https://supportnear.com/','logo':'https://supportnear.com/icon-512.png','sameAs':['https://x.com/mrstartups']}},
   {'@context':'https://schema.org','@type':'WebApplication','name':'SupportNear','url':'https://supportnear.com/','applicationCategory':'UtilitiesApplication','operatingSystem':'Any',
    'offers':{'@type':'Offer','price':'0','priceCurrency':'EUR'},'isAccessibleForFree':True,'browserRequirements':'Any modern browser; works offline once opened',
-   'featureList':'Free food, shelters, showers and toilets, clothes, social help, legal aid, health care, drinking water and warm places on one map; %s places in %s cities across %s countries; 20 languages; works with no signal' % (format(len(places), ',d'), ncities, countries)},
+   'featureList':'Free food, shelters, showers and toilets, clothes, social help, legal aid, health care, drinking water and warm places on one map; %s places in %s cities across %s countries; 22 languages; works with no signal' % (format(len(places), ',d'), ncities, countries)},
   {'@context':'https://schema.org','@type':'FAQPage','mainEntity':_faq},
 ]
 html=html.replace('/*__LDJSON__*/', json.dumps(_ld, ensure_ascii=False).replace('</', '<\\/'), 1)

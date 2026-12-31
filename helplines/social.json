@@ -115,7 +115,8 @@
      "label_fr": "Salle d'urgence sociale de Rome",
      "free": true,
      "h24": true,
-     "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF38628"
+     "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF38628",
+     "label_it": "Sala operativa sociale di Roma"
     }
    ],
    "Milano": [
@@ -126,7 +127,8 @@
      "label_fr": "Signalement des sans-abri à Milan",
      "free": false,
      "h24": true,
-     "url": "https://www.comune.milano.it/-/milano-aiuta.-riparte-il-piano-freddo-per-i-cittadini-senza-dimora"
+     "url": "https://www.comune.milano.it/-/milano-aiuta.-riparte-il-piano-freddo-per-i-cittadini-senza-dimora",
+     "label_it": "Milano: segnalare una persona senza dimora"
     }
    ]
   }
@@ -142,7 +144,8 @@
      "label_fr": "Bus du froid pour sans-abri, Berlin",
      "free": true,
      "h24": false,
-     "url": "https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/notversorgung/kaeltehilfe-1293250.php"
+     "url": "https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/notversorgung/kaeltehilfe-1293250.php",
+     "label_de": "Kältebus Berlin für Obdachlose"
     },
     {
      "n": "030 34 39 71 40",
@@ -151,7 +154,8 @@
      "label_fr": "Téléphone aide hivernale, hébergement Berlin",
      "free": true,
      "h24": false,
-     "url": "https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/notversorgung/kaeltehilfe-1293250.php"
+     "url": "https://www.berlin.de/sen/soziales/besondere-lebenssituationen/wohnungslose/notversorgung/kaeltehilfe-1293250.php",
+     "label_de": "Berliner Kältehilfetelefon, Notübernachtung"
     }
    ],
    "Hamburg": [
@@ -162,7 +166,8 @@
      "label_fr": "Ligne de Hambourg pour signaler des sans-abri",
      "free": false,
      "h24": false,
-     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/soziales/obdachlosigkeit/fragen-antworten-42894"
+     "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/sozialbehoerde/themen/soziales/obdachlosigkeit/fragen-antworten-42894",
+     "label_de": "Hamburg: Hotline für Hinweise auf Obdachlose"
     }
    ],
    "München": [
@@ -173,7 +178,8 @@
      "label_fr": "Bureau municipal pour sans-abri, Munich",
      "free": false,
      "h24": false,
-     "url": "https://stadt.muenchen.de/infos/bestehende_wohnungslosigkeit.html"
+     "url": "https://stadt.muenchen.de/infos/bestehende_wohnungslosigkeit.html",
+     "label_de": "München: Amt für Wohnungslose"
     }
    ]
   }
@@ -189,7 +195,8 @@
      "label_fr": "Téléphone du froid pour sans-abri, Vienne",
      "free": false,
      "h24": true,
-     "url": "https://www.caritas-wien.at/hilfe-angebote/obdach-wohnen/mobile-notversorgung/kaeltetelefon/"
+     "url": "https://www.caritas-wien.at/hilfe-angebote/obdach-wohnen/mobile-notversorgung/kaeltetelefon/",
+     "label_de": "Wiener Kältetelefon für Obdachlose"
     }
    ]
   }

@@ -384,3 +384,18 @@ JSON-LD revisado en todo el sitio: 10.124 bloques, 0 errores.
 **R46:** repaso final de todo el sitio (11.596 páginas): 0 enlaces internos rotos, 11.331 bloques JSON-LD sin errores, todas con título; Lighthouse 99-100 en las 4 categorías en ciudad, necesidad, ficha, país, guía y página en árabe. Títulos repetidos entre páginas indexables: 54 pares de fichas /s/ con el mismo nombre en la misma ciudad (sitios distintos) → 20 llevan ahora la calle en el título (las demás no tienen calle con número; se dejan); 4 páginas de país con el mismo título que su capital (Djibouti, Panamá, Argelia, Túnez) → «— todo el país». persist.py. Auditoría semilla 46 limpia.
 **R48 (8-dic):** revisión tras 8 días: 3 auditorías (semillas 48-50, 480 páginas) sin fallos; Search Console: 6 sitemaps sin errores, 150-230 impresiones/día. Único error: la guía «Giving Tuesday, 1 December 2026» seguía en futuro; ahora «After Giving Tuesday 2026…» (pasado, próximo el 30-nov-2027, upd 2026-12-08), y su título se refresca en las 39 páginas /c/ que la enlazan. Los ayudantes del workbench se perdieron (sandbox nuevo): ahora hay copia en rounds/sn_helpers.py; se cargan escribiéndolos en /mnt/files/sn_helpers.py.
 **R50 (10-dic):** «haz la web mejor y corrige errores». Search Console (10-nov a 9-dic): mucha búsqueda de direcciones concretas («calle richard wagner 15 zaragoza», «6 place henri frenay paris») → las fichas /s/ llevan la calle en el título («Alimaus (Nobistor 42) — Food bank · Hamburg»): 936 fichas (persist R50; solo si la calle tiene letras y número, sin horas, ≤40 caracteres; R46 ahora también exige letras y se quita un «(3400)» que había metido). Navidad: guía nueva «Free Christmas dinner and meals over the holidays» (en, pareja de comidas-solidarias-navidad) y las páginas de comida en inglés y español enlazan a la guía de Navidad (link_pages: quitar en enero). Auditoría semilla 53 limpia; Lighthouse 100 en la guía nueva.
+
+## Ronda 51 (31-dic-2026): «corrige todo, implementa todo»
+- **Mapa incrustable**: la zona de Cloudflare pone `X-Frame-Options: SAMEORIGIN` a todo, tambien a `?embed=1`. El worker manda ahi
+  `Content-Security-Policy: frame-ancestors *`, que en los navegadores manda sobre la otra cabecera. No se toca la regla de la zona.
+- **Aleman e italiano** (22 idiomas): `i18n_src/{de,it}.tsv` + `rounds/patch_r51_app.py` (ya aplicado a `index.template.html`).
+  `rounds/deit.py` pasa las paginas de Alemania, Austria, Zurich e Italia (912) a su idioma y deja la inglesa en `<pagina>.en` (251).
+  `/prensa`, `/incrustar` e `/instalar` siguen sin aleman ni italiano (salen en ingles).
+- **Telefonos** (`telHref()` y `rounds/r51.py`): un solo numero, sin extension; antes se pegaban varios en un `tel:`.
+- App: fuera la sanidad privada conocida y los dentistas (`PRIV_RE`, igual que `_PRIV`); lo de mas de 3 anos sin editar baja dentro de su
+  franja de distancia y dice «llama antes» si tiene telefono. Hospitales, bibliotecas, aseos y fuentes no se penalizan.
+- `rounds/r51.py` (idempotente, pasar en cada ronda despues de persist): titulos <=60 sin marca, descripciones <=160, 22 idiomas, contacto hello@.
+- Montaje: `rounds/stage_r51.sh <src> <publicado> <salida>` + `rounds/sm_r51.py` (sitemaps). Se publico con `git push` directo a `pub/_wp`.
+- /journal/ (Worker `journal`, repo claude-ops) pide permiso de cookies en esta web. El enlace del pie solo se ve si el RSS tiene articulos.
+- **Pendiente**: refrescar datos de OSM (los publicados son del 28-oct). `tools/rebuild_osm.sh`, `tools/compare_data.py` y `tr/` no estan en el repo:
+  sin ellos no se pueden rehacer las paginas de ciudad con datos nuevos.

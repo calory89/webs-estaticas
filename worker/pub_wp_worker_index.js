@@ -1,5 +1,5 @@
 
-const SITES = new Set(["globalpadeltour.com", "nomagua.com", "sumbasecrets.com", "supportnear.com", "tulumecocity.com", "venturebuilderschool.com", "levelshotels.com", "persohna.com", "libro.carlosdeory.com"]);
+const SITES = new Set(["globalpadeltour.com", "nomagua.com", "sumbasecrets.com", "supportnear.com", "tulumecocity.com", "venturebuilderschool.com", "levelshotels.com", "persohna.com", "libro.carlosdeory.com", "sumbamarathon.com"]);
 
 const SB = 'https://oykcsmextclpdnugixqz.supabase.co';
 const SB_HOST = 'oykcsmextclpdnugixqz.supabase.co';
@@ -29,7 +29,7 @@ async function sbProxy(req, u) {
   return new Response(r.body, { status: r.status, headers: rh });
 }
 let top3 = null;
-const NOSPA = new Set(["globalpadeltour.com", "nomagua.com", "sumbasecrets.com", "supportnear.com", "tulumecocity.com", "venturebuilderschool.com", "levelshotels.com"]);
+const NOSPA = new Set(["globalpadeltour.com", "nomagua.com", "sumbasecrets.com", "supportnear.com", "tulumecocity.com", "venturebuilderschool.com", "levelshotels.com", "sumbamarathon.com"]);
 async function viaTop3(req, env, ctx) {
   const u = new URL(req.url);
   const cacheable = req.method === 'GET' && !u.pathname.startsWith('/api/geo') && !u.pathname.startsWith('/api/alerts');
@@ -55,6 +55,8 @@ async function snFinish(req, u, r, env) {
   if ((r.headers.get('content-type') || '').includes('text/html')) {
     const hh = new Headers(r.headers);
     if (!u.searchParams.has('embed')) { hh.set('x-frame-options', 'SAMEORIGIN'); hh.set('content-security-policy', "frame-ancestors 'self'"); }
+    // R51: la zona pone X-Frame-Options a todo; con frame-ancestors el navegador ignora esa cabecera y el mapa se puede incrustar
+    else { hh.delete('x-frame-options'); hh.set('content-security-policy', 'frame-ancestors *'); }
     hh.set('permissions-policy', 'geolocation=(self), microphone=(self), camera=(), payment=(), usb=(), browsing-topics=()');
     return new Response(r.body, { status: r.status, statusText: r.statusText, headers: hh });
   }

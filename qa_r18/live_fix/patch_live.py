@@ -676,11 +676,11 @@ def fix_t_file(f, s):
 # ======================================================================
 LANGS = [('es', 'es_ES'), ('fr', 'fr_FR'), ('ar', 'ar_AR'), ('uk', 'uk_UA'), ('ro', 'ro_RO'), ('pl', 'pl_PL'),
          ('ru', 'ru_RU'), ('pt', 'pt_PT'), ('ur', 'ur_PK'), ('fa', 'fa_IR'), ('wo', 'wo_SN'), ('bm', 'bm_ML'),
-         ('ti', 'ti_ER'), ('ps', 'ps_AF'), ('so', 'so_SO'), ('am', 'am_ET'), ('tr', 'tr_TR'), ('bn', 'bn_BD'), ('zh', 'zh_CN')]
+         ('ti', 'ti_ER'), ('ps', 'ps_AF'), ('so', 'so_SO'), ('am', 'am_ET'), ('tr', 'tr_TR'), ('bn', 'bn_BD'), ('zh', 'zh_CN'), ('de', 'de_DE'), ('it', 'it_IT')]
 RTL = {'ar', 'ur', 'fa', 'ps'}
 EN = {'wel.h': 'Free help near you', 'brand.tag': 'Free food, a bed, a shower, a doctor — near you',
-      'pass.txt': 'Free map of free help near you: food, a bed, showers, doctors, clothes. No account, works with no signal, in 20 languages.',
-      'wel.p': 'Food, a bed for tonight, a shower, a doctor, clothes, legal help: on one map, from wherever you are standing. Free, no account, in 20 languages, and it keeps working with no signal.',
+      'pass.txt': 'Free map of free help near you: food, a bed, showers, doctors, clothes. No account, works with no signal, in 22 languages.',
+      'wel.p': 'Food, a bed for tonight, a shower, a doctor, clothes, legal help: on one map, from wherever you are standing. Free, no account, in 22 languages, and it keeps working with no signal.',
       'wel.trust': 'No account · No cost · No ads · Works offline', 'cta.open': 'Open the map',
       'cta.emergency': 'Emergency numbers', 'menu.cities': 'All cities'}
 ALTS = ('<link rel="alternate" hreflang="x-default" href="https://supportnear.com/">'

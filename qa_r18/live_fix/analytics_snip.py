@@ -50,6 +50,8 @@ TX = {
  'am': ["ጉብኝቶችን ለመቁጠር እና ድረ-ገጹ እንዴት እንደሚጠቀሙበት ለማየት ኩኪዎችን እንጠቀም? (Google Analytics፣ Microsoft Clarity)", "ተቀበል", "አትቀበል", "ግላዊነት", "የኩኪ ቅንብሮች"],
  'tr': ["Ziyaretleri saymak ve sitenin nasıl kullanıldığını görmek için çerez kullanalım mı? (Google Analytics, Microsoft Clarity)", "Kabul et", "Reddet", "Gizlilik", "Çerez ayarları"],
  'bn': ["ভিজিট গুনতে আর সাইট কীভাবে ব্যবহার হয় তা দেখতে কুকি ব্যবহার করব? (Google Analytics, Microsoft Clarity)", "মেনে নাও", "না", "গোপনীয়তা", "কুকি সেটিংস"],
+ 'de': ["Cookies, um Besuche zu zählen und zu sehen, wie die Seite genutzt wird? (Google Analytics, Microsoft Clarity)", "Annehmen", "Ablehnen", "Datenschutz", "Cookie-Einstellungen"],
+ 'it': ["Cookie per contare le visite e vedere come si usa il sito? (Google Analytics, Microsoft Clarity)", "Accetta", "Rifiuta", "Privacy", "Impostazioni cookie"],
  'zh': ["可以用 Cookie 统计访问并了解网站的使用情况吗？（Google Analytics、Microsoft Clarity）", "接受", "拒绝", "隐私", "Cookie 设置"],
 }
 
