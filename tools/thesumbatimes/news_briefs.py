@@ -3,6 +3,205 @@
 # time (WITA, HH:MM), dateline, kind ("brief" | "guide" | "letter").
 WA = "https://www.waingapu.com/"
 BRIEFS = [
+{'date': '2027-01-02',
+ 'dateline': 'KUPANG',
+ 'en': {'answer': 'The 2027 NTT provincial minimum wage is Rp2,602,441 a month, in force from 1 '
+                  'January 2027 in all four Sumba regencies, up Rp146,543 (5.97 percent) from '
+                  '2026, according to ANTARA and detikBali.',
+        'body': '<p>The 2027 provincial minimum wage (UMP) of East Nusa Tenggara took effect on 1 '
+                'January 2027, and it applies in all four Sumba regencies: East Sumba, West Sumba, '
+                'Southwest Sumba and Central Sumba. The figure is Rp2,602,441 a month, Rp146,543 '
+                '(5.97 percent) above the 2026 level of Rp2,455,898, according to ANTARA and '
+                'detikBali.</p>\n'
+                '<h2>Who it covers</h2>\n'
+                "<p>Of NTT's 22 regencies and cities, 21 follow the provincial figure. Only Kupang "
+                'City sets its own municipal minimum, which detikBali reports at Rp2,701,540.79 a '
+                'month, up 6.6 percent. ANTARA reports that the provincial rate mainly covers '
+                'workers with less than one year of service. Employees with a year or more are '
+                "paid according to the company's wage structure and scale, and employers are told "
+                'not to cut the pay of anyone already earning above the minimum. The rate runs '
+                'from 1 January to 31 December 2027.</p>\n'
+                '<h2>How it was set</h2>\n'
+                '<p>detikBali says the provincial Wage Council used an alpha value of 0.70, and '
+                "cites the governor's decree No. 421/KEP/HK/2026 for the provincial rate. ANTARA "
+                'cites decree No. 448/KEP/HK/2026 in its report on the regency and city list. The '
+                'two outlets agree on the Sumba amount.</p>\n'
+                '<h2>What it means for visitors, residents and investors</h2>\n'
+                '<p><strong>Visitors:</strong> nothing changes at the till, but hotels, '
+                'restaurants and guides that pay the minimum now have a slightly higher wage bill, '
+                'so small price adjustments are possible. <strong>Residents:</strong> if you '
+                'employ a driver, cleaner, cook or guard, check that the monthly pay is at least '
+                'Rp2,602,441 for staff in their first year, and that nobody already above it has '
+                'been cut. <strong>Investors:</strong> the same floor applies across all four '
+                "regencies, which makes payroll planning simpler than in NTT's capital. Budget for "
+                'the 5.97 percent rise and keep written wage scales for staff beyond their first '
+                'year. This is a news summary, not legal advice; confirm details with the local '
+                'manpower office.</p>',
+        'dek': 'The provincial rate rises 5.97 percent to Rp2,602,441 from 1 January 2027; only '
+               'Kupang City sets its own figure.',
+        'faq': [['What is the 2027 minimum wage in Sumba?',
+                 'Rp2,602,441 a month, the NTT provincial rate, in all four Sumba regencies from 1 '
+                 'January 2027.'],
+                ['Who does it apply to?',
+                 'Mainly workers with less than one year of service; those with longer service '
+                 'follow the company wage scale, and pay above the minimum must not be cut.']],
+        'keys': ['Rp2,602,441 a month from 1 January 2027, up 5.97 percent from Rp2,455,898.',
+                 'Same figure in East, West, Southwest and Central Sumba.',
+                 "21 of NTT's 22 regencies and cities use the provincial rate; only Kupang City "
+                 'has its own.',
+                 'Mainly for workers with under one year of service; employers must not cut higher '
+                 'pay.',
+                 'Valid 1 January to 31 December 2027.'],
+        'title': 'NTT minimum wage for 2027 takes effect: Rp2.60 million a month in all four Sumba '
+                 'regencies',
+        'visitors': 'No change at the till, but small price adjustments are possible where staff '
+                    'are paid the minimum.'},
+ 'es': {'answer': 'El salario mínimo provincial de NTT para 2027 es de 2.602.441 rupias al mes, '
+                  'vigente desde el 1 de enero de 2027 en las cuatro regencias de Sumba, 146.543 '
+                  'rupias (5,97 por ciento) más que en 2026, según ANTARA y detikBali.',
+        'body': '<p>El salario mínimo provincial (UMP) de Nusa Tenggara Oriental para 2027 entró '
+                'en vigor el 1 de enero de 2027 y se aplica en las cuatro regencias de Sumba: '
+                'Sumba Oriental, Sumba Occidental, Sumba Suroccidental y Sumba Central. La cifra '
+                'es de 2.602.441 rupias al mes, 146.543 rupias (5,97 por ciento) más que las '
+                '2.455.898 de 2026, según ANTARA y detikBali.</p>\n'
+                '<h2>A quién afecta</h2>\n'
+                '<p>De las 22 regencias y ciudades de NTT, 21 siguen la cifra provincial. Solo la '
+                'ciudad de Kupang fija su propio mínimo municipal, que detikBali sitúa en '
+                '2.701.540,79 rupias al mes, un 6,6 por ciento más. Según ANTARA, el mínimo '
+                'provincial se dirige sobre todo a trabajadores con menos de un año de antigüedad. '
+                'Quienes llevan un año o más cobran según la estructura y escala salarial de la '
+                'empresa, y se pide a los empleadores no reducir el sueldo de quien ya gana más '
+                'que el mínimo. La tarifa rige del 1 de enero al 31 de diciembre de 2027.</p>\n'
+                '<h2>Cómo se fijó</h2>\n'
+                '<p>detikBali indica que el Consejo Provincial de Salarios usó un valor alfa de '
+                '0,70 y cita el decreto del gobernador n.º 421/KEP/HK/2026 para el mínimo '
+                'provincial. ANTARA cita el decreto n.º 448/KEP/HK/2026 en su informe sobre el '
+                'listado de regencias y ciudades. Ambos medios coinciden en la cifra de '
+                'Sumba.</p>\n'
+                '<h2>Qué significa para visitantes, residentes e inversores</h2>\n'
+                '<p><strong>Visitantes:</strong> en caja no cambia nada, pero los hoteles, '
+                'restaurantes y guías que pagan el mínimo tienen ahora una nómina algo mayor, así '
+                'que son posibles pequeños ajustes de precios. <strong>Residentes:</strong> si '
+                'empleas a un conductor, una persona de limpieza, un cocinero o un guardia, '
+                'comprueba que el sueldo mensual sea al menos de 2.602.441 rupias para quienes '
+                'están en su primer año y que nadie que ya cobraba más haya sufrido un recorte. '
+                '<strong>Inversores:</strong> el mismo suelo rige en las cuatro regencias, lo que '
+                'simplifica la planificación de nóminas frente a la capital de NTT. Conviene '
+                'presupuestar la subida del 5,97 por ciento y tener por escrito las escalas '
+                'salariales del personal con más de un año. Este texto es un resumen informativo, '
+                'no asesoramiento legal; confirma los detalles con la oficina local de empleo.</p>',
+        'dek': 'La tarifa provincial sube un 5,97 por ciento hasta 2.602.441 rupias desde el 1 de '
+               'enero de 2027; solo la ciudad de Kupang fija la suya.',
+        'faq': [['¿Cuál es el salario mínimo de 2027 en Sumba?',
+                 '2.602.441 rupias al mes, la tarifa provincial de NTT, en las cuatro regencias de '
+                 'Sumba desde el 1 de enero de 2027.'],
+                ['¿A quién se aplica?',
+                 'Sobre todo a trabajadores con menos de un año de antigüedad; el resto sigue la '
+                 'escala salarial de la empresa y no se puede reducir un sueldo superior al '
+                 'mínimo.']],
+        'keys': ['2.602.441 rupias al mes desde el 1 de enero de 2027, un 5,97 por ciento más que '
+                 'las 2.455.898.',
+                 'Misma cifra en Sumba Oriental, Occidental, Suroccidental y Central.',
+                 '21 de las 22 regencias y ciudades de NTT usan la tarifa provincial; solo Kupang '
+                 'tiene la suya.',
+                 'Dirigido sobre todo a trabajadores con menos de un año; no se puede recortar un '
+                 'sueldo superior.',
+                 'Vigente del 1 de enero al 31 de diciembre de 2027.'],
+        'title': 'Entra en vigor el salario mínimo 2027 de NTT: 2,60 millones de rupias al mes en '
+                 'las cuatro regencias de Sumba',
+        'visitors': 'En caja no cambia nada, pero son posibles pequeños ajustes de precios donde '
+                    'el personal cobra el mínimo.'},
+ 'id': {'answer': 'UMP NTT 2027 sebesar Rp2.602.441 per bulan, berlaku mulai 1 Januari 2027 di '
+                  'empat kabupaten Sumba, naik Rp146.543 (5,97 persen) dari 2026, menurut ANTARA '
+                  'dan detikBali.',
+        'body': '<p>Upah minimum provinsi (UMP) Nusa Tenggara Timur 2027 mulai berlaku pada 1 '
+                'Januari 2027 dan berlaku di keempat kabupaten di Sumba: Sumba Timur, Sumba Barat, '
+                'Sumba Barat Daya, dan Sumba Tengah. Besarannya Rp2.602.441 per bulan, naik '
+                'Rp146.543 (5,97 persen) dari Rp2.455.898 pada 2026, menurut ANTARA dan '
+                'detikBali.</p>\n'
+                '<h2>Siapa yang tercakup</h2>\n'
+                '<p>Dari 22 kabupaten/kota di NTT, 21 mengikuti UMP. Hanya Kota Kupang yang '
+                'menetapkan upah minimum kota sendiri, yang menurut detikBali sebesar '
+                'Rp2.701.540,79 per bulan, naik 6,6 persen. ANTARA melaporkan bahwa UMP terutama '
+                'berlaku bagi pekerja dengan masa kerja kurang dari satu tahun. Pekerja dengan '
+                'masa kerja satu tahun atau lebih dibayar sesuai struktur dan skala upah '
+                'perusahaan, dan pemberi kerja diminta tidak menurunkan upah pekerja yang sudah di '
+                'atas upah minimum. Ketentuan ini berlaku 1 Januari sampai 31 Desember 2027.</p>\n'
+                '<h2>Cara penetapan</h2>\n'
+                '<p>detikBali menyebut Dewan Pengupahan Provinsi memakai nilai alfa 0,70, dan '
+                'mengutip Keputusan Gubernur NTT Nomor 421/KEP/HK/2026 untuk UMP. ANTARA mengutip '
+                'keputusan Nomor 448/KEP/HK/2026 dalam laporan daftar kabupaten/kota. Kedua media '
+                'sepakat soal angka untuk Sumba.</p>\n'
+                '<h2>Apa artinya bagi pengunjung, warga, dan investor</h2>\n'
+                '<p><strong>Pengunjung:</strong> tidak ada perubahan di kasir, tetapi hotel, '
+                'restoran, dan pemandu yang membayar upah minimum kini menanggung biaya gaji yang '
+                'sedikit lebih tinggi, sehingga penyesuaian harga kecil mungkin terjadi. '
+                '<strong>Warga:</strong> jika Anda mempekerjakan sopir, petugas kebersihan, juru '
+                'masak, atau penjaga, pastikan gaji bulanan minimal Rp2.602.441 untuk karyawan di '
+                'tahun pertama, dan tidak ada pekerja di atas angka itu yang dipotong. '
+                '<strong>Investor:</strong> batas bawah yang sama berlaku di keempat kabupaten, '
+                'sehingga perencanaan penggajian lebih sederhana dibanding ibu kota provinsi. '
+                'Siapkan anggaran untuk kenaikan 5,97 persen dan dokumentasikan skala upah bagi '
+                'pekerja dengan masa kerja lebih dari satu tahun. Ini ringkasan berita, bukan '
+                'nasihat hukum; konfirmasikan rincian ke dinas ketenagakerjaan setempat.</p>',
+        'dek': 'UMP naik 5,97 persen menjadi Rp2.602.441 mulai 1 Januari 2027; hanya Kota Kupang '
+               'yang menetapkan angka sendiri.',
+        'faq': [['Berapa UMP 2027 di Sumba?',
+                 'Rp2.602.441 per bulan, UMP NTT, di empat kabupaten Sumba mulai 1 Januari 2027.'],
+                ['Siapa yang tercakup?',
+                 'Terutama pekerja masa kerja kurang dari satu tahun; yang lebih lama mengikuti '
+                 'skala upah perusahaan, dan upah di atas minimum tidak boleh dipotong.']],
+        'keys': ['Rp2.602.441 per bulan mulai 1 Januari 2027, naik 5,97 persen dari Rp2.455.898.',
+                 'Angka sama di Sumba Timur, Barat, Barat Daya, dan Tengah.',
+                 '21 dari 22 kabupaten/kota NTT memakai UMP; hanya Kota Kupang punya angka '
+                 'sendiri.',
+                 'Terutama bagi pekerja masa kerja di bawah satu tahun; upah yang lebih tinggi '
+                 'tidak boleh dipotong.',
+                 'Berlaku 1 Januari sampai 31 Desember 2027.'],
+        'title': 'UMP NTT 2027 berlaku: Rp2,60 juta per bulan di keempat kabupaten Sumba',
+        'visitors': 'Tidak ada perubahan di kasir, tetapi penyesuaian harga kecil mungkin terjadi '
+                    'di tempat yang membayar upah minimum.'},
+ 'image': {'ai': False,
+           'caption': {'en': 'File photo: a country road in evening light among palms, Sumba. '
+                             'Image: Benedict Tang (CC BY-SA 4.0).',
+                       'es': 'Foto de archivo: un camino rural con luz de atardecer entre '
+                             'palmeras, Sumba. Imagen: Benedict Tang (CC BY-SA 4.0).',
+                       'id': 'Foto arsip: jalan pedesaan di cahaya sore di antara pohon palem, '
+                             'Sumba. Foto: Benedict Tang (CC BY-SA 4.0).'},
+           'credit': 'Benedict Tang',
+           'h': 853,
+           'license': 'CC BY-SA 4.0',
+           'license_url': 'https://creativecommons.org/licenses/by-sa/4.0',
+           'page': 'https://commons.wikimedia.org/wiki/File:Country_road_in_evening_light,_Sumba,_Indonesia,_November_2013.jpg',
+           'w': 1280},
+ 'keywords': {'en': ['NTT minimum wage 2027',
+                     'Sumba minimum wage',
+                     'UMP NTT 2027',
+                     'Sumba employment costs',
+                     'Sumba business 2027'],
+              'es': ['salario mínimo NTT 2027',
+                     'salario mínimo Sumba',
+                     'UMP NTT 2027',
+                     'costes laborales Sumba',
+                     'negocios Sumba 2027'],
+              'id': ['UMP NTT 2027',
+                     'upah minimum Sumba',
+                     'UMP Sumba Timur 2027',
+                     'upah minimum Sumba Barat',
+                     'bisnis Sumba 2027']},
+ 'kind': 'brief',
+ 'section': 'business',
+ 'slug': 'ntt-minimum-wage-2027-sumba-four-regencies-rp2602441',
+ 'slugs': {'es': 'salario-minimo-ntt-2027-cuatro-regencias-sumba-2602441',
+           'id': 'ump-ntt-2027-empat-kabupaten-sumba-rp2602441'},
+ 'sources': [['ANTARA: Daftar UMP NTT 2027 di 22 kabupaten/kota, cek besarannya',
+              'https://www.antaranews.com/berita/5939432/daftar-ump-ntt-2027-di-22-kabupaten-kota-cek-besarannya'],
+             ['detikBali: Tahun Baru Gaji Baru! UMP NTT 2027 Berlaku Hari Ini, Kota Kupang '
+              'Tertinggi',
+              'https://www.detik.com/bali/berita/d-8821916/tahun-baru-gaji-baru-ump-ntt-2027-berlaku-hari-ini-kota-kupang-tertinggi']],
+ 'time': '06:00',
+ 'top': True},
+
 {'date': '2027-01-01',
  'dateline': 'WAINGAPU',
  'en': {'answer': "PT Aguamor Wai Kahingiru, East Sumba's mineral water company, said after a shareholders' meeting on 29 December 2026 "
@@ -159,7 +358,7 @@ BRIEFS = [
               '2026)',
               'https://www.waingapu.com/aguamor-waikahingiru-bangkit-setelah-22-tahun-kini-catat-laba-rp200-juta-dan-raih-predikat-sehat/']],
  'time': '06:00',
- 'top': True},
+ },
 
 {'section': 'living',
  'slug': 'pertamina-tightens-fuel-station-oversight-tambolaka-repeat-filling-2026',
