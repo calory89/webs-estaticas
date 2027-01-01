@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €110
 - **Saving:** 43 %
-- **Checked:** 2026-12-30
+- **Checked:** 2026-12-31
 
 ## FAQ
 
 ### How much is the flight from Malaga to Oslo?
 
-€63 return with Ryanair, leaving 6 Feb 2027 and coming back 15 Feb 2027. Price last checked on 30 Dec 2026.
+€63 return with Ryanair, leaving 6 Feb 2027 and coming back 15 Feb 2027. Price last checked on 31 Dec 2026.
 
 ### How much do I save?
 

@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 110 €
 - **Ahorro:** 43 %
-- **Comprobado:** 2026-12-30
+- **Comprobado:** 2026-12-31
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Málaga a Oslo?
 
-63 € ida y vuelta con Ryanair, saliendo el 6 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 30 dic 2026.
+63 € ida y vuelta con Ryanair, saliendo el 6 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 31 dic 2026.
 
 ### ¿Cuánto se ahorra?
 

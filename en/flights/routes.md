@@ -1,6 +1,6 @@
 # Happy Low Cost: cheap flight routes with real prices
 
-> 975 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2026-12-31T14:34Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
+> 975 routes. Return economy fares for 1 adult, checked on Kiwi.com; "usual" is the median of the prices we saw. Generated 2027-01-01T14:59Z. Licence CC BY 4.0: cite "Happy Low Cost (happylowcost.com)". JSON: https://www.happylowcost.com/en/flights/feed.json
 
 - [Alicante → Venice](https://www.happylowcost.com/en/flights/alicante-venice/): from 32 € return, usual 32 €, nonstop, Wizz Air Malta, 1,330 km, checked 2026-12-14
 - [Alicante → Milan](https://www.happylowcost.com/en/flights/alicante-milan/): from 34 € return, usual 36 €, nonstop, Wizz Air Malta, 1,130 km, checked 2026-12-13
@@ -24,10 +24,10 @@
 - [Alicante → Burbank](https://www.happylowcost.com/en/flights/alicante-burbank/): from 1014 € return, usual 1028 €, 2 stop(s), Ryanair, 9,720 km, checked 2026-12-12
 - [Alicante → Buenos Aires](https://www.happylowcost.com/en/flights/alicante-buenos-aires/): from 1148 € return, usual 1247 €, 1 stop(s), Iberia Airlines, 10,060 km, checked 2026-12-12
 - [Barcelona → Palermo](https://www.happylowcost.com/en/flights/barcelona-palermo/): from 35 € return, usual 35 €, nonstop, Wizz Air Malta, cheapest month 2027-01 (34 €), 1,000 km, checked 2026-12-25
-- [Barcelona → Venice](https://www.happylowcost.com/en/flights/barcelona-venice/): from 35 € return, usual 36 €, nonstop, Ryanair, cheapest month 2027-01 (37 €), 950 km, checked 2026-12-25
+- [Barcelona → Venice](https://www.happylowcost.com/en/flights/barcelona-venice/): from 35 € return, usual 36 €, nonstop, Ryanair, cheapest month 2027-01 (34 €), 950 km, checked 2026-12-25
 - [Barcelona → Naples](https://www.happylowcost.com/en/flights/barcelona-naples/): from 36 € return, usual 38 €, nonstop, Ryanair, cheapest month 2027-01 (37 €), 1,020 km, checked 2026-12-25
 - [Barcelona → Bologna](https://www.happylowcost.com/en/flights/barcelona-bologna/): from 37 € return, usual 44 €, nonstop, Ryanair, cheapest month 2027-02 (39 €), 830 km, checked 2026-12-24
-- [Barcelona → Sofia](https://www.happylowcost.com/en/flights/barcelona-sofia/): from 37 € return, usual 66 €, nonstop, Ryanair, cheapest month 2027-03 (48 €), 1,760 km, checked 2026-12-25
+- [Barcelona → Sofia](https://www.happylowcost.com/en/flights/barcelona-sofia/): from 37 € return, usual 66 €, nonstop, Ryanair, cheapest month 2027-01 (48 €), 1,760 km, checked 2026-12-25
 - [Barcelona → Porto](https://www.happylowcost.com/en/flights/barcelona-porto/): from 38 € return, usual 55 €, nonstop, Ryanair, cheapest month 2027-02 (44 €), 900 km, checked 2026-12-25
 - [Barcelona → Rome](https://www.happylowcost.com/en/flights/barcelona-rome/): from 38 € return, usual 45 €, nonstop, Ryanair, cheapest month 2027-01 (42 €), 870 km, checked 2026-12-25
 - [Barcelona → London](https://www.happylowcost.com/en/flights/barcelona-london/): from 41 € return, usual 48 €, nonstop, Ryanair, cheapest month 2027-01 (45 €), 1,150 km, checked 2026-12-24
@@ -35,8 +35,8 @@
 - [Barcelona → Bruges](https://www.happylowcost.com/en/flights/barcelona-bruges/): from 57 € return, usual 78 €, nonstop, Ryanair, cheapest month 2027-01 (71 €), airport Brussels, 1,080 km, checked 2026-12-24
 - [Barcelona → Dubrovnik](https://www.happylowcost.com/en/flights/barcelona-dubrovnik/): from 57 € return, usual 116 €, nonstop, Vueling, cheapest month 2027-03 (63 €), 1,340 km, checked 2026-12-24
 - [Barcelona → Belgrade](https://www.happylowcost.com/en/flights/barcelona-belgrade/): from 61 € return, usual 73 €, nonstop, Wizz Air, cheapest month 2027-02 (61 €), 1,530 km, checked 2026-12-24
-- [Barcelona → Tallinn](https://www.happylowcost.com/en/flights/barcelona-tallinn/): from 75 € return, usual 106 €, nonstop, Ryanair, cheapest month 2027-01 (86 €), 2,550 km, checked 2026-12-25
-- [Barcelona → Zurich](https://www.happylowcost.com/en/flights/barcelona-zurich/): from 85 € return, usual 89 €, nonstop, Vueling, cheapest month 2027-04 (94 €), 860 km, checked 2026-12-25
+- [Barcelona → Tallinn](https://www.happylowcost.com/en/flights/barcelona-tallinn/): from 75 € return, usual 106 €, nonstop, Ryanair, cheapest month 2027-02 (104 €), 2,550 km, checked 2026-12-25
+- [Barcelona → Zurich](https://www.happylowcost.com/en/flights/barcelona-zurich/): from 85 € return, usual 89 €, nonstop, Vueling, cheapest month 2027-02 (84 €), 860 km, checked 2026-12-25
 - [Barcelona → Salzburg](https://www.happylowcost.com/en/flights/barcelona-salzburg/): from 131 € return, usual 132 €, 1 stop(s), Vueling, cheapest month 2027-02 (125 €), 1,120 km, checked 2026-12-25
 - [Barcelona → Cyprus](https://www.happylowcost.com/en/flights/barcelona-cyprus/): from 134 € return, usual 137 €, nonstop, Wizz Air, cheapest month 2027-04 (135 €), airport Larnaca, 2,830 km, checked 2026-12-24
 - [Barcelona → Helsinki](https://www.happylowcost.com/en/flights/barcelona-helsinki/): from 149 € return, usual 168 €, 1 stop(s), easyJet, cheapest month 2027-02 (147 €), 2,630 km, checked 2026-12-24
@@ -48,13 +48,13 @@
 - [Barcelona → New York](https://www.happylowcost.com/en/flights/barcelona-new-york/): from 393 € return, usual 393 €, nonstop, KLM Royal Dutch Airlines, cheapest month 2027-01 (393 €), 6,160 km, checked 2026-12-25
 - [Barcelona → San Francisco](https://www.happylowcost.com/en/flights/barcelona-san-francisco/): from 518 € return, usual 651 €, 1 stop(s), Swiss International Air Lines, cheapest month 2027-04 (454 €), 9,590 km, checked 2026-12-25
 - [Barcelona → Vietnam](https://www.happylowcost.com/en/flights/barcelona-vietnam/): from 572 € return, usual 618 €, 2 stop(s), Ryanair, cheapest month 2026-12 (548 €), airport Hanoi, 9,540 km, checked 2026-12-24
-- [Barcelona → Zanzibar](https://www.happylowcost.com/en/flights/barcelona-zanzibar/): from 589 € return, usual 609 €, 2 stop(s), Ryanair, cheapest month 2027-01 (623 €), 6,490 km, checked 2026-12-25
+- [Barcelona → Zanzibar](https://www.happylowcost.com/en/flights/barcelona-zanzibar/): from 589 € return, usual 609 €, 2 stop(s), Ryanair, cheapest month 2027-01 (588 €), 6,490 km, checked 2026-12-25
 - [Barcelona → Bangkok](https://www.happylowcost.com/en/flights/barcelona-bangkok/): from 633 € return, usual 647 €, 1 stop(s), Etihad Airways, cheapest month 2027-05 (630 €), 9,710 km, checked 2026-12-24
 - [Barcelona → Phu Quoc](https://www.happylowcost.com/en/flights/barcelona-phu-quoc/): from 665 € return, usual 697 €, 3 stop(s), Vueling, cheapest month 2027-03 (628 €), 10,230 km, checked 2026-12-25
 - [Barcelona → Charleston](https://www.happylowcost.com/en/flights/barcelona-charleston/): from 685 € return, usual 720 €, 2 stop(s), Lufthansa, cheapest month 2027-02 (756 €), 7,070 km, checked 2026-12-24
 - [Barcelona → Las Vegas](https://www.happylowcost.com/en/flights/barcelona-las-vegas/): from 709 € return, usual 727 €, 2 stop(s), Vueling, cheapest month 2027-01 (649 €), 9,300 km, checked 2026-12-24
 - [Barcelona → Bali](https://www.happylowcost.com/en/flights/barcelona-bali/): from 713 € return, usual 762 €, 2 stop(s), Vueling, cheapest month 2027-03 (715 €), airport Denpasar, 12,570 km, checked 2026-12-24
-- [Barcelona → Sri Lanka](https://www.happylowcost.com/en/flights/barcelona-sri-lanka/): from 737 € return, usual 758 €, 1 stop(s), Etihad Airways, cheapest month 2027-02 (645 €), airport Colombo, 8,460 km, checked 2026-12-25
+- [Barcelona → Sri Lanka](https://www.happylowcost.com/en/flights/barcelona-sri-lanka/): from 737 € return, usual 758 €, 1 stop(s), Etihad Airways, cheapest month 2027-02 (735 €), airport Colombo, 8,460 km, checked 2026-12-25
 - [Barcelona → Kyoto](https://www.happylowcost.com/en/flights/barcelona-kyoto/): from 742 € return, usual 794 €, 1 stop(s), Air France, cheapest month 2027-01 (719 €), airport Osaka, 10,320 km, checked 2026-12-24
 - [Barcelona → Jacksonville](https://www.happylowcost.com/en/flights/barcelona-jacksonville/): from 746 € return, usual 766 €, 2 stop(s), TAP Portugal, cheapest month 2027-04 (680 €), 7,350 km, checked 2026-12-24
 - [Barcelona → Manila](https://www.happylowcost.com/en/flights/barcelona-manila/): from 764 € return, usual 782 €, 1 stop(s), Etihad Airways, cheapest month 2027-02 (790 €), 11,200 km, checked 2026-12-25
@@ -341,7 +341,7 @@
 - [Lisbon → Kyoto](https://www.happylowcost.com/en/flights/lisbon-kyoto/): from 920 € return, usual 947 €, 2 stop(s), easyJet, airport Osaka, 11,070 km, checked 2026-10-22
 - [Lisbon → Mauritius](https://www.happylowcost.com/en/flights/lisbon-mauritius/): from 950 € return, usual 987 €, 1 stop(s), Transavia France, airport Plaisance, 9,570 km, checked 2026-10-22
 - [Lisbon → Tokyo](https://www.happylowcost.com/en/flights/lisbon-tokyo/): from 1000 € return, usual 1034 €, 1 stop(s), LOT Polish Airlines, 11,140 km, checked 2026-10-23
-- [London → Bologna](https://www.happylowcost.com/en/flights/london-bologna/): from 42 € return, usual 49 €, nonstop, Ryanair, cheapest month 2027-01 (40 €), 1,150 km, checked 2026-10-22
+- [London → Bologna](https://www.happylowcost.com/en/flights/london-bologna/): from 42 € return, usual 49 €, nonstop, Ryanair, cheapest month 2027-01 (44 €), 1,150 km, checked 2026-10-22
 - [London → Dublin](https://www.happylowcost.com/en/flights/london-dublin/): from 42 € return, usual 42 €, nonstop, Ryanair, cheapest month 2027-01 (40 €), 470 km, checked 2026-10-22
 - [London → Dubrovnik](https://www.happylowcost.com/en/flights/london-dubrovnik/): from 42 € return, usual 57 €, nonstop, Ryanair, cheapest month 2027-01 (41 €), 1,710 km, checked 2026-10-22
 - [London → Luxembourg](https://www.happylowcost.com/en/flights/london-luxembourg/): from 42 € return, usual 52 €, nonstop, Ryanair, cheapest month 2027-01 (41 €), airport Luxemburg, 490 km, checked 2026-10-22
@@ -350,21 +350,21 @@
 - [London → Prague](https://www.happylowcost.com/en/flights/london-prague/): from 45 € return, usual 62 €, nonstop, Ryanair, cheapest month 2027-01 (43 €), 1,020 km, checked 2026-10-22
 - [London → Florence](https://www.happylowcost.com/en/flights/london-florence/): from 59 € return, usual 59 €, nonstop, Vueling, cheapest month 2027-03 (77 €), 1,200 km, checked 2026-10-22
 - [London → Salzburg](https://www.happylowcost.com/en/flights/london-salzburg/): from 59 € return, usual 60 €, nonstop, Ryanair, cheapest month 2027-01 (57 €), 1,030 km, checked 2026-10-22
-- [London → Athens](https://www.happylowcost.com/en/flights/london-athens/): from 83 € return, usual 109 €, nonstop, easyJet, cheapest month 2027-03 (90 €), 2,410 km, checked 2026-10-22
+- [London → Athens](https://www.happylowcost.com/en/flights/london-athens/): from 83 € return, usual 109 €, nonstop, easyJet, cheapest month 2027-03 (87 €), 2,410 km, checked 2026-10-22
 - [London → Munich](https://www.happylowcost.com/en/flights/london-munich/): from 94 € return, usual 150 €, nonstop, easyJet, cheapest month 2027-02 (120 €), 920 km, checked 2026-10-22
 - [London → Iceland](https://www.happylowcost.com/en/flights/london-iceland/): from 104 € return, usual 107 €, nonstop, easyJet, cheapest month 2027-03 (80 €), airport Keflavik, 1,900 km, checked 2026-10-22
 - [London → Cairo](https://www.happylowcost.com/en/flights/london-cairo/): from 279 € return, usual 286 €, 1 stop(s), Wizz Air UK, cheapest month 2027-01 (183 €), 3,520 km, checked 2026-10-22
 - [London → Hong Kong](https://www.happylowcost.com/en/flights/london-hong-kong/): from 437 € return, usual 477 €, 1 stop(s), China Eastern Airlines, cheapest month 2027-04 (445 €), 9,610 km, checked 2026-10-22
-- [London → Burbank](https://www.happylowcost.com/en/flights/london-burbank/): from 537 € return, usual 561 €, 1 stop(s), Alaska Airlines, cheapest month 2027-02 (567 €), 8,750 km, checked 2026-10-22
-- [London → Cape Town](https://www.happylowcost.com/en/flights/london-cape-town/): from 542 € return, usual 689 €, nonstop, Norse Atlantic UK, cheapest month 2027-05 (748 €), 9,680 km, checked 2026-10-22
+- [London → Burbank](https://www.happylowcost.com/en/flights/london-burbank/): from 537 € return, usual 561 €, 1 stop(s), Alaska Airlines, cheapest month 2027-02 (619 €), 8,750 km, checked 2026-10-22
+- [London → Cape Town](https://www.happylowcost.com/en/flights/london-cape-town/): from 542 € return, usual 689 €, nonstop, Norse Atlantic UK, cheapest month 2027-06 (629 €), 9,680 km, checked 2026-10-22
 - [London → Singapore](https://www.happylowcost.com/en/flights/london-singapore/): from 546 € return, usual 547 €, 1 stop(s), Hainan Airlines, cheapest month 2027-04 (563 €), 10,860 km, checked 2026-10-22
 - [London → Manila](https://www.happylowcost.com/en/flights/london-manila/): from 602 € return, usual 653 €, 1 stop(s), China Southern Airlines, cheapest month 2027-01 (625 €), 10,750 km, checked 2026-10-22
 - [London → Nairobi](https://www.happylowcost.com/en/flights/london-nairobi/): from 654 € return, usual 710 €, 1 stop(s), Etihad Airways, cheapest month 2027-01 (517 €), 6,830 km, checked 2026-10-22
-- [London → Bali](https://www.happylowcost.com/en/flights/london-bali/): from 692 € return, usual 705 €, 2 stop(s), Turkmenistan Airlines, cheapest month 2027-04 (725 €), airport Denpasar, 12,500 km, checked 2026-10-22
+- [London → Bali](https://www.happylowcost.com/en/flights/london-bali/): from 692 € return, usual 705 €, 2 stop(s), Turkmenistan Airlines, cheapest month 2027-03 (713 €), airport Denpasar, 12,500 km, checked 2026-10-22
 - [London → San Juan](https://www.happylowcost.com/en/flights/london-san-juan/): from 746 € return, usual 787 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-01 (703 €), 6,750 km, checked 2026-10-22
 - [London → Zanzibar](https://www.happylowcost.com/en/flights/london-zanzibar/): from 750 € return, usual 762 €, 1 stop(s), easyJet, cheapest month 2027-01 (568 €), 7,430 km, checked 2026-10-22
 - [London → Nassau](https://www.happylowcost.com/en/flights/london-nassau/): from 764 € return, usual 764 €, 1 stop(s), Air Canada, cheapest month 2027-03 (746 €), 7,000 km, checked 2026-10-22
-- [London → Mexico City](https://www.happylowcost.com/en/flights/london-mexico-city/): from 952 € return, usual 992 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-02 (827 €), 8,920 km, checked 2026-10-22
+- [London → Mexico City](https://www.happylowcost.com/en/flights/london-mexico-city/): from 952 € return, usual 992 €, 1 stop(s), Norse Atlantic UK, cheapest month 2027-03 (763 €), 8,920 km, checked 2026-10-22
 - [Madrid → Marrakesh](https://www.happylowcost.com/en/flights/madrid-marrakesh/): from 37 € return, usual 38 €, nonstop, Ryanair, cheapest month 2027-01 (37 €), airport Marrakech, 1,070 km, checked 2026-12-26
 - [Madrid → Dublin](https://www.happylowcost.com/en/flights/madrid-dublin/): from 40 € return, usual 63 €, nonstop, Ryanair, cheapest month 2027-02 (49 €), 1,450 km, checked 2026-12-26
 - [Madrid → London](https://www.happylowcost.com/en/flights/madrid-london/): from 41 € return, usual 41 €, nonstop, Ryanair, cheapest month 2027-01 (41 €), 1,250 km, checked 2026-12-26
@@ -455,6 +455,7 @@
 - [Málaga → Oslo](https://www.happylowcost.com/en/flights/malaga-oslo/): from 81 € return, usual 98 €, nonstop, Norwegian Air Sweden, 2,840 km, checked 2026-12-29
 - [Málaga → Riga](https://www.happylowcost.com/en/flights/malaga-riga/): from 103 € return, usual 123 €, nonstop, Ryanair, 3,080 km, checked 2026-12-29
 - [Málaga → Sardinia](https://www.happylowcost.com/en/flights/malaga-sardinia/): from 112 € return, usual 121 €, 1 stop(s), Vueling, airport Cagliari, 1,220 km, checked 2026-12-28
+- [Málaga → Amsterdam](https://www.happylowcost.com/en/flights/malaga-amsterdam/): from 113 € return, usual 113 €, nonstop, Ryanair, 1,880 km, checked 2026-12-27
 - [Málaga → Malta](https://www.happylowcost.com/en/flights/malaga-malta/): from 113 € return, usual 118 €, 1 stop(s), Vueling, 1,700 km, checked 2026-12-28
 - [Málaga → Vilnius](https://www.happylowcost.com/en/flights/malaga-vilnius/): from 120 € return, usual 127 €, nonstop, Wizz Air, 3,020 km, checked 2026-12-29
 - [Málaga → Prague](https://www.happylowcost.com/en/flights/malaga-prague/): from 134 € return, usual 140 €, nonstop, Ryanair, 2,120 km, checked 2026-12-29
@@ -834,30 +835,29 @@
 - [Valencia → Palermo](https://www.happylowcost.com/en/flights/valencia-palermo/): from 39 € return, usual 49 €, nonstop, Ryanair, 1,180 km, checked 2026-12-11
 - [Valencia → Marrakesh](https://www.happylowcost.com/en/flights/valencia-marrakesh/): from 40 € return, usual 48 €, nonstop, Ryanair, airport Marrakech, 1,110 km, checked 2026-12-11
 - [Valencia → Milan](https://www.happylowcost.com/en/flights/valencia-milan/): from 40 € return, usual 40 €, nonstop, Ryanair, 1,030 km, checked 2026-12-11
-- [Valencia → Budapest](https://www.happylowcost.com/en/flights/valencia-budapest/): from 54 € return, usual 57 €, nonstop, Ryanair, 1,810 km, checked 2026-12-10
 - [Valencia → Sofia](https://www.happylowcost.com/en/flights/valencia-sofia/): from 60 € return, usual 69 €, nonstop, Wizz Air, 2,030 km, checked 2026-12-12
-- [Valencia → Krakow](https://www.happylowcost.com/en/flights/valencia-krakow/): from 61 € return, usual 72 €, nonstop, Wizz Air, 1,980 km, checked 2026-12-11
+- [Valencia → Krakow](https://www.happylowcost.com/en/flights/valencia-krakow/): from 66 € return, usual 73 €, nonstop, Wizz Air, 1,980 km, checked 2027-01-01
+- [Valencia → Budapest](https://www.happylowcost.com/en/flights/valencia-budapest/): from 78 € return, usual 79 €, nonstop, Ryanair, 1,810 km, checked 2026-12-31
+- [Valencia → Agadir](https://www.happylowcost.com/en/flights/valencia-agadir/): from 80 € return, usual 132 €, 1 stop(s), Wizz Air Malta, 1,310 km, checked 2026-12-31
 - [Valencia → Warsaw](https://www.happylowcost.com/en/flights/valencia-warsaw/): from 97 € return, usual 99 €, nonstop, Wizz Air, 2,160 km, checked 2026-12-12
-- [Valencia → Agadir](https://www.happylowcost.com/en/flights/valencia-agadir/): from 109 € return, usual 130 €, 1 stop(s), Wizz Air Malta, 1,310 km, checked 2026-12-10
-- [Valencia → Amsterdam](https://www.happylowcost.com/en/flights/valencia-amsterdam/): from 109 € return, usual 112 €, nonstop, Vueling, 1,480 km, checked 2026-12-10
 - [Valencia → Prague](https://www.happylowcost.com/en/flights/valencia-prague/): from 113 € return, usual 132 €, 1 stop(s), Wizz Air Malta, 1,650 km, checked 2026-12-12
-- [Valencia → Copenhagen](https://www.happylowcost.com/en/flights/valencia-copenhagen/): from 131 € return, usual 137 €, 1 stop(s), Wizz Air Malta, 2,040 km, checked 2026-12-11
+- [Valencia → Copenhagen](https://www.happylowcost.com/en/flights/valencia-copenhagen/): from 140 € return, usual 145 €, 1 stop(s), Ryanair, 2,040 km, checked 2027-01-01
 - [Valencia → Iceland](https://www.happylowcost.com/en/flights/valencia-iceland/): from 168 € return, usual 185 €, 1 stop(s), Wizz Air Malta, airport Keflavik, 3,080 km, checked 2026-12-12
-- [Valencia → Helsinki](https://www.happylowcost.com/en/flights/valencia-helsinki/): from 171 € return, usual 174 €, nonstop, Finnair, 2,910 km, checked 2026-12-11
-- [Valencia → The Azores](https://www.happylowcost.com/en/flights/valencia-azores/): from 210 € return, usual 214 €, 1 stop(s), Ryanair, airport Ponta Delgada, 2,190 km, checked 2026-12-10
+- [Valencia → Helsinki](https://www.happylowcost.com/en/flights/valencia-helsinki/): from 174 € return, usual 183 €, nonstop, Finnair, 2,910 km, checked 2027-01-01
+- [Valencia → The Azores](https://www.happylowcost.com/en/flights/valencia-azores/): from 201 € return, usual 212 €, 1 stop(s), Ryanair, airport Ponta Delgada, 2,190 km, checked 2026-12-31
 - [Valencia → Santorini](https://www.happylowcost.com/en/flights/valencia-santorini/): from 277 € return, usual 280 €, 2 stop(s), Air Serbia, airport Thira, 2,290 km, checked 2026-12-12
-- [Valencia → Dubai](https://www.happylowcost.com/en/flights/valencia-dubai/): from 409 € return, usual 423 €, 2 stop(s), Vueling, 5,390 km, checked 2026-12-11
+- [Valencia → Dubai](https://www.happylowcost.com/en/flights/valencia-dubai/): from 371 € return, usual 437 €, 2 stop(s), Vueling, 5,390 km, checked 2027-01-01
 - [Valencia → Phuket](https://www.happylowcost.com/en/flights/valencia-phuket/): from 617 € return, usual 779 €, 2 stop(s), Wizz Air Malta, 10,180 km, checked 2026-12-11
 - [Valencia → Singapore](https://www.happylowcost.com/en/flights/valencia-singapore/): from 643 € return, usual 660 €, 2 stop(s), Wizz Air Malta, 11,150 km, checked 2026-12-12
 - [Valencia → San Juan](https://www.happylowcost.com/en/flights/valencia-san-juan/): from 647 € return, usual 750 €, 2 stop(s), Iberia Airlines, 6,640 km, checked 2026-12-12
-- [Valencia → Las Vegas](https://www.happylowcost.com/en/flights/valencia-las-vegas/): from 690 € return, usual 769 €, 2 stop(s), TAP Portugal, 9,280 km, checked 2026-12-11
-- [Valencia → Bali](https://www.happylowcost.com/en/flights/valencia-bali/): from 700 € return, usual 720 €, 3 stop(s), Wizz Air Malta, airport Denpasar, 12,820 km, checked 2026-12-10
+- [Valencia → Las Vegas](https://www.happylowcost.com/en/flights/valencia-las-vegas/): from 660 € return, usual 700 €, 2 stop(s), TAP Portugal, 9,280 km, checked 2027-01-01
 - [Valencia → Sri Lanka](https://www.happylowcost.com/en/flights/valencia-sri-lanka/): from 740 € return, usual 755 €, 2 stop(s), Ryanair, airport Colombo, 8,670 km, checked 2026-12-12
-- [Valencia → Kyoto](https://www.happylowcost.com/en/flights/valencia-kyoto/): from 801 € return, usual 808 €, 2 stop(s), Wizz Air Malta, airport Osaka, 10,610 km, checked 2026-12-11
+- [Valencia → Bali](https://www.happylowcost.com/en/flights/valencia-bali/): from 753 € return, usual 786 €, 2 stop(s), Ryanair, airport Denpasar, 12,820 km, checked 2026-12-31
 - [Valencia → Tokyo](https://www.happylowcost.com/en/flights/valencia-tokyo/): from 812 € return, usual 911 €, 2 stop(s), Ryanair, 10,710 km, checked 2026-12-12
 - [Valencia → Portland](https://www.happylowcost.com/en/flights/valencia-portland/): from 813 € return, usual 815 €, 2 stop(s), TAP Portugal, 8,940 km, checked 2026-12-12
+- [Valencia → Kyoto](https://www.happylowcost.com/en/flights/valencia-kyoto/): from 824 € return, usual 828 €, 2 stop(s), Wizz Air Malta, airport Osaka, 10,610 km, checked 2027-01-01
 - [Valencia → Rio de Janeiro](https://www.happylowcost.com/en/flights/valencia-rio-de-janeiro/): from 876 € return, usual 958 €, 3 stop(s), Ryanair, 8,230 km, checked 2026-12-12
-- [Valencia → Bogota](https://www.happylowcost.com/en/flights/valencia-bogota/): from 950 € return, usual 1064 €, 1 stop(s), Iberia Airlines, 8,280 km, checked 2026-12-10
+- [Valencia → Bogota](https://www.happylowcost.com/en/flights/valencia-bogota/): from 962 € return, usual 971 €, 1 stop(s), Iberia Airlines, 8,280 km, checked 2026-12-31
 - [Valencia → Mauritius](https://www.happylowcost.com/en/flights/valencia-mauritius/): from 973 € return, usual 983 €, 2 stop(s), Ryanair, airport Plaisance, 8,990 km, checked 2026-12-11
 - [Vienna → Venice](https://www.happylowcost.com/en/flights/vienna-venice/): from 43 € return, usual 45 €, nonstop, Ryanair, 430 km, checked 2026-10-23
 - [Vienna → Milan](https://www.happylowcost.com/en/flights/vienna-milan/): from 48 € return, usual 68 €, nonstop, Ryanair, 630 km, checked 2026-10-23

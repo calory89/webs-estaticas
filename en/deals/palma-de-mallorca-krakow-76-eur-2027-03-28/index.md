@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €150
 - **Saving:** 49 %
-- **Checked:** 2026-12-31
+- **Checked:** 2027-01-01
 
 ## FAQ
 
 ### How much is the flight from Palma de Mallorca to Krakow?
 
-€76 return with Ryanair, leaving 28 Mar 2027 and coming back 30 Mar 2027. Price last checked on 31 Dec 2026.
+€76 return with Ryanair, leaving 28 Mar 2027 and coming back 30 Mar 2027. Price last checked on 1 Jan 2027.
 
 ### How much do I save?
 
