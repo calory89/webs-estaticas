@@ -214,6 +214,8 @@ const EQ = (() => {
 const GA = 'G-FJKJE77K4V';
 const CLARITY = 'z4eqcmaic7';
 const GA_SNIP = `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA}"></script><script>window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config','${GA}');</script>`;
+/* año del pie al día: claude-ops data/anio/anio.py */
+const YR_SNIP = "<script id=\"eq-yr\">(function(){var Y=new Date().getFullYear();if(Y<2027)return;var R=/((?:\\u00a9|\\(c\\))[\\s.,:]*(?:copyright)?[\\s.,:]*(?:(?:19|20)\\d\\d\\s*[-\\u2013\\u2014]\\s*)?)(20\\d\\d)(?!\\d|\\s*[-\\u2013\\u2014]\\s*\\d)/i,F='footer,[class*=\"footer\" i],[id*=\"footer\" i]',X='script,style,noscript,textarea,pre,code,figure,figcaption,article,blockquote,[contenteditable],[class*=\"leaflet\"],[class*=\"maplibre\"],[class*=\"mapbox\"],.gm-style';function f(){var b=document.body;if(!b)return;var w=document.createTreeWalker(b,4),n,p='',pe=null,l=null,k=0;function s(o){if(+o[0].data.substr(o[1],4)<Y)o[0].data=o[0].data.slice(0,o[1])+Y+o[0].data.slice(o[1]+4)}while(n=w.nextNode()){var d=n.data,e=n.parentElement;if(!e)continue;if(d.indexOf('20')>=0){var q=pe===e?p:'',m=R.exec(q+d),i=m?m.index+m[1].length-q.length:-1;if(i>=0&&!e.closest(X)){var o=[n,i];if(e.closest(F)){k=1;s(o)}else l=o}}if(pe===e)p=(p+d).slice(-30);else{pe=e;p=d.slice(-30)}}if(!k&&l)s(l)}function g(){try{f()}catch(e){}}function t(){setTimeout(g,300);setTimeout(g,2500)}if(document.readyState==='complete')t();else addEventListener('load',t);setTimeout(g,6000);addEventListener('click',t,{passive:true});addEventListener('popstate',t)})()<\/script>";
 const CL_SNIP = `<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY}");</script>`;
 
 /* ---- Supabase: puente a las claves nuevas (11-nov-2026) ----
@@ -294,6 +296,7 @@ async function eqRes(req, res) {
         element(e) {
           e.onEndTag(end => {
             if (st.bd) return; st.bd = true;
+            end.before(YR_SNIP, { html: true });
             if (!st.cl) end.before(CL_SNIP.replace('<script>(function', '<script>if(!window.clarity)(function'), { html: true });
           });
         }
