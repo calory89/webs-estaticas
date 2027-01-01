@@ -2,9 +2,9 @@
 
 The median home on RealHunt costs 1.6 years of average net pay in Germany and 9.3 in Portugal, among the 11 countries with at least 10 homes and Eurostat earnings data. In Germany that is a median asking price of €60,000 against net earnings of €36,535 a year.
 
-Prices: 2,553 homes on RealHunt, 31 December 2026. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
+Prices: 2,553 homes on RealHunt, 1 January 2027. Pay: Eurostat, annual net earnings of a single person without children on the average wage, 2025. These are cheap homes chosen by a person, not each country's average home.
 
-Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.csv
+Updated 1 January 2027. Source: RealHunt, https://realhunt.co/research/years-of-salary (CC BY 4.0). CSV: https://realhunt.co/research/years-of-salary.csv
 
 ## The table
 
@@ -34,4 +34,4 @@ Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/years-o
 
 ## How to cite
 
-RealHunt (2026). How many years of average net pay a cheap home costs, by country (2026). https://realhunt.co/research/years-of-salary
+RealHunt (2027). How many years of average net pay a cheap home costs, by country (2026). https://realhunt.co/research/years-of-salary

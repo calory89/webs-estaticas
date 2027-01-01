@@ -2,9 +2,9 @@
 
 37 of 452 homes on RealHunt with a flood indicator (8%) are marked medium or high, and 8 are marked high. The share is largest in the Dominican Republic (100% of 5), the United States (29% of 42), Greece (21% of 19). No home is marked medium or high in Italy, France, Sweden, Poland, the Netherlands, Germany, Canada, Portugal and Bulgaria.
 
-The indicator is RealHunt's own first check, 31 December 2026: an official flood zone where one is open to query (36 homes, United States), and otherwise a rough reading of height above sea level and distance to the sea and to a large river. It is not an official flood map.
+The indicator is RealHunt's own first check, 1 January 2027: an official flood zone where one is open to query (36 homes, United States), and otherwise a rough reading of height above sea level and distance to the sea and to a large river. It is not an official flood map.
 
-Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/flood-indicator (CC BY 4.0). CSV: https://realhunt.co/research/flood-indicator.csv
+Updated 1 January 2027. Source: RealHunt, https://realhunt.co/research/flood-indicator (CC BY 4.0). CSV: https://realhunt.co/research/flood-indicator.csv
 
 ## The table
 
@@ -37,4 +37,4 @@ Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/flood-i
 
 ## How to cite
 
-RealHunt (2026). Cheap homes and flood risk: share with a medium or high indicator, by country (2026). https://realhunt.co/research/flood-indicator
+RealHunt (2027). Cheap homes and flood risk: share with a medium or high indicator, by country (2026). https://realhunt.co/research/flood-indicator

@@ -1,6 +1,6 @@
 Título: Casas en venta en Austria (4, desde 139.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/austria
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Austria
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota149.000 €Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirioNeudau, Styria150 m² · 2 dorm. · 993 €/m² · 43 días en RealHunt](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k)
-- [La más barataNueva139.000 €Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañasHohentauern, Styria378 m² · 368 €/m² · 13 días en RealHunt](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5)
-- [Más metros por el dineroNueva279.000 €Un amplio jardín y una casita de abejas tradicional en una casaSankt Margareten im Rosental, Kärnten143 m² · 1.951 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
+- [Mejor nota149.000 €Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirioNeudau, Styria150 m² · 2 dorm. · 993 €/m² · 44 días en RealHunt](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k)
+- [La más barataNueva139.000 €Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañasHohentauern, Styria378 m² · 368 €/m² · 14 días en RealHunt](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5)
+- [Más metros por el dineroNueva279.000 €Un amplio jardín y una casita de abejas tradicional en una casaSankt Margareten im Rosental, Kärnten143 m² · 1.951 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
 
 RealHunt tiene hoy 4 casas en venta en Austria, con precios de 139.000 € a 279.000 €. La más barata cuesta 139.000 €: [Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañas en Hohentauern](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5), en Hohentauern (378 m²). El precio mediano es de 197.000 € (1.951 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
@@ -35,16 +35,16 @@ Tamaño mediano
 Mejor nota
 85
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Austria)
 
-- [Nota 85149.000 €Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirioNeudau, Styria150 m² · 2 dorm. · 993 €/m² · 43 días en RealHuntUna espaciosa mitad de casa en un lugar tranquilo y verde en la villa de mercado de Neudau, en la región de spas termales del este de Estiria, con…](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k)
-- [Nota 84Nueva139.000 €Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañasHohentauern, Styria378 m² · 368 €/m² · 13 días en RealHuntDer Scheipplhof, una granja declarada de unos 800 años de antigüedad en Hohentauern, un pequeño pueblo de esquí y senderismo en las montañas…](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5)
-- [Nota 79Nueva279.000 €Un amplio jardín y una casita de abejas tradicional en una casaSankt Margareten im Rosental, Kärnten143 m² · 1.951 €/m² · 4 días en RealHuntEsta casa de seis habitaciones ofrece 143 m² repartidos en tres plantas, con dos baños, sótano y un balcón con vistas a las laderas boscosas.](https://realhunt.co/es/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
-- [Nota 79197.000 €Casa de tres habitaciones completamente renovada con amplia vista en Altruppersdorf, WeinviertelAltruppersdorf, Mistelbach (Lower Austria)81 m² · 2 dorm. · 2.432 €/m² · 40 días en RealHuntUna casa de alrededor de 81 m² de los años 50 en el pueblo de vinos de Altruppersdorf en el Weinviertel, que el agente describe como generalmente…](https://realhunt.co/es/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k)
+- [Nota 85149.000 €Casa adosada de 150 m² completamente renovada con jardín en Neudau, país termal estirioNeudau, Styria150 m² · 2 dorm. · 993 €/m² · 44 días en RealHuntUna espaciosa mitad de casa en un lugar tranquilo y verde en la villa de mercado de Neudau, en la región de spas termales del este de Estiria, con…](https://realhunt.co/es/deal/at-neudau-renovated-semi-detached-house-149k)
+- [Nota 84Nueva139.000 €Granja de 800 años de antigüedad declarada con establo, granero y vistas a las montañasHohentauern, Styria378 m² · 368 €/m² · 14 días en RealHuntDer Scheipplhof, una granja declarada de unos 800 años de antigüedad en Hohentauern, un pequeño pueblo de esquí y senderismo en las montañas…](https://realhunt.co/es/deal/at-hohentauern-farmhouse-139k-rcx5)
+- [Nota 79Nueva279.000 €Un amplio jardín y una casita de abejas tradicional en una casaSankt Margareten im Rosental, Kärnten143 m² · 1.951 €/m² · 5 días en RealHuntEsta casa de seis habitaciones ofrece 143 m² repartidos en tres plantas, con dos baños, sótano y un balcón con vistas a las laderas boscosas.](https://realhunt.co/es/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
+- [Nota 79197.000 €Casa de tres habitaciones completamente renovada con amplia vista en Altruppersdorf, WeinviertelAltruppersdorf, Mistelbach (Lower Austria)81 m² · 2 dorm. · 2.432 €/m² · 41 días en RealHuntUna casa de alrededor de 81 m² de los años 50 en el pueblo de vinos de Altruppersdorf en el Weinviertel, que el agente describe como generalmente…](https://realhunt.co/es/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k)
 
 ### Compara las 4 viviendas, de más barata a más cara
 
@@ -107,4 +107,4 @@ Estos anuncios proceden de willhaben.at (2), green-acres.at (1), green-acres.fr 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Austria](https://realhunt.co/es/sitemap/austria)
 
 ---
-Fuente: https://realhunt.co/es/homes/austria (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/austria (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

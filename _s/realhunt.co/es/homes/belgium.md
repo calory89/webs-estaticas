@@ -1,6 +1,6 @@
 Título: Casas en venta en Bélgica (4, desde 99.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/belgium
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Bélgica
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota99.000 €Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, LiejaHerstal, Liège199 m² · 4 dorm. · 497 €/m² · 28 días en RealHunt](https://realhunt.co/es/deal/be-herstal-house-99k-wi6v)
-- [La más barataNueva199.000 €Casa espaciosa con jardín, terraza y dormitorio de 35 m² en la planta superior cerca del centro de HerstalHerstal, Liège176 m² · 3 dorm. · 1.131 €/m² · 11 días en RealHunt](https://realhunt.co/es/deal/be-herstal-house-199k-3vmd)
-- [Más metros por el dinero249.900 €Piso de 112 m² renovado en el centro de la ciudad con calificación energética AMarche-en-Famenne, Luxembourg province112 m² · 1 dorm. · 2.231 €/m² · 41 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
+- [Mejor nota99.000 €Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, LiejaHerstal, Liège199 m² · 4 dorm. · 497 €/m² · 29 días en RealHunt](https://realhunt.co/es/deal/be-herstal-house-99k-wi6v)
+- [La más barataNueva199.000 €Casa espaciosa con jardín, terraza y dormitorio de 35 m² en la planta superior cerca del centro de HerstalHerstal, Liège176 m² · 3 dorm. · 1.131 €/m² · 12 días en RealHunt](https://realhunt.co/es/deal/be-herstal-house-199k-3vmd)
+- [Más metros por el dinero249.900 €Piso de 112 m² renovado en el centro de la ciudad con calificación energética AMarche-en-Famenne, Luxembourg province112 m² · 1 dorm. · 2.231 €/m² · 42 días en RealHuntCuota de comunidad no indicada](https://realhunt.co/es/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
 
 RealHunt tiene hoy 4 casas en venta en Bélgica, con precios de 99.000 € a 259.000 €. La más barata cuesta 99.000 €: [Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, Lieja](https://realhunt.co/es/deal/be-herstal-house-99k-wi6v), en Herstal (199 m², 4 dormitorios). El precio mediano es de 249.900 € (2.231 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
@@ -35,16 +35,16 @@ Tamaño mediano
 Mejor nota
 91
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Belgium)
 
-- [Nota 9199.000 €Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, LiejaHerstal, Liège199 m² · 4 dorm. · 497 €/m² · 28 días en RealHuntUna casa situada en un parque ajardinado de 2.773 m² con árboles maduros y sin vecinos colindantes, con varias terrazas soleadas.](https://realhunt.co/es/deal/be-herstal-house-99k-wi6v)
-- [Nota 83Nueva199.000 €Casa espaciosa con jardín, terraza y dormitorio de 35 m² en la planta superior cerca del centro de HerstalHerstal, Liège176 m² · 3 dorm. · 1.131 €/m² · 11 días en RealHuntUna casa espaciosa de 176 m² en una parcela de 225 m² muy cerca del centro de Herstal, cerca de Lieja.](https://realhunt.co/es/deal/be-herstal-house-199k-3vmd)
-- [Nota 78249.900 €Piso de 112 m² renovado en el centro de la ciudad con calificación energética AMarche-en-Famenne, Luxembourg province112 m² · 1 dorm. · 2.231 €/m² · 41 días en RealHuntCuota de comunidad no indicadaUn piso grande de aproximadamente 112 m² en el corazón de Marche-en-Famenne, renovado en 2017 y descrito como listo para mudarse.](https://realhunt.co/es/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
-- [Nota 75Nueva259.000 €Terraza al sur y vistas despejadas en un chaletHeure, Namur80 m² · 2 dorm. · 3.238 €/m² · 4 días en RealHuntEste chalet ofrece unos 80 m² de superficie habitable, con zona de estar y cocina, un dormitorio en la planta baja, un baño y un altillo abierto…](https://realhunt.co/es/deal/be-heure-chalet-259k-vyasxf)
+- [Nota 9199.000 €Casa de 4 dormitorios con anexo en un parque privado de 2.773 m² en Herstal, LiejaHerstal, Liège199 m² · 4 dorm. · 497 €/m² · 29 días en RealHuntUna casa situada en un parque ajardinado de 2.773 m² con árboles maduros y sin vecinos colindantes, con varias terrazas soleadas.](https://realhunt.co/es/deal/be-herstal-house-99k-wi6v)
+- [Nota 83Nueva199.000 €Casa espaciosa con jardín, terraza y dormitorio de 35 m² en la planta superior cerca del centro de HerstalHerstal, Liège176 m² · 3 dorm. · 1.131 €/m² · 12 días en RealHuntUna casa espaciosa de 176 m² en una parcela de 225 m² muy cerca del centro de Herstal, cerca de Lieja.](https://realhunt.co/es/deal/be-herstal-house-199k-3vmd)
+- [Nota 78249.900 €Piso de 112 m² renovado en el centro de la ciudad con calificación energética AMarche-en-Famenne, Luxembourg province112 m² · 1 dorm. · 2.231 €/m² · 42 días en RealHuntCuota de comunidad no indicadaUn piso grande de aproximadamente 112 m² en el corazón de Marche-en-Famenne, renovado en 2017 y descrito como listo para mudarse.](https://realhunt.co/es/deal/be-marche-en-famenne-renovated-112m2-flat-energy-a-250k)
+- [Nota 75Nueva259.000 €Terraza al sur y vistas despejadas en un chaletHeure, Namur80 m² · 2 dorm. · 3.238 €/m² · 5 días en RealHuntEste chalet ofrece unos 80 m² de superficie habitable, con zona de estar y cocina, un dormitorio en la planta baja, un baño y un altillo abierto…](https://realhunt.co/es/deal/be-heure-chalet-259k-vyasxf)
 
 ### Compara las 4 viviendas, de más barata a más cara
 
@@ -108,4 +108,4 @@ Estos anuncios proceden de green-acres.be (2), green-acres.fr (2). RealHunt no e
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Bélgica](https://realhunt.co/es/sitemap/belgium)
 
 ---
-Fuente: https://realhunt.co/es/homes/belgium (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/belgium (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

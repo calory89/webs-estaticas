@@ -1,6 +1,6 @@
 Title: Houses for sale in Estonia (24, from €29,000) · RealHunt
 URL: https://realhunt.co/homes/estonia
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Estonia
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 28 days on RealHunt](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
-- [Cheapest€29,0001909 Estonian farmhouse on 0.6 ha in Aidu villageAidu, Jõgeva County135 m² · 2 bed · €215/m² · 18 days on RealHunt](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa)
-- [Most space for the money€29,900Log summer house on a 2,900 m² plot in Kuura, Lääne-VirumaaKuura, Viru-Nigula125 m² · 3 bed · €239/m² · 17 days on RealHunt](https://realhunt.co/deal/ee-kuura-house-30k-u0pd)
+- [Best score€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 29 days on RealHunt](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
+- [Cheapest€29,0001909 Estonian farmhouse on 0.6 ha in Aidu villageAidu, Jõgeva County135 m² · 2 bed · €215/m² · 19 days on RealHunt](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa)
+- [Most space for the money€29,900Log summer house on a 2,900 m² plot in Kuura, Lääne-VirumaaKuura, Viru-Nigula125 m² · 3 bed · €239/m² · 18 days on RealHunt](https://realhunt.co/deal/ee-kuura-house-30k-u0pd)
 
 RealHunt lists 24 houses for sale in Estonia today, priced from €29,000 to €298,000. The cheapest costs €29,000: [1909 Estonian farmhouse on 0.6 ha in Aidu village](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa), in Aidu (135 m², 2 bedrooms). The median price is €85,000 (€627/m²), against €140,775 (€940/m²) for the 4483 homes on RealHunt in 47 countries.
 Can you buy here? Read this first
@@ -45,7 +45,7 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 31 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Jan 2027. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### By budget
 
@@ -53,30 +53,30 @@ Data of 31 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Estonia)
 
-- [Score 93€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 28 days on RealHuntA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
-- [Score 92€39,900Old log house with a sauna on 0.8 hectaresÕruste, Valga123 m² · 3 bed · €324/m² · 25 days on RealHuntA country home on a well-kept 0.8-hectare plot in Õruste, with an old log house, a sauna, a greenhouse and outbuildings, fruit trees, flowers and…](https://realhunt.co/deal/ee-oruste-house-40k-zbi9)
-- [Score 92€98,000Stone farmhouse with fireplace, sauna house and 7,235 m² of land on SaaremaaTammese, Saaremaa213 m² · 2 bed · €460/m² · 28 days on RealHuntA 1995 stone house on a historic farmstead (first records from 1699) on the quiet Tagamõisa peninsula of Saaremaa island.](https://realhunt.co/deal/ee-tammese-house-98k-ryco)
-- [Score 91€79,000Two-storey family house with garden and well, 550 m from the centre of Suure-JaaniSuure-Jaani, Viljandimaa197 m² · €401/m² · 28 days on RealHuntA two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools…](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75)
-- [Score 91€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 25 days on RealHuntA log house built in the 1930s and kept largely in its original form in Nina village, right by Lake Peipus, on a 2,465 m² plot with a separate 16…](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
-- [Score 90€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 25 days on RealHuntA characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a…](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
-- [Score 90€29,0001909 Estonian farmhouse on 0.6 ha in Aidu villageAidu, Jõgeva County135 m² · 2 bed · €215/m² · 18 days on RealHuntA 1909 rehielamu-type farmhouse of 135 m² in Aidu village, Põltsamaa parish, on about 5,900 m² of land by the Jõgeva road, with 3 rooms, a…](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa)
-- [Score 86€29,900Log summer house on a 2,900 m² plot in Kuura, Lääne-VirumaaKuura, Viru-Nigula125 m² · 3 bed · €239/m² · 17 days on RealHuntAn authentic log house of 125 m² with 3 bedrooms, built around the 1940s and 1950s, on a 2,910 m² plot in the village of Kuura.](https://realhunt.co/deal/ee-kuura-house-30k-u0pd)
-- [Score 86€75,000Old barn-dwelling summer house with a renovation plan on 7,800 m²Ridaküla, Kadrina270 m² · 2 bed · €278/m² · 17 days on RealHuntAn old Estonian barn-dwelling (rehielamu) of about 270 m² in Ridaküla, Kadrina parish, on 7,800 m² of land, used now as a summer house, with 3…](https://realhunt.co/deal/ee-ridakula-farmhouse-75k-dpfe)
-- [Score 86€40,000Part of a house with two flats and a big gardenVändra, Pärnumaa130 m² · €308/m² · 17 days on RealHuntA 130 m² part of a house with two separate flats, each with its own entrance, on a 2,170 m² plot in green Vändra.](https://realhunt.co/deal/ee-vandra-house-40k-3pdp)
-- [Score 84€79,000Historic farmhouse with gardenEassalu, Pärnu linn126 m² · €627/m² · 21 days on RealHuntThis historic farmhouse has 126 m² of living area and 45,510 sq ft of land.](https://realhunt.co/deal/ee-eassalu-historic-farmhouse-garden-79k)
-- [Score 82€58,000Log house with a sunny terrace on 2,300 m² near KuressaareTõlluste, Saaremaa103 m² · 3 bed · €563/m² · 17 days on RealHuntA log house with a veranda and 103 m² of living space, 18 km from Kuressaare on Saaremaa, in a private spot on a 2,330 m² fenced plot with tall…](https://realhunt.co/deal/ee-tolluste-house-58k-jwrj)
-- [Score 80New€69,900A secluded timber farmhouse with saunaMõndavere, Lääne-Viru111 m² · 3 bed · €630/m² · 4 days on RealHuntThis three-bedroom timber home has sound log walls and an original stone foundation, with an open attic, separate pantry and cellar.](https://realhunt.co/deal/ee-mondavere-farmhouse-70k-pexdpu)
-- [Score 80New€184,000Six rooms and generous grounds in a houseRakvere, Lääne-Viru302 m² · 4 bed · €609/m² · 4 days on RealHuntThis six-room house has 302 m² of living space, four bedrooms and one bathroom.](https://realhunt.co/deal/ee-rakvere-house-184k-u3feti)
-- [Score 80€85,900House on a 2,260 m² plot near Lake TamulaVõru, Võrumaa114 m² · €754/m² · 17 days on RealHuntA 114 m² house with 5 rooms on Kreutzwaldi street in Võru, on a 2,260 m² plot near Lake Tamula, 10 minutes' walk from the centre, ready for…](https://realhunt.co/deal/ee-voru-house-86k-iz7c)
-- [Score 80€119,000Wooden house with a pond and forest landPõlendmaa, Pärnu County120 m² · 1 bed · €992/m² · 21 days on RealHuntThis 1923 wooden house has two rooms and a veranda on the ground floor, plus a shower room and sauna room.](https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k)
-- [Score 78New€235,000Year-round log chalet with private grounds near the seaLõu, Saare89 m² · 3 bed · €2,640/m² · 4 days on RealHuntThis 89.2 m² log home has three bedrooms, an open-plan kitchen and dining area, a sauna and one bathroom.](https://realhunt.co/deal/ee-lou-chalet-235k-3zwgju)
-- [Score 77€190,0006-room farmhouse with pond views and 8.5 acresKirikuküla, Tõrva vald137 m² · 6 bed · €1,387/m² · 21 days on RealHuntThe 137 m² home has six rooms across two floors, including a kitchen and a WC-shower room.](https://realhunt.co/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k)
-- [Score 76New€85,000A cared-for woodland farmhouseVilivalla, Harjumaa50 m² · €1,700/m² · 4 days on RealHuntThis 50 m², three-room home has been carefully refreshed, with a bathroom, water, an air-source heat pump, a stove and a masonry heater.](https://realhunt.co/deal/ee-vilivalla-farmhouse-85k-mbc787)
-- [Score 76€229,0003-bedroom log cottage with garden near the beachPihlaspea, Haljala vald88 m² · 3 bed · €2,602/m² · 21 days on RealHuntThis two-level log summer house has three bedrooms and can be used year-round.](https://realhunt.co/deal/ee-pihlaspea-log-cottage-near-beach-229k)
-- [Score 75New€220,000Remodeled home on a generous plotTallinn, Harjumaa118 m² · €1,864/m² · 4 days on RealHuntThis 1947 two-storey semi-detached home has 118 m² of living area and four rooms on a 1,924 m² plot in the Nõmme district.](https://realhunt.co/deal/ee-tallinn-townhouse-220k-893)
-- [Score 74New€149,000Modern architect-designed house with saunaVõru, Võrumaa47 m² · 1 bed · €3,170/m² · 4 days on RealHuntCompleted in 2022, this furnished 47 m² home has a bedroom, an open-plan living room and kitchen, a bathroom with sauna, and a separate toilet.](https://realhunt.co/deal/ee-voru-house-149k-58erzw)
-- [Score 73New€274,438Bright open-plan living on a generous plot in a houseRakvere, Lääne-Viru127 m² · 4 bed · €2,161/m² · 4 days on RealHuntThis contemporary five-room house has 127 m² of living space, four bedrooms and one bathroom.](https://realhunt.co/deal/ee-rakvere-house-274k-kgabh0)
-- [Score 73New€298,000Renovated exterior and upgraded heating in a houseTallinn, Harjumaa75 m² · 3 bed · €3,973/m² · 4 days on RealHuntThe 75 m² home has four rooms, three bedrooms and one bathroom, with a 1,054 m² plot.](https://realhunt.co/deal/ee-tallinn-house-298k-duje1g)
+- [Score 93€54,0003-room stone house with garage, garden and greenhouse near the lakePõltsamaa, Jõgevamaa183 m² · €295/m² · 29 days on RealHuntA 1970 stone house in a quiet street of single-family homes in Põltsamaa, close to the lake.](https://realhunt.co/deal/ee-poltsamaa-house-54k-yzds)
+- [Score 92€39,900Old log house with a sauna on 0.8 hectaresÕruste, Valga123 m² · 3 bed · €324/m² · 26 days on RealHuntA country home on a well-kept 0.8-hectare plot in Õruste, with an old log house, a sauna, a greenhouse and outbuildings, fruit trees, flowers and…](https://realhunt.co/deal/ee-oruste-house-40k-zbi9)
+- [Score 92€98,000Stone farmhouse with fireplace, sauna house and 7,235 m² of land on SaaremaaTammese, Saaremaa213 m² · 2 bed · €460/m² · 29 days on RealHuntA 1995 stone house on a historic farmstead (first records from 1699) on the quiet Tagamõisa peninsula of Saaremaa island.](https://realhunt.co/deal/ee-tammese-house-98k-ryco)
+- [Score 91€79,000Two-storey family house with garden and well, 550 m from the centre of Suure-JaaniSuure-Jaani, Viljandimaa197 m² · €401/m² · 29 days on RealHuntA two-storey family house 550 m from the centre of Suure-Jaani, a small town with a public lake beach, a spa centre with pools and saunas, schools…](https://realhunt.co/deal/ee-suure-jaani-house-79k-0o75)
+- [Score 91€49,0001930s log house with a sauna by Lake PeipusNina, Peipsiääre152 m² · €322/m² · 26 days on RealHuntA log house built in the 1930s and kept largely in its original form in Nina village, right by Lake Peipus, on a 2,465 m² plot with a separate 16…](https://realhunt.co/deal/ee-nina-house-49k-kq6p)
+- [Score 90€35,000Characterful house with a 2,200 m² garden near the lakePuka, Otepää134 m² · 1 bed · €261/m² · 26 days on RealHuntA characterful 134 m² house with 4 rooms in the quiet small town of Puka near Otepää, on a 2,192 m² plot with plenty of privacy and greenery and a…](https://realhunt.co/deal/ee-puka-house-35k-a8ow)
+- [Score 90€29,0001909 Estonian farmhouse on 0.6 ha in Aidu villageAidu, Jõgeva County135 m² · 2 bed · €215/m² · 19 days on RealHuntA 1909 rehielamu-type farmhouse of 135 m² in Aidu village, Põltsamaa parish, on about 5,900 m² of land by the Jõgeva road, with 3 rooms, a…](https://realhunt.co/deal/ee-poltsamaa-farmhouse-29k-l7pa)
+- [Score 86€29,900Log summer house on a 2,900 m² plot in Kuura, Lääne-VirumaaKuura, Viru-Nigula125 m² · 3 bed · €239/m² · 18 days on RealHuntAn authentic log house of 125 m² with 3 bedrooms, built around the 1940s and 1950s, on a 2,910 m² plot in the village of Kuura.](https://realhunt.co/deal/ee-kuura-house-30k-u0pd)
+- [Score 86€75,000Old barn-dwelling summer house with a renovation plan on 7,800 m²Ridaküla, Kadrina270 m² · 2 bed · €278/m² · 18 days on RealHuntAn old Estonian barn-dwelling (rehielamu) of about 270 m² in Ridaküla, Kadrina parish, on 7,800 m² of land, used now as a summer house, with 3…](https://realhunt.co/deal/ee-ridakula-farmhouse-75k-dpfe)
+- [Score 86€40,000Part of a house with two flats and a big gardenVändra, Pärnumaa130 m² · €308/m² · 18 days on RealHuntA 130 m² part of a house with two separate flats, each with its own entrance, on a 2,170 m² plot in green Vändra.](https://realhunt.co/deal/ee-vandra-house-40k-3pdp)
+- [Score 84€79,000Historic farmhouse with gardenEassalu, Pärnu linn126 m² · €627/m² · 22 days on RealHuntThis historic farmhouse has 126 m² of living area and 45,510 sq ft of land.](https://realhunt.co/deal/ee-eassalu-historic-farmhouse-garden-79k)
+- [Score 82€58,000Log house with a sunny terrace on 2,300 m² near KuressaareTõlluste, Saaremaa103 m² · 3 bed · €563/m² · 18 days on RealHuntA log house with a veranda and 103 m² of living space, 18 km from Kuressaare on Saaremaa, in a private spot on a 2,330 m² fenced plot with tall…](https://realhunt.co/deal/ee-tolluste-house-58k-jwrj)
+- [Score 80New€69,900A secluded timber farmhouse with saunaMõndavere, Lääne-Viru111 m² · 3 bed · €630/m² · 5 days on RealHuntThis three-bedroom timber home has sound log walls and an original stone foundation, with an open attic, separate pantry and cellar.](https://realhunt.co/deal/ee-mondavere-farmhouse-70k-pexdpu)
+- [Score 80New€184,000Six rooms and generous grounds in a houseRakvere, Lääne-Viru302 m² · 4 bed · €609/m² · 5 days on RealHuntThis six-room house has 302 m² of living space, four bedrooms and one bathroom.](https://realhunt.co/deal/ee-rakvere-house-184k-u3feti)
+- [Score 80€85,900House on a 2,260 m² plot near Lake TamulaVõru, Võrumaa114 m² · €754/m² · 18 days on RealHuntA 114 m² house with 5 rooms on Kreutzwaldi street in Võru, on a 2,260 m² plot near Lake Tamula, 10 minutes' walk from the centre, ready for…](https://realhunt.co/deal/ee-voru-house-86k-iz7c)
+- [Score 80€119,000Wooden house with a pond and forest landPõlendmaa, Pärnu County120 m² · 1 bed · €992/m² · 22 days on RealHuntThis 1923 wooden house has two rooms and a veranda on the ground floor, plus a shower room and sauna room.](https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k)
+- [Score 78New€235,000Year-round log chalet with private grounds near the seaLõu, Saare89 m² · 3 bed · €2,640/m² · 5 days on RealHuntThis 89.2 m² log home has three bedrooms, an open-plan kitchen and dining area, a sauna and one bathroom.](https://realhunt.co/deal/ee-lou-chalet-235k-3zwgju)
+- [Score 77€190,0006-room farmhouse with pond views and 8.5 acresKirikuküla, Tõrva vald137 m² · 6 bed · €1,387/m² · 22 days on RealHuntThe 137 m² home has six rooms across two floors, including a kitchen and a WC-shower room.](https://realhunt.co/deal/ee-kirikukula-farmhouse-pond-views-mature-trees-190k)
+- [Score 76New€85,000A cared-for woodland farmhouseVilivalla, Harjumaa50 m² · €1,700/m² · 5 days on RealHuntThis 50 m², three-room home has been carefully refreshed, with a bathroom, water, an air-source heat pump, a stove and a masonry heater.](https://realhunt.co/deal/ee-vilivalla-farmhouse-85k-mbc787)
+- [Score 76€229,0003-bedroom log cottage with garden near the beachPihlaspea, Haljala vald88 m² · 3 bed · €2,602/m² · 22 days on RealHuntThis two-level log summer house has three bedrooms and can be used year-round.](https://realhunt.co/deal/ee-pihlaspea-log-cottage-near-beach-229k)
+- [Score 75New€220,000Remodeled home on a generous plotTallinn, Harjumaa118 m² · €1,864/m² · 5 days on RealHuntThis 1947 two-storey semi-detached home has 118 m² of living area and four rooms on a 1,924 m² plot in the Nõmme district.](https://realhunt.co/deal/ee-tallinn-townhouse-220k-893)
+- [Score 74New€149,000Modern architect-designed house with saunaVõru, Võrumaa47 m² · 1 bed · €3,170/m² · 5 days on RealHuntCompleted in 2022, this furnished 47 m² home has a bedroom, an open-plan living room and kitchen, a bathroom with sauna, and a separate toilet.](https://realhunt.co/deal/ee-voru-house-149k-58erzw)
+- [Score 73New€274,438Bright open-plan living on a generous plot in a houseRakvere, Lääne-Viru127 m² · 4 bed · €2,161/m² · 5 days on RealHuntThis contemporary five-room house has 127 m² of living space, four bedrooms and one bathroom.](https://realhunt.co/deal/ee-rakvere-house-274k-kgabh0)
+- [Score 73New€298,000Renovated exterior and upgraded heating in a houseTallinn, Harjumaa75 m² · 3 bed · €3,973/m² · 5 days on RealHuntThe 75 m² home has four rooms, three bedrooms and one bathroom, with a 1,054 m² plot.](https://realhunt.co/deal/ee-tallinn-house-298k-duje1g)
 
 ### Compare the 24 homes, cheapest first
 
@@ -217,4 +217,4 @@ These listings come from ee.green-acres.com (10), green-acres.fr (9), green-acre
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Estonia](https://realhunt.co/sitemap/estonia)
 
 ---
-Source: https://realhunt.co/homes/estonia (RealHunt, 2026-12-31). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/estonia (RealHunt, 2027-01-01). Licence CC BY 4.0: quote it with a link to the page.

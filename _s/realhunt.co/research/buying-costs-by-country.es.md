@@ -4,7 +4,7 @@ De 37 países y destinos, los impuestos y gastos que se pagan además del precio
 
 Impuesto de transmisiones o IVA, actos jurídicos, notaría, registro y abogado, como porcentaje del precio. Recopilado de las fuentes enlazadas en cada país; información general, no asesoramiento fiscal.
 
-Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/buying-costs-by-country (CC BY 4.0). CSV: https://realhunt.co/research/buying-costs-by-country.es.csv
+Actualizado el 1 de enero de 2027. Fuente: RealHunt, https://realhunt.co/es/research/buying-costs-by-country (CC BY 4.0). CSV: https://realhunt.co/research/buying-costs-by-country.es.csv
 
 ## La tabla
 
@@ -57,4 +57,4 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Cómo citar
 
-RealHunt (2026). Gastos de compra de una vivienda por país: impuestos y gastos además del precio (2026). https://realhunt.co/es/research/buying-costs-by-country
+RealHunt (2027). Gastos de compra de una vivienda por país: impuestos y gastos además del precio (2026). https://realhunt.co/es/research/buying-costs-by-country

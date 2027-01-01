@@ -2,9 +2,9 @@
 
 Entre las 195 regiones con al menos 5 casas en RealHunt, la nota mediana más alta está en Hjørring, Dinamarca (94, precio mediano de 33.499 €); Santa Cruz de la Sierra, Bolivia (93, precio mediano de 69.086 €); Løkken, Dinamarca (93, precio mediano de 46.917 €).
 
-La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 31 de diciembre de 2026.
+La nota es la calificación propia de RealHunt, de 70 a 98, hecha con 11 notas parciales como precio, espacio, estado, agua, clima y aeropuerto. 1 de enero de 2027.
 
-Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
+Actualizado el 1 de enero de 2027. Fuente: RealHunt, https://realhunt.co/es/research/best-scored-regions (CC BY 4.0). CSV: https://realhunt.co/research/best-scored-regions.es.csv
 
 ## La tabla
 
@@ -216,4 +216,4 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Cómo citar
 
-RealHunt (2026). Las regiones con mejor nota para comprar una casa barata (2026). https://realhunt.co/es/research/best-scored-regions
+RealHunt (2027). Las regiones con mejor nota para comprar una casa barata (2026). https://realhunt.co/es/research/best-scored-regions

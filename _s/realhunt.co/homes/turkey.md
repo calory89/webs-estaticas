@@ -1,6 +1,6 @@
 Title: Houses for sale in Turkey (4, from €160,000) · RealHunt
 URL: https://realhunt.co/homes/turkey
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Turkey
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€160,000Furnished 4-bedroom house with garden and terraceKadriye, Antalya195 m² · 4 bed · €821/m² · 32 days on RealHunt](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [Cheapest€185,000Move-in ready furnished 3-bedroom villa with pool and plotBelek, Antalya210 m² · 3 bed · €881/m² · 33 days on RealHunt](https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Most space for the moneyNew€250,000Furnished villa with a private pool and fireplaceDöşemealtı, Antalya230 m² · 3 bed · €1,087/m² · 4 days on RealHunt](https://realhunt.co/deal/tr-dosemealt-villa-250k-gehepi)
+- [Best score€160,000Furnished 4-bedroom house with garden and terraceKadriye, Antalya195 m² · 4 bed · €821/m² · 33 days on RealHunt](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [Cheapest€185,000Move-in ready furnished 3-bedroom villa with pool and plotBelek, Antalya210 m² · 3 bed · €881/m² · 34 days on RealHunt](https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Most space for the moneyNew€250,000Furnished villa with a private pool and fireplaceDöşemealtı, Antalya230 m² · 3 bed · €1,087/m² · 5 days on RealHunt](https://realhunt.co/deal/tr-dosemealt-villa-250k-gehepi)
 
 RealHunt lists 4 houses for sale in Turkey today, priced from €160,000 to €250,000. The cheapest costs €160,000: [Furnished 4-bedroom house with garden and terrace in Kadriye, Antalya](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k), in Kadriye (195 m², 4 bedrooms). The median price is €250,000 (€1,087/m²), against €140,775 (€940/m²) for the 4483 homes on RealHunt in 47 countries.
 
@@ -38,16 +38,16 @@ Top score
 Buying costs
 2–5%
 
-Data of 31 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Jan 2027. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Turkey)
 
-- [Score 90€160,000Furnished 4-bedroom house with garden and terraceKadriye, Antalya195 m² · 4 bed · €821/m² · 32 days on RealHuntThe fully furnished home is ready to move in and offers 4 bedrooms and 3 bathrooms across 160 m² of usable area on a 295 m² plot.](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [Score 89€185,000Move-in ready furnished 3-bedroom villa with pool and plotBelek, Antalya210 m² · 3 bed · €881/m² · 33 days on RealHuntThis move-in ready semi-detached villa is fully furnished and ready to live in.](https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Score 84New€250,000Three-bedroom villa with a shared pool near Belek BeachBelek, Antalya210 m² · 3 bed · €1,190/m² · 4 days on RealHuntThis three-bedroom semi-detached home has 210 m² of living space, four bathrooms, a living room and a dressing room.](https://realhunt.co/deal/tr-belek-villa-250k-etb6np)
-- [Score 83New€250,000Furnished villa with a private pool and fireplaceDöşemealtı, Antalya230 m² · 3 bed · €1,087/m² · 4 days on RealHuntThis furnished detached home has 230 m² of living space, three bedrooms, two living rooms, a separate kitchen and two balconies.](https://realhunt.co/deal/tr-dosemealt-villa-250k-gehepi)
+- [Score 90€160,000Furnished 4-bedroom house with garden and terraceKadriye, Antalya195 m² · 4 bed · €821/m² · 33 days on RealHuntThe fully furnished home is ready to move in and offers 4 bedrooms and 3 bathrooms across 160 m² of usable area on a 295 m² plot.](https://realhunt.co/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [Score 89€185,000Move-in ready furnished 3-bedroom villa with pool and plotBelek, Antalya210 m² · 3 bed · €881/m² · 34 days on RealHuntThis move-in ready semi-detached villa is fully furnished and ready to live in.](https://realhunt.co/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Score 84New€250,000Three-bedroom villa with a shared pool near Belek BeachBelek, Antalya210 m² · 3 bed · €1,190/m² · 5 days on RealHuntThis three-bedroom semi-detached home has 210 m² of living space, four bathrooms, a living room and a dressing room.](https://realhunt.co/deal/tr-belek-villa-250k-etb6np)
+- [Score 83New€250,000Furnished villa with a private pool and fireplaceDöşemealtı, Antalya230 m² · 3 bed · €1,087/m² · 5 days on RealHuntThis furnished detached home has 230 m² of living space, three bedrooms, two living rooms, a separate kitchen and two balconies.](https://realhunt.co/deal/tr-dosemealt-villa-250k-gehepi)
 
 ### Compare the 4 homes, cheapest first
 
@@ -125,4 +125,4 @@ These listings come from green-acres.fr (2), tr.green-acres.com (2). RealHunt is
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Turkey](https://realhunt.co/sitemap/turkey)
 
 ---
-Source: https://realhunt.co/homes/turkey (RealHunt, 2026-12-31). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/turkey (RealHunt, 2027-01-01). Licence CC BY 4.0: quote it with a link to the page.

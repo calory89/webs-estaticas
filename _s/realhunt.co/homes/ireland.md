@@ -1,6 +1,6 @@
 Title: Houses for sale in Ireland (6, from €170,000) · RealHunt
 URL: https://realhunt.co/homes/ireland
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Ireland
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 41 days on RealHunt](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [CheapestNew€175,000Ox Mountain Views and Freehold CottageCloongoonagh, Sligo131 m² · 3 bed · €1,336/m² · 4 days on RealHunt](https://realhunt.co/deal/ie-cloongoonagh-cottage-175k-2747)
-- [Most space for the money€230,000Three-bed marina-view apartment with roof terrace and boat berthLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 41 days on RealHuntCommunity fee €169 a month](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Best score€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 42 days on RealHunt](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [CheapestNew€175,000Ox Mountain Views and Freehold CottageCloongoonagh, Sligo131 m² · 3 bed · €1,336/m² · 5 days on RealHunt](https://realhunt.co/deal/ie-cloongoonagh-cottage-175k-2747)
+- [Most space for the money€230,000Three-bed marina-view apartment with roof terrace and boat berthLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 42 days on RealHuntCommunity fee €169 a month](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
 
 RealHunt lists 6 houses for sale in Ireland today, priced from €170,000 to €275,000. The cheapest costs €170,000: [Renovated village house with an A3 energy rating near Killala harbour, Mayo](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k), in Killala (95 m², 1 bedroom). The median price is €230,000 (€1,901/m²), against €140,775 (€940/m²) for the 4483 homes on RealHunt in 47 countries.
 
@@ -38,18 +38,18 @@ Top score
 Buying costs
 2.5–3.5%
 
-Data of 31 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Jan 2027. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 6 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/ireland/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Ireland)
 
-- [Score 83€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 41 days on RealHuntA recently renovated two-storey house on Gore Street in the centre of Killala, a short stroll from the harbour on Killala Bay.](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
-- [Score 80€230,000Sea-view two-bed end-of-terrace house above the Atlantic in Kilkieran, ConnemaraKilkieran, County Galway102 m² · 2 bed · €2,255/m² · 41 days on RealHuntAn end-of-terrace house in a small, tidy development on a raised site above the Atlantic near Kilkieran village in Connemara, with wide sea views.](https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
-- [Score 80€230,000Three-bed marina-view apartment with roof terrace and boat berthLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 41 days on RealHuntCommunity fee €169 a monthA 121 m² three-bedroom apartment for €230,000, sold fully furnished, with a private marina berth included.](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
-- [Score 77New€175,000Ox Mountain Views and Freehold CottageCloongoonagh, Sligo131 m² · 3 bed · €1,336/m² · 4 days on RealHuntThis detached cottage has three bedrooms, a sitting room, a kitchen and dining area, a utility room, and a bathroom and toilet.](https://realhunt.co/deal/ie-cloongoonagh-cottage-175k-2747)
-- [Score 77€220,000Ground-floor two-bed flat with an en suite, a walk from Tramore beach, WaterfordTramore, County Waterford76 m² · 2 bed · €2,895/m² · 41 days on RealHuntCommunity fee €85 a monthA ground-floor flat in the Pebble Beach development in Tramore, within walking distance of the beach and promenade, set among lawns with views of…](https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
-- [Score 76New€275,000Modern three-bedroom house with a covered patioCastlerea, Roscommon3 bed · 4 days on RealHuntThis three-bedroom home has a bright living room, a modern equipped kitchen and a modern bathroom.](https://realhunt.co/deal/ie-castlerea-house-275k-5oyc63)
+- [Score 83€170,000Renovated village house with an A3 energy rating near Killala harbour, MayoKillala, County Mayo95 m² · 1 bed · €1,789/m² · 42 days on RealHuntA recently renovated two-storey house on Gore Street in the centre of Killala, a short stroll from the harbour on Killala Bay.](https://realhunt.co/deal/ie-killala-renovated-village-house-a3-energy-170k)
+- [Score 80€230,000Sea-view two-bed end-of-terrace house above the Atlantic in Kilkieran, ConnemaraKilkieran, County Galway102 m² · 2 bed · €2,255/m² · 42 days on RealHuntAn end-of-terrace house in a small, tidy development on a raised site above the Atlantic near Kilkieran village in Connemara, with wide sea views.](https://realhunt.co/deal/ie-kilkieran-connemara-sea-view-two-bed-house-230k)
+- [Score 80€230,000Three-bed marina-view apartment with roof terrace and boat berthLeitrim Village, County Leitrim121 m² · 3 bed · €1,901/m² · 42 days on RealHuntCommunity fee €169 a monthA 121 m² three-bedroom apartment for €230,000, sold fully furnished, with a private marina berth included.](https://realhunt.co/deal/ie-leitrim-village-marina-view-apartment-berth-230k)
+- [Score 77New€175,000Ox Mountain Views and Freehold CottageCloongoonagh, Sligo131 m² · 3 bed · €1,336/m² · 5 days on RealHuntThis detached cottage has three bedrooms, a sitting room, a kitchen and dining area, a utility room, and a bathroom and toilet.](https://realhunt.co/deal/ie-cloongoonagh-cottage-175k-2747)
+- [Score 77€220,000Ground-floor two-bed flat with an en suite, a walk from Tramore beach, WaterfordTramore, County Waterford76 m² · 2 bed · €2,895/m² · 42 days on RealHuntCommunity fee €85 a monthA ground-floor flat in the Pebble Beach development in Tramore, within walking distance of the beach and promenade, set among lawns with views of…](https://realhunt.co/deal/ie-tramore-ground-floor-two-bed-flat-near-beach-220k)
+- [Score 76New€275,000Modern three-bedroom house with a covered patioCastlerea, Roscommon3 bed · 5 days on RealHuntThis three-bedroom home has a bright living room, a modern equipped kitchen and a modern bathroom.](https://realhunt.co/deal/ie-castlerea-house-275k-5oyc63)
 
 ### Compare the 6 homes, cheapest first
 
@@ -148,4 +148,4 @@ These listings come from myhome.ie (4), ie.green-acres.com (2). RealHunt is not 
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Ireland](https://realhunt.co/sitemap/ireland)
 
 ---
-Source: https://realhunt.co/homes/ireland (RealHunt, 2026-12-31). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/ireland (RealHunt, 2027-01-01). Licence CC BY 4.0: quote it with a link to the page.

@@ -1,6 +1,6 @@
 {
- "built": "2026-12-31",
- "indexable": 18129,
+ "built": "2027-01-01",
+ "indexable": 18127,
  "pages_given_a_date": 17179,
  "video_pages": 0,
  "listing_markdown": 94,
@@ -33,22 +33,22 @@
   "changed": 0,
   "removed": 0
  },
- "changed_today": 90,
+ "changed_today": 56,
  "press_pdf": [
   "press/realhunt-in-figures.pdf",
-  "press/realhunt-in-figures-2026-12.pdf"
+  "press/realhunt-in-figures-2027-01.pdf"
  ],
  "data_readme": 20,
  "llms_check": {
-  "urls": 412,
-  "pages": 153,
-  "files": 254,
+  "urls": 409,
+  "pages": 152,
+  "files": 252,
   "missing": [],
   "families": {
    "front": 1,
    "trust": 6,
    "listing": 5,
-   "research": 20,
+   "research": 19,
    "costs": 7,
    "guide": 6,
    "can-i-buy": 1,
@@ -92,8 +92,8 @@
   ]
  },
  "llms_full": {
-  "bytes": 1799713,
-  "gz": 402341,
+  "bytes": 1798709,
+  "gz": 405807,
   "over": false
  },
  "wrong_language_lines": {
@@ -101,28 +101,28 @@
   "es": 0,
   "sample": []
  },
- "releases": 208,
+ "releases": 209,
  "data_files": {
-  "data/homes.jsonl": 3542054,
-  "data/homes.csv": 1216430,
+  "data/homes.jsonl": 3543079,
+  "data/homes.csv": 1217455,
   "data/countries.json": 47642,
   "data/countries/index.json": 18331,
   "data/costs.json": 55856,
   "data/can-i-buy.json": 14007,
   "data/glossary.json": 37489,
   "data/realhunt-homes.geojson": 1369737,
-  "data/realhunt-best-homes.kml": 125848,
-  "data/changed-today.txt": 3862,
+  "data/realhunt-best-homes.kml": 125846,
+  "data/changed-today.txt": 2342,
   "research/homes.csv": 482344,
   "research/removed-homes.json": 50801,
   "research/removed-by-month.json": 526,
-  "research/monthly-series.json": 2484,
+  "research/monthly-series.json": 4049,
   "research/property-portals.csv": 11579,
   "feeds/price-drops.json": 1778,
   "feeds/removed.json": 45162,
-  "press/realhunt-in-figures.pdf": 3992,
-  "llms.txt": 40028,
-  "llms-full.txt": 1799713
+  "press/realhunt-in-figures.pdf": 3831,
+  "llms.txt": 39794,
+  "llms-full.txt": 1798709
  },
  "files": [
   "openapi.json",

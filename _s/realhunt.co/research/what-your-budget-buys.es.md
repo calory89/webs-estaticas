@@ -2,9 +2,9 @@
 
 Entre 50.001 y 100.000 €, las casas de RealHunt son más grandes en Sudáfrica (mediana de 269 m²), Japón (mediana de 214 m²) y Uruguay (mediana de 213 m²) y más pequeñas en Alemania (57 m²). Hasta 50.000 € hay casas en 19 países, sobre todo en Dinamarca (61), Suecia (38) y Tailandia (27).
 
-A partir de 4.483 anuncios revisados por una persona, a 31 de diciembre de 2026. Cada casa cuenta en un solo tramo de precio.
+A partir de 4.483 anuncios revisados por una persona, a 1 de enero de 2027. Cada casa cuenta en un solo tramo de precio.
 
-Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
+Actualizado el 1 de enero de 2027. Fuente: RealHunt, https://realhunt.co/es/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.es.csv
 
 ## La tabla
 
@@ -110,7 +110,7 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 | Senegal | 5 | 240 m² | 767 € | 4 | [Villa de 4 dormitorios que puede ser dos viviendas, en Somone](https://realhunt.co/es/deal/sn-somone-villa-152k-eoaz), 152.000 €, nota 93 |
 | México | 4 | 146 m² | 1.704 € | 3 | [Casa de piedra y ladrillo de cinco dormitorios con terraza con vistas al Lago Chapala en El Tepehuaje](https://realhunt.co/es/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), 195.300 €, nota 88 |
 | Rumanía | 4 | 175 m² | 1.240 € | 4 | [Casa renovada de 3 dormitorios con terraza y garaje en Săbăreni, Giurgiu](https://realhunt.co/es/deal/ro-sabareni-renovated-house-garage-terrace-137k), 133.000 €, nota 89 |
-| Estonia | 4 | 137 m² | 1.387 € | 4 | [Casa de madera con estanque y terreno forestal en Põlendmaa, Pärnu County](https://realhunt.co/es/deal/ee-polendmaa-wooden-house-pond-forest-119k), 119.000 €, nota 80 |
+| Estonia | 4 | 137 m² | 1.387 € | 4 | [Seis habitaciones y amplia parcela en una casa en Rakvere](https://realhunt.co/es/deal/ee-rakvere-house-184k-u3feti), 184.000 €, nota 80 |
 | Argentina | 4 | 180 m² | 1.038 € | 3 | [Casa totalmente reformada de 3 dormitorios con piscina y jardín en Burzaco, provincia de Buenos Aires](https://realhunt.co/es/deal/ar-burzaco-renovated-house-pool-winter-garden-107k), 112.428 €, nota 87 |
 | Bulgaria | 3 | 142 m² | 1.338 € | 5 | [Casa renovada de 5 dormitorios con terraza, chimenea y terreno en Tryavna, Gabrovo](https://realhunt.co/es/deal/bg-tryavna-renovated-house-terrace-fireplace-160k), 160.000 €, nota 88 |
 | Japón | 3 | 337 m² | 361 € | s. d. | [Casa de una planta de 337 m² con almacén de la era Taisho en una parcela esquinera de 1,545 m² en Agano](https://realhunt.co/es/deal/jp-agano-house-124k-ioen), 118.372 €, nota 82 |
@@ -141,4 +141,4 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Cómo citar
 
-RealHunt (2026). Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026). https://realhunt.co/es/research/what-your-budget-buys
+RealHunt (2027). Qué casa se compra con 50.000, 100.000 y 200.000 €, país por país (2026). https://realhunt.co/es/research/what-your-budget-buys

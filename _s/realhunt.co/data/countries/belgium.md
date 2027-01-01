@@ -1,8 +1,8 @@
 # Cheap homes in Belgium: key facts and every home on RealHunt
 
-On 31 December 2026, RealHunt lists 4 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 4 homes is €249,900 (€2,231 per m², from the 4 homes with a known size); the cheapest costs €99,000 and the most expensive €259,000. With 4 homes this is a small sample, so the median for Belgium is a rough guide.
+On 1 January 2027, RealHunt lists 4 homes for sale in Belgium, each one checked by a person. In Belgium, the median asking price of those 4 homes is €249,900 (€2,231 per m², from the 4 homes with a known size); the cheapest costs €99,000 and the most expensive €259,000. With 4 homes this is a small sample, so the median for Belgium is a rough guide.
 
-Source: RealHunt, https://realhunt.co/homes/belgium · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/belgium · Updated 1 January 2027 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://realhunt.co/data/countries/belgium.pdf
 
 ## Key facts
@@ -15,7 +15,7 @@ Also as JSON: https://realhunt.co/data/countries/belgium.json · PDF: https://re
 | Median size | 176 m² |
 | Cheapest and most expensive | €99,000 · €259,000 |
 | Median RealHunt score (70 to 98) | 83 |
-| Date of these figures | 31 December 2026 |
+| Date of these figures | 1 January 2027 |
 
 ## The 4 homes, best score first
 

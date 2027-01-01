@@ -4,7 +4,7 @@ De 22 países, 14 dejan comprar una casa a cualquier nacionalidad en las mismas 
 
 Normas a noviembre de 2026, para 14 nacionalidades. Información general, no asesoramiento jurídico.
 
-Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/where-foreigners-can-buy (CC BY 4.0). CSV: https://realhunt.co/research/where-foreigners-can-buy.es.csv
+Actualizado el 1 de enero de 2027. Fuente: RealHunt, https://realhunt.co/es/research/where-foreigners-can-buy (CC BY 4.0). CSV: https://realhunt.co/research/where-foreigners-can-buy.es.csv
 
 ## La tabla
 
@@ -42,4 +42,4 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Cómo citar
 
-RealHunt (2026). Dónde puede y dónde no puede comprar casa un extranjero: las normas de 22 países (2026). https://realhunt.co/es/research/where-foreigners-can-buy
+RealHunt (2027). Dónde puede y dónde no puede comprar casa un extranjero: las normas de 22 países (2026). https://realhunt.co/es/research/where-foreigners-can-buy

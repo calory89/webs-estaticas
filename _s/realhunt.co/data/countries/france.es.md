@@ -1,8 +1,8 @@
 # Casas baratas en Francia: datos clave y todas las casas de RealHunt
 
-A 31 de diciembre de 2026, RealHunt publica 481 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 481 casas es de 130.800 € (1.106 € por m², calculado con las 476 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 315.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
+A 1 de enero de 2027, RealHunt publica 481 casas en venta en Francia, revisadas una a una por una persona. En Francia, el precio de salida mediano de esas 481 casas es de 130.800 € (1.106 € por m², calculado con las 476 casas de superficie conocida); la más barata cuesta 28.000 € y la más cara, 315.000 €. Los impuestos y gastos de compra suman alrededor del 7–8,5% del precio de una casa en Francia (cifras de 2026).
 
-Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 31 de diciembre de 2026 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
+Fuente: RealHunt, https://realhunt.co/es/homes/france · Actualizado el 1 de enero de 2027 · Licencia: CC BY 4.0 (textos y cifras; las fotos pertenecen a los anuncios originales).
 También en JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.es.pdf
 
 ## Datos clave
@@ -18,7 +18,7 @@ También en JSON: https://realhunt.co/data/countries/france.json · PDF: https:/
 | Impuestos y gastos de compra | 7–8,5% del precio (cifras de 2026) |
 | ¿Puede comprar un extranjero? | Sí. Los extranjeros pueden comprar propiedades en Francia sin restricciones importantes, y los compradores no comunitarios no necesitan permiso, aunque los trámites pueden llevar más tiempo. |
 | Impuesto anual sobre la vivienda | Los propietarios pagan un impuesto anual sobre bienes inmuebles (taxe foncière) que fijan las administraciones locales, y los propietarios de una segunda vivienda amueblada pagan además el impuesto de habitación (taxe d'habitation), que algunos municipios incrementan con un recargo del 5% al 60%. |
-| Fecha de estas cifras | 31 de diciembre de 2026 |
+| Fecha de estas cifras | 1 de enero de 2027 |
 
 ## Gastos e impuestos
 
@@ -1521,14 +1521,6 @@ Una casa de 117 m² en La Machine (Nièvre, Borgoña), un pueblo con tiendas y e
 
 https://realhunt.co/es/deal/fr-la-machine-house-55k-3lpo
 
-### Casa de pueblo con dos chimeneas abiertas, patio para dos coches y desván en Châteaumeillant
-
-65.000 € · Châteaumeillant, Cher · 115 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
-
-Una casa de pueblo de aproximadamente 115 m² en el corazón de Châteaumeillant (Cher, Berry), cerca de las amenidades, con un patio privado para dos coches. Un hall de entrada, un luminoso salón de 23 m² con chimenea abierta y una cocina y comedor abierto de 33 m² con una segunda chimenea en la planta baja; tres dormitorios de 10, 16,5 y 17 m² y un cuarto de ducha en la planta alta; un desván de 28,5 m² para reformar. Pidiendo 65.000 €, aproximadamente 565 €/m².
-
-https://realhunt.co/es/deal/fr-chateaumeillant-house-65k-f6sf
-
 ### Casa de tres dormitorios con bomba de calor, paneles solares y granero en 730 m² en Brieulles-sur-Meuse
 
 65.000 € · Brieulles-sur-Meuse, Meuse · 105 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
@@ -1536,6 +1528,14 @@ https://realhunt.co/es/deal/fr-chateaumeillant-house-65k-f6sf
 Una casa de unos 105 m² en unos 730 m² de terreno en Brieulles-sur-Meuse (Meuse, noreste de Francia). Un salón de 29 m² con una estufa de leña y pellets, una cocina, un WC y otra habitación en la planta baja; tres dormitorios y un cuarto de baño en la planta alta; un granero, una galería acristalada, una sala de calderas y un desván. Una bomba de calor aire-agua, paneles solares, un calentador de agua termodinámico y doble acristalamiento de PVC están en su lugar, pero la casa necesita una reforma importante en su totalidad. Precio: 65.000 €, unos 619 €/m².
 
 https://realhunt.co/es/deal/fr-brieulles-sur-meuse-house-65k-x9v3
+
+### Casa de pueblo con dos chimeneas abiertas, patio para dos coches y desván en Châteaumeillant
+
+65.000 € · Châteaumeillant, Cher · 115 m² · 3 dormitorios · nota RealHunt 82 · añadida el 2026-12-20
+
+Una casa de pueblo de aproximadamente 115 m² en el corazón de Châteaumeillant (Cher, Berry), cerca de las amenidades, con un patio privado para dos coches. Un hall de entrada, un luminoso salón de 23 m² con chimenea abierta y una cocina y comedor abierto de 33 m² con una segunda chimenea en la planta baja; tres dormitorios de 10, 16,5 y 17 m² y un cuarto de ducha en la planta alta; un desván de 28,5 m² para reformar. Pidiendo 65.000 €, aproximadamente 565 €/m².
+
+https://realhunt.co/es/deal/fr-chateaumeillant-house-65k-f6sf
 
 ### Casa de pueblo de cuatro dormitorios con terraza de 25 m² a 100 m del lago en Ceilhes-et-Rocozels
 

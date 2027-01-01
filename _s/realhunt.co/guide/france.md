@@ -34,7 +34,7 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 - [€100,000 · Fully renovated 4-bedroom family house with garden and garages in Magnac-Laval, Limousin](https://realhunt.co/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · score 91 · 158 m² · 4 bed
 - [€59,400 · Move-in ready 2-bedroom stone house with balcony and views in Aubin, Aveyron](https://realhunt.co/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · score 91 · 132 m² · 2 bed
 - [€99,999 · Renovated 4-bedroom house with courtyard and barn in Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · score 91 · 180 m² · 4 bed
-- [€49,980 · Renovated three-level house with an energy rating C in Decazeville, Aveyron](https://realhunt.co/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · score 90 · 116 m² · 3 bed
+- [€51,800 · Four-room 71 m² flat with two balconies in Mulhouse](https://realhunt.co/deal/fr-mulhouse-52k-754748) · Bourtzwiller, Mulhouse · score 90 · 71 m² · 3 bed
 
 [All 481 homes in France](https://realhunt.co/homes/france)
 
@@ -63,4 +63,4 @@ Tax on rental income: Non-residents pay French income tax on French rental incom
 Who writes this. RealHunt Research is the name RealHunt publishes its own studies and guides under; RealHunt is run by Equinox Investment Group LLC, founded by Carlos de Ory Gordillo. Rules, taxes and costs are compiled from the sources listed on this page; prices come from the homes listed on RealHunt. General information, not legal or tax advice. [Editorial policy and corrections](https://realhunt.co/editorial-policy) · [How the score works](https://realhunt.co/method) · [Who we are](https://realhunt.co/about)
 
 ---
-Source: https://realhunt.co/guide/france (RealHunt, 2026-12-31)
+Source: https://realhunt.co/guide/france (RealHunt, 2027-01-01)

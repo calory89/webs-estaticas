@@ -4,7 +4,7 @@ Of 22 countries, 14 let a buyer of any nationality buy a home on the same terms 
 
 Rules as of November 2026, for 14 nationalities. General information, not legal advice.
 
-Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/where-foreigners-can-buy (CC BY 4.0). CSV: https://realhunt.co/research/where-foreigners-can-buy.csv
+Updated 1 January 2027. Source: RealHunt, https://realhunt.co/research/where-foreigners-can-buy (CC BY 4.0). CSV: https://realhunt.co/research/where-foreigners-can-buy.csv
 
 ## The table
 
@@ -42,4 +42,4 @@ Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/where-f
 
 ## How to cite
 
-RealHunt (2026). Where foreigners can and cannot buy a home: the rules in 22 countries (2026). https://realhunt.co/research/where-foreigners-can-buy
+RealHunt (2027). Where foreigners can and cannot buy a home: the rules in 22 countries (2026). https://realhunt.co/research/where-foreigners-can-buy

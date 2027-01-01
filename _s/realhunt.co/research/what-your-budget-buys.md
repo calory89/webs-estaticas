@@ -2,9 +2,9 @@
 
 Between €50,001 and €100,000, the homes on RealHunt are largest in South Africa (median 269 m²), Japan (median 214 m²), Uruguay (median 213 m²) and smallest in Germany (57 m²). Up to €50,000 there are homes in 19 countries, most of them in Denmark (61), Sweden (38), Thailand (27).
 
-From 4,483 listings checked by a person, 31 December 2026. A home counts in one price band only.
+From 4,483 listings checked by a person, 1 January 2027. A home counts in one price band only.
 
-Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
+Updated 1 January 2027. Source: RealHunt, https://realhunt.co/research/what-your-budget-buys (CC BY 4.0). CSV: https://realhunt.co/research/what-your-budget-buys.csv
 
 ## The table
 
@@ -110,7 +110,7 @@ Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 | Senegal | 5 | 240 m² | €767 | 4 | [4-bedroom villa that can be two homes, in Somone](https://realhunt.co/deal/sn-somone-villa-152k-eoaz), €152,000, score 93 |
 | Mexico | 4 | 146 m² | €1,704 | 3 | [Five-bed stone and brick house with a Lake Chapala view terrace in El Tepehuaje](https://realhunt.co/deal/mx-tuxcueca-el-tepehuaje-lake-chapala-view-house-4-08m), €195,300, score 88 |
 | Romania | 4 | 175 m² | €1,240 | 4 | [Renovated 3-bedroom house with terrace and garage in Săbăreni, Giurgiu](https://realhunt.co/deal/ro-sabareni-renovated-house-garage-terrace-137k), €133,000, score 89 |
-| Estonia | 4 | 137 m² | €1,387 | 4 | [Wooden house with a pond and forest land in Põlendmaa, Pärnu County](https://realhunt.co/deal/ee-polendmaa-wooden-house-pond-forest-119k), €119,000, score 80 |
+| Estonia | 4 | 137 m² | €1,387 | 4 | [Six rooms and generous grounds in a house in Rakvere](https://realhunt.co/deal/ee-rakvere-house-184k-u3feti), €184,000, score 80 |
 | Argentina | 4 | 180 m² | €1,038 | 3 | [Fully renovated 3-bedroom house with pool and garden in Burzaco, Buenos Aires Province](https://realhunt.co/deal/ar-burzaco-renovated-house-pool-winter-garden-107k), €112,428, score 87 |
 | Bulgaria | 3 | 142 m² | €1,338 | 5 | [Renovated 5-bedroom house with terrace, fireplace and land in Tryavna, Gabrovo](https://realhunt.co/deal/bg-tryavna-renovated-house-terrace-fireplace-160k), €160,000, score 88 |
 | Japan | 3 | 337 m² | €361 | n/a | [Single-storey 337 m² house with a Taisho-era storehouse on a 1,545 m² corner plot in Agano](https://realhunt.co/deal/jp-agano-house-124k-ioen), €118,372, score 82 |
@@ -141,4 +141,4 @@ Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/what-yo
 
 ## How to cite
 
-RealHunt (2026). What €50,000, €100,000 and €200,000 buy, country by country (2026). https://realhunt.co/research/what-your-budget-buys
+RealHunt (2027). What €50,000, €100,000 and €200,000 buy, country by country (2026). https://realhunt.co/research/what-your-budget-buys

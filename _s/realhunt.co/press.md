@@ -4,7 +4,7 @@ Press
 
 RealHunt (realhunt.co) is a website where foreigners find, check and buy property: it lists cheap homes for sale around the world, each one checked by a person and graded from 70 to 98 against every other home on the site. It is not an estate agent: every home links to its original listing and buyers pay nothing. It also publishes, free to quote, the buying rules, taxes and costs of 22 countries and data on what cheap homes cost.
 
-Numbers updated 31 December 2026 · Press contact: carlos@equinoxinvestmentgroup.com
+Numbers updated 1 January 2027 · Press contact: carlos@equinoxinvestmentgroup.com
 
 ### RealHunt in numbers
 
@@ -34,7 +34,6 @@ Computed from the homes on the site each time it is updated. Asking prices in eu
 - [New-build prices per m² in Bali, Phuket, Koh Samui, Tulum and Batumi (2026)](https://realhunt.co/research/new-build-prices). From €1,366/m² in Batumi to €3,661/m² in Phuket.
 - [The cheapest homes per square metre in Europe (2026)](https://realhunt.co/research/cheapest-per-sqm-europe). Lowest in Europe: €115/m² in Naudiši, Krāslava; lowest median: Latvia, €301/m².
 - [Homes by the sea under €100,000: where they are, country by country (2026)](https://realhunt.co/research/sea-homes-under-100000). 91 homes by the sea at or under €100,000; most in Japan (14).
-- [New homes on RealHunt in December 2026, by country](https://realhunt.co/research/new-homes-this-month). 3,467 homes added in December 2026; most in the United States (952).
 
 Each page has its chart, table, CSV, method and a ready citation. Need a different cut (one country, one price band, one month)? Ask at carlos@equinoxinvestmentgroup.com.
 
@@ -69,4 +68,4 @@ Press, data requests and interviews: carlos@equinoxinvestmentgroup.com. We answe
 Write to the press contact[All the data](https://realhunt.co/research)[Badges and widgets](https://realhunt.co/embed)
 
 ---
-Source: https://realhunt.co/press (RealHunt, 2026-12-31)
+Source: https://realhunt.co/press (RealHunt, 2027-01-01)

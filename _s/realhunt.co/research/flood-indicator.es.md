@@ -2,9 +2,9 @@
 
 37 de las 452 casas de RealHunt con indicador de inundación (el 8 %) están marcadas como riesgo medio o alto, y 8 como alto. La proporción es mayor en la República Dominicana (100 % de 5), Estados Unidos (29 % de 42) y Grecia (21 % de 19). Ninguna casa está marcada como riesgo medio o alto en Italia, Francia, Suecia, Polonia, los Países Bajos, Alemania, Canadá, Portugal y Bulgaria.
 
-El indicador es una primera comprobación propia de RealHunt, a 31 de diciembre de 2026: la zona oficial de inundación donde puede consultarse (36 casas, Estados Unidos) y, en el resto, una lectura aproximada de la altitud y de la distancia al mar y a un río grande. No es un mapa oficial de inundaciones.
+El indicador es una primera comprobación propia de RealHunt, a 1 de enero de 2027: la zona oficial de inundación donde puede consultarse (36 casas, Estados Unidos) y, en el resto, una lectura aproximada de la altitud y de la distancia al mar y a un río grande. No es un mapa oficial de inundaciones.
 
-Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/flood-indicator (CC BY 4.0). CSV: https://realhunt.co/research/flood-indicator.es.csv
+Actualizado el 1 de enero de 2027. Fuente: RealHunt, https://realhunt.co/es/research/flood-indicator (CC BY 4.0). CSV: https://realhunt.co/research/flood-indicator.es.csv
 
 ## La tabla
 
@@ -37,4 +37,4 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Cómo citar
 
-RealHunt (2026). Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026). https://realhunt.co/es/research/flood-indicator
+RealHunt (2027). Casas baratas y riesgo de inundación: parte con indicador medio o alto, por país (2026). https://realhunt.co/es/research/flood-indicator

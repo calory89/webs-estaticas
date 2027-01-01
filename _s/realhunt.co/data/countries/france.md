@@ -1,8 +1,8 @@
 # Cheap homes in France: key facts and every home on RealHunt
 
-On 31 December 2026, RealHunt lists 481 homes for sale in France, each one checked by a person. In France, the median asking price of those 481 homes is €130,800 (€1,106 per m², from the 476 homes with a known size); the cheapest costs €28,000 and the most expensive €315,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
+On 1 January 2027, RealHunt lists 481 homes for sale in France, each one checked by a person. In France, the median asking price of those 481 homes is €130,800 (€1,106 per m², from the 476 homes with a known size); the cheapest costs €28,000 and the most expensive €315,000. Taxes and fees add about 7–8.5% to the price of a home in France (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/france · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/france · Updated 1 January 2027 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://realhunt.co/data/countries/france.pdf
 
 ## Key facts
@@ -18,7 +18,7 @@ Also as JSON: https://realhunt.co/data/countries/france.json · PDF: https://rea
 | Taxes and fees to buy | 7–8.5% of the price (as of 2026) |
 | Can foreigners buy? | Yes. Foreigners can buy property in France without major restrictions, and non-EU buyers do not need a permit, although the paperwork can take longer. |
 | Yearly property tax | Owners pay an annual property tax (taxe foncière) set by the local authorities, and owners of a furnished second home also pay housing tax (taxe d'habitation), which some communes raise by a surcharge of 5% to 60%. |
-| Date of these figures | 31 December 2026 |
+| Date of these figures | 1 January 2027 |
 
 ## Costs and taxes
 
@@ -1521,14 +1521,6 @@ A house of 117 m² in La Machine (Nièvre, Burgundy), a town with shops and scho
 
 https://realhunt.co/deal/fr-la-machine-house-55k-3lpo
 
-### Town house with two open fireplaces, a courtyard for two cars and an attic in Châteaumeillant
-
-€65,000 · Châteaumeillant, Cher · 115 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
-
-A town house of about 115 m² in the heart of Châteaumeillant (Cher, Berry), close to amenities, with a private courtyard for two cars. An entrance hall, a bright 23 m² living room with an open fireplace and a 33 m² open kitchen and dining room with a second fireplace downstairs; three bedrooms of 10, 16.5 and 17 m² and a shower room upstairs; a 28.5 m² attic to convert. Asking €65,000, about €565/m².
-
-https://realhunt.co/deal/fr-chateaumeillant-house-65k-f6sf
-
 ### Three-bedroom house with a heat pump, solar panels and a barn on 730 m² in Brieulles-sur-Meuse
 
 €65,000 · Brieulles-sur-Meuse, Meuse · 105 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
@@ -1536,6 +1528,14 @@ https://realhunt.co/deal/fr-chateaumeillant-house-65k-f6sf
 A house of about 105 m² on about 730 m² of land in Brieulles-sur-Meuse (Meuse, north-east France). A 29 m² living room with a wood and pellet stove, a kitchen, a WC and another room downstairs; three bedrooms and a bathroom upstairs; a barn, a veranda, a boiler room and an attic. An air-to-water heat pump, solar panels, a thermodynamic water heater and PVC double glazing are in place, but the house needs major renovation throughout. Asking €65,000, about €619/m².
 
 https://realhunt.co/deal/fr-brieulles-sur-meuse-house-65k-x9v3
+
+### Town house with two open fireplaces, a courtyard for two cars and an attic in Châteaumeillant
+
+€65,000 · Châteaumeillant, Cher · 115 m² · 3 bedrooms · RealHunt score 82 · added 2026-12-20
+
+A town house of about 115 m² in the heart of Châteaumeillant (Cher, Berry), close to amenities, with a private courtyard for two cars. An entrance hall, a bright 23 m² living room with an open fireplace and a 33 m² open kitchen and dining room with a second fireplace downstairs; three bedrooms of 10, 16.5 and 17 m² and a shower room upstairs; a 28.5 m² attic to convert. Asking €65,000, about €565/m².
+
+https://realhunt.co/deal/fr-chateaumeillant-house-65k-f6sf
 
 ### Four-bedroom village house with a 25 m² terrace 100 m from the lake in Ceilhes-et-Rocozels
 

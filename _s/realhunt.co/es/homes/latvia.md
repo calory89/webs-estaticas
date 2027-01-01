@@ -1,6 +1,6 @@
 Título: Casas en venta en Letonia (9, desde 30.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/latvia
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Letonia
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota49.000 €Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosqueStaicele, Limbaži249 m² · 197 €/m² · 25 días en RealHunt](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj)
-- [La más barata30.000 €Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en SabileJaunsabile, Sabile162 m² · 185 €/m² · 25 días en RealHunt](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj)
-- [Más metros por el dinero62.000 €Albergue de vacaciones de ladrillo con sauna y playa propia en el DaugavaNaudiši, Krāslava540 m² · 115 €/m² · 17 días en RealHunt](https://realhunt.co/es/deal/lv-naudisi-house-62k-bxvr)
+- [Mejor nota49.000 €Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosqueStaicele, Limbaži249 m² · 197 €/m² · 26 días en RealHunt](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj)
+- [La más barata30.000 €Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en SabileJaunsabile, Sabile162 m² · 185 €/m² · 26 días en RealHunt](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj)
+- [Más metros por el dinero62.000 €Albergue de vacaciones de ladrillo con sauna y playa propia en el DaugavaNaudiši, Krāslava540 m² · 115 €/m² · 18 días en RealHunt](https://realhunt.co/es/deal/lv-naudisi-house-62k-bxvr)
 
 RealHunt tiene hoy 9 casas en venta en Letonia, con precios de 30.000 € a 225.000 €. La más barata cuesta 30.000 €: [Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en Sabile](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj), en Jaunsabile (162 m²). El precio mediano es de 120.000 € (301 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 94
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,15 +43,15 @@ Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Latvia)
 
-- [Nota 9449.000 €Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosqueStaicele, Limbaži249 m² · 197 €/m² · 25 días en RealHuntUna casa de ladrillo de 249 m² con 10 habitaciones en la pequeña ciudad ribereña de Staicele, en una parcela de 6.390 m² con el bosque como vecino…](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj)
-- [Nota 9230.000 €Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en SabileJaunsabile, Sabile162 m² · 185 €/m² · 25 días en RealHuntUna casa histórica de mampostería de dos plantas de 162 m² en Jaunsabile, Sabile, distribuida como cinco pisos, en 800 m² de terreno, vendida…](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj)
-- [Nota 8774.000 €Casa de dos plantas en una parcela de 2.116 m² en una zona tranquila de SiguldaNākotnes iela, Sigulda246 m² · 301 €/m² · 17 días en RealHuntUna casa de dos plantas con una superficie total de 246,6 m² y 9 habitaciones en una gran parcela de 2.116 m² en una zona tranquila de casas…](https://realhunt.co/es/deal/lv-nakotnes-iela-house-74k-a009)
-- [Nota 8762.000 €Albergue de vacaciones de ladrillo con sauna y playa propia en el DaugavaNaudiši, Krāslava540 m² · 115 €/m² · 17 días en RealHuntUna antigua base de vacaciones de 540 m² en las curvas del río Daugava en Naudiši, Krāslava, en 0,8 hectáreas de terreno que linda con el río y…](https://realhunt.co/es/deal/lv-naudisi-house-62k-bxvr)
-- [Nota 86120.000 €Casa de troncos con tejado de caña en 3.000 m² en Ropaži, cerca de RigaRopaži, Riga401 m² · 299 €/m² · 17 días en RealHuntUna vivienda diseñada por un arquitecto construida con troncos de calidad, con tejado de caña y cimientos naturales de piedra de campo, en Ropaži…](https://realhunt.co/es/deal/lv-ropazi-house-120k-bakz)
-- [Nota 85225.000 €Casa renovada de dos plantas con jardínSalaspils, Riga239 m² · 941 €/m² · 21 días en RealHuntEsta casa unifamiliar renovada de dos plantas tiene dos habitaciones independientes en cada planta y una veranda.](https://realhunt.co/es/deal/lv-salaspils-renovated-house-garden-sauna-225k)
-- [Nota 81Nueva139.000 €Casa de campo luminosa con jardín y playa a poca distanciaSaulkrasti, Riga99 m² · 1 dorm. · 1.404 €/m² · 4 días en RealHuntEsta vivienda de casi 100 m² cuenta con un amplio salón con salida a la terraza, un dormitorio, cocina independiente y baño con ducha.](https://realhunt.co/es/deal/lv-saulkrasti-cottage-139k-yjjrq7)
-- [Nota 81225.000 €Casa de troncos de 4 dormitorios con lago y terrazasZaube, Vidzeme179 m² · 4 dorm. · 1.257 €/m² · 21 días en RealHuntLa casa de troncos de 179,4 m² tiene cuatro dormitorios, dos baños, una chimenea y una terraza.](https://realhunt.co/es/deal/lv-zaube-log-house-private-lake-terraces-225k)
-- [Nota 81140.000 €Casa de 3 dormitorios con huerto y acceso al lagoKombuļi, Latgale196 m² · 3 dorm. · 714 €/m² · 21 días en RealHuntLa casa de dos plantas tiene 3 dormitorios, un amplio salón con chimenea, cocina y baño.](https://realhunt.co/es/deal/lv-kombuli-house-orchard-lake-access-140k)
+- [Nota 9449.000 €Casa de ladrillo de 10 habitaciones con 6.400 m² de terreno junto al bosqueStaicele, Limbaži249 m² · 197 €/m² · 26 días en RealHuntUna casa de ladrillo de 249 m² con 10 habitaciones en la pequeña ciudad ribereña de Staicele, en una parcela de 6.390 m² con el bosque como vecino…](https://realhunt.co/es/deal/lv-staicele-house-49k-idhj)
+- [Nota 9230.000 €Casa histórica de piedra de dos plantas con parcela de construcción cerca del río Abava en SabileJaunsabile, Sabile162 m² · 185 €/m² · 26 días en RealHuntUna casa histórica de mampostería de dos plantas de 162 m² en Jaunsabile, Sabile, distribuida como cinco pisos, en 800 m² de terreno, vendida…](https://realhunt.co/es/deal/lv-jaunsabile-house-30k-62vj)
+- [Nota 8774.000 €Casa de dos plantas en una parcela de 2.116 m² en una zona tranquila de SiguldaNākotnes iela, Sigulda246 m² · 301 €/m² · 18 días en RealHuntUna casa de dos plantas con una superficie total de 246,6 m² y 9 habitaciones en una gran parcela de 2.116 m² en una zona tranquila de casas…](https://realhunt.co/es/deal/lv-nakotnes-iela-house-74k-a009)
+- [Nota 8762.000 €Albergue de vacaciones de ladrillo con sauna y playa propia en el DaugavaNaudiši, Krāslava540 m² · 115 €/m² · 18 días en RealHuntUna antigua base de vacaciones de 540 m² en las curvas del río Daugava en Naudiši, Krāslava, en 0,8 hectáreas de terreno que linda con el río y…](https://realhunt.co/es/deal/lv-naudisi-house-62k-bxvr)
+- [Nota 86120.000 €Casa de troncos con tejado de caña en 3.000 m² en Ropaži, cerca de RigaRopaži, Riga401 m² · 299 €/m² · 18 días en RealHuntUna vivienda diseñada por un arquitecto construida con troncos de calidad, con tejado de caña y cimientos naturales de piedra de campo, en Ropaži…](https://realhunt.co/es/deal/lv-ropazi-house-120k-bakz)
+- [Nota 85225.000 €Casa renovada de dos plantas con jardínSalaspils, Riga239 m² · 941 €/m² · 22 días en RealHuntEsta casa unifamiliar renovada de dos plantas tiene dos habitaciones independientes en cada planta y una veranda.](https://realhunt.co/es/deal/lv-salaspils-renovated-house-garden-sauna-225k)
+- [Nota 81Nueva139.000 €Casa de campo luminosa con jardín y playa a poca distanciaSaulkrasti, Riga99 m² · 1 dorm. · 1.404 €/m² · 5 días en RealHuntEsta vivienda de casi 100 m² cuenta con un amplio salón con salida a la terraza, un dormitorio, cocina independiente y baño con ducha.](https://realhunt.co/es/deal/lv-saulkrasti-cottage-139k-yjjrq7)
+- [Nota 81225.000 €Casa de troncos de 4 dormitorios con lago y terrazasZaube, Vidzeme179 m² · 4 dorm. · 1.257 €/m² · 22 días en RealHuntLa casa de troncos de 179,4 m² tiene cuatro dormitorios, dos baños, una chimenea y una terraza.](https://realhunt.co/es/deal/lv-zaube-log-house-private-lake-terraces-225k)
+- [Nota 81140.000 €Casa de 3 dormitorios con huerto y acceso al lagoKombuļi, Latgale196 m² · 3 dorm. · 714 €/m² · 22 días en RealHuntLa casa de dos plantas tiene 3 dormitorios, un amplio salón con chimenea, cocina y baño.](https://realhunt.co/es/deal/lv-kombuli-house-orchard-lake-access-140k)
 
 ### Compara las 9 viviendas, de más barata a más cara
 
@@ -129,4 +129,4 @@ Estos anuncios proceden de green-acres.fr (5), green-acres.es (3), lv.green-acre
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Letonia](https://realhunt.co/es/sitemap/latvia)
 
 ---
-Fuente: https://realhunt.co/es/homes/latvia (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/latvia (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

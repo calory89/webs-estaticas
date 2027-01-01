@@ -1,8 +1,8 @@
 # Cheap homes in Uruguay: key facts and every home on RealHunt
 
-On 31 December 2026, RealHunt lists 15 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 15 homes is €130,848 (€659 per m², from the 15 homes with a known size); the cheapest costs €40,039 and the most expensive €297,146. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
+On 1 January 2027, RealHunt lists 15 homes for sale in Uruguay, each one checked by a person. In Uruguay, the median asking price of those 15 homes is €130,848 (€659 per m², from the 15 homes with a known size); the cheapest costs €40,039 and the most expensive €297,146. Taxes and fees add about 5–8% to the price of a home in Uruguay (figures as of 2026).
 
-Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/uruguay · Updated 1 January 2027 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://realhunt.co/data/countries/uruguay.pdf
 
 ## Key facts
@@ -17,7 +17,7 @@ Also as JSON: https://realhunt.co/data/countries/uruguay.json · PDF: https://re
 | Median RealHunt score (70 to 98) | 86 |
 | Taxes and fees to buy | 5–8% of the price (as of 2026) |
 | Can foreigners buy? | Yes. There are no limits on the types of property foreign buyers can purchase in Uruguay, and they have the same property rights as citizens. |
-| Date of these figures | 31 December 2026 |
+| Date of these figures | 1 January 2027 |
 
 ## Costs and taxes
 

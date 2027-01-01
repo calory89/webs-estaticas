@@ -1,6 +1,6 @@
 Título: Casas en venta en Túnez (14, desde 25.159 €) · RealHunt
 URL: https://realhunt.co/es/homes/tunisia
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Túnez
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 20 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota59.580 €Villa de estilo árabe con patio de arcos, azotea y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · 28 días en RealHunt](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
-- [La más barata25.159 €Casa de estilo árabe con 3 dormitorios y patio interiorKélibia, Nabeul200 m² · 3 dorm. · 126 €/m² · 25 días en RealHunt](https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc)
-- [Más metros por el dinero71.496 €Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El HaouariaCité Sprols, Cap Bon220 m² · 4 dorm. · 325 €/m² · 28 días en RealHunt](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p)
+- [Mejor nota59.580 €Villa de estilo árabe con patio de arcos, azotea y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · 29 días en RealHunt](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
+- [La más barata25.159 €Casa de estilo árabe con 3 dormitorios y patio interiorKélibia, Nabeul200 m² · 3 dorm. · 126 €/m² · 26 días en RealHunt](https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc)
+- [Más metros por el dinero71.496 €Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El HaouariaCité Sprols, Cap Bon220 m² · 4 dorm. · 325 €/m² · 29 días en RealHunt](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p)
 
 RealHunt tiene hoy 14 casas en venta en Túnez, con precios de 25.159 € a 205.486 €. La más barata cuesta 25.159 €: [Casa de estilo árabe con 3 dormitorios y patio interior en Kélibia](https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc), en Kélibia (200 m², 3 dormitorios). El precio mediano es de 102.734 € (505 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 93
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,20 +43,20 @@ Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Todas las viviendas junto al mar](https://realhunt.co/es/homes/tunisia/by-the-sea) [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Tunisia)
 
-- [Nota 9359.580 €Villa de estilo árabe con patio de arcos, azotea y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · 28 días en RealHuntUna villa vacía de estilo árabe de 308 m² en El Haouaria con vistas al mar, la isla de Zembra y la montaña.](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
-- [Nota 9371.496 €Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El HaouariaCité Sprols, Cap Bon220 m² · 4 dorm. · 325 €/m² · 28 días en RealHuntUna casa aislada de 220 m² en una parcela de 267 m² en el área Cité Sprols de El Haouaria.](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p)
-- [Nota 93205.486 €Villa de 3 dormitorios lista para entrar a vivir con piscina y jardínMidoun, Djerba425 m² · 3 dorm. · 483 €/m² · 33 días en RealHuntEsta villa lista para entrar a vivir está amueblada y preparada para habitarla de inmediato.](https://realhunt.co/es/deal/tn-midoun-furnished-villa-pool-garden-beach-205k)
-- [Nota 92102.734 €Villa nueva de una planta con 3 dormitorios, jardín y garajeDjerba170 m² · 3 dorm. · 604 €/m² · 28 días en RealHuntVilla Portland, una casa de nueva construcción de una planta de aproximadamente 170 m² en una parcela de 405 m² en una zona residencial de Djerba.](https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p)
-- [Nota 9125.159 €Casa de estilo árabe con 3 dormitorios y patio interiorKélibia, Nabeul200 m² · 3 dorm. · 126 €/m² · 25 días en RealHuntUna casa de estilo árabe de 200 m² en Kélibia que da a dos calles, con una gran sala de estar, 3 dormitorios, una cocina, un baño, un patio…](https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc)
-- [Nota 9185.838 €Casa de estilo árabe renovada con dos dormitorios principales y patio interiorEl Haouaria, Nabeul200 m² · 3 dorm. · 429 €/m² · 28 días en RealHuntUna casa de estilo árabe completamente renovada en 2023 con acabados modernos, en una parcela de esquina de 200 m² en El Haouaria en la punta de…](https://realhunt.co/es/deal/tn-el-haouaria-house-86k-4ptu)
-- [Nota 9085.830 €Luminosa casa de una sola planta con 3 dormitorios y jardín a un paseo de la playa en DjerbaMidoun, Djerba125 m² · 3 dorm. · 687 €/m² · 28 días en RealHuntUna luminosa casa de una sola planta en la isla de Djerba: 3 dormitorios, una sala de estar, un comedor, una cocina moderna y un cuarto de baño…](https://realhunt.co/es/deal/tn-midoun-house-86k-yynm)
-- [Nota 89176.874 €Dúplex de 3 dormitorios con jardín, piscina y vistas al marBéni Khiar, Nabeul245 m² · 3 dorm. · 722 €/m² · 33 días en RealHuntEste dúplex de 245 m² en una parcela de 161 m² se encuentra en la segunda línea de mar, en Béni Khiar Plage.](https://realhunt.co/es/deal/tn-beni-khiar-duplex-pool-terrace-sea-views-177k)
-- [Nota 88195.627 €Villa con frente al agua y vistas al mar en Houmt Souk, DjerbaFlouka, Djerba450 m² · 3 dorm. · 435 €/m² · 17 días en RealHuntUna villa con 170 m² construidos en una parcela de 450 m² en Flouka, Houmt Souk, con acceso directo al frente del agua y vista al mar, a 3 minutos…](https://realhunt.co/es/deal/tn-flouka-villa-196k-e26o)
-- [Nota 88150.487 €Villa recién construida con piscina a 150 m de la playaKerkouane, Kélibia240 m² · 3 dorm. · 627 €/m² · 17 días en RealHuntUna villa dúplex recién construida con piscina en una parcela de 240 m², a tan solo 150 metros de la playa de Kerkouane, con 175 m² cubiertos y 3…](https://realhunt.co/es/deal/tn-kerkouane-villa-150k-hqtt)
-- [Nota 87135.438 €Houch djerbi con piscinaHoumt Souk, Djerba250 m² · 3 dorm. · 542 €/m² · 17 días en RealHuntUn encantador houch djerbi independiente con piscina en Houmt Souk, cerca de todos los servicios, con 3 dormitorios y aproximadamente 250 m².](https://realhunt.co/es/deal/tn-houmt-souk-house-135k-96nv)
-- [Nota 86Nueva75.786 €Casa de vacaciones en una parcela de 850 m² a 200 m del marMenzel Temime, Nabeul150 m² · 2 dorm. · 505 €/m² · 11 días en RealHuntUna casa de 150 m² en una parcela de 850 m² en Menzel Temime, en la península de Cap Bon de Túnez, a unos 200 m del mar.](https://realhunt.co/es/deal/tn-menzel-temime-house-76k-qbcq)
-- [Nota 8596.460 €Villa de 3 dormitorios renovada con piscinaMidoun, Djerba3 dorm. · 17 días en RealHuntUna pequeña villa renovada cerca del centro de Midoun en la isla de Djerba.](https://realhunt.co/es/deal/tn-midoun-villa-96k-s2xu)
-- [Nota 84186.603 €Villa con dos plantas independientes y jardínBorj Louzir, Ariana319 m² · 6 dorm. · 585 €/m² · 17 días en RealHuntUna villa de 350 m² en una parcela de 319 m² en Borj Louzir, Ariana, con dos plantas completamente independientes de 3 dormitorios cada una…](https://realhunt.co/es/deal/tn-borj-louzir-villa-187k-z80b)
+- [Nota 9359.580 €Villa de estilo árabe con patio de arcos, azotea y vistas al marEl Haouaria, Nabeul308 m² · 2 dorm. · 193 €/m² · 29 días en RealHuntUna villa vacía de estilo árabe de 308 m² en El Haouaria con vistas al mar, la isla de Zembra y la montaña.](https://realhunt.co/es/deal/tn-el-haouaria-villa-60k-kos3)
+- [Nota 9371.496 €Casa aislada de 4 dormitorios con jardín y terraza, lista para entrar a vivir, en El HaouariaCité Sprols, Cap Bon220 m² · 4 dorm. · 325 €/m² · 29 días en RealHuntUna casa aislada de 220 m² en una parcela de 267 m² en el área Cité Sprols de El Haouaria.](https://realhunt.co/es/deal/tn-cite-sprols-house-71k-gp2p)
+- [Nota 93205.486 €Villa de 3 dormitorios lista para entrar a vivir con piscina y jardínMidoun, Djerba425 m² · 3 dorm. · 483 €/m² · 34 días en RealHuntEsta villa lista para entrar a vivir está amueblada y preparada para habitarla de inmediato.](https://realhunt.co/es/deal/tn-midoun-furnished-villa-pool-garden-beach-205k)
+- [Nota 92102.734 €Villa nueva de una planta con 3 dormitorios, jardín y garajeDjerba170 m² · 3 dorm. · 604 €/m² · 29 días en RealHuntVilla Portland, una casa de nueva construcción de una planta de aproximadamente 170 m² en una parcela de 405 m² en una zona residencial de Djerba.](https://realhunt.co/es/deal/tn-djerba-villa-103k-hz2p)
+- [Nota 9125.159 €Casa de estilo árabe con 3 dormitorios y patio interiorKélibia, Nabeul200 m² · 3 dorm. · 126 €/m² · 26 días en RealHuntUna casa de estilo árabe de 200 m² en Kélibia que da a dos calles, con una gran sala de estar, 3 dormitorios, una cocina, un baño, un patio…](https://realhunt.co/es/deal/tn-kelibia-house-25k-b1qc)
+- [Nota 9185.838 €Casa de estilo árabe renovada con dos dormitorios principales y patio interiorEl Haouaria, Nabeul200 m² · 3 dorm. · 429 €/m² · 29 días en RealHuntUna casa de estilo árabe completamente renovada en 2023 con acabados modernos, en una parcela de esquina de 200 m² en El Haouaria en la punta de…](https://realhunt.co/es/deal/tn-el-haouaria-house-86k-4ptu)
+- [Nota 9085.830 €Luminosa casa de una sola planta con 3 dormitorios y jardín a un paseo de la playa en DjerbaMidoun, Djerba125 m² · 3 dorm. · 687 €/m² · 29 días en RealHuntUna luminosa casa de una sola planta en la isla de Djerba: 3 dormitorios, una sala de estar, un comedor, una cocina moderna y un cuarto de baño…](https://realhunt.co/es/deal/tn-midoun-house-86k-yynm)
+- [Nota 89176.874 €Dúplex de 3 dormitorios con jardín, piscina y vistas al marBéni Khiar, Nabeul245 m² · 3 dorm. · 722 €/m² · 34 días en RealHuntEste dúplex de 245 m² en una parcela de 161 m² se encuentra en la segunda línea de mar, en Béni Khiar Plage.](https://realhunt.co/es/deal/tn-beni-khiar-duplex-pool-terrace-sea-views-177k)
+- [Nota 88195.627 €Villa con frente al agua y vistas al mar en Houmt Souk, DjerbaFlouka, Djerba450 m² · 3 dorm. · 435 €/m² · 18 días en RealHuntUna villa con 170 m² construidos en una parcela de 450 m² en Flouka, Houmt Souk, con acceso directo al frente del agua y vista al mar, a 3 minutos…](https://realhunt.co/es/deal/tn-flouka-villa-196k-e26o)
+- [Nota 88150.487 €Villa recién construida con piscina a 150 m de la playaKerkouane, Kélibia240 m² · 3 dorm. · 627 €/m² · 18 días en RealHuntUna villa dúplex recién construida con piscina en una parcela de 240 m², a tan solo 150 metros de la playa de Kerkouane, con 175 m² cubiertos y 3…](https://realhunt.co/es/deal/tn-kerkouane-villa-150k-hqtt)
+- [Nota 87135.438 €Houch djerbi con piscinaHoumt Souk, Djerba250 m² · 3 dorm. · 542 €/m² · 18 días en RealHuntUn encantador houch djerbi independiente con piscina en Houmt Souk, cerca de todos los servicios, con 3 dormitorios y aproximadamente 250 m².](https://realhunt.co/es/deal/tn-houmt-souk-house-135k-96nv)
+- [Nota 86Nueva75.786 €Casa de vacaciones en una parcela de 850 m² a 200 m del marMenzel Temime, Nabeul150 m² · 2 dorm. · 505 €/m² · 12 días en RealHuntUna casa de 150 m² en una parcela de 850 m² en Menzel Temime, en la península de Cap Bon de Túnez, a unos 200 m del mar.](https://realhunt.co/es/deal/tn-menzel-temime-house-76k-qbcq)
+- [Nota 8596.460 €Villa de 3 dormitorios renovada con piscinaMidoun, Djerba3 dorm. · 18 días en RealHuntUna pequeña villa renovada cerca del centro de Midoun en la isla de Djerba.](https://realhunt.co/es/deal/tn-midoun-villa-96k-s2xu)
+- [Nota 84186.603 €Villa con dos plantas independientes y jardínBorj Louzir, Ariana319 m² · 6 dorm. · 585 €/m² · 18 días en RealHuntUna villa de 350 m² en una parcela de 319 m² en Borj Louzir, Ariana, con dos plantas completamente independientes de 3 dormitorios cada una…](https://realhunt.co/es/deal/tn-borj-louzir-villa-187k-z80b)
 
 ### Compara las 14 viviendas, de más barata a más cara
 
@@ -151,4 +151,4 @@ Estos anuncios proceden de green-acres.fr (8), tn.green-acres.com (6). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Túnez](https://realhunt.co/es/sitemap/tunisia)
 
 ---
-Fuente: https://realhunt.co/es/homes/tunisia (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/tunisia (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

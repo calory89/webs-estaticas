@@ -1,8 +1,8 @@
 # Cheap homes in Slovenia: key facts and every home on RealHunt
 
-On 31 December 2026, RealHunt lists 22 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 22 homes is €139,000 (€1,040 per m², from the 22 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
+On 1 January 2027, RealHunt lists 22 homes for sale in Slovenia, each one checked by a person. In Slovenia, the median asking price of those 22 homes is €139,000 (€1,040 per m², from the 22 homes with a known size); the cheapest costs €29,000 and the most expensive €229,000.
 
-Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 31 December 2026 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
+Source: RealHunt, https://realhunt.co/homes/slovenia · Updated 1 January 2027 · Licence: CC BY 4.0 (text and figures; the photos belong to the original listings).
 Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://realhunt.co/data/countries/slovenia.pdf
 
 ## Key facts
@@ -17,7 +17,7 @@ Also as JSON: https://realhunt.co/data/countries/slovenia.json · PDF: https://r
 | Median RealHunt score (70 to 98) | 85 |
 | Can foreigners buy? | Yes for citizens of EU, EEA and OECD countries (such as the United States, the United Kingdom and Canada), who buy like Slovenians. Citizens of EU candidate countries (North Macedonia, Serbia, Montenegro, Albania, Ukraine, Moldova, Bosnia and Herzegovina and Georgia) first need a decision confirming reciprocity, and citizens of other countries, such as China and Russia, cannot buy, only inherit where reciprocity exists. |
 | Yearly property tax | The direct user of the home, usually the owner, pays a yearly fee for the use of building land (nadomestilo za uporabo stavbnega zemljišča, NUSZ), set by each municipality's ordinance and assessed once a year by the tax administration (FURS); owners of holiday homes also pay property tax (davek od premoženja). |
-| Date of these figures | 31 December 2026 |
+| Date of these figures | 1 January 2027 |
 
 ## Costs and taxes
 

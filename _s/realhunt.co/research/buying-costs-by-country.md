@@ -4,7 +4,7 @@ Of 37 countries and destinations, the taxes and fees you pay on top of the price
 
 Transfer tax or VAT, stamp duty, notary, land registry and lawyer, as a share of the price. Compiled from the sources linked for each country; general information, not tax advice.
 
-Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/buying-costs-by-country (CC BY 4.0). CSV: https://realhunt.co/research/buying-costs-by-country.csv
+Updated 1 January 2027. Source: RealHunt, https://realhunt.co/research/buying-costs-by-country (CC BY 4.0). CSV: https://realhunt.co/research/buying-costs-by-country.csv
 
 ## The table
 
@@ -57,4 +57,4 @@ Updated 31 December 2026. Source: RealHunt, https://realhunt.co/research/buying-
 
 ## How to cite
 
-RealHunt (2026). Buying costs by country: taxes and fees on top of the price (2026). https://realhunt.co/research/buying-costs-by-country
+RealHunt (2027). Buying costs by country: taxes and fees on top of the price (2026). https://realhunt.co/research/buying-costs-by-country

@@ -2,9 +2,9 @@
 
 RealHunt publica 91 casas junto al mar de 100.000 € o menos, en 19 países. La mayoría están en Japón (14), Dinamarca (14) y España (14). La más barata es Casa de 3 dormitorios con veranda larga cerca de Pipa Beach, en Pipa, Tibau do Sul, por 16.139 €.
 
-Casas revisadas por una persona, a su precio de salida a 31 de diciembre de 2026. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
+Casas revisadas por una persona, a su precio de salida a 1 de enero de 2027. Los países con menos de 3 casas así se cuentan, pero no salen en el gráfico.
 
-Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
+Actualizado el 1 de enero de 2027. Fuente: RealHunt, https://realhunt.co/es/research/sea-homes-under-100000 (CC BY 4.0). CSV: https://realhunt.co/research/sea-homes-under-100000.es.csv
 
 ## La tabla
 
@@ -40,4 +40,4 @@ Actualizado el 31 de diciembre de 2026. Fuente: RealHunt, https://realhunt.co/es
 
 ## Cómo citar
 
-RealHunt (2026). Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026). https://realhunt.co/es/research/sea-homes-under-100000
+RealHunt (2027). Casas junto al mar por menos de 100.000 €: dónde están, país por país (2026). https://realhunt.co/es/research/sea-homes-under-100000

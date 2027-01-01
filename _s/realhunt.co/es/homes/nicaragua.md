@@ -1,6 +1,6 @@
 Título: Casas en venta en Nicaragua (3, desde 71.063 €) · RealHunt
 URL: https://realhunt.co/es/homes/nicaragua
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Nicaragua
@@ -29,15 +29,15 @@ Tamaño mediano
 Mejor nota
 92
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 3 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Nicaragua)
 
-- [Nota 9271.063 €Casa de esquina con 3 dormitorios, porche y dos apartamentos extra cerca de UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 dorm. · 418 €/m² · 28 días en RealHuntUna casa de esquina de 170 m² en aproximadamente 169 m² de terreno, a 3 minutos de la universidad UPOLI en Managua.](https://realhunt.co/es/deal/ni-laureano-mairena-house-71k-32cb)
-- [Nota 9176.011 €Casa de 2 dormitorios con terrazas delanteras y traseras y garajeSan Rafael del Sur, Managua190 m² · 2 dorm. · 400 €/m² · 28 días en RealHuntUna casa independiente en aproximadamente 497 m² de terreno en San Rafael del Sur, departamento de Managua.](https://realhunt.co/es/deal/ni-san-rafael-del-sur-house-76k-sjr6)
-- [Nota 82Rebajada un 2 %128.325 €Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera MasayaManagua156 m² · 4 dorm. · 823 €/m² · 13 días en RealHuntUna casa de una planta de 156 m² en un lote de 300 m² en una comunidad residencial privada en el kilómetro 17 de la Carretera Masaya fuera de Managua.](https://realhunt.co/es/deal/ni-managua-house-131k-uem4)
+- [Nota 9271.063 €Casa de esquina con 3 dormitorios, porche y dos apartamentos extra cerca de UPOLI, ManaguaLaureano Mairena, Managua170 m² · 3 dorm. · 418 €/m² · 29 días en RealHuntUna casa de esquina de 170 m² en aproximadamente 169 m² de terreno, a 3 minutos de la universidad UPOLI en Managua.](https://realhunt.co/es/deal/ni-laureano-mairena-house-71k-32cb)
+- [Nota 9176.011 €Casa de 2 dormitorios con terrazas delanteras y traseras y garajeSan Rafael del Sur, Managua190 m² · 2 dorm. · 400 €/m² · 29 días en RealHuntUna casa independiente en aproximadamente 497 m² de terreno en San Rafael del Sur, departamento de Managua.](https://realhunt.co/es/deal/ni-san-rafael-del-sur-house-76k-sjr6)
+- [Nota 82Rebajada un 2 %128.325 €Casa de cuatro dormitorios con terraza cubierta y jardín en una comunidad cerrada fuera de la Carretera MasayaManagua156 m² · 4 dorm. · 823 €/m² · 14 días en RealHuntUna casa de una planta de 156 m² en un lote de 300 m² en una comunidad residencial privada en el kilómetro 17 de la Carretera Masaya fuera de Managua.](https://realhunt.co/es/deal/ni-managua-house-131k-uem4)
 
 ### Compara las 3 viviendas, de más barata a más cara
 
@@ -87,4 +87,4 @@ Estos anuncios proceden de ni.green-acres.com (2), green-acres.fr (1). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Nicaragua](https://realhunt.co/es/sitemap/nicaragua)
 
 ---
-Fuente: https://realhunt.co/es/homes/nicaragua (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/nicaragua (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

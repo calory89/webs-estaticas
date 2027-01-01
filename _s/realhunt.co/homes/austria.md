@@ -1,6 +1,6 @@
 Title: Houses for sale in Austria (4, from €139,000) · RealHunt
 URL: https://realhunt.co/homes/austria
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Austria
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€149,000Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa countryNeudau, Styria150 m² · 2 bed · €993/m² · 43 days on RealHunt](https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k)
-- [CheapestNew€139,000Listed 800-year-old farmhouse with a stable, barn and mountain viewsHohentauern, Styria378 m² · €368/m² · 13 days on RealHunt](https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5)
-- [Most space for the moneyNew€279,000A spacious garden and traditional bee house in a houseSankt Margareten im Rosental, Kärnten143 m² · €1,951/m² · 4 days on RealHunt](https://realhunt.co/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
+- [Best score€149,000Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa countryNeudau, Styria150 m² · 2 bed · €993/m² · 44 days on RealHunt](https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k)
+- [CheapestNew€139,000Listed 800-year-old farmhouse with a stable, barn and mountain viewsHohentauern, Styria378 m² · €368/m² · 14 days on RealHunt](https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5)
+- [Most space for the moneyNew€279,000A spacious garden and traditional bee house in a houseSankt Margareten im Rosental, Kärnten143 m² · €1,951/m² · 5 days on RealHunt](https://realhunt.co/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
 
 RealHunt lists 4 houses for sale in Austria today, priced from €139,000 to €279,000. The cheapest costs €139,000: [Listed 800-year-old farmhouse with a stable, barn and mountain views in Hohentauern](https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5), in Hohentauern (378 m²). The median price is €197,000 (€1,951/m²), against €140,775 (€940/m²) for the 4483 homes on RealHunt in 47 countries.
 
@@ -35,16 +35,16 @@ Median size
 Top score
 85
 
-Data of 31 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Jan 2027. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 4 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [See these homes on the map](https://realhunt.co/map?country=Austria)
 
-- [Score 85€149,000Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa countryNeudau, Styria150 m² · 2 bed · €993/m² · 43 days on RealHuntA roomy half of a house in a quiet green spot in the market town of Neudau, in the east Styrian thermal spa region, with the town's services…](https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k)
-- [Score 84New€139,000Listed 800-year-old farmhouse with a stable, barn and mountain viewsHohentauern, Styria378 m² · €368/m² · 13 days on RealHuntDer Scheipplhof, a listed farmhouse about 800 years old in Hohentauern, a small ski and hiking village in the Niedere Tauern mountains of Styria…](https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5)
-- [Score 79New€279,000A spacious garden and traditional bee house in a houseSankt Margareten im Rosental, Kärnten143 m² · €1,951/m² · 4 days on RealHuntThis six-room home offers 143 m² across three levels, with two bathrooms, a cellar and a balcony overlooking the wooded slopes.](https://realhunt.co/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
-- [Score 79€197,000Fully renovated three-room house with a wide view in Altruppersdorf, WeinviertelAltruppersdorf, Mistelbach (Lower Austria)81 m² · 2 bed · €2,432/m² · 40 days on RealHuntA house of about 81 m² from around 1950 in the wine village of Altruppersdorf in the Weinviertel, which the agent describes as generally…](https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k)
+- [Score 85€149,000Fully renovated 150 m² semi-detached house with garden in Neudau, Styrian spa countryNeudau, Styria150 m² · 2 bed · €993/m² · 44 days on RealHuntA roomy half of a house in a quiet green spot in the market town of Neudau, in the east Styrian thermal spa region, with the town's services…](https://realhunt.co/deal/at-neudau-renovated-semi-detached-house-149k)
+- [Score 84New€139,000Listed 800-year-old farmhouse with a stable, barn and mountain viewsHohentauern, Styria378 m² · €368/m² · 14 days on RealHuntDer Scheipplhof, a listed farmhouse about 800 years old in Hohentauern, a small ski and hiking village in the Niedere Tauern mountains of Styria…](https://realhunt.co/deal/at-hohentauern-farmhouse-139k-rcx5)
+- [Score 79New€279,000A spacious garden and traditional bee house in a houseSankt Margareten im Rosental, Kärnten143 m² · €1,951/m² · 5 days on RealHuntThis six-room home offers 143 m² across three levels, with two bathrooms, a cellar and a balcony overlooking the wooded slopes.](https://realhunt.co/deal/at-sankt-margareten-im-rosental-house-279k-31lyo6)
+- [Score 79€197,000Fully renovated three-room house with a wide view in Altruppersdorf, WeinviertelAltruppersdorf, Mistelbach (Lower Austria)81 m² · 2 bed · €2,432/m² · 41 days on RealHuntA house of about 81 m² from around 1950 in the wine village of Altruppersdorf in the Weinviertel, which the agent describes as generally…](https://realhunt.co/deal/at-altruppersdorf-renovated-house-view-weinviertel-197k)
 
 ### Compare the 4 homes, cheapest first
 
@@ -107,4 +107,4 @@ These listings come from willhaben.at (2), green-acres.at (1), green-acres.fr (1
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Austria](https://realhunt.co/sitemap/austria)
 
 ---
-Source: https://realhunt.co/homes/austria (RealHunt, 2026-12-31). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/austria (RealHunt, 2027-01-01). Licence CC BY 4.0: quote it with a link to the page.

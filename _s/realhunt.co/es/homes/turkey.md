@@ -1,6 +1,6 @@
 Título: Casas en venta en Turquía (4, desde 160.000 €) · RealHunt
 URL: https://realhunt.co/es/homes/turkey
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Turquía
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 27 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 32 días en RealHunt](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [La más barata185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 33 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Más metros por el dineroNueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 4 días en RealHunt](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
+- [Mejor nota160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 33 días en RealHunt](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [La más barata185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 34 días en RealHunt](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Más metros por el dineroNueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 5 días en RealHunt](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
 
 RealHunt tiene hoy 4 casas en venta en Turquía, con precios de 160.000 € a 250.000 €. La más barata cuesta 160.000 €: [Casa de 4 dormitorios amueblada con jardín y terraza en Kadriye, Antalya](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k), en Kadriye (195 m², 4 dormitorios). El precio mediano es de 250.000 € (1.087 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
@@ -38,16 +38,16 @@ Mejor nota
 Gastos de compra
 2–5%
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Las 4 viviendas, de mejor a peor nota
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Turkey)
 
-- [Nota 90160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 32 días en RealHuntLa casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de…](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
-- [Nota 89185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 33 días en RealHuntEsta villa semiadosada lista para entrar a vivir está totalmente amueblada y preparada para habitarla desde el primer día.](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
-- [Nota 84Nueva250.000 €Villa de tres dormitorios con piscina compartida cerca de Belek BeachBelek, Antalya210 m² · 3 dorm. · 1.190 €/m² · 4 días en RealHuntEsta vivienda pareada de tres dormitorios tiene 210 m², cuatro baños, salón y vestidor.](https://realhunt.co/es/deal/tr-belek-villa-250k-etb6np)
-- [Nota 83Nueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 4 días en RealHuntEsta vivienda independiente amueblada cuenta con 230 m², tres dormitorios, dos salones, cocina independiente y dos balcones.](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
+- [Nota 90160.000 €Casa de 4 dormitorios amueblada con jardín y terrazaKadriye, Antalya195 m² · 4 dorm. · 821 €/m² · 33 días en RealHuntLa casa amueblada por completo está lista para entrar a vivir y ofrece 4 dormitorios y 3 baños en 160 m² de superficie útil sobre una parcela de…](https://realhunt.co/es/deal/tr-kadriye-furnished-villa-large-garden-160k)
+- [Nota 89185.000 €Villa amueblada lista para entrar a vivir con piscina y parcelaBelek, Antalya210 m² · 3 dorm. · 881 €/m² · 34 días en RealHuntEsta villa semiadosada lista para entrar a vivir está totalmente amueblada y preparada para habitarla desde el primer día.](https://realhunt.co/es/deal/tr-belek-furnished-villa-pool-complex-185k)
+- [Nota 84Nueva250.000 €Villa de tres dormitorios con piscina compartida cerca de Belek BeachBelek, Antalya210 m² · 3 dorm. · 1.190 €/m² · 5 días en RealHuntEsta vivienda pareada de tres dormitorios tiene 210 m², cuatro baños, salón y vestidor.](https://realhunt.co/es/deal/tr-belek-villa-250k-etb6np)
+- [Nota 83Nueva250.000 €Villa amueblada con piscina privada y chimeneaDöşemealtı, Antalya230 m² · 3 dorm. · 1.087 €/m² · 5 días en RealHuntEsta vivienda independiente amueblada cuenta con 230 m², tres dormitorios, dos salones, cocina independiente y dos balcones.](https://realhunt.co/es/deal/tr-dosemealt-villa-250k-gehepi)
 
 ### Compara las 4 viviendas, de más barata a más cara
 
@@ -125,4 +125,4 @@ Estos anuncios proceden de green-acres.fr (2), tr.green-acres.com (2). RealHunt 
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Turquía](https://realhunt.co/es/sitemap/turkey)
 
 ---
-Fuente: https://realhunt.co/es/homes/turkey (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/turkey (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

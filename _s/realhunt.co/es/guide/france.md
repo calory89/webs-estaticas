@@ -34,7 +34,7 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 - [100.000 € · Casa familiar de 4 dormitorios totalmente reformada con jardín y garajes en Magnac-Laval, Limusín](https://realhunt.co/es/deal/fr-magnac-laval-renovated-family-house-garden-barn-100k) · Magnac-Laval, Limousin · nota 91 · 158 m² · 4 dorm.
 - [59.400 € · Casa de piedra de 2 dormitorios lista para entrar a vivir con balcón y vistas en Aubin, Aveyron](https://realhunt.co/es/deal/fr-aubin-ready-stone-house-views-59k) · Aubin, Aveyron · nota 91 · 132 m² · 2 dorm.
 - [99.999 € · Casa renovada de 4 dormitorios con patio y granero en Les Salles-Lavauguyon, Haute-Vienne](https://realhunt.co/es/deal/fr-les-salles-lavauguyon-renovated-house-courtyard-barn-100k) · Les Salles-Lavauguyon, Haute-Vienne · nota 91 · 180 m² · 4 dorm.
-- [49.980 € · Casa reformada de tres plantas con certificado C en Decazeville, Aveyron](https://realhunt.co/es/deal/fr-decazeville-49k-900846) · Decazeville, Aveyron · nota 90 · 116 m² · 3 dorm.
+- [51.800 € · Piso de cuatro estancias y 71 m² con dos balcones en Mulhouse](https://realhunt.co/es/deal/fr-mulhouse-52k-754748) · Bourtzwiller, Mulhouse · nota 90 · 71 m² · 3 dorm.
 
 [Las 481 casas en Francia](https://realhunt.co/es/homes/france)
 
@@ -63,4 +63,4 @@ Impuesto sobre los ingresos por alquiler: Los no residentes pagan el impuesto fr
 Quién escribe esto. RealHunt Research es el nombre con el que RealHunt publica sus propios estudios y guías; RealHunt pertenece a Equinox Investment Group LLC, fundada por Carlos de Ory Gordillo. Las normas, los impuestos y los gastos se recopilan de las fuentes citadas en esta página; los precios salen de las casas publicadas en RealHunt. Información general, no asesoramiento jurídico ni fiscal. [Política editorial y correcciones](https://realhunt.co/es/editorial-policy) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Quiénes somos](https://realhunt.co/es/about)
 
 ---
-Fuente: https://realhunt.co/es/guide/france (RealHunt, 2026-12-31)
+Fuente: https://realhunt.co/es/guide/france (RealHunt, 2027-01-01)

@@ -1,6 +1,6 @@
 Título: Casas en venta en Colombia (6, desde 37.421 €) · RealHunt
 URL: https://realhunt.co/es/homes/colombia
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Licencia: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Casas en venta en Colombia
@@ -11,9 +11,9 @@ Lista cambiada por última vez el 31 de diciembre de 2026. Ir a las viviendas
 
 ### Tres de esta lista
 
-- [Mejor nota37.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 28 días en RealHunt](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [La más barata54.184 €Casa de dos plantas con 3 dormitorios, garaje y balcón en El Carmelo, 13 minutos de CaliUrb. Bella Suiza, Candelaria150 m² · 3 dorm. · 361 €/m² · 28 días en RealHunt](https://realhunt.co/es/deal/co-urb-bella-suiza-house-54k-5451)
-- [Más metros por el dinero77.252 €Casa de 2 pisos con 3 dormitorios, balcón con vistas y barbacoa en una parcela de 520 m²Carmen de Apicalá, Tolima210 m² · 3 dorm. · 368 €/m² · 28 días en RealHunt](https://realhunt.co/es/deal/co-carmen-de-apicala-house-77k-1268)
+- [Mejor nota37.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 29 días en RealHunt](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [La más barata54.184 €Casa de dos plantas con 3 dormitorios, garaje y balcón en El Carmelo, 13 minutos de CaliUrb. Bella Suiza, Candelaria150 m² · 3 dorm. · 361 €/m² · 29 días en RealHunt](https://realhunt.co/es/deal/co-urb-bella-suiza-house-54k-5451)
+- [Más metros por el dinero77.252 €Casa de 2 pisos con 3 dormitorios, balcón con vistas y barbacoa en una parcela de 520 m²Carmen de Apicalá, Tolima210 m² · 3 dorm. · 368 €/m² · 29 días en RealHunt](https://realhunt.co/es/deal/co-carmen-de-apicala-house-77k-1268)
 
 RealHunt tiene hoy 6 casas en venta en Colombia, con precios de 37.421 € a 165.200 €. La más barata cuesta 37.421 €: [Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, Cúcuta](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625), en Colinas de Vista Hermosa (600 m², 6 dormitorios). El precio mediano es de 77.252 € (380 €/m²), frente a 140.775 € (940 €/m²) de las 4483 viviendas de RealHunt en 47 países.
 
@@ -35,7 +35,7 @@ Tamaño mediano
 Mejor nota
 93
 
-Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
+Datos del 1 ene 2027. [Cómo revisamos las casas](https://realhunt.co/es/how-we-check-homes)
 
 ### Por presupuesto
 
@@ -43,12 +43,12 @@ Datos del 31 dic 2026. [Cómo revisamos las casas](https://realhunt.co/es/how-we
 
 Ordenadas por la nota de RealHunt, de mejor a peor. Para verlas de más barata a más cara, mira la tabla de abajo: toca un encabezado como Precio para ordenarla. [Ver estas viviendas en el mapa](https://realhunt.co/es/map?country=Colombia)
 
-- [Nota 9337.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 28 días en RealHuntUna amplia casa de 2 pisos en Colinas de Vista Hermosa, Villa del Rosario, en el área metropolitana de Cúcuta.](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
-- [Nota 9377.252 €Casa de 2 pisos con 3 dormitorios, balcón con vistas y barbacoa en una parcela de 520 m²Carmen de Apicalá, Tolima210 m² · 3 dorm. · 368 €/m² · 28 días en RealHuntUna casa de 2 pisos en una parcela de 520 m² en Carmen de Apicalá, una ciudad de clima cálido popular entre familias de Bogotá.](https://realhunt.co/es/deal/co-carmen-de-apicala-house-77k-1268)
-- [Nota 9272.291 €Casa de 3 dormitorios con terraza en una urbanización cerrada con piscina y pista de tenisGirardot, Cundinamarca190 m² · 3 dorm. · 380 €/m² · 28 días en RealHuntUna casa en una urbanización cerrada en Girardot: 3 dormitorios (el principal con su propia terraza y cuarto de baño), 3 cuartos de baño, salón…](https://realhunt.co/es/deal/co-girardot-house-72k-3635)
-- [Nota 9154.184 €Casa de dos plantas con 3 dormitorios, garaje y balcón en El Carmelo, 13 minutos de CaliUrb. Bella Suiza, Candelaria150 m² · 3 dorm. · 361 €/m² · 28 días en RealHuntUna fresca y espaciosa casa de dos plantas con un garaje en Urbanización Bella Suiza, El Carmelo, 13 minutos de Cali pasado el nuevo puente de…](https://realhunt.co/es/deal/co-urb-bella-suiza-house-54k-5451)
-- [Nota 86165.200 €Casa de tres dormitorios completamente remodelada en complejo cerrado con piscina, Santa MartaSanta Marta, Magdalena120 m² · 3 dorm. · 1.377 €/m² · 41 días en RealHuntCuota de comunidad no indicadaSe pide COP 590,000,000 (aproximadamente €165,200) por una casa de dos plantas de aproximadamente 120 m² en un complejo residencial cerrado en…](https://realhunt.co/es/deal/co-santa-marta-remodelled-house-pool-rodadero-590m)
-- [Nota 81Nueva121.000 €Apartamento de tres dormitorios frente al mar totalmente reformado en El Rodadero, Santa MartaEl Rodadero, Magdalena135 m² · 3 dorm. · 896 €/m² · Añadida hoySituado a solo 50 metros de la playa en El Rodadero con dos balcones con vistas al mar.](https://realhunt.co/es/deal/live-fincaraiz-unf8j6)
+- [Nota 9337.421 €Amplia casa de 2 pisos con 6 dormitorios, terrazas y aparcamiento en Villa del Rosario, CúcutaColinas de Vista Hermosa, Cúcuta600 m² · 6 dorm. · 62 €/m² · 29 días en RealHuntUna amplia casa de 2 pisos en Colinas de Vista Hermosa, Villa del Rosario, en el área metropolitana de Cúcuta.](https://realhunt.co/es/deal/co-colinas-de-vista-hermosa-house-37k-5625)
+- [Nota 9377.252 €Casa de 2 pisos con 3 dormitorios, balcón con vistas y barbacoa en una parcela de 520 m²Carmen de Apicalá, Tolima210 m² · 3 dorm. · 368 €/m² · 29 días en RealHuntUna casa de 2 pisos en una parcela de 520 m² en Carmen de Apicalá, una ciudad de clima cálido popular entre familias de Bogotá.](https://realhunt.co/es/deal/co-carmen-de-apicala-house-77k-1268)
+- [Nota 9272.291 €Casa de 3 dormitorios con terraza en una urbanización cerrada con piscina y pista de tenisGirardot, Cundinamarca190 m² · 3 dorm. · 380 €/m² · 29 días en RealHuntUna casa en una urbanización cerrada en Girardot: 3 dormitorios (el principal con su propia terraza y cuarto de baño), 3 cuartos de baño, salón…](https://realhunt.co/es/deal/co-girardot-house-72k-3635)
+- [Nota 9154.184 €Casa de dos plantas con 3 dormitorios, garaje y balcón en El Carmelo, 13 minutos de CaliUrb. Bella Suiza, Candelaria150 m² · 3 dorm. · 361 €/m² · 29 días en RealHuntUna fresca y espaciosa casa de dos plantas con un garaje en Urbanización Bella Suiza, El Carmelo, 13 minutos de Cali pasado el nuevo puente de…](https://realhunt.co/es/deal/co-urb-bella-suiza-house-54k-5451)
+- [Nota 86165.200 €Casa de tres dormitorios completamente remodelada en complejo cerrado con piscina, Santa MartaSanta Marta, Magdalena120 m² · 3 dorm. · 1.377 €/m² · 42 días en RealHuntCuota de comunidad no indicadaSe pide COP 590,000,000 (aproximadamente €165,200) por una casa de dos plantas de aproximadamente 120 m² en un complejo residencial cerrado en…](https://realhunt.co/es/deal/co-santa-marta-remodelled-house-pool-rodadero-590m)
+- [Nota 81Nueva121.000 €Apartamento de tres dormitorios frente al mar totalmente reformado en El Rodadero, Santa MartaEl Rodadero, Magdalena135 m² · 3 dorm. · 896 €/m² · 1 día en RealHuntSituado a solo 50 metros de la playa en El Rodadero con dos balcones con vistas al mar.](https://realhunt.co/es/deal/live-fincaraiz-unf8j6)
 
 ### Compara las 6 viviendas, de más barata a más cara
 
@@ -135,4 +135,4 @@ Estos anuncios proceden de fincaraiz.com.co (6). RealHunt no es una inmobiliaria
 [Todas las búsquedas de casas baratas](https://realhunt.co/es/cheap-houses) · [Cómo funciona la nota](https://realhunt.co/es/method) · [Mapa del sitio: todas las páginas y casas en Colombia](https://realhunt.co/es/sitemap/colombia)
 
 ---
-Fuente: https://realhunt.co/es/homes/colombia (RealHunt, 2026-12-31). Licencia CC BY 4.0: se puede citar con un enlace a la página.
+Fuente: https://realhunt.co/es/homes/colombia (RealHunt, 2027-01-01). Licencia CC BY 4.0: se puede citar con un enlace a la página.

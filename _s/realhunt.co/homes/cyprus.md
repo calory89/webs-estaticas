@@ -1,6 +1,6 @@
 Title: Houses for sale in Cyprus (7, from €130,000) · RealHunt
 URL: https://realhunt.co/homes/cyprus
-Updated: 2026-12-31
+Updated: 2027-01-01
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 ## Houses for sale in Cyprus
@@ -11,9 +11,9 @@ List last changed 27 December 2026. Jump to the homes
 
 ### Three picks from this list
 
-- [Best score€130,000Move-in ready 3-bedroom detached house with fireplace and viewsKaminária, Limassol163 m² · 3 bed · €798/m² · 33 days on RealHunt](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Cheapest€187,000Fully renovated two-bedroom townhouse with title deedsParalimni, Famagusta74 m² · 2 bed · €2,527/m² · 41 days on RealHunt](https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
-- [Most space for the moneyNew€245,000Sea and mountain views with a communal pool in a houseGoudi, Paphos88 m² · 2 bed · €2,784/m² · 4 days on RealHunt](https://realhunt.co/deal/cy-goudi-house-245k-sw9ffb)
+- [Best score€130,000Move-in ready 3-bedroom detached house with fireplace and viewsKaminária, Limassol163 m² · 3 bed · €798/m² · 34 days on RealHunt](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Cheapest€187,000Fully renovated two-bedroom townhouse with title deedsParalimni, Famagusta74 m² · 2 bed · €2,527/m² · 42 days on RealHunt](https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Most space for the moneyNew€245,000Sea and mountain views with a communal pool in a houseGoudi, Paphos88 m² · 2 bed · €2,784/m² · 5 days on RealHunt](https://realhunt.co/deal/cy-goudi-house-245k-sw9ffb)
 
 RealHunt lists 7 houses for sale in Cyprus today, priced from €130,000 to €470,000. The cheapest costs €130,000: [Move-in ready 3-bedroom detached house with fireplace and views in Kaminária, Limassol](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k), in Kaminária (163 m², 3 bedrooms). The median price is €245,000 (€2,784/m²), against €140,775 (€940/m²) for the 4483 homes on RealHunt in 47 countries.
 Can you buy here? Read this first
@@ -45,19 +45,19 @@ Buying costs
 Foreign buyers
 Some limits
 
-Data of 31 Dec 2026. [How we check homes](https://realhunt.co/how-we-check-homes)
+Data of 1 Jan 2027. [How we check homes](https://realhunt.co/how-we-check-homes)
 
 ### The 7 homes, best score first
 
 Sorted by RealHunt score, best first. For the cheapest first, see the table below: tap a heading such as Price to sort it. [All homes by the sea](https://realhunt.co/homes/cyprus/by-the-sea) [See these homes on the map](https://realhunt.co/map?country=Cyprus)
 
-- [Score 90€130,000Move-in ready 3-bedroom detached house with fireplace and viewsKaminária, Limassol163 m² · 3 bed · €798/m² · 33 days on RealHuntThis move-in ready two-storey detached house is fully furnished and ready to live in as a permanent residence, holiday home or investment.](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
-- [Score 84€470,000Sea-front ground-floor flat with a 50 m² terrace and overflow poolProtaras, Famagusta85 m² · 2 bed · €5,529/m² · 80 days on RealHuntCommunity fee not statedA 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay.](https://realhunt.co/deal/cy-protaras-470k-585375)
-- [Score 83New€310,000Sea views and a shaded courtyard with a villaParalímni, Famagusta3 bed · 4 days on RealHuntThis well-maintained, furnished home has an open-plan living and dining area, fitted kitchen, three bedrooms and two bathrooms.](https://realhunt.co/deal/cy-paralimni-villa-310k-tvmq3c)
-- [Score 82New€225,000Furnished villa with a private pool and gardenLiopétri, Famagusta2 bed · 4 days on RealHuntThis well-maintained, furnished villa has two bedrooms, two bathrooms and an open-plan living and dining area with a fitted kitchen.](https://realhunt.co/deal/cy-liopetri-villa-225k-mkxart)
-- [Score 82€187,000Fully renovated two-bedroom townhouse with title deedsParalimni, Famagusta74 m² · 2 bed · €2,527/m² · 41 days on RealHuntA two-bedroom townhouse in a quiet residential area of Paralimni, sold with title deeds and fully renovated.](https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
-- [Score 80New€245,000Sea and mountain views with a communal pool in a houseGoudi, Paphos88 m² · 2 bed · €2,784/m² · 4 days on RealHuntThis well-maintained 88 m² home has two bedrooms with fitted wardrobes, an open-plan lounge and dining area, and a fitted kitchen with granite…](https://realhunt.co/deal/cy-goudi-house-245k-sw9ffb)
-- [Score 79New€245,000Country views and three balconies with a villaAvgórou, Famagusta3 bed · 4 days on RealHuntThis well-presented three-bedroom home has an open-plan living and dining area, a fitted kitchen, a guest WC and two bathrooms, including an en-suite.](https://realhunt.co/deal/cy-avgorou-villa-245k-p14uyt)
+- [Score 90€130,000Move-in ready 3-bedroom detached house with fireplace and viewsKaminária, Limassol163 m² · 3 bed · €798/m² · 34 days on RealHuntThis move-in ready two-storey detached house is fully furnished and ready to live in as a permanent residence, holiday home or investment.](https://realhunt.co/deal/cy-kaminaria-ready-detached-house-fireplace-views-130k)
+- [Score 84€470,000Sea-front ground-floor flat with a 50 m² terrace and overflow poolProtaras, Famagusta85 m² · 2 bed · €5,529/m² · 81 days on RealHuntCommunity fee not statedA 2020 sea-front ground-floor apartment in Protaras, a stone's throw from Green Bay and Cavo Maris beach and about 5 minutes from Fig Tree Bay.](https://realhunt.co/deal/cy-protaras-470k-585375)
+- [Score 83New€310,000Sea views and a shaded courtyard with a villaParalímni, Famagusta3 bed · 5 days on RealHuntThis well-maintained, furnished home has an open-plan living and dining area, fitted kitchen, three bedrooms and two bathrooms.](https://realhunt.co/deal/cy-paralimni-villa-310k-tvmq3c)
+- [Score 82New€225,000Furnished villa with a private pool and gardenLiopétri, Famagusta2 bed · 5 days on RealHuntThis well-maintained, furnished villa has two bedrooms, two bathrooms and an open-plan living and dining area with a fitted kitchen.](https://realhunt.co/deal/cy-liopetri-villa-225k-mkxart)
+- [Score 82€187,000Fully renovated two-bedroom townhouse with title deedsParalimni, Famagusta74 m² · 2 bed · €2,527/m² · 42 days on RealHuntA two-bedroom townhouse in a quiet residential area of Paralimni, sold with title deeds and fully renovated.](https://realhunt.co/deal/cy-paralimni-renovated-townhouse-title-deeds-187k)
+- [Score 80New€245,000Sea and mountain views with a communal pool in a houseGoudi, Paphos88 m² · 2 bed · €2,784/m² · 5 days on RealHuntThis well-maintained 88 m² home has two bedrooms with fitted wardrobes, an open-plan lounge and dining area, and a fitted kitchen with granite…](https://realhunt.co/deal/cy-goudi-house-245k-sw9ffb)
+- [Score 79New€245,000Country views and three balconies with a villaAvgórou, Famagusta3 bed · 5 days on RealHuntThis well-presented three-bedroom home has an open-plan living and dining area, a fitted kitchen, a guest WC and two bathrooms, including an en-suite.](https://realhunt.co/deal/cy-avgorou-villa-245k-p14uyt)
 
 ### Compare the 7 homes, cheapest first
 
@@ -167,4 +167,4 @@ These listings come from cy.green-acres.com (5), green-acres.fr (1), rightmove.c
 [All cheap-house searches](https://realhunt.co/cheap-houses) · [How the score works](https://realhunt.co/method) · [Site map: every page and home in Cyprus](https://realhunt.co/sitemap/cyprus)
 
 ---
-Source: https://realhunt.co/homes/cyprus (RealHunt, 2026-12-31). Licence CC BY 4.0: quote it with a link to the page.
+Source: https://realhunt.co/homes/cyprus (RealHunt, 2027-01-01). Licence CC BY 4.0: quote it with a link to the page.
