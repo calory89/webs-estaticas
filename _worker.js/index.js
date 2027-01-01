@@ -140,7 +140,7 @@ async function wtxRoute(req, u, env, ctx) {
 }
 // 27-dic-2026 (coste Workers): las paginas ya hechas de top3hotels se guardan 6 h (antes 30 min) y ya no se tiran en cada deploy de otra web.
 // La clave lleva el dia UTC (fechas de busqueda) y T3_BUNDLE: al publicar un bundle nuevo en _worker.js/top3 hay que cambiar T3_BUNDLE.
-const T3_BUNDLE = '051ece3b';
+const T3_BUNDLE = 'n2e2ef8e';
 async function viaTop3(req, env, ctx) {
   const u = new URL(req.url);
   const cacheable = req.method === 'GET' && !u.pathname.startsWith('/api/geo') && !u.pathname.startsWith('/api/alerts');
