@@ -211,7 +211,7 @@ $('.bsc-header').toggleClass('active');
 </div>
 </div>
 </section>
-<section class="elementor-section elementor-top-section elementor-element elementor-element-2c17200 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="2c17200" data-settings='{"background_background":"classic"}'>
+<section id="about" class="elementor-section elementor-top-section elementor-element elementor-element-2c17200 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="2c17200" data-settings='{"background_background":"classic"}'>
 <div class="elementor-container elementor-column-gap-default">
 <div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-f1be4c7" data-element_type="column" data-id="f1be4c7">
 <div class="elementor-widget-wrap elementor-element-populated">
@@ -241,7 +241,7 @@ $('.bsc-header').toggleClass('active');
 </div>
 </div>
 </section>
-<section class="elementor-section elementor-top-section elementor-element elementor-element-d0b0b2d elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="d0b0b2d">
+<section id="facilities" class="elementor-section elementor-top-section elementor-element elementor-element-d0b0b2d elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="d0b0b2d">
 <div class="elementor-container elementor-column-gap-default">
 <div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-bbddb8e" data-element_type="column" data-id="bbddb8e">
 <div class="elementor-widget-wrap elementor-element-populated">
@@ -413,7 +413,7 @@ $('.bsc-header').toggleClass('active');
 </div>
 </div>
 </section>
-<section class="elementor-section elementor-top-section elementor-element elementor-element-6e7ba41 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="6e7ba41">
+<section id="gallery" class="elementor-section elementor-top-section elementor-element elementor-element-6e7ba41 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="6e7ba41">
 <div class="elementor-container elementor-column-gap-default">
 <div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-a73b6aa" data-element_type="column" data-id="a73b6aa">
 <div class="elementor-widget-wrap elementor-element-populated">
@@ -496,7 +496,7 @@ $('.bsc-header').toggleClass('active');
 </div>
 </div>
 </section>
-<section class="elementor-section elementor-top-section elementor-element elementor-element-8a5b1a2 elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="8a5b1a2">
+<section id="contact" class="elementor-section elementor-top-section elementor-element elementor-element-8a5b1a2 elementor-section-content-middle elementor-reverse-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-element_type="section" data-id="8a5b1a2">
 <div class="elementor-container elementor-column-gap-default">
 <div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-a8923fd" data-element_type="column" data-id="a8923fd">
 <div class="elementor-widget-wrap elementor-element-populated">
@@ -648,5 +648,10 @@ var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false
 var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
 //# sourceURL=/wp-includes/js/wp-emoji-loader.min.js
 </script>
-<script defer="" src="/eqfix.js"></script></body>
+<script defer="" src="/eqfix.js"></script><script id="eq-menu">(function(){var S='.elementor-menu-toggle,a[href*="popup%3Aopen"],a[href*="popup:open"]',o;
+function links(){var r=[],s={};document.querySelectorAll('nav.elementor-nav-menu__container ul.elementor-nav-menu a').forEach(function(a){var t=a.textContent.trim(),h=a.getAttribute('href')||'';if(!t||!h||h==='#'||/popup/.test(h)||s[t])return;s[t]=1;if(/^(\.\/)?index\.html#/.test(h)&&/^\/(index\.html)?$/.test(location.pathname))h=h.slice(h.indexOf('#'));r.push([t,h])});return r}
+function close(){if(o){o.remove();o=null;document.documentElement.style.overflow=''}}
+function open(){close();o=document.createElement('div');o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Menu');o.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#111;color:#fff;display:flex;flex-direction:column;padding:20px 24px;overflow:auto';var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Close menu');b.textContent='\u00d7';b.style.cssText='align-self:flex-end;background:none;border:0 none;color:#fff;font:36px/44px system-ui;width:44px;height:44px;padding:0;box-shadow:none;outline-offset:2px;cursor:pointer';b.onclick=close;o.appendChild(b);links().forEach(function(l){var a=document.createElement('a');a.href=l[1];a.textContent=l[0];a.style.cssText='color:#fff;text-decoration:none;font:600 24px/1.3 system-ui,sans-serif;padding:14px 0;border-bottom:1px solid #333';a.onclick=function(){setTimeout(close,0)};o.appendChild(a)});document.body.appendChild(o);document.documentElement.style.overflow='hidden';b.focus()}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest(S);if(!t||!links().length)return;e.preventDefault();e.stopImmediatePropagation();open()},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();if(e.key==='Enter'&&e.target.matches&&e.target.matches('.elementor-menu-toggle')){e.preventDefault();open()}})})()</script></body>
 </html>
