@@ -500,5 +500,10 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 //# sourceURL=/wp-includes/js/wp-emoji-loader.min.js
 </script>
 
-</body>
+<script id="eq-menu">(function(){var S='.elementor-menu-toggle,a[href*="popup%3Aopen"],a[href*="popup:open"]',o;
+function links(){var r=[],s={};document.querySelectorAll('nav.elementor-nav-menu__container ul.elementor-nav-menu a').forEach(function(a){var t=a.textContent.trim(),h=a.getAttribute('href')||'';if(!t||!h||h==='#'||/popup/.test(h)||s[t])return;s[t]=1;if(/^(\.\/)?index\.html#/.test(h)&&/^\/(index\.html)?$/.test(location.pathname))h=h.slice(h.indexOf('#'));r.push([t,h])});return r}
+function close(){if(o){o.remove();o=null;document.documentElement.style.overflow=''}}
+function open(){close();o=document.createElement('div');o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Menu');o.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#111;color:#fff;display:flex;flex-direction:column;padding:20px 24px;overflow:auto';var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Close menu');b.textContent='\u00d7';b.style.cssText='align-self:flex-end;background:none;border:0 none;color:#fff;font:36px/44px system-ui;width:44px;height:44px;padding:0;box-shadow:none;outline-offset:2px;cursor:pointer';b.onclick=close;o.appendChild(b);links().forEach(function(l){var a=document.createElement('a');a.href=l[1];a.textContent=l[0];a.style.cssText='color:#fff;text-decoration:none;font:600 24px/1.3 system-ui,sans-serif;padding:14px 0;border-bottom:1px solid #333';a.onclick=function(){setTimeout(close,0)};o.appendChild(a)});document.body.appendChild(o);document.documentElement.style.overflow='hidden';b.focus()}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest(S);if(!t||!links().length)return;e.preventDefault();e.stopImmediatePropagation();open()},true);
+document.addEventListener('keydown',function(e){if(e.key==='Escape')close();if(e.key==='Enter'&&e.target.matches&&e.target.matches('.elementor-menu-toggle')){e.preventDefault();open()}})})()</script></body>
 </html>
