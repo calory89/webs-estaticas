@@ -33,6 +33,7 @@ jobs:
         if: steps.chk.outputs.go == 'yes'
         run: |
           pip install --quiet Pillow
+          python3 _hlc/aff.py --plain  # enlaces de afiliado a la vista solo mientras se genera
           python3 _hlc/gen_deals.py
           python3 _hlc/gen_en.py
           python3 _hlc/gen_routes.py
@@ -47,6 +48,11 @@ jobs:
       - name: Comprobar (enlaces, códigos de Booking, mínimos)
         if: steps.chk.outputs.go == 'yes'
         run: python3 _hlc/check.py
+      - name: Esconder los enlaces de afiliado a los bots
+        if: steps.chk.outputs.go == 'yes'
+        run: |
+          python3 _hlc/aff.py --hide
+          python3 _hlc/aff.py --check
       - name: Publicar
         if: steps.chk.outputs.go == 'yes'
         run: |
