@@ -1,6 +1,18 @@
 <!doctype html>
 <html lang="en">
-  <head>
+  <head><script id="eq-fix">(function(){var C={"name": "Sovereign 195"},M='carlos@equinoxinvestmentgroup.com';
+function T(e){return (e.innerText||'').trim().replace(/\s+/g,' ')}
+function R(s){return s?new RegExp(s,'i'):null}var rm=R(C.mail),rh=R(C.hide);
+function mail(s,b){location.href='mailto:'+M+'?subject='+encodeURIComponent(C.name+': '+s)+(b?'&body='+encodeURIComponent(b):'')}
+if(C.auth&&/^\/(auth|reset-password)/.test(location.pathname)){location.replace('/');return}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('a,button');if(!t)return;var x=T(t),h=t.getAttribute('href')||'';
+if(rm&&rm.test(x)&&!t.form){e.preventDefault();e.stopImmediatePropagation();mail(x);return}
+if(C.map&&C.map[h]){e.preventDefault();e.stopImmediatePropagation();location.href=C.map[h];return}
+if(h.length>1&&h[0]==='#'&&!document.getElementById(h.slice(1))){e.preventDefault();e.stopImmediatePropagation();location.href='/'+h}},true);
+if(C.forms)document.addEventListener('submit',function(e){var b=[];[].forEach.call(e.target.elements,function(i){if(i.type!=='password'&&i.type!=='submit'&&i.type!=='button'&&i.value)b.push((i.name||i.placeholder||i.id||i.type)+': '+i.value)});e.preventDefault();e.stopImmediatePropagation();mail('Message from the website',b.join('\n'))},true);
+function hide(){[].forEach.call(document.querySelectorAll('a,button'),function(t){if((rh&&rh.test(T(t)))||/^https?:\/\/(www\.)?example\.com/.test(t.getAttribute('href')||'')||(C.hideHref&&t.getAttribute('href')===C.hideHref)){if(t.style.display!=='none')t.style.setProperty('display','none','important')}})}
+var q=0;new MutationObserver(function(){if(!q){q=1;requestAnimationFrame(function(){q=0;hide()})}}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',hide);
+if(location.hash.length>1){var n=0,i=setInterval(function(){var k=document.getElementById(location.hash.slice(1));if(k){setTimeout(function(){k.scrollIntoView()},300)}if(k||++n>40)clearInterval(i)},150)}})()</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SOVEREIGN 195 — The Global Membership for Entrepreneurs & Startups</title>
