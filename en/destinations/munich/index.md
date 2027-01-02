@@ -111,6 +111,10 @@ Not really. English is widely spoken in the centre and in tourist places, but a 
 
 ## FAQs
 
+### How much is a cheap flight to Munich?
+
+Today the cheapest deal we have to Munich is €85 return from Palma de Mallorca. Fares change by the hour: check the live price on the deal page.
+
 ### What to see in Munich in one day?
 
 If you only have one day, follow day 1 of this itinerary: The old town. Marienplatz, Alter Peter, Viktualienmarkt for lunch, the Asamkirche, then the Residenz and dinner in a traditional Wirtshaus.

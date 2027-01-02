@@ -2584,9 +2584,9 @@ Valencia,VLC,Fort Lauderdale,FLL,Estados Unidos,674,687,2,TAP Portugal,2027-01-0
 Valencia,VLC,Hamburgo,HAM,Alemania,133,140,1,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-hamburgo/,https://www.happylowcost.com/en/flights/valencia-hamburg/
 Valencia,VLC,Helsinki,HEL,Finlandia,174,183,0,Finnair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-helsinki/,https://www.happylowcost.com/en/flights/valencia-helsinki/
 Valencia,VLC,Hong Kong,HKG,China,691,702,2,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-hong-kong/,https://www.happylowcost.com/en/flights/valencia-hong-kong/
-Valencia,VLC,Isla Mauricio,MRU,Mauricio,973,983,2,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-mauricio/,https://www.happylowcost.com/en/flights/valencia-mauritius/
-Valencia,VLC,Isla de Sal,SID,Cabo Verde,250,281,1,Wizz Air Malta,2026-12-12,https://www.happylowcost.com/vuelos/valencia-sal/,https://www.happylowcost.com/en/flights/valencia-sal-island/
-Valencia,VLC,Islandia,KEF,Islandia,168,185,1,Wizz Air Malta,2026-12-12,https://www.happylowcost.com/vuelos/valencia-reikiavik/,https://www.happylowcost.com/en/flights/valencia-iceland/
+Valencia,VLC,Isla Mauricio,MRU,Mauricio,961,991,1,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-mauricio/,https://www.happylowcost.com/en/flights/valencia-mauritius/
+Valencia,VLC,Isla de Sal,SID,Cabo Verde,268,305,1,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-sal/,https://www.happylowcost.com/en/flights/valencia-sal-island/
+Valencia,VLC,Islandia,KEF,Islandia,183,191,1,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-reikiavik/,https://www.happylowcost.com/en/flights/valencia-iceland/
 Valencia,VLC,Jacksonville,JAX,Estados Unidos,752,812,2,Air France,2027-01-01,https://www.happylowcost.com/vuelos/valencia-jacksonville/,https://www.happylowcost.com/en/flights/valencia-jacksonville/
 Valencia,VLC,Kioto,OSA,Japón,824,828,2,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-kioto/,https://www.happylowcost.com/en/flights/valencia-kyoto/
 Valencia,VLC,Kuala Lumpur,KUL,Malasia,696,713,2,Wizz Air,2027-01-01,https://www.happylowcost.com/vuelos/valencia-kuala-lumpur/,https://www.happylowcost.com/en/flights/valencia-kuala-lumpur/
@@ -2595,49 +2595,49 @@ Valencia,VLC,Lisboa,LIS,Portugal,53,56,0,Ryanair,2027-01-01,https://www.happylow
 Valencia,VLC,Londres,LON,Reino Unido,42,63,0,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-londres/,https://www.happylowcost.com/en/flights/valencia-london/
 Valencia,VLC,Los Ángeles,LAX,EE. UU.,576,648,1,TAP Portugal,2027-01-01,https://www.happylowcost.com/vuelos/valencia-los-angeles/,https://www.happylowcost.com/en/flights/valencia-los-angeles/
 Valencia,VLC,Luxemburgo,LUX,Luxemburgo,137,149,1,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-luxemburgo/,https://www.happylowcost.com/en/flights/valencia-luxembourg/
-Valencia,VLC,Madeira,FNC,Portugal,130,143,1,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-madeira/,https://www.happylowcost.com/en/flights/valencia-madeira/
-Valencia,VLC,Maldivas,MLE,Maldivas,833,844,2,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-maldivas/,https://www.happylowcost.com/en/flights/valencia-maldives/
-Valencia,VLC,Malta,MLA,Malta,113,118,1,Wizz Air Malta,2026-12-11,https://www.happylowcost.com/vuelos/valencia-malta/,https://www.happylowcost.com/en/flights/valencia-malta/
-Valencia,VLC,Manila,MNL,Filipinas,664,687,2,Wizz Air Malta,2026-12-11,https://www.happylowcost.com/vuelos/valencia-manila/,https://www.happylowcost.com/en/flights/valencia-manila/
-Valencia,VLC,Marrakech,RAK,Marruecos,40,48,0,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-marrakech/,https://www.happylowcost.com/en/flights/valencia-marrakesh/
-Valencia,VLC,Miami,MIA,EE. UU.,555,593,1,Swiss International Air Lines,2026-12-11,https://www.happylowcost.com/vuelos/valencia-miami/,https://www.happylowcost.com/en/flights/valencia-miami/
-Valencia,VLC,Milán,MIL,Italia,40,40,0,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-milan/,https://www.happylowcost.com/en/flights/valencia-milan/
-Valencia,VLC,Mykonos,JMK,Grecia,264,271,2,Wizz Air Malta,2026-12-11,https://www.happylowcost.com/vuelos/valencia-mykonos/,https://www.happylowcost.com/en/flights/valencia-mykonos/
-Valencia,VLC,Múnich,MUC,Alemania,160,165,1,Iberia Airlines,2026-12-11,https://www.happylowcost.com/vuelos/valencia-munich/,https://www.happylowcost.com/en/flights/valencia-munich/
-Valencia,VLC,Nairobi,NBO,Kenia,607,624,2,Wizz Air Malta,2026-12-11,https://www.happylowcost.com/vuelos/valencia-nairobi/,https://www.happylowcost.com/en/flights/valencia-nairobi/
-Valencia,VLC,Nassau,NAS,Bahamas,858,871,2,Lufthansa,2026-12-11,https://www.happylowcost.com/vuelos/valencia-nassau/,https://www.happylowcost.com/en/flights/valencia-nassau/
-Valencia,VLC,Nueva York,NYC,EE. UU.,423,452,1,Iberia Airlines,2026-12-11,https://www.happylowcost.com/vuelos/valencia-nueva-york/,https://www.happylowcost.com/en/flights/valencia-new-york/
-Valencia,VLC,Nápoles,NAP,Italia,47,55,0,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-napoles/,https://www.happylowcost.com/en/flights/valencia-naples/
-Valencia,VLC,Oporto,OPO,Portugal,45,48,0,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-oporto/,https://www.happylowcost.com/en/flights/valencia-porto/
-Valencia,VLC,Orlando,MCO,Estados Unidos,602,652,1,TAP Portugal,2026-12-11,https://www.happylowcost.com/vuelos/valencia-orlando/,https://www.happylowcost.com/en/flights/valencia-orlando/
-Valencia,VLC,Oslo,OSL,Noruega,132,137,1,Wizz Air Malta,2026-12-11,https://www.happylowcost.com/vuelos/valencia-oslo/,https://www.happylowcost.com/en/flights/valencia-oslo/
-Valencia,VLC,Palermo,PMO,Sicilia,39,49,0,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-palermo/,https://www.happylowcost.com/en/flights/valencia-palermo/
-Valencia,VLC,París,PAR,Francia,58,63,0,Ryanair,2026-12-11,https://www.happylowcost.com/vuelos/valencia-paris/,https://www.happylowcost.com/en/flights/valencia-paris/
+Valencia,VLC,Madeira,FNC,Portugal,136,148,1,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-madeira/,https://www.happylowcost.com/en/flights/valencia-madeira/
+Valencia,VLC,Maldivas,MLE,Maldivas,820,825,2,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-maldivas/,https://www.happylowcost.com/en/flights/valencia-maldives/
+Valencia,VLC,Malta,MLA,Malta,109,118,1,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-malta/,https://www.happylowcost.com/en/flights/valencia-malta/
+Valencia,VLC,Manila,MNL,Filipinas,733,798,2,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-manila/,https://www.happylowcost.com/en/flights/valencia-manila/
+Valencia,VLC,Marrakech,RAK,Marruecos,39,76,0,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-marrakech/,https://www.happylowcost.com/en/flights/valencia-marrakesh/
+Valencia,VLC,Miami,MIA,EE. UU.,556,556,1,TAP Portugal,2027-01-01,https://www.happylowcost.com/vuelos/valencia-miami/,https://www.happylowcost.com/en/flights/valencia-miami/
+Valencia,VLC,Milán,MIL,Italia,39,39,0,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-milan/,https://www.happylowcost.com/en/flights/valencia-milan/
+Valencia,VLC,Mykonos,JMK,Grecia,277,282,3,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-mykonos/,https://www.happylowcost.com/en/flights/valencia-mykonos/
+Valencia,VLC,Múnich,MUC,Alemania,147,169,1,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-munich/,https://www.happylowcost.com/en/flights/valencia-munich/
+Valencia,VLC,Nairobi,NBO,Kenia,541,564,2,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-nairobi/,https://www.happylowcost.com/en/flights/valencia-nairobi/
+Valencia,VLC,Nassau,NAS,Bahamas,850,852,2,TAP Portugal,2027-01-01,https://www.happylowcost.com/vuelos/valencia-nassau/,https://www.happylowcost.com/en/flights/valencia-nassau/
+Valencia,VLC,Nueva York,NYC,EE. UU.,425,427,1,Air France,2027-01-01,https://www.happylowcost.com/vuelos/valencia-nueva-york/,https://www.happylowcost.com/en/flights/valencia-new-york/
+Valencia,VLC,Nápoles,NAP,Italia,59,73,0,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-napoles/,https://www.happylowcost.com/en/flights/valencia-naples/
+Valencia,VLC,Oporto,OPO,Portugal,41,60,0,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-oporto/,https://www.happylowcost.com/en/flights/valencia-porto/
+Valencia,VLC,Orlando,MCO,Estados Unidos,541,581,1,Iberia Airlines,2027-01-01,https://www.happylowcost.com/vuelos/valencia-orlando/,https://www.happylowcost.com/en/flights/valencia-orlando/
+Valencia,VLC,Oslo,OSL,Noruega,134,139,1,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-oslo/,https://www.happylowcost.com/en/flights/valencia-oslo/
+Valencia,VLC,Palermo,PMO,Sicilia,53,87,0,Ryanair,2027-01-01,https://www.happylowcost.com/vuelos/valencia-palermo/,https://www.happylowcost.com/en/flights/valencia-palermo/
+Valencia,VLC,París,PAR,Francia,53,57,0,Transavia France,2027-01-02,https://www.happylowcost.com/vuelos/valencia-paris/,https://www.happylowcost.com/en/flights/valencia-paris/
 Valencia,VLC,Perú,LIM,Perú,984,999,3,TAP Portugal,2027-01-01,https://www.happylowcost.com/vuelos/valencia-lima/,https://www.happylowcost.com/en/flights/valencia-peru/
-Valencia,VLC,Phu Quoc,PQC,Vietnam,755,774,3,Wizz Air Malta,2026-12-12,https://www.happylowcost.com/vuelos/valencia-phu-quoc/,https://www.happylowcost.com/en/flights/valencia-phu-quoc/
-Valencia,VLC,Phuket,HKT,Tailandia,617,779,2,Wizz Air Malta,2026-12-11,https://www.happylowcost.com/vuelos/valencia-phuket/,https://www.happylowcost.com/en/flights/valencia-phuket/
-Valencia,VLC,Portland,PDX,EE. UU.,813,815,2,TAP Portugal,2026-12-12,https://www.happylowcost.com/vuelos/valencia-portland/,https://www.happylowcost.com/en/flights/valencia-portland/
-Valencia,VLC,Praga,PRG,Chequia,113,132,1,Wizz Air Malta,2026-12-12,https://www.happylowcost.com/vuelos/valencia-praga/,https://www.happylowcost.com/en/flights/valencia-prague/
-Valencia,VLC,Punta Cana,PUJ,Rep. Dominicana,772,793,1,Air Transat,2026-12-12,https://www.happylowcost.com/vuelos/valencia-punta-cana/,https://www.happylowcost.com/en/flights/valencia-punta-cana/
-Valencia,VLC,Riga,RIX,Letonia,150,175,1,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-riga/,https://www.happylowcost.com/en/flights/valencia-riga/
-Valencia,VLC,Roma,ROM,Italia,37,39,0,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-roma/,https://www.happylowcost.com/en/flights/valencia-rome/
-Valencia,VLC,Río de Janeiro,RIO,Brasil,876,958,3,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-rio-de-janeiro/,https://www.happylowcost.com/en/flights/valencia-rio-de-janeiro/
-Valencia,VLC,Salzburgo,SZG,Austria,164,184,1,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-salzburgo/,https://www.happylowcost.com/en/flights/valencia-salzburg/
-Valencia,VLC,San Francisco,SFO,EE. UU.,383,611,2,Iberia Airlines,2026-12-12,https://www.happylowcost.com/vuelos/valencia-san-francisco/,https://www.happylowcost.com/en/flights/valencia-san-francisco/
-Valencia,VLC,San Juan,SJU,Puerto Rico,647,750,2,Iberia Airlines,2026-12-12,https://www.happylowcost.com/vuelos/valencia-san-juan/,https://www.happylowcost.com/en/flights/valencia-san-juan/
-Valencia,VLC,Santorini,JTR,Grecia,277,280,2,Air Serbia,2026-12-12,https://www.happylowcost.com/vuelos/valencia-santorini/,https://www.happylowcost.com/en/flights/valencia-santorini/
-Valencia,VLC,Seúl,ICN,Corea del Sur,708,732,3,Wizz Air,2026-12-12,https://www.happylowcost.com/vuelos/valencia-seul/,https://www.happylowcost.com/en/flights/valencia-seoul/
-Valencia,VLC,Singapur,SIN,Singapur,643,660,2,Wizz Air Malta,2026-12-12,https://www.happylowcost.com/vuelos/valencia-singapur/,https://www.happylowcost.com/en/flights/valencia-singapore/
-Valencia,VLC,Sofía,SOF,Bulgaria,60,69,0,Wizz Air,2026-12-12,https://www.happylowcost.com/vuelos/valencia-sofia/,https://www.happylowcost.com/en/flights/valencia-sofia/
-Valencia,VLC,Sri Lanka,CMB,Sri Lanka,740,755,2,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-sri-lanka/,https://www.happylowcost.com/en/flights/valencia-sri-lanka/
-Valencia,VLC,Tokio,TYO,Japón,812,911,2,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-tokio/,https://www.happylowcost.com/en/flights/valencia-tokyo/
-Valencia,VLC,Varsovia,WAW,Polonia,97,99,0,Wizz Air,2026-12-12,https://www.happylowcost.com/vuelos/valencia-varsovia/,https://www.happylowcost.com/en/flights/valencia-warsaw/
-Valencia,VLC,Venecia,VCE,Italia,40,41,0,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-venecia/,https://www.happylowcost.com/en/flights/valencia-venice/
-Valencia,VLC,Viena,VIE,Austria,68,94,0,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-viena/,https://www.happylowcost.com/en/flights/valencia-vienna/
+Valencia,VLC,Phu Quoc,PQC,Vietnam,735,749,3,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-phu-quoc/,https://www.happylowcost.com/en/flights/valencia-phu-quoc/
+Valencia,VLC,Phuket,HKT,Tailandia,644,652,2,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-phuket/,https://www.happylowcost.com/en/flights/valencia-phuket/
+Valencia,VLC,Portland,PDX,EE. UU.,715,719,2,TAP Portugal,2027-01-02,https://www.happylowcost.com/vuelos/valencia-portland/,https://www.happylowcost.com/en/flights/valencia-portland/
+Valencia,VLC,Praga,PRG,Chequia,127,135,1,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-praga/,https://www.happylowcost.com/en/flights/valencia-prague/
+Valencia,VLC,Punta Cana,PUJ,Rep. Dominicana,745,812,2,Air Europa,2027-01-02,https://www.happylowcost.com/vuelos/valencia-punta-cana/,https://www.happylowcost.com/en/flights/valencia-punta-cana/
+Valencia,VLC,Riga,RIX,Letonia,159,173,1,Ryanair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-riga/,https://www.happylowcost.com/en/flights/valencia-riga/
+Valencia,VLC,Roma,ROM,Italia,44,51,0,Ryanair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-roma/,https://www.happylowcost.com/en/flights/valencia-rome/
+Valencia,VLC,Río de Janeiro,RIO,Brasil,824,854,2,Iberia Airlines,2027-01-02,https://www.happylowcost.com/vuelos/valencia-rio-de-janeiro/,https://www.happylowcost.com/en/flights/valencia-rio-de-janeiro/
+Valencia,VLC,Salzburgo,SZG,Austria,173,211,2,Vueling,2027-01-02,https://www.happylowcost.com/vuelos/valencia-salzburgo/,https://www.happylowcost.com/en/flights/valencia-salzburg/
+Valencia,VLC,San Francisco,SFO,EE. UU.,580,636,1,TAP Portugal,2027-01-02,https://www.happylowcost.com/vuelos/valencia-san-francisco/,https://www.happylowcost.com/en/flights/valencia-san-francisco/
+Valencia,VLC,San Juan,SJU,Puerto Rico,665,727,2,Swiss International Air Lines,2027-01-02,https://www.happylowcost.com/vuelos/valencia-san-juan/,https://www.happylowcost.com/en/flights/valencia-san-juan/
+Valencia,VLC,Santorini,JTR,Grecia,256,265,2,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-santorini/,https://www.happylowcost.com/en/flights/valencia-santorini/
+Valencia,VLC,Seúl,ICN,Corea del Sur,668,678,2,Ryanair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-seul/,https://www.happylowcost.com/en/flights/valencia-seoul/
+Valencia,VLC,Singapur,SIN,Singapur,662,700,1,Finnair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-singapur/,https://www.happylowcost.com/en/flights/valencia-singapore/
+Valencia,VLC,Sofía,SOF,Bulgaria,74,87,0,Wizz Air,2027-01-02,https://www.happylowcost.com/vuelos/valencia-sofia/,https://www.happylowcost.com/en/flights/valencia-sofia/
+Valencia,VLC,Sri Lanka,CMB,Sri Lanka,707,754,3,Ryanair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-sri-lanka/,https://www.happylowcost.com/en/flights/valencia-sri-lanka/
+Valencia,VLC,Tokio,TYO,Japón,885,901,1,Swiss International Air Lines,2027-01-02,https://www.happylowcost.com/vuelos/valencia-tokio/,https://www.happylowcost.com/en/flights/valencia-tokyo/
+Valencia,VLC,Varsovia,WAW,Polonia,73,96,0,Wizz Air,2027-01-02,https://www.happylowcost.com/vuelos/valencia-varsovia/,https://www.happylowcost.com/en/flights/valencia-warsaw/
+Valencia,VLC,Venecia,VCE,Italia,51,59,0,Ryanair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-venecia/,https://www.happylowcost.com/en/flights/valencia-venice/
+Valencia,VLC,Viena,VIE,Austria,88,99,0,Ryanair,2027-01-02,https://www.happylowcost.com/vuelos/valencia-viena/,https://www.happylowcost.com/en/flights/valencia-vienna/
 Valencia,VLC,Vietnam,HAN,Vietnam,659,700,2,Wizz Air Malta,2027-01-01,https://www.happylowcost.com/vuelos/valencia-hanoi/,https://www.happylowcost.com/en/flights/valencia-vietnam/
-Valencia,VLC,Vilna,VNO,Lituania,165,165,1,Wizz Air,2026-12-12,https://www.happylowcost.com/vuelos/valencia-vilna/,https://www.happylowcost.com/en/flights/valencia-vilnius/
-Valencia,VLC,Zanzíbar,ZNZ,Tanzania,649,813,2,Ryanair,2026-12-12,https://www.happylowcost.com/vuelos/valencia-zanzibar/,https://www.happylowcost.com/en/flights/valencia-zanzibar/
-Valencia,VLC,Zúrich,ZRH,Suiza,154,164,1,Air Europa,2026-12-12,https://www.happylowcost.com/vuelos/valencia-zurich/,https://www.happylowcost.com/en/flights/valencia-zurich/
+Valencia,VLC,Vilna,VNO,Lituania,156,172,1,Wizz Air,2027-01-02,https://www.happylowcost.com/vuelos/valencia-vilna/,https://www.happylowcost.com/en/flights/valencia-vilnius/
+Valencia,VLC,Zanzíbar,ZNZ,Tanzania,537,553,2,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-zanzibar/,https://www.happylowcost.com/en/flights/valencia-zanzibar/
+Valencia,VLC,Zúrich,ZRH,Suiza,150,154,1,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/valencia-zurich/,https://www.happylowcost.com/en/flights/valencia-zurich/
 Valencia,VLC,Ámsterdam,AMS,Países Bajos,116,116,0,Transavia,2026-12-31,https://www.happylowcost.com/vuelos/valencia-amsterdam/,https://www.happylowcost.com/en/flights/valencia-amsterdam/
 Viena,VIE,Agadir,AGA,Marruecos,66,69,0,Ryanair,2026-10-23,https://www.happylowcost.com/vuelos/viena-agadir/,https://www.happylowcost.com/en/flights/vienna-agadir/
 Viena,VIE,Atenas,ATH,Grecia,85,102,0,Ryanair,2026-10-23,https://www.happylowcost.com/vuelos/viena-atenas/,https://www.happylowcost.com/en/flights/vienna-athens/
@@ -2751,9 +2751,9 @@ Zaragoza,ZAZ,Cancún,CUN,México,774,876,2,Wizz Air Malta,2026-12-17,https://www
 Zaragoza,ZAZ,Cerdeña,CAG,Italia,98,107,1,Wizz Air Malta,2026-12-18,https://www.happylowcost.com/vuelos/zaragoza-cerdena/,https://www.happylowcost.com/en/flights/zaragoza-sardinia/
 Zaragoza,ZAZ,Charleston,CHS,Estados Unidos,814,900,3,Wizz Air Malta,2026-12-18,https://www.happylowcost.com/vuelos/zaragoza-charleston/,https://www.happylowcost.com/en/flights/zaragoza-charleston/
 Zaragoza,ZAZ,Chipre,LCA,Chipre,154,177,1,Wizz Air Malta,2026-12-19,https://www.happylowcost.com/vuelos/zaragoza-chipre/,https://www.happylowcost.com/en/flights/zaragoza-cyprus/
-Zaragoza,ZAZ,Ciudad de México,MEX,México,943,1000,3,Vueling,2026-10-22,https://www.happylowcost.com/vuelos/zaragoza-ciudad-de-mexico/,https://www.happylowcost.com/en/flights/zaragoza-mexico-city/
+Zaragoza,ZAZ,Ciudad de México,MEX,México,810,865,2,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/zaragoza-ciudad-de-mexico/,https://www.happylowcost.com/en/flights/zaragoza-mexico-city/
 Zaragoza,ZAZ,Ciudad del Cabo,CPT,Sudáfrica,817,841,2,Wizz Air Malta,2026-12-21,https://www.happylowcost.com/vuelos/zaragoza-ciudad-del-cabo/,https://www.happylowcost.com/en/flights/zaragoza-cape-town/
-Zaragoza,ZAZ,Copenhague,CPH,Dinamarca,135,148,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/zaragoza-copenhague/,https://www.happylowcost.com/en/flights/zaragoza-copenhagen/
+Zaragoza,ZAZ,Copenhague,CPH,Dinamarca,116,132,1,Wizz Air Malta,2027-01-02,https://www.happylowcost.com/vuelos/zaragoza-copenhague/,https://www.happylowcost.com/en/flights/zaragoza-copenhagen/
 Zaragoza,ZAZ,Cracovia,KRK,Polonia,112,134,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/zaragoza-cracovia/,https://www.happylowcost.com/en/flights/zaragoza-krakow/
 Zaragoza,ZAZ,Creta,HER,Grecia,247,268,2,Wizz Air Malta,2026-10-22,https://www.happylowcost.com/vuelos/zaragoza-creta/,https://www.happylowcost.com/en/flights/zaragoza-crete/
 Zaragoza,ZAZ,Dublín,DUB,Irlanda,129,142,1,Ryanair,2026-10-22,https://www.happylowcost.com/vuelos/zaragoza-dublin/,https://www.happylowcost.com/en/flights/zaragoza-dublin/

@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €260
 - **Saving:** 53 %
-- **Checked:** 2027-01-01
+- **Checked:** 2027-01-02
 
 ## FAQ
 
 ### How much is the flight from Munich to Funchal?
 
-€121 return with Condor, leaving 9 Jan 2027 and coming back 28 Jan 2027. Price last checked on 1 Jan 2027.
+€121 return with Condor, leaving 9 Jan 2027 and coming back 28 Jan 2027. Price last checked on 2 Jan 2027.
 
 ### How much do I save?
 

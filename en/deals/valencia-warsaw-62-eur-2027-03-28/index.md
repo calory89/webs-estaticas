@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €120
 - **Saving:** 48 %
-- **Checked:** 2027-01-01
+- **Checked:** 2027-01-02
 
 ## FAQ
 
 ### How much is the flight from Valencia to Warsaw?
 
-€62 return with Ryanair, leaving 28 Mar 2027 and coming back 31 Mar 2027. Price last checked on 1 Jan 2027.
+€62 return with Ryanair, leaving 28 Mar 2027 and coming back 31 Mar 2027. Price last checked on 2 Jan 2027.
 
 ### How much do I save?
 

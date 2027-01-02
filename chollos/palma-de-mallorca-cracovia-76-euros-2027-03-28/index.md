@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 150 €
 - **Ahorro:** 49 %
-- **Comprobado:** 2027-01-01
+- **Comprobado:** 2027-01-02
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Palma de Mallorca a Cracovia?
 
-76 € ida y vuelta con Ryanair, saliendo el 28 mar 2027 y volviendo el 30 mar 2027. Precio comprobado por última vez el 1 ene 2027.
+76 € ida y vuelta con Ryanair, saliendo el 28 mar 2027 y volviendo el 30 mar 2027. Precio comprobado por última vez el 2 ene 2027.
 
 ### ¿Cuánto se ahorra?
 

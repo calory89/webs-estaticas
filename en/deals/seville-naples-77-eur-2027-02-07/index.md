@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €170
 - **Saving:** 55 %
-- **Checked:** 2026-12-31
+- **Checked:** 2027-01-01
 
 ## FAQ
 
 ### How much is the flight from Seville to Naples?
 
-€77 return with Ryanair, leaving 7 Feb 2027 and coming back 14 Feb 2027. Price last checked on 31 Dec 2026.
+€77 return with Ryanair, leaving 7 Feb 2027 and coming back 14 Feb 2027. Price last checked on 1 Jan 2027.
 
 ### How much do I save?
 

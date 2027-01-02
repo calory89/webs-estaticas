@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 140 €
 - **Ahorro:** 64 %
-- **Comprobado:** 2026-12-31
+- **Comprobado:** 2027-01-01
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Zaragoza a Bruselas?
 
-51 € ida y vuelta con Ryanair, saliendo el 5 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 31 dic 2026.
+51 € ida y vuelta con Ryanair, saliendo el 5 feb 2027 y volviendo el 15 feb 2027. Precio comprobado por última vez el 1 ene 2027.
 
 ### ¿Cuánto se ahorra?
 

@@ -9,13 +9,13 @@
 - **Escalas:** 0
 - **Precio habitual de la ruta:** 120 €
 - **Ahorro:** 48 %
-- **Comprobado:** 2027-01-01
+- **Comprobado:** 2027-01-02
 
 ## Preguntas frecuentes
 
 ### ¿Cuánto cuesta el vuelo de Valencia a Varsovia?
 
-62 € ida y vuelta con Ryanair, saliendo el 28 mar 2027 y volviendo el 31 mar 2027. Precio comprobado por última vez el 1 ene 2027.
+62 € ida y vuelta con Ryanair, saliendo el 28 mar 2027 y volviendo el 31 mar 2027. Precio comprobado por última vez el 2 ene 2027.
 
 ### ¿Cuánto se ahorra?
 

@@ -9,13 +9,13 @@
 - **Stops:** 1
 - **Usual price on this route:** €1090
 - **Saving:** 43 %
-- **Checked:** 2027-01-01
+- **Checked:** 2027-01-02
 
 ## FAQ
 
 ### How much is the flight from Madrid to Port Louis?
 
-€617 return with Saudi Arabian Airlines, leaving 10 Apr 2027 and coming back 16 Apr 2027. Price last checked on 1 Jan 2027.
+€617 return with Saudi Arabian Airlines, leaving 10 Apr 2027 and coming back 16 Apr 2027. Price last checked on 2 Jan 2027.
 
 ### How much do I save?
 

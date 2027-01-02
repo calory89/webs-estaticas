@@ -9,13 +9,13 @@
 - **Stops:** 0
 - **Usual price on this route:** €140
 - **Saving:** 64 %
-- **Checked:** 2026-12-31
+- **Checked:** 2027-01-01
 
 ## FAQ
 
 ### How much is the flight from Zaragoza to Brussels?
 
-€51 return with Ryanair, leaving 5 Feb 2027 and coming back 15 Feb 2027. Price last checked on 31 Dec 2026.
+€51 return with Ryanair, leaving 5 Feb 2027 and coming back 15 Feb 2027. Price last checked on 1 Jan 2027.
 
 ### How much do I save?
 
